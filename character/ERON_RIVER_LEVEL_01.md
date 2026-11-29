@@ -624,3 +624,5 @@ Dia12 19h05: três cervejas na hospedagem de Alda por 12 PC (4 PC cada, preço a
 - [834] Dia23 18h28: recebe gratificação de 20 PO dos comerciantes por meio de Harlan. Saldo 149 PO, 8 PP e 8 PC; XP e PV inalterados.
 
 - [836] Dia23 aproximadamente 19h00: jantar e cerveja consumidos por 3 PP e 4 PC. Saldo 149 PO, 5 PP e 4 PC. Pernoite não contratado; PV e XP inalterados.
+
+- [838] Dia23 19h02: quarto três e banho contratados por 1 PO, chave entregue. Saldo 148 PO 5 PP 4 PC. Descanso ainda não iniciado.
