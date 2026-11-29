@@ -16399,3 +16399,32 @@ Breno afasta o prato para abrir espaço na mesa.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 4 PP e 1 PC.
 
 Jantar, banho e quarto já garantidos pela troca da carne de lebre.
+
+## [617] JOGADOR
+
+- Breno não tem problema e como você está?
+
+## [618] MESTRE
+
+Breno dá um gole na cerveja e se acomoda no banco, junto à lareira.
+
+— Estou bem, na medida do possível. As costas andam reclamando de tanto carregar mercadoria, mas, enquanto tiver trabalho e comida na mesa, não tenho muito do que reclamar.
+
+Ele olha para Tavin.
+
+— E tua mãe, rapaz? Está recuperada de vez? Faz algum tempo que não pergunto.
+
+— Está bem, graças aos deuses — responde Tavin.
+
+Breno sorri, volta o olhar para você e pergunta:
+
+— E você, Eron? Pretende ficar mais algum tempo no povoado ou está só de passagem?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h06.
+- **NPCs Presentes e Relação:** Alda, cordial; Tavin, cooperativo; Breno, receptivo.
+- **Linha de Missão Ativa:** Investigar como Berric soube das dificuldades financeiras de Tavin.
+- **Eventos Cruciais Ocorridos:** Início da conversa informal com Breno.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 4 PP e 1 PC.
