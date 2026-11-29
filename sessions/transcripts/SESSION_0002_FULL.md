@@ -15993,3 +15993,28 @@ Olma retira um pote de unguento e um conjunto de ataduras limpas de uma das prat
 - **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Olma confirma ter atendido Elna. Oferece unguento e ataduras por 4 PP; compra ainda não concluída.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [589] JOGADOR
+
+- Vou queres sim, aqui o pagamento, mas não é exatamente sobre a dona Elna, você pegou algum, ou alguns casos parecidos? Seu tratamento inicial estava correto, não entendo por que não melhorou no começo, só quero saber se tem aparecido algo semelhante, algo que era para ser só um resfriado e piora do nada e de repente melhora
+
+## [590] MESTRE
+
+Olma recebe as quatro peças de prata, entrega o unguento e as ataduras e apoia as mãos sobre o balcão.
+
+— Sim, alguns casos. Com a chegada do frio e das chuvas, tenho atendido bastante gente com tosse, febre e dores no corpo. Alguns melhoram em poucos dias, outros levam mais de uma semana. O tratamento inicial da Elna era para aliviar os sintomas, não necessariamente eliminar a doença. A persistência da febre, por si só, não me surpreendeu.
+
+A boticária abre um caderno de registros, percorre algumas páginas e continua:
+
+— Na mesma época em que atendi Elna, também tratei um trabalhador do moinho e uma senhora que mora perto dos currais. Ambos apresentaram sintomas respiratórios semelhantes. O trabalhador melhorou com o primeiro preparado; a senhora precisou de um segundo atendimento.
+
+— Não me recordo de ninguém que tenha apresentado uma piora inexplicável seguida de uma recuperação repentina. Mas posso verificar meus registros com mais cuidado. Você suspeita de alguma coisa em particular, Eron?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h23.
+- **NPCs Presentes e Relação:** Olma Ramo e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Olma relata dois outros casos respiratórios contemporâneos ao de Elna; nenhuma ligação com Berric estabelecida. Compra concluída por 4 PP.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC. Dois potes de unguento (um parcialmente usado), um conjunto de ataduras limpas e kit de curandeiro com 9/10 usos.
