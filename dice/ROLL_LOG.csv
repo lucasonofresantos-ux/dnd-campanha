@@ -666,3 +666,14 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,durnak_foice_guidance_day13,1,1d4,"3","container.exec Python secrets.randbelow direto; Orientação",3,true
 2026-11-29,ERON-RIVER-ASTERION-001,durnak_dobradicas_day13,1,2d20kh1+7,"11,20","container.exec Python secrets.randbelow direto; mantido índice 1; combinado 28",27,true
 2026-11-29,ERON-RIVER-ASTERION-001,durnak_dobradicas_guidance_day13,1,1d4,"1","container.exec Python secrets.randbelow direto; Orientação",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_survival,1,1d20+5,"12","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0",17,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_perception,1,1d20+7,"17","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0",24,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_stealth,1,1d20+9,"1","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0",10,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_survival,2,1d20+5,"4","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0",9,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_survival,3,1d20+5,"20","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0",25,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_perception,3,1d20+7,"17","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0",24,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_stealth,3,1d20+9,"4","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0",13,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_attack,3,2d20kh1+7,"4,17","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 1",24,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_damage,3,2d6+5,"1,3","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0 e 1",9,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_salvage,3,2d20kh1+5,"12,13","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 1",18,true
+2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_survival,4,1d20+5,"3","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0",8,true
