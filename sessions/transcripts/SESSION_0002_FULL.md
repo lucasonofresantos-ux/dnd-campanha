@@ -18535,3 +18535,27 @@ Ao retornar, Alda está cortando parte da carne na cozinha. O salão começa a r
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 29 flechas | 0,8 kg de sal | 2/2 espaços de magia | Inspiração Heroica disponível.
 
 Nenhuma rolagem necessária. Os preços foram definidos pelo Mestre conforme o comércio local.
+
+
+## [747] JOGADOR
+
+- A iria não passou por aqui mas sabe se está bem ou para onde foi?
+
+## [748] MESTRE
+
+Alda interrompe por um instante o corte da carne.
+
+— Vi Iria sair pela estrada leste, ainda pela manhã, acompanhada de quatro vigias. Levavam armas e provisões. Parecia estar tudo bem com ela.
+
+Ela limpa as mãos no avental e olha pela janela.
+
+— Até agora não os vi regressar, mas também não ouvi nenhuma notícia ruim. Talvez alguém no posto da Vigília saiba mais. Está preocupado com ela, Eron?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 18h21.
+- **NPCs Presentes e Relação:** Alda, amistosa.
+- **Linha de Missão Ativa:** Investigação de Marek e Berric pela Vigília.
+- **Eventos Cruciais Ocorridos:** Alda relata a saída de Iria com quatro vigias pela estrada leste. Paradeiro e situação atuais desconhecidos.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
