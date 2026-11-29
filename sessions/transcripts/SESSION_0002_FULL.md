@@ -21027,3 +21027,32 @@ Alda olha para o estojo e sorri.
 - Condições do Jogador: 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária.
+
+## [869] JOGADOR
+
+- É sim, é uma cópia mal feita de uma cópia mal feita ele vai gosta e odiar kkkkkk
+
+## [870] MESTRE
+
+Alda solta uma gargalhada.
+
+— Então você gastou duas moedas de ouro para comprar algo que vai fazer seu pai passar raiva e outras dez para garantir que chegue às mãos dele?
+
+Ela balança a cabeça, divertida.
+
+— Pelos deuses, Eron! Vocês dois devem ser uma figura juntos.
+
+Alda guarda o estojo atrás do balcão e retorna à mesa.
+
+— Faz muito tempo que você não vê seu pai?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 23, 19h27.
+- NPCs Presentes e Relação: Alda, amistosa; demais frequentadores.
+- Linha de Missão Ativa: Envio do mapa para Gruner, pendente.
+- Eventos Cruciais Ocorridos: Alda guarda o mapa atrás do balcão e pergunta sobre o pai de Eron.
+- Condições do Jogador: 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem ou despesa adicional.
