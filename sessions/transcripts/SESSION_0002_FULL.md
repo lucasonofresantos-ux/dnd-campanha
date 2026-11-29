@@ -19279,3 +19279,43 @@ Ela sorri e se senta por alguns instantes.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia.
 
 Nenhuma rolagem necessária. Estado estruturado pendente de sincronização.
+
+
+## [791] JOGADOR
+
+- Sim vou com eles, parece que a estrada tá uma porcaria e tenho uma ideia de como arrumar, se puder me mandar algo para comer agradeço, tenho que tomar café e vamos sair daqui as 6 da manhã para ver esta estrada
+
+## [792] MESTRE
+
+**Dia 14 — 05h10 | Hospedagem de Alda**
+
+— Claro! Vou preparar alguma coisa para você levar. Trabalhar de barriga vazia não faz bem a ninguém.
+
+Enquanto você toma o café da manhã, Alda embrulha dois pedaços de pão, queijo, carne assada de corço e uma maçã em um pano limpo.
+
+— Aqui está. Não precisa pagar, sobrou bastante carne daquela sua caçada.
+
+**06h00 — Partida**
+
+Harlan chega pontualmente com sua carroça. Os outros dois carreteiros o aguardam na rua. A manhã está fria e nublada, mas não chove.
+
+— Bom dia, Eron! Espero que tenha trazido suas ferramentas. Vamos aproveitar a viagem para observar também as valetas e os trechos onde a água se acumula.
+
+Você embarca na carroça de Harlan, e o grupo parte pela estrada do litoral. Nos primeiros quilômetros, o caminho apresenta pequenas poças e sulcos deixados pelas rodas, mas ainda permite uma circulação razoável.
+
+**07h30 — Trecho alagadiço**
+
+Harlan reduz a marcha. Adiante, a estrada atravessa uma baixada entre duas encostas suaves. A água permanece acumulada em depressões, e os sulcos das rodas estão preenchidos por lama. Há vegetação arbustiva e árvores nas margens.
+
+— É aqui, Eron. O pior trecho começa naquela curva e termina perto do salgueiro.
+
+Ele para a carroça antes da lama e aponta para a baixada.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estrada do litoral, baixada danificada, Dia 14, 07h30.
+- **NPCs Presentes e Relação:** Harlan e dois carreteiros, cooperativos.
+- **Linha de Missão Ativa:** Vistoria para recuperação da estrada.
+- **Eventos Cruciais Ocorridos:** Café da manhã consumido, almoço portátil recebido gratuitamente, chegada ao trecho danificado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia.
+
+Nenhuma rolagem necessária para a viagem ordinária. Diagnóstico técnico e orçamento ainda pendentes.
