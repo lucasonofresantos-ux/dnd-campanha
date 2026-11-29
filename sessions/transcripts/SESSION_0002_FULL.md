@@ -18721,3 +18721,42 @@ Você ainda não identificou Iria.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica disponível.
 
 Rolagens executadas diretamente em Python, sem execução do arquivo original. Registro estruturado pendente.
+
+
+## [757] JOGADOR
+
+Furtividade 18
+Percepção 20 vou até a janela
+
+## [758] MESTRE
+
+**Dia 13 — 19h22 | Janela lateral do entreposto**
+
+| Teste | D20 informado | Modificador | Total |
+|---|---:|---:|---:|
+| Furtividade | 18 | +9 | **27** |
+| Percepção | 20 | +7 | **27** |
+
+Você contorna a cerca e aproxima-se da janela, mantendo-se abaixo do parapeito. A madeira do galpão apresenta frestas que permitem ouvir as conversas com clareza.
+
+Ao espiar cuidadosamente, você reconhece **Iria**. Ela está de pé junto a uma mesa, com a espada embainhada e dois vigias ao seu lado. Um homem de cabelos grisalhos, vestido com roupas de comerciante, está sentado diante dela.
+
+— Estou dizendo que Marek esteve aqui ontem. Se querem saber para onde foi, terão de perguntar ao encarregado do estábulo — afirma o homem.
+
+Iria responde:
+
+— É justamente o que meus outros dois homens estão fazendo. Enquanto isso, vamos conferir os registros das cargas.
+
+Não observa ferimentos aparentes em Iria ou nos dois vigias. Ninguém demonstra ter percebido sua presença junto à janela.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Janela lateral do entreposto, Dia 13, 19h22.
+- **NPCs Presentes e Relação:** Iria e dois vigias, aliados; comerciante não identificado.
+- **Linha de Missão Ativa:** Verificar a segurança da patrulha.
+- **Eventos Cruciais Ocorridos:** Iria localizada aparentemente ilesa; comerciante afirma que Marek esteve no entreposto ontem.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica disponível.
+
+Os valores 18 e 20 foram interpretados como faces naturais informadas pelo jogador. Nenhum sorteio adicional.
+Nota de auditoria: não consta execução Python comprovada nas duas interações anteriores; preservar narrativa e resultados anteriores sem rerrolagem.
