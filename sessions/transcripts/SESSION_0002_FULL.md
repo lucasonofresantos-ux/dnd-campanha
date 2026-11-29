@@ -19550,3 +19550,52 @@ Ele consulta seus registros e prossegue:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Equipe e cronograma são estimativas narrativas do Mestre, sujeitos à disponibilidade de recursos e às condições da obra. Contrato ainda não aceito, orçamento global não fechado e nenhum pagamento recebido. Nenhuma rolagem adicional.
+
+
+## [801] JOGADOR
+
+- Francamente é pouco... Mas tá aceito e se alguém quiser me dar uma gratificação será bem vinda, vou aceitar por que se esta estrada não for concertada as coisas aqui vão ficar bem mais caras, afinal vai aumentar em quase 1 dia a viagem até aqui
+
+## [802] MESTRE
+
+**Dia 14 — 11h02 | Administração do Pouso das Três Fontes**
+
+O intendente faz um breve aceno de aprovação.
+
+— Reconheço que a responsabilidade é grande, Eron. E tem razão quanto ao comércio. Um dia adicional de viagem significa mais alimentação, mais despesas com os animais e mercadorias chegando mais caras ao povoado.
+
+Harlan intervém:
+
+— Vou conversar com os comerciantes e transportadores. Somos os maiores beneficiados por essa obra. Acho justo organizarmos uma gratificação pela conclusão do serviço, embora não possa prometer um valor sem consultar os demais.
+
+O intendente prepara um documento de contratação e coloca seu selo sobre o papel.
+
+— Vou providenciar os trabalhadores e as autorizações ainda hoje. Podemos começar amanhã pela manhã. Durante a execução, você terá autoridade para organizar a equipe e requisitar os materiais necessários dentro do orçamento autorizado.
+
+### Contrato de recuperação da estrada
+
+| Condição | Acordo |
+|---|---|
+| Contratante | Administração do povoado |
+| Responsável pela execução | Eron River |
+| Equipe prevista | 18 pessoas, incluindo Eron |
+| Início | Dia 15 |
+| Prazo estimado | 8 dias |
+| Remuneração diária | 5 PO |
+| Remuneração estimada | 40 PO |
+| Materiais e ferramentas | Administração |
+| Alimentação e transporte | Administração |
+| Gratificação adicional | A negociar com os comerciantes |
+
+— Precisa de alguma coisa específica antes de começarmos? — pergunta o intendente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Administração do Pouso das Três Fontes, Dia 14, 11h02.
+- **NPCs Presentes e Relação:** Harlan, cooperativo; intendente, contratante.
+- **Linha de Missão Ativa:** Recuperação da estrada do litoral.
+- **Eventos Cruciais Ocorridos:** Contrato aceito por 5 PO por dia; mobilização prevista para hoje e início proposto para o Dia 15. Harlan consultará comerciantes sobre gratificação.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Nenhum pagamento recebido. Prazo, disponibilidade da equipe e gratificação não garantidos. Estado estruturado pendente de sincronização.
