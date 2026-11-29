@@ -641,3 +641,11 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,neral_shelf_guidance_day13,1,1d4,"4","container.exec Python secrets.randbelow; implementação equivalente ao rolador consultado; Orientação",4,true
 2026-11-29,ERON-RIVER-ASTERION-001,neral_wheel_day13,1,2d20kh1+7,"20,7","container.exec Python secrets.randbelow; implementação equivalente ao rolador consultado; kept 0; combinado 30",27,true
 2026-11-29,ERON-RIVER-ASTERION-001,neral_wheel_guidance_day13,1,1d4,"3","container.exec Python secrets.randbelow; implementação equivalente ao rolador consultado; Orientação",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,neral_hinge_audit,1,2d20kh1+7,"1,8","Execução Python anterior não comprovada; registro narrativo preservado",15,false
+2026-11-29,ERON-RIVER-ASTERION-001,neral_hinge_guidance_audit,1,1d4,"2","Execução Python anterior não comprovada; registro narrativo preservado",2,false
+2026-11-29,ERON-RIVER-ASTERION-001,neral_shelf_audit,1,2d20kh1+7,"12,14","Execução Python anterior não comprovada; registro narrativo preservado",21,false
+2026-11-29,ERON-RIVER-ASTERION-001,neral_shelf_guidance_audit,1,1d4,"4","Execução Python anterior não comprovada; registro narrativo preservado",4,false
+2026-11-29,ERON-RIVER-ASTERION-001,neral_wheel_audit,1,2d20kh1+7,"20,7","Execução Python anterior não comprovada; registro narrativo preservado",27,false
+2026-11-29,ERON-RIVER-ASTERION-001,neral_wheel_guidance_audit,1,1d4,"3","Execução Python anterior não comprovada; registro narrativo preservado",3,false
+2026-11-29,ERON-RIVER-ASTERION-001,marek_records_investigation,1,1d20+6,"17","Python secrets.randbelow execução direta; combinado 27",23,true
+2026-11-29,ERON-RIVER-ASTERION-001,marek_records_guidance,1,1d4,"4","Python secrets.randbelow execução direta",4,true
