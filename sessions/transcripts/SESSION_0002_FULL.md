@@ -16178,3 +16178,28 @@ Tavin aguarda ao seu lado, enquanto o povoado mergulha na escuridão da noite.
 - **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
 - **Eventos Cruciais Ocorridos:** Investigação da doença de Elna não revelou indícios concretos de envenenamento. A hipótese de doença comum permanece a mais plausível.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [601] JOGADOR
+
+- Só uma chumbo, pode causar algo assim se misturado em tinta de tecido?
+
+## [602] MESTRE
+
+Olma interrompe o que estava fazendo.
+
+— Chumbo? É uma substância perigosa, certamente. Conheço relatos de artesãos que adoeceram após trabalhar durante muito tempo com determinados pigmentos e metais.
+
+— Mas uma intoxicação por chumbo costuma apresentar outros sinais, como dores abdominais, fraqueza persistente e alterações nervosas. Não seria minha primeira suspeita diante da febre e da tosse de Elna. E simplesmente tocar um tecido não seria suficiente para concluir que houve intoxicação.
+
+Ela olha para você com interesse.
+
+— Você encontrou algum tecido suspeito ou está apenas considerando outra possibilidade?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h42.
+- **NPCs Presentes e Relação:** Olma Ramo, cordial; Tavin, presente.
+- **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
+- **Eventos Cruciais Ocorridos:** Olma considera o quadro de Elna pouco característico de intoxicação por chumbo. Nenhuma contaminação comprovada.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
