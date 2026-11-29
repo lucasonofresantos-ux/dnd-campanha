@@ -20372,3 +20372,47 @@ Sua reputação profissional entre a administração, os comerciantes e os trans
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 149 PO, 8 PP e 8 PC.
 
 Nenhuma rolagem ou XP adicional. Reação dos contratantes adjudicada pelo Mestre; lacunas anteriores de sincronização permanecem.
+
+
+## [835] JOGADOR
+
+- Agora deixa eu ir para a estalagem, vou comer e tomar uma cerveja para comemorar... E pelos deuses preciso passar uns dias no mato caçando, já estou sentindo falta
+
+## [836] MESTRE
+
+Harlan solta uma gargalhada.
+
+— Depois de nove dias comandando homens, carroças e ferramentas, não o culpo! Aproveite o descanso, Eron.
+
+Borin se despede com um aperto de mão, e você segue para a estalagem.
+
+**Dia 23 — 18h35 | Estalagem de Alda**
+
+O salão está movimentado. Alguns carreteiros conversam perto da lareira, enquanto Alda serve o jantar. Ao vê-lo entrar, ela sorri.
+
+— E então, mestre das estradas, finalmente terminou? Ouvi alguns comerciantes falando muito bem do serviço de vocês!
+
+Ela serve uma caneca de cerveja âmbar e um prato de ensopado de carne com batatas, cenouras e pão fresco.
+
+— Imagino que esteja precisando de uns dias de sossego. Vai voltar a caçar?
+
+Você janta e bebe sua cerveja.
+
+| Consumo | Valor |
+|---|---:|
+| Jantar | 3 PP |
+| Cerveja | 4 PC |
+| **Saldo atualizado** | **149 PO, 5 PP e 4 PC** |
+
+— E vai querer o quarto três novamente, Eron? — pergunta Alda.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, após o jantar, aproximadamente 19h00.
+- **NPCs Presentes e Relação:** Alda, amistosa; carreteiros no salão.
+- **Linha de Missão Ativa:** Reforma concluída; intenção de passar alguns dias caçando, sem partida ainda.
+- **Eventos Cruciais Ocorridos:** Jantar e cerveja consumidos, 3 PP e 4 PC gastos. Pernoite ainda não contratado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 149 PO, 5 PP e 4 PC.
+
+Nenhuma rolagem necessária. Cardápio e horário adjudicados pelo Mestre; lacunas anteriores de sincronização permanecem.
