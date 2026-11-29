@@ -16595,3 +16595,28 @@ Breno dá de ombros.
 - **Linha de Missão Ativa:** Identificar o carreteiro e sua possível ligação com Berric.
 - **Eventos Cruciais Ocorridos:** Breno promete discrição, fornece descrição física do carreteiro e indica Lessa como possível fonte de identificação. Relação com o homem da botica não comprovada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
+
+## [629] JOGADOR
+
+- Primeiro vou a Lessa ver se ela sabe quem é, mas a descrição ajuda e muito vamos bebam e tavis pode me acompanhar até a Lessa?
+
+## [630] MESTRE
+
+— Claro, acompanho você — responde Tavin, pegando a caneca. — A essa hora, Lessa provavelmente já saiu do depósito. Sei onde ela mora, podemos passar na casa dela.
+
+Breno ergue a cerveja.
+
+— Se descobrirem quem é o sujeito e precisarem que eu o reconheça, podem contar comigo. Amanhã estarei no depósito desde cedo.
+
+O calor da lareira contrasta com o vento frio que entra pelas frestas da hospedagem. Alda circula entre as mesas, servindo o jantar aos trabalhadores, enquanto Tavin bebe sua cerveja.
+
+— Só espero que não estejamos incomodando Lessa à toa — comenta ele.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h13.
+- **NPCs Presentes e Relação:** Alda, cordial; Tavin e Breno, cooperativos.
+- **Linha de Missão Ativa:** Consultar Lessa para identificar o carreteiro.
+- **Eventos Cruciais Ocorridos:** Tavin aceita acompanhar Eron e conhece a residência de Lessa. Breno oferece auxílio na identificação e informa que estará no depósito amanhã cedo.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
