@@ -635,3 +635,9 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,lessa_walk_perception_audit,1,1d20+7,"11","execução Python anterior não comprovada; resultado narrativo preservado",18,false
 2026-11-29,ERON-RIVER-ASTERION-001,inn_return_perception_day12,1,1d20+7,"10","container.exec executou código do dice_roller.py recuperado do GitHub; kept_indices [0]",17,true
 2026-11-29,ERON-RIVER-ASTERION-001,inn_return_perception_audit,1,1d20+7,"10","execução Python anterior não comprovada; resultado narrativo preservado",17,false
+2026-11-29,ERON-RIVER-ASTERION-001,neral_hinge_day13,1,2d20kh1+7,"1,8","container.exec Python secrets.randbelow; implementação equivalente ao rolador consultado; kept 1; combinado 17",15,true
+2026-11-29,ERON-RIVER-ASTERION-001,neral_hinge_guidance_day13,1,1d4,"2","container.exec Python secrets.randbelow; implementação equivalente ao rolador consultado; Orientação",2,true
+2026-11-29,ERON-RIVER-ASTERION-001,neral_shelf_day13,1,2d20kh1+7,"12,14","container.exec Python secrets.randbelow; implementação equivalente ao rolador consultado; kept 1; combinado 25",21,true
+2026-11-29,ERON-RIVER-ASTERION-001,neral_shelf_guidance_day13,1,1d4,"4","container.exec Python secrets.randbelow; implementação equivalente ao rolador consultado; Orientação",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,neral_wheel_day13,1,2d20kh1+7,"20,7","container.exec Python secrets.randbelow; implementação equivalente ao rolador consultado; kept 0; combinado 30",27,true
+2026-11-29,ERON-RIVER-ASTERION-001,neral_wheel_guidance_day13,1,1d4,"3","container.exec Python secrets.randbelow; implementação equivalente ao rolador consultado; Orientação",3,true
