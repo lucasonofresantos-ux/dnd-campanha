@@ -19599,3 +19599,54 @@ O intendente prepara um documento de contratação e coloca seu selo sobre o pap
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Nenhum pagamento recebido. Prazo, disponibilidade da equipe e gratificação não garantidos. Estado estruturado pendente de sincronização.
+
+
+## [803] JOGADOR
+
+Estacas e um cavalo emprestado, pretendo já ir alinhando as valas hoje e a drenagem e se alguém puder me ajudar a ver o nível é de bom grado, está drenagem tem que estar planejada antes de começar a execução mas começa a me pagar amanhã, hoje só quero já deixar alinhado e bater as estacas de onde as valas vão passar e de onde vai ser a drenagem e as estivas também, e a comida é por conta de vocês durante os dias que estiver trabalhando, falo que é barato que a estalagem me custa 1 PO o dia mas vou tentar negociar com a Alda hoje
+
+## [804] MESTRE
+
+**Dia 14 — 11h05 | Administração do Pouso das Três Fontes**
+
+O intendente concorda com sua solicitação.
+
+— Muito bem. Vou disponibilizar um cavalo durante os trabalhos, inclusive para seus deslocamentos entre o povoado e a obra. Também providenciarei estacas, cordas, marretas e os instrumentos de nivelamento que temos disponíveis.
+
+Ele chama um funcionário e solicita a presença de **Borin**, um pedreiro experiente que costuma trabalhar na construção de fundações, muros e canais de água.
+
+— Borin poderá ajudá-lo com o nivelamento e a marcação. Conhece bem esse tipo de trabalho.
+
+Ao ouvir seu comentário sobre a hospedagem, o intendente pondera por alguns instantes.
+
+— Quanto à alimentação, está acertado. A administração fornecerá as refeições durante os dias de trabalho. Posso também autorizar um auxílio de hospedagem de cinco peças de prata por dia, além das cinco peças de ouro que combinamos.
+
+### Recursos disponibilizados
+
+| Recurso | Disponibilidade |
+|---|---|
+| Cavalo selado | Durante a execução da obra |
+| Estacas de madeira | 100 unidades inicialmente |
+| Cordas de alinhamento | 200 metros |
+| Marretas | 2 |
+| Nível de água e réguas graduadas | 1 conjunto |
+| Auxiliar de nivelamento | Borin, pedreiro |
+| Alimentação | Por conta da administração |
+| Auxílio de hospedagem | 5 PP por dia, oferecidos adicionalmente |
+
+— Acredito que conseguiremos reunir tudo até o meio-dia. Assim você poderá aproveitar a tarde para marcar o terreno, sem precisar esperar pela equipe de amanhã.
+
+Harlan se levanta.
+
+— Enquanto vocês fazem isso, vou conversar com os comerciantes sobre aquela gratificação e organizar o transporte da madeira e do cascalho.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Administração do Pouso das Três Fontes, Dia 14, 11h05.
+- **NPCs Presentes e Relação:** Intendente, contratante; Harlan, cooperativo; Borin, auxiliar designado, ainda não presente.
+- **Linha de Missão Ativa:** Locação e planejamento da drenagem e da estiva.
+- **Eventos Cruciais Ocorridos:** Recursos autorizados para preparação hoje; diária contratual começa no Dia 15; auxílio de hospedagem adicional oferecido.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Recursos ainda aguardam entrega; nenhum pagamento recebido. Auxílio de hospedagem é oferta adicional do intendente, ainda não aceita expressamente. Estado estruturado pendente de sincronização.
