@@ -586,3 +586,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h06–19h08 — [618–622] Eron conversa com Breno na hospedagem. Breno relata ter comentado a doença e a dificuldade financeira de Tavin no depósito, possivelmente em resposta a um carreteiro não identificado. Lessa conferia carga; Tavin confirma saída antecipada para buscar remédio. Breno pergunta se há relação com Berric.
 
 - Dia12 19h09 — [624] Breno relata perguntas do carreteiro não identificado sobre casamento e irmãos de Tavin e auxílio nas despesas da mãe; Tavin desconhecia as perguntas. Oswin teria reclamado de remessa atrasada, sem dívida comprovada. Breno não ouviu outros oferecendo empréstimos no depósito além de Berric.
+
+- Dia12 19h11 — [626] Eron paga 18PC por segunda rodada de três cervejas âmbar; saldo 73PO2PP3PC. Tavin pergunta se carreteiro conhecia Berric; hipótese não confirmada.
