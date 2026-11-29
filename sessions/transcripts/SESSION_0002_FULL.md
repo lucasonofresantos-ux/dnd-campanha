@@ -244,3 +244,76 @@ O Sistema Administrativo de Khaz-Vardun responde em anão:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem nova. Produção ainda não concluída; custos e duração dependem do inventário. Execução das rolagens anteriores não comprovada no histórico de ferramentas; resultados narrativos preservados, auditoria pendente.
+
+## [923] JOGADOR
+
+- Tá me dê o relatório de quantas sentinelas ativas tem aqui e dos construtors assim como os do salão dos 6
+
+## [924] MESTRE
+
+— Certamente, Guardião. Apresentando o efetivo operacional dos dois complexos. As unidades estão classificadas conforme suas funções originais.
+
+## 1. Khaz-Vardun — Caminho da Oficina
+
+<card gap={3}>
+  <caption>Efetivo operacional</caption>
+  <title size="2xl" color="success">216/216</title>
+  {#each [{n:"Construção e manutenção",v:96,i:"wrench"},{n:"Sentinelas",v:48,i:"shield"},{n:"Transporte",v:40,i:"truck"},{n:"Fabricação industrial",v:32,i:"hammer"}] as r}
+    <box gap={1}>
+      <row align="center">
+        <icon name={r.i} color="secondary"/>
+        {r.n}
+        <spacer/>
+        **{r.v}**
+      </row>
+      <box height={8} radius="full" background="surface-tertiary">
+        <box height={8} radius="full" background="#368568" width={`${r.v/216*100}%`}/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <caption>As unidades de limpeza e saneamento estão incluídas na categoria de construção e manutenção. Sua quantidade específica ainda precisa ser discriminada.</caption>
+</card>
+
+## 2. Salão dos Seis Caminhos
+
+<card gap={2}>
+  <caption>Efetivo operacional</caption>
+  <title size="2xl" color="success">8/8</title>
+  <divider/>
+  | Unidade | Função |
+  |---|---|
+  | UM-012 | Limpeza e saneamento |
+  | UM-014 | Reparação de equipamentos |
+  | UM-017 | Construção e transporte |
+  | UM-019 | Alimentação e cozinha |
+  | UM-021 | Administração e coordenação |
+  | UM-023 | Hidráulica e aquecimento |
+  | UM-025 | Gestão das reservas |
+  | UM-027 | Engenharia rúnica |
+</card>
+
+## 3. Efetivo geral
+
+| Categoria | Khaz-Vardun | Salão | Total |
+|---|---:|---:|---:|
+| Construção e manutenção | 96 | 5 | 101 |
+| Transporte | 40 | 0 | 40 |
+| Fabricação industrial | 32 | 0 | 32 |
+| Administração e reservas | 0 | 2 | 2 |
+| Alimentação | 0 | 1 | 1 |
+| Sentinelas | 48 | 0 | 48 |
+| **Total** | **216** | **8** | **224** |
+
+— Guardião, temos capacidade de destacar imediatamente dez das 48 sentinelas existentes para acompanhá-lo na exploração de Karak-Mith, mantendo 38 na segurança de Khaz-Vardun. As seis novas sentinelas encomendadas ainda não foram fabricadas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Khaz-Vardun, Dia 28, 21h45.
+- **NPCs Presentes e Relação:** Sistemas administrativos e construtos subordinados ao Guardião.
+- **Linha de Missão Ativa:** Fabricação de unidades e preparação para exploração de Karak-Mith.
+- **Eventos Cruciais Ocorridos:** Efetivo confirmado: 216 em Khaz-Vardun e 8 no Salão; 48 sentinelas existentes; nenhuma transferência realizada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Classificação das unidades multifuncionais por função predominante; distribuição específica das unidades de limpeza de Khaz-Vardun ainda não estabelecida.
