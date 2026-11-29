@@ -17410,3 +17410,29 @@ O comerciante olha diretamente para você.
 - **Linha de Missão Ativa:** Investigar a possível associação entre Marek e Berric.
 - **Eventos Cruciais Ocorridos:** Oswin afirma ter comentado suas dificuldades com Breno, outros comerciantes e Marek. Segundo sua lembrança, a conversa com Marek antecedeu a oferta de empréstimo de Berric.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
+
+
+## [687] JOGADOR
+
+- Péssimo hábito de investigador, gosto de olhar todos os ângulos, e me diga tem algum tecido recente que o senhor não se sentiu bem quando tocou ou após?
+
+## [688] MESTRE
+
+— Investigador? Ah, agora entendo essas perguntas.
+
+Oswin olha para os rolos de tecido sobre o balcão.
+
+— Não, senhor River. Pelo menos não que eu me recorde. Trabalho com tecidos todos os dias, inclusive os tingidos. Às vezes fico com as mãos irritadas, principalmente quando manuseio lã mais áspera, mas não tive nenhum mal-estar diferente recentemente.
+
+Ele observa as próprias mãos e volta a olhar para você.
+
+— Por acaso alguém passou mal depois de tocar em algum tecido meu?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Banca de Oswin, Dia 13, 07h17.
+- **NPCs Presentes e Relação:** Oswin, cooperativo, agora ciente da atividade investigativa de Eron.
+- **Linha de Missão Ativa:** Investigar Marek, Berric e a possível relação dos tecidos com a doença de Elna.
+- **Eventos Cruciais Ocorridos:** Oswin relata não ter apresentado mal-estar incomum após manusear tecidos.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
