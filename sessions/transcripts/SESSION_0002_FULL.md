@@ -19478,3 +19478,75 @@ Ele pega uma folha de papel, prepara a pena e aguarda sua explicação.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia.
 
 Nenhuma rolagem necessária. Nenhuma contratação ou despesa assumida. Estado estruturado pendente de sincronização.
+
+
+## [799] JOGADOR
+
+- Falo para ele a estimativa de dias e materiais e de quantos homens vamos precisar e como concertar ia a estrada. Acredito que assim vai durar um bom tempo sem incomodar principalmente se for feita a manutenção periódica, aí dura anos
+
+## [800] MESTRE
+
+**Dia 14 — 10h50 | Administração do Pouso das Três Fontes**
+
+Você apresenta ao intendente o diagnóstico da estrada, explicando que o problema não está apenas na lama, mas principalmente na falta de drenagem e na baixa capacidade de sustentação do terreno saturado.
+
+Utilizando papel e tinta, apresenta um croqui da solução construtiva e os quantitativos levantados durante a vistoria.
+
+### Proposta de recuperação da estrada
+
+| Material ou serviço | Quantidade |
+|---|---:|
+| Extensão da intervenção | 80 m |
+| Largura útil | 3,5 m |
+| Área recuperada | 280 m² |
+| Toras transversais | 400–535 unidades |
+| Toras longitudinais de sustentação | 240 m lineares |
+| Valetas de drenagem | 160 m lineares |
+| Cascalho | 28 m³ |
+| Travessias de drenagem | 2, sujeitas à confirmação |
+
+### Equipe necessária
+
+| Profissionais | Quantidade |
+|---|---:|
+| Lenhadores | 4 |
+| Carpinteiros | 2 |
+| Trabalhadores braçais | 8 |
+| Carreteiros | 3 |
+| Eron — responsável pela execução | 1 |
+| **Total** | **18** |
+
+### Cronograma estimado
+
+Prazo estimado: 8 dias de trabalho
+Corte e preparação da madeira: D1–D4
+Escavação das valetas: D1–D3
+Travessias de drenagem: D3–D4
+Implantação da estiva: D4–D6
+Aplicação do cascalho: D6–D7
+Acabamento e inspeção: D8
+
+Você explica que a limpeza periódica das valetas, a reposição do cascalho e a substituição das peças de madeira deterioradas poderão prolongar a vida útil da estrada por anos.
+
+O intendente examina atentamente seus desenhos.
+
+— Confesso que esperava uma solução bem mais simples. Mas prefiro pagar por uma obra que dure anos do que mandar homens desatolar carroças a cada chuva.
+
+Ele consulta seus registros e prossegue:
+
+— Posso disponibilizar os oito trabalhadores braçais, autorizar o corte de madeira nas terras comunais e fornecer ferramentas. Harlan pode organizar o transporte, e podemos contratar os demais profissionais.
+
+— Quanto à sua remuneração, Eron, ofereço **5 peças de ouro por dia de trabalho**, para dirigir e acompanhar a execução. A administração arcará com os materiais, trabalhadores, transporte e alimentação da equipe.
+
+— O que me diz?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Administração do Pouso das Três Fontes, Dia 14, 11h00.
+- **NPCs Presentes e Relação:** Harlan, cooperativo; intendente, interessado em contratar Eron.
+- **Linha de Missão Ativa:** Recuperação da estrada do litoral.
+- **Eventos Cruciais Ocorridos:** Proposta apresentada; equipe de 18 pessoas e prazo preliminar de 8 dias; oferta de 5 PO por dia, equivalente a 40 PO em oito dias.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Equipe e cronograma são estimativas narrativas do Mestre, sujeitos à disponibilidade de recursos e às condições da obra. Contrato ainda não aceito, orçamento global não fechado e nenhum pagamento recebido. Nenhuma rolagem adicional.
