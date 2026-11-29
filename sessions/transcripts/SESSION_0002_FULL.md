@@ -18052,3 +18052,34 @@ Berric volta o olhar para você, aguardando.
 - **Eventos Cruciais Ocorridos:** Revelada a existência de um caderno de empréstimos e pagamentos. Entreposto a leste indicado como possível destino de Marek.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Teste ativo:** Intuição 26.
+
+
+## [723] JOGADOR
+
+- Onde está esse caderno? Se contar a iria pode ir buscar, e pelo jeito você era usado pelo Marek, e deixa eu adivinhar foi ele que propôs esse sistema de empréstimo
+
+## [724] MESTRE
+
+— No meu alojamento, atrás do galpão do portão verde. Há uma arca debaixo da cama. Dentro dela, junto às minhas roupas, está a caixa de madeira com o caderno. A chave está entre os pertences que os guardas recolheram quando me prenderam.
+
+Iria anota a localização e ordena ao vigia que providencie a busca.
+
+Quando você menciona a possibilidade de Marek estar usando Berric, ele abaixa a cabeça.
+
+— Fui eu quem começou a emprestar dinheiro. Mas foi Marek quem sugeriu que poderíamos cobrar as dívidas de outras maneiras. Ele conhecia os comerciantes, sabia o que transportavam e quanto valiam as mercadorias. Parecia um negócio lucrativo para nós dois.
+
+— Agora estou aqui, e ele está solto. Talvez você tenha razão.
+
+**Intuição (26):** Berric demonstra ressentimento genuíno ao falar de Marek. Entretanto, você percebe que ele também tenta diminuir a própria responsabilidade, apresentando-se como alguém influenciado pelo parceiro. Não parece ter sido um participante involuntário.
+
+Iria continua registrando o depoimento.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Sala de interrogatório da Vigília, Dia 13, 09h48.
+- **NPCs Presentes e Relação:** Iria, cooperativa; Berric, colaborativo e ressentido.
+- **Linha de Missão Ativa:** Investigar a operação de Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Localização do caderno revelada; busca ordenada. Berric atribui a Marek a ideia de cobrar dívidas mediante favores.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Teste ativo:** Intuição 26.
