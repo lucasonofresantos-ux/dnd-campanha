@@ -16697,3 +16697,30 @@ Ela pendura o pano de cozinha ao lado do fogão e olha alternadamente para você
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
 
 **Auditoria:** a execução Python da Percepção 18 anterior não está comprovada. Resultado narrativo mantido, sem rerrolagem.
+
+## [635] JOGADOR
+
+- Chá não obrigado, não é desfeita é para não incomodar mesmo, quero saber se você se lembra de um carroceiro (dou a descrição que o Breno me passou)
+
+## [636] MESTRE
+
+Lessa escuta atentamente a descrição, mas, quando você menciona a cicatriz acima da sobrancelha esquerda, ela interrompe:
+
+— Espere... Barba castanha, grisalha dos lados? Uns quarenta anos? Acho que sei de quem está falando. **Marek**, se não me engano.
+
+Ela puxa uma cadeira e se senta.
+
+— Não trabalha diretamente para Neral. É um carreteiro independente que faz fretes para diferentes comerciantes. Aparece no depósito de tempos em tempos, mas não tem uma rota fixa, pelo menos que eu saiba.
+
+Tavin observa Lessa com atenção.
+
+— A última vez que me lembro de tê-lo visto foi há alguns dias. Posso conferir os registros de recebimento de mercadorias amanhã para ter certeza. Mas por que estão procurando por ele?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Lessa, Dia 12, 19h27.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Lessa, cordial.
+- **Linha de Missão Ativa:** Confirmar a identidade do carreteiro e investigar eventual ligação com Berric.
+- **Eventos Cruciais Ocorridos:** Lessa associa a descrição ao carreteiro independente Marek e oferece consultar os registros amanhã. Identificação ainda não confirmada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
