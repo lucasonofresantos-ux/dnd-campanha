@@ -15552,3 +15552,36 @@ Tavin relaxa um pouco os ombros.
 - Linha de Missão Ativa: Investigar a dívida com Berric.
 - Eventos Cruciais Ocorridos: Tavin relata ida da mãe ao mercado e indica sua residência próxima ao moinho de Tomé.
 - Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [559] JOGADOR
+
+- Pode pedir para o Neral te liberar e você me acompanhar até a sua mãe?
+
+## [560] MESTRE
+
+— Posso, sim. Falta pouco para terminar meu trabalho de qualquer maneira. Espere aqui um instante.
+
+Tavin entra no depósito e conversa com Neral. Pouco depois, retorna ajeitando o casaco.
+
+— Ele me liberou. Só pediu que amanhã eu chegue um pouco mais cedo. Vamos, não é longe.
+
+Vocês seguem pela estrada em direção ao moinho de Tomé. Cerca de dez minutos depois, Tavin para diante de uma pequena casa de madeira e pedra, com uma horta cercada e fumaça saindo da chaminé.
+
+— Mãe! Cheguei! Trouxe uma visita!
+
+Uma mulher de cabelos grisalhos abre a porta, trazendo um avental sobre o vestido.
+
+— Uma visita? Boa tarde, senhor. Entre, está esfriando lá fora.
+
+Tavin faz a apresentação:
+
+— Mãe, este é Eron, o homem que me ajudou com aquele problema no depósito. Eron, esta é minha mãe, Elna.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada da residência de Tavin e Elna, próximo ao moinho de Tomé. Dia 12, 17h45.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Elna, cordial.
+- **Linha de Missão Ativa:** Investigar as circunstâncias que originaram a dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Neral liberou Tavin, que acompanhou Eron até sua mãe.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
