@@ -17117,3 +17117,26 @@ Lessa estará disponível no depósito após as oito horas. Até lá, você tem 
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC | Sem condições negativas.
 
 Nenhuma despesa adicional. Todos os serviços estavam pagos pela entrega da carne de lebre.
+
+## [663] JOGADOR
+
+Vou descer para ver se tem algo para comer
+
+## [664] MESTRE
+
+Você desce as escadas da hospedagem. O salão está praticamente vazio, iluminado por duas lamparinas e pelas brasas da lareira. Do interior da cozinha vem o cheiro de pão aquecido e ovos fritos.
+
+Alda aparece atrás do balcão, usando um avental.
+
+— Bom dia, Eron! Até os galos dormem mais que você! — brinca ela.
+
+— Tenho pão, queijo, ovos, um pouco de carne defumada e chá quente. Posso preparar um café da manhã reforçado por uma peça de prata. Vai querer?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão da hospedagem de Alda, Dia 13, 04h37.
+- **NPCs Presentes e Relação:** Alda, amistosa.
+- **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa após as 8h.
+- **Eventos Cruciais Ocorridos:** Alda oferece café da manhã por 1 PP. Compra ainda não realizada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Descansado.
