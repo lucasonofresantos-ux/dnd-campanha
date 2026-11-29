@@ -20575,3 +20575,37 @@ Ele bebe um gole de cerveja.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Nome e declarações do NPC adjudicados pelo Mestre. Lacunas anteriores de sincronização permanecem.
+
+## [845] JOGADOR
+
+- De estradas francamente não, encontrei uma loba com dois filhotes desgarrados da matilha corços e tocas mas estradas não e se importa se eu der um olhada no mapa?
+
+## [846] MESTRE
+
+— Claro, fique à vontade — responde Ed, empurrando o mapa para mais perto de você.
+
+— Lobos e corços, então? Pelo menos sei que ainda existe bastante caça na região.
+
+O mapa está desenhado sobre um pergaminho envelhecido, com algumas anotações feitas posteriormente. Você identifica o Monte Veyra, dois cursos de água, uma antiga rota atravessando a serra e três símbolos quadrangulares sem legenda.
+
+A representação do relevo é imprecisa, e alguns nomes parecem bastante antigos.
+
+— O problema são essas marcações — explica Ed, apontando para os símbolos. — Não sei se representam postos comerciais, abrigos ou alguma outra construção. Ainda não consegui localizar nenhum deles.
+
+Para examinar detalhadamente o mapa, comparar suas referências com os lugares que você já explorou e identificar possíveis vestígios históricos, poderá realizar os seguintes testes:
+
+- **Investigação (+6):** analisar as marcações, proporções e referências geográficas.
+- **História (+4):** interpretar os símbolos, nomes antigos e possíveis origens do mapa.
+
+Pode utilizar Orientação, caso deseje, lembrando que conjurar a magia diante de Ed será perceptível.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h12.
+- **NPCs Presentes e Relação:** Ed Harren, receptivo; Alda e frequentadores.
+- **Linha de Missão Ativa:** Nenhum novo contrato; exame do mapa de Ed.
+- **Eventos Cruciais Ocorridos:** Ed permite consultar o mapa; três símbolos sem legenda identificados visualmente, significado desconhecido.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
+
+Testes aguardam rolagem ou autorização. Nenhuma despesa adicional; detalhes cartográficos adjudicados pelo Mestre. Lacunas anteriores de sincronização permanecem.
