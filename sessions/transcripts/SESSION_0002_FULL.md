@@ -18471,3 +18471,67 @@ A luz começa a diminuir entre as árvores. São **17h05**, e você permanece na
 - **Eventos Cruciais Ocorridos:** Um corço abatido e aproveitado; quatro tentativas realizadas. Segunda presa não obtida.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 88 PO, 5 PP e 1 PC.
 - **Recursos:** 29 flechas, 0,8 kg de sal, Inspiração Heroica disponível e 2/2 espaços de magia.
+
+
+## [745] JOGADOR
+
+Vou voltar para a cidade vender os ossos e os tendões para o ferreiro e oque ele quiser comprar a carne e oque a Alda quiser comprar para ela e o restante para quem quiser comprar, com a Alda da de trocar por quarto e janta e café da manhã
+
+## [746] MESTRE
+
+**Dia 13 — 17h35 | Pouso das Três Fontes**
+
+Você retorna ao povoado antes do anoitecer e segue diretamente para a ferraria. Durnak examina os ossos e estica um dos tendões entre os dedos.
+
+— Belo animal, Eron! Vou ficar com os quatro ossos e os dois feixes de tendões. Sempre encontro utilidade para essas coisas.
+
+Ele lhe paga **4 PP** pelos materiais.
+
+Na hospedagem, Alda examina a carne fresca.
+
+— Está excelente! Fico com cinco quilos. Em troca, deixo o quarto, o jantar, o banho quente e o café da manhã de amanhã acertados.
+
+Ela entrega a chave do quarto número 3.
+
+Você negocia os demais produtos com os comerciantes do povoado.
+
+### Comercialização da caça
+
+| Comprador | Produtos | Pagamento |
+|---|---|---:|
+| Durnak | 4 ossos e 2 feixes de tendões | 4 PP |
+| Alda | 5 kg de carne | Hospedagem e refeições |
+| Bram | 4 kg de carne | 8 PP |
+| Bram | Coração e fígado | 2 PP |
+| Belda | Pele crua | 6 PP |
+| Belda | 2 galhadas | 2 PP |
+| Belda | Dentes | 2 PC |
+| Nessa | 2 orelhas | 5 PC |
+| **Total em moedas** | | **2 PO, 2 PP e 7 PC** |
+
+Patrimônio monetário atualizado
+
+90 Peças de ouro
+7 Peças de prata
+8 Peças de cobre
+
+Quarto nº 3 garantido
+Jantar e banho quente
+Café da manhã do Dia 14
+
+**Dia 13 — 18h20 | Hospedagem**
+
+Ao retornar, Alda está cortando parte da carne na cozinha. O salão começa a receber trabalhadores que encerraram seus afazeres.
+
+— Eron, o jantar ainda vai demorar um pouco. Iria também não passou por aqui desde que você saiu. Quer alguma coisa enquanto espera?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 18h20.
+- **NPCs Presentes e Relação:** Alda, amistosa; Durnak, parceiro comercial.
+- **Linha de Missão Ativa:** Investigação de Marek e Berric, sob responsabilidade da Vigília.
+- **Eventos Cruciais Ocorridos:** Todos os produtos do corço comercializados; hospedagem quitada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 29 flechas | 0,8 kg de sal | 2/2 espaços de magia | Inspiração Heroica disponível.
+
+Nenhuma rolagem necessária. Os preços foram definidos pelo Mestre conforme o comércio local.
