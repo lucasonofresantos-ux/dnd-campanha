@@ -20998,3 +20998,32 @@ Ela puxa uma cadeira e se senta diante de você, apoiando os antebraços sobre a
 - Condições do Jogador: 30/30 PV | CA 16 | 1.650/2.700 XP | 146 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária.
+
+## [867] JOGADOR
+
+- Amanhã veja se o Harlan conhece alguém de confiança para mandar este mapa para Valdreon, a Gruner o ferreiro (o endereço da ferraria) mande sem remetente e sem dizer de onde foi enviado ele vai saber que foi meu e aqui 10 PO isso deve sobra para pagar o envio aí guarda o troco para mim
+
+## [868] MESTRE
+
+Alda recebe o pergaminho, o estojo e as dez moedas de ouro. Escuta atentamente suas instruções.
+
+— Gruner, o ferreiro, em Valdreon. Sem remetente e sem mencionar o Pouso das Três Fontes. Entendido.
+
+Ela guarda as moedas numa pequena bolsa separada.
+
+— Amanhã cedo converso com Harlan. Não vou entregar isso a qualquer carreteiro. Assim que encontrar alguém de confiança, acerto o envio e guardo o troco para você.
+
+Alda olha para o estojo e sorri.
+
+— É um presente para seu pai?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 23, 19h26.
+- NPCs Presentes e Relação: Alda, amistosa e de confiança; demais frequentadores.
+- Linha de Missão Ativa: Envio particular do mapa para Gruner, pendente.
+- Eventos Cruciais Ocorridos: Mapa, estojo e 10 PO entregues a Alda; consulta a Harlan prevista para amanhã. Envio ainda não realizado.
+- Condições do Jogador: 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária.
