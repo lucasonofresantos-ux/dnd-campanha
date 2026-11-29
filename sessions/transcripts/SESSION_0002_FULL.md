@@ -15687,3 +15687,28 @@ Tavin confirma com um movimento de cabeça.
 - **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Elna descreve seu trajeto, consumo de chá, ausência de sabor incomum antes da doença e refeição compartilhada com Tavin, que não adoeceu. Causa da doença permanece indeterminada.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [569] JOGADOR
+
+- Ah barraca de tecido a senhora colocou a mão sobre algum tecido ou ele te mostrou alguma coisa? Ou te ofereceu algo?
+
+## [570] MESTRE
+
+— Toquei, sim. Enquanto esperava a chuva passar, examinei um tecido de lã marrom. Pensei em fazer um casaco novo para Tavin, mas achei o preço um pouco alto.
+
+Elna passa a mão pelo avental.
+
+— O vendedor me mostrou também um tecido azul, mais fino. Não comprei nenhum dos dois. Ele não me ofereceu comida nem bebida, apenas permitiu que eu ficasse abrigada sob a cobertura da banca.
+
+— Era o senhor Oswin, comerciante de tecidos. Costuma montar sua banca no mercado. Conheço-o de vista há alguns anos.
+
+Tavin permanece calado, acompanhando a conversa.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada da residência de Tavin e Elna, Dia 12, 17h52.
+- **NPCs Presentes e Relação:** Elna e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Elna identifica Oswin, comerciante de tecidos, e relata contato com lã marrom. Nenhuma compra, alimento ou bebida oferecida na banca; nenhuma ligação comprovada com a doença.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
