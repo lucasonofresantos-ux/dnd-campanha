@@ -20779,3 +20779,32 @@ Ele aguarda sua resposta.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
 
 Dados realmente sorteados por Python com secrets.randbelow(), diretamente, sem execução do arquivo original. Horário e inscrições adjudicados pelo Mestre. Transcrição anterior recuperada literalmente; lacunas mais antigas permanecem.
+
+## [853] JOGADOR
+
+- É anão, posto de passagem, vigília exterior, acesso inferior, ligação entre postos... Mas aparentemente não é a primeira cópia, é a cópia da cópia da cópia e por aí vai, isso aqui e velho para um caralho da de ver pela forma que as runas foram copiadas, quem copiou não falava anão e foi fazendo cópia como símbolo e distorcendo as runas quase não consegui ler, para chegar a isso já deve ser a vigésima cópia se era uma estrada ou algo assim isso fa faz alguns séculos
+
+## [854] MESTRE
+
+Ed abandona o sorriso e aproxima o pergaminho da vela, examinando as inscrições que você acabou de traduzir.
+
+— Pelos deuses... Isso explicaria muita coisa. Se as runas foram copiadas por pessoas que não compreendiam o idioma, talvez tenham cometido o mesmo erro com as referências geográficas.
+
+Ele pega seu caderno e anota as quatro traduções.
+
+— Posto de passagem, vigília exterior, acesso inferior e ligação entre postos. Talvez eu esteja procurando uma antiga instalação militar, e não uma rota comercial. Embora, depois de tantos séculos, provavelmente não reste muita coisa além de pedras cobertas pela vegetação.
+
+Ed toma outro gole de cerveja e olha para você.
+
+— Quanto lhe devo pela tradução? E, por curiosidade, onde aprendeu a ler em anão? Não é um idioma que encontro muitos humanos dominando.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h18.
+- **NPCs Presentes e Relação:** Ed Harren, cordial e interessado.
+- **Linha de Missão Ativa:** Análise do mapa antigo; nenhum contrato assumido.
+- **Eventos Cruciais Ocorridos:** Eron revelou as quatro traduções e apresentou a hipótese de sucessivas cópias. Ed registrou as traduções e perguntou pelo preço do serviço. Thûn-Khazad não foi mencionado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem ou pagamento. Número de cópias e idade do original são hipóteses de Eron, não fatos confirmados. Lacunas anteriores de sincronização permanecem.
