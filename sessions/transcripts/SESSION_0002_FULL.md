@@ -18127,3 +18127,37 @@ Faltam 1.150 XP para o nível 4.
 - **Eventos Cruciais Ocorridos:** Interrogatório concluído. Iria decidiu conduzir pessoalmente a busca.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Teste ativo:** Intuição 26 encerrada com o interrogatório.
+
+
+## [727] JOGADOR
+
+-  eles planejavam assaltos em estradas então podem reagir, mas não sou guarda para ir junto, e acho que trabalhei bem para receber um pagamento
+
+## [728] MESTRE
+
+Iria assente, ajustando o cinturão da espada.
+
+— Tem razão. Se estiverem envolvidos em assaltos nas estradas, não podemos descartar uma reação armada. Levarei mais dois vigias. Quanto a você, não tem obrigação de acompanhar a diligência.
+
+Ela retorna à mesa e abre a pequena caixa de moedas da Vigília.
+
+— Embora não tenhamos estabelecido um contrato para essa investigação complementar, você dedicou seu tempo, entrevistou testemunhas, reuniu documentos e conseguiu uma confissão. Considero justo remunerá-lo.
+
+Iria conta doze moedas de ouro e coloca-as sobre a mesa.
+
+— **Doze peças de ouro pelo trabalho realizado.** Se precisarmos investigar o entreposto a leste, conversaremos sobre um novo contrato.
+
+— Eron, agradeço sua ajuda. Agora deixe que a Vigília faça a parte dela.
+
+Recompensa recebida: +12 PO
+Saldo atualizado: 86 PO, 5 PP, 1 PC
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Posto da Vigília, Dia 13, 09h52.
+- **NPCs Presentes e Relação:** Iria, confiança reforçada e reconhecimento profissional.
+- **Linha de Missão Ativa:** Operação criminosa de Marek e Berric, sob investigação da Vigília.
+- **Eventos Cruciais Ocorridos:** Recompensa de 12 PO recebida. Iria prepara uma diligência com quatro vigias.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | Inspiração Heroica disponível.
+- **Situação:** Sem compromissos imediatos. Manhã livre.
