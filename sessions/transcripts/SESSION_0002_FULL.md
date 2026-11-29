@@ -17240,3 +17240,25 @@ Ao perceber sua aproximação, ele interrompe o trabalho.
 - **Linha de Missão Ativa:** Conversar com Oswin e consultar Lessa após as 8h.
 - **Eventos Cruciais Ocorridos:** Chá consumido gratuitamente; Eron encontra Oswin montando a banca.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC. Alimentado e descansado.
+
+
+### Jogador
+- Oswin bom dia, sou Eron, Eron River, gostaria de fazer algumas perguntas se você não se importar
+
+### Mestre
+Oswin ergue os olhos ao ouvir sua apresentação, interrompendo por um instante o trabalho de organização da banca. O movimento naquela hora da manhã ainda é pequeno.
+
+— Bom dia, senhor River. Claro, pode perguntar. Se for alguma coisa que eu saiba, não vejo problema em responder.
+
+Ele apoia as mãos sobre o balcão e volta sua atenção para você.
+
+— O que gostaria de saber?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Pouso das Três Fontes, banca de Oswin. Dia 13, aproximadamente 07h10.
+- **NPCs Presentes e Relação:** Oswin, comerciante de tecidos, receptivo.
+- **Linha de Missão Ativa:** Conversa com Oswin.
+- **Eventos Cruciais Ocorridos:** Eron apresentou-se e solicitou informações.
+- **Condições do Jogador:** 30/30 PV, CA 16, sem condições adversas. Inspiração Heroica disponível.
