@@ -20808,3 +20808,32 @@ Ed toma outro gole de cerveja e olha para você.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem ou pagamento. Número de cópias e idade do original são hipóteses de Eron, não fatos confirmados. Lacunas anteriores de sincronização permanecem.
+
+## [855] JOGADOR
+
+- Fui criado por um anão e acabei aprendendo, deve nada, mas não tenha muita esperança... Cara isso aqui serve mais como relíquia que mapa
+
+## [856] MESTRE
+
+Ed fecha o caderno e solta um suspiro, olhando novamente para o pergaminho.
+
+— Então talvez eu tenha comprado uma relíquia por duas moedas de ouro, acreditando ter comprado uma oportunidade de negócio. Faz parte da profissão.
+
+Ele enrola cuidadosamente o mapa e guarda-o num estojo de couro.
+
+— De qualquer maneira, agradeço pela tradução e pela cerveja. Vou procurar algum historiador que conheça os antigos assentamentos anões. Não vale a pena arriscar o pescoço naquelas montanhas sem informações melhores.
+
+Ele ergue a caneca.
+
+— À sua saúde, Eron! E ao anão que o criou. Ensinou-lhe algo bastante útil.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h20.
+- **NPCs Presentes e Relação:** Ed Harren, cordial e agradecido; Alda e demais frequentadores.
+- **Linha de Missão Ativa:** Nenhum novo contrato.
+- **Eventos Cruciais Ocorridos:** Eron dispensa pagamento pela tradução. Ed guarda o mapa e manifesta intenção de consultar um historiador. Thûn-Khazad permanece em segredo.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem, pagamento ou XP adicional. Intenção de Ed não garante sua execução; lacunas anteriores de sincronização permanecem.
