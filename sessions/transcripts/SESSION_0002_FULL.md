@@ -16878,3 +16878,54 @@ Vocês retornam à hospedagem por volta das 19h44. O salão continua movimentado
 - **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
 - **Eventos Cruciais Ocorridos:** Retorno à hospedagem; Tavin indica Neral e carreteiros como fontes para informações sobre a viagem ao porto. Distância exata desconhecida.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC. Nenhuma nova compra.
+
+## [649] JOGADOR
+
+- Mais duas bebidas da boa e já deixo pago
+
+Role percepção para o salão em baixo
+
+## [650] MESTRE
+
+— Duas da boa, saindo! — responde Alda, servindo duas canecas de cerveja âmbar por **12 peças de cobre**.
+
+Tavin agradece e começa a beber enquanto você observa o salão.
+
+<card gap={2}>
+  <caption>Teste de Percepção — salão da estalagem</caption>
+  <row align="center">
+    <svg viewBox="0 0 80 80" size="76px">
+      <polygon points="40,3 74,23 74,57 40,77 6,57 6,23" fill="#234d83" stroke="#81b4ed" strokeWidth="1.5"/>
+      <path d="M40 3 L20 53 L74 57 L40 3 M6 23 L60 27 L40 77 M20 53 L60 27" fill="none" stroke="#81b4ed"/>
+      <text x="40" y="46" textAnchor="middle" fill="white" fontSize="23" fontWeight="bold">10</text>
+    </svg>
+    <box flex={1} gap={1}>
+      <caption>1d20 + 7</caption>
+      <title size="2xl">17</title>
+      **10 + 7 = 17**
+    </box>
+  </row>
+  <caption>Rolagem executada em Python com o código do rolador do GitHub.</caption>
+</card>
+
+Você observa os frequentadores:
+
+- Breno continua junto à lareira, conversando com dois trabalhadores.
+- Três viajantes comem numa mesa próxima à entrada, com suas bagagens acomodadas sob os bancos.
+- Dois homens jogam dados perto de uma janela.
+- Um homem de barba escura, com roupas de viagem, janta sozinho. Não apresenta a cicatriz descrita por Breno.
+
+Você não percebe ninguém prestando atenção especial em vocês, tampouco identifica alguém que corresponda integralmente à descrição de Marek.
+
+Tavin olha ao redor antes de perguntar:
+
+— E amanhã, Eron? Vai primeiro falar com a Iria ou esperar pelas informações da Lessa?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h46.
+- **NPCs Presentes e Relação:** Alda, cordial; Tavin e Breno, cooperativos.
+- **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Duas cervejas pagas; Percepção 17, nenhum observador suspeito ou pessoa compatível com Marek identificada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC.
