@@ -19440,3 +19440,41 @@ Harlan parece satisfeito com o levantamento.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia.
 
 Os dois d20 foram informados pelo jogador, interpretados como avaliações complementares; nenhum sorteio adicional de Orientação. As dimensões e materiais são preliminares, não projeto executivo. A execução Python alegada no turno anterior não foi comprovada; preservar narrativa sem rerrolagem. Estado estruturado e CSV pendentes.
+
+
+## [797] JOGADOR
+
+- Vamos lá ver com ele, se não daqui uns dias mais ninguém passa aqui
+
+## [798] MESTRE
+
+**Dia 14 — 09h10 | Estrada do litoral**
+
+— Concordo. Se perdermos essa passagem, teremos de fazer um desvio de várias horas, e o preço das mercadorias certamente vai subir — responde Harlan.
+
+Vocês embarcam na carroça e retornam ao povoado.
+
+**10h40 — Pouso das Três Fontes**
+
+Harlan conduz você até a administração do povoado, um edifício de pedra e madeira próximo à praça comercial. Após uma breve espera, vocês são recebidos pelo intendente, um homem de aproximadamente cinquenta anos, sentado atrás de uma mesa repleta de registros contábeis.
+
+Harlan explica a situação da estrada e apresenta você como o artesão que realizou a vistoria.
+
+— Já recebi reclamações sobre aquele trecho — diz o intendente, afastando os documentos. — Não podemos permitir que a principal ligação comercial com o litoral fique interrompida.
+
+Ele olha diretamente para você.
+
+— Então, Eron, qual é sua proposta? Quanto tempo acredita que levaria para recuperar a estrada? Precisaria de quantos trabalhadores e quais materiais? Temos alguns recursos disponíveis, mas preciso saber quanto essa obra nos custará.
+
+Ele pega uma folha de papel, prepara a pena e aguarda sua explicação.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Administração do Pouso das Três Fontes, Dia 14, 10h45.
+- **NPCs Presentes e Relação:** Harlan, cooperativo; intendente, interessado na proposta.
+- **Linha de Missão Ativa:** Recuperação da estrada do litoral.
+- **Eventos Cruciais Ocorridos:** Retorno ao povoado e reunião com o intendente; orçamento, equipe e prazo solicitados.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia.
+
+Nenhuma rolagem necessária. Nenhuma contratação ou despesa assumida. Estado estruturado pendente de sincronização.
