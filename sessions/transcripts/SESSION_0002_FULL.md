@@ -205,3 +205,42 @@ Após uma noite tranquila, você desperta completamente descansado. UM-021 aguar
 - **Recursos:** Descanso longo concluído; 2/2 espaços de magia, 4/4 usos de Magia de Funileiro, 3d8 Dados de Vida e Inspiração Heroica disponível.
 
 Nenhuma rolagem nova. Progresso noturno adjudicado como trabalho rotineiro. A execução Python alegada no turno anterior não está comprovada por chamada efetiva ao executor no histórico disponível; resultados narrativos preservados, auditoria pendente. Estado YAML e lacunas anteriores pendentes.
+
+<!-- Lacuna: turnos 919–920 ainda não sincronizados integralmente. -->
+
+## [921] JOGADOR
+
+- Comece a fabricação para Khaz-Vardun e para o salão dos 6 e quero construtors de limpeza e os de manutenção e também preciso de 10 sentinelas, então preciso de mais 6 antes de abrir a mina
+
+## [922] MESTRE
+
+O Sistema Administrativo de Khaz-Vardun responde em anão:
+
+— Autorização de fabricação recebida, Guardião. Encerrando o regime de conservação industrial e iniciando a preparação das linhas de produção.
+
+— Atualmente possuímos 48 sentinelas operacionais em Khaz-Vardun. Podemos destacar dez delas para a segurança do Salão dos Seis Caminhos ou fabricar seis novas e transferir quatro das existentes.
+
+## Ordem de produção
+
+| Tipo de construto | Finalidade | Prioridade |
+|---|---|---|
+| Limpeza e saneamento | Salão e Khaz-Vardun | Alta |
+| Construção e manutenção | Salão e Khaz-Vardun | Alta |
+| Seis novas sentinelas | Segurança e exploração da Mina | Imediata |
+
+— Iniciaremos o inventário das matérias-primas e a preparação dos moldes. A fabricação consumirá metais, componentes mecânicos e materiais rúnicos das reservas industriais.
+
+— Recomendo manter o Caminho de Karak-Mith, a Mina, selado até que o destacamento de dez sentinelas esteja preparado.
+
+— Guardião, quantas unidades de limpeza e quantas de manutenção deseja fabricar para cada complexo?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Khaz-Vardun, complexo industrial, Dia 28, 21h45.
+- **NPCs Presentes e Relação:** Sistemas administrativos e 224 construtos operacionais nos dois complexos.
+- **Linha de Missão Ativa:** Produção de construtos e preparação para Karak-Mith.
+- **Eventos Cruciais Ocorridos:** Fabricação autorizada; seis novas sentinelas encomendadas; quantidades de limpeza e manutenção pendentes; Mina selada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem nova. Produção ainda não concluída; custos e duração dependem do inventário. Execução das rolagens anteriores não comprovada no histórico de ferramentas; resultados narrativos preservados, auditoria pendente.
