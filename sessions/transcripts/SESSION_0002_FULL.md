@@ -15658,3 +15658,32 @@ Ela olha para Tavin e depois para você.
 - **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Elna relata que não comprou ervas no dia da chuva e confirma o início dos sintomas na manhã seguinte.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [567] JOGADOR
+
+- Só interessado mesmo, pode me falar por onde andou no dia de chuva, por favor qualquer coisa mesmo que insignificante e se sentiu algum gosto diferente na comida antes durante ou depois do dia de chuva
+
+## [568] MESTRE
+
+Elna olha para o céu, tentando reconstruir aquele dia.
+
+— Saí de casa depois do almoço, passei pelo moinho do Tomé e fui até o mercado. Comprei farinha, cebolas, queijo e ovos. Conversei um pouco com duas vizinhas, e foi quando começou a chover. Fiquei abrigada na banca de um vendedor de tecidos antes de voltar para casa.
+
+— Ah, também parei no poço para buscar água. Quando cheguei, troquei de roupa, acendi o fogão e preparei um chá para me aquecer.
+
+Ela permanece alguns segundos em silêncio.
+
+— Quanto ao gosto da comida, não me lembro de nada diferente antes de adoecer. Durante a doença, quase tudo parecia sem gosto, e os preparados da curandeira eram bastante amargos. Depois que melhorei, voltei a sentir o gosto normalmente.
+
+— Não recebi comida de ninguém naquele dia, se é isso que o senhor está querendo saber. Tavin comeu do mesmo ensopado que eu naquela noite e não ficou doente.
+
+Tavin confirma com um movimento de cabeça.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada da residência de Tavin e Elna, Dia 12, 17h51.
+- **NPCs Presentes e Relação:** Elna e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Elna descreve seu trajeto, consumo de chá, ausência de sabor incomum antes da doença e refeição compartilhada com Tavin, que não adoeceu. Causa da doença permanece indeterminada.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
