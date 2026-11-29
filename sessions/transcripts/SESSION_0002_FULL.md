@@ -21056,3 +21056,32 @@ Alda guarda o estojo atrás do balcão e retorna à mesa.
 - Condições do Jogador: 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem ou despesa adicional.
+
+## [871] JOGADOR
+
+- Ele vai gostar do presente, mas as runas anãs foram copiadas muito mal feitas ele vai colocar na parede da ferraria com orgulho do presente vai mostrar com todo o orgulho e vai xingar umas 10 gerações de quem fez essa cagada de cópia kkkkkkkkkkk, faz algum tempo já, digamos que não sou bem vindo em minha terra natal
+
+## [872] MESTRE
+
+Alda ainda ri ao imaginar Gruner mostrando orgulhosamente o pergaminho aos clientes enquanto amaldiçoa o cartógrafo.
+
+— Um anão ferreiro indignado com runas malfeitas... Eu pagaria uma caneca de cerveja para assistir a isso!
+
+Entretanto, ao ouvir que você não é bem-vindo em sua terra natal, seu sorriso diminui. Ela baixa o tom de voz.
+
+— Ah... Então é por isso que não quer que saibam de onde veio o presente. Pode ficar tranquilo, serei discreta.
+
+Ela permanece sentada à sua frente por alguns instantes.
+
+— Seu pai também corre algum perigo por receber notícias suas, Eron?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h28.
+- **NPCs Presentes e Relação:** Alda, amistosa e discreta; demais frequentadores.
+- **Linha de Missão Ativa:** Envio anônimo do mapa para Gruner, pendente.
+- **Eventos Cruciais Ocorridos:** Eron revela a Alda que não é bem-vindo em sua terra natal.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem ou despesa adicional.
