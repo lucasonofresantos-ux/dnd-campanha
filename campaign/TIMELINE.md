@@ -640,3 +640,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia23 18h28 — [834] Eron aceita gratificação de 20 PO, Harlan transmite avaliação positiva dos comerciantes e intendente reconhece organização da obra. Contrato integralmente quitado; saldo 149PO8PP8PC.
 
 - Dia23 18h35–19h00 — [836] Eron retorna à estalagem, janta e bebe cerveja por 3PP4PC; manifesta intenção de caçar. Alda oferece quarto três, ainda não contratado. Saldo 149PO5PP4PC.
+
+- Dia23 19h02 — [838] Eron contrata quarto três e banho por 1 PO e pretende ir à mata amanhã; Alda pergunta sobre recados. Saldo 148PO5PP4PC.
