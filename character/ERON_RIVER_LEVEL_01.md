@@ -609,3 +609,6 @@ Dia10 16h59–17h20: Eron acompanha os dois vigias na escolta de Berric até Iri
 - [536] Dia12 16h50. Alda aceita ~4kg carne de lebre por jantar, banho quente e pernoite no quarto 3 até Dia13. Carne entregue e chave com Eron. Sem pagamento em moedas; nenhum serviço ainda usufruído. Miúdos com Eron.
 
 - [538] Dia12 17h05. Eron saiu da hospedagem e chegou à ferraria. Balança funciona na venda de cobre. Durnak entrega bilhete de Iria, que achou outra denúncia de comerciante diferente e quer conferir detalhe da entrega das caixas; disponível no posto hoje até anoitecer ou amanhã após troca da guarda. Sem compromisso assumido.
+
+
+Dia12 18h23: compra de um pote de unguento e um conjunto de ataduras limpas de Olma por 4 PP. Saldo atualizado 73 PO, 5 PP, 3 PC. Dois potes de unguento, um parcialmente usado; um conjunto de ataduras limpas; kit 9/10 usos.
