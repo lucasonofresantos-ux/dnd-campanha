@@ -18678,3 +18678,46 @@ Correção: Eron é humano e não possui visão no escuro confirmada; as estrutu
 - Eventos Cruciais Ocorridos: Chegada ao entreposto; prazo de retorno às 22h comunicado à Vigília.
 - Condições do Jogador: 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 Rolagens executadas em Python por implementação direta de secrets.randbelow, sem execução do arquivo original.
+
+
+## [755] JOGADOR
+
+Desço e me aproximo a pé com furtividade e percepção pode rolar e se couber use orientação, quero ver se iria está aqui
+
+## [756] MESTRE
+
+**Dia 13 — 19h18 | Entreposto leste**
+
+Você desmonta, deixando a égua junto às árvores. Antes de avançar, conjura Orientação e começa a se aproximar a pé, utilizando a vegetação como cobertura.
+
+Furtividade
+1d20+9+1d4
+14
+1 + 9 + 4 = 14
+1 natural
+
+Percepção
+1d20+7+1d4
+13
+4 + 7 + 2 = 13
+
+Rolagens realizadas em Python com secrets.randbelow(). O 1 natural não constitui falha automática em testes de perícia.
+
+Durante a aproximação, seu pé desloca algumas pedras soltas. Você interrompe o avanço por um instante, mas não percebe nenhuma reação imediata.
+
+A cerca está agora a poucos metros. Pela abertura do portão, você distingue três cavalos selados junto ao estábulo. Um deles possui uma manta com as cores da Vigília.
+
+Do interior do galpão chegam vozes abafadas. Você não consegue compreender as palavras nem reconhecer quem está falando. A porta principal está fechada, mas existe uma janela lateral com uma tênue luminosidade.
+
+Você ainda não identificou Iria.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Exterior da cerca do entreposto, Dia 13, 19h20.
+- **NPCs Presentes e Relação:** Vozes não identificadas no galpão.
+- **Linha de Missão Ativa:** Localizar Iria e sua patrulha.
+- **Eventos Cruciais Ocorridos:** Três cavalos avistados, um com manta da Vigília; égua deixada junto às árvores.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica disponível.
+
+Rolagens executadas diretamente em Python, sem execução do arquivo original. Registro estruturado pendente.
