@@ -16724,3 +16724,30 @@ Tavin observa Lessa com atenção.
 - **Linha de Missão Ativa:** Confirmar a identidade do carreteiro e investigar eventual ligação com Berric.
 - **Eventos Cruciais Ocorridos:** Lessa associa a descrição ao carreteiro independente Marek e oferece consultar os registros amanhã. Identificação ainda não confirmada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
+
+## [637] JOGADOR
+
+- Marek, ele andava com o Berric?
+
+## [638] MESTRE
+
+Lessa inclina ligeiramente a cabeça, procurando se recordar.
+
+— Andar juntos, não. Mas já os vi conversando no depósito, pelo menos duas vezes. Na ocasião, não me chamou a atenção. Berric ajudava no carregamento das carroças, afinal.
+
+Ela apoia os braços sobre a mesa.
+
+— Agora, se tinham algum negócio particular fora do trabalho, não saberia dizer. Nunca os vi chegando ou saindo juntos.
+
+Tavin permanece em silêncio enquanto Lessa pergunta:
+
+— Você descobriu alguma coisa sobre esse Marek, Eron?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Lessa, Dia 12, 19h28.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Lessa, cordial.
+- **Linha de Missão Ativa:** Investigar a ligação entre Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Lessa afirma ter visto Marek e Berric conversando pelo menos duas vezes no depósito. Nenhum vínculo criminoso comprovado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
