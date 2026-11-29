@@ -19930,3 +19930,38 @@ Ela pega seu caderno, faz algumas contas e apresenta a proposta.
 - Condições do Jogador: 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Desconto definido pelo Mestre; nenhum pagamento ou rolagem. Estado estruturado ainda pendente de sincronização.
+
+## [819] JOGADOR
+
+Fechado aqui os 9 ouro
+
+## [820] MESTRE
+
+Alda recebe as nove moedas de ouro, confere-as e registra o pagamento em seu caderno. Em seguida, entrega a você a chave do quarto três e um recibo.
+
+— Fechado, Eron! O quarto é seu pelas próximas oito noites. Café da manhã, jantar e banho quente, tudo pago. Se precisar ficar mais alguns dias, conversamos novamente.
+
+Ela guarda as moedas e aponta para a cozinha.
+
+— Hoje temos carne assada, batatas, legumes e pão fresco. Quer jantar agora? E me diga a que horas precisa do café amanhã.
+
+<card gap={2}>
+  <caption>Hospedagem contratada — Dias 14 a 22</caption>
+  <row><text>Pagamento efetuado</text><spacer/>**9 PO**</row>
+  <divider/>
+  <row><text>Saldo anterior</text><spacer/>90 PO, 7 PP, 8 PC</row>
+  <row><text>Saldo atual</text><spacer/>**81 PO, 7 PP, 8 PC**</row>
+  <divider/>
+  <text color="success"><icon name="check-circle" size="xs" inline={true}/> Oito pernoites, oito cafés da manhã, oito jantares e oito banhos pagos.</text>
+</card>
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 14, 18h03.
+- **NPCs Presentes e Relação:** Alda, amistosa.
+- **Linha de Missão Ativa:** Recuperação da estrada do litoral; encontro com Borin às 05h00.
+- **Eventos Cruciais Ocorridos:** Hospedagem quitada até a manhã do Dia 22; chave e recibo entregues. Nenhuma refeição ou banho usufruído neste contrato ainda.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 81 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Estado estruturado ainda pendente de sincronização.
