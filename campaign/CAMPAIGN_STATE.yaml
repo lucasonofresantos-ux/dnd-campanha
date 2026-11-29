@@ -235,7 +235,7 @@ character:
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
   day: 23
-  time_of_day: "Dia 23, 19h13"
+  time_of_day: "Dia 23, 19h16"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -249,7 +249,7 @@ scene:
   id: OPENING-001
   status: "road_completed_day23"
   current_npcs_present: ["Alda", "três carreteiros", "dois trabalhadores", "viajante desconhecido", "dois vigias"]
-  immediate_visible_situation: "Dia23 19h13; Eron examina mapa com Orientação duas vezes. Investigação15 e História19; cursos de água aproximados, escala irregular, inscrições com traços de escrita anã antiga, possível ligação com Thûn-Khazad não confirmada. Ed pergunta resultado; Eron não revelou descobertas."
+  immediate_visible_situation: "Dia23 19h16; História com vantagem e Orientação 16. Eron traduz quatro fragmentos do mapa: posto de passagem, vigília exterior, acesso inferior, ligação entre postos. Inscrição perto de Veyra parcialmente apagada. Possível cópia de documento anão antigo e conexão hipotética a Thûn-Khazad. Ed pergunta se Eron consegue ler; traduções não reveladas."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[847] JOGADOR — autoriza testes com Orientação."
-  last_saved_dm_turn: "[848] MESTRE — análise do mapa; Ed aguarda resposta."
+  last_saved_player_turn: "[851] JOGADOR — autoriza interpretação com Orientação."
+  last_saved_dm_turn: "[852] MESTRE — traduz quatro fragmentos."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
