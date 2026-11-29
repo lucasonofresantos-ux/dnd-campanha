@@ -20939,3 +20939,32 @@ Os dois vigias continuam conversando no salão, enquanto Alda recolhe algumas ca
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 146 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem ou despesa adicional. A reação e a intenção de Ed foram adjudicadas pelo Mestre; lacunas anteriores de sincronização permanecem.
+
+## [863] JOGADOR
+
+- Pelo que conheço vai moldura colocar na parede e dizer que é um presente meu, e vai aponta cada erro nesse mapa xingando até a décima geração de quem fez essas merdas kkkkkkkkk
+
+## [864] MESTRE
+
+Ed começa a rir tão alto que um dos carreteiros olha na direção da mesa.
+
+— Então essas duas moedas de ouro vão render anos de entretenimento! Imagine quando receber visitas: em vez de contar a história do mapa, vai explicar por que o desgraçado que o desenhou deveria ter sido proibido de tocar numa pena!
+
+Ele enxuga os olhos com a manga do casaco.
+
+— Foi um prazer, Eron. Se encontrar outro pergaminho anão igualmente malfeito, já sei a quem oferecer.
+
+Ed coloca a mochila sobre o ombro, despede-se cordialmente e sobe para os aposentos da estalagem.
+
+Você permanece no salão com o pergaminho e seu estojo. A lareira ainda está acesa, e os dois vigias continuam à mesa.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h25.
+- **NPCs Presentes e Relação:** Alda, amistosa; dois vigias e demais frequentadores. Ed Harren, cordial, retirou-se para os aposentos.
+- **Linha de Missão Ativa:** Nenhum novo contrato.
+- **Eventos Cruciais Ocorridos:** Conversa com Ed encerrada amistosamente; pergaminho e estojo permanecem com Eron.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 146 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem ou despesa adicional. A reação e a retirada de Ed foram adjudicadas pelo Mestre; lacunas anteriores de sincronização permanecem.
