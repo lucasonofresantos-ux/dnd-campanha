@@ -57,8 +57,8 @@ character:
     tinkers_tools_proficient: true
   money:
     gold: 149
-    silver: 8
-    copper: 8
+    silver: 5
+    copper: 4
   inventory_reference: character/ERON_RIVER_LEVEL_01.md
   illumination:
     light_cantrip: "Inativo; expirou Dia9 20h50."
@@ -235,7 +235,7 @@ character:
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
   day: 23
-  time_of_day: "Dia 23, 18h28"
+  time_of_day: "Dia 23, aproximadamente 19h00"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -243,13 +243,13 @@ location:
   polity: "Terras Livres de Avenhar (homebrew), fora de Valdren"
   area: "entroncamento da Estrada do Cascalho, próximo ao Pouso das Três Fontes"
   nearby: "encostas arborizadas da serra cujo monte mais alto é chamado Veyra"
-  exact_position: "Administração do Pouso das Três Fontes."
-  travel_status: "Retornou da obra e entregou cavalos e ferramentas."
+  exact_position: "Estalagem de Alda no Pouso das Três Fontes."
+  travel_status: "Deslocamento à estalagem concluído; nenhuma partida para caça."
 scene:
   id: OPENING-001
   status: "road_completed_day23"
-  current_npcs_present: ["Intendente", "Harlan", "Borin"]
-  immediate_visible_situation: "Dia23 18h28; estrada concluída, diárias e gratificação de 20 PO recebidas. Comerciantes e intendente satisfeitos. Eron permanece na administração."
+  current_npcs_present: ["Alda", "carreteiros no salão"]
+  immediate_visible_situation: "Dia23 aproximadamente 19h00; Eron jantou e bebeu cerveja na estalagem por 3PP4PC. Alda pergunta se deseja quarto três. Pernoite não contratado; intenção de caçar nos próximos dias."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[833] JOGADOR — aceita gratificação e pergunta avaliação."
-  last_saved_dm_turn: "[834] MESTRE — gratificação recebida e avaliação positiva."
+  last_saved_player_turn: "[835] JOGADOR — jantar comemorativo e intenção de caça."
+  last_saved_dm_turn: "[836] MESTRE — jantar e cerveja consumidos."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
