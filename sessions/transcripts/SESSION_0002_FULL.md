@@ -17036,3 +17036,30 @@ Alda aproxima-se da mesa dos viajantes, conversa brevemente com um deles e retor
 - **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa amanhã após as 8h.
 - **Eventos Cruciais Ocorridos:** Alda consulta viajantes, que estimam quatro dias de carroça até o porto mais próximo. Distância em quilômetros e nome do porto ainda desconhecidos.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Jantar servido; banho e quarto 3 pagos.
+
+## [659] JOGADOR
+
+- Não pretendo sair do povoado, tem caça, uma hospedagem boa, trabalho e me dou bem com todos e não tem ninguém tentando me matar, ainda, e isto vale muito
+
+## [660] MESTRE
+
+Alda solta uma risada.
+
+— Caça, comida, trabalho e ninguém tentando matá-lo? Pelos deuses, Eron, que tipo de vida você levava antes de chegar aqui?
+
+Ela recolhe uma caneca vazia da mesa ao lado.
+
+— Mas fico contente que pretenda ficar. Durnak fala bem do seu trabalho, e eu certamente não reclamo das carnes que você traz da mata. Se continuar assim, daqui a pouco vai deixar de ser considerado um viajante e passar a ser um dos nossos.
+
+Ela sorri antes de retornar ao balcão.
+
+— Aproveite o jantar. Quando terminar, avise-me que preparo seu banho.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h57.
+- **NPCs Presentes e Relação:** Alda, amistosa; Breno e demais frequentadores no salão.
+- **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa amanhã após as 8h.
+- **Eventos Cruciais Ocorridos:** Eron manifesta intenção de permanecer no povoado; Alda recebe a notícia favoravelmente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Jantar servido; banho e quarto 3 pagos.
