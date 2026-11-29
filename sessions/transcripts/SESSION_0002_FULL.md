@@ -20837,3 +20837,32 @@ Ele ergue a caneca.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem, pagamento ou XP adicional. Intenção de Ed não garante sua execução; lacunas anteriores de sincronização permanecem.
+
+## [857] JOGADOR
+
+- Se quiser vender isso um dia me procure, gostaria de mandar para meu pai como presente, aposto que ele vai colocar na parede e xingar todo dia o corno que distorceu as runas
+
+## [858] MESTRE
+
+Ed cai na gargalhada.
+
+— Imagino a cena! Um anão passando diante do pergaminho todas as manhãs, encontrando um erro diferente para xingar!
+
+Ele olha para o estojo de couro e pondera por alguns instantes.
+
+— Sabe de uma coisa? Posso vendê-lo agora mesmo. Já anotei as traduções e posso reproduzir as referências geográficas no meu caderno. Não preciso necessariamente do pergaminho.
+
+— Paguei duas moedas de ouro por ele. Se me der essas mesmas duas moedas, é seu. Pelo menos terá um destino melhor do que o fundo da minha mochila.
+
+Ele coloca o estojo novamente sobre a mesa e aguarda sua resposta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h21.
+- **NPCs Presentes e Relação:** Ed Harren, cordial; Alda e frequentadores.
+- **Linha de Missão Ativa:** Nenhum novo contrato; negociação do mapa antigo.
+- **Eventos Cruciais Ocorridos:** Ed oferece vender o pergaminho por 2 PO. Compra ainda não realizada; traduções permanecem no caderno dele.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Oferta de venda definida pelo Mestre; lacunas anteriores de sincronização permanecem.
