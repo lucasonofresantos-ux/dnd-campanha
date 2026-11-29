@@ -18359,3 +18359,30 @@ Espaços de magia: 2/2
 - **Experiência:** 1.550/2.700 XP.
 - **Dinheiro:** 88 PO, 5 PP e 1 PC.
 - **Inspiração Heroica:** Disponível.
+
+
+## [741] JOGADOR
+
+- Pretendo sim, quero ver se pego um corço, queres algo da caça?
+
+## [742] MESTRE
+
+Durnak sorri e passa um pano sobre as ferramentas.
+
+— Agora que perguntou, aceitaria dois bons ossos longos e um feixe de tendões. Os ossos servem para fabricar cabos de ferramentas, e os tendões têm suas utilidades na oficina. Se conseguir trazer em boas condições, compro de você.
+
+Ele olha para o céu pela abertura da ferraria.
+
+— Ainda tem algumas horas de luz. Boa caça, parceiro! E cuidado com aqueles malditos laços na mata.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Ferraria de Durnak, Dia 13, 13h51.
+- **NPCs Presentes e Relação:** Durnak, amistoso e parceiro profissional.
+- **Linha de Missão Ativa:** Investigação de Marek sob responsabilidade da Vigília.
+- **Oportunidade Comercial:** Durnak interessado em dois ossos longos e um feixe de tendões. Preço ainda não negociado.
+- **Eventos Cruciais Ocorridos:** Eron manifestou intenção de caçar um corço.
+- **Condições do Jogador:** 30/30 PV | CA 16 | Alimentado.
+- **Experiência:** 1.550/2.700 XP.
+- **Dinheiro:** 88 PO, 5 PP e 1 PC.
