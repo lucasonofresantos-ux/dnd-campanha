@@ -15531,3 +15531,24 @@ Tavin endireita a postura e olha diretamente para você.
 - Linha de Missão Ativa: Investigar a dívida com Berric e possíveis ocorrências relacionadas.
 - Eventos Cruciais Ocorridos: Relato de exposição à chuva e consulta à curandeira. Nenhuma ligação comprovada entre Berric e a doença.
 - Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [557] JOGADOR
+
+- Não, não acho mas gosto de olhar por todos os lados... Nesse dia de chuva ela foi comprar algo?
+
+## [558] MESTRE
+
+Tavin relaxa um pouco os ombros.
+
+— Ah, entendo. Sim, ela tinha ido ao mercado comprar farinha, cebolas e algumas outras coisas para casa. A chuva começou enquanto estava fora. Pelo que me contou, esperou um pouco debaixo da cobertura de uma banca, mas, como não parava de chover, resolveu voltar para casa mesmo assim.
+
+— Não sei se encontrou alguém conhecido pelo caminho. Eu estava trabalhando aqui no depósito naquele dia. Se quiser saber mais, pode perguntar diretamente a ela. Mora comigo, numa casa perto do moinho do Tomé.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Depósito de Neral e Lessa, Dia 12, 17h33.
+- NPCs Presentes e Relação: Tavin, cooperativo.
+- Linha de Missão Ativa: Investigar a dívida com Berric.
+- Eventos Cruciais Ocorridos: Tavin relata ida da mãe ao mercado e indica sua residência próxima ao moinho de Tomé.
+- Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
