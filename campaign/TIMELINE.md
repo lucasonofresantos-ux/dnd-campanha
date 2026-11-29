@@ -634,3 +634,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia13 04h46–07h00 — [670] Eron consome café da manhã pago e ajuda Alda voluntariamente com afazeres. Alda oferece chá gratuito às 06h50, consumo não declarado. Sem despesa ou XP adicional. Às 07h00, Eron está livre para sair da hospedagem.
 
 - Dia13 07h00–07h10 — [672] Eron consome chá gratuito de Alda e segue à praça, encontrando Oswin montando a banca. Comerciante cumprimenta Eron e oferece mostrar tecidos. Nenhuma compra.
+
+- Dias 14–23 — [800–830] Contratação por 5 PO/dia, auxílio oferecido de 5 PP/dia; locação em Dia14. Hospedagem oito noites por 9 PO. Execução Dias15–23, nove dias, 80 m de estrada, 160 m valetas, duas travessias, 470 toras, 240 m sustentação, 28 m³ cascalho. Ferramentas e cavalos devolvidos. Hospedagem extra noite22 por 1PO4PP; 49PO5PP pagos pela administração. Dia23 18h25 Harlan deseja conversar sobre gratificação; saldo 129PO8PP8PC, XP1650. Lacuna de cronologia anterior entre Dia13 07h10 e Dia14: consultar transcrição.
