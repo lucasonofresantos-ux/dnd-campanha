@@ -634,3 +634,4 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,lessa_walk_perception,1,1d20+7,"11","container.exec Python secrets.randbelow; kept 0; execução direta sem script do repositório",18,true
 2026-11-29,ERON-RIVER-ASTERION-001,lessa_walk_perception_audit,1,1d20+7,"11","execução Python anterior não comprovada; resultado narrativo preservado",18,false
 2026-11-29,ERON-RIVER-ASTERION-001,inn_return_perception_day12,1,1d20+7,"10","container.exec executou código do dice_roller.py recuperado do GitHub; kept_indices [0]",17,true
+2026-11-29,ERON-RIVER-ASTERION-001,inn_return_perception_audit,1,1d20+7,"10","execução Python anterior não comprovada; resultado narrativo preservado",17,false
