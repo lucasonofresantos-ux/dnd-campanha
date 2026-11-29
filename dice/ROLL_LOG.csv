@@ -632,3 +632,4 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,breno_insight_audit,1,1d20+5,"10","resultado narrativo; execução Python não comprovada; combinado 19",15,false
 2026-11-29,ERON-RIVER-ASTERION-001,breno_guidance_audit,1,1d4,"4","resultado narrativo; execução Python não comprovada",4,false
 2026-11-29,ERON-RIVER-ASTERION-001,lessa_walk_perception,1,1d20+7,"11","container.exec Python secrets.randbelow; kept 0; execução direta sem script do repositório",18,true
+2026-11-29,ERON-RIVER-ASTERION-001,lessa_walk_perception_audit,1,1d20+7,"11","execução Python anterior não comprovada; resultado narrativo preservado",18,false
