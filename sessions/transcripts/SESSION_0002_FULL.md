@@ -16751,3 +16751,28 @@ Tavin permanece em silêncio enquanto Lessa pergunta:
 - **Linha de Missão Ativa:** Investigar a ligação entre Marek e Berric.
 - **Eventos Cruciais Ocorridos:** Lessa afirma ter visto Marek e Berric conversando pelo menos duas vezes no depósito. Nenhum vínculo criminoso comprovado.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
+
+## [639] JOGADOR
+
+- Nada ainda mas ter o nome já é algo que me serve, só quero olhar todos os ângulos e puxar todos os fios, e como você está Lessa?
+
+## [640] MESTRE
+
+— Estou bem, obrigada por perguntar. Um pouco cansada, talvez. Desde aquela confusão com as caixas, Neral anda mais exigente com os registros. Tenho conferido praticamente tudo duas vezes antes de fechar o depósito.
+
+Lessa sorri discretamente e olha para a panela no fogão.
+
+— Mas prefiro isso a ter outra mercadoria desaparecida. E, pelo menos, o Tavin não precisa mais se preocupar com o Berric.
+
+Ela volta a olhar para você.
+
+— Você continua trabalhando com a Iria ou está investigando por conta própria?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Lessa, Dia 12, 19h29.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Lessa, cordial.
+- **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Lessa relata maior rigor de Neral na conferência das mercadorias e pergunta sobre a participação de Iria na investigação.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
