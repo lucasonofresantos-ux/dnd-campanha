@@ -16309,3 +16309,28 @@ Olma intervém:
 - **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
 - **Eventos Cruciais Ocorridos:** Tavin identifica Neral, Lessa e Breno como pessoas informadas da doença; recorda uma possível presença de Nessa e um homem não identificado na botica. Identidades e transmissão da informação ainda não confirmadas.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [611] JOGADOR
+
+- Por favor dona olma, e tavin se importa de me acompanhar até o Breno depois? Que o Berric tocar no assunto é justamente oque eu tava procurando
+
+## [612] MESTRE
+
+— Claro, Eron. Breno costuma passar o fim da tarde na hospedagem de Alda. Se não estiver lá, sei onde mora — responde Tavin.
+
+Olma retorna ao balcão e consulta seu livro de vendas. Depois de comparar as anotações do atendimento de Elna com os pagamentos registrados naquela época, aponta uma linha com o dedo.
+
+— Aqui está. Nessa comprou um preparado de ervas no mesmo dia em que Tavin veio buscar os remédios da mãe. Isso confirma a lembrança dele, embora eu não tenha registrado o horário da venda. Quanto ao homem junto à porta, infelizmente não tenho nenhuma anotação que permita identificá-lo.
+
+Tavin olha para você, agora mais interessado na investigação.
+
+— Então você acha que Berric procurava pessoas que estavam precisando de dinheiro? Que ele não me ofereceu aquele empréstimo por acaso?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h53.
+- **NPCs Presentes e Relação:** Olma Ramo e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar o método de abordagem de Berric e possíveis furtos anteriores.
+- **Eventos Cruciais Ocorridos:** Registro confirma compra de Nessa no mesmo dia, mas não o horário nem sua presença simultânea. Tavin aceita acompanhar Eron até Breno. Homem junto à porta continua não identificado.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
