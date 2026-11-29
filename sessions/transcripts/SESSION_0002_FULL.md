@@ -20100,3 +20100,203 @@ Borin entrega-lhe as rédeas de um dos cavalos e aguarda suas instruções.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 81 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem ou despesa adicional. Mobilização e horário definidos pelo Mestre; estado estruturado pendente de sincronização.
+
+
+## [829] JOGADOR
+
+- Deixar eu ver se os cavalos estão bem ferrados e já vamos lá para organizar e ir, temos que começar isso
+
+Aqui olho as ferraduras dos cavalos vejo se está tudo certo, fazemos o controle das retiradas das ferramentas e vamos para a obra, trabalhamos, comemos trabalhamos até escurecer pode rolar oque precisar e como vou fazer com calma pode rolar com vantagem
+
+Aqui vai em loop, vou trabalho volto como durmo acordo café da manhã vou... Até o final da obra
+
+## [830] MESTRE
+
+# Reforma da estrada do litoral
+
+**Dia 15 — 05h00 | Pouso das Três Fontes**
+
+Você examina os cascos e as ferraduras dos cavalos. As ferraduras estão firmes, sem desgaste excessivo ou cravos soltos. Os animais estão em condições de trabalhar.
+
+Na administração, Borin organiza o registro de retirada das ferramentas. Cada trabalhador assina pelo material recebido, ficando responsável por sua devolução ao final do expediente.
+
+Harlan organiza as carroças e, pouco depois, vocês partem para a obra.
+
+## Execução e rolagens
+
+A vantagem foi aplicada aos testes técnicos de Eron devido ao planejamento prévio, à colaboração de Borin e à utilização das ferramentas pertinentes. Trabalhar com calma, isoladamente, não garante vantagem.
+
+As rolagens foram executadas em Python utilizando o código do repositório, com `secrets.randbelow()` e hash do arquivo conferido.
+
+**Inspeção das ferraduras:** Inteligência com Ferramentas de Ferreiro, `2d20kh1+6` → [2, 17] → 17 + 6 = **23**.
+
+Para cada dia de execução, foi realizado um teste técnico de supervisão e uma rolagem independente das condições climáticas.
+
+| Dia | Clima (1d20) | Supervisão (2d20kh1+6) | Total |
+|---|---:|---|---:|
+| 15 | 19 | [5, **7**] + 6 | 13 |
+| 16 | 11 | [**11**, 5] + 6 | 17 |
+| 17 | 19 | [4, **19**] + 6 | 25 |
+| 18 | 12 | [6, **16**] + 6 | 22 |
+| 19 | 12 | [**6**, 2] + 6 | 12 |
+| 20 | 18 | [**11**, 11] + 6 | 17 |
+| 21 | 13 | [**9**, 7] + 6 | 15 |
+| 22 | 19 | [3, **7**] + 6 | 13 |
+| 23 | 10 | [**11**, 9] + 6 | 17 |
+
+Os resultados em negrito são os dados mantidos. A dificuldade técnica adotada foi 15, com rendimento adicional para resultados iguais ou superiores a 20. As falhas provocaram redução de produtividade.
+
+## Diário da obra
+
+<box gap={3}>
+  <row align=start>
+    <box background="surface" radius="lg" padding={2} width="104px">
+      <AsyncImage query="medieval road construction workers digging drainage ditches muddy woodland historical realistic" aspectRatio="4:3"/>
+    </box>
+    <box flex={1} gap={1}>
+      **Dia 15 — Mobilização e escavação**
+
+      Uma camada de solo saturado dificulta o avanço das escavações. Parte da equipe precisa retirar material instável antes de prosseguir. O rendimento fica abaixo do esperado.
+      <caption>Progresso acumulado: 6,25%</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <AsyncImage query="medieval woodcutters cutting preparing timber logs forest historical realism" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Dia 16 — Preparação da madeira**
+
+      Os lenhadores e carpinteiros avançam com o corte das toras, enquanto os trabalhadores continuam as valetas. Harlan mantém o transporte regular.
+      <caption>Progresso acumulado: 18,75%</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <AsyncImage query="historic medieval timber drainage culvert construction roadside drainage channel wooden logs" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Dias 17 e 18 — Drenagem**
+
+      Dois dias produtivos compensam parte do atraso inicial. As valetas avançam, e as travessias começam a ser implantadas. Borin confere os níveis constantemente.
+      <caption>Progresso acumulado: 50%</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <AsyncImage query="historical corduroy road construction longitudinal timber supports transverse wooden logs muddy road" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Dias 19 e 20 — Implantação da estiva**
+
+      Algumas toras apresentam irregularidades e precisam ser novamente ajustadas. Você determina que sejam corrigidas antes de receberem o cascalho. O trabalho prossegue, mas perde rendimento.
+      <caption>Progresso acumulado: 68,75%</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <AsyncImage query="medieval workers spreading gravel on timber corduroy road horse carts realistic historical construction" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Dias 21 e 22 — Cascalhamento**
+
+      A cobertura de cascalho avança. Alguns pontos exigem regularização adicional, impedindo a conclusão no oitavo dia.
+      <caption>Progresso acumulado: 87,5%</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align=start>
+    <AsyncImage query="completed medieval gravel woodland trade road drainage ditches horse drawn merchant wagon autumn landscape realistic" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Dia 23 — Conclusão e vistoria**
+
+      Vocês terminam os ajustes, conferem as saídas de drenagem e realizam uma passagem de teste com uma carroça carregada. Não são observados afundamentos significativos durante a passagem.
+      <caption>Progresso acumulado: 100%</caption>
+    </box>
+  </row>
+</box>
+
+<card gap={3}>
+  <title>Progresso físico acumulado</title>
+  <Chart content={{"chartType":"line","xKey":"dia","series":[{"dataKey":"progresso","label":"Executado","valueSuffix":"%"},{"dataKey":"previsto","label":"Previsto","valueSuffix":"%"}],"yAxisMin":0,"yAxisMax":100,"data":[{"dia":"14","progresso":0,"previsto":0},{"dia":"15","progresso":6.25,"previsto":12.5},{"dia":"16","progresso":18.75,"previsto":25},{"dia":"17","progresso":34.375,"previsto":37.5},{"dia":"18","progresso":50,"previsto":50},{"dia":"19","progresso":56.25,"previsto":62.5},{"dia":"20","progresso":68.75,"previsto":75},{"dia":"21","progresso":81.25,"previsto":87.5},{"dia":"22","progresso":87.5,"previsto":100},{"dia":"23","progresso":100,"previsto":100}]}}/>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Prazo previsto</caption>
+      <title size="2xl" tabularNums={true}>8 dias</title>
+    </grid-item>
+    <grid-item>
+      <caption>Prazo realizado</caption>
+      <title size="2xl" tabularNums={true}>9 dias</title>
+      <text color="warning" size="sm">Atraso de 1 dia</text>
+    </grid-item>
+  </grid>
+</card>
+
+Durante todos esses dias, você mantém a rotina estabelecida: café às quatro, saída às cinco, controle das ferramentas, inspeção dos cavalos, trabalho, almoço fornecido pela administração, retorno ao povoado, jantar, banho e descanso.
+
+Nenhuma ferramenta fica desaparecida ao final da obra.
+
+## Dia 23 — 17h40 | Entrega da obra
+
+Borin contempla a estrada recuperada, apoiado no cabo de uma pá.
+
+— Um dia a mais do que planejamos, Eron, mas não deixamos serviço malfeito para trás. Foi um prazer trabalhar contigo.
+
+Harlan acompanha a última carroça de teste.
+
+— Isso vai fazer uma diferença enorme para os comerciantes. Agora precisamos garantir que mantenham essas valetas limpas.
+
+### Quantitativos concluídos
+
+| Serviço | Executado |
+|---|---:|
+| Extensão recuperada | 80 m |
+| Largura útil | 3,50 m |
+| Área recuperada | 280 m² |
+| Valetas de drenagem | 160 m |
+| Travessias de drenagem | 2 |
+| Sustentação longitudinal | 240 m |
+| Toras transversais utilizadas | 470 |
+| Cascalho aplicado | 28 m³ |
+
+Vocês retornam à administração, entregam as ferramentas e os cavalos e encerram o registro de empréstimos. O intendente recebe o relatório de conclusão e efetua o pagamento das nove diárias, incluindo o auxílio de hospedagem que havia oferecido.
+
+## Pagamento e experiência
+
+<card gap={2}>
+  <row><text>Saldo antes da execução</text><spacer/>81 PO, 7 PP, 8 PC</row>
+  <row><text>9 diárias de 5 PO</text><spacer/><text color="success">+45 PO</text></row>
+  <row><text>9 auxílios de 5 PP</text><spacer/><text color="success">+4 PO, 5 PP</text></row>
+  <row><text>Hospedagem adicional — noite do Dia 22</text><spacer/><text color="danger">−1 PO, 4 PP</text></row>
+  <divider/>
+  <caption>Patrimônio monetário atualizado</caption>
+  <title size="2xl" color="success" tabularNums={true}>129 PO, 8 PP, 8 PC</title>
+  <caption>A gratificação dos comerciantes ainda não foi paga.</caption>
+</card>
+
+<card gap={2}>
+  <caption>Experiência pela resolução do desafio de engenharia e logística</caption>
+  <title size="xl" color="success">+100 XP</title>
+  <row><text weight="medium">Nível 3</text><spacer/><text>1.650 / 2.700 XP</text></row>
+  <box height={3} radius="full" background="surface-tertiary" clip={true}>
+    <box height="100%" width="61.11%" background="#358c58"/>
+  </box>
+  <caption>Faltam 1.050 XP para o nível 4.</caption>
+</card>
+
+**Dia 23 — 18h25 | Administração**
+
+O intendente entrega o recibo de pagamento e aperta sua mão.
+
+— Obrigado pelo serviço, Eron. Vou incluir a limpeza das valetas nas obrigações de manutenção da estrada.
+
+Harlan aproxima-se.
+
+— Antes que vá embora, Eron, gostaria de conversar contigo sobre aquela gratificação que mencionei.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Administração do Pouso das Três Fontes, Dia 23, 18h25.
+- **NPCs Presentes e Relação:** Borin, Harlan e intendente; relações profissionais favoráveis.
+- **Linha de Missão Ativa:** Reforma concluída; gratificação pendente.
+- **Eventos Cruciais Ocorridos:** Nove dias de execução, estrada entregue e diárias quitadas; cavalos e ferramentas devolvidos.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 129 PO, 8 PP e 8 PC.
+
+O Mestre arbitrou o rendimento diário, os quantitativos finais, os 100 XP e a contratação de uma noite adicional pelo preço normal para cumprir a rotina autorizada. A noite do Dia 23 ainda não foi contratada nem o jantar consumido. Estado principal, ficha, cronologia e registros das novas rolagens e XP atualizados; permanecem lacunas anteriores de sincronização, inclusive 100 XP já narrados antes desta obra e ausentes do CSV anterior.
