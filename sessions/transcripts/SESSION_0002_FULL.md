@@ -17436,3 +17436,29 @@ Ele observa as próprias mãos e volta a olhar para você.
 - **Linha de Missão Ativa:** Investigar Marek, Berric e a possível relação dos tecidos com a doença de Elna.
 - **Eventos Cruciais Ocorridos:** Oswin relata não ter apresentado mal-estar incomum após manusear tecidos.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
+
+
+## [689] JOGADOR
+
+- Não, não, só uma dúvida mesmo e eu gosto de perguntar, já vi tecidos com tinta de chumbo, povo achou que era uma praga dos deuses nas era só alguém sem noção tingindo tecido
+
+## [690] MESTRE
+
+Oswin solta uma breve risada.
+
+— Uma praga dos deuses? Imagino a quantidade de orações que fizeram até descobrirem isso.
+
+Ele passa a mão sobre um dos rolos de linho.
+
+— Eu não tingo os tecidos que vendo, compro-os já preparados. Confesso que não saberia dizer quais substâncias os tintureiros utilizam. Mas nunca recebi reclamações de fregueses que tenham adoecido por causa das minhas mercadorias.
+
+— De qualquer maneira, agradeço o aviso. Ninguém quer perder fregueses por causa de um tintureiro incompetente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Banca de Oswin, Dia 13, 07h18.
+- **NPCs Presentes e Relação:** Oswin, cordial.
+- **Linha de Missão Ativa:** Investigar Marek, Berric e a doença de Elna.
+- **Eventos Cruciais Ocorridos:** Oswin afirma comprar tecidos já tingidos e desconhecer a composição dos corantes. Nenhuma relação com a doença comprovada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
