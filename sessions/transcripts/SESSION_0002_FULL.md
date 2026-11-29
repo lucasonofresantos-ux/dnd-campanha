@@ -19206,3 +19206,42 @@ Ele termina sua cerveja.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Nenhuma contratação formal realizada.
+
+
+## [787] JOGADOR
+
+- Aceito sim, até às seis então.
+
+Termino de jantar vou tomar um banho e dormir
+
+## [788] MESTRE
+
+— Combinado, Eron. Até amanhã, às seis! — responde Harlan, despedindo-se.
+
+Você termina tranquilamente o jantar, sobe para o quarto número 3 e toma um banho quente, retirando a sujeira acumulada durante o trabalho na ferraria, a caça e a cavalgada.
+
+**Dia 13 — 21h00**
+
+Você se deita. Aos poucos, os ruídos da hospedagem diminuem. A noite transcorre sem interrupções, e ninguém da Vigília vem acordá-lo.
+
+**Dia 14 — 05h00**
+
+Você desperta após oito horas de sono, completando um descanso longo. Ainda resta uma hora até o encontro com Harlan. O café da manhã está incluído no acordo com Alda.
+
+Descanso longo concluído
+Pontos de vida: 30/30
+Espaços de magia: 2/2
+Dados de vida: 3d8
+Inspiração Heroica: Disponível
+Exaustão: 0
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Quarto 3 da hospedagem de Alda, Dia 14, 05h00.
+- **NPCs Presentes e Relação:** Alda, amiga; Harlan, contato profissional, encontro às 06h00.
+- **Linha de Missão Ativa:** Vistoria da estrada do litoral; investigação de Marek pela Vigília.
+- **Eventos Cruciais Ocorridos:** Encontro confirmado; jantar, banho e descanso longo concluídos. Nenhum chamado noturno recebido. Retorno de Iria ainda não confirmado pessoalmente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 29 flechas | 0,8 kg de sal.
+
+Nenhuma rolagem necessária. Café da manhã ainda não consumido.
