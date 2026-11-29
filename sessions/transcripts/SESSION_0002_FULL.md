@@ -16958,3 +16958,29 @@ O salão ainda está movimentado, e Breno continua conversando junto à lareira.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Jantar, banho e quarto 3 já pagos.
 
 **Auditoria:** a execução Python da Percepção 17 anterior não está comprovada. Resultado narrativo preservado, sem rerrolagem.
+
+## [653] JOGADOR
+
+- Va com os deuses tavin
+- Alda por favor aceito sim e alguém deixou algum recado ou me procurou?
+
+## [654] MESTRE
+
+— Que os deuses acompanhem você também, Eron. Até amanhã! — responde Tavin, despedindo-se antes de sair da hospedagem.
+
+Alda retorna com um prato de lebre ensopada, batatas, cenouras e uma generosa fatia de pão fresco.
+
+— Aqui está seu jantar. Quanto aos recados, ninguém deixou nada nem veio procurar por você enquanto esteve fora.
+
+Ela coloca os talheres sobre a mesa.
+
+— Andou bastante ocupado hoje, hein? Mal chegou da mata e já saiu novamente. Está encontrando bastante serviço por estas bandas?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h52.
+- **NPCs Presentes e Relação:** Alda, cordial; Breno, junto à lareira. Tavin deixou a hospedagem.
+- **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa amanhã após as 8h.
+- **Eventos Cruciais Ocorridos:** Tavin despediu-se; Alda serviu o jantar e informou não ter recebido recados nem visitas à procura de Eron durante sua ausência.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Jantar servido, ainda não consumido; banho e quarto 3 pagos.
