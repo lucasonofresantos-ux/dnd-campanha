@@ -16826,3 +16826,28 @@ Ela sorri.
 - **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
 - **Eventos Cruciais Ocorridos:** Lessa aceita consultar discretamente os registros e indica retorno ao depósito no Dia 13, após as 8h. Pesquisa ainda pendente.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
+
+## [645] JOGADOR
+
+- Obrigado Lessa obrigado mesmo e não vou te incomoda mais hoje, tavis aceita mais uma cerveja?
+
+## [646] MESTRE
+
+— Não foi incômodo algum, Eron. Boa noite para vocês dois — responde Lessa, acompanhando-os até a porta.
+
+Tavin ajeita o casaco antes de responder:
+
+— Aceito mais uma, sim. Mas depois preciso voltar para casa, senão minha mãe vai ficar preocupada.
+
+Já do lado de fora, ele fala em voz baixa:
+
+— Confesso que estou curioso para saber o que Lessa vai encontrar amanhã. Quando aceitei aquele empréstimo, nunca imaginei que acabaria envolvido em tanta coisa.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Exterior da residência de Lessa, Dia 12, 19h32.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Lessa, despedida cordial.
+- **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Conversa com Lessa encerrada; consulta aos registros prevista para amanhã. Tavin aceita mais uma cerveja.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC. Nenhuma nova compra realizada.
