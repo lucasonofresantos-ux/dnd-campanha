@@ -16018,3 +16018,34 @@ A boticária abre um caderno de registros, percorre algumas páginas e continua:
 - **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Olma relata dois outros casos respiratórios contemporâneos ao de Elna; nenhuma ligação com Berric estabelecida. Compra concluída por 4 PP.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC. Dois potes de unguento (um parcialmente usado), um conjunto de ataduras limpas e kit de curandeiro com 9/10 usos.
+
+## [591] JOGADOR
+
+- Só péssimo costume de investigador, estou com uma pulga atrás na orelha, da um olhada em parentes de guardas, vigias de depósitos, carroceiros, algo assim, mãe irmãs, filhos... Por favor verifique para mim
+
+## [592] MESTRE
+
+Olma observa você por um instante, depois puxa uma cadeira e aproxima o caderno da lamparina.
+
+— Está procurando alguma relação entre os doentes e as profissões de seus familiares? Vejamos...
+
+Ela passa vários minutos examinando suas anotações, algumas acompanhadas de pequenas observações sobre as famílias atendidas.
+
+— Elna, mãe de Tavin, que trabalha no depósito de Neral. O trabalhador do moinho é Baltor, e a senhora que mencionei é Merilda, esposa de um pastor. Também atendi a filha de um carroceiro, mas ela melhorou em poucos dias, sem precisar de outro preparado.
+
+Olma vira mais algumas páginas.
+
+— Não encontrei nenhum familiar de vigia ou guarda com esse mesmo quadro nesse período, pelo menos entre aqueles que conheço. Mas nem sempre registro a profissão dos parentes dos meus pacientes.
+
+Ela fecha parcialmente o caderno, mantendo o dedo entre as páginas.
+
+— Eron, essas pessoas adoeceram em épocas próximas, mas tiveram evoluções diferentes. O que exatamente você está tentando relacionar?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h31.
+- **NPCs Presentes e Relação:** Olma Ramo, cooperativa; Tavin, presente.
+- **Linha de Missão Ativa:** Investigar possíveis relações entre doenças, dívidas e furtos.
+- **Eventos Cruciais Ocorridos:** Olma consulta registros e identifica Baltor, Merilda e a filha de um carroceiro entre os casos respiratórios. Registros familiares incompletos; nenhum padrão criminoso comprovado.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
