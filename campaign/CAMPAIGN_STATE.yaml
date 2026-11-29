@@ -235,9 +235,9 @@ character:
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
   day: 12
-  time_of_day: "Dia 12, cerca de 17h32"
+  time_of_day: "Dia 12, cerca de 17h33"
   season: "final do outono"
-  elapsed_game_time: "Dia 12, 17h30–17h32"
+  elapsed_game_time: "Dia 12, 17h32–17h33"
 location:
   continent: Asterion
   polity: "Terras Livres de Avenhar (homebrew), fora de Valdren"
@@ -249,7 +249,7 @@ scene:
   id: OPENING-001
   status: "tavin_followup_day12"
   current_npcs_present: ["Tavin"]
-  immediate_visible_situation: "Dia12 17h32. Tavin relata não lembrar de presentes ou comida incomum; mãe voltou encharcada na véspera dos sintomas, curandeira consultada no segundo dia, impressão de doença do peito, repouso e ervas, retorno para comprar remédios quando febre persistiu. Empréstimo após quatro dias de sintomas, febre baixou após três dias de tratamento, recuperação funcional uma semana depois. Sintomas: febre, calafrios, dores, tosse e fraqueza. Empréstimo há pouco mais de um mês, Lessa possível testemunha, sem documento, recusa de pagamento parcial, expressão acertar essa conta. Tavin pergunta se Eron suspeita de envolvimento de Berric na doença; nenhuma ligação comprovada."
+  immediate_visible_situation: "Dia12 17h33. Tavin relata que a mãe foi ao mercado comprar farinha, cebolas e outros mantimentos, abrigou-se sob uma banca durante chuva e retornou encharcada; ele trabalhava no depósito e desconhece encontros no trajeto. Mãe mora com Tavin perto do moinho de Tomé; pode ser consultada. Sintomas: febre, calafrios, dores, tosse e fraqueza; curandeira no segundo dia, impressão de doença do peito, repouso e ervas. Empréstimo após quatro dias de sintomas, febre baixou após três dias de tratamento, recuperação funcional uma semana depois. Empréstimo há pouco mais de um mês, Lessa possível testemunha, sem documento, recusa de pagamento parcial, expressão acertar essa conta. Nenhuma ligação comprovada entre doença e Berric."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[555] JOGADOR — pergunta sobre circunstâncias da doença e curandeira."
-  last_saved_dm_turn: "[556] MESTRE — Tavin relata chuva, consulta e preocupação."
+  last_saved_player_turn: "[557] JOGADOR — pergunta sobre compras no dia da chuva."
+  last_saved_dm_turn: "[558] MESTRE — Tavin relata ida ao mercado e indica residência."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
