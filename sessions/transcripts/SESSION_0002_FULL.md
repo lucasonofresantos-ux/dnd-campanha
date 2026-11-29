@@ -17655,3 +17655,37 @@ Você copia os registros relevantes, incluindo as datas, os destinatários e as 
 - **Eventos Cruciais Ocorridos:** Identificada entrega parcial dos tecidos de Oswin. Documentos copiados com autorização.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Recursos mágicos:** 2/2 espaços de magia; Orientação é um truque, sem consumo de espaço.
+
+
+## [703] JOGADOR
+
+- No momento nada de mais
+
+Vou até a Iria
+
+- Bom dia iria
+
+## [704] MESTRE
+
+Lessa recolhe os livros e sorri discretamente.
+
+— Espero ter ajudado, Eron. Se encontrar mais alguma coisa nos registros, aviso você.
+
+Você deixa o depósito e segue até o posto da Vigília, chegando por volta das **09h15**. Dois vigias conversam junto à entrada, enquanto Iria está sentada à sua mesa, examinando alguns documentos.
+
+Ao ouvir sua voz, ela ergue a cabeça.
+
+— Bom dia, Eron! Pelo visto, já está trabalhando desde cedo.
+
+Ela coloca a pena sobre a mesa e indica a cadeira à sua frente.
+
+— Então, o que temos hoje? Encontrou alguma coisa ou veio procurar trabalho?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Posto da Vigília, Dia 13, 09h15.
+- **NPCs Presentes e Relação:** Iria, receptiva e profissional; dois vigias.
+- **Linha de Missão Ativa:** Investigação sobre Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Consulta aos registros comerciais concluída. Eron possui cópias dos documentos.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
