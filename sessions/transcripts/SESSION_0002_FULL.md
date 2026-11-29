@@ -17186,3 +17186,30 @@ Ela ajeita uma das cadeiras do salão.
 - **Linha de Missão Ativa:** Conversar com Oswin e consultar Lessa sobre Marek.
 - **Eventos Cruciais Ocorridos:** Alda informa que Oswin costuma montar a barraca às 7h e atender a partir das 7h30. Lessa estará disponível após as 8h. Eron considera caçar à tarde.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC. Descansado; café da manhã servido.
+
+## [669] JOGADOR
+
+- Ah eu quero comer com calma vou sair daqui as 7, até lá te dou uma mão aqui
+
+## [670] MESTRE
+
+— Ora, mas que gentileza! Aceito a ajuda, sim — responde Alda, sorrindo. — Tenho lenha para trazer do depósito, algumas mesas para limpar e barris pequenos para organizar. Mas termine seu café primeiro.
+
+Você come tranquilamente, enquanto o calor da lareira vai tomando conta do salão. Depois, ajuda Alda com os afazeres da manhã. Aos poucos, os primeiros fregueses chegam: trabalhadores, artesãos e alguns viajantes preparando-se para pegar a estrada.
+
+Por volta das 6h50, Alda coloca uma caneca de chá quente à sua disposição.
+
+— Por conta da casa, pela ajuda. Muito obrigada, Eron.
+
+**Dia 13 — 07h00.**
+
+O sol já ilumina os telhados do povoado. O movimento nas ruas aumenta, e os comerciantes começam a montar suas bancas na praça. Você termina de ajudar Alda e está livre para sair.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 07h00.
+- **NPCs Presentes e Relação:** Alda, amistosa; fregueses matinais.
+- **Linha de Missão Ativa:** Conversar com Oswin e consultar Lessa após as 8h.
+- **Eventos Cruciais Ocorridos:** Café da manhã consumido; Eron auxilia Alda voluntariamente nos afazeres da hospedagem e recebe uma oferta de chá gratuito.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC. Alimentado e descansado.
