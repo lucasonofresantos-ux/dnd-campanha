@@ -15506,3 +15506,28 @@ Ele inclina ligeiramente a cabeça, intrigado com suas perguntas.
 - Linha de Missão Ativa: Investigar a dívida e possíveis crimes anteriores de Berric.
 - Eventos Cruciais Ocorridos: Tavin descreve os sintomas e a recuperação da mãe. Causa da doença não identificada.
 - Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [555] JOGADOR
+
+- Me diga nesses dias que ela estava doente, quando começou, aconteceu alguma coisa diferente? Sei lá comida, ganhou alguma coisa para comer o padeiro tava diferente... Me fale qualquer coisa mesmo que considere insignificante e quando levou ao médico ou ao curandeiro oque ele disse?
+
+## [556] MESTRE
+
+Tavin permanece pensativo por alguns instantes.
+
+— Não me lembro de nenhum presente ou comida diferente. Minha mãe costuma preparar as próprias refeições e comprar pão no povoado. Naqueles dias, choveu bastante. Ela voltou para casa encharcada numa tarde, e na manhã seguinte começou a reclamar de dores no corpo.
+
+— Levei-a à curandeira no segundo dia. Ela examinou minha mãe, ouviu sua respiração e disse que parecia uma doença do peito. Recomendou repouso, infusões e alguns preparados de ervas. Como a febre não passava, voltei lá para comprar mais remédios. Foi quando precisei do dinheiro.
+
+Tavin endireita a postura e olha diretamente para você.
+
+— Espera aí... Você acha que Berric poderia ter alguma coisa a ver com a doença da minha mãe?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Depósito de Neral e Lessa, Dia 12, 17h32.
+- NPCs Presentes e Relação: Tavin, cooperativo, agora preocupado.
+- Linha de Missão Ativa: Investigar a dívida com Berric e possíveis ocorrências relacionadas.
+- Eventos Cruciais Ocorridos: Relato de exposição à chuva e consulta à curandeira. Nenhuma ligação comprovada entre Berric e a doença.
+- Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
