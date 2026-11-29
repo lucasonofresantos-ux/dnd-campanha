@@ -16282,3 +16282,30 @@ Olma permanece em silêncio, observando vocês.
 - **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
 - **Eventos Cruciais Ocorridos:** Segundo Tavin, Berric iniciou a conversa sobre Elna e ofereceu o empréstimo espontaneamente. A origem da informação de Berric permanece desconhecida.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [609] JOGADOR
+
+- para quem você comentou? E se lembra quem estava aqui no dia?
+
+## [610] MESTRE
+
+Tavin cruza os braços e pensa por alguns instantes.
+
+— No depósito, comentei com Neral, Lessa e com um dos carregadores, o Breno. Pedi até para sair mais cedo naquele dia, para buscar os remédios da minha mãe.
+
+Ele olha ao redor da botica, tentando recordar a posição dos fregueses.
+
+— Aqui me lembro de uma mulher comprando ervas e de um homem esperando junto à porta. A mulher acho que era Nessa, mas o homem não consegui reconhecer. Estava mais preocupado em conseguir os remédios do que em prestar atenção nas pessoas.
+
+Olma intervém:
+
+— Posso verificar se tenho alguma venda anotada naquele dia. Talvez ajude a identificar quem estava aqui, embora eu não registre todas as pequenas compras.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h48.
+- **NPCs Presentes e Relação:** Olma Ramo e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
+- **Eventos Cruciais Ocorridos:** Tavin identifica Neral, Lessa e Breno como pessoas informadas da doença; recorda uma possível presença de Nessa e um homem não identificado na botica. Identidades e transmissão da informação ainda não confirmadas.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
