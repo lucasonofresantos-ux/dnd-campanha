@@ -235,7 +235,7 @@ character:
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
   day: 23
-  time_of_day: "Dia 23, 19h24"
+  time_of_day: "Dia 23, 19h25"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -248,8 +248,8 @@ location:
 scene:
   id: OPENING-001
   status: "road_completed_day23"
-  current_npcs_present: ["Alda", "três carreteiros", "dois trabalhadores", "viajante desconhecido", "dois vigias"]
-  immediate_visible_situation: "Dia23 19h24; Eron alerta Ed sobre risco de quedas no Monte Veyra. Ed agradece e declara intenção condicional de contratar guia e levar cordas se decidir subir. Guarda seus pertences e estende a mão; ainda no salão. Nenhuma expedição confirmada."
+  current_npcs_present: ["Alda", "dois vigias", "demais frequentadores"]
+  immediate_visible_situation: "Dia23 19h25; Eron brinca sobre reação do pai ao mapa. Ed ri, despede-se e sobe aos aposentos da estalagem. Eron permanece no salão com mapa e estojo; dois vigias continuam à mesa."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[861] JOGADOR — alerta Ed sobre perigos de Veyra."
-  last_saved_dm_turn: "[862] MESTRE — Ed agradece e se prepara para despedida."
+  last_saved_player_turn: "[863] JOGADOR — brinca sobre presente ao pai."
+  last_saved_dm_turn: "[864] MESTRE — Ed despede-se e sobe aos aposentos."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
