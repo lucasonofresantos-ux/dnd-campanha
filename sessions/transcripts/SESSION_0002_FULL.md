@@ -16505,3 +16505,34 @@ Breno volta a olhar para você.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 4 PP e 1 PC.
 
 **Correção de auditoria:** a rolagem anterior de Intuição 19 não teve execução Python comprovada. Resultado narrativo preservado, sem nova rolagem.
+
+## [623] JOGADOR
+
+- Só estou com uma dúvida, e como já fui investigador uma dúvida me tira o sono, e soube mais de alguém que estava precisando de dinheiro ou alguém interessado nisso?
+
+## [624] MESTRE
+
+— Ah, então era investigador? Isso explica as perguntas — diz Breno, esboçando um sorriso.
+
+Ele gira a caneca entre as mãos.
+
+— Gente precisando de dinheiro é o que não falta por aqui. O Oswin, dos tecidos, andou reclamando de uma remessa atrasada. Mas se precisava pedir dinheiro emprestado, já não sei. Quanto aos trabalhadores do depósito, nunca ouvi ninguém oferecendo empréstimos além do Berric.
+
+Breno fica pensativo por alguns instantes.
+
+— Agora, aquele carreteiro me fez outra pergunta naquele dia. Quis saber se o Tavin era casado e se tinha irmãos que pudessem ajudar nas despesas da mãe. Achei que fosse apenas conversa de gente curiosa. Nem dei importância.
+
+Tavin interrompe:
+
+— Isso você nunca me contou, Breno.
+
+— Ora, rapaz, nem me lembrava disso até agora.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h09.
+- **NPCs Presentes e Relação:** Alda, cordial; Tavin, cooperativo; Breno, receptivo.
+- **Linha de Missão Ativa:** Identificar a origem das informações de Berric.
+- **Eventos Cruciais Ocorridos:** Breno relata perguntas do carreteiro sobre a família e possíveis fontes de auxílio financeiro de Tavin. Oswin teria reclamado de uma remessa atrasada, sem dívida comprovada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 4 PP e 1 PC.
