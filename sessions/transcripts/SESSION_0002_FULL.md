@@ -17853,3 +17853,39 @@ Berric olha para ela.
 - **Eventos Cruciais Ocorridos:** Berric confirma a oferta de empréstimo a Oswin, mas não identifica sua fonte.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Recursos:** Inspiração Heroica disponível; espaços de magia 2/2.
+
+
+## [713] JOGADOR
+
+Role novamente
+
+- Berric eu vejo um padrão, alguem descobre que precisa de dinheiro você oferece ela aceita e você usa isso como fez com o tavin, me corrija se estou errado mas quando ele foi te pagar você não aceitou e as palavras que você usou foram (aqui oque ele disse para o tavin as duas vezes)
+
+## [714] MESTRE
+
+**Teste de Intuição com Orientação**
+1d20 + 5 + 1d4
+19 + 5 + 2 = 26
+Sucesso. Rolagem efetivamente executada em Python com secrets.randbelow().
+
+Quando você repete as palavras que Berric utilizou ao oferecer o empréstimo a Tavin — *“Não precisa se preocupar com prazo. Quando chegar a hora, a gente acerta essa conta. Um homem sempre pode ajudar o outro”* —, e menciona a recusa do pagamento parcial e a posterior proposta das caixas, ele deixa de olhar diretamente para você.
+
+— Eu não obriguei ninguém a aceitar meu dinheiro. E o Tavin não tinha o valor inteiro para me devolver.
+
+Berric aperta os lábios antes de continuar.
+
+— Admito que uma dívida pode ser mais útil do que algumas moedas. Mas isso não significa que todos os empréstimos que fiz terminaram em roubo.
+
+**Intuição (26):** você percebe uma mudança significativa no comportamento dele. Berric parece escolher cuidadosamente suas palavras para limitar a extensão de sua confissão. Ao mencionar os outros empréstimos, demonstra um desconforto mais acentuado do que ao falar especificamente de Tavin. Você tem motivos para suspeitar de omissões, mas ainda não sabe exatamente o que ele esconde.
+
+Iria interrompe suas anotações e observa Berric atentamente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Sala de interrogatório da Vigília, Dia 13, 09h38.
+- **NPCs Presentes e Relação:** Iria, atenta; Berric, defensivo e desconfortável; um vigia.
+- **Linha de Missão Ativa:** Investigar o possível esquema de empréstimos e furtos.
+- **Eventos Cruciais Ocorridos:** Berric admite enxergar utilidade nas dívidas e reconhece ter realizado outros empréstimos. Intuição 26 indica possíveis omissões.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Recursos mágicos:** 2/2 espaços de magia. Inspiração Heroica disponível.
