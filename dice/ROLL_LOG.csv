@@ -701,3 +701,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,map_ed_investigation_guidance,1,1d4,"1","Python; total combinado 15",1,true
 2026-11-29,ERON-RIVER-ASTERION-001,map_ed_history,1,1d20+4,"11","Python; Orientação separada",15,true
 2026-11-29,ERON-RIVER-ASTERION-001,map_ed_history_guidance,1,1d4,"4","Python; total combinado 19",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,map_ed_dwarven_history,1,2d20kh1+4,"10,6","container.exec Python secrets.randbelow direto; mantido índice 0; script original não executado",14,true
+2026-11-29,ERON-RIVER-ASTERION-001,map_ed_dwarven_guidance,1,1d4,"2","container.exec Python secrets.randbelow direto; total combinado 16",2,true
