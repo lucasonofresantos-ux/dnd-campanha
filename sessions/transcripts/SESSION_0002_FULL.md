@@ -16366,3 +16366,36 @@ Breno está sozinho à mesa, comendo um pedaço de pão acompanhado de queijo. A
 - **Linha de Missão Ativa:** Descobrir como Berric soube das dificuldades financeiras de Tavin.
 - **Eventos Cruciais Ocorridos:** Olma concordou em manter sigilo; Tavin aceitou avisar discretamente caso reconheça o homem da botica. Breno localizado.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [615] JOGADOR
+
+- Alda boa noite uma bebida para mim o tavis e o Breno aqui está pago
+
+## [616] MESTRE
+
+— Boa noite, Eron! Trouxe companhia hoje? — responde Alda, sorrindo.
+
+Ela enche três canecas de cerveja e recebe o pagamento de **12 peças de cobre**, quatro por caneca.
+
+Ao ouvir seu nome, Breno ergue a cabeça e reconhece Tavin.
+
+— Tavin! Pensei que já estivesse em casa. E quem é seu amigo?
+
+Tavin aproxima-se da mesa.
+
+— Este é Eron, aquele que ajudou a resolver o problema das caixas no depósito.
+
+— Ah, então é você! Ouvi falar do que aconteceu. Sente-se, homem! E obrigado pela cerveja.
+
+Breno afasta o prato para abrir espaço na mesa.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h05.
+- **NPCs Presentes e Relação:** Alda, cordial; Tavin, cooperativo; Breno, receptivo.
+- **Linha de Missão Ativa:** Descobrir como Berric soube das dificuldades financeiras de Tavin.
+- **Eventos Cruciais Ocorridos:** Apresentação a Breno e compra de três cervejas por 12 PC.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 4 PP e 1 PC.
+
+Jantar, banho e quarto já garantidos pela troca da carne de lebre.
