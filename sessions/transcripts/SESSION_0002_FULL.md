@@ -16536,3 +16536,31 @@ Tavin interrompe:
 - **Linha de Missão Ativa:** Identificar a origem das informações de Berric.
 - **Eventos Cruciais Ocorridos:** Breno relata perguntas do carreteiro sobre a família e possíveis fontes de auxílio financeiro de Tavin. Oswin teria reclamado de uma remessa atrasada, sem dívida comprovada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 4 PP e 1 PC.
+
+## [625] JOGADOR
+
+- Um carreteiro... Bom, muito bom.
+- Alda trás mais uma rodada de bebida boa e já te pago aqui minha amiga
+
+## [626] MESTRE
+
+— Já vai, Eron! — responde Alda, pegando três canecas limpas atrás do balcão.
+
+Ela retorna à mesa com uma cerveja âmbar, mais encorpada que a anterior, e recebe **18 peças de cobre** pela rodada.
+
+— Essa é das boas. Aproveitem!
+
+Breno agradece, erguendo a caneca. Tavin, porém, continua pensativo.
+
+— Eron, será que aquele carreteiro conhecia o Berric? Porque, pensando bem, aquelas perguntas não parecem coisa de quem estava apenas puxando conversa.
+
+Breno olha para Tavin e depois para você, aguardando sua resposta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h11.
+- **NPCs Presentes e Relação:** Alda, cordial; Tavin, cooperativo; Breno, receptivo.
+- **Linha de Missão Ativa:** Identificar o carreteiro e investigar sua possível ligação com Berric.
+- **Eventos Cruciais Ocorridos:** Segunda rodada de cerveja servida e paga; Tavin questiona possível ligação entre o carreteiro e Berric.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
