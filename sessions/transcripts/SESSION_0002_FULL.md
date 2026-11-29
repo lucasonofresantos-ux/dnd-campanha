@@ -19144,3 +19144,35 @@ Ele olha para você com interesse.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. A extensão do trecho é uma estimativa do carreteiro; nenhuma obra ou contratação foi acertada.
+
+
+## [783] JOGADOR
+
+- Quem é o responsável por aquela estrada? Se ele autorizar e contratar posso resolver sim
+
+## [784] MESTRE
+
+**Dia 13 — 20h29 | Hospedagem de Alda**
+
+O carreteiro grisalho se inclina sobre a mesa.
+
+— A manutenção daquele trecho é responsabilidade da administração do povoado. O intendente é quem autoriza os serviços e libera o dinheiro. Mas os comerciantes também costumam contribuir quando a estrada prejudica o transporte de mercadorias.
+
+O outro carreteiro concorda.
+
+— Podemos conversar com os demais transportadores amanhã pela manhã. Se apresentarmos uma solução e um orçamento razoável, talvez consigamos a contratação.
+
+O grisalho estende a mão para você.
+
+— Meu nome é Harlan. Trabalho nessa estrada há quase vinte anos. Posso acompanhá-lo até o trecho danificado e depois apresentar sua proposta ao intendente. Pretende fazer isso amanhã?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 20h29.
+- **NPCs Presentes e Relação:** Alda, amiga; Harlan e dois carreteiros, receptivos.
+- **Linha de Missão Ativa:** Investigação de Marek pela Vigília; oportunidade de serviço na estrada do litoral.
+- **Eventos Cruciais Ocorridos:** Harlan oferece acompanhar Eron em uma vistoria e apresentar a proposta ao intendente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Vistoria, autorização, orçamento e contratação ainda pendentes.
