@@ -18161,3 +18161,35 @@ Saldo atualizado: 86 PO, 5 PP, 1 PC
 - **Eventos Cruciais Ocorridos:** Recompensa de 12 PO recebida. Iria prepara uma diligência com quatro vigias.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | Inspiração Heroica disponível.
 - **Situação:** Sem compromissos imediatos. Manhã livre.
+
+
+## [729] JOGADOR
+
+- Só cuidado, iria... E qualquer coisa sabe onde eu fico, na forja ou na estalagem, as vezes vou caçar e demorou para voltar mas volto
+
+## [730] MESTRE
+
+Iria sorri discretamente enquanto termina de preparar seus equipamentos.
+
+— Pode deixar, Eron. Não pretendo correr riscos desnecessários. Vou reunir os homens antes de sair.
+
+Ela estende a mão para você.
+
+— Se surgir alguma novidade ou precisar dos seus serviços, deixarei um recado com Durnak ou Alda. Boa caçada, caso resolva ir para a mata.
+
+Iria chama um dos vigias e começa a organizar a diligência. Lá fora, o povoado está plenamente desperto. O som dos martelos da ferraria mistura-se ao movimento das carroças e às conversas dos comerciantes.
+
+São **09h53 da manhã**, e você está livre para seguir seus próprios afazeres.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Posto da Vigília, Pouso das Três Fontes, Dia 13, 09h53.
+- **NPCs Presentes e Relação:** Iria, amistosa e com elevada confiança profissional em Eron.
+- **Linha de Missão Ativa:** Investigação de Marek e Berric, conduzida pela Vigília.
+- **Eventos Cruciais Ocorridos:** Eron disponibilizou-se para futuros serviços. Iria prepara a diligência.
+- **Condições do Jogador:** 30/30 PV | CA 16 | Sem condições negativas.
+- **Experiência:** 1.550/2.700 XP.
+- **Dinheiro:** 86 PO, 5 PP e 1 PC.
+- **Inspiração Heroica:** Disponível.
+- **Espaços de magia:** 2/2.
