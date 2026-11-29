@@ -16203,3 +16203,28 @@ Ela olha para você com interesse.
 - **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
 - **Eventos Cruciais Ocorridos:** Olma considera o quadro de Elna pouco característico de intoxicação por chumbo. Nenhuma contaminação comprovada.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [603] JOGADOR
+
+- Só avaliando tudo, e alguém além de mim perguntou de pessoas doentes? Que você tenha falado da dona Elna ou outra pessoa?
+
+## [604] MESTRE
+
+Olma apoia os cotovelos sobre o balcão e pensa por alguns instantes.
+
+— Além dos próprios familiares? Não me lembro de ninguém perguntando especificamente pela dona Elna. Tavin veio buscar os preparados e perguntou algumas vezes quanto tempo a mãe levaria para melhorar.
+
+— Algumas pessoas perguntaram se havia alguma doença se espalhando pelo povoado, principalmente naquela semana de chuvas. Mas ninguém me pediu para comparar os casos ou identificar os familiares dos doentes como você está fazendo agora.
+
+Ela olha para Tavin.
+
+— E, pelo que consigo recordar, nunca conversei com Berric sobre a doença da sua mãe.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h43.
+- **NPCs Presentes e Relação:** Olma Ramo e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
+- **Eventos Cruciais Ocorridos:** Olma não recorda consultas de Berric sobre Elna nem pedidos semelhantes de cruzamento de informações médicas.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
