@@ -18600,3 +18600,35 @@ Ao ser questionado sobre o horário previsto de retorno, ele olha para o companh
 - **Condições do Jogador:** 30/30 PV | CA 16 | 90 PO, 7 PP e 8 PC | 1.550/2.700 XP.
 
 Rolagem efetiva em Python com secrets.randbelow, usando implementação mínima equivalente ao sorteio simples, não o arquivo original completo.
+
+
+## [751] JOGADOR
+
+- não, não descobri nada, mas onde fica esse entrepostos e vocês podem me emprestar um cavalo, quero ir ver se está tudo bem
+
+## [752] MESTRE
+
+O vigia mais velho troca um olhar com o companheiro.
+
+— O entreposto fica a umas cinco milhas daqui, pela estrada leste. Depois da ponte de pedra, procure uma estrada secundária à esquerda. Há um galpão grande, um estábulo e um pátio cercado. Não tem como confundir.
+
+Ele pensa por alguns instantes antes de responder sobre o cavalo.
+
+— Temos uma égua disponível. Iria confia em você, e conhecemos o trabalho que fez para a Vigília. Posso emprestá-la.
+
+O segundo vigia segue até o estábulo para preparar a montaria.
+
+— A cavalo, deve levar uns quarenta minutos. Mas, Eron, se encontrar algum problema, não precisa enfrentar tudo sozinho. Volte e nos avise.
+
+**18h35.** A égua está selada junto à entrada do posto, pronta para partir. A luz do dia começa a desaparecer.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Posto da Vigília, Dia 13, 18h35.
+- **NPCs Presentes e Relação:** Dois vigias, cooperativos.
+- **Linha de Missão Ativa:** Verificar a situação de Iria no entreposto leste.
+- **Eventos Cruciais Ocorridos:** Direções recebidas e montaria emprestada sem cobrança. Partida ainda não realizada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nota de auditoria: a rolagem de Percepção do turno anterior não teve execução Python comprovada. Resultado narrativo preservado, sem rerrolagem retroativa. Nenhuma nova rolagem neste turno.
