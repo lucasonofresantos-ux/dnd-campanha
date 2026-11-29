@@ -17310,3 +17310,27 @@ O homem franze ligeiramente a testa.
 - **Linha de Missão Ativa:** Investigar a possível ligação entre Berric e Marek.
 - **Eventos Cruciais Ocorridos:** Oswin afirma conhecer ambos.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
+
+
+## [679] JOGADOR
+
+- Já te ofereceram tecido ou perguntaram se o senhor tinha alguma encomenda em algum depósito?
+
+## [680] MESTRE
+
+Oswin cruza os braços e pensa por alguns instantes.
+
+— O Marek já me perguntou se eu tinha alguma encomenda aguardando no depósito. Mas isso não me pareceu estranho na ocasião, considerando o trabalho dele. Carreteiros costumam procurar serviços de transporte.
+
+— Quanto ao Berric, não me recordo de ele ter oferecido tecidos para venda. Por que pergunta? Está investigando algum carregamento desaparecido?
+
+Oswin permanece atento à conversa, deixando de lado a organização da banca.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Banca de Oswin, Dia 13, 07h13.
+- **NPCs Presentes e Relação:** Oswin, cooperativo e curioso.
+- **Linha de Missão Ativa:** Investigar a ligação entre Berric e Marek.
+- **Eventos Cruciais Ocorridos:** Oswin relata que Marek perguntou sobre encomendas no depósito. Nenhuma participação criminosa comprovada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
