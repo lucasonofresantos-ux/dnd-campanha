@@ -626,3 +626,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h57–Dia13 04h35 — [662] Eron janta, toma banho e dorme no quarto 3 entre 20h35 e 04h35, descanso longo concluído sem incidentes. Alda recusa pagamento duplicado; serviços quitados pela carne. Saldo inalterado.
 
 - Dia13 04h37 — [664] Eron desce ao salão; Alda oferece café da manhã por 1 PP. Compra e consumo pendentes.
+
+- Dia13 04h45 — [666] Eron paga 1PP pelo café da manhã servido por Alda; saldo 73PO0PP1PC. Consumo ainda não declarado.
