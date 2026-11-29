@@ -20332,3 +20332,43 @@ Ele empurra a bolsa em sua direção.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 129 PO, 8 PP e 8 PC.
 
 Valor da gratificação definido pelo Mestre. Nenhuma rolagem necessária; saldo permanece inalterado.
+
+
+## [833] JOGADOR
+
+- Aceito sim, e diga que agradeço, agora aquele pedaço de estrada não incomoda tão cedo, gostaram do serviço?
+
+## [834] MESTRE
+
+Harlan sorri enquanto você recolhe a bolsa de moedas.
+
+— Gostaram bastante! Alguns carreteiros acompanharam os testes de passagem e ficaram satisfeitos. Uma carroça carregada atravessou aquele trecho sem precisar de homens empurrando as rodas. Só isso já representa uma grande economia.
+
+O intendente complementa:
+
+— Também gostei da organização dos trabalhos. Todas as ferramentas foram devolvidas, os materiais foram conferidos e a equipe trabalhou sem grandes incidentes. O dia adicional está devidamente justificado. Se precisarmos de outro serviço dessa natureza, seu nome será lembrado.
+
+Harlan estende a mão.
+
+— Pode deixar que transmitirei seus agradecimentos aos comerciantes.
+
+<card gap={2}>
+  <row><text>Gratificação recebida</text><spacer/><text color="success">+20 PO</text></row>
+  <divider/>
+  <caption>Saldo atualizado</caption>
+  <title size="xl" color="success">149 PO, 8 PP e 8 PC</title>
+  <caption>Remuneração total da obra, incluindo gratificação e auxílio: 69 PO e 5 PP.</caption>
+</card>
+
+Sua reputação profissional entre a administração, os comerciantes e os transportadores do povoado melhorou.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Administração do Pouso das Três Fontes, Dia 23, 18h28.
+- **NPCs Presentes e Relação:** Harlan, Borin e intendente; relações profissionais favoráveis.
+- **Linha de Missão Ativa:** Reforma da estrada concluída e integralmente quitada.
+- **Eventos Cruciais Ocorridos:** Gratificação de 20 PO recebida; avaliação positiva do serviço.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 149 PO, 8 PP e 8 PC.
+
+Nenhuma rolagem ou XP adicional. Reação dos contratantes adjudicada pelo Mestre; lacunas anteriores de sincronização permanecem.
