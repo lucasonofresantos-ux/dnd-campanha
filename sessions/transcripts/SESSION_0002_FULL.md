@@ -20300,3 +20300,35 @@ Harlan aproxima-se.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 129 PO, 8 PP e 8 PC.
 
 O Mestre arbitrou o rendimento diário, os quantitativos finais, os 100 XP e a contratação de uma noite adicional pelo preço normal para cumprir a rotina autorizada. A noite do Dia 23 ainda não foi contratada nem o jantar consumido. Estado principal, ficha, cronologia e registros das novas rolagens e XP atualizados; permanecem lacunas anteriores de sincronização, inclusive 100 XP já narrados antes desta obra e ausentes do CSV anterior.
+
+## [831] JOGADOR
+
+- Melhor atrasar um dia e garantir bem feito, essa se feita a manutenção como deve dura alguns anos, foi um prazer trabalhar com você também Borin
+- Harlan pois não oque precisa?
+
+## [832] MESTRE
+
+**Dia 23 — 18h26 | Administração do Pouso das Três Fontes**
+
+Borin estende a mão calejada.
+
+— Concordo, Eron. Madeira ruim se substitui antes de enterrar, não depois. Se aparecer outro trabalho desses, pode contar comigo.
+
+Harlan retira uma pequena bolsa de couro do interior do casaco e a coloca sobre a mesa.
+
+— Conversei com os comerciantes e os proprietários das carroças durante estes últimos dias. Conseguimos reunir **20 peças de ouro** como gratificação pelo seu trabalho. Não saiu dos cofres da administração, mas daqueles que dependem dessa estrada para ganhar a vida.
+
+— É um agradecimento pela recuperação da estrada. Espero que aceite.
+
+Ele empurra a bolsa em sua direção.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Administração, Dia 23, 18h26.
+- **NPCs Presentes e Relação:** Borin, Harlan e intendente; relações profissionais favoráveis.
+- **Linha de Missão Ativa:** Obra concluída; gratificação oferecida.
+- **Eventos Cruciais Ocorridos:** Harlan oferece 20 PO em nome dos comerciantes; aceitação pendente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 129 PO, 8 PP e 8 PC.
+
+Valor da gratificação definido pelo Mestre. Nenhuma rolagem necessária; saldo permanece inalterado.
