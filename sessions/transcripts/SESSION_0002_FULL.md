@@ -21325,3 +21325,62 @@ As runas do painel se reorganizam, apresentando as intervenções pendentes.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Avarias específicas adjudicadas pelo Mestre como elementos do cenário homebrew; nenhum reparo iniciado.
+
+<!-- Lacuna: turnos 885–888 ainda não sincronizados integralmente. Numeração preservada. -->
+
+## [889] JOGADOR
+
+- Bom dia, vou comer no refeitório e vou ler as informações sobre Khaz-Vardun
+
+## [890] MESTRE
+
+## Dia 25 — 06h15 | Refeitório de Thûn-Khazad
+
+— Bom dia, Guardião. Seu desjejum está preparado — responde UM-019.
+
+Enquanto você come, UM-021 disponibiliza os registros recuperados sobre Khaz-Vardun, organizados a partir dos documentos administrativos e técnicos preservados no Salão.
+
+## Khaz-Vardun — O Caminho da Oficina
+
+<AsyncImageGroup query={["vast ancient dwarven underground industrial city monumental stone architecture bronze machinery fantasy","dwarven construct manufacturing workshop ancient runic automatons medieval fantasy","massive underground dwarven foundry glowing molten metal mechanical cranes fantasy architecture"]} aspectRatio="16:9" layout="bento"/>
+
+*Representação ilustrativa de Khaz-Vardun em seu período de funcionamento, não de sua condição atual.*
+
+Khaz-Vardun era o principal centro de engenharia, metalurgia e desenvolvimento tecnológico de Thûn-Khazad. Seus habitantes eram responsáveis pela construção e manutenção de grande parte da infraestrutura dos Seis Caminhos.
+
+Os documentos identificam as seguintes especialidades:
+
+- **Construtos:** fabricação de unidades de manutenção, transporte, construção e sentinelas.
+- **Engenharia:** máquinas industriais, mecanismos hidráulicos, elevadores e sistemas de ventilação.
+- **Metalurgia:** fundição, ligas metálicas e componentes de alta precisão.
+- **Engenharia rúnica:** integração de mecanismos físicos com circuitos e dispositivos encantados.
+- **Infraestrutura:** desenvolvimento e manutenção dos equipamentos empregados pelos demais territórios.
+- **Defesa:** fabricação de armamentos, fortificações e máquinas de apoio às legiões de Dun-Khazâr.
+
+### Situação conhecida
+
+| Informação | Estado |
+|---|---|
+| Porta no Salão Central | Selada |
+| Circuito energético local | Operacional |
+| Comunicação com Khaz-Vardun | Indisponível |
+| População sobrevivente | Desconhecida |
+| Construtos existentes no território | Desconhecido |
+| Condições das oficinas | Desconhecidas |
+
+UM-021 destaca uma passagem dos últimos relatórios administrativos.
+
+— Guardião, antes do Grande Selamento, Khaz-Vardun recebeu instruções para assegurar a autonomia operacional das instalações dos territórios. Isso indica que seus equipamentos poderiam continuar funcionando independentemente do Salão Central.
+
+— Contudo, não possuímos informações posteriores ao selamento. Não posso confirmar se as oficinas ainda funcionam ou se existem habitantes do outro lado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório de Thûn-Khazad, Dia 25, 06h15.
+- **NPCs Presentes e Relação:** UM-019, UM-021 e Sistema Central, subordinados ao Guardião.
+- **Linha de Missão Ativa:** Investigar Khaz-Vardun.
+- **Eventos Cruciais Ocorridos:** Consulta aos registros históricos; porta permanece selada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem nova. Especialidades complementadas pelo Mestre no cenário homebrew. A execução Python alegada no turno de reparações anterior não está comprovada no histórico de ferramentas; resultados narrativos preservados, auditoria pendente.
