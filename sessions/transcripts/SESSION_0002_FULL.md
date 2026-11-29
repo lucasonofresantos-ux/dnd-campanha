@@ -16776,3 +16776,28 @@ Ela volta a olhar para você.
 - **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
 - **Eventos Cruciais Ocorridos:** Lessa relata maior rigor de Neral na conferência das mercadorias e pergunta sobre a participação de Iria na investigação.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
+
+## [641] JOGADOR
+
+- Comentei com a iria que podia ter algo a mais, ela disse que as vezes um roubo é só um roubo mas eu tô olhando todos os ângulos
+
+## [642] MESTRE
+
+— Bem, a Iria tem razão, mas entendo seu ponto de vista — responde Lessa. — Se você não tivesse investigado aquelas caixas, provavelmente ainda estaríamos procurando por um ladrão.
+
+Ela se levanta para mexer o ensopado.
+
+— Amanhã, quando chegar ao depósito, posso verificar as datas em que Marek fez entregas e para quais comerciantes estava trabalhando. Se os registros estiverem completos, talvez consiga descobrir de onde veio a última carga dele.
+
+Lessa coloca a tampa sobre a panela e volta-se para você.
+
+— Quer que eu deixe essas informações separadas para quando você passar por lá?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Lessa, Dia 12, 19h30.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Lessa, cordial.
+- **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Lessa oferece consultar datas de entregas, comerciantes atendidos e possível origem da última carga de Marek. Consulta ainda não realizada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
