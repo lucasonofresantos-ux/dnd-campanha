@@ -17462,3 +17462,34 @@ Ele passa a mão sobre um dos rolos de linho.
 - **Linha de Missão Ativa:** Investigar Marek, Berric e a doença de Elna.
 - **Eventos Cruciais Ocorridos:** Oswin afirma comprar tecidos já tingidos e desconhecer a composição dos corantes. Nenhuma relação com a doença comprovada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
+
+
+## [691] JOGADOR
+
+- É o incomum mas de qualquer forma quando comprar pergunte e garanta que não usem chumbo, isso dá um problema, e senhor Oswin aqui 5 pratas pelo seu tempo e por favor não comente com ninguém sobre nossa conversa
+
+## [692] MESTRE
+
+Oswin olha para as cinco moedas de prata e ergue as sobrancelhas, surpreso.
+
+— Ora, não precisava pagar pelas minhas respostas, senhor River. Mas agradeço a gentileza. Vou perguntar aos fornecedores sobre as tinturas na próxima remessa.
+
+Ele recolhe as moedas e baixa o tom de voz.
+
+— Quanto à nossa conversa, pode ficar tranquilo. Não tenho motivo para sair comentando os assuntos de quem me procura. Espero que encontre aquilo que está procurando.
+
+Oswin agradece com um aceno de cabeça e retoma a organização dos tecidos. As bancas vizinhas começam a receber os primeiros fregueses, e a praça ganha movimento aos poucos.
+
+**Pagamento:** 5 PP.
+
+**Saldo atual:** 72 PO, 5 PP e 1 PC.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Praça do mercado, banca de Oswin, Dia 13, 07h19.
+- **NPCs Presentes e Relação:** Oswin, cordial e agradecido.
+- **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa após as 08h.
+- **Eventos Cruciais Ocorridos:** Oswin recebeu cinco moedas de prata, comprometeu-se a manter a conversa em sigilo e a questionar seus fornecedores sobre as tinturas.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | Inspiração Heroica disponível.
+- **Recursos financeiros:** 72 PO, 5 PP e 1 PC.
