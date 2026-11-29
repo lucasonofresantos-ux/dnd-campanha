@@ -17140,3 +17140,26 @@ Alda aparece atrás do balcão, usando um avental.
 - **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa após as 8h.
 - **Eventos Cruciais Ocorridos:** Alda oferece café da manhã por 1 PP. Compra ainda não realizada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Descansado.
+
+## [665] JOGADOR
+
+- quero, quero sim, e aqui 1 prata, não vou negar nunca um café da manhã desse
+
+## [666] MESTRE
+
+— Assim que eu gosto! Um homem que sabe apreciar uma boa refeição — responde Alda, recebendo a peça de prata.
+
+Poucos minutos depois, ela traz um prato com dois ovos fritos, fatias de carne defumada, queijo, pão quente e uma caneca de chá de ervas.
+
+— Pronto! Assim terá forças para trabalhar o dia inteiro. Está pensando em ir caçar novamente ou vai trabalhar na ferraria hoje?
+
+Lá fora, o povoado ainda está mergulhado na escuridão. A hospedagem começa lentamente a despertar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 04h45.
+- **NPCs Presentes e Relação:** Alda, amistosa.
+- **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa após as 8h.
+- **Eventos Cruciais Ocorridos:** Café da manhã servido e pago por 1 PP; consumo ainda não declarado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 0 PP e 1 PC. Descansado.
