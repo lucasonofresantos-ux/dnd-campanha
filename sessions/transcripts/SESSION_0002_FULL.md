@@ -18083,3 +18083,47 @@ Iria continua registrando o depoimento.
 - **Eventos Cruciais Ocorridos:** Localização do caderno revelada; busca ordenada. Berric atribui a Marek a ideia de cobrar dívidas mediante favores.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Teste ativo:** Intuição 26.
+
+
+## [725] JOGADOR
+
+- Obrigado Berric, isso foi muito útil
+
+Saimos
+
+- Iria busque pessoalmente o caderno, sabia que aí tinha mais coisa
+
+## [726] MESTRE
+
+Berric faz um breve aceno de cabeça.
+
+— Só espero que minha colaboração seja levada em consideração.
+
+Iria chama o vigia, que conduz o prisioneiro de volta à cela. Vocês retornam à sala principal da Vigília, onde ela guarda o depoimento junto às cópias que você trouxe.
+
+— Confesso, Eron, que inicialmente achei que fosse apenas um furto cometido por oportunismo. Agora temos uma operação envolvendo empréstimos, informações comerciais e pelo menos um possível roubo na estrada.
+
+Ela recolhe as chaves dos pertences de Berric e prende a espada à cintura.
+
+— Vou pessoalmente buscar esse caderno, acompanhada de dois vigias. Também quero verificar as denúncias anteriores e ouvir os três devedores que ele mencionou. Por enquanto, prefiro que o nome de Marek não circule pelo povoado.
+
+Iria olha para você com um discreto sorriso.
+
+— Fez um excelente trabalho, Eron. Aquela sua insistência em puxar todos os fios acabou valendo a pena. Quer me acompanhar na busca?
+
+**Experiência adquirida: +100 XP** pela investigação substantiva e obtenção da confissão sobre a operação criminosa.
+
+**Nível 3 — Ladino 1 / Artífice 2**
++100 XP
+1.550 / 2.700 XP
+Faltam 1.150 XP para o nível 4.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Posto da Vigília, Dia 13, 09h50.
+- **NPCs Presentes e Relação:** Iria, confiança reforçada; Berric, novamente encarcerado.
+- **Linha de Missão Ativa:** Recuperar o caderno, identificar Marek e os demais envolvidos.
+- **Eventos Cruciais Ocorridos:** Interrogatório concluído. Iria decidiu conduzir pessoalmente a busca.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Teste ativo:** Intuição 26 encerrada com o interrogatório.
