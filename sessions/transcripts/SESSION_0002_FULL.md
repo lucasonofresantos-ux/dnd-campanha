@@ -18305,3 +18305,57 @@ Aguardando sua rolagem ou autorização para rolar automaticamente.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP.
 - **Dinheiro:** 86 PO, 5 PP e 1 PC.
 - **Serviços concluídos:** 0/9.
+
+
+## [739] JOGADOR
+
+Pode rolar e utilizar oque precisar até terminar os trabalhos
+
+## [740] MESTRE
+
+Você organiza suas ferramentas, conjura **Orientação** antes de cada etapa e começa a trabalhar ao lado de Durnak. As condições favoráveis da ferraria permitem realizar os três testes com vantagem.
+
+**1. Reparação das duas enxadas**
+Destreza (Ferreiro) — 2d20kh1+7 + 1d4
+[2 descartado, 7 mantido] + 7 + 4 = 18
+Você recupera as lâminas e reforça os encaixes dos cabos. Ambas ficam funcionais.
+
+**2. Afiação da foice**
+Destreza (Ferreiro) — 2d20kh1+7 + 1d4
+[5 mantido, 1 descartado] + 7 + 3 = 15
+Você elimina as irregularidades da lâmina e recupera seu fio.
+
+**3. Fabricação das seis dobradiças**
+Destreza (Ferreiro) — 2d20kh1+7 + 1d4
+[11 descartado, 20 mantido] + 7 + 1 = 28
+As seis dobradiças ficam uniformes, resistentes e com excelente acabamento.
+Todos os dados foram efetivamente sorteados em Python, utilizando secrets.randbelow().
+
+Por volta do meio-dia, Durnak interrompe o trabalho para servir um almoço de carne ensopada, batatas, pão e cerveja. Depois da refeição, vocês retornam à forja.
+
+**Dia 13 — 13h50**
+
+Durnak examina as dobradiças, movimentando seus pinos.
+
+— Muito bom, Eron. Essas aqui vão durar muitos anos. Está ficando difícil encontrar defeito no seu trabalho!
+
+Ele entrega as duas moedas de ouro combinadas.
+
+Serviços concluídos: 9/9
+Pagamento: +2 PO
+Saldo atual: 88 PO, 5 PP, 1 PC
+Espaços de magia: 2/2
+
+— Pretende ir caçar agora? — pergunta o anão, enquanto organiza a bancada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Ferraria de Durnak, Dia 13, 13h50.
+- **NPCs Presentes e Relação:** Durnak, amistoso e satisfeito com o trabalho.
+- **Linha de Missão Ativa:** Investigação de Marek sob responsabilidade da Vigília.
+- **Eventos Cruciais Ocorridos:** Nove peças concluídas, almoço consumido e pagamento recebido.
+- **Condições do Jogador:** 30/30 PV | CA 16 | Alimentado.
+- **Experiência:** 1.550/2.700 XP.
+- **Dinheiro:** 88 PO, 5 PP e 1 PC.
+- **Inspiração Heroica:** Disponível.
