@@ -19965,3 +19965,28 @@ Ela guarda as moedas e aponta para a cozinha.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 81 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Estado estruturado ainda pendente de sincronização.
+
+## [821] JOGADOR
+
+- Eu tenho que sair às 5 da manhã vou ficar responsável pela execução da reforma da estrada, então as 4 pode ser?
+
+(O cavalo eu devolvi ou trouxe para frente da estalagem?)
+
+## [822] MESTRE
+
+Alda sorri, impressionada.
+
+— Então é você quem vai comandar a reforma da estrada? Que boa notícia! Às quatro pode ser, sim. Deixo o café preparado com ovos, pão, queijo e alguma carne. Assim você sai bem alimentado.
+
+**Sobre o cavalo:** a devolução dos cavalos emprestados não foi explicitamente narrada. Portanto, eles permanecem no pátio da administração, onde você e Borin desmontaram. Você veio a pé até a estalagem. Não trouxe nenhum cavalo consigo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 14, 18h04.
+- **NPCs Presentes e Relação:** Alda, amistosa.
+- **Linha de Missão Ativa:** Reforma da estrada do litoral.
+- **Eventos Cruciais Ocorridos:** Café combinado para 04h00; encontro com Borin às 05h00. Cavalos no pátio da administração, devolução formal não confirmada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 81 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem ou despesa adicional. Localização dos cavalos adjudicada pelo Mestre a partir da última cena; estado estruturado pendente de sincronização.
