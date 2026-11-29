@@ -620,3 +620,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h53 — [656] Alda relata viagens comerciais ao litoral de várias noites e oferece consultar carreteiros sobre rota e duração. Porto específico e distância exata não estabelecidos.
 
 - Dia12 19h56 — [658] Alda consulta viajantes sobre o porto mais próximo; estimativa testemunhal de quatro dias de carroça em boas condições pela estrada comercial, nome e distância em quilômetros ainda desconhecidos.
+
+- Dia12 19h57 — [660] Eron manifesta intenção de permanecer no povoado; Alda reage favoravelmente e relata elogios de Durnak ao trabalho de Eron. Jantar servido, banho mediante aviso.
