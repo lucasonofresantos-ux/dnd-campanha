@@ -15789,3 +15789,32 @@ Elna observa atentamente seu trabalho.
 - **Linha de Missão Ativa:** Investigar a origem da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Natureza 23 e Medicina 23; preparados identificados, sem toxicidade evidente. Causa da doença não confirmada.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC. Nenhum espaço de magia consumido.
+
+## [575] JOGADOR
+
+- Um pouco mas parece estar tudo certo, condiz com oque foi falado o primeiro é tomilho, verbasco e hortelã, trata tosse e desconforto respiratório, o segundo é raiz de alcaçuz, casca de salgueiro de onde vem o gosto amargo e folhas de tanchagem, para aliviar dores, febre e irritação respiratória. Tudo certo, era só curiosidade e qual o nome da curandeira? Ela que trata todos aqui da cidade?
+
+## [576] MESTRE
+
+— Olma Ramo. É ela quem cuida da maioria dos doentes aqui no Pouso. Tem uma botica perto da segunda fonte, a Casa das Ervas. Também atende gente das propriedades rurais quando precisam.
+
+Você reconhece o nome. Foi justamente com Olma que comprou o kit de curandeiro, o unguento e as ataduras utilizados no tratamento da loba ferida.
+
+Elna começa a guardar os embrulhos.
+
+— É uma mulher muito competente. Conheço-a há anos. Quando a doença é mais grave do que ela consegue tratar, costuma recomendar que procuremos ajuda em outros povoados. Felizmente, não precisei disso.
+
+Tavin aproxima uma cadeira da mesa.
+
+— Foi diretamente com ela que comprei os remédios, Eron. Se quiser conversar com a Olma, acho que ela ainda deve estar na botica, embora já esteja perto da hora de fechar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Tavin e Elna, Dia 12, 18h02.
+- **NPCs Presentes e Relação:** Elna e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar a origem da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Olma Ramo identificada como responsável pelos preparados. Tavin afirma ter comprado diretamente dela.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+**Correção de auditoria:** os d4 de Orientação do turno anterior não tiveram execução Python comprovada. Os resultados narrativos permanecem registrados, sem nova rolagem.
