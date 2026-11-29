@@ -15346,3 +15346,61 @@ Ao chegar, você encontra Tavin próximo à entrada do depósito, empilhando alg
 - Linha de Missão Ativa: Apurar a origem e a data da dívida com Berric.
 - Eventos Cruciais Ocorridos: Tavin localizado.
 - Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [545] JOGADOR
+
+(Me lembra de como vim parar aqui por favor)
+
+## [546] MESTRE
+
+**Fora da interpretação — resumo da investigação atual.**
+
+Você está no depósito de Neral e Lessa porque Iria, da Vigília, pediu sua ajuda para investigar uma possível ligação entre dois crimes.
+
+### 1. O caso das caixas roubadas
+
+Você investigou o desaparecimento de duas caixas de mercadorias do depósito de Neral e descobriu que:
+
+- Tavin tinha uma dívida particular com Berric.
+- Berric ofereceu quitar essa dívida em troca das duas caixas.
+- Você recuperou as caixas e entregou Berric e as mercadorias à Vigília.
+- Após concluir o serviço, você sugeriu a Iria que verificasse outras ocorrências de roubo, pois Berric poderia já ter utilizado esse método anteriormente.
+
+### 2. A descoberta de Iria
+
+Hoje, depois de resolver o problema das ovelhas desaparecidas, caçar algumas lebres e negociar sua estadia com Alda, você passou na ferraria de Durnak, onde havia um recado de Iria.
+
+Ela encontrou uma ocorrência registrada **três semanas antes do caso de Neral**, envolvendo outro comerciante:
+
+- Quatro caixas foram recebidas, mas na manhã seguinte restavam apenas três.
+- A fechadura estava intacta.
+- O encarregado declarou que um carreteiro voltou depois do fechamento e disse que precisava acertar uma conta com ele.
+- O nome desse carreteiro não foi registrado.
+
+Existe, portanto, uma possível semelhança com o método utilizado por Berric, mas ainda não há confirmação de que seja a mesma pessoa.
+
+### 3. O que você precisa descobrir agora
+
+Iria pediu que você conversasse novamente com Tavin para descobrir:
+
+- Quando contraiu a dívida com Berric.
+- Por qual motivo precisou do dinheiro.
+- Quais palavras Berric utilizou ao emprestar o dinheiro.
+- Se havia testemunhas do acordo.
+
+Iria pediu que você **não mencionasse a ocorrência anterior**, para não influenciar o depoimento de Tavin.
+
+### Cena atual
+
+Tavin está diante de você, junto às caixas do depósito, e acabou de perguntar:
+
+— Ah, Eron! Aconteceu alguma coisa?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Depósito de Neral e Lessa, Dia 12, 17h25.
+- NPCs Presentes e Relação: Tavin, conhecido da investigação anterior.
+- Linha de Missão Ativa: Investigar a dívida com Berric.
+- Eventos Cruciais Ocorridos: Nenhum novo; apenas recapitulação.
+- Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+Nenhum avanço de tempo ou consumo de recursos.
