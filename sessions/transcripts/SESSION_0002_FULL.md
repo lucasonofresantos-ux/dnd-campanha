@@ -21673,3 +21673,48 @@ O sistema faz uma breve pausa.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Quantidades e percentuais adjudicados pelo Mestre para o cenário homebrew; zero habitantes registrados não comprova ausência de sobreviventes.
+
+## [901] JOGADOR
+
+- Abra o caminho quero primeiro corrigir a distribuição energética e sistemas de segurança e tente ativar os construtors em repouso
+
+## [902] MESTRE
+
+— Autorização recebida, Guardião. Iniciando abertura controlada do Caminho de Khaz-Vardun. Os outros cinco Caminhos e todos os acessos exteriores permanecerão selados.
+
+O Sistema Central sincroniza os mecanismos com o terminal remoto. Lentamente, a monumental porta de pedra se abre, revelando um corredor de aproximadamente cinquenta metros, iluminado por inscrições rúnicas.
+
+Do outro lado, duas sentinelas anãs de bronze aguardam imóveis. Ao reconhecerem sua autoridade, afastam-se da passagem.
+
+## Dia 25 — 07h12 | Entrada de Khaz-Vardun
+
+<AsyncImage query="ancient underground dwarven industrial fortress entrance enormous stone pillars bronze automaton guardians dim amber runes fantasy" aspectRatio="16:9"/>
+
+O Sistema Administrativo da Oficina manifesta-se em anão:
+
+— Bem-vindo a Khaz-Vardun, Guardião. As dezoito unidades operacionais de construção e manutenção serão mobilizadas conforme suas prioridades.
+
+— Iniciaremos o diagnóstico das 104 unidades em repouso em grupos, evitando sobrecarregar a distribuição energética.
+
+| Prioridade | Serviço | Estado inicial |
+|---|---|---|
+| 1 | Distribuição energética | 74% |
+| 2 | Sistemas de segurança | 88% |
+| 3 | Reativação dos construtos | 104 aguardando diagnóstico |
+
+Uma unidade de manutenção aproxima-se do outro lado da passagem.
+
+— Guardião, posso conduzi-lo ao distribuidor energético principal. Identificamos três setores com alimentação irregular e dois circuitos isolados por segurança. Recomendo começar por eles.
+
+O caminho está aberto para sua passagem, mas os construtos não estão autorizados a atravessar para o Salão Central sem sua permissão.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Limiar do Caminho de Khaz-Vardun, Dia 25, 07h12.
+- **NPCs Presentes e Relação:** Dois sistemas administrativos, duas sentinelas e uma unidade de manutenção, cooperativos.
+- **Linha de Missão Ativa:** Recuperar energia e segurança de Khaz-Vardun; diagnosticar construtos em repouso.
+- **Eventos Cruciais Ocorridos:** Caminho aberto de forma controlada; cinco demais Caminhos selados; diagnóstico de reativação ordenado, resultados pendentes.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária nesta abertura autorizada. Travessia pessoal ainda não narrada como concluída; reparos não iniciados pelo personagem. Tempo, sentinelas e avarias específicas adjudicados pelo Mestre.
