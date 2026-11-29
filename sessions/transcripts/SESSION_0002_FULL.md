@@ -18760,3 +18760,41 @@ Não observa ferimentos aparentes em Iria ou nos dois vigias. Ninguém demonstra
 
 Os valores 18 e 20 foram interpretados como faces naturais informadas pelo jogador. Nenhum sorteio adicional.
 Nota de auditoria: não consta execução Python comprovada nas duas interações anteriores; preservar narrativa e resultados anteriores sem rerrolagem.
+
+
+## [759] JOGADOR
+
+Saio da janela e entro pelo portão puxando a égua
+
+- Iria na próxima trás uns dois pombos se for demorar para avisar que está bem
+
+## [760] MESTRE
+
+**Dia 13 — 19h25 | Entreposto leste**
+
+Você retorna até a égua e a conduz pelo portão. Um dos vigias ouve os cascos no pátio e abre a porta do galpão. Ao reconhecê-lo, chama Iria.
+
+Ela aparece à porta, surpresa com sua presença. Ao ouvir seu comentário sobre os pombos, solta uma breve risada.
+
+— Pelos deuses, Eron! Veio até aqui para saber se estou bem?
+
+Ela cruza os braços, sorrindo.
+
+— Estamos todos inteiros. Encontramos algumas irregularidades nos registros das cargas e resolvi prolongar a diligência. Admito que deveria ter mandado um dos homens avisar ao posto.
+
+Iria observa a égua emprestada.
+
+— Pelo jeito, já estavam preocupados conosco lá no povoado. E quanto aos pombos... vou considerar a sugestão.
+
+— Já jantou? Temos pão, queijo e um pouco de carne seca aqui.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Pátio do entreposto leste, Dia 13, 19h25.
+- **NPCs Presentes e Relação:** Iria e vigias, aliados e amistosos.
+- **Linha de Missão Ativa:** Segurança de Iria confirmada; investigação de Marek em andamento pela Vigília.
+- **Eventos Cruciais Ocorridos:** Iria informa que toda a patrulha está bem e que a diligência foi prolongada. Égua recuperada e presente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária.
