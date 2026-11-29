@@ -17604,3 +17604,54 @@ Ela mantém o livro aberto diante de você.
 - **Linha de Missão Ativa:** Investigar a associação entre Marek e Berric.
 - **Eventos Cruciais Ocorridos:** Identificadas três entregas de Marek, incluindo tecidos destinados a Oswin. Lessa relata uma conversa entre os carreteiros no dia da última conferência das caixas roubadas.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+
+
+## [701] JOGADOR
+
+- Ah quero sim e se permitir vou fazer uma cópia
+
+Pode rolar e utilizar oque for necessário
+
+## [702] MESTRE
+
+— Claro, Eron. Só peço que não retire nenhuma página do livro. Pode fazer suas anotações aqui mesmo.
+
+Lessa disponibiliza papel, pena e tinta e continua organizando os documentos ao seu lado. Você utiliza **Orientação** antes de examinar minuciosamente os registros, cruzando datas, mercadorias, destinatários e anotações de recebimento.
+
+**Teste de Investigação** — Sucesso
+
+1d20 + 6 + 1d4 (Orientação)
+
+17 + 6 + 4 = 27
+
+Rolagem executada em Python com secrets.randbelow().
+
+Além das informações apresentadas por Lessa, você identifica alguns detalhes adicionais nos documentos.
+
+| Registro | Informação encontrada |
+|---|---|
+| Dia 4 — Ferragens | Recebimento regular, sem divergências anotadas. |
+| Dia 6 — Tecidos de Oswin | Dois fardos recebidos. Há uma anotação de entrega parcial da encomenda. |
+| Dia 8 — Cereais e sal | Marek consta como transportador, não como proprietário da mercadoria. |
+| Dia 8 — Estoque de Neral | As duas caixas posteriormente roubadas estavam presentes na conferência. |
+| Dias 9 a 13 | Nenhuma nova entrega registrada em nome de Marek neste depósito. |
+
+A anotação sobre a entrega parcial dos tecidos chama atenção: Oswin recebeu mercadorias no sexto dia, mas ainda aguardava o restante da encomenda.
+
+Você copia os registros relevantes, incluindo as datas, os destinatários e as referências comerciais.
+
+— Conseguiu encontrar alguma coisa interessante? — pergunta Lessa, enquanto fecha outro livro.
+
+**Horário atual: 09h05.**
+
+**Inventário adquirido:** cópia dos registros comerciais referentes a Marek e à conferência das caixas roubadas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Depósito de Neral Voss, Dia 13, 09h05.
+- **NPCs Presentes e Relação:** Lessa, cooperativa e prestativa; Neral, amistoso.
+- **Linha de Missão Ativa:** Investigar Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Identificada entrega parcial dos tecidos de Oswin. Documentos copiados com autorização.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Recursos mágicos:** 2/2 espaços de magia; Orientação é um truque, sem consumo de espaço.
