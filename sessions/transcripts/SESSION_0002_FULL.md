@@ -15712,3 +15712,30 @@ Tavin permanece calado, acompanhando a conversa.
 - **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Elna identifica Oswin, comerciante de tecidos, e relata contato com lã marrom. Nenhuma compra, alimento ou bebida oferecida na banca; nenhuma ligação comprovada com a doença.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [571] JOGADOR
+
+- Ah senhora tem as ervas que a curandeira te passou no começo e depois? Sobrou alguma coisa? E por favor o chá de hortelã
+
+## [572] MESTRE
+
+— Claro, entre, senhor Eron.
+
+Elna serve o chá de hortelã em uma caneca de cerâmica e coloca-a sobre a mesa. Em seguida, abre um pequeno armário de madeira e retira dois embrulhos de pano, amarrados com barbante.
+
+— Estes são os que sobraram. O primeiro era para preparar uma infusão, que eu tomava pela manhã e à noite. O segundo foi o que Tavin trouxe quando minha febre não passava. Era bem mais amargo que o primeiro.
+
+Ela desamarra os embrulhos diante de você. O primeiro contém folhas secas e pequenas flores amareladas. O segundo contém fragmentos de raízes, folhas trituradas e pedaços de casca escura. Ambos possuem aromas distintos.
+
+— Guardei porque talvez precisasse deles novamente. Quer examiná-los?
+
+**Você pode realizar um teste de Inteligência (Natureza) para tentar identificar os ingredientes ou Sabedoria (Medicina) para avaliar suas possíveis propriedades medicinais.**
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Tavin e Elna, Dia 12, 17h55.
+- **NPCs Presentes e Relação:** Elna e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Elna disponibilizou sobras dos dois preparados da curandeira e serviu chá de hortelã. Ingredientes ainda não identificados.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
