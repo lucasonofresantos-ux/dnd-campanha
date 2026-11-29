@@ -17213,3 +17213,30 @@ O sol já ilumina os telhados do povoado. O movimento nas ruas aumenta, e os com
 - **Linha de Missão Ativa:** Conversar com Oswin e consultar Lessa após as 8h.
 - **Eventos Cruciais Ocorridos:** Café da manhã consumido; Eron auxilia Alda voluntariamente nos afazeres da hospedagem e recebe uma oferta de chá gratuito.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC. Alimentado e descansado.
+
+## [671] JOGADOR
+
+- Alda obrigado minha amiga, aceito o chá e já vou indo
+
+Vou até a banca do Oswin
+
+## [672] MESTRE
+
+— Eu que agradeço, Eron. Tenha um bom dia! — responde Alda.
+
+Você toma o chá e segue até a praça do mercado. O frio da manhã ainda é perceptível, e os comerciantes descarregam caixas e cestos enquanto montam suas bancas.
+
+Por volta das 7h10, você encontra Oswin. É um homem de meia-idade que está organizando rolos de tecido sobre um balcão de madeira. Há peças de linho, lã de diferentes tonalidades e alguns tecidos tingidos de azul e verde.
+
+Ao perceber sua aproximação, ele interrompe o trabalho.
+
+— Bom dia, senhor! Procurando tecido para alguma encomenda? Ainda estou organizando a mercadoria, mas fique à vontade para olhar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Praça do mercado, banca de Oswin, Dia 13, 07h10.
+- **NPCs Presentes e Relação:** Oswin, cordial; comerciantes nas bancas vizinhas.
+- **Linha de Missão Ativa:** Conversar com Oswin e consultar Lessa após as 8h.
+- **Eventos Cruciais Ocorridos:** Chá consumido gratuitamente; Eron encontra Oswin montando a banca.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC. Alimentado e descansado.
