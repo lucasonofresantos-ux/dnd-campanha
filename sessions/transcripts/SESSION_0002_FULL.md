@@ -19076,3 +19076,35 @@ Alda retorna ao balcão. A lareira crepita, e as conversas dos clientes continua
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Jantar, banho e descanso ainda não concluídos. A execução Python alegada no turno [774] não está comprovada; resultado narrativo preservado sem rerrolagem.
+
+
+## [779] JOGADOR
+
+- Boa noite as estradas estão tão ruins assim?
+
+## [780] MESTRE
+
+**Dia 13 — 20h27 | Hospedagem de Alda**
+
+Um dos carreteiros vira-se em sua direção.
+
+— Boa noite, companheiro! A estrada principal ainda está razoável. O problema são os caminhos mais baixos, perto dos rios. A chuva nas montanhas está fazendo os cursos d'água subirem, mesmo sem chover muito por aqui.
+
+Outro carreteiro, de barba grisalha, acrescenta:
+
+— Ontem ajudei a desatolar uma carroça na estrada do litoral. Perdemos quase duas horas. E há trechos onde as rodas afundam até os cubos.
+
+O primeiro homem toma um gole de cerveja.
+
+— Está pensando em viajar? Vai a cavalo ou de carroça?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 20h27.
+- **NPCs Presentes e Relação:** Alda, amiga; três carreteiros, receptivos.
+- **Linha de Missão Ativa:** Investigação de Marek pela Vigília.
+- **Eventos Cruciais Ocorridos:** Relatos de elevação dos rios e atoleiros na estrada do litoral.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Informações provenientes dos relatos dos carreteiros, ainda não verificadas pessoalmente.
