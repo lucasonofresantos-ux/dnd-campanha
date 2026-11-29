@@ -619,3 +619,6 @@ Dia12 19h05: três cervejas na hospedagem de Alda por 12 PC (4 PC cada, preço a
 
 ## Adendo [830] — Dia23 18h25
 30/30 PV, CA16, nível3 Ladino1/Artífice2, 1650/2700 XP, 129 PO 8 PP 8 PC, 2/2 espaços, 4/4 Magia de Funileiro, 3d8, inspiração disponível, sem condições. Oito noites pagas por 9PO e uma extra por 1PO4PP usufruídas até manhã23; noite23 não contratada. Ferramentas e cavalos emprestados devolvidos; nenhum item da obra apropriado. Gratificação pendente. Consultar transcrição para mudanças intermediárias anteriores não consolidadas.
+
+
+- [834] Dia23 18h28: recebe gratificação de 20 PO dos comerciantes por meio de Harlan. Saldo 149 PO, 8 PP e 8 PC; XP e PV inalterados.
