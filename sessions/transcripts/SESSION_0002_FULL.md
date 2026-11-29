@@ -16670,3 +16670,30 @@ Tavin bate à porta. Pouco depois, Lessa abre, usando um avental e segurando um 
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
 
 **Dados:** execução direta em Python confirmada; não foi utilizado o arquivo do rolador do repositório.
+
+## [633] JOGADOR
+
+- Boa noite Lessa só quero conversar um pouco se importa se entrarmos?
+
+## [634] MESTRE
+
+— Boa noite, Eron. Claro, podem entrar. Estava terminando de preparar o jantar.
+
+Lessa abre espaço na porta e indica uma mesa de madeira com quatro cadeiras. A casa é simples, mas bem cuidada. Sobre o fogão, uma panela de ensopado borbulha lentamente, espalhando um aroma de cebola e ervas.
+
+— Sentem-se. Aceitam um chá?
+
+Ela pendura o pano de cozinha ao lado do fogão e olha alternadamente para você e Tavin.
+
+— Então, sobre o que querem conversar?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Lessa, Dia 12, 19h26.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Lessa, cordial.
+- **Linha de Missão Ativa:** Identificar o carreteiro.
+- **Eventos Cruciais Ocorridos:** Lessa permite a entrada e oferece chá.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
+
+**Auditoria:** a execução Python da Percepção 18 anterior não está comprovada. Resultado narrativo mantido, sem rerrolagem.
