@@ -21114,3 +21114,35 @@ Alda repousa a mão sobre a mesa.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem ou despesa adicional.
+
+## [875] JOGADOR
+
+- Sim ele sempre exigia que as runas saíssem perfeitas, odeia serviço mal feito kkkkkkkkkkkk
+- Um dia quem sabe, mas agora eu vou dormir quero sair antes do sol minha amiga
+
+## [876] MESTRE
+
+— Pelo jeito, foi com ele que você aprendeu a trabalhar tão bem — responde Alda, sorrindo.
+
+Ela se levanta e recolhe a caneca da mesa.
+
+— Boa noite, Eron. Seu banho está pronto. Deixarei água quente e alguma coisa para comer na cozinha antes do amanhecer. Quanto ao presente, pode deixar comigo.
+
+Você sobe para o quarto número três. A água do banho ainda está quente, as roupas de cama estão limpas e o quarto conserva um pouco do calor da estalagem.
+
+A noite transcorre sem interrupções.
+
+**Dia 24 — 04h00 | Antes do amanhecer**
+
+Você desperta após completar um descanso longo. Do lado de fora, o povoado permanece mergulhado na escuridão. O ar está frio, e os primeiros ruídos vindos da cozinha indicam que Alda já está de pé.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Quarto 3, Estalagem de Alda, Dia 24, 04h00.
+- **NPCs Presentes e Relação:** Alda, amistosa, na cozinha.
+- **Linha de Missão Ativa:** Envio anônimo do mapa para Gruner, pendente de consulta a Harlan.
+- **Eventos Cruciais Ocorridos:** Descanso longo concluído; Eron ainda não saiu da estalagem.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC | 2/2 espaços de magia de 1º círculo | 4/4 usos de Magia de Funileiro.
+
+Nenhuma rolagem ou despesa adicional.
