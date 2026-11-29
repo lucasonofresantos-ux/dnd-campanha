@@ -19866,3 +19866,32 @@ Você permanece no pátio da administração. Ainda resta um pouco de claridade 
 - Condições do Jogador: 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Estado estruturado ainda pendente de sincronização.
+
+## [815] JOGADOR
+
+Vou para a estalagem da Alda
+
+- Alda boa tarde vim negociar
+
+## [816] MESTRE
+
+**Dia 14 — 18h00 | Estalagem de Alda**
+
+Ao entrar na estalagem, você encontra alguns trabalhadores tomando cerveja depois de um dia de serviço. O cheiro de pão fresco e carne assada toma conta do salão.
+
+Alda, atrás do balcão, abre um sorriso ao vê-lo.
+
+— Boa tarde, Eron! Negociar? Ora, o que temos hoje? Trouxe alguma caça ou está querendo acertar mais uma noite de hospedagem?
+
+Ela apoia os braços no balcão, aguardando sua proposta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 14, 18h00.
+- NPCs Presentes e Relação: Alda, amistosa; trabalhadores no salão.
+- Linha de Missão Ativa: Recuperação da estrada do litoral; encontro com Borin amanhã às 05h00.
+- Eventos Cruciais Ocorridos: Início da negociação com Alda; nenhum acordo ou pagamento efetuado.
+- Condições do Jogador: 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Estado estruturado ainda pendente de sincronização.
