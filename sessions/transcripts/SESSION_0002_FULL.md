@@ -18798,3 +18798,37 @@ Iria observa a égua emprestada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária.
+
+
+## [761] JOGADOR
+
+- Aceito mas tenho que voltar até às 22, disse que se não voltasse até lá podiam presumir o pior, e a égua é boa, tenho que devolver ela inteira, e as 20 hrs vão avisar que você demorou
+
+## [762] MESTRE
+
+**Dia 13 — 19h26 | Entreposto leste**
+
+Iria serve um pedaço de pão, queijo e algumas fatias de carne seca, acompanhados de uma caneca de água.
+
+— Às vinte e duas? Pelo visto, se continuarmos demorando, teremos duas equipes de busca vindo atrás de nós! — diz ela, divertida.
+
+Em seguida, assume uma expressão mais séria.
+
+— Ainda preciso conferir alguns documentos. Pretendemos sair daqui por volta das oito e meia. Se você retornar antes, avise ao pessoal do posto que estamos todos bem. Assim evitamos mobilizar homens desnecessariamente.
+
+Ela aproxima uma cadeira da mesa e indica um lugar para você.
+
+— E obrigada por ter vindo, Eron. Sei que não era sua obrigação. É bom saber que alguém se preocupa.
+
+Um dos vigias traz um balde de água para a égua, que permanece no pátio.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entreposto leste, Dia 13, 19h26.
+- **NPCs Presentes e Relação:** Iria, amistosa e agradecida; vigias aliados.
+- **Linha de Missão Ativa:** Investigação de Marek pela Vigília; retorno de Eron ao povoado.
+- **Eventos Cruciais Ocorridos:** Refeição oferecida e aceita; Iria prevê partir às 20h30 e pede que Eron comunique a segurança da patrulha caso retorne primeiro.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Refeição servida, consumo ainda não narrado. Prazo de partida de Iria é estimativa, não garantia.
