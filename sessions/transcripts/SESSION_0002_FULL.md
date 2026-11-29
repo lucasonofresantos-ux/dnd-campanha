@@ -15427,3 +15427,24 @@ Ele solta um breve suspiro.
 - Linha de Missão Ativa: Investigar a dívida com Berric.
 - Eventos Cruciais Ocorridos: Tavin relata que manteve seu emprego.
 - Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [549] JOGADOR
+
+- Ah eu estou com várias coisas na cabeça, mas o Berric é uma delas, fiquei com uma dúvida na cabeça, talvez você possa me ajudar
+
+## [550] MESTRE
+
+Tavin olha brevemente para o interior do depósito e volta sua atenção para você.
+
+— Berric? Espero que aquele desgraçado não tenha causado mais problemas. Mas pode perguntar, Eron. Depois do que você fez por mim, é o mínimo que posso fazer.
+
+Ele se encosta numa das caixas, aguardando sua pergunta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Depósito de Neral e Lessa, Dia 12, 17h26.
+- NPCs Presentes e Relação: Tavin, agradecido e disposto a conversar.
+- Linha de Missão Ativa: Investigar a origem da dívida com Berric.
+- Eventos Cruciais Ocorridos: Tavin concorda em responder às perguntas.
+- Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
