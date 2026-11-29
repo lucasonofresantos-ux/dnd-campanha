@@ -21522,3 +21522,36 @@ A porta permanece fechada, e nenhum trânsito foi autorizado.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Resposta remota adjudicada pelo Mestre; população e condições físicas do território permanecem desconhecidas.
+
+## [897] JOGADOR
+
+- Sinceramente eu mantenha todas as saídas bloqueadas ainda estou entendendo por que houve o selamento, digamos que foi encerrado mas ainda estamos em análise tudo bem?
+
+## [898] MESTRE
+
+O Sistema Administrativo de Khaz-Vardun permanece em silêncio por alguns segundos antes de responder, em anão:
+
+— Compreendido, Guardião. Encerramento do Grande Selamento em avaliação administrativa. Restrições de trânsito mantidas até ordem expressa.
+
+— Os protocolos de isolamento territorial permanecerão ativos. Nenhuma passagem será aberta por nossa iniciativa.
+
+O Sistema Central do Salão intervém:
+
+— Guardião, agora que estabelecemos comunicação, podemos solicitar os registros históricos de Khaz-Vardun e compará-los com os nossos. Talvez existam informações preservadas naquele território que perdemos aqui.
+
+A voz remota manifesta-se novamente:
+
+— Posso disponibilizar um relatório das condições atuais de Khaz-Vardun, incluindo o censo populacional, as unidades operacionais, os recursos energéticos e a infraestrutura industrial. Também posso consultar os arquivos referentes ao Grande Selamento.
+
+— Aguardo suas ordens, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão das Seis Portas, diante de Khaz-Vardun, Dia 25, 06h55.
+- **NPCs Presentes e Relação:** Sistema Central, UM-021 e Sistema Administrativo de Khaz-Vardun, cooperativos.
+- **Linha de Missão Ativa:** Investigar o Grande Selamento e a situação de Khaz-Vardun.
+- **Eventos Cruciais Ocorridos:** Isolamento territorial reafirmado; comunicação mantida; relatórios remotos disponíveis para solicitação.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Nenhuma porta aberta. Disponibilidade de consulta não confirma a integridade ou atualidade dos arquivos.
