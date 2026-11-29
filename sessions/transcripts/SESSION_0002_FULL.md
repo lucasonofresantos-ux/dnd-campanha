@@ -20067,3 +20067,36 @@ Hoje começa o primeiro dia de execução da reforma da estrada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 81 PO, 7 PP e 8 PC.
 
 Horários e cardápio definidos pelo Mestre. Nenhuma nova despesa ou rolagem. Estado estruturado ainda pendente de sincronização.
+
+## [827] JOGADOR
+
+- Obrigado Alda, vou comer e esperar eles chegarem
+
+## [828] MESTRE
+
+— De nada, Eron. Se precisar de mais pão ou chá, é só pedir.
+
+Você termina o café da manhã tranquilamente, enquanto Alda organiza o salão e prepara os alimentos para os demais hóspedes.
+
+**Dia 15 — 04h55 | Frente da estalagem**
+
+Borin chega conduzindo dois cavalos, acompanhados de Harlan, que traz uma carroça com ferramentas e materiais. Algumas lanternas iluminam a rua ainda escura.
+
+— Bom dia, Eron! — cumprimenta Borin. — Os homens da escavação e os carpinteiros estão se reunindo no pátio da administração. As ferramentas estão separadas para fazermos o controle de retirada, como combinamos ontem.
+
+Harlan acrescenta:
+
+— Também teremos alimentação no local da obra. Podemos organizar o transporte agora.
+
+Borin entrega-lhe as rédeas de um dos cavalos e aguarda suas instruções.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Frente da estalagem, Dia 15, 04h55.
+- **NPCs Presentes e Relação:** Borin e Harlan, colaboradores da obra.
+- **Linha de Missão Ativa:** Reforma da estrada do litoral — primeiro dia de execução.
+- **Eventos Cruciais Ocorridos:** Café consumido; cavalo disponibilizado; equipes em mobilização; retirada formal das ferramentas ainda pendente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 81 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem ou despesa adicional. Mobilização e horário definidos pelo Mestre; estado estruturado pendente de sincronização.
