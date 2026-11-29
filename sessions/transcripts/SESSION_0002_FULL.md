@@ -21555,3 +21555,121 @@ A voz remota manifesta-se novamente:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Nenhuma porta aberta. Disponibilidade de consulta não confirma a integridade ou atualidade dos arquivos.
+
+## [899] JOGADOR
+
+- Me forneça o relatório por favor e da situação toda estrutura sistema, construtors... Oque puder me atualizar
+
+## [900] MESTRE
+
+— Solicitação recebida, Guardião. Consultando os registros administrativos, industriais e populacionais de Khaz-Vardun.
+
+Durante alguns minutos, as runas do painel se alternam enquanto informações são transmitidas entre os dois sistemas.
+
+— Relatório consolidado disponível. Advirto que parte dos dispositivos de monitoramento permanece indisponível.
+
+## Khaz-Vardun — Relatório operacional
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Energia local</caption>
+      <title size="xl" color="success">Ativa</title>
+    </grid-item>
+    <grid-item>
+      <caption>Comunicação administrativa</caption>
+      <title size="xl" color="success">Restabelecida</title>
+    </grid-item>
+    <grid-item>
+      <caption>População viva registrada</caption>
+      <title size="2xl">0</title>
+    </grid-item>
+    <grid-item>
+      <caption>Acessos territoriais</caption>
+      <title size="xl">Selados</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  **Condições da infraestrutura monitorada**
+  {#each [{n:"Distribuição energética",p:74},{n:"Integridade estrutural",p:91},{n:"Sistemas hidráulicos",p:63},{n:"Ventilação",p:82},{n:"Complexo industrial",p:46},{n:"Linhas de fabricação de construtos",p:28},{n:"Arquivos técnicos",p:79},{n:"Sistemas de segurança",p:88}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        <text weight="medium" size="sm">{r.p}%</text>
+      </row>
+      <box height={8} radius="full" background="surface-tertiary">
+        <box height={8} radius="full" width={`${r.p}%`} background={r.p>=80?"#368568":r.p>=50?"#bd9341":"#b85a48"}/>
+      </box>
+    </box>
+  {/each}
+  <caption>Estimativas do sistema remoto, limitadas aos setores que ainda possuem monitoramento funcional.</caption>
+</card>
+
+## Construtos
+
+— O protocolo de conservação determinou que as unidades essenciais permanecessem em funcionamento e que as demais fossem colocadas em repouso para preservar seus componentes.
+
+<card gap={3}>
+  <title size="2xl" tabularNums={true}>216 unidades registradas</title>
+  <box height={18} direction="row" radius="md" clip={true} gap={0}>
+    {#each [{n:32,c:"#368568"},{n:104,c:"#668fbe"},{n:53,c:"#bd9341"},{n:27,c:"#858585"}] as r}
+      <box background={r.c} width={`${r.n/216*100}%`}/>
+    {/each}
+  </box>
+  {#each [{n:"Operacionais",v:32,c:"#368568"},{n:"Em repouso",v:104,c:"#668fbe"},{n:"Avariados",v:53,c:"#bd9341"},{n:"Sem comunicação",v:27,c:"#858585"}] as r}
+    <row align="center">
+      <box size="11px" radius="sm" background={r.c}/>
+      {r.n}
+      <spacer/>
+      **{r.v}**
+    </row>
+  {/each}
+</card>
+
+| Tipo de unidade | Operacionais | Total registrado |
+|---|---:|---:|
+| Construção e manutenção | 18 | 96 |
+| Transporte de materiais | 6 | 40 |
+| Fabricação industrial | 4 | 32 |
+| Sentinelas | 4 | 48 |
+| **Total** | **32** | **216** |
+
+— As unidades em repouso poderão ser submetidas a diagnóstico e reativação. Não posso garantir que todas estejam em condições de funcionamento.
+
+## Estrutura territorial
+
+<box gap={2}>
+  {#each [{n:"Complexo das Grandes Forjas",d:"Parcialmente operacional. Equipamentos industriais desativados.",s:"Acesso disponível"},{n:"Oficinas de construtos",d:"Bancadas e plataformas de manutenção preservadas.",s:"Reparações necessárias"},{n:"Armazéns industriais",d:"Reservas de metais, ferramentas e componentes. Inventário desatualizado.",s:"Preservados parcialmente"},{n:"Distrito residencial",d:"Nenhuma atividade populacional registrada.",s:"Desocupação não verificada integralmente"},{n:"Arquivo de engenharia",d:"Projetos de máquinas, construtos e infraestrutura rúnica.",s:"Parcialmente acessível"},{n:"Central energética",d:"Funcionamento autônomo em regime de conservação.",s:"Operacional"}] as r}
+    <box border radius="md" padding={3} gap={1}>
+      **{r.n}**
+      {r.d}
+      <caption>{r.s}</caption>
+    </box>
+  {/each}
+</box>
+
+## O Grande Selamento
+
+A voz metálica torna-se intermitente ao consultar os registros mais antigos.
+
+— O último censo válido antecede o Grande Selamento. Não existem registros recentes de atividade biológica da população original. A ausência de registros não permite determinar seu destino.
+
+— A ordem de selamento foi recebida do Salão Central. As instruções determinavam a preservação das instalações, a autonomia energética e a interrupção do trânsito entre territórios.
+
+— A justificativa integral da ordem não consta nos arquivos administrativos disponíveis. Existem documentos históricos que necessitam de recuperação.
+
+O sistema faz uma breve pausa.
+
+— Guardião, Khaz-Vardun possui capacidade industrial recuperável. Com intervenção técnica, poderemos restabelecer a fabricação de componentes e, eventualmente, de novos construtos. Aguardamos suas determinações há muito tempo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão das Seis Portas, Dia 25, 07h05.
+- **NPCs Presentes e Relação:** UM-021, Sistema Central e Sistema Administrativo de Khaz-Vardun, cooperativos.
+- **Linha de Missão Ativa:** Investigar e restaurar Khaz-Vardun; esclarecer o Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Relatório remoto recebido; 216 construtos registrados, 32 operacionais; nenhuma abertura autorizada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Quantidades e percentuais adjudicados pelo Mestre para o cenário homebrew; zero habitantes registrados não comprova ausência de sobreviventes.
