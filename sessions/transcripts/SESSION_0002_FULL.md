@@ -18956,3 +18956,41 @@ São **20h15**, e você está livre para retornar à hospedagem, onde seu jantar
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 D20 natural informado pelo jogador; nenhum sorteio adicional. Pedido de aviso executado conforme intenção anteriormente declarada.
+
+
+## [771] JOGADOR
+
+- Égua é boa, cuide bem dela e confira as ferraduras sempre, é um bom animal e por favor se ela não voltar até às 23 hrs me avise vou estar na estalagem da alda, se estiver dormindo pode mandar me acordar sem problema
+
+Vou para a estalagem da Alda
+
+- Alda tudo bem?
+
+## [772] MESTRE
+
+O vigia acaricia o pescoço da égua.
+
+— Pode deixar, Eron. Vou conferir as ferraduras amanhã cedo. E, se Iria não retornar até as onze, mandarei alguém acordá-lo pessoalmente.
+
+**Dia 13 — 20h22 | Hospedagem de Alda**
+
+O salão está aquecido pela lareira. Alguns trabalhadores conversam enquanto terminam suas refeições. O cheiro de carne assada e ervas frescas domina o ambiente.
+
+Alda sorri ao vê-lo entrar.
+
+— Tudo bem comigo, meu amigo. Mas e você? Encontrou a Iria? Saiu daqui preocupado e acabou demorando bastante.
+
+Ela coloca uma caneca de água sobre sua mesa habitual.
+
+— Seu jantar está pronto. Preparei carne de corço assada com batatas, cebolas e molho de ervas. O banho também está preparado, e seu quarto continua reservado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 20h22.
+- **NPCs Presentes e Relação:** Alda, amiga; trabalhadores no salão.
+- **Linha de Missão Ativa:** Investigação de Marek pela Vigília.
+- **Eventos Cruciais Ocorridos:** Vigia confirma que Eron será acordado se Iria não retornar até 23h. Jantar e banho disponíveis, quarto reservado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Jantar, banho e descanso ainda não realizados.
