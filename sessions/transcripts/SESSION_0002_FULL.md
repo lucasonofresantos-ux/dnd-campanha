@@ -17163,3 +17163,26 @@ Lá fora, o povoado ainda está mergulhado na escuridão. A hospedagem começa l
 - **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa após as 8h.
 - **Eventos Cruciais Ocorridos:** Café da manhã servido e pago por 1 PP; consumo ainda não declarado.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 0 PP e 1 PC. Descansado.
+
+## [667] JOGADOR
+
+- vou caçar a tarde eu acho, hoje quero dar um passeio e conversar com algumas pessoas, sabe que horas abre a barraca do Oswin?
+
+## [668] MESTRE
+
+— O Oswin? Geralmente começa a montar a barraca por volta das sete da manhã. Lá pelas sete e meia já costuma estar atendendo os fregueses — responde Alda.
+
+Ela ajeita uma das cadeiras do salão.
+
+— Os comerciantes começam a chegar à praça pouco depois do amanhecer. Se pretende passear pelo povoado, essa é uma boa hora para encontrar as pessoas antes que fiquem ocupadas com o trabalho.
+
+— Mas coma com calma, Eron. Ainda falta bastante para o sol nascer.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 04h46.
+- **NPCs Presentes e Relação:** Alda, amistosa.
+- **Linha de Missão Ativa:** Conversar com Oswin e consultar Lessa sobre Marek.
+- **Eventos Cruciais Ocorridos:** Alda informa que Oswin costuma montar a barraca às 7h e atender a partir das 7h30. Lessa estará disponível após as 8h. Eron considera caçar à tarde.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC. Descansado; café da manhã servido.
