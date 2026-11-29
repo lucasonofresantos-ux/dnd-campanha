@@ -17922,3 +17922,51 @@ Berric permanece sentado, aguardando sua reação.
 - **Eventos Cruciais Ocorridos:** Berric admite trocar informações comerciais e financeiras com Marek.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Teste ativo:** Intuição 26, sem nova rolagem.
+
+
+## [717] JOGADOR
+
+- Berric aqui eu tenho um padrão, então eu tenho um fio, e eu vou puxar ele até o final, e se você não falar, outro me fala, e vai aproveitar que você está preso para por no seu rabo e salvar a própria pele, que tal mudar e você me conta exatamente como funcionava a sua operação os envolvidos e mais aonde você cobrou a dívida
+
+Persuasão ou intuição 20
+
+## [718] MESTRE
+
+**Persuasão:** 20 natural + 4 = **24**.
+
+**Intuição:** 26, mantendo o resultado anterior durante o interrogatório.
+
+Berric permanece calado por alguns instantes. Olha para Iria, depois para o guarda junto à porta. A postura desafiadora começa a ceder.
+
+— E se eu falar? O que acontece comigo? Porque não vou entregar outros nomes para continuar apodrecendo naquela cela enquanto eles ficam livres.
+
+Iria responde com firmeza:
+
+— Posso registrar sua colaboração e considerá-la na avaliação dos seus crimes. Não vou prometer sua liberdade.
+
+Berric respira fundo.
+
+— Está bem. Marek me trazia informações. Pessoas precisando de dinheiro, mercadorias armazenadas, encomendas valiosas. Eu oferecia os empréstimos e, quando surgia uma oportunidade, propunha que a dívida fosse quitada com algum serviço.
+
+Ele esfrega as mãos antes de prosseguir.
+
+— Nem sempre eram roubos. Às vezes bastava descobrir o conteúdo de uma carga ou informar quando uma carroça partiria. O Marek recebia uma parte do dinheiro quando conseguíamos vender mercadorias.
+
+— Quanto aos outros devedores, posso dar os nomes. Mas quero que fique registrado que estou colaborando.
+
+**Intuição (26):** a admissão parece genuína, embora Berric ainda procure negociar a extensão das informações que pretende revelar. Ele não apresentou todos os envolvidos nem identificou outras mercadorias roubadas.
+
+Iria molha a pena na tinta.
+
+— Estou registrando, Berric. Continue.
+
+O prisioneiro olha para você, aguardando sua resposta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Sala de interrogatório da Vigília, Dia 13, 09h40.
+- **NPCs Presentes e Relação:** Iria, cooperativa; Berric, disposto a negociar sua colaboração; um vigia.
+- **Linha de Missão Ativa:** Identificar os participantes, devedores e crimes relacionados à operação.
+- **Eventos Cruciais Ocorridos:** Berric admite uma associação deliberada com Marek para obtenção de informações e divisão dos lucros.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
