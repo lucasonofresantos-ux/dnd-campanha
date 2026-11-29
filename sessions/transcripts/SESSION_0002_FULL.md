@@ -21384,3 +21384,52 @@ UM-021 destaca uma passagem dos últimos relatórios administrativos.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem nova. Especialidades complementadas pelo Mestre no cenário homebrew. A execução Python alegada no turno de reparações anterior não está comprovada no histórico de ferramentas; resultados narrativos preservados, auditoria pendente.
+
+## [891] JOGADOR
+
+- Energize o caminho e mande um pulso para lá para ver se tem resposta ou descobre algo? E também camufle todas as saídas do salão dos 6, pode ser que venha alguém procurar então quero até as fechaduras camufladas todas as portas devem estar camufladas e seladas
+
+## [892] MESTRE
+
+UM-021 inclina a cabeça.
+
+— Ordens recebidas, Guardião. Energizaremos o circuito de Khaz-Vardun sem romper seu selo. Enviaremos um pulso de comunicação para verificar a integridade da ligação e a existência de um terminal receptor.
+
+— Quanto aos acessos exteriores, encaminharei UM-017 e UM-027 para uma inspeção completa. Serão verificadas as portas, fechaduras, juntas, mecanismos de abertura e demais elementos que possam denunciar a existência do Salão.
+
+## Dia 25 — 06h40 | Salão das Seis Portas
+
+Diante da monumental porta de Khaz-Vardun, as runas começam a se iluminar, uma após a outra, até formar um circuito contínuo ao redor do símbolo da Oficina.
+
+O Sistema Central transmite o pulso.
+
+Passam-se alguns segundos. Então, três runas do painel piscam em âmbar.
+
+— Guardião, detectamos um retorno energético.
+
+Uma segunda transmissão é realizada.
+
+— O circuito apresenta continuidade. Entretanto, não recebemos uma resposta administrativa identificável. O retorno pode ter origem em um terminal receptor parcialmente funcional ou em um mecanismo automático de proteção.
+
+<card gap={2}>
+  **Diagnóstico de Khaz-Vardun**
+  <divider/>
+  <row><text>Energização local</text><spacer/><text color="success">Concluída</text></row>
+  <row><text>Retorno energético</text><spacer/><text color="success">Detectado</text></row>
+  <row><text>Comunicação inteligível</text><spacer/><text color="secondary">Não estabelecida</text></row>
+  <row><text>Integridade da travessia</text><spacer/>Desconhecida</row>
+  <row><text>Selo da porta</text><spacer/><icon name="lock" color="success"/> Intacto</row>
+</card>
+
+— Quanto à segurança do Salão, manteremos todos os acessos fechados e reforçaremos a camuflagem das entradas exteriores conhecidas. Os sensores permanecerão ativos durante os serviços. Nenhuma abertura será autorizada sem sua ordem.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão das Seis Portas, Dia 25, 06h40.
+- **NPCs Presentes e Relação:** UM-021 e Sistema Central, subordinados ao Guardião; UM-017 e UM-027 designados para inspeção.
+- **Linha de Missão Ativa:** Diagnóstico de Khaz-Vardun e ocultação dos acessos exteriores.
+- **Eventos Cruciais Ocorridos:** Retorno energético detectado; seis Caminhos permanecem selados; reforço da camuflagem ordenado, ainda não concluído.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária: diagnóstico automatizado; retorno energético adjudicado como elemento do cenário, sem confirmar habitantes ou travessia segura.
