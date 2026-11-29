@@ -18193,3 +18193,32 @@ São **09h53 da manhã**, e você está livre para seguir seus próprios afazere
 - **Dinheiro:** 86 PO, 5 PP e 1 PC.
 - **Inspiração Heroica:** Disponível.
 - **Espaços de magia:** 2/2.
+
+
+## [731] JOGADOR
+
+Vou até a forja
+
+## [732] MESTRE
+
+**Dia 13 — 10h00 | Ferraria de Durnak**
+
+Ao se aproximar da ferraria, você sente o calor da fornalha e ouve as marteladas ritmadas sobre a bigorna. Durnak está trabalhando uma peça de ferro incandescente, com o avental de couro marcado pela fuligem.
+
+O anão percebe sua chegada, mergulha a peça num recipiente com água e se vira para você, enquanto uma nuvem de vapor sobe entre vocês.
+
+— Bom dia, Eron! Pensei que tivesse ido caçar. Veio trabalhar ou só fazer uma visita?
+
+Sobre a bancada existem algumas ferramentas agrícolas aguardando manutenção e três barras de ferro ainda sem trabalhar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Ferraria de Durnak, Dia 13, 10h00.
+- **NPCs Presentes e Relação:** Durnak, amistoso e parceiro profissional.
+- **Linha de Missão Ativa:** Investigação de Marek sob responsabilidade da Vigília.
+- **Eventos Cruciais Ocorridos:** Eron chegou à ferraria.
+- **Condições do Jogador:** 30/30 PV | CA 16.
+- **Experiência:** 1.550/2.700 XP.
+- **Dinheiro:** 86 PO, 5 PP e 1 PC.
+- **Recursos:** Inspiração Heroica disponível; espaços de magia 2/2.
