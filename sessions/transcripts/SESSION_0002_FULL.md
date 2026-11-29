@@ -15843,3 +15843,32 @@ Ela olha para você com curiosidade.
 - **Linha de Missão Ativa:** Investigar a origem da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Elna esclarece que não tocou no tecido azul e recorda que Oswin manipulava os tecidos sem luvas.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [579] JOGADOR
+
+- Péssimo hábito de investigador, gosto de olhar tudo por todos os ângulos mas pelo jeito é uma coincidência só isso e chá está muito bom, tem os ovos faunha ou algo que comprou aquele dia?
+
+## [580] MESTRE
+
+Elna sorri ao ouvir o elogio.
+
+— Fico feliz que tenha gostado. Quanto às compras daquele dia, os ovos e o queijo acabaram naquela mesma semana. As cebolas também já foram utilizadas.
+
+Ela se levanta e vai até a despensa.
+
+— A farinha, porém, ainda tenho um pouco. Comprei um saco maior naquela ocasião e ainda não terminei de usar.
+
+Elna retorna com um saco de pano contendo aproximadamente meio quilo de farinha.
+
+— Está aqui. Fiz pão com ela anteontem, inclusive. Tanto eu quanto Tavin comemos e estamos bem.
+
+Ela coloca o saco sobre a mesa, ao lado da sua caneca de chá.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Tavin e Elna, Dia 12, 18h05.
+- **NPCs Presentes e Relação:** Elna e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar a origem da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Elna apresenta aproximadamente 500 g de farinha remanescente das compras; relata consumo recente sem novos sintomas. Eron tomou chá de hortelã.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
