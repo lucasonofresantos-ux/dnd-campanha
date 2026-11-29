@@ -15938,3 +15938,33 @@ Elna recolhe os embrulhos de ervas e acrescenta:
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
 
 **Correção de auditoria:** o d4 de Orientação do exame anterior da farinha não teve execução Python comprovada. Preservados o d20 informado pelo jogador e o resultado narrativo, sem nova rolagem.
+
+## [585] JOGADOR
+
+- Dona Elna muito obrigado pelo chá e pela conversa, mas já vou indo
+- tavin se quiser me acompanhar pode vir, sem problema te pago uma cerveja ou vinho depois
+
+## [586] MESTRE
+
+Elna sorri e acompanha vocês até a porta.
+
+— Foi um prazer recebê-lo, senhor Eron. Quando quiser voltar para tomar um chá, será bem-vindo. Que os deuses protejam seus caminhos.
+
+Tavin veste o casaco.
+
+— Uma cerveja depois de um dia de trabalho? Não vou recusar. Vamos, talvez ainda encontremos Olma antes que feche a botica.
+
+Vocês seguem pelo povoado. Os comerciantes começam a recolher suas mercadorias, e as primeiras lanternas iluminam as ruas de pedra. Cerca de dez minutos depois, chegam à **Casa das Ervas**, próxima à segunda fonte.
+
+A porta ainda está aberta. Olma Ramo está atrás do balcão, organizando alguns frascos numa prateleira. Ao perceber vocês, sorri.
+
+— Ora, Eron! Faz alguns dias que não aparece por aqui. E Tavin também! Em que posso ajudá-los?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Pouso das Três Fontes, Dia 12, 18h19.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Olma Ramo, conhecida e cordial.
+- **Linha de Missão Ativa:** Consultar Olma sobre a doença de Elna e as circunstâncias da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Despedida de Elna e chegada à botica com Tavin. Cerveja oferecida, ainda não comprada.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
