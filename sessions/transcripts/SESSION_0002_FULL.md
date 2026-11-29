@@ -16049,3 +16049,36 @@ Ela fecha parcialmente o caderno, mantendo o dedo entre as páginas.
 - **Linha de Missão Ativa:** Investigar possíveis relações entre doenças, dívidas e furtos.
 - **Eventos Cruciais Ocorridos:** Olma consulta registros e identifica Baltor, Merilda e a filha de um carroceiro entre os casos respiratórios. Registros familiares incompletos; nenhum padrão criminoso comprovado.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [593] JOGADOR
+
+- Só buscando padrões... Mas dá um olhada em outros quadros em que devia ter se aliviado em alguns dias e piorou no primeiro tratamento e só aliviou com raiz de alcaçuz, casca de salgueiro e folhas de tanchagem
+
+## [594] MESTRE
+
+Olma torna a abrir o caderno e começa a comparar as datas dos atendimentos, os preparados utilizados e as observações sobre os retornos dos pacientes.
+
+— Entendo. Você quer saber especificamente quem não respondeu ao primeiro tratamento e precisou dessa segunda combinação.
+
+Após alguns minutos, ela aponta três registros.
+
+— Encontrei três casos nas últimas seis semanas:
+
+- **Elna:** voltou porque a febre persistia. Apresentou melhora gradual após o segundo preparado.
+- **Merilda:** a tosse piorou e a febre aumentou. Utilizou a mesma combinação de ervas e melhorou ao longo dos dias seguintes.
+- **Garrik:** um ajudante de carpinteiro. Também apresentou febre persistente e recebeu o segundo preparado. Não voltou para outra consulta, mas o vi trabalhando posteriormente.
+
+Olma aproxima o caderno da luz.
+
+— A combinação não é incomum, Eron. Costumo utilizá-la nesses casos. O que não posso garantir é que todos tenham adoecido pela mesma razão. Também não tenho como afirmar que foi exclusivamente o segundo preparado que os fez melhorar.
+
+Tavin olha para os registros, mas permanece calado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h38.
+- **NPCs Presentes e Relação:** Olma Ramo e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar possíveis relações entre doenças, dívidas e furtos.
+- **Eventos Cruciais Ocorridos:** Identificados três pacientes que receberam o segundo preparado: Elna, Merilda e Garrik. Nenhuma causa comum ou ligação criminosa comprovada.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
