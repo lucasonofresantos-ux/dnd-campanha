@@ -17286,3 +17286,27 @@ Ele ajeita uma peça de tecido verde antes de continuar.
 - **Linha de Missão Ativa:** Investigação sobre a procedência dos tecidos; conversar com Lessa após as 08h.
 - **Eventos Cruciais Ocorridos:** Oswin informou genericamente a origem das mercadorias.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
+
+
+## [677] JOGADOR
+
+- O senhor conhece o Berric ou o Marek?
+
+## [678] MESTRE
+
+Ao ouvir os dois nomes, Oswin deixa de organizar os tecidos.
+
+— Berric? Sim, conheço. Já conversei com ele algumas vezes. Quanto ao Marek, se está falando do carreteiro, também conheço. Ele transporta mercadorias para alguns comerciantes daqui.
+
+O homem franze ligeiramente a testa.
+
+— Por que está perguntando pelos dois? Aconteceu alguma coisa com alguma carga?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Banca de Oswin, Dia 13, 07h12.
+- **NPCs Presentes e Relação:** Oswin, cooperativo, porém intrigado.
+- **Linha de Missão Ativa:** Investigar a possível ligação entre Berric e Marek.
+- **Eventos Cruciais Ocorridos:** Oswin afirma conhecer ambos.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
