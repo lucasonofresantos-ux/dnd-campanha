@@ -600,3 +600,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h27 — [636] Eron recusa chá e descreve carreteiro. Lessa sugere Marek, independente, visto há alguns dias, e oferece consultar registros amanhã. Identificação não confirmada.
 
 - Dia12 19h28 — [638] Lessa relata ter visto Marek e Berric conversando pelo menos duas vezes no depósito; desconhece negócios particulares e nunca os viu chegando ou saindo juntos. Vínculo criminoso não comprovado.
+
+- Dia12 19h29 — [640] Lessa relata cansaço e maior rigor de Neral na conferência das mercadorias após o caso das caixas; pergunta se Eron investiga com Iria ou por conta própria.
