@@ -755,3 +755,20 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,day27_archive,1,2d20kh1+6,"6,2","container.exec efetivo; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 0",12,true
 2026-11-29,ERON-RIVER-ASTERION-001,day27_archive_guidance,1,1d4,"1","container.exec efetivo; combinado 13",1,true
 2026-11-29,ERON-RIVER-ASTERION-001,day27_routine,1,2d6+18,"2,5","container.exec efetivo; ambos mantidos; produtividade homebrew",25,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_archive,1,1d20+6,"20","Face informada pelo jogador; sem execução Python",26,false
+2026-11-29,ERON-RIVER-ASTERION-001,day28_repair_1,1,2d20kh1+7,"5,1","container.exec Python secrets.randbelow direto; script original não executado; mantido índice 0",12,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_guidance_1,1,1d4,"1","container.exec Python secrets.randbelow direto; combinado 13",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_repair_2,1,2d20kh1+7,"6,18","container.exec Python secrets.randbelow direto; script original não executado; mantido índice 1",25,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_guidance_2,1,1d4,"3","container.exec Python secrets.randbelow direto; combinado 28",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_repair_3,1,2d20kh1+6,"16,9","container.exec Python secrets.randbelow direto; script original não executado; mantido índice 0",22,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_guidance_3,1,1d4,"4","container.exec Python secrets.randbelow direto; combinado 26",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_repair_4,1,2d20kh1+6,"12,11","container.exec Python secrets.randbelow direto; script original não executado; mantido índice 0",18,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_guidance_4,1,1d4,"3","container.exec Python secrets.randbelow direto; combinado 21",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_repair_5,1,2d20kh1+6,"16,9","container.exec Python secrets.randbelow direto; script original não executado; mantido índice 0",22,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_guidance_5,1,1d4,"4","container.exec Python secrets.randbelow direto; combinado 26",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_repair_6,1,2d20kh1+7,"20,2","container.exec Python secrets.randbelow direto; script original não executado; mantido índice 0",27,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_guidance_6,1,1d4,"1","container.exec Python secrets.randbelow direto; combinado 28",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_repair_7,1,2d20kh1+7,"17,18","container.exec Python secrets.randbelow direto; script original não executado; mantido índice 1",25,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_guidance_7,1,1d4,"4","container.exec Python secrets.randbelow direto; combinado 29",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_repair_8,1,2d20kh1+6,"15,6","container.exec Python secrets.randbelow direto; script original não executado; mantido índice 0",21,true
+2026-11-29,ERON-RIVER-ASTERION-001,day28_guidance_8,1,1d4,"3","container.exec Python secrets.randbelow direto; combinado 24",3,true
