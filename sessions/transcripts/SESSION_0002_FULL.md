@@ -21211,3 +21211,81 @@ O ruído dos mecanismos continua ao longe.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária.
+
+## [881] JOGADOR
+
+- Um relatório está bom e já está bem mais limpo, da quase de comer nesse chão
+
+## [882] MESTRE
+
+— Agradecimento registrado, Guardião. Entretanto, recomenda-se utilizar pratos durante as refeições — responde o Sistema Central, com sua habitual voz metálica.
+
+Um painel rúnico se ilumina na parede, apresentando o relatório solicitado.
+
+## Relatório de restauração de Thûn-Khazad
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Unidades operacionais</caption>
+      <title size="2xl" color="success">8</title>
+    </grid-item>
+    <grid-item>
+      <caption>Níveis energizados</caption>
+      <title size="2xl" color="success">7/7</title>
+    </grid-item>
+    <grid-item>
+      <caption>Sensores exteriores</caption>
+      <title size="xl">2/2</title>
+    </grid-item>
+    <grid-item>
+      <caption>Caminhos selados</caption>
+      <title size="xl">6/6</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  **Infraestrutura interna**
+  {#each [{n:"Limpeza dos corredores principais",p:100},{n:"Abastecimento e saneamento",p:100},{n:"Distribuição energética interna",p:100},{n:"Manutenção dos equipamentos",p:95},{n:"Inventário das reservas",p:90},{n:"Restauração estrutural",p:95}] as item}
+    <box gap={1}>
+      <row>
+        <text size="sm">{item.n}</text>
+        <spacer/>
+        <text size="sm" weight="medium">{item.p}%</text>
+      </row>
+      <box height={7} radius="full" background="surface-tertiary">
+        <box height={7} radius="full" background="#368568" width={`${item.p}%`}/>
+      </box>
+    </box>
+  {/each}
+  <caption>Percentuais estimados pelo Sistema Central para os setores internos acessíveis.</caption>
+</card>
+
+### Unidades construtoras e de manutenção
+
+| Unidade | Atividade atual |
+|---|---|
+| UM-012 | Limpeza e saneamento |
+| UM-014 | Manutenção de equipamentos |
+| UM-017 | Reparações estruturais e transporte |
+| UM-019 | Cozinha e abastecimento |
+| UM-021 | Administração e coordenação |
+| UM-023 | Instalações hidráulicas e aquecimento |
+| UM-025 | Inventário das reservas estratégicas |
+| UM-027 | Circuitos e dispositivos rúnicos |
+
+— Durante sua ausência, as unidades trabalharam continuamente nos setores acessíveis. Seus aposentos encontram-se preparados, a Grande Forja permanece operacional e os sensores exteriores continuam ativos.
+
+— Restam intervenções pontuais que exigem inspeção especializada. Nenhum dos Seis Caminhos foi aberto, conforme suas ordens. A comunicação com os seis territórios permanece indisponível.
+
+— Deseja receber a relação das avarias restantes, Guardião?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, manhã do Dia 24.
+- **NPCs Presentes e Relação:** Sistema Central e oito unidades de manutenção, subordinados ao Guardião.
+- **Linha de Missão Ativa:** Restauração integral de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Relatório de manutenção recebido; sete níveis energizados, dois sensores operacionais e seis Caminhos selados.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Percentuais de restauração adjudicados pelo Mestre após os dias de trabalho autônomo; não representam a totalidade dos territórios.
