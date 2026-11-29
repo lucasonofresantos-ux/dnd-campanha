@@ -19990,3 +19990,30 @@ Alda sorri, impressionada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 81 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem ou despesa adicional. Localização dos cavalos adjudicada pelo Mestre a partir da última cena; estado estruturado pendente de sincronização.
+
+## [823] JOGADOR
+
+- Sim eles resolveram por arrumar a estrada, antes que mais ninguém passe por lá, vai uns 8 dias de obra vai dá trabalho mas se feita a manutenção periódica vai durar anos sem incomodar
+
+## [824] MESTRE
+
+Alda concorda enquanto limpa uma caneca com um pano.
+
+— Já estava na hora de arrumarem aquela estrada. Os carreteiros vivem reclamando da lama, das rodas atoladas e das mercadorias que chegam atrasadas. Se fizerem um bom serviço, será ótimo para o comércio daqui.
+
+Ela coloca a caneca sobre o balcão.
+
+— E você tem razão sobre a manutenção. De pouco adianta gastar uma fortuna agora e deixar tudo abandonado depois. Espero que o intendente também entenda isso.
+
+— Mas me diga, Eron, vai querer jantar agora ou ainda tem algum compromisso antes de descansar?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 14, 18h05.
+- **NPCs Presentes e Relação:** Alda, amistosa.
+- **Linha de Missão Ativa:** Reforma da estrada do litoral, início da execução amanhã.
+- **Eventos Cruciais Ocorridos:** Conversa sobre a obra e a importância da manutenção periódica. Jantar disponível, ainda não consumido.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 81 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem ou despesa adicional. Estado estruturado ainda pendente de sincronização.
