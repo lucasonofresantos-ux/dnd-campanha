@@ -612,3 +612,6 @@ Dia10 16h59–17h20: Eron acompanha os dois vigias na escolta de Berric até Iri
 
 
 Dia12 18h23: compra de um pote de unguento e um conjunto de ataduras limpas de Olma por 4 PP. Saldo atualizado 73 PO, 5 PP, 3 PC. Dois potes de unguento, um parcialmente usado; um conjunto de ataduras limpas; kit 9/10 usos.
+
+
+Dia12 19h05: três cervejas na hospedagem de Alda por 12 PC (4 PC cada, preço adjudicado pelo Mestre). Saldo 73 PO, 4 PP e 1 PC. Nenhum consumo declarado.
