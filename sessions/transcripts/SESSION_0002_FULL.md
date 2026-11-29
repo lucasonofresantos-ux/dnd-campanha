@@ -38,3 +38,102 @@ UM-021 aguarda junto à porta.
 - **Recursos:** 2/2 espaços de magia, 4/4 usos de Magia de Funileiro, 3d8 Dados de Vida e Inspiração Heroica disponível.
 
 Nenhuma rolagem nova. A execução Python alegada no turno anterior não consta comprovada no histórico de ferramentas; resultados narrativos preservados, auditoria pendente. Progresso noturno ainda não quantificado.
+
+## [913] JOGADOR
+
+- bom dia, me atualize enquanto vou para o refeitório e tomo meu café da manhã
+
+## [914] MESTRE
+
+## Dia 27 — 06h25 | Salão dos Seis Caminhos
+
+— Bom dia, Guardião. Tivemos progressos durante a noite — responde UM-021, acompanhando você até o refeitório.
+
+UM-019 serve seu café da manhã enquanto o Sistema Central apresenta os relatórios atualizados.
+
+## Khaz-Vardun — Caminho da Oficina
+
+<card gap={3}>
+  {#each [{n:"Distribuição energética",a:100,b:100},{n:"Sistemas de segurança",a:100,b:100},{n:"Integridade estrutural",a:94,b:97},{n:"Sistemas hidráulicos",a:63,b:71},{n:"Ventilação",a:82,b:89},{n:"Complexo industrial",a:64,b:73},{n:"Linhas de fabricação de construtos",a:68,b:76},{n:"Arquivos técnicos",a:95,b:98}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        <text size="sm" color={r.b>r.a?"success":"default"}>{r.a!==r.b?`${r.a}% → ${r.b}%`:`${r.b}%`}</text>
+      </row>
+      <box height={8} radius="full" background="surface-tertiary">
+        <box height={8} radius="full" background={r.b===100?"#368568":"#8794a5"} width={`${r.b}%`}/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+### Construtos
+
+— Recuperamos mais dezoito unidades durante a noite, Guardião.
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Operacionais</caption>
+      <title size="2xl" color="success">141/216</title>
+      <caption>65,3% do efetivo original</caption>
+    </grid-item>
+    <grid-item>
+      <caption>Recuperados nesta noite</caption>
+      <title size="2xl" color="success">+18</title>
+    </grid-item>
+  </grid>
+  <box direction="row" height={22} radius="md" clip={true} gap={0}>
+    {#each [{v:141,c:"#368568"},{v:67,c:"#bd9341"},{v:8,c:"#858585"}] as r}
+      <box background={r.c} width={`${r.v/216*100}%`}/>
+    {/each}
+  </box>
+  {#each [{n:"Operacionais",v:141,c:"#368568"},{n:"Avariados",v:67,c:"#bd9341"},{n:"Sem comunicação",v:8,c:"#858585"}] as r}
+    <row align="center">
+      <box size="11px" radius="sm" background={r.c}/>
+      {r.n}
+      <spacer/>
+      **{r.v}**
+    </row>
+  {/each}
+  <divider/>
+  Novos construtos fabricados: **0**
+</card>
+
+### Serviços prioritários para hoje
+
+| Ordem | Intervenção |
+|---:|---|
+| 1 | Calibrar os equipamentos de fabricação dos núcleos rúnicos. |
+| 2 | Concluir os sistemas hidráulicos e de refrigeração. |
+| 3 | Recuperar os equipamentos de ventilação restantes. |
+| 4 | Localizar as oito unidades sem comunicação. |
+| 5 | Concluir os arquivos técnicos e a certificação industrial. |
+
+## Salão dos Seis Caminhos
+
+| Sistema | Estado |
+|---|---|
+| Infraestrutura inspecionada | 100% |
+| Construtos operacionais | 8/8 |
+| Sensores exteriores | 2/2 |
+| Acessos exteriores | Selados e camuflados |
+| Presenças suspeitas detectadas | Nenhuma |
+| Khaz-Vardun | Aberto, trânsito controlado |
+| Demais cinco Caminhos | Selados |
+
+**Total de construtos operacionais nos dois complexos: 149.**
+
+— Guardião, os projetos de fabricação recuperados ontem permitirão avançar nos reparos mais complexos. As equipes estão preparadas para auxiliá-lo. A fabricação de novas unidades permanece suspensa, conforme suas ordens.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 27, 06h25.
+- **NPCs Presentes e Relação:** UM-019, UM-021 e sistemas administrativos, cooperativos.
+- **Linha de Missão Ativa:** Restauração integral de Khaz-Vardun.
+- **Eventos Cruciais Ocorridos:** 18 unidades recuperadas durante a noite; 141 operacionais em Khaz-Vardun; fabricação suspensa.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.000/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem nova. Progresso noturno adjudicado pelo Mestre como trabalho rotineiro; lacunas anteriores de sincronização permanecem.
