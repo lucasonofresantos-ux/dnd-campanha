@@ -18866,3 +18866,35 @@ Iria fecha o livro.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. As informações sobre Marek são relatos da investigação, ainda sujeitos a confirmação.
+
+
+## [765] JOGADOR
+
+- Então está bem, mas na próxima traga um ou dois pombos, ou três um com uma mensagem escrita antes de que deu problema e precisa de reforço para soltar assim que der merda sem perder tempo, e dois para avisar que está bem a cada certo tempo, eu vou indo então, vou devolver a égua e falar que está bem, mas sem desculpas se não voltar até às 23 hrs vou pedir para me avisarem e venho com uma tropa de lá, se cuidem
+
+## [766] MESTRE
+
+**Dia 13 — 19h29 | Entreposto leste**
+
+Iria sorri e ergue as mãos em sinal de rendição.
+
+— Está bem, Eron! Três pombos. Vou verificar se conseguimos manter alguns na Vigília. A ideia da mensagem preparada antecipadamente é realmente boa.
+
+Um dos vigias ri discretamente.
+
+— Capitã, acho melhor voltarmos antes das onze. Não quero ver o Eron chegando com metade da guarnição.
+
+Iria dá uma risada e se despede.
+
+— Pode deixar. Avise que estamos bem. Obrigada pela preocupação, meu amigo. Tenha cuidado na estrada.
+
+Você retorna ao pátio, monta a égua e inicia a viagem de volta ao Pouso das Três Fontes. A noite já caiu, e a estrada está escura.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estrada leste, saída do entreposto, Dia 13, 19h30.
+- **NPCs Presentes e Relação:** Iria e patrulha permanecem no entreposto, amistosos.
+- **Linha de Missão Ativa:** Retornar à Vigília e informar a segurança da patrulha.
+- **Eventos Cruciais Ocorridos:** Sugestão de três pombos-correio; Eron estabelece intenção de averiguar novamente caso Iria não retorne até 23h. Viagem de retorno iniciada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+**Teste solicitado:** Percepção +7 durante a viagem noturna. Aguardando rolagem ou autorização. Nenhum dado sorteado neste turno.
