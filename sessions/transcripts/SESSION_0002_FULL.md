@@ -20449,3 +20449,59 @@ Alda aproxima-se um pouco e baixa a voz.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 5 PP e 4 PC.
 
 Aceitação do quarto interpretada como autorização de pagamento pelo preço habitual. Nenhuma rolagem; descanso ainda não iniciado. Lacunas anteriores de sincronização permanecem.
+
+
+## [839] JOGADOR
+
+- Sim por favor pode anotar e me dá mais uma cerveja para acompanhar o jantar
+
+Role percepção para o salão
+
+## [840] MESTRE
+
+Alda enche outra caneca de cerveja âmbar e coloca-a diante de você.
+
+— Pode deixar. Anoto o nome e o motivo de quem vier procurá-lo. Não vou dizer quando você retorna.
+
+**Teste de Percepção**
+<card gap={2}>
+  <row align="center">
+    <svg viewBox="0 0 100 100" width="76px" height="76px">
+      <path d="M50 3 L94 27 L94 73 L50 97 L6 73 L6 27 Z" fill="#244c85" stroke="#83a9dd" strokeWidth="2"/>
+      <path d="M50 3 L23 33 L77 33 Z M6 27 L23 33 L6 73 M94 27 L77 33 L94 73 M23 33 L50 82 L77 33 Z M6 73 L50 82 L94 73 M50 82 L50 97" fill="none" stroke="#83a9dd" strokeWidth="1.4"/>
+      <text x="50" y="55" fill="white" fontSize="25" textAnchor="middle" fontWeight="bold">16</text>
+    </svg>
+    <box flex={1}>
+      <caption>1d20 + 7</caption>
+      <title size="2xl" color="success">23</title>
+      <text size="sm">16 natural + 7 de Percepção</text>
+    </box>
+  </row>
+  <caption>Rolagem efetivamente executada em Python, com hash do código conferido.</caption>
+</card>
+
+Enquanto aprecia a cerveja, você observa discretamente o salão.
+
+- **Três carreteiros junto à lareira:** conversam sobre a reabertura da estrada e a próxima viagem ao litoral.
+- **Dois trabalhadores da obra:** reconhecem você e cumprimentam-no de longe, erguendo suas canecas.
+- **Um viajante desconhecido:** usa um sobretudo cinzento e carrega uma mochila bastante desgastada. Janta sozinho, com um mapa aberto sobre a mesa.
+- **Dois vigias:** conversam sobre a escala de patrulhamento. Você ouve uma breve menção a Marek, mas não consegue distinguir o restante da conversa.
+
+Não percebe ninguém vigiando você de maneira suspeita.
+
+Alda retorna aos seus afazeres, deixando-o à vontade.
+
+**Cerveja:** 4 PC.
+
+**Saldo:** 148 PO e 5 PP.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h05.
+- **NPCs Presentes e Relação:** Alda, amistosa; carreteiros, trabalhadores, viajante e vigias.
+- **Linha de Missão Ativa:** Nenhum novo contrato; investigação de Marek ainda em aberto.
+- **Eventos Cruciais Ocorridos:** Alda confirma registro de recados; Percepção 23; menção a Marek ouvida, sem contexto adicional.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 5 PP, 0 PC.
+
+Rolagem executada com o código reproduzido do repositório e hash idêntico. Horário e ocupantes do salão definidos pelo Mestre. Lacunas anteriores de sincronização permanecem.
