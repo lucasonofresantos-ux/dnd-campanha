@@ -21487,3 +21487,38 @@ Após alguns segundos, a voz retorna:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. A resposta do terminal e os doze minutos de operação foram adjudicados pelo Mestre; segurança física da travessia ainda não verificada. Camuflagem exterior em andamento.
+
+## [895] JOGADOR
+
+- Pode sim quem sabe assim temos alguma resposta
+
+## [896] MESTRE
+
+— Autorização recebida. Transmitindo identificação do Guardião dos Seis Caminhos.
+
+As runas do painel se alternam durante alguns instantes. O Sistema Central recebe uma sequência de autenticação e responde utilizando os registros de sua investidura.
+
+— Autoridade reconhecida pelo terminal remoto.
+
+Após quase um minuto de silêncio, uma segunda voz metálica ressoa pelo painel, também em anão, mas com pequenas interrupções.
+
+— **Aqui Khaz-Vardun, Sistema Administrativo da Oficina. Comunicação com o Salão Central restabelecida.**
+
+A voz interrompe-se por alguns segundos.
+
+— Guardião dos Seis Caminhos, solicito confirmação: o Grande Selamento foi oficialmente encerrado?
+
+O Sistema Central informa que aguarda suas instruções antes de responder.
+
+A porta permanece fechada, e nenhum trânsito foi autorizado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão das Seis Portas, diante de Khaz-Vardun, Dia 25, 06h54.
+- **NPCs Presentes e Relação:** Sistema Central e UM-021, subordinados ao Guardião; Sistema Administrativo da Oficina, contato remoto estabelecido.
+- **Linha de Missão Ativa:** Investigar a situação de Khaz-Vardun.
+- **Eventos Cruciais Ocorridos:** Autoridade autenticada pelo terminal remoto; comunicação administrativa restabelecida; Grande Selamento mantido.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Resposta remota adjudicada pelo Mestre; população e condições físicas do território permanecem desconhecidas.
