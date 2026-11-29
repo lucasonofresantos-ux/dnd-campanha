@@ -17736,3 +17736,40 @@ Ela olha novamente para os documentos.
 - **Eventos Cruciais Ocorridos:** Iria recebeu o relato investigativo, examinou as cópias e ofereceu acesso ao interrogatório de Berric.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Documentos:** Cópias comerciais ainda em posse de Eron.
+
+
+## [707] JOGADOR
+
+- Fiz as cópias para deixar com você, afinal não sou guarda, isso é com você, mas além dos empréstimos como ele sabia oque roubar? E sim se não se importa gostaria de falar com o Berric
+
+## [708] MESTRE
+
+Iria recolhe as cópias e coloca-as junto aos documentos da investigação.
+
+— Exatamente. Saber quem precisava de dinheiro é apenas uma parte do problema. Saber quais mercadorias estavam armazenadas, quando chegavam e quem tinha acesso a elas é outra. Um carreteiro que frequenta vários depósitos teria oportunidade de reunir essas informações.
+
+Ela se levanta e pega um molho de chaves.
+
+— Mas precisamos descobrir se Marek realmente fornecia essas informações ou se Berric as conseguia sozinho. Vamos ouvir o que ele tem a dizer.
+
+Iria conduz você até a área de detenção da Vigília. Um guarda abre a cela, e Berric é levado até uma pequena sala de interrogatório, mobiliada com uma mesa e três cadeiras.
+
+Ao reconhecer você, ele fecha a expressão.
+
+— Você outra vez? Já confessei o roubo. O que mais querem de mim?
+
+Iria senta-se à mesa e responde:
+
+— Algumas explicações, Berric.
+
+Ela volta o olhar para você, concedendo-lhe a palavra.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Sala de interrogatório da Vigília, Dia 13, 09h35.
+- **NPCs Presentes e Relação:** Iria, cooperativa; Berric, defensivo e sob custódia; um vigia.
+- **Linha de Missão Ativa:** Investigar a origem das informações comerciais e financeiras utilizadas por Berric.
+- **Eventos Cruciais Ocorridos:** Cópias dos registros entregues à Vigília. Interrogatório autorizado na presença de Iria.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Inventário:** Cópias dos registros transferidas para Iria.
