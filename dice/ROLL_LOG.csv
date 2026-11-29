@@ -651,3 +651,7 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,marek_records_guidance,1,1d4,"4","Python secrets.randbelow execução direta",4,true
 2026-11-29,ERON-RIVER-ASTERION-001,berric_insight_day13,1,1d20+5,"1","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; kept 0; combinado 8",6,true
 2026-11-29,ERON-RIVER-ASTERION-001,berric_insight_guidance_day13,1,1d4,"2","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; kept 0",2,true
+2026-11-29,ERON-RIVER-ASTERION-001,berric_oswin_insight_day13,1,1d20+5,"1","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; kept 0; combinado 9",6,true
+2026-11-29,ERON-RIVER-ASTERION-001,berric_oswin_guidance_day13,1,1d4,"3","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; kept 0",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,berric_insight_audit,1,1d20+5,"1","execução anterior não comprovada; resultado narrativo preservado",6,false
+2026-11-29,ERON-RIVER-ASTERION-001,berric_guidance_audit,1,1d4,"2","execução anterior não comprovada; resultado narrativo preservado",2,false
