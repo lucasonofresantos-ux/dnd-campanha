@@ -20416,3 +20416,36 @@ Você janta e bebe sua cerveja.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 149 PO, 5 PP e 4 PC.
 
 Nenhuma rolagem necessária. Cardápio e horário adjudicados pelo Mestre; lacunas anteriores de sincronização permanecem.
+
+## [837] JOGADOR
+
+- Sim a estrada ficou boa, até que enfim terminou, e que bom que gostaram, tivemos uns imprevistos que atrasou um dia mas o importante é entregar bem feito, vai demorar para incomodar, e se feita a manutenção vai durar anos sem incomoda, vou querer o quarto sim e amanhã vou para a mata, quero ficar um pouco longe de gente, pelo menos uns dias
+
+## [838] MESTRE
+
+Alda ri enquanto recolhe seu prato vazio.
+
+— Nove dias lidando com trabalhadores, comerciantes e o intendente? Até eu iria querer passar uns dias longe de gente! Mas fico contente que tenha dado tudo certo.
+
+Ela entrega a chave do quarto três.
+
+— Uma moeda de ouro pelo quarto e pelo banho quente, como de costume. Quanto à mata, tome cuidado. As noites estão ficando mais frias. Leve comida suficiente e não confie demais no tempo.
+
+Alda aproxima-se um pouco e baixa a voz.
+
+— Quer que eu continue anotando os recados de quem vier procurá-lo enquanto estiver fora? Não precisa me dizer para onde vai.
+
+**Despesa:** 1 PO pela hospedagem e banho.
+
+**Saldo atual:** 148 PO, 5 PP e 4 PC.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h02.
+- **NPCs Presentes e Relação:** Alda, amiga e anfitriã.
+- **Linha de Missão Ativa:** Nenhum novo contrato; intenção de passar alguns dias na mata.
+- **Eventos Cruciais Ocorridos:** Quarto três e banho contratados; Alda pergunta sobre manutenção dos recados.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 5 PP e 4 PC.
+
+Aceitação do quarto interpretada como autorização de pagamento pelo preço habitual. Nenhuma rolagem; descanso ainda não iniciado. Lacunas anteriores de sincronização permanecem.
