@@ -58,7 +58,7 @@ character:
   money:
     gold: 148
     silver: 5
-    copper: 4
+    copper: 0
   inventory_reference: character/ERON_RIVER_LEVEL_01.md
   illumination:
     light_cantrip: "Inativo; expirou Dia9 20h50."
@@ -235,7 +235,7 @@ character:
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
   day: 23
-  time_of_day: "Dia 23, 19h02"
+  time_of_day: "Dia 23, 19h05"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -248,8 +248,8 @@ location:
 scene:
   id: OPENING-001
   status: "road_completed_day23"
-  current_npcs_present: ["Alda", "carreteiros no salão"]
-  immediate_visible_situation: "Dia23 19h02; quarto três e banho contratados por 1 PO; chave entregue. Alda pergunta se deve continuar anotando recados. Eron pretende ir à mata amanhã; banho e descanso ainda não iniciados."
+  current_npcs_present: ["Alda", "três carreteiros", "dois trabalhadores", "viajante desconhecido", "dois vigias"]
+  immediate_visible_situation: "Dia23 19h05; Alda confirma recados e serve cerveja por 4PC. Percepção 1d20+7 [16]=23 executada em Python, hash d35af70119bf684ea055619bb10678a1c4b03bbb. Três carreteiros, dois trabalhadores da obra, viajante desconhecido com mapa e dois vigias; menção a Marek sem contexto, nenhuma vigilância suspeita percebida. Quarto e banho pagos; descanso pendente."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[837] JOGADOR — aceita quarto e manifesta intenção de ir à mata."
-  last_saved_dm_turn: "[838] MESTRE — quarto contratado e recados."
+  last_saved_player_turn: "[839] JOGADOR — confirma recados, pede cerveja e Percepção."
+  last_saved_dm_turn: "[840] MESTRE — Percepção 23 e observação do salão."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
