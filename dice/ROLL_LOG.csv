@@ -623,3 +623,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,elna_nature_guidance_day12,1,1d4,"2","Python executado; kept 0; total combinado 23",2,true
 2026-11-29,ERON-RIVER-ASTERION-001,elna_medicine_day12,1,1d20+3,"19","face informada pelo jogador; total sem orientação 22",22,true
 2026-11-29,ERON-RIVER-ASTERION-001,elna_medicine_guidance_day12,1,1d4,"1","Python executado; kept 0; total combinado 23",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,elna_nature_guidance_audit,1,1d4,"2","resultado narrativo anterior; execução Python não comprovada",2,false
+2026-11-29,ERON-RIVER-ASTERION-001,elna_medicine_guidance_audit,1,1d4,"1","resultado narrativo anterior; execução Python não comprovada",1,false
