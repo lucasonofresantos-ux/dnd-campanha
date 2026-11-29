@@ -19319,3 +19319,63 @@ Ele para a carroça antes da lama e aponta para a baixada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia.
 
 Nenhuma rolagem necessária para a viagem ordinária. Diagnóstico técnico e orçamento ainda pendentes.
+
+
+## [793] JOGADOR
+
+Vou examinar
+Vou examinar e avaliar umas 6 vezes pode rolar tudo que precisa e com orientação
+
+## [794] MESTRE
+
+**Dia 14 — 07h30 às 09h00 | Estrada do litoral**
+
+Você desce da carroça, retira suas ferramentas da Bolsa Porta-Tudo e realiza uma vistoria detalhada. Divide a avaliação em seis etapas, utilizando **Orientação** antes de cada teste. Sua formação como artesão e suas proficiências em ferramentas de pedreiro e entalhador concedem vantagem nas avaliações em que essas competências se combinam com Investigação.
+
+### Rolagens da vistoria
+
+| Avaliação | D20 | Bônus | Orientação | Total |
+|---|---:|---:|---:|---:|
+| Percepção geral | 17 | +7 | 1 | **25** |
+| Natureza do terreno — Sobrevivência | 7 | +5 | 4 | **16** |
+| Drenagem — Investigação | ~~8~~ / 14 | +6 | 3 | **23** |
+| Estabilidade — Investigação | 16 / ~~16~~ | +6 | 4 | **26** |
+| Estrutura de madeira — Investigação | ~~10~~ / 12 | +6 | 2 | **20** |
+| Estimativa de materiais — Investigação | 2 | +6 | 3 | **11** |
+
+Doze sorteios efetivamente executados em Python, utilizando uma cópia do código do rolador consultado no GitHub, com secrets.randbelow().
+
+### Levantamento da estrada
+
+[Croqui apresentado: baixada, estrada com sulcos e poças, vegetação marginal, setas de escoamento das encostas, extensão ~80 metros, largura 3,5 m.]
+Croqui aproximado da baixada, sem escala. As setas representam o escoamento proveniente das encostas.
+
+| Característica | Diagnóstico |
+|---|---|
+| Extensão comprometida | Aproximadamente 80 m |
+| Largura média | 3,5 m |
+| Profundidade da lama | 20 a 45 cm nos pontos sondados |
+| Solo | Argiloso e saturado |
+| Drenagem | Insuficiente, com água acumulada nas laterais |
+| Vegetação | Madeira disponível nas proximidades |
+| Tráfego | Carroças comerciais e animais |
+| Área comprometida | Aproximadamente 280 m² |
+
+Sua avaliação indica que a estiva é viável, mas a drenagem precisa ser resolvida juntamente com a implantação da madeira. Caso contrário, a água poderá deslocar ou deteriorar a estrutura com o passar do tempo.
+
+Você identifica madeira adequada nas proximidades, embora ainda não consiga estabelecer uma estimativa confiável da quantidade disponível, do custo de extração e da mão de obra necessária.
+
+Harlan observa suas sondagens.
+
+— Então, mestre artesão, o que acha? Conseguimos recuperar essa estrada?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baixada da estrada do litoral, Dia 14, 09h00.
+- **NPCs Presentes e Relação:** Harlan, cooperativo; demais carreteiros seguiram viagem.
+- **Linha de Missão Ativa:** Proposta de recuperação da estrada.
+- **Eventos Cruciais Ocorridos:** Seis avaliações concluídas; estiva considerada viável com drenagem adequada. Quantitativos, custos e autorização pendentes.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia | Inspiração Heroica disponível.
+
+Orientação não consumiu espaços de magia. As dimensões são estimativas da vistoria, não medições topográficas exatas. Estado estruturado e CSV de dados pendentes de sincronização.
