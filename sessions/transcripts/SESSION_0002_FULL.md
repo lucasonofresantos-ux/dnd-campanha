@@ -15905,3 +15905,36 @@ Tavin observa o exame.
 - **Linha de Missão Ativa:** Investigar a origem da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Investigação 23; farinha sem sinais evidentes de adulteração.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC. Espaços de magia 2/2.
+
+## [583] JOGADOR
+
+- nada, é só farinha, mas como falei gosto de observar tudo, tá tudo certo mas vou na curandeira, quero falar com ela, e senhora tem certeza que não parou em nenhum outro lugar aquele dia ou provou alguma coisa... Qualquer coisa mesmo que insignificante
+
+## [584] MESTRE
+
+Elna recolhe o saco de farinha e fica pensativa por alguns instantes.
+
+— Que eu me lembre, não. Passei pelo moinho, fui ao mercado, fiquei na banca de tecidos e busquei água no poço. Não provei nada no mercado. Comi em casa, como de costume.
+
+Ela balança lentamente a cabeça.
+
+— Já faz mais de um mês, senhor Eron. Posso ter esquecido alguma conversa ou algum pequeno detalhe, mas não me lembro de mais nada fora do habitual.
+
+Tavin se levanta.
+
+— Quer que eu acompanhe você até a Olma? Ou prefere conversar com ela sozinho?
+
+Elna recolhe os embrulhos de ervas e acrescenta:
+
+— Se for mesmo até lá, mande minhas lembranças. E obrigada pela visita, senhor Eron.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Tavin e Elna, Dia 12, 18h08.
+- **NPCs Presentes e Relação:** Elna e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar a origem da dívida com Berric; próxima diligência pretendida na Casa das Ervas.
+- **Eventos Cruciais Ocorridos:** Elna não recorda outras paradas ou degustações; Tavin oferece companhia.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+**Correção de auditoria:** o d4 de Orientação do exame anterior da farinha não teve execução Python comprovada. Preservados o d20 informado pelo jogador e o resultado narrativo, sem nova rolagem.
