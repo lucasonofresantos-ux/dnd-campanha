@@ -16120,3 +16120,32 @@ Olma aguarda sua próxima pergunta, com o caderno ainda aberto sobre o balcão.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
 
 Dado natural fornecido pelo jogador; nenhuma rolagem automática realizada.
+
+## [597] JOGADOR
+
+- Olma conhece algo que se tomado, inalado ou ingerido progrida dessa forma, e que se cure se não ouver mais contato?
+
+## [598] MESTRE
+
+Olma fica séria e fecha o caderno.
+
+— Existem doenças provocadas pelo ambiente, sim. Já tratei trabalhadores que passaram dias respirando poeira nas oficinas e fumaça em lugares pouco ventilados. Alguns melhoraram simplesmente por se afastarem do trabalho durante alguns dias.
+
+— Mas, no caso de Elna, havia febre, calafrios e dores no corpo, além da tosse. Não encontrei nada durante o exame que me levasse a suspeitar de envenenamento.
+
+Ela olha para Tavin antes de prosseguir.
+
+— Se você está pensando em alguma exposição que tenha cessado quando essas pessoas ficaram em casa, seria preciso descobrir se elas frequentavam algum lugar em comum antes de adoecer. Isso poderia ajudar a esclarecer a origem dos sintomas.
+
+Tavin parece inquieto.
+
+— Eron... Você está tentando descobrir se alguém fez minha mãe adoecer de propósito para que eu precisasse daquele dinheiro?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h40.
+- **NPCs Presentes e Relação:** Olma Ramo, cooperativa; Tavin, preocupado.
+- **Linha de Missão Ativa:** Investigar possíveis relações entre doenças, dívidas e furtos.
+- **Eventos Cruciais Ocorridos:** Olma considera a possibilidade geral de exposição ambiental, mas não identificou sinais específicos de envenenamento em Elna. Tavin questiona a hipótese de doença provocada deliberadamente.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
