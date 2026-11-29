@@ -677,3 +677,22 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_damage,3,2d6+5,"1,3","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0 e 1",9,true
 2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_salvage,3,2d20kh1+5,"12,13","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 1",18,true
 2026-11-29,ERON-RIVER-ASTERION-001,hunt_day13_survival,4,1d20+5,"3","container.exec script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado; mantido 0",8,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_horses,1,2d20kh1+6,"2,17","Python container.exec hash d35af70119bf684ea055619bb10678a1c4b03bbb; mantido índice 1",23,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_weather_day15,1,1d20,"19","Python container.exec; mantido índice 0",19,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_supervision_day15,1,2d20kh1+6,"5,7","Python container.exec; mantido índice 1",13,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_weather_day16,1,1d20,"11","Python container.exec; mantido índice 0",11,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_supervision_day16,1,2d20kh1+6,"11,5","Python container.exec; mantido índice 0",17,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_weather_day17,1,1d20,"19","Python container.exec; mantido índice 0",19,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_supervision_day17,1,2d20kh1+6,"4,19","Python container.exec; mantido índice 1",25,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_weather_day18,1,1d20,"12","Python container.exec; mantido índice 0",12,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_supervision_day18,1,2d20kh1+6,"6,16","Python container.exec; mantido índice 1",22,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_weather_day19,1,1d20,"12","Python container.exec; mantido índice 0",12,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_supervision_day19,1,2d20kh1+6,"6,2","Python container.exec; mantido índice 0",12,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_weather_day20,1,1d20,"18","Python container.exec; mantido índice 0",18,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_supervision_day20,1,2d20kh1+6,"11,11","Python container.exec; mantido índice 0",17,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_weather_day21,1,1d20,"13","Python container.exec; mantido índice 0",13,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_supervision_day21,1,2d20kh1+6,"9,7","Python container.exec; mantido índice 0",15,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_weather_day22,1,1d20,"19","Python container.exec; mantido índice 0",19,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_supervision_day22,1,2d20kh1+6,"3,7","Python container.exec; mantido índice 1",13,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_weather_day23,1,1d20,"10","Python container.exec; mantido índice 0",10,true
+2026-11-29,ERON-RIVER-ASTERION-001,road_supervision_day23,1,2d20kh1+6,"11,9","Python container.exec; mantido índice 0",17,true
