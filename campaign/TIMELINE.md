@@ -632,3 +632,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia13 04h46 — [668] Alda informa que Oswin costuma montar barraca às 07h00 e atender às 07h30; abertura de hoje não confirmada. Eron considera passeio pela manhã e caça à tarde.
 
 - Dia13 04h46–07h00 — [670] Eron consome café da manhã pago e ajuda Alda voluntariamente com afazeres. Alda oferece chá gratuito às 06h50, consumo não declarado. Sem despesa ou XP adicional. Às 07h00, Eron está livre para sair da hospedagem.
+
+- Dia13 07h00–07h10 — [672] Eron consome chá gratuito de Alda e segue à praça, encontrando Oswin montando a banca. Comerciante cumprimenta Eron e oferece mostrar tecidos. Nenhuma compra.
