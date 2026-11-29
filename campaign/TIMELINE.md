@@ -616,3 +616,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h50 — [652] Eron considera consultar Oswin e procurar trabalho no dia seguinte. Tavin informa que Oswin costuma montar banca pela manhã; termina cerveja e se despede. Alda oferece jantar pronto; banho em preparação.
 
 - Dia12 19h52 — [654] Tavin deixa a hospedagem após despedida. Alda serve jantar de lebre ensopada, batatas, cenouras e pão; ainda não consumido. Informa não ter recebido recados nem visitas à procura de Eron durante sua ausência.
+
+- Dia12 19h53 — [656] Alda relata viagens comerciais ao litoral de várias noites e oferece consultar carreteiros sobre rota e duração. Porto específico e distância exata não estabelecidos.
