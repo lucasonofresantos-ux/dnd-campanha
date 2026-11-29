@@ -235,7 +235,7 @@ character:
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
   day: 23
-  time_of_day: "Dia 23, 19h12"
+  time_of_day: "Dia 23, 19h13"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -249,7 +249,7 @@ scene:
   id: OPENING-001
   status: "road_completed_day23"
   current_npcs_present: ["Alda", "três carreteiros", "dois trabalhadores", "viajante desconhecido", "dois vigias"]
-  immediate_visible_situation: "Dia23 19h12; Ed permite consulta ao mapa. Eron menciona loba, filhotes, corços e tocas, nega encontrar estradas. Mapa contém Monte Veyra, dois cursos de água, rota antiga e três símbolos quadrangulares sem legenda. Investigação +6 e História +4 aguardam rolagem ou autorização."
+  immediate_visible_situation: "Dia23 19h13; Eron examina mapa com Orientação duas vezes. Investigação15 e História19; cursos de água aproximados, escala irregular, inscrições com traços de escrita anã antiga, possível ligação com Thûn-Khazad não confirmada. Ed pergunta resultado; Eron não revelou descobertas."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[845] JOGADOR — pede para olhar mapa."
-  last_saved_dm_turn: "[846] MESTRE — mapa apresentado e testes solicitados."
+  last_saved_player_turn: "[847] JOGADOR — autoriza testes com Orientação."
+  last_saved_dm_turn: "[848] MESTRE — análise do mapa; Ed aguarda resposta."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
