@@ -18632,3 +18632,49 @@ O segundo vigia segue até o estábulo para preparar a montaria.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nota de auditoria: a rolagem de Percepção do turno anterior não teve execução Python comprovada. Resultado narrativo preservado, sem rerrolagem retroativa. Nenhuma nova rolagem neste turno.
+
+
+## [753] JOGADOR
+
+- Bem se eu não voltar até às 22 hrs podem supor que algo aconteceu, e se viu enfrentar sozinho ou não depende do que eu encontrar, espero que esteja tudo bem mas é bom averiguar, já vou indo e pretendo trazer a égua de volta, se não trazer é por que deu alguma merda, já vou indo
+
+Pode rolar e usar oque precisar até lá
+
+## [754] MESTRE
+
+O vigia assente, agora com uma expressão mais séria.
+
+— Combinado, Eron. Às vinte horas comunicaremos a ausência de Iria. Se você também não retornar até as vinte e duas, informaremos ao comandante. Boa sorte, e cuide-se.
+
+**Dia 13 — 18h37 | Estrada leste**
+
+Você monta a égua e deixa o povoado. A temperatura diminui conforme a luz desaparece. O caminho atravessa campos de pastagem antes de alcançar uma região de mata mais densa.
+
+Rolagens da viagem
+Percepção: 1d20+7, 5 + 7 = 12.
+Sobrevivência — rastreamento: 1d20+5, 3 + 5 = 8.
+Dados sorteados efetivamente em Python com secrets.randbelow().
+
+Você atravessa a ponte de pedra e encontra a estrada secundária indicada pelo vigia. Existem marcas de rodas e cascos no solo, mas não consegue determinar sua antiguidade nem distinguir os rastros da patrulha.
+
+**19h17 | Proximidades do entreposto**
+
+Através das árvores, sua visão no escuro permite distinguir um grande galpão de madeira, um estábulo e uma cerca envolvendo o pátio.
+
+Você está a aproximadamente 45 metros do portão, que se encontra parcialmente aberto. Uma lanterna permanece acesa junto à entrada do galpão. Não há ninguém visível no pátio.
+
+O vento movimenta uma das folhas do portão, produzindo um rangido irregular. Você não ouve conversas nem identifica Iria ou seus vigias.
+
+A égua permanece tranquila.
+
+**O que você faz?**
+
+Correção: Eron é humano e não possui visão no escuro confirmada; as estruturas são distinguíveis pela luz residual e pela lanterna, não por visão no escuro.
+
+[LOG DE MEMÓRIA DA CAMPANHA]
+- Localização Atual: 45 metros do portão do entreposto leste, Dia 13, 19h17.
+- NPCs Presentes e Relação: Nenhum identificado; égua emprestada presente.
+- Linha de Missão Ativa: Verificar situação de Iria e patrulha.
+- Eventos Cruciais Ocorridos: Chegada ao entreposto; prazo de retorno às 22h comunicado à Vigília.
+- Condições do Jogador: 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+Rolagens executadas em Python por implementação direta de secrets.randbelow, sem execução do arquivo original.
