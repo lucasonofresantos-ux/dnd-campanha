@@ -18994,3 +18994,49 @@ Ela coloca uma caneca de água sobre sua mesa habitual.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Jantar, banho e descanso ainda não realizados.
+
+
+## [773] JOGADOR
+
+- Vou querer a janta sim, ela está bem, só era um pouco longe, quando um destacamento sai e demora é bom averiguar.
+
+Pode rolar percepção para o salão
+
+## [774] MESTRE
+
+**Dia 13 — 20h25 | Hospedagem de Alda**
+
+— Concordo com você. Principalmente quando estão atrás de gente perigosa — responde Alda, enquanto serve seu jantar. — Ainda bem que estão todos bem.
+
+**Percepção**
+1d20+7
+16 + 7 = 23
+Sorteio efetivamente executado em Python com secrets.randbelow().
+
+Enquanto observa o salão, você identifica onze clientes:
+
+- Cinco trabalhadores locais conversando sobre suas jornadas.
+- Três carreteiros discutindo as condições das estradas e o preço da aveia.
+- Dois viajantes com mochilas e cajados, terminando suas refeições.
+- Um homem idoso, sozinho junto à lareira, reparando uma bolsa de couro.
+
+Você não percebe ninguém vigiando seus movimentos ou demonstrando interesse incomum em você.
+
+Entretanto, um dos carreteiros comenta com os demais:
+
+— Se continuar chovendo nas montanhas, aquele vau da estrada do litoral vai ficar intransitável. Melhor sair cedo amanhã.
+
+Alda deixa uma cesta de pão fresco ao lado do seu prato.
+
+— Precisa de mais alguma coisa?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 20h25.
+- **NPCs Presentes e Relação:** Alda, amiga; onze clientes no salão.
+- **Linha de Missão Ativa:** Investigação de Marek pela Vigília.
+- **Eventos Cruciais Ocorridos:** Jantar servido; Percepção 23, nenhuma vigilância identificada; notícia informal sobre risco de cheia no vau da estrada do litoral.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Rolagem realizada diretamente em Python, sem executar o arquivo original. Estado estruturado e registro CSV pendentes.
