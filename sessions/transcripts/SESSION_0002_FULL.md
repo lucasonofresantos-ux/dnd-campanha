@@ -19739,3 +19739,74 @@ Ele aguarda suas instruções.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Interpretei bolsa devoradora como a Bolsa Porta-Tudo já existente na ficha. Capacidade residual e peso dos materiais ainda precisam ser conferidos. Nenhuma rolagem necessária para o deslocamento; nivelamento ainda não iniciado.
+
+
+## [809] JOGADOR
+
+- Mas essa é a minha ideia e acho que dá para estaquear e alinhar tudo até a drenagem ainda hoje, vamos lá
+
+17
+
+19
+
+18
+
+16
+
+Para oque precisar e pode usar orientação onde couber
+
+## [810] MESTRE
+
+**Dia 14 — 12h40 | Estrada do litoral**
+
+— Então estamos pensando da mesma maneira, Eron. Vamos começar pela referência de nível — responde Borin, preparando os instrumentos.
+
+Vocês estabelecem quatro etapas de trabalho: nivelamento, locação das valetas, definição das travessias de drenagem e alinhamento da estiva. Os quatro resultados naturais informados serão utilizados nessa ordem, com Investigação (+6) e Orientação.
+
+### Testes de locação
+
+| Etapa | D20 natural | Bônus | Orientação | Total |
+|---|---:|---:|---:|---:|
+| Nivelamento | 17 | +6 | 3 | **26** |
+| Alinhamento das valetas | 19 | +6 | 2 | **27** |
+| Travessias de drenagem | 18 | +6 | 1 | **25** |
+| Locação da estiva | 16 | +6 | 1 | **23** |
+
+Todos os testes foram bem-sucedidos. Os quatro dados de Orientação foram efetivamente sorteados em Python com `secrets.randbelow()`.
+
+### Planejamento e estaqueamento
+
+[Croqui visual: RN, estacas, duas valetas, duas travessias, eixo e limites da estrada de 80 m por 3,5 m.]
+Croqui esquemático da locação realizada por Eron e Borin.
+
+Vocês trabalham durante a tarde, conferindo os desníveis, fixando as estacas e anotando as profundidades de escavação. Fazem uma pausa para comer e retomam o serviço.
+
+**17h10 — Locação concluída**
+
+| Serviço | Progresso |
+|---|---:|
+| Referência de nível | 100% |
+| Locação das valetas | 160/160 m |
+| Travessias de drenagem | 2/2 |
+| Alinhamento da estiva | 80/80 m |
+| Estacas utilizadas | 80 unidades |
+| Estacas restantes | 20 unidades |
+
+Borin guarda a régua graduada e contempla o trabalho.
+
+— Excelente, Eron. Amanhã os homens podem começar a escavar imediatamente. Não vamos perder a primeira manhã discutindo por onde a água precisa passar.
+
+— Trabalhei com muitos artesãos, mas poucos se preocupam tanto com a preparação antes de começar uma obra.
+
+Ainda há tempo para retornar ao povoado antes de escurecer. Nenhuma escavação ou instalação de madeira foi iniciada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estrada do litoral, Dia 14, 17h10.
+- **NPCs Presentes e Relação:** Borin, cooperativo e satisfeito; dois cavalos emprestados.
+- **Linha de Missão Ativa:** Recuperação da estrada; execução prevista para o Dia 15.
+- **Eventos Cruciais Ocorridos:** Nivelamento e locação concluídos; 80 estacas implantadas, 20 restantes; almoço portátil consumido.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia.
+
+D20 informados pelo jogador. Quatro d4 executados diretamente em Python com secrets.randbelow(), sem executar o arquivo original. As etapas e os quantitativos de locação foram definidos pelo Mestre. Nenhuma diária recebida hoje. Estado estruturado e CSV pendentes.
