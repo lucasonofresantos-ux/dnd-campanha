@@ -628,3 +628,5 @@ Dia12 19h05: três cervejas na hospedagem de Alda por 12 PC (4 PC cada, preço a
 - [838] Dia23 19h02: quarto três e banho contratados por 1 PO, chave entregue. Saldo 148 PO 5 PP 4 PC. Descanso ainda não iniciado.
 
 - [840] Dia23 19h05: segunda cerveja por 4 PC. Saldo 148 PO 5 PP 0 PC. Percepção [16]+7=23, sem alteração de PV ou XP.
+
+- [844] Dia23 19h10: duas cervejas pagas por 8 PC; saldo 148 PO 4 PP 2 PC. PV e XP inalterados.
