@@ -20538,3 +20538,40 @@ Ele indica a cadeira vazia à sua frente.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO e 5 PP.
 
 Nenhuma rolagem ou despesa adicional. Detalhes do viajante adjudicados pelo Mestre; lacunas anteriores de sincronização permanecem.
+
+## [843] JOGADOR
+
+Me sento peço mais uma cerveja para mim e para ele e já pago
+
+- Não, não sou, estou aqui a pouco tempo, caço e faço uns serviços quando tem, e o Veyra é um lugar perigoso, tem uns lobos meio grandes lá, e qual a história dessa passagem se não se importa, não conheço as histórias da região, vim para aqui de maneira aleatória
+
+## [844] MESTRE
+
+O viajante agradece pela cerveja e afasta o prato para abrir melhor o mapa.
+
+— Meu nome é Ed Harren. Sou cartógrafo. Trabalho principalmente identificando antigas rotas comerciais e caminhos abandonados. Quanto aos lobos, agradeço o aviso. Prefiro evitar problemas com animais selvagens.
+
+Ele aponta para uma linha desbotada no mapa, próxima às encostas do Monte Veyra.
+
+— Comprei este mapa de um mercador de livros antigos. Segundo algumas anotações, existia uma rota comercial que atravessava a serra muito antes da construção das estradas atuais. Não sei se era uma estrada, uma passagem natural ou simplesmente uma trilha de montanha.
+
+Ele bebe um gole de cerveja.
+
+— Se ainda existir, talvez tenha algum valor comercial. Os mercadores pagam bem por rotas que encurtem suas viagens. Mas até agora encontrei mais histórias contraditórias do que informações úteis.
+
+— Você disse que caça por aqui. Já explorou muito aquelas encostas? Encontrou alguma construção antiga ou vestígios de estrada?
+
+**Despesa:** duas cervejas, 8 PC.
+
+**Saldo atualizado:** 148 PO, 4 PP e 2 PC.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h10.
+- **NPCs Presentes e Relação:** Ed Harren, viajante receptivo que se apresenta como cartógrafo; Alda e demais frequentadores.
+- **Linha de Missão Ativa:** Nenhum novo contrato; conversa sobre antiga rota na serra.
+- **Eventos Cruciais Ocorridos:** Duas cervejas pagas; viajante relata origem do mapa e interesse comercial. Relato ainda não verificado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Nome e declarações do NPC adjudicados pelo Mestre. Lacunas anteriores de sincronização permanecem.
