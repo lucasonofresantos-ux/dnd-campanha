@@ -17493,3 +17493,35 @@ Oswin agradece com um aceno de cabeça e retoma a organização dos tecidos. As 
 - **Eventos Cruciais Ocorridos:** Oswin recebeu cinco moedas de prata, comprometeu-se a manter a conversa em sigilo e a questionar seus fornecedores sobre as tinturas.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | Inspiração Heroica disponível.
 - **Recursos financeiros:** 72 PO, 5 PP e 1 PC.
+
+
+## [693] JOGADOR
+
+Vou para o depósito da Lessa, esperar ela ajeitar os documentos e ver se tem algo para concertar no depósito
+
+## [694] MESTRE
+
+**Dia 13 — 07h30 | Depósito de Neral Voss**
+
+Você chega ao depósito enquanto dois trabalhadores descarregam sacos de cereais de uma carroça. O cheiro de madeira úmida mistura-se ao de grãos e palha. Lessa ainda não chegou, mas Neral está presente, conferindo as mercadorias junto à entrada.
+
+Ao reconhecer você, ele o cumprimenta.
+
+— Bom dia, Eron! Precisando de alguma coisa?
+
+Enquanto se aproxima, você percebe três problemas de manutenção no depósito:
+
+- Uma dobradiça inferior do portão lateral está deformada.
+- Uma prateleira de madeira apresenta uma travessa rachada.
+- Um carrinho de mão está encostado na parede, com uma roda desalinhada.
+
+São problemas aparentemente reparáveis com suas habilidades de artesão, embora seja necessário examiná-los melhor e obter a autorização de Neral.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Depósito de Neral Voss, Dia 13, 07h30.
+- **NPCs Presentes e Relação:** Neral Voss, conhecido; dois trabalhadores. Lessa ainda ausente.
+- **Linha de Missão Ativa:** Aguardar os registros de Lessa e procurar serviços de manutenção.
+- **Eventos Cruciais Ocorridos:** Três possíveis serviços identificados.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 72 PO, 5 PP e 1 PC.
