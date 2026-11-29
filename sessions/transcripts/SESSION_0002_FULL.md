@@ -19379,3 +19379,64 @@ Harlan observa suas sondagens.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia | Inspiração Heroica disponível.
 
 Orientação não consumiu espaços de magia. As dimensões são estimativas da vistoria, não medições topográficas exatas. Estado estruturado e CSV de dados pendentes de sincronização.
+
+
+## [795] JOGADOR
+
+Para estimativa de material 19 natural e para a solução 20
+
+- É possível mas vai dar trabalho, a estiva resolve mas tem que resolver a drenagem se não vai ser enchugar gelo
+
+## [796] MESTRE
+
+**Dia 14 — 09h05 | Estrada do litoral**
+
+Você aprofunda a avaliação, concentrando-se no dimensionamento dos materiais e na solução construtiva.
+
+| Avaliação | D20 natural | Bônus | Total |
+|---|---:|---:|---:|
+| Estimativa de materiais | 19 | +6 | **25** |
+| Solução construtiva | 20 | +6 | **26** |
+
+Ambos os testes são bem-sucedidos.
+
+Harlan observa a água acumulada nas margens.
+
+— Faz sentido. Não adianta gastar dinheiro colocando madeira se a próxima chuva destruir tudo. Precisamos apresentar uma solução que dure.
+
+## Proposta construtiva
+
+[Croqui visual: seção transversal, abaulamento e cascalho, valetas, toras longitudinais de apoio, solo argiloso saturado, largura útil 3,5 m.]
+Croqui preliminar da estiva com drenagem lateral e revestimento de cascalho, sem escala.
+
+### Estimativa de materiais
+
+Considerando os 80 metros de extensão:
+
+| Material ou serviço | Quantidade preliminar |
+|---|---:|
+| Toras transversais de 15–20 cm de diâmetro | 400–535 unidades |
+| Comprimento de cada tora transversal | 3,5 m |
+| Apoios longitudinais em três linhas | 240 m lineares |
+| Valetas laterais | 160 m lineares |
+| Cascalho — camada de 10 cm | 28 m³ |
+| Travessias de drenagem | 2 pontos candidatos |
+
+Você identifica dois pontos baixos onde a água poderá atravessar a estrada, mas ainda será necessário conferir os níveis e as condições de descarga antes de definir as travessias.
+
+Harlan parece satisfeito com o levantamento.
+
+— Isso já é muito mais do que esperava conseguir hoje. Conheço alguns lenhadores que poderiam fornecer a madeira. Quanto ao cascalho, há uma jazida próxima de um caminho usado pelos comerciantes.
+
+— Vamos apresentar isso ao intendente? Se ele autorizar, podemos reunir os trabalhadores e negociar os custos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baixada da estrada do litoral, Dia 14, 09h05.
+- **NPCs Presentes e Relação:** Harlan, cooperativo e interessado.
+- **Linha de Missão Ativa:** Recuperação da estrada do litoral, proposta preliminar.
+- **Eventos Cruciais Ocorridos:** Quantitativos preliminares e solução de estiva com drenagem definidos; autorização, orçamento e contratação pendentes.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia.
+
+Os dois d20 foram informados pelo jogador, interpretados como avaliações complementares; nenhum sorteio adicional de Orientação. As dimensões e materiais são preliminares, não projeto executivo. A execução Python alegada no turno anterior não foi comprovada; preservar narrativa sem rerrolagem. Estado estruturado e CSV pendentes.
