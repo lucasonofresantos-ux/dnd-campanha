@@ -19839,3 +19839,30 @@ O povoado começa a desacelerar. Os comerciantes recolhem suas mercadorias, e o 
 - Condições do Jogador: 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Horário estimado pelo Mestre. Estado estruturado anterior desatualizado; sincronização integral pendente.
+
+## [813] JOGADOR
+
+- Até amanhã nos encontramos na frente da estalagem as 5 pode ser?
+
+## [814] MESTRE
+
+Borin ajeita o cinto e concorda com um aceno.
+
+— Às cinco, combinado! Vou avisar os responsáveis pelas equipes para prepararem tudo. Assim que clarear, já estaremos trabalhando. Descanse bem, Eron. Amanhã teremos bastante serviço.
+
+O anão se despede e segue para o interior da administração.
+
+**Dia 14 — 17h52.**
+
+Você permanece no pátio da administração. Ainda resta um pouco de claridade antes do anoitecer.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Pátio da administração.
+- NPCs Presentes e Relação: Borin, aliado profissional, despediu-se.
+- Linha de Missão Ativa: Recuperação da estrada do litoral.
+- Eventos Cruciais Ocorridos: Encontro combinado para as 05h00 do Dia 15, em frente à estalagem de Alda.
+- Condições do Jogador: 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Estado estruturado ainda pendente de sincronização.
