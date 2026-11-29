@@ -15968,3 +15968,28 @@ A porta ainda está aberta. Olma Ramo está atrás do balcão, organizando algun
 - **Linha de Missão Ativa:** Consultar Olma sobre a doença de Elna e as circunstâncias da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Despedida de Elna e chegada à botica com Tavin. Cerveja oferecida, ainda não comprada.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [587] JOGADOR
+
+- Dona olma, vim repor ataduras e guento e gostaria de fazer algumas perguntas, a senhora se lembra da dona Elna?
+
+## [588] MESTRE
+
+— Dona Elna? Claro, a mãe do Tavin. Atendi-a há pouco mais de um mês, quando estava com aquela febre persistente. Como ela está? Voltou a sentir alguma coisa?
+
+— Está bem, dona Olma — responde Tavin. — Acabamos de sair de casa.
+
+— Ah, que bom!
+
+Olma retira um pote de unguento e um conjunto de ataduras limpas de uma das prateleiras, colocando-os sobre o balcão.
+
+— Tenho os mesmos materiais que você comprou da última vez, Eron. Quatro peças de prata pelos dois, com seu desconto de artesão. Mas diga, o que gostaria de saber sobre Elna?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h20.
+- **NPCs Presentes e Relação:** Olma Ramo, cordial; Tavin, cooperativo.
+- **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Olma confirma ter atendido Elna. Oferece unguento e ataduras por 4 PP; compra ainda não concluída.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
