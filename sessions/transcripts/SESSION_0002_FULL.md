@@ -18222,3 +18222,42 @@ Sobre a bancada existem algumas ferramentas agrícolas aguardando manutenção e
 - **Experiência:** 1.550/2.700 XP.
 - **Dinheiro:** 86 PO, 5 PP e 1 PC.
 - **Recursos:** Inspiração Heroica disponível; espaços de magia 2/2.
+
+
+## [733] JOGADOR
+
+- Vim ver como estava mas se tiver algum trabalho aceito, e mais alguém deixou algum recado?
+
+## [734] MESTRE
+
+Durnak limpa as mãos no avental.
+
+— Recado, nenhum até agora. Mas trabalho sempre tenho. Ainda bem que apareceu.
+
+Ele aponta para as ferramentas sobre a bancada.
+
+— Tenho duas enxadas precisando de reparo, uma foice que precisa recuperar o fio e três barras de ferro para transformar em seis dobradiças reforçadas. Uma encomenda de um agricultor daqui.
+
+— Pago duas moedas de ouro pelo conjunto. Os materiais são meus, e pode utilizar a forja à vontade. Se começarmos agora, acredito que terminaremos por volta das duas da tarde. O almoço fica por minha conta.
+
+| Serviço | Quantidade |
+|---|---:|
+| Reparar enxadas | 2 |
+| Afiar foice | 1 |
+| Fabricar dobradiças reforçadas | 6 |
+| **Remuneração** | **2 PO + almoço** |
+
+Durnak pega uma das enxadas e examina sua lâmina.
+
+— E então, parceiro? Vamos trabalhar?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Ferraria de Durnak, Dia 13, 10h01.
+- **NPCs Presentes e Relação:** Durnak, amistoso e parceiro profissional.
+- **Linha de Missão Ativa:** Investigação de Marek sob responsabilidade da Vigília.
+- **Eventos Cruciais Ocorridos:** Nenhum recado recebido. Nova proposta de trabalho na ferraria.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP.
+- **Dinheiro:** 86 PO, 5 PP e 1 PC.
+- **Recursos:** Inspiração Heroica disponível; espaços de magia 2/2.
