@@ -18832,3 +18832,37 @@ Um dos vigias traz um balde de água para a égua, que permanece no pátio.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Refeição servida, consumo ainda não narrado. Prazo de partida de Iria é estimativa, não garantia.
+
+
+## [763] JOGADOR
+
+- Certeza que não precisa que eu fique? E pelo jeito não teve nenhuma resistência, estão todos bem, o Malek sumiu não é
+
+## [764] MESTRE
+
+**Dia 13 — 19h27 | Entreposto leste**
+
+Iria balança a cabeça.
+
+— Não precisa ficar, Eron. Ninguém ofereceu resistência. O proprietário está colaborando, e meus homens estão bem. Quanto a Marek, sim, aparentemente deixou o entreposto ontem.
+
+Ela abre um dos livros de registro sobre a mesa.
+
+— O estranho é que chegou com uma carroça carregada, mas saiu sem ela. Não encontramos a carroça aqui, e algumas mercadorias registradas não correspondem às que estão armazenadas.
+
+Iria fecha o livro.
+
+— Quero esclarecer essas diferenças antes de voltar. Por enquanto, não temos motivos para prender ninguém aqui.
+
+— Mas, se descobrir para onde Marek foi, talvez tenha outro trabalho para você. Não vou esquecer que veio até aqui por nossa segurança.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entreposto leste, Dia 13, 19h27.
+- **NPCs Presentes e Relação:** Iria, amistosa e agradecida; vigias aliados.
+- **Linha de Missão Ativa:** Investigação do paradeiro de Marek pela Vigília.
+- **Eventos Cruciais Ocorridos:** Iria dispensa auxílio imediato; relata carroça desaparecida e divergências nos registros de mercadorias.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. As informações sobre Marek são relatos da investigação, ainda sujeitos a confirmação.
