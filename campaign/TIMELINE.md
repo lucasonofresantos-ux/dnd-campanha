@@ -604,3 +604,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h29 — [640] Lessa relata cansaço e maior rigor de Neral na conferência das mercadorias após o caso das caixas; pergunta se Eron investiga com Iria ou por conta própria.
 
 - Dia12 19h30 — [642] Lessa oferece consultar datas de entregas de Marek, comerciantes atendidos e possível origem da última carga amanhã, conforme registros disponíveis. Aguarda aceitação.
+
+- Dia12 19h31 — [644] Lessa aceita consultar discretamente os registros de Marek, promete sigilo e sugere retorno ao depósito Dia13 após 08h00. Pesquisa pendente.
