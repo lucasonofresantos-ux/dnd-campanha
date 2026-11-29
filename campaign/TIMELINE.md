@@ -652,3 +652,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia23 19h14–19h16 — [850–852] Eron questiona escala e leitura de estrada; História16 com Orientação traduz quatro fragmentos anãos; Ed pergunta se Eron lê as inscrições; nenhuma tradução revelada.
 
 - Dia23 19h18 — [854] Eron compartilha quatro traduções com Ed e hipótese de cópias sucessivas; Ed anota e pergunta quanto deve e onde Eron aprendeu anão. Nenhuma menção a Thûn-Khazad, nenhum pagamento.
+
+- Dia23 19h20 — [856] Eron dispensa pagamento e afirma ter sido criado por anão. Ed guarda mapa e declara intenção de consultar historiador; nenhuma viagem ou consulta confirmada.
