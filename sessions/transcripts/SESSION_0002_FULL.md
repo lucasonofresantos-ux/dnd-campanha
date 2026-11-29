@@ -20017,3 +20017,53 @@ Ela coloca a caneca sobre o balcão.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 81 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem ou despesa adicional. Estado estruturado ainda pendente de sincronização.
+
+## [825] JOGADOR
+
+Eu vou jantar cedo para dormir cedo e acordar às 4 para as 5 está saindo
+
+## [826] MESTRE
+
+**Dia 14 — 18h10 | Estalagem de Alda**
+
+— Vou servir seu jantar agora, então. Amanhã, às quatro, seu café estará esperando — responde Alda.
+
+Ela traz um prato generoso de carne assada, batatas, legumes e pão fresco. Você janta tranquilamente e, depois, sobe ao quarto três, onde Alda já providenciou água quente para o banho.
+
+**19h15 — Descanso longo iniciado.**
+
+A noite transcorre sem interrupções.
+
+---
+
+**Dia 15 — 04h00 | Amanhecer**
+
+Você desperta descansado, veste seus equipamentos e desce ao salão. Lá fora ainda está escuro, e o ar frio do final do outono entra pelas frestas das janelas.
+
+Alda está junto à lareira. Sobre a mesa estão dois ovos fritos, pão quente, queijo, carne defumada e chá de ervas.
+
+— Bom dia, Eron! Conforme prometido. Coma com calma, ainda falta uma hora para as cinco.
+
+<card gap={2}>
+  <title size="md">Descanso longo concluído</title>
+  <row><text>Pontos de vida</text><spacer/>**30/30**</row>
+  <box background="surface-tertiary" height={2} radius="full" clip={true}><box background="#27965b" width="100%" height="100%"/></box>
+  <row><text>Espaços de magia — 1º círculo</text><spacer/>2/2</row>
+  <row><text>Magia de Funileiro</text><spacer/>4/4</row>
+  <row><text>Dados de vida</text><spacer/>3d8</row>
+  <row><text>Exaustão</text><spacer/>0</row>
+  <row><text>Inspiração Heroica</text><spacer/>Disponível</row>
+</card>
+
+Hoje começa o primeiro dia de execução da reforma da estrada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 15, 04h00.
+- **NPCs Presentes e Relação:** Alda, amistosa; Borin esperado às 05h00.
+- **Linha de Missão Ativa:** Reforma da estrada do litoral.
+- **Eventos Cruciais Ocorridos:** Primeiro jantar e pernoite usufruídos; descanso de 8h45 concluído; café servido, ainda não consumido.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 81 PO, 7 PP e 8 PC.
+
+Horários e cardápio definidos pelo Mestre. Nenhuma nova despesa ou rolagem. Estado estruturado ainda pendente de sincronização.
