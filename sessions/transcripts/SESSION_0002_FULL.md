@@ -17563,3 +17563,44 @@ Materiais disponíveis fornecidos pelo contratante. Pagamento após conclusão.
 - **Linha de Missão Ativa:** Aguardar Lessa e avaliar a proposta de manutenção.
 - **Eventos Cruciais Ocorridos:** Neral ofereceu trabalho remunerado.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 72 PO, 5 PP e 1 PC.
+
+
+## [699] JOGADOR
+
+- Obrigado senhor Neral e qualquer coisa estou ouvindo na ferraria ou na estalagem da Alda
+- Sim Lessa oque tem para mim?
+
+## [700] MESTRE
+
+Neral guarda o livro de registros e responde:
+
+— Pode deixar, Eron. Conheço o Durnak há bastante tempo. Se precisar dos seus serviços novamente, deixarei um recado com ele ou com Alda.
+
+Lessa faz sinal para que você a acompanhe até a mesa de conferência, afastada dos trabalhadores. Abre um dos livros e aponta para três registros de transporte.
+
+— Encontrei três entregas feitas pelo Marek nos últimos dias. Veja aqui.
+
+| Dia | Destinatário | Mercadoria |
+|---|---|---|
+| 4 | Neral Voss | Ferragens e ferramentas |
+| 6 | Oswin | Dois fardos de tecidos |
+| 8 | Neral Voss | Cereais e sal |
+
+— A última carga veio de um entreposto comercial a leste. Depois do oitavo dia, não encontrei mais nenhuma entrega registrada em nome dele neste depósito.
+
+Lessa vira algumas páginas e diminui o tom de voz.
+
+— Tem outra coisa, Eron. No dia oito, vi Marek conversando com Berric aqui no depósito. Lembro porque foi no mesmo dia em que conferimos aquelas duas caixas que acabaram sendo roubadas. Não ouvi o que conversaram, mas achei que você gostaria de saber.
+
+Ela mantém o livro aberto diante de você.
+
+— Quer conferir os registros pessoalmente?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Depósito de Neral Voss, Dia 13, 08h47.
+- **NPCs Presentes e Relação:** Lessa, cooperativa; Neral, satisfeito com Eron.
+- **Linha de Missão Ativa:** Investigar a associação entre Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Identificadas três entregas de Marek, incluindo tecidos destinados a Oswin. Lessa relata uma conversa entre os carreteiros no dia da última conferência das caixas roubadas.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
