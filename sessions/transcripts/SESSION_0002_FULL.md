@@ -15818,3 +15818,28 @@ Tavin aproxima uma cadeira da mesa.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
 
 **Correção de auditoria:** os d4 de Orientação do turno anterior não tiveram execução Python comprovada. Os resultados narrativos permanecem registrados, sem nova rolagem.
+
+## [577] JOGADOR
+
+- o tecido azul fino quando você tocou nele o vendedor estava segurando ele com luvas?
+
+## [578] MESTRE
+
+Elna franze a testa, tentando recordar.
+
+— No azul eu não cheguei a tocar, senhor Eron. Ele apenas abriu o tecido para me mostrar. Toquei somente na lã marrom.
+
+— Quanto às luvas... Não, pelo que me lembro, Oswin estava com as mãos descobertas. Segurou os dois tecidos normalmente.
+
+Ela olha para você com curiosidade.
+
+— Por que tanto interesse naquele tecido azul?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Tavin e Elna, Dia 12, 18h03.
+- **NPCs Presentes e Relação:** Elna, cooperativa e curiosa; Tavin, cooperativo.
+- **Linha de Missão Ativa:** Investigar a origem da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Elna esclarece que não tocou no tecido azul e recorda que Oswin manipulava os tecidos sem luvas.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
