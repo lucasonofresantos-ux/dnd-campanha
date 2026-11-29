@@ -15633,3 +15633,28 @@ Ela sorri.
 - **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Elna relata consumo habitual de chá e origem das ervas.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [565] JOGADOR
+
+- o tavis me falou que esteve doente um tempo, começou num dia de chuva ou depois do dia de chuva, a senhora comprou erva nesse dia?
+
+## [566] MESTRE
+
+— Ah, aquela febre... Comecei a sentir dores no corpo na manhã seguinte à chuva. Até então, estava me sentindo bem.
+
+Elna apoia a mão no batente da porta, esforçando-se para recordar.
+
+— Naquele dia comprei farinha, cebolas, um pouco de queijo e ovos. Ervas, não. Ainda tinha bastante das que havia colhido na minha horta. Só comprei ervas diferentes depois que adoeci, por recomendação da curandeira.
+
+Ela olha para Tavin e depois para você.
+
+— Por acaso está investigando alguma doença que anda se espalhando pelo povoado?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada da residência de Tavin e Elna, Dia 12, 17h48.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Elna, cordial e curiosa.
+- **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Elna relata que não comprou ervas no dia da chuva e confirma o início dos sintomas na manhã seguinte.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
