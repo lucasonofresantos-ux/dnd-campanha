@@ -15481,3 +15481,28 @@ Tavin abaixa os olhos.
 - Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
 
 Nenhum teste necessário para ouvir o depoimento.
+
+## [553] JOGADOR
+
+- Sua mãe adoeceu... Como ela ficou doente oque sentia? E depois que pegou o dinheiro depois de quanto tempo ela se curou?
+
+## [554] MESTRE
+
+— Começou com febre e calafrios. Depois vieram as dores no corpo, uma tosse forte e uma fraqueza que mal deixava ela sair da cama. Achei que fosse por causa do frio, mas a febre não passava.
+
+Tavin esfrega as mãos, recordando aqueles dias.
+
+— Ela já estava doente havia uns quatro dias quando Berric me emprestou o dinheiro. Comprei os remédios e, depois de uns três dias de tratamento, a febre baixou. Levou mais uma semana para voltar a fazer as coisas normalmente. Hoje ela está bem, graças aos deuses.
+
+Ele inclina ligeiramente a cabeça, intrigado com suas perguntas.
+
+— Por que quer saber da doença dela, Eron?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Depósito de Neral e Lessa, Dia 12, 17h30.
+- NPCs Presentes e Relação: Tavin, cooperativo, intrigado.
+- Linha de Missão Ativa: Investigar a dívida e possíveis crimes anteriores de Berric.
+- Eventos Cruciais Ocorridos: Tavin descreve os sintomas e a recuperação da mãe. Causa da doença não identificada.
+- Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
