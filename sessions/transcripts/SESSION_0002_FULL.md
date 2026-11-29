@@ -16334,3 +16334,35 @@ Tavin olha para você, agora mais interessado na investigação.
 - **Linha de Missão Ativa:** Investigar o método de abordagem de Berric e possíveis furtos anteriores.
 - **Eventos Cruciais Ocorridos:** Registro confirma compra de Nessa no mesmo dia, mas não o horário nem sua presença simultânea. Tavin aceita acompanhar Eron até Breno. Homem junto à porta continua não identificado.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [613] JOGADOR
+
+- Então, quero saber como ele soube que você precisava de dinheiro, e se o homem na porta não comprou oque ele estava fazendo na porta, me acompanha até o Breno e se reconhecer o homem me fale sem apontar para ele
+- Dona olma muito obrigado pela atenção mas peço que não comente com ninguém
+
+## [614] MESTRE
+
+Olma fecha o livro de vendas e o guarda sob o balcão.
+
+— Pode ficar tranquilo, Eron. Nossa conversa fica entre nós.
+
+Tavin espera vocês saírem da botica para responder em voz baixa:
+
+— Entendi. Se reconhecer aquele homem, aviso discretamente. Quanto ao Breno, foi um dos primeiros a saber que minha mãe estava doente.
+
+Vocês seguem até a hospedagem de Alda. Ao entrarem, encontram o salão iluminado por lamparinas, com o cheiro de carne assada e o murmúrio das conversas dos trabalhadores que terminaram o expediente.
+
+Tavin observa os frequentadores e se aproxima de você.
+
+— Aquele sentado perto da lareira, com a camisa bege e a caneca na mão, é o Breno. Quanto ao homem da botica, não reconheço ninguém aqui por enquanto.
+
+Breno está sozinho à mesa, comendo um pedaço de pão acompanhado de queijo. Ainda não percebeu a chegada de vocês.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h03.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Breno, ainda não abordado.
+- **Linha de Missão Ativa:** Descobrir como Berric soube das dificuldades financeiras de Tavin.
+- **Eventos Cruciais Ocorridos:** Olma concordou em manter sigilo; Tavin aceitou avisar discretamente caso reconheça o homem da botica. Breno localizado.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
