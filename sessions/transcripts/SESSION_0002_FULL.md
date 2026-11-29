@@ -20908,3 +20908,34 @@ O pergaminho está agora em sua posse. Ed conserva suas anotações com as quatr
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 146 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Horário e intenção de Ed adjudicados pelo Mestre; lacunas anteriores de sincronização permanecem.
+
+## [861] JOGADOR
+
+- Bom só tome cuidado se for ao Veyra realmente é uma montanha traiçoeiro eu quase despenquei umas 5 vezes
+
+## [862] MESTRE
+
+Ed faz uma expressão preocupada.
+
+— Cinco vezes? Pelas barbas de Moradin! Então é pior do que me disseram. Se decidir subir aquela montanha, vou contratar um guia e levar cordas suficientes.
+
+Ele fecha o caderno e guarda seus pertences na mochila.
+
+— Agradeço o aviso, Eron. Não pretendo morrer procurando uma estrada que talvez nem exista.
+
+O cartógrafo termina de organizar suas coisas e estende a mão.
+
+— Foi um prazer conhecê-lo, meu amigo. Espero que seu pai aprecie o presente.
+
+Os dois vigias continuam conversando no salão, enquanto Alda recolhe algumas canecas das mesas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h24.
+- **NPCs Presentes e Relação:** Ed Harren, cordial; Alda, amistosa; demais frequentadores.
+- **Linha de Missão Ativa:** Nenhum novo contrato.
+- **Eventos Cruciais Ocorridos:** Eron alerta Ed sobre os perigos do Monte Veyra. Ed considera contratar um guia caso decida subir a montanha.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 146 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem ou despesa adicional. A reação e a intenção de Ed foram adjudicadas pelo Mestre; lacunas anteriores de sincronização permanecem.
