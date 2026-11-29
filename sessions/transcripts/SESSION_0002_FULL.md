@@ -20866,3 +20866,45 @@ Ele coloca o estojo novamente sobre a mesa e aguarda sua resposta.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Oferta de venda definida pelo Mestre; lacunas anteriores de sincronização permanecem.
+
+
+## [859] JOGADOR
+
+- Tá aceito aqui 2 PO, mas gostaria que o corno que copiou tivesse copiado pelo menos a data disso, vou descobrir como mandar isso para ele, Ah ele vai gostar e odiar
+
+## [860] MESTRE
+
+Ed recebe as duas moedas de ouro e entrega o pergaminho com seu estojo de couro.
+
+— Agora é seu! Quanto à data, procurei por alguma indicação, mas não encontrei nada que pudesse interpretar.
+
+Ele ri novamente.
+
+— Gostaria de ver a expressão do seu pai quando desembrulhar esse presente. Aposto que passará mais tempo corrigindo as inscrições do que admirando o mapa.
+
+Ed termina sua cerveja.
+
+— Amanhã pretendo procurar informações com os moradores mais antigos. Talvez alguém conheça alguma história sobre os anões que viveram nesta serra.
+
+<card gap={2}>
+  **Item adquirido**
+  - 1 pergaminho cartográfico antigo com inscrições anãs deterioradas.
+  - 1 estojo de couro.
+  - Procedência e idade desconhecidas.
+  <divider/>
+  <row><text>Valor pago</text><spacer/>2 PO</row>
+  <row><text>Saldo atual</text><spacer/>**146 PO, 4 PP e 2 PC**</row>
+</card>
+
+O pergaminho está agora em sua posse. Ed conserva suas anotações com as quatro traduções.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h23.
+- **NPCs Presentes e Relação:** Ed Harren, cordial; Alda e frequentadores.
+- **Linha de Missão Ativa:** Nenhum novo contrato.
+- **Eventos Cruciais Ocorridos:** Compra do mapa e estojo por 2 PO; Ed pretende consultar moradores antigos.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 146 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Horário e intenção de Ed adjudicados pelo Mestre; lacunas anteriores de sincronização permanecem.
