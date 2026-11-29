@@ -19699,3 +19699,43 @@ No pátio estão dois cavalos selados e uma pequena carroça com as estacas e fe
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Partida ainda pendente; mobilização da equipe de amanhã não equivale à presença confirmada dos trabalhadores. Estado estruturado pendente de sincronização.
+
+
+## [807] JOGADOR
+
+- Eron me chama de Eron Borin, da isso aqui na volta a gente confere e devolve
+
+Quardo na bolsa devoradora
+
+- Assim não levamos preso a mais para os cavalos, vamos lá
+
+## [808] MESTRE
+
+**Dia 14 — 11h55 | Pátio da administração**
+
+— Eron, então! — responde Borin, entregando os instrumentos.
+
+O anão observa você guardar as estacas, cordas e ferramentas na Bolsa Porta-Tudo. Ergue as sobrancelhas, impressionado.
+
+— Pelas barbas dos meus antepassados! Uma bolsa dessas teria me poupado muitos anos carregando pedra e ferramentas. Isso vai facilitar bastante nosso trabalho.
+
+Vocês deixam a carroça na administração e partem montados, sem sobrecarregar os cavalos.
+
+**12h35 — Estrada do litoral**
+
+Vocês chegam à baixada. A água continua acumulada nos sulcos, mas não chove. Borin desmonta e examina o terreno, observando as encostas e os possíveis pontos de descarga.
+
+— Temos umas boas horas de luz pela frente, Eron. Sugiro estabelecer uma referência de nível em terreno firme antes de marcarmos as valetas. Assim, amanhã os trabalhadores saberão exatamente até onde escavar.
+
+Ele aguarda suas instruções.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baixada da estrada do litoral, Dia 14, 12h35.
+- **NPCs Presentes e Relação:** Borin, auxiliar técnico, cooperativo.
+- **Linha de Missão Ativa:** Nivelamento e locação da drenagem e da estiva.
+- **Eventos Cruciais Ocorridos:** Chegada ao trecho com dois cavalos emprestados e materiais de locação. Carroça deixada na administração.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Interpretei bolsa devoradora como a Bolsa Porta-Tudo já existente na ficha. Capacidade residual e peso dos materiais ainda precisam ser conferidos. Nenhuma rolagem necessária para o deslocamento; nivelamento ainda não iniciado.
