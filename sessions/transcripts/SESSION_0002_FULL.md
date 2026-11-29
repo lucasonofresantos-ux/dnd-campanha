@@ -16984,3 +16984,26 @@ Ela coloca os talheres sobre a mesa.
 - **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa amanhã após as 8h.
 - **Eventos Cruciais Ocorridos:** Tavin despediu-se; Alda serviu o jantar e informou não ter recebido recados nem visitas à procura de Eron durante sua ausência.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Jantar servido, ainda não consumido; banho e quarto 3 pagos.
+
+## [655] JOGADOR
+
+- ah eu faço um pouco de tudo então sempre tem alguma coisa, sabe me dizer a distância do porto?
+
+## [656] MESTRE
+
+— Do porto? Depende de qual você está falando — responde Alda, apoiando uma mão na cadeira.
+
+— Os carreteiros que trazem mercadorias do litoral costumam passar várias noites na estrada. Alguns se hospedam aqui durante a viagem de volta. Mas, se estiver pensando em viajar, posso perguntar a algum deles qual é o melhor caminho e quanto tempo leva.
+
+Ela olha para o seu prato.
+
+— Está pensando em procurar serviço no litoral, Eron?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h53.
+- **NPCs Presentes e Relação:** Alda, cordial; Breno, junto à lareira.
+- **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa amanhã após as 8h.
+- **Eventos Cruciais Ocorridos:** Alda informa que viagens comerciais ao litoral levam várias noites e oferece consultar carreteiros. Distância exata ainda desconhecida.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Jantar servido; banho e quarto 3 pagos.
