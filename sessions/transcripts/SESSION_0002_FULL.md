@@ -17007,3 +17007,32 @@ Ela olha para o seu prato.
 - **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa amanhã após as 8h.
 - **Eventos Cruciais Ocorridos:** Alda informa que viagens comerciais ao litoral levam várias noites e oferece consultar carreteiros. Distância exata ainda desconhecida.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Jantar servido; banho e quarto 3 pagos.
+
+## [657] JOGADOR
+
+- Só saber a distância até o porto mais perto, porto sempre tem alguma coisa, mas gostei daqui, é uma cidade tranquila sem muita confusão e o povo é hospitaleiro
+
+## [658] MESTRE
+
+Alda sorri, satisfeita com suas palavras.
+
+— Fico contente que tenha gostado daqui, Eron. É um povoado pequeno, mas ninguém precisa passar fome ou dormir ao relento se estiver disposto a trabalhar.
+
+Ela olha para os viajantes acomodados perto da entrada.
+
+— Quanto ao porto mais próximo, espere um instante. Aqueles três chegaram hoje trazendo mercadorias do litoral. Vou perguntar a eles.
+
+Alda aproxima-se da mesa dos viajantes, conversa brevemente com um deles e retorna.
+
+— Disseram que são aproximadamente quatro dias de viagem de carroça, seguindo pela estrada comercial, em condições boas. A pé, provavelmente levaria um pouco mais. Com as chuvas do outono, alguns trechos ficam difíceis de atravessar.
+
+— Mas espero que ainda fique por aqui algum tempo. Você já conquistou a simpatia de bastante gente neste povoado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h56.
+- **NPCs Presentes e Relação:** Alda, amistosa; Breno, junto à lareira; três viajantes.
+- **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa amanhã após as 8h.
+- **Eventos Cruciais Ocorridos:** Alda consulta viajantes, que estimam quatro dias de carroça até o porto mais próximo. Distância em quilômetros e nome do porto ainda desconhecidos.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Jantar servido; banho e quarto 3 pagos.
