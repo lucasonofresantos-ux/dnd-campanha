@@ -137,3 +137,71 @@ UM-019 serve seu café da manhã enquanto o Sistema Central apresenta os relató
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.000/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem nova. Progresso noturno adjudicado pelo Mestre como trabalho rotineiro; lacunas anteriores de sincronização permanecem.
+
+<!-- Lacuna: turnos 915–916 ainda não sincronizados integralmente. -->
+
+## [917] JOGADOR
+
+- Mais um pouco só e terminamos aqui mas vou comer e dormir, isso também faz parte do serviço e façam oque puder enquanto eu estiver dormindo com está quantidade de construtora bobear terminam tudo até de manhã
+
+## [918] MESTRE
+
+— Correto, Guardião. A manutenção da capacidade física e mental do responsável pelas operações também constitui uma medida de segurança — responde o Sistema Administrativo da Oficina.
+
+— Com 166 unidades operacionais, podemos ampliar as equipes de reparação. Contudo, algumas das unidades avariadas apresentam danos complexos. Empregaremos todos os recursos disponíveis durante seu descanso.
+
+Você retorna ao Salão dos Seis Caminhos, faz uma refeição complementar no refeitório e segue para seus aposentos.
+
+## Dia 28 — 06h15 | Aposentos do Guardião
+
+Após uma noite tranquila, você desperta completamente descansado. UM-021 aguarda à porta.
+
+— Bom dia, Guardião. Sua previsão estava parcialmente correta. As equipes de Khaz-Vardun avançaram consideravelmente durante a noite.
+
+## Relatório preliminar
+
+| Infraestrutura | Ontem | Agora |
+|---|---:|---:|
+| Distribuição energética | 100% | 100% |
+| Segurança | 100% | 100% |
+| Integridade estrutural | 99% | 100% |
+| Sistemas hidráulicos | 100% | 100% |
+| Ventilação | 100% | 100% |
+| Complexo industrial | 91% | 100% |
+| Fabricação de construtos | 100% | 100% |
+| Arquivos técnicos | 98% | 98% |
+
+<card gap={3}>
+  <caption>Efetivo de Khaz-Vardun</caption>
+  <title size="2xl" color="success">197/216 operacionais</title>
+  <caption>31 unidades recuperadas durante a noite</caption>
+  <box direction="row" height={20} radius="md" clip={true} gap={0}>
+    <box background="#368568" width="91.2%"/>
+    <box background="#bd9341" width="6.95%"/>
+    <box background="#858585" width="1.85%"/>
+  </box>
+  | Condição | Quantidade |
+  |---|---:|
+  | Operacionais | 197 |
+  | Avariados | 15 |
+  | Sem comunicação | 4 |
+  | Total | 216 |
+  <divider/>
+  Novos construtos fabricados: **0**
+</card>
+
+— Todas as instalações industriais monitoradas estão operacionais. Restam quinze construtos com avarias complexas, quatro unidades não localizadas e os últimos registros técnicos corrompidos.
+
+— Seu café da manhã está preparado, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Aposentos do Guardião, Salão dos Seis Caminhos, Dia 28, 06h15.
+- **NPCs Presentes e Relação:** UM-021 e sistemas administrativos, cooperativos.
+- **Linha de Missão Ativa:** Concluir a recuperação dos construtos e arquivos de Khaz-Vardun.
+- **Eventos Cruciais Ocorridos:** 31 unidades recuperadas durante a noite; quatro unidades localizadas, das quais quatro passam a integrar o balanço de unidades antes desaparecidas; infraestrutura industrial monitorada operacional; fabricação suspensa. Oito unidades do Salão permanecem em seus postos.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.100/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+- **Recursos:** Descanso longo concluído; 2/2 espaços de magia, 4/4 usos de Magia de Funileiro, 3d8 Dados de Vida e Inspiração Heroica disponível.
+
+Nenhuma rolagem nova. Progresso noturno adjudicado como trabalho rotineiro. A execução Python alegada no turno anterior não está comprovada por chamada efetiva ao executor no histórico disponível; resultados narrativos preservados, auditoria pendente. Estado YAML e lacunas anteriores pendentes.
