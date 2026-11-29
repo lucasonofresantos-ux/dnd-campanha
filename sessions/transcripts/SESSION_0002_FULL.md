@@ -16082,3 +16082,41 @@ Tavin olha para os registros, mas permanece calado.
 - **Linha de Missão Ativa:** Investigar possíveis relações entre doenças, dívidas e furtos.
 - **Eventos Cruciais Ocorridos:** Identificados três pacientes que receberam o segundo preparado: Elna, Merilda e Garrik. Nenhuma causa comum ou ligação criminosa comprovada.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [595] JOGADOR
+
+20 para envenenamento ou algo assim que só cure com a segunda combinação seja contaminação ou substância absorvida pela pele ingerida ou inalada
+
+## [596] MESTRE
+
+**Teste de Inteligência (Natureza)**
+
+- D20 informado: **20 natural**
+- Inteligência: +4
+- Total: **24 — Sucesso**
+
+Você procura relacionar os sintomas, a evolução da doença e os efeitos dos dois preparados com seus conhecimentos sobre venenos, toxinas naturais e contaminações.
+
+Sua análise indica que:
+
+- **Ingestão:** não há evidências suficientes para identificar intoxicação alimentar.
+- **Inalação:** determinadas substâncias irritantes poderiam provocar sintomas respiratórios semelhantes.
+- **Contato com a pele:** não há sintomas relatados que permitam estabelecer essa via de exposição.
+- **Segundo preparado:** seus ingredientes aliviam sintomas, mas não constituem um antídoto específico para nenhum veneno que você reconheça nesse quadro.
+
+O fato de os três pacientes terem melhorado após receberem o segundo preparado não demonstra, por si só, que tenham sido envenenados.
+
+**Com seu resultado de 24, você não identifica uma toxina conhecida que explique especificamente esse padrão.** A hipótese de uma doença respiratória comum continua plausível.
+
+Olma aguarda sua próxima pergunta, com o caderno ainda aberto sobre o balcão.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h39.
+- **NPCs Presentes e Relação:** Olma Ramo e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar possíveis relações entre doenças, dívidas e furtos.
+- **Eventos Cruciais Ocorridos:** Natureza 24; nenhuma toxina específica identificada.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+Dado natural fornecido pelo jogador; nenhuma rolagem automática realizada.
