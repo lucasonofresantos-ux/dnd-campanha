@@ -21289,3 +21289,39 @@ Um painel rúnico se ilumina na parede, apresentando o relatório solicitado.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Percentuais de restauração adjudicados pelo Mestre após os dias de trabalho autônomo; não representam a totalidade dos territórios.
+
+## [883] JOGADOR
+
+- Claro que quero e acharam mais construtors?
+
+## [884] MESTRE
+
+— Negativo, Guardião. Nenhuma unidade adicional foi localizada nos setores já inspecionados. As oito unidades existentes permanecem operacionais. Entretanto, não podemos descartar a existência de outras unidades nos territórios desconectados.
+
+As runas do painel se reorganizam, apresentando as intervenções pendentes.
+
+## Avarias e serviços restantes
+
+| Local | Problema identificado |
+|---|---|
+| 2º nível — Salão das Seis Portas | Mecanismos auxiliares das portas necessitam de calibração, sem romper os selos. |
+| 3º nível — Núcleo das Runas | Registros históricos corrompidos e circuitos secundários necessitando de diagnóstico. |
+| 4º nível — Reservas estratégicas | Compartimentos com mecanismos emperrados impedem a conclusão do inventário. |
+| 5º nível — Pesquisa e estudo | Instrumentos rúnicos de precisão ainda inoperantes. |
+| 6º nível — Serviços | Válvulas secundárias de distribuição necessitam de substituição. |
+| 7º nível — Grande Forja | Equipamentos auxiliares de fabricação necessitam de reparação e calibração. |
+
+— As unidades conseguiram executar a maior parte das reparações ordinárias. As intervenções restantes exigem conhecimentos de fabricação, arcanismo ou autorização direta do Guardião.
+
+— Recomendo também que investigue a possibilidade de fabricarmos novas unidades de manutenção na Grande Forja. Ainda não confirmei se possuímos todos os componentes e projetos necessários.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, manhã do Dia 24.
+- **NPCs Presentes e Relação:** Sistema Central e oito unidades operacionais, subordinados ao Guardião.
+- **Linha de Missão Ativa:** Restauração integral de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Avarias restantes identificadas; nenhuma unidade adicional localizada; fabricação de novos construtos sugerida, mas viabilidade não confirmada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Avarias específicas adjudicadas pelo Mestre como elementos do cenário homebrew; nenhum reparo iniciado.
