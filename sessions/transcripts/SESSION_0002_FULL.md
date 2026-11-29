@@ -18559,3 +18559,44 @@ Ela limpa as mãos no avental e olha pela janela.
 - **Linha de Missão Ativa:** Investigação de Marek e Berric pela Vigília.
 - **Eventos Cruciais Ocorridos:** Alda relata a saída de Iria com quatro vigias pela estrada leste. Paradeiro e situação atuais desconhecidos.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+
+## [749] JOGADOR
+
+- Ah eu vou lá na vigília ver se tem novidades e se já era para ter voltado
+
+Role percepção para o caminho
+
+## [750] MESTRE
+
+**Dia 13 — 18h22 | Pouso das Três Fontes**
+
+Teste de Sabedoria — Percepção
+1d20+7
+18 + 7 = 25
+Rolagem executada em Python.
+
+Você percorre as ruas do povoado enquanto os comerciantes recolhem suas mercadorias. Observa as janelas, os cruzamentos e as pessoas pelas quais passa. Não identifica ninguém seguindo você nem comportamento indicativo de vigilância.
+
+**18h30 — Posto da Vigília**
+
+Dois vigias estão junto à entrada. Um deles reconhece você e o cumprimenta.
+
+— Boa noite, Eron. Se veio procurar a Iria, ela ainda não voltou.
+
+Ao ser questionado sobre o horário previsto de retorno, ele olha para o companheiro.
+
+— A previsão era regressarem antes do anoitecer, mas dependia do que encontrassem no entreposto. Ainda não recebemos notícias. Se não voltarem até as oito da noite, temos ordens de comunicar ao responsável pela guarda.
+
+— Você descobriu alguma coisa nova?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Posto da Vigília, Dia 13, 18h30.
+- **NPCs Presentes e Relação:** Dois vigias, receptivos.
+- **Linha de Missão Ativa:** Investigação de Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Iria ainda não retornou; comunicação prevista às 20h caso permaneça ausente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 90 PO, 7 PP e 8 PC | 1.550/2.700 XP.
+
+Rolagem efetiva em Python com secrets.randbelow, usando implementação mínima equivalente ao sorteio simples, não o arquivo original completo.
