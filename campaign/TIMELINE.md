@@ -610,3 +610,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h32 — [646] Eron e Tavin despedem-se de Lessa. Tavin aceita mais uma cerveja antes de regressar à casa da mãe. Ainda no exterior da residência; nenhuma compra nova.
 
 - Dia12 19h32–19h44 — [648] Eron e Tavin retornam à hospedagem. Tavin desconhece duração da viagem ao porto e indica Neral ou carreteiros como fontes. Alda e Breno presentes; nenhuma nova compra.
+
+- Dia12 19h46 — [650] Eron paga 12PC por duas cervejas âmbar; saldo 73PO1PP1PC. Percepção 17, nenhum observador suspeito ou pessoa compatível com Marek identificado. Tavin pergunta sobre planos para amanhã.
