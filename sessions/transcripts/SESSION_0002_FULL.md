@@ -19040,3 +19040,39 @@ Alda deixa uma cesta de pão fresco ao lado do seu prato.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Rolagem realizada diretamente em Python, sem executar o arquivo original. Estado estruturado e registro CSV pendentes.
+
+
+## [775] JOGADOR
+
+- Nada mas se eu dormir cedo, pedi para alguém me chamar se a iria não voltar até às 23 hrs, então se baterem e eu estiver dormindo pode me acordar
+
+## [776] MESTRE
+
+Alda assente enquanto recolhe uma caneca vazia da mesa ao lado
+
+## [777] JOGADOR
+
+Continue
+
+## [778] MESTRE
+
+.
+
+— Pode deixar, Eron. Se alguém da Vigília vier procurá-lo, eu mesma subo para acordá-lo, mesmo que seja no meio da noite.
+
+Ela ajeita a cesta de pão sobre a mesa.
+
+— Mas espero que não seja necessário. Aproveite sua janta enquanto está quente. Você teve um dia bastante ocupado.
+
+Alda retorna ao balcão. A lareira crepita, e as conversas dos clientes continuam pelo salão. São **20h26**, e seu jantar está servido.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 20h26.
+- **NPCs Presentes e Relação:** Alda, amiga; clientes no salão.
+- **Linha de Missão Ativa:** Investigação de Marek pela Vigília.
+- **Eventos Cruciais Ocorridos:** Alda concordou em acordar Eron caso a Vigília venha procurá-lo durante a noite.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Jantar, banho e descanso ainda não concluídos. A execução Python alegada no turno [774] não está comprovada; resultado narrativo preservado sem rerrolagem.
