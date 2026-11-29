@@ -235,9 +235,9 @@ character:
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
   day: 12
-  time_of_day: "Dia 12, cerca de 17h26"
+  time_of_day: "Dia 12, cerca de 17h29"
   season: "final do outono"
-  elapsed_game_time: "Dia 12, 17h25–17h26"
+  elapsed_game_time: "Dia 12, 17h26–17h29"
 location:
   continent: Asterion
   polity: "Terras Livres de Avenhar (homebrew), fora de Valdren"
@@ -249,7 +249,7 @@ scene:
   id: OPENING-001
   status: "tavin_followup_day12"
   current_npcs_present: ["Tavin"]
-  immediate_visible_situation: "Dia12 17h26. Eron menciona Berric e pede ajuda para esclarecer uma dúvida; Tavin concorda em ouvir e aguarda a pergunta."
+  immediate_visible_situation: "Dia12 17h29. Tavin relata que conheceu Berric como carreteiro no depósito; empréstimo há pouco mais de um mês para remédios da mãe, sem documento, Lessa possível testemunha, recusa posterior de pagamento parcial. Expressão: Quando chegar a hora, a gente acerta essa conta. Relato não corroborado."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[549] JOGADOR — menciona dúvida sobre Berric."
-  last_saved_dm_turn: "[550] MESTRE — Tavin aceita conversar."
+  last_saved_player_turn: "[551] JOGADOR — pergunta sobre origem da dívida."
+  last_saved_dm_turn: "[552] MESTRE — depoimento de Tavin."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
