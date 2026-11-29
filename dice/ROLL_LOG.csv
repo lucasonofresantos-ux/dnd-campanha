@@ -744,3 +744,14 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,day26_archive,1,2d20kh1+6,"13,19","container.exec real; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 1",25,true
 2026-11-29,ERON-RIVER-ASTERION-001,day26_archive_guidance,1,1d4,"2","container.exec real; combinado 27",2,true
 2026-11-29,ERON-RIVER-ASTERION-001,day26_routine,1,2d6+16,"2,3","container.exec real; ambos mantidos; produtividade homebrew",21,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_cores,1,2d20kh1+6,"20,16","container.exec efetivo; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 0",26,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_cores_guidance,1,1d4,"4","container.exec efetivo; combinado 30",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_hydraulics,1,2d20kh1+7,"10,20","container.exec efetivo; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 1",27,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_hydraulics_guidance,1,1d4,"3","container.exec efetivo; combinado 30",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_ventilation,1,2d20kh1+7,"20,3","container.exec efetivo; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 0",27,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_ventilation_guidance,1,1d4,"4","container.exec efetivo; combinado 31",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_search,1,2d20kh1+6,"2,2","container.exec efetivo; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 0",8,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_search_guidance,1,1d4,"1","container.exec efetivo; combinado 9",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_archive,1,2d20kh1+6,"6,2","container.exec efetivo; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 0",12,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_archive_guidance,1,1d4,"1","container.exec efetivo; combinado 13",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,day27_routine,1,2d6+18,"2,5","container.exec efetivo; ambos mantidos; produtividade homebrew",25,true
