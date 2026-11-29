@@ -15608,3 +15608,28 @@ Ela abre um pouco mais a porta. Do interior da casa vem o cheiro de lenha queima
 - **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Elna afirma estar bem e oferece chá.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [563] JOGADOR
+
+- cha... A senhora toma muito chá?
+
+## [564] MESTRE
+
+— Todos os dias, praticamente. Uma xícara pela manhã e outra no fim da tarde. Principalmente quando faz frio.
+
+Elna aponta para alguns pequenos feixes de ervas secas pendurados junto à janela da cozinha.
+
+— Costumo cultivar minhas próprias ervas. Hortelã, erva-cidreira e camomila. Quando acabam, compro no mercado. Hoje estou preparando hortelã.
+
+Ela sorri.
+
+— O senhor prefere alguma outra erva?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Tavin e Elna, Dia 12, 17h47.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Elna, cordial.
+- **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Elna relata consumo habitual de chá e origem das ervas.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
