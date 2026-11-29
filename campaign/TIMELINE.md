@@ -596,3 +596,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h13–19h25 — [632] Eron e Tavin deixam Breno na hospedagem e chegam à residência de Lessa; Percepção 18, nenhuma perseguição identificada. Lessa abre a porta e pergunta sobre o depósito.
 
 - Dia12 19h26 — [634] Lessa permite entrada de Eron e Tavin, oferece chá e aguarda assunto da conversa.
+
+- Dia12 19h27 — [636] Eron recusa chá e descreve carreteiro. Lessa sugere Marek, independente, visto há alguns dias, e oferece consultar registros amanhã. Identificação não confirmada.
