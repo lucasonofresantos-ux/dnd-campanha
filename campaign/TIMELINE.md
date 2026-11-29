@@ -612,3 +612,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h32–19h44 — [648] Eron e Tavin retornam à hospedagem. Tavin desconhece duração da viagem ao porto e indica Neral ou carreteiros como fontes. Alda e Breno presentes; nenhuma nova compra.
 
 - Dia12 19h46 — [650] Eron paga 12PC por duas cervejas âmbar; saldo 73PO1PP1PC. Percepção 17, nenhum observador suspeito ou pessoa compatível com Marek identificado. Tavin pergunta sobre planos para amanhã.
+
+- Dia12 19h50 — [652] Eron considera consultar Oswin e procurar trabalho no dia seguinte. Tavin informa que Oswin costuma montar banca pela manhã; termina cerveja e se despede. Alda oferece jantar pronto; banho em preparação.
