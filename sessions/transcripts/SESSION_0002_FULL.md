@@ -18017,3 +18017,38 @@ O prisioneiro hesita.
 - **Eventos Cruciais Ocorridos:** Três novos devedores identificados e três partidas de carroças relatadas. Berric admite participação nos lucros de um roubo anterior. Depoimento ainda sujeito à confirmação.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Teste ativo:** Intuição 26.
+
+
+## [721] JOGADOR
+
+- Berric mais alguma informação?
+
+## [722] MESTRE
+
+Berric esfrega o rosto com as mãos e permanece pensativo.
+
+— O Marek costumava negociar as mercadorias fora do povoado. Dizia que era melhor vender longe de onde tinham sido roubadas. Nunca me apresentou os compradores.
+
+— A última vez que conversei com ele foi no dia oito, no depósito. Comentou que ainda tinha negócios para resolver no entreposto a leste. Não sei se foi para lá depois disso.
+
+Ele olha para Iria.
+
+— Tenho também um caderno onde anotava os empréstimos, os valores e os pagamentos recebidos. Está dentro de uma pequena caixa de madeira, no meu alojamento, no pátio dos carreteiros. Posso indicar onde procurar.
+
+**Intuição (26):** Berric parece mais resignado do que antes. A existência do caderno é uma informação verificável. Contudo, você ainda percebe certa relutância quando ele fala dos compradores e dos negócios realizados fora do povoado.
+
+Iria termina de anotar.
+
+— Isso poderá ser bastante útil.
+
+Berric volta o olhar para você, aguardando.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Posto da Vigília, Dia 13, 09h46.
+- **NPCs Presentes e Relação:** Iria, cooperativa; Berric, colaborativo; um vigia.
+- **Linha de Missão Ativa:** Investigar a operação de Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Revelada a existência de um caderno de empréstimos e pagamentos. Entreposto a leste indicado como possível destino de Marek.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Teste ativo:** Intuição 26.
