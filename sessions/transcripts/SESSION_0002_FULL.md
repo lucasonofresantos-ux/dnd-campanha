@@ -16257,3 +16257,28 @@ Tavin confirma:
 - **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
 - **Eventos Cruciais Ocorridos:** Tavin confirma ter discutido dificuldades financeiras na botica diante de outros fregueses. Identidades desconhecidas; nenhuma ligação comprovada com Berric.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [607] JOGADOR
+
+- tavin como você abordou o Berric, você pediu o dinheiro emprestado ou ele tocou no assunto?
+
+## [608] MESTRE
+
+— Foi ele quem tocou no assunto — responde Tavin. — Estávamos carregando uma carroça no depósito quando perguntou como minha mãe estava. Falei que a febre não passava e que estava tendo dificuldades para pagar os remédios. Então ele ofereceu o empréstimo.
+
+Tavin franze a testa, reconsiderando aquela conversa.
+
+— Agora que você perguntou... Não me lembro de ter contado ao Berric que minha mãe estava doente antes daquele dia. Mas eu havia comentado isso com alguns colegas de trabalho. Na época, imaginei que tivesse ouvido de algum deles.
+
+— Eu não estava procurando Berric para pedir dinheiro. Foi ele quem se ofereceu.
+
+Olma permanece em silêncio, observando vocês.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h46.
+- **NPCs Presentes e Relação:** Olma Ramo e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
+- **Eventos Cruciais Ocorridos:** Segundo Tavin, Berric iniciou a conversa sobre Elna e ofereceu o empréstimo espontaneamente. A origem da informação de Berric permanece desconhecida.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
