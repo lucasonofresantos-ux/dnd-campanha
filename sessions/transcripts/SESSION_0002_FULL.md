@@ -15404,3 +15404,26 @@ Tavin está diante de você, junto às caixas do depósito, e acabou de pergunta
 - Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
 
 Nenhum avanço de tempo ou consumo de recursos.
+
+## [547] JOGADOR
+
+- Tavis como você está?
+
+## [548] MESTRE
+
+Tavin coloca a caixa sobre a pilha e limpa as mãos na calça.
+
+— Melhor do que há dois dias, certamente. Neral me deixou continuar trabalhando aqui, embora ainda esteja desconfiado de mim. Não posso culpá-lo depois do que fiz.
+
+Ele solta um breve suspiro.
+
+— Pelo menos não tenho mais o Berric batendo à minha porta. E você, tudo bem?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Depósito de Neral e Lessa, Dia 12, 17h25.
+- NPCs Presentes e Relação: Tavin, receptivo à conversa.
+- Linha de Missão Ativa: Investigar a dívida com Berric.
+- Eventos Cruciais Ocorridos: Tavin relata que manteve seu emprego.
+- Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
