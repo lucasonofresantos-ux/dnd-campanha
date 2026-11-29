@@ -19245,3 +19245,37 @@ Exaustão: 0
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 29 flechas | 0,8 kg de sal.
 
 Nenhuma rolagem necessária. Café da manhã ainda não consumido.
+
+
+## [789] JOGADOR
+
+Vou descer e tomar um café da manhã
+
+- Bom dia Alda tudo bem? Pelo jeito não me chamaram então deve está tudo certo
+
+## [790] MESTRE
+
+**Dia 14 — 05h05 | Hospedagem de Alda**
+
+Alda está atrás do balcão, preparando o café da manhã. O cheiro de pão aquecido e ervas toma conta do salão.
+
+— Bom dia, Eron! Dormiu bem? Está tudo certo, sim. Iria voltou ontem por volta das nove e vinte da noite. Um dos vigias passou aqui para avisar que todos haviam regressado em segurança. Como você já estava dormindo, não achei necessário acordá-lo.
+
+Ela serve ovos mexidos, pão quente, queijo, algumas fatias de carne de corço e uma caneca de chá.
+
+— Harlan comentou que vocês vão examinar a estrada hoje. Pelo jeito, até os carreteiros estão encontrando trabalho para você agora!
+
+Ela sorri e se senta por alguns instantes.
+
+— Vai precisar levar alguma coisa para comer durante a viagem?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão da hospedagem de Alda, Dia 14, 05h05.
+- **NPCs Presentes e Relação:** Alda, amiga; Harlan, encontro marcado às 06h00.
+- **Linha de Missão Ativa:** Vistoria da estrada do litoral.
+- **Eventos Cruciais Ocorridos:** Alda relata retorno seguro de Iria às 21h20 do Dia 13. Café da manhã servido, incluído na hospedagem.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia.
+
+Nenhuma rolagem necessária. Estado estruturado pendente de sincronização.
