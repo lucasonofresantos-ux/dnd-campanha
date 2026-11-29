@@ -16801,3 +16801,28 @@ Lessa coloca a tampa sobre a panela e volta-se para você.
 - **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
 - **Eventos Cruciais Ocorridos:** Lessa oferece consultar datas de entregas, comerciantes atendidos e possível origem da última carga de Marek. Consulta ainda não realizada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
+
+## [643] JOGADOR
+
+- Por favor se puder me ajuda mas não comente com ninguém
+
+## [644] MESTRE
+
+— Pode deixar, Eron. Vou conferir os registros como parte do meu trabalho habitual. Não preciso dizer a ninguém que estou procurando informações sobre Marek.
+
+Lessa olha para Tavin e acrescenta:
+
+— E nossa conversa fica entre nós três. Amanhã, depois das oito, pode passar no depósito. Até lá, acredito que já tenha conseguido verificar alguma coisa.
+
+Ela sorri.
+
+— Espero que encontre as respostas que procura.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Lessa, Dia 12, 19h31.
+- **NPCs Presentes e Relação:** Tavin e Lessa, cooperativos.
+- **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Lessa aceita consultar discretamente os registros e indica retorno ao depósito no Dia 13, após as 8h. Pesquisa ainda pendente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
