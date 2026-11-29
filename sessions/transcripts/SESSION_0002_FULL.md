@@ -18386,3 +18386,88 @@ Ele olha para o céu pela abertura da ferraria.
 - **Condições do Jogador:** 30/30 PV | CA 16 | Alimentado.
 - **Experiência:** 1.550/2.700 XP.
 - **Dinheiro:** 88 PO, 5 PP e 1 PC.
+
+
+## [743] JOGADOR
+
+Vou caçar um ou dois corços, pode rolar até caçar e saquear os dois
+
+## [744] MESTRE
+
+**Dia 13 — 14h15 | Trilha dos Corços**
+
+Você chega à mata e começa a procurar vestígios de corços. O chão úmido facilita a identificação das pegadas, mas as folhas acumuladas entre as árvores dificultam uma aproximação silenciosa.
+
+### Rolagens de caça
+
+**Primeira tentativa — 14h50**
+Animal escapou
+
+| Teste | Dados | Total |
+|---|---|---:|
+| Sobrevivência | 12 + 5 | 17 |
+| Percepção | 17 + 7 | 24 |
+| Furtividade | 1 + 9 | 10 |
+Você localiza um corço, mas um galho quebra sob sua bota e o animal foge antes do disparo.
+
+**Segunda tentativa — 15h25**
+
+Sobrevivência: `1d20+5` → 4 + 5 = **9**.
+
+Não encontra rastros suficientemente recentes.
+
+**Terceira tentativa — 16h00**
+Abate confirmado
+
+| Teste | Dados | Total |
+|---|---|---:|
+| Sobrevivência | 20 + 5 | 25 |
+| Percepção | 17 + 7 | 24 |
+| Furtividade | 4 + 9 | 13 |
+| Ataque com vantagem | [4, **17**] + 7 | 24 |
+| Dano com Ataque Furtivo | [1, 3] + 5 | 9 |
+| Saque com vantagem | [12, **13**] + 5 | 18 |
+
+Você encontra um corço macho adulto próximo a uma pequena clareira. Aproxima-se sem ser detectado e dispara uma flecha certeira, abatendo o animal.
+
+**Quarta tentativa — 17h05**
+
+Sobrevivência: `1d20+5` → 3 + 5 = **8**.
+
+Não encontra outro corço.
+
+Todos os sorteios acima foram efetivamente executados em Python com o rolador original do GitHub, cujo hash foi conferido.
+
+### Produtos obtidos
+
+**Corço macho adulto**
+1 abatido
+Aproveitamento satisfatório — teste 18
+
+| Material | Quantidade |
+|---|---:|
+| Carne fresca | Aproximadamente 9 kg |
+| Pele crua | 1 |
+| Orelhas | 2 |
+| Galhadas | 2 |
+| Ossos longos | 4 |
+| Feixes de tendões | 2 |
+| Coração | 1 |
+| Fígado | 1 |
+| Dentes aproveitáveis | 1 conjunto |
+
+Você conseguiu os ossos e tendões solicitados por Durnak. Os produtos ainda não foram salgados.
+
+A luz começa a diminuir entre as árvores. São **17h05**, e você permanece na mata com os produtos da caça acondicionados.
+
+**Munição:** uma flecha consumida. Restam 19 na aljava e 10 de reserva.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Trilha dos Corços, Dia 13, 17h05.
+- **NPCs Presentes e Relação:** Nenhum nas imediações observadas.
+- **Linha de Missão Ativa:** Investigação de Marek sob responsabilidade da Vigília; materiais solicitados por Durnak obtidos.
+- **Eventos Cruciais Ocorridos:** Um corço abatido e aproveitado; quatro tentativas realizadas. Segunda presa não obtida.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 88 PO, 5 PP e 1 PC.
+- **Recursos:** 29 flechas, 0,8 kg de sal, Inspiração Heroica disponível e 2/2 espaços de magia.
