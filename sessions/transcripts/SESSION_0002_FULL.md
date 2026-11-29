@@ -15448,3 +15448,36 @@ Ele se encosta numa das caixas, aguardando sua pergunta.
 - Linha de Missão Ativa: Investigar a origem da dívida com Berric.
 - Eventos Cruciais Ocorridos: Tavin concorda em responder às perguntas.
 - Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [551] JOGADOR
+
+- Me conta como você conheceu o Berric, quando fez a dívida com ele, quais palavras ele usou quando te emprestou o dinheiro se tinha testemunhas e por que fez a dívida com ele oque tinha acontecido? Não estou interrogando, só tentando entender
+
+## [552] MESTRE
+
+Tavin cruza os braços e fica alguns instantes em silêncio, tentando se lembrar dos detalhes.
+
+— Conheci Berric aqui mesmo, no depósito. Ele fazia fretes para Neral de vez em quando. Conversávamos enquanto carregávamos as carroças. Parecia um sujeito prestativo.
+
+— Faz pouco mais de um mês que pedi dinheiro emprestado. Minha mãe adoeceu, precisei comprar remédios e não tinha dinheiro suficiente. Berric ficou sabendo da situação e se ofereceu para me ajudar.
+
+Tavin coça a barba e franze a testa.
+
+— Lembro que ele disse: *“Não precisa se preocupar com prazo. Quando chegar a hora, a gente acerta essa conta. Um homem sempre pode ajudar o outro.”* Não assinamos nada. Lessa estava no depósito naquele dia, mas não sei se ouviu a conversa. O dinheiro ele me entregou do lado de fora.
+
+— O estranho é que, quando consegui juntar parte do dinheiro para devolver, ele não quis receber. Disse que preferia esperar até acertarmos tudo de uma vez. Depois veio com aquela proposta das caixas.
+
+Tavin abaixa os olhos.
+
+— Devia ter procurado a Vigília naquela hora.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Depósito de Neral e Lessa, Dia 12, 17h29.
+- NPCs Presentes e Relação: Tavin, cooperativo.
+- Linha de Missão Ativa: Investigar possíveis crimes anteriores de Berric.
+- Eventos Cruciais Ocorridos: Tavin relata empréstimo há pouco mais de um mês, para remédios da mãe; possível testemunha Lessa; recusa de pagamento parcial e expressão semelhante à do registro anterior. Relato ainda não corroborado.
+- Condições do Jogador: 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+Nenhum teste necessário para ouvir o depoimento.
