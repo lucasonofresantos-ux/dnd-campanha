@@ -20968,3 +20968,33 @@ Você permanece no salão com o pergaminho e seu estojo. A lareira ainda está a
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 146 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem ou despesa adicional. A reação e a retirada de Ed foram adjudicadas pelo Mestre; lacunas anteriores de sincronização permanecem.
+
+## [865] JOGADOR
+
+- Vá com os deuses e se cuida
+- Alda vem cá um pouco
+
+## [866] MESTRE
+
+**Dia 23 — 19h25 | Estalagem de Alda**
+
+Ed ergue a mão em despedida antes de subir as escadas.
+
+— Que os deuses cuidem de você também, Eron.
+
+Ao ouvir seu chamado, Alda termina de servir uma caneca de cerveja, enxuga as mãos no avental e se aproxima da sua mesa.
+
+— Diga, meu querido. Precisa de alguma coisa?
+
+Ela puxa uma cadeira e se senta diante de você, apoiando os antebraços sobre a mesa.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 23, 19h25.
+- NPCs Presentes e Relação: Alda, amistosa; dois vigias e demais frequentadores.
+- Linha de Missão Ativa: Nenhum novo contrato.
+- Eventos Cruciais Ocorridos: Despedida de Ed; Alda atende ao chamado de Eron.
+- Condições do Jogador: 30/30 PV | CA 16 | 1.650/2.700 XP | 146 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária.
