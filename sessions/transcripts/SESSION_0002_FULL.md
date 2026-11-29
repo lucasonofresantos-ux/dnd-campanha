@@ -20609,3 +20609,72 @@ Pode utilizar Orientação, caso deseje, lembrando que conjurar a magia diante d
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
 
 Testes aguardam rolagem ou autorização. Nenhuma despesa adicional; detalhes cartográficos adjudicados pelo Mestre. Lacunas anteriores de sincronização permanecem.
+
+
+## [847] JOGADOR
+
+Pode rolar os dois com orientação
+
+## [848] MESTRE
+
+**Dia 23 — 19h13 | Estalagem de Alda**
+
+Você conjura Orientação antes de cada análise. Ed observa a manifestação da magia com curiosidade, mas permite que continue examinando o pergaminho.
+
+<grid columns={2} gap={3}>
+  <grid-item>
+    <card gap={2}>
+      **Investigação**
+      <caption>1d20 + 6 + 1d4</caption>
+      <row align=center>
+        <svg viewBox="0 0 100 100" width="64px" height="64px">
+          <path d="M50 3 L94 27 L94 73 L50 97 L6 73 L6 27 Z" fill="#244c85" stroke="#83a9dd" strokeWidth="2"/>
+          <path d="M50 3 L23 33 L77 33 Z M23 33 L50 82 L77 33 Z M6 73 L50 82 L94 73 M50 82 L50 97" fill="none" stroke="#83a9dd"/>
+          <text x="50" y="56" fill="white" fontSize="26" textAnchor="middle" fontWeight="bold">8</text>
+        </svg>
+        <title size="2xl">15</title>
+      </row>
+      **8 + 6 + 1 = 15**
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={2}>
+      **História**
+      <caption>1d20 + 4 + 1d4</caption>
+      <row align=center>
+        <svg viewBox="0 0 100 100" width="64px" height="64px">
+          <path d="M50 3 L94 27 L94 73 L50 97 L6 73 L6 27 Z" fill="#244c85" stroke="#83a9dd" strokeWidth="2"/>
+          <path d="M50 3 L23 33 L77 33 Z M23 33 L50 82 L77 33 Z M6 73 L50 82 L94 73 M50 82 L50 97" fill="none" stroke="#83a9dd"/>
+          <text x="50" y="56" fill="white" fontSize="26" textAnchor="middle" fontWeight="bold">11</text>
+        </svg>
+        <title size="2xl">19</title>
+      </row>
+      **11 + 4 + 4 = 19**
+    </card>
+  </grid-item>
+</grid>
+
+## O que Eron identifica
+
+- **Investigação:** os cursos de água correspondem aproximadamente à geografia que você conhece. Entretanto, a escala é irregular, impossibilitando determinar a localização exata dos três símbolos.
+- **História:** algumas inscrições apresentam características da escrita anã antiga. A linha que Ed interpreta como estrada pode representar uma ligação entre lugares, sem necessariamente indicar uma estrada física.
+- **Thûn-Khazad:** considerando seu conhecimento pessoal do Salão dos Seis Caminhos, você percebe uma possível relação com o antigo império. Contudo, o mapa não contém informações suficientes para confirmar essa hipótese ou localizar uma entrada.
+
+Ed observa atentamente enquanto você examina o pergaminho.
+
+— Interessante. Você também é estudioso de mapas e história? Confesso que não esperava encontrar alguém com esses conhecimentos neste povoado.
+
+— Encontrou alguma coisa que possa me ajudar?
+
+Ele ainda não sabe o que você identificou.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h13.
+- **NPCs Presentes e Relação:** Ed Harren, receptivo; Alda e frequentadores.
+- **Linha de Missão Ativa:** Exame do mapa; nenhum contrato assumido.
+- **Eventos Cruciais Ocorridos:** Investigação 15 e História 19; possível vínculo com Thûn-Khazad, não confirmado nem revelado a Ed.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
+
+Quatro dados efetivamente executados pelo script Python reproduzido do repositório, hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido. Orientação não consome espaços de magia. Interpretação cartográfica adjudicada pelo Mestre; lacunas anteriores de sincronização permanecem.
