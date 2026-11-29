@@ -15872,3 +15872,36 @@ Ela coloca o saco sobre a mesa, ao lado da sua caneca de chá.
 - **Linha de Missão Ativa:** Investigar a origem da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Elna apresenta aproximadamente 500 g de farinha remanescente das compras; relata consumo recente sem novos sintomas. Eron tomou chá de hortelã.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [581] JOGADOR
+
+Provo um pouco cru ainda
+16 para oque precisar e use orientação também
+
+## [582] MESTRE
+
+**Teste de Inteligência (Investigação) +6, com Orientação.**
+
+D20 informado pelo jogador: 16
+Modificador: +6
+Orientação: 1d4 → [1], executado em Python
+23 — Sucesso
+
+Você examina a farinha, esfrega uma pequena quantidade entre os dedos, verifica seu aroma e prova uma pitada.
+
+A textura, a coloração e o sabor são compatíveis com farinha de trigo comum. Não percebe resíduos estranhos, umidade excessiva ou sinais evidentes de adulteração. Isso não permite descartar uma contaminação imperceptível.
+
+Até o momento, suas investigações não encontraram indícios concretos de que a doença de Elna tenha sido provocada deliberadamente.
+
+Tavin observa o exame.
+
+— E então, Eron? Encontrou alguma coisa?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Tavin e Elna, Dia 12, 18h07.
+- **NPCs Presentes e Relação:** Elna e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar a origem da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Investigação 23; farinha sem sinais evidentes de adulteração.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC. Espaços de magia 2/2.
