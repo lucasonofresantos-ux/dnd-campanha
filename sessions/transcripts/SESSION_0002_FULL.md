@@ -17889,3 +17889,36 @@ Iria interrompe suas anotações e observa Berric atentamente.
 - **Eventos Cruciais Ocorridos:** Berric admite enxergar utilidade nas dívidas e reconhece ter realizado outros empréstimos. Intuição 26 indica possíveis omissões.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Recursos mágicos:** 2/2 espaços de magia. Inspiração Heroica disponível.
+
+
+## [715] JOGADOR
+
+Mantenha o último resultado até o final da conversa com o Berric 
+
+- Ah é mesmo e o Malek faz oque, ainda estou em dúvida se ele descobre quem tem dívida ou em qual depósito está a mercadoria
+
+## [716] MESTRE
+
+**Intuição 26 mantida** durante o restante deste interrogatório, enquanto as circunstâncias permanecerem as mesmas. Não será necessária uma nova rolagem a cada pergunta.
+
+Ao ouvir o nome de Marek, Berric fica em silêncio por alguns segundos.
+
+— Marek? É um carreteiro. Faz entregas, conversa com comerciantes, conhece os depósitos. Nós conversávamos sobre trabalho.
+
+Iria observa o prisioneiro, sem interferir.
+
+— Às vezes ele comentava sobre mercadorias que chegavam ou comerciantes que estavam passando por dificuldades. Eu também comentava coisas com ele. Qual é o problema nisso?
+
+**Intuição (26):** ao mencionar Marek, Berric demonstra maior tensão. Você percebe que ele procura apresentar a troca de informações como uma conversa profissional corriqueira, minimizando sua importância. Entretanto, não consegue estabelecer somente pelo comportamento dele se havia um acordo deliberado entre os dois.
+
+Berric permanece sentado, aguardando sua reação.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Sala de interrogatório da Vigília, Dia 13, 09h39.
+- **NPCs Presentes e Relação:** Iria, atenta; Berric, defensivo; um vigia.
+- **Linha de Missão Ativa:** Determinar a participação de Marek.
+- **Eventos Cruciais Ocorridos:** Berric admite trocar informações comerciais e financeiras com Marek.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Teste ativo:** Intuição 26, sem nova rolagem.
