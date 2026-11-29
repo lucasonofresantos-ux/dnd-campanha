@@ -18898,3 +18898,23 @@ Você retorna ao pátio, monta a égua e inicia a viagem de volta ao Pouso das T
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 **Teste solicitado:** Percepção +7 durante a viagem noturna. Aguardando rolagem ou autorização. Nenhum dado sorteado neste turno.
+
+
+## [767] JOGADOR
+
+Vou primeiro devolver a égua e falar que está tudo certo
+
+## [768] MESTRE
+
+Você segue pela estrada leste em direção ao povoado, com a intenção de ir diretamente ao posto da Vigília, devolver a égua e informar que Iria e seus homens estão bem.
+
+Antes de resolver a viagem noturna, falta o teste de Percepção solicitado anteriormente: **1d20+7**. Pode informar o resultado natural ou autorizar minha rolagem.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estrada leste, Dia 13, 19h30.
+- **NPCs Presentes e Relação:** Nenhum identificado; égua emprestada sob seus cuidados.
+- **Linha de Missão Ativa:** Retornar à Vigília e comunicar a segurança da patrulha.
+- **Eventos Cruciais Ocorridos:** Destino de retorno definido; chegada e devolução ainda pendentes.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma nova rolagem. Estado estruturado pendente de sincronização.
