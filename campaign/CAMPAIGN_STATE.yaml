@@ -235,7 +235,7 @@ character:
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
   day: 23
-  time_of_day: "Dia 23, 19h18"
+  time_of_day: "Dia 23, 19h20"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -249,7 +249,7 @@ scene:
   id: OPENING-001
   status: "road_completed_day23"
   current_npcs_present: ["Alda", "três carreteiros", "dois trabalhadores", "viajante desconhecido", "dois vigias"]
-  immediate_visible_situation: "Dia23 19h18; Eron revela a Ed quatro traduções e hipótese de sucessivas cópias antigas por não falantes do anão. Quantidade e idade não verificadas. Ed anota traduções, considera possibilidade de instalação militar e pergunta preço da tradução e origem do conhecimento linguístico. Thûn-Khazad não revelado; nenhum pagamento."
+  immediate_visible_situation: "Dia23 19h20; Eron diz ter sido criado por anão, dispensa pagamento e desaconselha confiar no mapa. Ed guarda pergaminho, agradece e declara intenção de consultar historiador antes de arriscar viagem. Nenhuma ação futura confirmada. Thûn-Khazad não revelado."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[853] JOGADOR — revela traduções e hipótese cartográfica."
-  last_saved_dm_turn: "[854] MESTRE — Ed pergunta remuneração e origem do conhecimento."
+  last_saved_player_turn: "[855] JOGADOR — dispensa pagamento e comenta origem do aprendizado."
+  last_saved_dm_turn: "[856] MESTRE — Ed agradece e guarda mapa."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
