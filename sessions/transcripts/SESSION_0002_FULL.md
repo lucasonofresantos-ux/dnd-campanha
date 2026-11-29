@@ -16149,3 +16149,32 @@ Tavin parece inquieto.
 - **Linha de Missão Ativa:** Investigar possíveis relações entre doenças, dívidas e furtos.
 - **Eventos Cruciais Ocorridos:** Olma considera a possibilidade geral de exposição ambiental, mas não identificou sinais específicos de envenenamento em Elna. Tavin questiona a hipótese de doença provocada deliberadamente.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [599] JOGADOR
+
+- Francamente, pelo que parece é só uma doença mas não gosto de descartar um fio sem averiguar todos os pontos de vista, mas pelo jeito foi só a chuva e azar mesmo
+
+## [600] MESTRE
+
+Tavin solta um suspiro de alívio.
+
+— Ainda bem. Já basta saber que aquele homem se aproveitou da minha situação. Imaginar que pudesse ter feito minha mãe adoecer seria muito pior.
+
+Olma concorda com um leve movimento de cabeça.
+
+— Pelos sintomas e pela recuperação, uma doença respiratória comum continua sendo a explicação mais provável. Mas compreendo sua cautela, Eron. É melhor investigar antes de acusar alguém.
+
+Ela guarda o caderno e começa a fechar as pequenas caixas de madeira sobre o balcão.
+
+— Precisa de mais alguma coisa antes que eu feche a botica?
+
+Tavin aguarda ao seu lado, enquanto o povoado mergulha na escuridão da noite.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h41.
+- **NPCs Presentes e Relação:** Olma Ramo, cordial; Tavin, aliviado.
+- **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
+- **Eventos Cruciais Ocorridos:** Investigação da doença de Elna não revelou indícios concretos de envenenamento. A hipótese de doença comum permanece a mais plausível.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
