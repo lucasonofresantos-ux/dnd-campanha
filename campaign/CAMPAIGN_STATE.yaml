@@ -72,11 +72,11 @@ character:
     bright_light_ft: 30
     additional_dim_light_ft: 30
   underground_sleep:
-    last_long_rest_finished: "Dia23 04h00 — hospedagem de Alda"
-    sleep_started: "Dia22 19h15"
-    sleep_finished: "Dia23 04h00"
+    last_long_rest_finished: "Dia24 04h00 — hospedagem de Alda"
+    sleep_started: "Dia23 após 19h29"
+    sleep_finished: "Dia24 04h00"
     new_long_rest_benefits: true
-    next_long_rest_earliest_start: "Dia23 19h15"
+    next_long_rest_earliest_start: "Dia24 após 19h29"
   waterskin: "Dia7 ~06h05–06h20: bebeu água; volume restante não aferido."
   carrying_all_owned_equipment: false
   carrying_weight_lb_recorded: 103.88
@@ -234,8 +234,8 @@ character:
   animal_handling_last: "Dia5 ~10h05: dado natural 14+3=17; loba e filhotes aceitam carinho."
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
-  day: 23
-  time_of_day: "Dia 23, 19h26"
+  day: 24
+  time_of_day: "Dia 24, 04h00"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -243,13 +243,13 @@ location:
   polity: "Terras Livres de Avenhar (homebrew), fora de Valdren"
   area: "entroncamento da Estrada do Cascalho, próximo ao Pouso das Três Fontes"
   nearby: "encostas arborizadas da serra cujo monte mais alto é chamado Veyra"
-  exact_position: "Estalagem de Alda no Pouso das Três Fontes."
+  exact_position: "Quarto 3 da Estalagem de Alda no Pouso das Três Fontes."
   travel_status: "Deslocamento à estalagem concluído; nenhuma partida para caça."
 scene:
   id: OPENING-001
   status: "road_completed_day23"
-  current_npcs_present: ["Alda", "dois vigias", "demais frequentadores"]
-  immediate_visible_situation: "Alda sentada com Eron; recebeu mapa, estojo e 10 PO para envio anônimo a Gruner em Valdreon; perguntou se é presente para o pai."
+  current_npcs_present: ["Alda (na cozinha)"]
+  immediate_visible_situation: "Eron desperta após descanso longo; Alda está na cozinha; envio do mapa ainda pendente."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[867] JOGADOR — encomenda envio anônimo do mapa."
-  last_saved_dm_turn: "[868] MESTRE — Alda aceita e pergunta sobre o pai."
+  last_saved_player_turn: "[875] JOGADOR — despede-se e vai dormir."
+  last_saved_dm_turn: "[876] MESTRE — descanso longo concluído Dia24 04h00."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -380,7 +380,7 @@ road_contract_latest:
   bonus_received_gold: 20
   bonus_offered_gold: 20
   borrowed_equipment_returned: true
-  lodging_latest: "Noite23 contratada por 1 PO após jantar separado; chave do quarto3 entregue, banho e descanso pendentes."
+  lodging_latest: "Noite23 contratada por 1 PO após jantar separado; descanso longo concluído Dia24 04h00; chave do quarto3 com Eron."
   reconciliation_note: "Estado principal atualizado; subtópicos históricos de inventário e hospedagem anteriores ao Dia14 ainda exigem reconciliação com transcrição. XP CSV anterior termina em 1450 embora transcrição estabeleça 1550 antes da obra."
 
 map_ed_acquired: "Dia23 19h23; pergaminho cartográfico antigo e estojo de couro em posse de Eron, 2 PO pagos; Ed retém anotações; localização exata e idade desconhecidas."
