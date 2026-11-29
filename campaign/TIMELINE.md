@@ -582,3 +582,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - [540] Dia12 17h15. Eron chega ao posto da Vigília. Iria apresenta ocorrência três semanas antes do caso Neral: outro comerciante, quatro caixas recebidas, uma ausente pela manhã, fechadura íntegra. Encarregado declarou que carreteiro sem nome retornou após fechar para acertar uma conta. Iria pergunta se Tavin relatou origem ou data da dívida; detalhes não registrados. Vínculo entre casos incerto.
 
 - [542] Dia12 17h17. Eron confirma que não perguntou sobre a origem/data da dívida e oferece verificar. Iria pede ouvir Tavin sem antecipar registro anterior, colher data, motivo, palavras e eventuais testemunhas. Sugere depósito de Neral e Lessa; paradeiro não confirmado. Eron permanece no posto.
+
+- Dia12 19h06–19h08 — [618–622] Eron conversa com Breno na hospedagem. Breno relata ter comentado a doença e a dificuldade financeira de Tavin no depósito, possivelmente em resposta a um carreteiro não identificado. Lessa conferia carga; Tavin confirma saída antecipada para buscar remédio. Breno pergunta se há relação com Berric.
