@@ -590,3 +590,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h11 — [626] Eron paga 18PC por segunda rodada de três cervejas âmbar; saldo 73PO2PP3PC. Tavin pergunta se carreteiro conhecia Berric; hipótese não confirmada.
 
 - Dia12 19h12 — [628] Breno promete discrição e descreve carreteiro não habitual, visto outras vezes: barba curta castanha grisalha nas laterais, cicatriz pequena acima da sobrancelha esquerda, cerca de 40 anos. Acredita poder reconhecê-lo, sugere Lessa. Identidade com homem da botica não comprovada.
+
+- Dia12 19h13 — [630] Tavin aceita acompanhar Eron até Lessa e conhece sua residência; paradeiro atual dela não confirmado. Breno oferece auxílio para reconhecer o carreteiro e informa que estará no depósito amanhã cedo. Grupo ainda na hospedagem.
