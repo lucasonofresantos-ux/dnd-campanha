@@ -21760,3 +21760,131 @@ Você desperta após uma noite tranquila. UM-021 encontra-se junto à porta.
 - **Recursos:** 2/2 espaços de magia, 4/4 usos de Magia de Funileiro, 3d8 Dados de Vida e Inspiração Heroica disponível.
 
 Nenhuma nova rolagem. Retorno ao Salão adjudicado pelo Mestre. Execução Python alegada no turno anterior não comprovada pelo histórico de ferramentas; resultados narrativos mantidos, correção do registro de dados pendente.
+
+## [907] JOGADOR
+
+- Bom dia vou para o refeitório comer e já me passa o relatório de Khaz-Vardun e do salão dos 6
+
+## [908] MESTRE
+
+## Dia 26 — 06h25 | Refeitório do Salão dos Seis Caminhos
+
+— Bom dia, Guardião — responde UM-021.
+
+UM-019 serve seu café da manhã enquanto o Sistema Central estabelece comunicação com Khaz-Vardun. Os relatórios dos dois territórios são apresentados no painel rúnico do refeitório.
+
+## 1. Salão dos Seis Caminhos
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Construtos operacionais</caption>
+      <title size="2xl">8/8</title>
+    </grid-item>
+    <grid-item>
+      <caption>Níveis energizados</caption>
+      <title size="2xl">7/7</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  {#each ["Distribuição energética","Integridade estrutural inspecionada","Limpeza e saneamento","Abastecimento e aquecimento","Grande Forja","Equipamentos de manutenção","Segurança dos acessos conhecidos"] as n}
+    <box gap={1}>
+      <row>
+        <text size="sm">{n}</text>
+        <spacer/>
+        <text size="sm" color="success">100%</text>
+      </row>
+      <box height={7} radius="full" background="#368568"/>
+    </box>
+  {/each}
+</card>
+
+### Segurança
+
+| Sistema | Situação |
+|---|---|
+| Portas exteriores conhecidas | Seladas |
+| Camuflagem das fechaduras e entradas | Reforçada |
+| Sensores exteriores | 2/2 operacionais |
+| Presenças suspeitas detectadas | Nenhuma comunicada |
+| Caminho de Khaz-Vardun | Aberto, trânsito controlado |
+| Outros cinco Caminhos | Selados |
+
+— Todas as oito unidades permanecem no Salão, conforme suas instruções. Nenhuma foi transferida para Khaz-Vardun.
+
+## 2. Khaz-Vardun — Caminho da Oficina
+
+— Guardião, durante a noite, as equipes recuperaram unidades com avarias simples e avançaram na restauração das linhas industriais.
+
+<card gap={3}>
+  {#each [{n:"Distribuição energética",a:100,b:100},{n:"Sistemas de segurança",a:100,b:100},{n:"Integridade estrutural",a:91,b:91},{n:"Sistemas hidráulicos",a:63,b:63},{n:"Ventilação",a:82,b:82},{n:"Complexo industrial",a:46,b:51},{n:"Linhas de fabricação de construtos",a:28,b:43},{n:"Arquivos técnicos",a:79,b:79}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        <text size="sm" color={r.b>r.a?"success":"default"}>{r.a!==r.b?`${r.a}% → ${r.b}%`:`${r.b}%`}</text>
+      </row>
+      <box height={8} radius="full" background="surface-tertiary">
+        <box height={8} radius="full" background={r.b===100?"#368568":"#8794a5"} width={`${r.b}%`}/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+### Situação dos construtos
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Operacionais</caption>
+      <title size="2xl" color="success">95</title>
+      <caption>+12 durante a noite</caption>
+    </grid-item>
+    <grid-item>
+      <caption>Total registrado</caption>
+      <title size="2xl">216</title>
+    </grid-item>
+  </grid>
+  <box direction="row" height={22} radius="md" clip={true} gap={0}>
+    {#each [{v:95,c:"#368568"},{v:94,c:"#bd9341"},{v:27,c:"#858585"}] as r}
+      <box background={r.c} width={`${r.v/216*100}%`}/>
+    {/each}
+  </box>
+  {#each [{n:"Operacionais",v:95,c:"#368568"},{n:"Avariados",v:94,c:"#bd9341"},{n:"Sem comunicação",v:27,c:"#858585"}] as r}
+    <row align="center">
+      <box size="11px" background={r.c} radius="sm"/>
+      {r.n}
+      <spacer/>
+      **{r.v}**
+    </row>
+  {/each}
+  <divider/>
+  **Novos construtos fabricados: 0**
+</card>
+
+### Intervenções que necessitam do Guardião
+
+| Prioridade | Serviço |
+|---:|---|
+| 1 | Reparar os equipamentos de precisão das linhas de fabricação de construtos. |
+| 2 | Recuperar os mecanismos de fabricação dos núcleos rúnicos. |
+| 3 | Restabelecer integralmente os sistemas hidráulicos e de refrigeração industrial. |
+| 4 | Investigar os setores onde estão registradas as 27 unidades sem comunicação. |
+| 5 | Recuperar os arquivos técnicos e projetos industriais restantes. |
+
+O Sistema Administrativo da Oficina complementa:
+
+— Guardião, com a distribuição energética restaurada, conseguimos identificar equipamentos de fabricação que anteriormente não respondiam. Ainda necessitamos de sua intervenção nos mecanismos de maior complexidade.
+
+— As unidades operacionais continuarão recuperando os demais construtos enquanto o senhor estiver trabalhando.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 26, 06h25.
+- **NPCs Presentes e Relação:** UM-019, UM-021 e sistemas administrativos, cooperativos.
+- **Linha de Missão Ativa:** Recuperar Khaz-Vardun e investigar o Grande Selamento.
+- **Eventos Cruciais Ocorridos:** 12 construtos recuperados durante a noite; 95 operacionais em Khaz-Vardun e 8 no Salão; nenhuma fabricação nova.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.900/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem nova. Progresso noturno de reparos rotineiros e percentuais adjudicados pelo Mestre; certificação limitada aos setores inspecionados. Lacunas anteriores de transcrição, estado e auditoria permanecem pendentes.
