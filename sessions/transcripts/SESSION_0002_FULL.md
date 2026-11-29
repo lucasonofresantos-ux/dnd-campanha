@@ -21085,3 +21085,32 @@ Ela permanece sentada à sua frente por alguns instantes.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem ou despesa adicional.
+
+## [873] JOGADOR
+
+- Não, não corre mas se puder garantir que não saibam que veio de mim ou daqui agradeço, ele vai saber que é meu mas não vai falar para ninguém, só eu ia mandar algo assim com esse senso de humor
+
+## [874] MESTRE
+
+Alda sorri novamente, mais tranquila.
+
+— Então está bem. Vou pedir ao Harlan que encontre alguém de confiança, sem precisar contar a ele quem está mandando o presente. Nada de nomes ou referências ao povoado no embrulho.
+
+Ela dá uma risadinha.
+
+— E, pelo visto, nem precisa de assinatura. As runas malfeitas já são sua assinatura!
+
+Alda repousa a mão sobre a mesa.
+
+— Espero que algum dia vocês possam se encontrar novamente. Parece ser um bom homem, esse seu pai.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h29.
+- **NPCs Presentes e Relação:** Alda, amistosa e discreta; demais frequentadores.
+- **Linha de Missão Ativa:** Envio anônimo do mapa para Gruner, pendente.
+- **Eventos Cruciais Ocorridos:** Alda compromete-se a preservar a identidade do remetente e a omitir a origem do presente; envio ainda não realizado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem ou despesa adicional.
