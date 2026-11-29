@@ -636,3 +636,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia13 07h00–07h10 — [672] Eron consome chá gratuito de Alda e segue à praça, encontrando Oswin montando a banca. Comerciante cumprimenta Eron e oferece mostrar tecidos. Nenhuma compra.
 
 - Dias 14–23 — [800–830] Contratação por 5 PO/dia, auxílio oferecido de 5 PP/dia; locação em Dia14. Hospedagem oito noites por 9 PO. Execução Dias15–23, nove dias, 80 m de estrada, 160 m valetas, duas travessias, 470 toras, 240 m sustentação, 28 m³ cascalho. Ferramentas e cavalos devolvidos. Hospedagem extra noite22 por 1PO4PP; 49PO5PP pagos pela administração. Dia23 18h25 Harlan deseja conversar sobre gratificação; saldo 129PO8PP8PC, XP1650. Lacuna de cronologia anterior entre Dia13 07h10 e Dia14: consultar transcrição.
+
+- Dia23 18h28 — [834] Eron aceita gratificação de 20 PO, Harlan transmite avaliação positiva dos comerciantes e intendente reconhece organização da obra. Contrato integralmente quitado; saldo 149PO8PP8PC.
