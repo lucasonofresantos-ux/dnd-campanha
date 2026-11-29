@@ -15585,3 +15585,26 @@ Tavin faz a apresentação:
 - **Linha de Missão Ativa:** Investigar as circunstâncias que originaram a dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Neral liberou Tavin, que acompanhou Eron até sua mãe.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [561] JOGADOR
+
+- Dona Elna prazer em conhecê-la, como a senhora está?
+
+## [562] MESTRE
+
+Elna sorri e enxuga as mãos no avental.
+
+— O prazer é meu, senhor Eron. Estou bem, obrigada. Tavin me contou o que aconteceu no depósito. Fiquei muito preocupada quando soube, mas agradeço por ter ajudado meu filho.
+
+Ela abre um pouco mais a porta. Do interior da casa vem o cheiro de lenha queimada e de um ensopado borbulhando sobre o fogão.
+
+— Aceita uma xícara de chá? Acabei de colocar a água para esquentar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada da residência de Tavin e Elna, Dia 12, 17h46.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Elna, cordial e agradecida.
+- **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Elna afirma estar bem e oferece chá.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
