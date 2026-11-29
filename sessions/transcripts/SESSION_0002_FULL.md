@@ -16929,3 +16929,32 @@ Tavin olha ao redor antes de perguntar:
 - **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
 - **Eventos Cruciais Ocorridos:** Duas cervejas pagas; Percepção 17, nenhum observador suspeito ou pessoa compatível com Marek identificada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC.
+
+## [651] JOGADOR
+
+- ah não sei ainda quero falar com o Oswaldo do tecido também e preciso ganhar algum dinheiro também, mas vejo amanhã quando acordar
+
+## [652] MESTRE
+
+— O Oswin, dos tecidos? — pergunta Tavin. — Costuma montar a banca pela manhã. Se o tempo estiver bom, deve encontrá-lo no mercado.
+
+Ele termina a cerveja e se levanta, ajeitando o casaco.
+
+— Bom, preciso ir para casa. Obrigado pelas bebidas e pela ajuda, Eron. Se precisar de mim amanhã, estarei no depósito.
+
+Tavin estende a mão para se despedir. Enquanto isso, Alda aproxima-se da mesa.
+
+— Eron, seu jantar está pronto e a água do banho já está esquentando. Quer que eu sirva agora?
+
+O salão ainda está movimentado, e Breno continua conversando junto à lareira.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h50.
+- **NPCs Presentes e Relação:** Alda, cordial; Tavin, cooperativo, despedindo-se; Breno, junto à lareira.
+- **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa após as 8h e considerar conversar com Oswin e procurar trabalho.
+- **Eventos Cruciais Ocorridos:** Tavin informa que Oswin costuma montar sua banca pela manhã. Jantar pronto, banho em preparação.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Jantar, banho e quarto 3 já pagos.
+
+**Auditoria:** a execução Python da Percepção 17 anterior não está comprovada. Resultado narrativo preservado, sem rerrolagem.
