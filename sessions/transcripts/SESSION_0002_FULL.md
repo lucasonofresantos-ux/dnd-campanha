@@ -17811,3 +17811,45 @@ Iria permanece em silêncio, anotando o depoimento.
 - **Eventos Cruciais Ocorridos:** Berric atribui seu conhecimento a comentários no depósito, sem identificar uma fonte específica.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Recursos mágicos:** 2/2 espaços de magia. Inspiração Heroica disponível.
+
+
+## [711] JOGADOR
+
+Role novamente
+
+- Sério? E do Oswin como soube que ele também precisava de um empréstimo?
+
+## [712] MESTRE
+
+**Novo teste de Intuição com Orientação**
+1d20 + 5 + 1d4
+1 + 5 + 3 = 9
+Falha. Rolagem executada em Python com o código original do GitHub e hash verificado.
+
+Ao ouvir o nome de Oswin, Berric ergue as sobrancelhas.
+
+— Até o Oswin vocês foram procurar? Desde quando oferecer dinheiro é crime?
+
+Ele ajeita a postura na cadeira.
+
+— Ouvi dizer que a encomenda dele estava atrasada. Ofereci um empréstimo, ele recusou e acabou ali. Não roubei nada dele.
+
+**Intuição (9):** você percebe a surpresa e a irritação de Berric, mas não consegue discernir se ele está escondendo a origem da informação.
+
+Iria interrompe brevemente:
+
+— Eron perguntou **como você soube**, não se roubou alguma coisa do Oswin.
+
+Berric olha para ela.
+
+— Conversas entre comerciantes. Não me lembro de quem ouvi.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Sala de interrogatório da Vigília, Dia 13, 09h37.
+- **NPCs Presentes e Relação:** Iria, cooperativa; Berric, defensivo; um vigia.
+- **Linha de Missão Ativa:** Investigar a origem das informações de Berric.
+- **Eventos Cruciais Ocorridos:** Berric confirma a oferta de empréstimo a Oswin, mas não identifica sua fonte.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Recursos:** Inspiração Heroica disponível; espaços de magia 2/2.
