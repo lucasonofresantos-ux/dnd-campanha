@@ -624,3 +624,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia12 19h57 — [660] Eron manifesta intenção de permanecer no povoado; Alda reage favoravelmente e relata elogios de Durnak ao trabalho de Eron. Jantar servido, banho mediante aviso.
 
 - Dia12 19h57–Dia13 04h35 — [662] Eron janta, toma banho e dorme no quarto 3 entre 20h35 e 04h35, descanso longo concluído sem incidentes. Alda recusa pagamento duplicado; serviços quitados pela carne. Saldo inalterado.
+
+- Dia13 04h37 — [664] Eron desce ao salão; Alda oferece café da manhã por 1 PP. Compra e consumo pendentes.
