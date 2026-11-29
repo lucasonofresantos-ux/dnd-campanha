@@ -644,3 +644,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia23 19h02 — [838] Eron contrata quarto três e banho por 1 PO e pretende ir à mata amanhã; Alda pergunta sobre recados. Saldo 148PO5PP4PC.
 
 - Dia23 19h05 — [840] Alda confirma recados, cerveja por 4PC; Percepção 23, viajante com mapa e vigias mencionam Marek sem contexto. Saldo 148PO5PP.
+
+- Dia23 19h10 — [844] Viajante apresenta-se como Ed Harren, cartógrafo, relata busca de rota antiga próxima a Veyra. Eron paga duas cervejas por 8PC. Saldo 148PO4PP2PC. Relatos não verificados.
