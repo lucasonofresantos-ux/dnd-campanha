@@ -17384,3 +17384,29 @@ Oswin passa a mão pela barba, pensativo.
 - **Linha de Missão Ativa:** Investigar o padrão de empréstimos oferecidos por Berric e sua relação com Marek.
 - **Eventos Cruciais Ocorridos:** Berric tomou a iniciativa de oferecer dinheiro a Oswin, aparentemente informado por terceiros.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
+
+
+## [685] JOGADOR
+
+- Olha minha dúvida está chegando a algum lugar, e com quem o senhor tinha comentado sobre o atraso?
+
+## [686] MESTRE
+
+— Com o Breno, quando fui perguntar se havia notícias da remessa. Também com outros comerciantes aqui da praça. Não fiz segredo disso.
+
+Oswin fica alguns segundos em silêncio, tentando recordar.
+
+— E com o Marek. Ele passou por aqui oferecendo serviços de transporte. Expliquei que não adiantava contratá-lo enquanto minha mercadoria não chegasse. Se bem me lembro, foi antes de Berric aparecer oferecendo dinheiro.
+
+O comerciante olha diretamente para você.
+
+— Está desconfiando de alguma coisa envolvendo esses empréstimos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Banca de Oswin, Dia 13, 07h16.
+- **NPCs Presentes e Relação:** Oswin, cooperativo, interessado no motivo da investigação.
+- **Linha de Missão Ativa:** Investigar a possível associação entre Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Oswin afirma ter comentado suas dificuldades com Breno, outros comerciantes e Marek. Segundo sua lembrança, a conversa com Marek antecedeu a oferta de empréstimo de Berric.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
