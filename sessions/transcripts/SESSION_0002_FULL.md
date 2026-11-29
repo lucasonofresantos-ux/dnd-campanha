@@ -19108,3 +19108,39 @@ O primeiro homem toma um gole de cerveja.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Informações provenientes dos relatos dos carreteiros, ainda não verificadas pessoalmente.
+
+
+## [781] JOGADOR
+
+- Só curiosidade mesmo, já pensaram em fazer uma estiva nessa região, madeira cortada da largura da estrada e colocada transversal a rua, madeira fina claro mas uma do lado da outra em camadas na lama vai afundar e vai dar firmeza
+
+## [782] MESTRE
+
+**Dia 13 — 20h28 | Hospedagem de Alda**
+
+O carreteiro grisalho apoia a caneca sobre a mesa, interessado na sua explicação.
+
+— Uma estrada de toras? Já vi algo parecido perto de um pântano, muitos anos atrás. Os homens atravessavam com as carroças carregadas sem enterrar as rodas na lama.
+
+O terceiro carreteiro intervém:
+
+— Madeira não falta naquela região. O problema é conseguir gente para cortar, transportar e assentar tudo. E alguém teria de pagar pelo serviço.
+
+O grisalho coça a barba.
+
+— Se colocássemos duas toras compridas nas laterais para sustentar as transversais, talvez durasse mais. Depois poderíamos cobrir tudo com cascalho, se conseguíssemos trazer algumas carroças.
+
+Ele olha para você com interesse.
+
+— Você entende de construção, companheiro? Temos um trecho de aproximadamente oitenta passos que está causando boa parte dos problemas. Se conseguíssemos resolver aquilo, economizaríamos muitas horas de viagem.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 20h28.
+- **NPCs Presentes e Relação:** Alda, amiga; três carreteiros, interessados na proposta.
+- **Linha de Missão Ativa:** Investigação de Marek pela Vigília.
+- **Eventos Cruciais Ocorridos:** Eron sugeriu construir uma estiva; carreteiro relata trecho problemático de cerca de oitenta passos.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. A extensão do trecho é uma estimativa do carreteiro; nenhuma obra ou contratação foi acertada.
