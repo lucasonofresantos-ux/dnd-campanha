@@ -15739,3 +15739,53 @@ Ela desamarra os embrulhos diante de você. O primeiro contém folhas secas e pe
 - **Linha de Missão Ativa:** Investigar as circunstâncias da dívida com Berric.
 - **Eventos Cruciais Ocorridos:** Elna disponibilizou sobras dos dois preparados da curandeira e serviu chá de hortelã. Ingredientes ainda não identificados.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC.
+
+## [573] JOGADOR
+
+Natureza 17
+Medicina 19
+Vou usar orientação nos dois
+
+## [574] MESTRE
+
+### Testes de identificação das ervas
+
+Você conjura **Orientação** separadamente para cada teste.
+
+Natureza — Inteligência: 17 (d20) + 4 (INT) + 2 (Orientação) = 23.
+Medicina — Sabedoria: 19 (d20) + 3 (SAB) + 1 (Orientação) = 23.
+
+Ambos os testes foram bem-sucedidos. Os dois d4 de Orientação foram efetivamente rolados em Python.
+
+### Resultado da análise
+
+Você separa pequenas porções dos ingredientes sobre a mesa e examina suas características, textura e aroma.
+
+**Primeiro preparado:**
+- Folhas de tomilho.
+- Flores de verbasco.
+- Folhas de hortelã.
+
+São ervas comumente utilizadas pelos curandeiros da região para aliviar tosses e desconfortos respiratórios.
+
+**Segundo preparado:**
+- Raiz de alcaçuz.
+- Casca de salgueiro.
+- Folhas de tanchagem.
+
+Você reconhece uma combinação destinada a aliviar dores, febre e irritações respiratórias. A casca explica parte do gosto amargo mencionado por Elna.
+
+Seu conhecimento de Medicina indica que os sintomas relatados são compatíveis com uma doença respiratória. Nos ingredientes examinados, você não identifica substâncias tóxicas evidentes, embora uma inspeção desse tipo não permita excluir toda possibilidade de contaminação ou adulteração.
+
+Elna observa atentamente seu trabalho.
+
+— O senhor também entende de medicina? Encontrou alguma coisa errada com os remédios?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Tavin e Elna, Dia 12, 18h00.
+- **NPCs Presentes e Relação:** Elna e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar a origem da dívida com Berric.
+- **Eventos Cruciais Ocorridos:** Natureza 23 e Medicina 23; preparados identificados, sem toxicidade evidente. Causa da doença não confirmada.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 9 PP e 3 PC. Nenhum espaço de magia consumido.
