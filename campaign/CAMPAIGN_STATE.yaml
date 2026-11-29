@@ -56,7 +56,7 @@ character:
     armor_training: ["light", "medium", "shields"]
     tinkers_tools_proficient: true
   money:
-    gold: 148
+    gold: 146
     silver: 4
     copper: 2
   inventory_reference: character/ERON_RIVER_LEVEL_01.md
@@ -235,7 +235,7 @@ character:
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
   day: 23
-  time_of_day: "Dia 23, 19h21"
+  time_of_day: "Dia 23, 19h23"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -249,7 +249,7 @@ scene:
   id: OPENING-001
   status: "road_completed_day23"
   current_npcs_present: ["Alda", "três carreteiros", "dois trabalhadores", "viajante desconhecido", "dois vigias"]
-  immediate_visible_situation: "Dia23 19h21; Eron manifesta interesse em comprar mapa como presente para pai. Ed oferece vendê-lo por 2 PO, mantendo suas anotações e pretendendo reproduzir referências geográficas. Compra pendente, nenhum pagamento ou transferência."
+  immediate_visible_situation: "Dia23 19h23; Eron paga 2 PO e recebe pergaminho antigo de Ed e estojo de couro. Ed mantém anotações com quatro traduções e pretende consultar moradores antigos amanhã. Idade e procedência do mapa não verificadas."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[857] JOGADOR — manifesta interesse no mapa."
-  last_saved_dm_turn: "[858] MESTRE — Ed oferece mapa por 2 PO."
+  last_saved_player_turn: "[859] JOGADOR — compra o mapa."
+  last_saved_dm_turn: "[860] MESTRE — entrega do mapa e estojo."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -382,3 +382,5 @@ road_contract_latest:
   borrowed_equipment_returned: true
   lodging_latest: "Noite23 contratada por 1 PO após jantar separado; chave do quarto3 entregue, banho e descanso pendentes."
   reconciliation_note: "Estado principal atualizado; subtópicos históricos de inventário e hospedagem anteriores ao Dia14 ainda exigem reconciliação com transcrição. XP CSV anterior termina em 1450 embora transcrição estabeleça 1550 antes da obra."
+
+map_ed_acquired: "Dia23 19h23; pergaminho cartográfico antigo e estojo de couro em posse de Eron, 2 PO pagos; Ed retém anotações; localização exata e idade desconhecidas."
