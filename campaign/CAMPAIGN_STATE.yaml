@@ -56,7 +56,7 @@ character:
     armor_training: ["light", "medium", "shields"]
     tinkers_tools_proficient: true
   money:
-    gold: 149
+    gold: 148
     silver: 5
     copper: 4
   inventory_reference: character/ERON_RIVER_LEVEL_01.md
@@ -235,7 +235,7 @@ character:
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
   day: 23
-  time_of_day: "Dia 23, aproximadamente 19h00"
+  time_of_day: "Dia 23, 19h02"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -249,7 +249,7 @@ scene:
   id: OPENING-001
   status: "road_completed_day23"
   current_npcs_present: ["Alda", "carreteiros no salão"]
-  immediate_visible_situation: "Dia23 aproximadamente 19h00; Eron jantou e bebeu cerveja na estalagem por 3PP4PC. Alda pergunta se deseja quarto três. Pernoite não contratado; intenção de caçar nos próximos dias."
+  immediate_visible_situation: "Dia23 19h02; quarto três e banho contratados por 1 PO; chave entregue. Alda pergunta se deve continuar anotando recados. Eron pretende ir à mata amanhã; banho e descanso ainda não iniciados."
   discovered_traps:
     - location: "Trilha dos Corcos, junto ao riacho"
       state: disarmed_safe_wire_left_at_tree
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[835] JOGADOR — jantar comemorativo e intenção de caça."
-  last_saved_dm_turn: "[836] MESTRE — jantar e cerveja consumidos."
+  last_saved_player_turn: "[837] JOGADOR — aceita quarto e manifesta intenção de ir à mata."
+  last_saved_dm_turn: "[838] MESTRE — quarto contratado e recados."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -380,5 +380,5 @@ road_contract_latest:
   bonus_received_gold: 20
   bonus_offered_gold: 20
   borrowed_equipment_returned: true
-  lodging_latest: "8 noites por 9PO e uma extra por 1PO4PP, até manhã Dia23; jantar e noite23 não consumidos/contratados."
+  lodging_latest: "Noite23 contratada por 1 PO após jantar separado; chave do quarto3 entregue, banho e descanso pendentes."
   reconciliation_note: "Estado principal atualizado; subtópicos históricos de inventário e hospedagem anteriores ao Dia14 ainda exigem reconciliação com transcrição. XP CSV anterior termina em 1450 embora transcrição estabeleça 1550 antes da obra."
