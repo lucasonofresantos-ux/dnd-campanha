@@ -21433,3 +21433,57 @@ Uma segunda transmissão é realizada.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária: diagnóstico automatizado; retorno energético adjudicado como elemento do cenário, sem confirmar habitantes ou travessia segura.
+
+## [893] JOGADOR
+
+- Sim e me avisem se alguém passar
+
+Vou para frente da porta de Khaz-Vardun
+
+- Sistema energize o caminho até ser possível a passagem mas não permita trânsito algum nem de um lado nem do outro e tente novamente contato
+
+## [894] MESTRE
+
+— Ordem registrada, Guardião. Qualquer presença detectada nas proximidades dos acessos exteriores será comunicada imediatamente.
+
+Você permanece diante da porta de Khaz-Vardun enquanto o Sistema Central inicia a energização progressiva do Caminho. Os mecanismos de bloqueio permanecem acionados.
+
+## Dia 25 — 06h52 | Caminho da Oficina
+
+As seis linhas rúnicas que circundam a porta se iluminam. Uma vibração grave percorre o piso de pedra, tornando-se cada vez mais uniforme até desaparecer quase completamente.
+
+— Estabilização energética concluída. O Caminho está apto à ativação. Bloqueio de trânsito bidirecional mantido.
+
+O Sistema envia um novo pulso de comunicação. Desta vez, o painel recebe uma sequência de sinais rúnicos organizados.
+
+— Guardião, recebemos uma resposta codificada. Iniciando interpretação.
+
+Após alguns segundos, a voz retorna:
+
+— Identificação do terminal remoto: Khaz-Vardun. Solicitação de autenticação da autoridade administrativa.
+
+<card gap={3}>
+  **Estado do Caminho de Khaz-Vardun**
+  <divider/>
+  <row><text>Alimentação energética</text><spacer/><text color="success">Estável</text></row>
+  <row><text>Terminal remoto</text><spacer/><text color="success">Respondendo</text></row>
+  <row><text>Comunicação administrativa</text><spacer/>Aguardando autenticação</row>
+  <row><text>Trânsito de entrada</text><spacer/><icon name="lock" color="secondary"/> Bloqueado</row>
+  <row><text>Trânsito de saída</text><spacer/><icon name="lock" color="secondary"/> Bloqueado</row>
+  <row><text>Porta física</text><spacer/>Selada</row>
+</card>
+
+— Posso transmitir sua identificação como Guardião dos Seis Caminhos sem autorizar a abertura da passagem. Ainda não é possível determinar se a resposta foi emitida por um sistema autônomo ou por um operador.
+
+— Aguardo sua autorização, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão das Seis Portas, diante de Khaz-Vardun, Dia 25, 06h52.
+- **NPCs Presentes e Relação:** Sistema Central e UM-021, subordinados ao Guardião.
+- **Linha de Missão Ativa:** Restabelecer comunicação com Khaz-Vardun e proteger os acessos.
+- **Eventos Cruciais Ocorridos:** Caminho energizado; terminal remoto solicita autenticação; trânsito bloqueado nos dois sentidos; alerta de presença exterior ordenado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. A resposta do terminal e os doze minutos de operação foram adjudicados pelo Mestre; segurança física da travessia ainda não verificada. Camuflagem exterior em andamento.
