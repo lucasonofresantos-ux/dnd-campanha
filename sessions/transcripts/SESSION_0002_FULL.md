@@ -20678,3 +20678,104 @@ Ele ainda não sabe o que você identificou.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
 
 Quatro dados efetivamente executados pelo script Python reproduzido do repositório, hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido. Orientação não consome espaços de magia. Interpretação cartográfica adjudicada pelo Mestre; lacunas anteriores de sincronização permanecem.
+
+
+## [849] JOGADOR
+
+- Francamente a escala está uma merda não dá de determinar a localização exata, e estes aqui que está jugando como caminho pode não ser e francamente não vi estradas lá enquanto caçava mas também não estava procurando
+
+Role o que precisar para a escrita anã, afinal eu falo e leio em anão
+
+## [850] MESTRE
+
+Ed solta uma risada.
+
+— Finalmente alguém que concorda comigo sobre a escala! Passei dois dias tentando relacionar essas distâncias com os relatos dos moradores.
+
+Ele examina novamente a linha que você questionou.
+
+— Mas, se não representa uma estrada, o que poderia representar?
+
+Enquanto ele fala, você concentra a atenção nas inscrições. Por conhecer a língua anã, consegue distinguir palavras de simples símbolos cartográficos. A dificuldade está na antiguidade da escrita, nas abreviações e nos trechos desgastados, não no idioma em si.
+
+As palavras legíveis podem ser traduzidas sem teste, pois Eron conhece o idioma. Para interpretar as abreviações arcaicas e recuperar o sentido das inscrições deterioradas, será necessário um teste de Inteligência (História), com vantagem pelo conhecimento linguístico pertinente: **2d20kh1+4**.
+
+O código do rolador foi recuperado do GitHub, mas não consegui executá-lo nesta interação. Não vou inventar um resultado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h14.
+- **NPCs Presentes e Relação:** Ed Harren, receptivo.
+- **Linha de Missão Ativa:** Análise do mapa antigo.
+- **Eventos Cruciais Ocorridos:** Eron questionou a interpretação cartográfica de Ed e iniciou a leitura das inscrições anãs.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
+
+**Sincronização:** transcrição desta interação pendente.
+
+## [851] JOGADOR
+
+Pode rolar plara interpretar as escritas e com orientação
+
+- Olha a jugar pelo capricho da escala, pode ser uma estrada a uma trilha de caça, percursos de lobo ou contrabando... O pessoal que fez isso fez um serviço bem porco
+
+## [852] MESTRE
+
+Ed ri e balança a cabeça.
+
+— Não posso discordar. Quem desenhou isso certamente não estava preocupado em facilitar a vida de outros cartógrafos. Mas paguei duas peças de ouro por esse pergaminho. Espero que tenha alguma utilidade.
+
+Você conjura Orientação e examina cuidadosamente as inscrições anãs.
+
+<card gap={2}>
+  <caption>História — interpretação de escrita anã arcaica</caption>
+  <grid columns={3}>
+    <grid-item>
+      <caption>D20 mantido</caption>
+      <title size="2xl">10</title>
+    </grid-item>
+    <grid-item>
+      <caption>D20 descartado</caption>
+      <title size="2xl" color="secondary">6</title>
+    </grid-item>
+    <grid-item>
+      <caption>Orientação — d4</caption>
+      <title size="2xl">2</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  <caption>2d20kh1 + 4 + 1d4</caption>
+  <title size="xl">10 + 4 + 2 = 16</title>
+</card>
+
+Você consegue traduzir quatro fragmentos:
+
+| Inscrição | Tradução aproximada |
+|---|---|
+| Primeira marcação | Posto de passagem |
+| Segunda marcação | Vigília exterior |
+| Terceira marcação | Acesso inferior |
+| Inscrição junto à linha | Ligação entre postos |
+
+Há ainda uma inscrição parcialmente apagada junto ao Monte Veyra, que você não consegue interpretar completamente.
+
+Pelo que conhece de Thûn-Khazad, existe a possibilidade de que este pergaminho seja uma reprodução incompleta de um documento anão muito mais antigo. Isso explicaria por que as distâncias não correspondem necessariamente à geografia da superfície.
+
+Entretanto, nenhum dos símbolos permite identificar com segurança a entrada que você conhece.
+
+Ed não parece compreender as inscrições.
+
+— Consegue ler isso, Eron?
+
+Ele aguarda sua resposta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h16.
+- **NPCs Presentes e Relação:** Ed Harren, receptivo.
+- **Linha de Missão Ativa:** Análise do mapa antigo.
+- **Eventos Cruciais Ocorridos:** História 16 com Orientação; quatro fragmentos traduzidos, relação com Thûn-Khazad ainda hipotética; traduções não reveladas a Ed.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 4 PP e 2 PC.
+
+Dados realmente sorteados por Python com secrets.randbelow(), diretamente, sem execução do arquivo original. Horário e inscrições adjudicados pelo Mestre. Transcrição anterior recuperada literalmente; lacunas mais antigas permanecem.
