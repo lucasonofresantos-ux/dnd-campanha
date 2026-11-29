@@ -19650,3 +19650,52 @@ Harlan se levanta.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Recursos ainda aguardam entrega; nenhum pagamento recebido. Auxílio de hospedagem é oferta adicional do intendente, ainda não aceita expressamente. Estado estruturado pendente de sincronização.
+
+
+## [805] JOGADOR
+
+- Por favor e precisamos começar o corte e preparação das madeiras amanhã assim como a escavação das valetas 8 dias é o prazo mas se conseguirmos terminar antes melhor oque não dá é para atrasar, mas imprevistos podem acontecer então nos dias bons tempos que render para compensar
+
+## [806] MESTRE
+
+**Dia 14 — 11h08 | Administração do Pouso das Três Fontes**
+
+— Concordo — responde o intendente. — Quanto mais cedo restabelecermos a circulação, melhor. Vou solicitar que os lenhadores e os trabalhadores estejam disponíveis amanhã ao amanhecer.
+
+Harlan aproxima-se da mesa.
+
+— Vou organizar as três carroças. Podemos transportar madeira enquanto os homens escavam as valetas, sem deixar uma equipe esperando pela outra.
+
+O intendente registra as instruções.
+
+— A organização dos serviços ficará sob sua responsabilidade, Eron. Também vou providenciar pás, picaretas, machados, serras, cordas e ferramentas sobressalentes.
+
+### Mobilização da obra
+
+| Frente de trabalho | Equipe | Início |
+|---|---|---|
+| Corte e preparação da madeira | 4 lenhadores e 2 carpinteiros | Dia 15 |
+| Escavação e drenagem | 8 trabalhadores | Dia 15 |
+| Transporte de materiais | 3 carreteiros | Dia 15 |
+| Planejamento e supervisão | Eron | Preparação hoje |
+
+**11h50 — Pátio da administração**
+
+Borin chega carregando uma caixa de instrumentos de nivelamento. É um anão de barba castanha, mãos calejadas e roupas marcadas pelo trabalho com pedra.
+
+— Então é você quem vai resolver aquela estrada? Sou Borin. Trabalho com fundações e canais há vinte e sete anos. Trouxe o nível, as réguas e as cordas.
+
+No pátio estão dois cavalos selados e uma pequena carroça com as estacas e ferramentas solicitadas.
+
+— Podemos partir quando quiser, mestre artesão.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Pátio da administração, Dia 14, 11h50.
+- **NPCs Presentes e Relação:** Borin, auxiliar técnico; intendente, contratante; Harlan, responsável pela organização do transporte.
+- **Linha de Missão Ativa:** Locação da drenagem e da estiva.
+- **Eventos Cruciais Ocorridos:** Recursos reunidos; frentes simultâneas programadas para o Dia 15; prazo estimado de oito dias mantido.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Partida ainda pendente; mobilização da equipe de amanhã não equivale à presença confirmada dos trabalhadores. Estado estruturado pendente de sincronização.
