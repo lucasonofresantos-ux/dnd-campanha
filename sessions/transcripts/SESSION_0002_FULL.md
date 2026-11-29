@@ -21184,3 +21184,30 @@ A iluminação interna revela os corredores de pedra trabalhada do **Salão dos 
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Dados fornecidos pelo jogador; horário exato de chegada e eventual preço do café não aferidos. Rastros minimizados, não necessariamente eliminados.
+
+## [879] JOGADOR
+
+Vou entrando e falo
+
+- Bom dia, cadê os construtors?
+
+## [880] MESTRE
+
+Sua voz ecoa pelos corredores de pedra. Poucos instantes depois, o Sistema Central responde em anão:
+
+— Bom dia, Guardião. Bem-vindo de volta ao Salão dos Seis Caminhos.
+
+O ruído dos mecanismos continua ao longe.
+
+— As unidades construtoras estão distribuídas pelos setores de manutenção, executando os trabalhos de restauração conforme suas últimas ordens. Deseja convocá-las ou receber um relatório dos trabalhos realizados durante sua ausência?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, manhã do Dia 24.
+- **NPCs Presentes e Relação:** Sistema Central, subordinado ao Guardião.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad; envio do mapa pendente.
+- **Eventos Cruciais Ocorridos:** Sistema Central responde ao retorno de Eron; situação detalhada das unidades ainda não informada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária.
