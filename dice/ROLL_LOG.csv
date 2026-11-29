@@ -619,3 +619,7 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-25,ERON-RIVER-ASTERION-001,hare_day12_attack_2,1,2d20kh1+7,"11,15","kept 1; mod 7; Python executado",22,true
 2026-11-25,ERON-RIVER-ASTERION-001,hare_day12_attack_3,1,2d20kh1+7,"12,1","kept 0; mod 7; Python executado",19,true
 2026-11-25,ERON-RIVER-ASTERION-001,hare_day12_harvest,1,2d20kh1+5,"19,9","kept 0; mod 5; Python executado",24,true
+2026-11-29,ERON-RIVER-ASTERION-001,elna_nature_day12,1,1d20+4,"17","face informada pelo jogador; total sem orientação 21",21,true
+2026-11-29,ERON-RIVER-ASTERION-001,elna_nature_guidance_day12,1,1d4,"2","Python executado; kept 0; total combinado 23",2,true
+2026-11-29,ERON-RIVER-ASTERION-001,elna_medicine_day12,1,1d20+3,"19","face informada pelo jogador; total sem orientação 22",22,true
+2026-11-29,ERON-RIVER-ASTERION-001,elna_medicine_guidance_day12,1,1d4,"1","Python executado; kept 0; total combinado 23",1,true
