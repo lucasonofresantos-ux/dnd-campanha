@@ -17262,3 +17262,27 @@ Ele apoia as mãos sobre o balcão e volta sua atenção para você.
 - **Linha de Missão Ativa:** Conversa com Oswin.
 - **Eventos Cruciais Ocorridos:** Eron apresentou-se e solicitou informações.
 - **Condições do Jogador:** 30/30 PV, CA 16, sem condições adversas. Inspiração Heroica disponível.
+
+
+## [675] JOGADOR
+
+- Sobre os tecidos, de quem o senhor compra, e se alguém perguntou o mesmo?
+
+## [676] MESTRE
+
+Oswin olha para os tecidos expostos sobre o balcão.
+
+— Depende do tecido. A lã e o linho mais simples compro de produtores e tecelões da região. Já os tecidos tingidos e os mais finos costumo comprar dos mercadores que passam pela estrada comercial.
+
+Ele ajeita uma peça de tecido verde antes de continuar.
+
+— Quanto a alguém fazer a mesma pergunta, alguns fregueses perguntam de onde vem a mercadoria, principalmente quando procuram tecidos de melhor qualidade. Mas por que a curiosidade, senhor River? Está procurando algum fornecedor em particular ou aconteceu alguma coisa?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Banca de Oswin, Dia 13, 07h11.
+- **NPCs Presentes e Relação:** Oswin, cordial e curioso.
+- **Linha de Missão Ativa:** Investigação sobre a procedência dos tecidos; conversar com Lessa após as 08h.
+- **Eventos Cruciais Ocorridos:** Oswin informou genericamente a origem das mercadorias.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO e 1 PC.
