@@ -16228,3 +16228,32 @@ Ela olha para Tavin.
 - **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
 - **Eventos Cruciais Ocorridos:** Olma não recorda consultas de Berric sobre Elna nem pedidos semelhantes de cruzamento de informações médicas.
 - **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
+
+## [605] JOGADOR
+
+- E ninguém interessado em quem comprava remédios? Não precisa ser o Berric
+
+## [606] MESTRE
+
+Olma inclina a cabeça, percebendo a distinção na sua pergunta.
+
+— Interessado em quem comprava os remédios, e não necessariamente em quem estava doente... Deixe-me pensar.
+
+Ela permanece em silêncio por alguns instantes.
+
+— Não me lembro de ninguém perguntando diretamente quem eram meus compradores. Entretanto, muitas pessoas passam pela botica enquanto estou atendendo outros clientes. Não seria difícil alguém perceber quem estava comprando remédios ou ouvir uma conversa sobre preços.
+
+— Na época em que Elna adoeceu, Tavin chegou a perguntar se poderia pagar parte dos preparados posteriormente. Havia outros fregueses na loja naquele momento, mas não consigo recordar quem eram.
+
+Tavin confirma:
+
+— É verdade. Eu estava preocupado com o dinheiro e acabei falando disso na frente de outras pessoas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Casa das Ervas, Dia 12, 18h45.
+- **NPCs Presentes e Relação:** Olma Ramo e Tavin, cooperativos.
+- **Linha de Missão Ativa:** Investigar possíveis furtos anteriores relacionados a Berric.
+- **Eventos Cruciais Ocorridos:** Tavin confirma ter discutido dificuldades financeiras na botica diante de outros fregueses. Identidades desconhecidas; nenhuma ligação comprovada com Berric.
+- **Condições do Jogador:** 30/30 PV, CA 16, 1.450/2.700 XP; 73 PO, 5 PP e 3 PC.
