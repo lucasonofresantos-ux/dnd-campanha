@@ -18261,3 +18261,47 @@ Durnak pega uma das enxadas e examina sua lâmina.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP.
 - **Dinheiro:** 86 PO, 5 PP e 1 PC.
 - **Recursos:** Inspiração Heroica disponível; espaços de magia 2/2.
+
+
+## [735] JOGADOR
+
+- Vamos sim, é bom para esquentar um pouco 
+
+Faço com calma
+
+## [736] MESTRE
+
+Durnak dá uma
+
+## [737] JOGADOR
+
+Continue
+
+## [738] MESTRE
+
+risada e coloca mais carvão na fornalha.
+
+— Com esse frio, nada melhor do que trabalhar perto do fogo!
+
+Vocês dividem o espaço da bancada. Você começa pelas duas enxadas, examinando os encaixes e as deformações das lâminas antes de aquecer o ferro. Durnak deixa os materiais necessários ao seu alcance.
+
+Como você está trabalhando com calma, em uma ferraria equipada e com auxílio disponível, concedo vantagem circunstancial ao teste.
+
+**Teste solicitado — Destreza (Ferramentas de Ferreiro)**
+
+- Expressão: `2d20kh1+7`
+- Com Orientação, caso utilize: `2d20kh1+7` + `1d4`.
+- Objetivo: reparar as duas enxadas.
+
+Aguardando sua rolagem ou autorização para rolar automaticamente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Ferraria de Durnak, Dia 13, 10h05.
+- **NPCs Presentes e Relação:** Durnak, amistoso.
+- **Linha de Missão Ativa:** Serviço de ferraria.
+- **Eventos Cruciais Ocorridos:** Contrato de 2 PO e almoço aceito.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP.
+- **Dinheiro:** 86 PO, 5 PP e 1 PC.
+- **Serviços concluídos:** 0/9.
