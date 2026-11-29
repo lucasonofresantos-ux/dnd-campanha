@@ -19176,3 +19176,33 @@ O grisalho estende a mão para você.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Vistoria, autorização, orçamento e contratação ainda pendentes.
+
+
+## [785] JOGADOR
+
+- Posso ver isso de manhã sim, pretendem sair que horas?
+
+## [786] MESTRE
+
+**Dia 13 — 20h30 | Hospedagem de Alda**
+
+Harlan aperta sua mão.
+
+— Pretendemos sair às seis da manhã. Vamos com duas carroças pela estrada do litoral. O trecho mais complicado fica a cerca de uma hora e meia daqui.
+
+— Posso levá-lo na minha carroça e, enquanto os outros seguem viagem, examinamos a estrada. Depois retornamos ao povoado para conversar com o intendente.
+
+Ele termina sua cerveja.
+
+— Podemos nos encontrar aqui na frente da estalagem às seis. Assim você ainda consegue tomar o café da manhã da Alda antes de partirmos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 13, 20h30.
+- **NPCs Presentes e Relação:** Alda, amiga; Harlan e dois carreteiros, receptivos.
+- **Linha de Missão Ativa:** Investigação de Marek pela Vigília; possível serviço de recuperação da estrada.
+- **Eventos Cruciais Ocorridos:** Harlan propõe encontro às 06h00 do Dia 14, com transporte gratuito para vistoria. Confirmação do horário pendente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Nenhuma contratação formal realizada.
