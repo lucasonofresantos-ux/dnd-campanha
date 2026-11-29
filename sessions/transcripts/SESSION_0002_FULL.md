@@ -17689,3 +17689,50 @@ Ela coloca a pena sobre a mesa e indica a cadeira à sua frente.
 - **Linha de Missão Ativa:** Investigação sobre Marek e Berric.
 - **Eventos Cruciais Ocorridos:** Consulta aos registros comerciais concluída. Eron possui cópias dos documentos.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+
+
+## [705] JOGADOR
+
+- Bem só mais suspeitas, encontrei e descobri (aqui falo das perguntas de quem conversei oque descobri e as cópias que fiz da Lessa)
+
+## [706] MESTRE
+
+Iria escuta seu relato sem interrompê-lo. Conforme você apresenta os depoimentos de Tavin, Elna, Olma, Breno, Lessa e Oswin, ela começa a fazer algumas anotações. Quando chega à questão dos empréstimos, sua expressão torna-se mais séria.
+
+— Então temos duas pessoas com dificuldades financeiras que receberam ofertas espontâneas de empréstimo do Berric. E um carreteiro possivelmente interessado na situação financeira de ambas.
+
+Ela examina as cópias dos registros comerciais, detendo-se especialmente nas datas.
+
+— O Marek conversou com Berric no mesmo dia da conferência das caixas roubadas. Isso merece atenção. Não prova cumplicidade, mas já temos motivos suficientes para investigar esse homem.
+
+Iria pega uma folha e organiza as informações.
+
+**Elementos da investigação:**
+
+| Indício | Situação |
+|---|---|
+| Empréstimo de Tavin | Utilizado por Berric para obter acesso às mercadorias. |
+| Oferta de empréstimo a Oswin | Recusada; iniciativa de Berric. |
+| Marek e Tavin | Carreteiro possivelmente identificado por Lessa, interessado nas condições familiares e financeiras de Tavin. |
+| Marek e Oswin | Conversaram sobre a remessa atrasada antes da oferta de empréstimo. |
+| Marek e Berric | Vistos conversando no depósito pelo menos duas vezes. |
+| Última entrega de Marek | Dia 8, proveniente de um entreposto a leste. |
+| Doença de Elna | Nenhum indício concreto de envenenamento. |
+
+Iria cruza os braços e recosta-se na cadeira.
+
+— Talvez você tenha encontrado alguém que identificava pessoas vulneráveis para Berric abordar. Quero verificar as ocorrências anteriores de furtos e descobrir se outras vítimas tinham dívidas com ele.
+
+Ela olha novamente para os documentos.
+
+— Posso ficar com essas cópias? E outra coisa, Eron: gostaria de interrogar Berric pessoalmente, comigo presente?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Posto da Vigília, Dia 13, 09h30.
+- **NPCs Presentes e Relação:** Iria, cooperativa e interessada na investigação.
+- **Linha de Missão Ativa:** Investigar um possível esquema de empréstimos, exploração de devedores e furtos.
+- **Eventos Cruciais Ocorridos:** Iria recebeu o relato investigativo, examinou as cópias e ofereceu acesso ao interrogatório de Berric.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Documentos:** Cópias comerciais ainda em posse de Eron.
