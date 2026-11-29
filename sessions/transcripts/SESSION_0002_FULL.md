@@ -16564,3 +16564,34 @@ Breno olha para Tavin e depois para você, aguardando sua resposta.
 - **Linha de Missão Ativa:** Identificar o carreteiro e investigar sua possível ligação com Berric.
 - **Eventos Cruciais Ocorridos:** Segunda rodada de cerveja servida e paga; Tavin questiona possível ligação entre o carreteiro e Berric.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
+
+## [627] JOGADOR
+
+- as vezes é só preocupação, as vezes não, mas que isso não saia daqui, e Breno tu consegue reconhecer o carreteiro se o ver?
+
+## [628] MESTRE
+
+Breno assente e baixa o tom de voz.
+
+— Pode ficar tranquilo, Eron. Não vou comentar nossa conversa com ninguém. E acredito que reconheceria o homem, sim. Era um sujeito de barba curta, castanha, um pouco grisalha nas laterais. Tinha uma cicatriz pequena acima da sobrancelha esquerda. Devia ter uns quarenta anos.
+
+Ele toma mais um gole de cerveja.
+
+— Não era dos carreteiros habituais do depósito, mas já o tinha visto por lá outras vezes. Lessa talvez saiba quem é. Ela costuma conferir as mercadorias e conversar com os responsáveis pelas carroças.
+
+Tavin aproxima-se um pouco mais da mesa.
+
+— Será que é o mesmo homem que vi na Casa das Ervas? Não consegui ver direito o rosto dele.
+
+Breno dá de ombros.
+
+— Se encontrarmos o sujeito, posso tentar reconhecê-lo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h12.
+- **NPCs Presentes e Relação:** Alda, cordial; Tavin e Breno, cooperativos.
+- **Linha de Missão Ativa:** Identificar o carreteiro e sua possível ligação com Berric.
+- **Eventos Cruciais Ocorridos:** Breno promete discrição, fornece descrição física do carreteiro e indica Lessa como possível fonte de identificação. Relação com o homem da botica não comprovada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
