@@ -17525,3 +17525,41 @@ São problemas aparentemente reparáveis com suas habilidades de artesão, embor
 - **Linha de Missão Ativa:** Aguardar os registros de Lessa e procurar serviços de manutenção.
 - **Eventos Cruciais Ocorridos:** Três possíveis serviços identificados.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 72 PO, 5 PP e 1 PC.
+
+
+## [695] JOGADOR
+
+- Senhor Neral precisa de uma ajuda com a dobradiça, as prateleiras e o carrinho de mão?
+
+## [696] MESTRE
+
+Neral acompanha seu olhar até a dobradiça do portão e dá uma risada.
+
+— Rapaz, você tem olhos para encontrar problemas, hein? A dobradiça está emperrando há dias, e aquela prateleira já deveria ter sido consertada. Quanto ao carrinho, estamos usando outro porque aquele está difícil de empurrar.
+
+Ele fecha o livro de registros.
+
+— Se conseguir deixar os três em boas condições, pago duas moedas de ouro pelo serviço. Tenho algumas sobras de madeira, pregos e peças de ferro no depósito. Pode utilizar o que precisar, desde que me avise caso falte algum material.
+
+— O que acha?
+
+**Proposta de serviço — Neral Voss**
+
+| Serviço | Situação |
+|---|---|
+| Dobradiça do portão | Deformada |
+| Prateleira | Travessa rachada |
+| Carrinho de mão | Roda desalinhada |
+
+**Remuneração total** 2 PO
+
+Materiais disponíveis fornecidos pelo contratante. Pagamento após conclusão.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Depósito de Neral Voss, Dia 13, 07h31.
+- **NPCs Presentes e Relação:** Neral, receptivo; dois trabalhadores.
+- **Linha de Missão Ativa:** Aguardar Lessa e avaliar a proposta de manutenção.
+- **Eventos Cruciais Ocorridos:** Neral ofereceu trabalho remunerado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 72 PO, 5 PP e 1 PC.
