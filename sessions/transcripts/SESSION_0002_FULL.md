@@ -21146,3 +21146,41 @@ Você desperta após completar um descanso longo. Do lado de fora, o povoado per
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC | 2/2 espaços de magia de 1º círculo | 4/4 usos de Magia de Funileiro.
 
 Nenhuma rolagem ou despesa adicional.
+
+## [877] JOGADOR
+
+Me levanto para comer e vou para o Veyra, furtividade 19, sobrevivência 20 percepção 18
+Para ir sem ser visto e sem deixar rastros e ver se alguém me segue até entrar na porta do salão dos 6
+
+## [878] MESTRE
+
+**Dia 24 — 04h10 | Estalagem de Alda**
+
+Na cozinha, Alda lhe serve pão, ovos, queijo e chá quente. Depois de comer, você deixa a estalagem enquanto o povoado ainda dorme. A escuridão favorece sua partida.
+
+**Testes de deslocamento** — considerando os valores informados como resultados naturais dos dados:
+
+| Teste | D20 | Mod. | Total |
+|---|---:|---:|---:|
+| Furtividade | 19 | +9 | **28** |
+| Sobrevivência | 20 | +5 | **25** |
+| Percepção | 18 | +7 | **25** |
+
+Você evita os trechos mais expostos da estrada, aproveitando o relevo, a vegetação e os terrenos pedregosos para dificultar qualquer rastreamento. Nas encostas do Veyra, interrompe ocasionalmente a marcha para observar e escutar os arredores. Não identifica sinais de que esteja sendo seguido.
+
+Ao alcançar a entrada camuflada de Thûn-Khazad, você examina as imediações antes de se aproximar. Não percebe pessoas, movimentações suspeitas ou sinais evidentes de violação da entrada.
+
+Você atravessa a passagem utilizando sua autoridade de Guardião. A entrada volta a se fechar e permanece camuflada atrás de você.
+
+A iluminação interna revela os corredores de pedra trabalhada do **Salão dos Seis Caminhos**. O silêncio da montanha dá lugar ao discreto ruído dos mecanismos internos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, Monte Veyra, manhã do Dia 24.
+- **NPCs Presentes e Relação:** Nenhum NPC à vista na entrada.
+- **Linha de Missão Ativa:** Retorno a Thûn-Khazad; envio do mapa por Alda pendente.
+- **Eventos Cruciais Ocorridos:** Travessia discreta; nenhum perseguidor detectado; entrada fechada e camuflada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Dados fornecidos pelo jogador; horário exato de chegada e eventual preço do café não aferidos. Rastros minimizados, não necessariamente eliminados.
