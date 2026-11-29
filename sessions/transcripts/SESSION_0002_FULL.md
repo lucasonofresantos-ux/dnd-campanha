@@ -19895,3 +19895,38 @@ Ela apoia os braços no balcão, aguardando sua proposta.
 - Condições do Jogador: 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma rolagem necessária. Estado estruturado ainda pendente de sincronização.
+
+## [817] JOGADOR
+
+- Preciso de pelo menos 8 dias de estalagem com café da manhã e janta
+
+## [818] MESTRE
+
+Alda ergue as sobrancelhas, satisfeita.
+
+— Oito dias? Pelo jeito conseguiu um bom trabalho, Eron! Posso deixar o quarto três reservado exclusivamente para você. E, como ficará bastante tempo, consigo melhorar o preço.
+
+Ela pega seu caderno, faz algumas contas e apresenta a proposta.
+
+| Serviço | 8 dias |
+|---|---:|
+| Quarto individual | 8 PO |
+| Café da manhã | 8 PP |
+| Jantar | 24 PP |
+| Banho quente diário | Incluso |
+| Valor normal | 11 PO e 2 PP |
+| Desconto pela estadia prolongada | −2 PO e 2 PP |
+| **Valor proposto** | **9 PO** |
+
+— Nove moedas de ouro pelos oito dias, com tudo incluído. Também posso preparar seu café mais cedo, caso precise sair antes do amanhecer. O que me diz?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 14, 18h02.
+- NPCs Presentes e Relação: Alda, amistosa.
+- Linha de Missão Ativa: Recuperação da estrada do litoral.
+- Eventos Cruciais Ocorridos: Oferta de oito noites, café, jantar e banho por 9 PO; aguarda aceitação.
+- Condições do Jogador: 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Desconto definido pelo Mestre; nenhum pagamento ou rolagem. Estado estruturado ainda pendente de sincronização.
