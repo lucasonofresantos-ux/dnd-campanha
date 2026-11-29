@@ -17970,3 +17970,50 @@ O prisioneiro olha para você, aguardando sua resposta.
 - **Linha de Missão Ativa:** Identificar os participantes, devedores e crimes relacionados à operação.
 - **Eventos Cruciais Ocorridos:** Berric admite uma associação deliberada com Marek para obtenção de informações e divisão dos lucros.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+
+
+## [719] JOGADOR
+
+- Pode falar vai ficar registrado a sua colaboração e me diga até quais carroças você soube que partiram e quando partiram
+
+## [720] MESTRE
+
+Berric olha para a folha em que Iria está registrando o depoimento e começa a falar.
+
+— Além do Tavin, havia outros três devedores. Não consegui cobrar todos da mesma maneira.
+
+— **Edran**, um carregador de um depósito menor, devia quatro moedas de ouro. Pedi que descobrisse o conteúdo de algumas caixas e quando seriam transportadas. Ele me informou sobre uma carroça carregada de ferramentas.
+
+— **Milo**, ajudante de um comerciante de cereais, devia três moedas de ouro. Informou quando duas carroças carregadas partiriam do povoado.
+
+— **Hessa**, uma costureira, devia duas moedas de ouro. Essa ainda não me pagou. Também não pedi nenhum serviço a ela.
+
+Iria anota os nomes e pede que Berric especifique as carroças.
+
+| Partida | Mercadoria | Destino informado |
+|---|---|---|
+| Dia 2, pela manhã | Ferramentas e ferragens | Entreposto a leste |
+| Dia 5, pela manhã | Cereais | Estrada comercial para o litoral |
+| Dia 7, à tarde | Cereais e farinha | Povoado vizinho |
+
+— A primeira foi roubada durante a viagem. Recebi parte do dinheiro da venda. Quanto às outras duas, passei as informações ao Marek. Não sei dizer o que ele fez com elas.
+
+Iria ergue os olhos.
+
+— Quem roubou a primeira carroça, Berric?
+
+O prisioneiro hesita.
+
+— Eu não estava lá. Foi o Marek quem acertou isso com outras pessoas.
+
+**Intuição (26):** Berric parece estar revelando informações verdadeiras sobre os devedores, mas demonstra uma mudança de comportamento ao falar do roubo na estrada. Você percebe uma tentativa de afastar de si a responsabilidade direta e atribuí-la a Marek. A identidade dos executores continua desconhecida.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Sala de interrogatório da Vigília, Dia 13, 09h44.
+- **NPCs Presentes e Relação:** Iria, atenta; Berric, colaborativo sob pressão; um vigia.
+- **Linha de Missão Ativa:** Identificar integrantes da operação, devedores e roubos anteriores.
+- **Eventos Cruciais Ocorridos:** Três novos devedores identificados e três partidas de carroças relatadas. Berric admite participação nos lucros de um roubo anterior. Depoimento ainda sujeito à confirmação.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Teste ativo:** Intuição 26.
