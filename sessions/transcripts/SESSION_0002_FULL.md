@@ -19810,3 +19810,32 @@ Ainda há tempo para retornar ao povoado antes de escurecer. Nenhuma escavação
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC | 2/2 espaços de magia.
 
 D20 informados pelo jogador. Quatro d4 executados diretamente em Python com secrets.randbelow(), sem executar o arquivo original. As etapas e os quantitativos de locação foram definidos pelo Mestre. Nenhuma diária recebida hoje. Estado estruturado e CSV pendentes.
+
+## [811] JOGADOR — 2026-11-29 18h03
+
+- Borin também gostei de trabalhar com você agora vamos guardar as ferramentas na bolsa e voltar lá te entrego as ferramentas e você confere e me dá um recibo de devolução, todo dia vamos fazer assim, quem pega a ferramenta assina que pegou e quando devolve pega um recibo que devolveu, assim não se perde ferramenta, vamos aproveitar a luz e voltar
+
+## [812] MESTRE
+
+Borin sorri, recolhendo as últimas ferramentas.
+
+— Também gostei de trabalhar contigo, Eron. E concordo com os recibos. Quando há muita gente trabalhando na mesma obra, sempre aparece alguém dizendo que devolveu uma ferramenta que ninguém mais encontra.
+
+Vocês guardam as ferramentas na Bolsa Porta-Tudo, deixando no terreno apenas as estacas e as marcações necessárias para iniciar os trabalhos amanhã. Montam os cavalos e retornam ao povoado, aproveitando a claridade restante.
+
+Ao chegarem, Borin confere as ferramentas devolvidas com o registro de retirada, assina o recibo e entrega-o a você.
+
+— Amanhã fazemos assim com todos os trabalhadores. E já podemos começar a escavação e a preparação das madeiras logo cedo. Se mantivermos o ritmo de hoje, talvez consigamos terminar antes dos oito dias.
+
+O povoado começa a desacelerar. Os comerciantes recolhem suas mercadorias, e o cheiro de lenha queimada e comida quente vem das casas e da hospedagem de Alda.
+
+**Borin aguarda sua despedida.**
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Pátio da administração, Dia 14, aproximadamente 17h50.
+- NPCs Presentes e Relação: Borin, cooperativo.
+- Linha de Missão Ativa: Recuperação da estrada do litoral, prazo de oito dias.
+- Eventos Cruciais Ocorridos: Locação concluída; ferramentas devolvidas e recibo recebido; controle diário acordado.
+- Condições do Jogador: 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+Nenhuma rolagem necessária. Horário estimado pelo Mestre. Estado estruturado anterior desatualizado; sincronização integral pendente.
