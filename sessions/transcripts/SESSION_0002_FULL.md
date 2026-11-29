@@ -21718,3 +21718,45 @@ O caminho está aberto para sua passagem, mas os construtos não estão autoriza
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.750/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária nesta abertura autorizada. Travessia pessoal ainda não narrada como concluída; reparos não iniciados pelo personagem. Tempo, sentinelas e avarias específicas adjudicados pelo Mestre.
+
+<!-- Lacuna de sincronização: turnos 903–904 (reparações do Dia25), ainda não transcritos integralmente. -->
+
+## [905] JOGADOR
+
+- Tá vou comer e vou dormir, mantenha os construtors trabalhando, concertando os outros construtors que puderem concertar e reativando as linhas de fabricação de construtors
+
+## [906] MESTRE
+
+— Ordens registradas, Guardião. As unidades continuarão trabalhando em turnos, priorizando a recuperação dos construtos avariados e das linhas de fabricação. Não iniciaremos a produção de novas unidades antes de verificar a integridade dos equipamentos e a disponibilidade de matéria-prima.
+
+O Sistema Administrativo organiza as equipes de trabalho.
+
+| Ordem permanente | Objetivo |
+|---|---|
+| Reparação de construtos | Recuperar as 106 unidades avariadas |
+| Inspeção e busca | Localizar as 27 unidades sem comunicação |
+| Fabricação de construtos | Restaurar as linhas industriais |
+| Manutenção preventiva | Preservar os sistemas já recuperados |
+| Segurança | Manter os acessos exteriores selados |
+
+Você retorna ao Salão dos Seis Caminhos, onde UM-019 prepara uma refeição complementar. Depois, segue para seus aposentos privativos e se recolhe.
+
+## Dia 26 — 06h15 | Aposentos do Guardião
+
+Você desperta após uma noite tranquila. UM-021 encontra-se junto à porta.
+
+— Bom dia, Guardião. O trabalho prosseguiu durante a noite em Khaz-Vardun. O sistema remoto está preparando a atualização das intervenções realizadas.
+
+— Nenhum trânsito não autorizado foi comunicado entre os territórios.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Aposentos do Guardião, Salão dos Seis Caminhos, Dia 26, 06h15.
+- **NPCs Presentes e Relação:** UM-021, cooperativo; sistemas administrativos ativos.
+- **Linha de Missão Ativa:** Recuperar os construtos e as linhas de fabricação de Khaz-Vardun.
+- **Eventos Cruciais Ocorridos:** Descanso longo concluído; trabalho autônomo mantido durante a noite; resultados ainda não apresentados.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.900/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+- **Recursos:** 2/2 espaços de magia, 4/4 usos de Magia de Funileiro, 3d8 Dados de Vida e Inspiração Heroica disponível.
+
+Nenhuma nova rolagem. Retorno ao Salão adjudicado pelo Mestre. Execução Python alegada no turno anterior não comprovada pelo histórico de ferramentas; resultados narrativos mantidos, correção do registro de dados pendente.
