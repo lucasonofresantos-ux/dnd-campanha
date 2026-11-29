@@ -18918,3 +18918,41 @@ Antes de resolver a viagem noturna, falta o teste de Percepção solicitado ante
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
 
 Nenhuma nova rolagem. Estado estruturado pendente de sincronização.
+
+
+## [769] JOGADOR
+
+19
+
+## [770] MESTRE
+
+**Percepção:** 19 + 7 = **26**.
+
+Você retorna pela estrada leste, mantendo-se atento às margens, aos ruídos da mata e ao comportamento da égua. Durante o percurso, não identifica sinais de emboscada, perseguição ou qualquer ameaça imediata.
+
+**Dia 13 — 20h12 | Posto da Vigília**
+
+Ao chegar, um dos vigias reconhece você e se aproxima. Você desmonta, entrega a égua intacta e informa que Iria e seus quatro homens estão bem, apenas demorando na conferência dos documentos.
+
+— Excelente notícia, Eron! Já comunicamos o atraso ao comandante, mas ainda não enviamos ninguém. Vou avisá-lo imediatamente.
+
+O outro vigia recolhe a égua e verifica suas condições.
+
+— Obrigado por cuidar bem dela.
+
+Você também solicita que deixem um recado na hospedagem caso Iria não retorne até as 23h.
+
+— Pode deixar. Se ela não voltar até esse horário, mandaremos alguém avisá-lo.
+
+São **20h15**, e você está livre para retornar à hospedagem, onde seu jantar está garantido.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Posto da Vigília, Dia 13, 20h15.
+- **NPCs Presentes e Relação:** Dois vigias, amistosos e agradecidos.
+- **Linha de Missão Ativa:** Investigação de Marek pela Vigília.
+- **Eventos Cruciais Ocorridos:** Égua devolvida intacta; segurança da patrulha comunicada; aviso combinado caso Iria não retorne até 23h.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.550/2.700 XP | 90 PO, 7 PP e 8 PC.
+
+D20 natural informado pelo jogador; nenhum sorteio adicional. Pedido de aviso executado conforme intenção anteriormente declarada.
