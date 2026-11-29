@@ -16620,3 +16620,53 @@ O calor da lareira contrasta com o vento frio que entra pelas frestas da hospeda
 - **Linha de Missão Ativa:** Consultar Lessa para identificar o carreteiro.
 - **Eventos Cruciais Ocorridos:** Tavin aceita acompanhar Eron e conhece a residência de Lessa. Breno oferece auxílio na identificação e informa que estará no depósito amanhã cedo.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
+
+## [631] JOGADOR
+
+- Ah só vamos saber depois de perguntar, e isso acontece muito em investigação, você puxa um fio e no final não é nada, faz parte, por mais que eu não gostei faz parte e vamos lá 
+
+Role percepção para o caminho sentem alguém nos seguindo
+
+## [632] MESTRE
+
+<card gap={2}>
+  <caption>Percepção — identificar possíveis perseguidores</caption>
+  <row align="center">
+    <svg viewBox="0 0 80 80" size="72px">
+      <polygon points="40,3 74,23 74,57 40,77 6,57 6,23" fill="#234d83" stroke="#81b4ed" strokeWidth="1.5"/>
+      <path d="M40 3 L20 53 L74 57 L40 3 M6 23 L60 27 L40 77 M20 53 L60 27" fill="none" stroke="#81b4ed"/>
+      <text x="40" y="46" textAnchor="middle" fill="white" fontSize="23" fontWeight="bold">11</text>
+    </svg>
+    <box flex={1} gap={1}>
+      <caption>1d20 + 7</caption>
+      <title size="2xl">18</title>
+      **11 + 7 = 18**
+    </box>
+  </row>
+  <caption>Rolagem executada em Python — secrets.randbelow.</caption>
+</card>
+
+— Faz sentido — responde Tavin.
+
+Vocês se despedem de Breno e deixam a hospedagem. A noite está fria, com poucas pessoas circulando pelas ruas. Durante o percurso, você observa as esquinas, os espaços entre as construções e os reflexos das lamparinas nas janelas.
+
+**Percepção (18):** não identifica ninguém acompanhando vocês nem movimentação que indique uma perseguição.
+
+Por volta das 19h25, Tavin aponta para uma pequena casa de madeira sobre fundações de pedra. Há luz nas janelas e fumaça saindo da chaminé.
+
+— É aqui.
+
+Tavin bate à porta. Pouco depois, Lessa abre, usando um avental e segurando um pano de cozinha.
+
+— Tavin? Eron? Aconteceu alguma coisa no depósito?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência de Lessa, Dia 12, 19h25.
+- **NPCs Presentes e Relação:** Tavin, cooperativo; Lessa, receptiva, aguardando explicação.
+- **Linha de Missão Ativa:** Identificar o carreteiro.
+- **Eventos Cruciais Ocorridos:** Deslocamento até Lessa; Percepção 18, nenhuma perseguição identificada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC.
+
+**Dados:** execução direta em Python confirmada; não foi utilizado o arquivo do rolador do repositório.
