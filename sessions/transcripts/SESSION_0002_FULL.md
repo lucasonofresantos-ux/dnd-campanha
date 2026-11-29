@@ -17773,3 +17773,41 @@ Ela volta o olhar para você, concedendo-lhe a palavra.
 - **Eventos Cruciais Ocorridos:** Cópias dos registros entregues à Vigília. Interrogatório autorizado na presença de Iria.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
 - **Inventário:** Cópias dos registros transferidas para Iria.
+
+
+## [709] JOGADOR
+
+Role intuição e orientação se couber
+
+- Berric, me diga como soube que o tavin precisava de dinheiro?
+
+## [710] MESTRE
+
+Antes de iniciar as perguntas, você utiliza **Orientação**, concentrando-se na leitura do comportamento de Berric.
+
+**Teste de Intuição**
+1d20 + 5 + 1d4 (Orientação)
+1 + 5 + 2 = 8
+Falha. Rolador original do GitHub executado em Python e integridade do código verificada.
+
+Berric se acomoda na cadeira e responde:
+
+— Ouvi comentários no depósito. O rapaz estava preocupado com a mãe, precisava comprar remédios e não tinha dinheiro suficiente. Não era exatamente um segredo.
+
+Ele olha alternadamente para você e Iria.
+
+— Ofereci dinheiro porque sabia que ele precisava. Qualquer pessoa que trabalhasse naquele depósito poderia ter descoberto isso.
+
+**Intuição (8):** você não consegue determinar se Berric está omitindo deliberadamente a identidade de alguém ou simplesmente relatando o que ouviu. Sua resposta é inconclusiva.
+
+Iria permanece em silêncio, anotando o depoimento.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Sala de interrogatório da Vigília, Dia 13, 09h36.
+- **NPCs Presentes e Relação:** Iria, cooperativa; Berric, defensivo; um vigia.
+- **Linha de Missão Ativa:** Identificar a origem das informações utilizadas por Berric.
+- **Eventos Cruciais Ocorridos:** Berric atribui seu conhecimento a comentários no depósito, sem identificar uma fonte específica.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 74 PO, 5 PP e 1 PC.
+- **Recursos mágicos:** 2/2 espaços de magia. Inspiração Heroica disponível.
