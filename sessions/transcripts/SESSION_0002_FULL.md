@@ -20505,3 +20505,36 @@ Alda retorna aos seus afazeres, deixando-o à vontade.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO, 5 PP, 0 PC.
 
 Rolagem executada com o código reproduzido do repositório e hash idêntico. Horário e ocupantes do salão definidos pelo Mestre. Lacunas anteriores de sincronização permanecem.
+
+## [841] JOGADOR
+
+Vou até o viajante
+
+- Boa noite, parece precisar de ajuda meu amigo
+
+## [842] MESTRE
+
+**Dia 23 — 19h07 | Estalagem de Alda**
+
+O viajante ergue os olhos do mapa. É um homem de meia-idade, com barba grisalha, mãos ásperas e botas marcadas pela lama.
+
+— Boa noite! Talvez possa me ajudar, sim. Conhece bem esta região?
+
+Ele gira o mapa em sua direção. O desenho representa parte da serra, alguns cursos de água e antigas trilhas, mas parece desatualizado.
+
+— Estou procurando uma antiga passagem nas montanhas, próxima ao Monte Veyra. Disseram-me que havia uma estrada por aquelas bandas, mas ninguém soube indicar exatamente onde.
+
+— É daqui, meu amigo?
+
+Ele indica a cadeira vazia à sua frente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Dia 23, 19h07.
+- **NPCs Presentes e Relação:** Viajante desconhecido, receptivo; Alda e demais frequentadores.
+- **Linha de Missão Ativa:** Nenhum novo contrato.
+- **Eventos Cruciais Ocorridos:** Viajante relata procurar antiga passagem próxima ao Monte Veyra; identidade e finalidade não verificadas.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.650/2.700 XP | 148 PO e 5 PP.
+
+Nenhuma rolagem ou despesa adicional. Detalhes do viajante adjudicados pelo Mestre; lacunas anteriores de sincronização permanecem.
