@@ -17063,3 +17063,57 @@ Ela sorri antes de retornar ao balcão.
 - **Linha de Missão Ativa:** Investigar Marek e Berric; consultar Lessa amanhã após as 8h.
 - **Eventos Cruciais Ocorridos:** Eron manifesta intenção de permanecer no povoado; Alda recebe a notícia favoravelmente.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC. Jantar servido; banho e quarto 3 pagos.
+
+## [661] JOGADOR
+
+- Ah mas é oque todo mundo quer, caça, trabalho, e ninguém querendo o ver morto kkkkkkkk vou terminar de comer e vou para o quarto tomar um banho e dormir e aqui já deixo pago
+
+## [662] MESTRE
+
+— Nisso você tem razão! — responde Alda, rindo. — Mas guarde suas moedas. O jantar, o banho e o quarto já estão pagos com aquelas lebres que trouxe.
+
+Você termina o ensopado por volta das 20h15. Alda providencia a água quente, e você sobe ao quarto número três. Depois do banho, o silêncio do quarto e o conforto da cama contrastam com a agitação do salão.
+
+Às 20h35, você se deita. A noite transcorre sem interrupções.
+
+## Dia 13 — 04h35
+
+<box gap={1}>
+  <row align="center">
+    <icon name="moon" color="success" size="xl"/>
+    **Descanso longo concluído**
+  </row>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Pontos de vida</caption>
+      <title size="xl" color="success">30/30</title>
+    </grid-item>
+    <grid-item>
+      <caption>Espaços de magia — 1º círculo</caption>
+      <title size="xl">2/2</title>
+    </grid-item>
+    <grid-item>
+      <caption>Magia de Funileiro</caption>
+      <title size="lg">4/4</title>
+    </grid-item>
+    <grid-item>
+      <caption>Inspiração Heroica</caption>
+      <title size="lg">Disponível</title>
+    </grid-item>
+  </grid>
+</box>
+
+Ainda está escuro lá fora. Você ouve passos discretos no andar inferior e o ruído da lenha sendo colocada no fogão da hospedagem. O ar da manhã está frio.
+
+Lessa estará disponível no depósito após as oito horas. Até lá, você tem algumas horas livres.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, quarto 3, Dia 13, 04h35.
+- **NPCs Presentes e Relação:** Nenhum no quarto; Alda, amistosa.
+- **Linha de Missão Ativa:** Investigar Marek e Berric, consultar Lessa, conversar com Oswin e procurar trabalho.
+- **Eventos Cruciais Ocorridos:** Jantar consumido, banho tomado e descanso longo concluído sem incidentes.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 1 PP e 1 PC | Sem condições negativas.
+
+Nenhuma despesa adicional. Todos os serviços estavam pagos pela entrega da carne de lebre.
