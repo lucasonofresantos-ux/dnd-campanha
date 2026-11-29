@@ -16851,3 +16851,30 @@ Já do lado de fora, ele fala em voz baixa:
 - **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
 - **Eventos Cruciais Ocorridos:** Conversa com Lessa encerrada; consulta aos registros prevista para amanhã. Tavin aceita mais uma cerveja.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC. Nenhuma nova compra realizada.
+
+## [647] JOGADOR
+
+- As vezes não estamos envolvidos em nada, mas é bom perguntar, assim já faço mais amizades aqui e o porto é muito longe daqui?
+
+Vamos indo para a estalagem da Alda
+
+## [648] MESTRE
+
+— É, pelo menos estou conhecendo melhor as pessoas com quem trabalho — responde Tavin, enquanto vocês seguem pela rua.
+
+Ao ouvir sua pergunta sobre o porto, ele aponta na direção da estrada principal.
+
+— Não fica exatamente perto. As mercadorias que vêm do litoral costumam chegar por carroça. Nunca fiz a viagem inteira, então não saberia dizer quantos dias são. Neral deve saber, ou algum dos carreteiros que fazem esse percurso regularmente.
+
+Vocês retornam à hospedagem por volta das 19h44. O salão continua movimentado, e Breno permanece próximo à lareira. Alda percebe a chegada de vocês.
+
+— Voltaram! Vão querer mais alguma coisa?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Hospedagem de Alda, Dia 12, 19h44.
+- **NPCs Presentes e Relação:** Tavin e Breno, cooperativos; Alda, cordial.
+- **Linha de Missão Ativa:** Investigar a possível ligação entre Marek e Berric.
+- **Eventos Cruciais Ocorridos:** Retorno à hospedagem; Tavin indica Neral e carreteiros como fontes para informações sobre a viagem ao porto. Distância exata desconhecida.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 1.450/2.700 XP | 73 PO, 2 PP e 3 PC. Nenhuma nova compra.
