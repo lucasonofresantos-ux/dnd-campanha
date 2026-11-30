@@ -11570,3 +11570,118 @@ Vaeltharion olha novamente para a passagem.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 **Nota do Mestre:** As medidas de largura, altura e diâmetro foram estabelecidas nesta sessão, pois não constavam numericamente no lore anterior. O comprimento original de 50 metros foi preservado. Nenhuma rolagem necessária. Suas armas e aljava continuam junto à mesa.
+
+
+## [1302] JOGADOR
+
+- Vamos e vamos todos eles também não foram ver tudo ainda só ssyraeth que infelizmente não sei como levar ainda, mas deixa eu apresentar cada lugar para vocês
+
+Faço um toor por onde eles possam passar e for recomendado e apresento
+
+- Oque acharam cada caminho atravessa distâncias imensas, nem eu sei quão longe é um lugar do outro
+
+## [1303] MESTRE
+
+## Dia 50 — 15h15 | A visita aos Seis Caminhos
+
+Ssyraeth ergue a cabeça acima da superfície do reservatório.
+
+— Não se preocupe, Eron. Quando encontrar uma maneira segura de me transportar, terei prazer em conhecer os outros territórios. Por enquanto, tragam-me boas histórias.
+
+O Sistema verifica as condições de circulação dos visitantes, e todos os demais aceitam acompanhá-lo.
+
+### 15h25 — Salão dos Seis Caminhos
+
+[Referência de imagem ilustrativa: epic dwarven underground circular council hall six enormous runic stone gateways ancient mountain fortress warm magical lighting fantasy architecture]
+
+Vaeltharion atravessa o corredor com as asas recolhidas. Ao alcançar o salão circular, ergue a cabeça para observar a abóbada e os seis arcos rúnicos.
+
+— Se eu não tivesse acabado de atravessar essa passagem, dificilmente acreditaria no que estou vendo.
+
+Tharandor observa as inscrições nas colunas, enquanto Lethárien contempla os detalhes ornamentais da arquitetura anã.
+
+— É curioso — comenta ela. — Construíram tudo isso dentro de uma montanha, mas cada porta conduz a um mundo completamente diferente.
+
+### 15h45 — Karak-Mith, a Mina
+
+Gharum e Thar'Gorun assumem parte da apresentação, mostrando as galerias acessíveis, os trabalhos de extração e a organização da atividade mineral.
+
+— Aqui é nossa casa! — declara Gharum, orgulhoso.
+
+Vaeltharion examina os veios metálicos expostos.
+
+— Conheci reis que teriam iniciado guerras por uma pequena fração das riquezas que existem nesta montanha.
+
+### 16h05 — Khaz-Vardun, a Oficina
+
+O som ritmado dos martelos e mecanismos preenche as galerias. Os visitantes observam os construtos trabalhando nas linhas de produção e manutenção.
+
+Vaeltharion acompanha atentamente os movimentos das máquinas.
+
+— Fabricavam trabalhadores, máquinas e equipamentos para abastecer todos os outros territórios... Começo a compreender como esse império prosperou.
+
+### 16h30 — Baraz-Khaz, o Saber
+
+Lethárien demonstra particular interesse pelas instalações de tratamento e pelos conhecimentos de cura preservados. O Sistema apresenta as áreas acessíveis sem interromper a recuperação dos documentos.
+
+Tharandor comenta:
+
+— Uma árvore pode viver durante milhares de anos, mas, quando morre, muito do que testemunhou desaparece com ela. Esses anões encontraram uma maneira de preservar parte de sua memória.
+
+### 16h55 — Dun-Khazâr, a Lança
+
+[Referência de imagem ilustrativa: vast ancient dwarven military fortress underground monumental parade ground stone barracks armored ranks of magical constructs medieval high fantasy]
+
+Vaeltharion permanece em silêncio durante alguns instantes, observando as instalações militares, os arsenais acessíveis e as grandes áreas de formação.
+
+— Então foi daqui que partiram os guerreiros que derrotaram aquele dragão...
+
+Ele contempla a fortaleza.
+
+— Não gostaria de ter enfrentado essas legiões no auge de seu poder. Especialmente sabendo que poderiam receber reforços e suprimentos de todos os outros territórios em poucos minutos.
+
+### 17h20 — Thoradin, a Balança
+
+[Referência de imagem ilustrativa: ancient dwarven fortified maritime harbor inside coastal mountain massive stone docks medieval wooden ships ocean sunlight fantasy city]
+
+O cheiro salgado do mar substitui o ar das montanhas. Os construtos continuam trabalhando no inventário dos armazéns e das embarcações.
+
+Vaeltharion abre as narinas e olha para o horizonte marítimo.
+
+— O mar! Estávamos numa fortaleza montanhosa há poucos minutos e agora estamos diante do oceano!
+
+O dragão solta uma gargalhada.
+
+— Eron, passei mais de dois séculos viajando pelo mundo. Você acaba de tornar uma boa parte da minha experiência de viajante praticamente inútil!
+
+### 17h45 — Retorno ao Vale
+
+Ssyraeth recebe o grupo junto ao reservatório. Após sua pergunta sobre o que acharam, cada um manifesta sua impressão.
+
+— A Mina continua sendo minha favorita — declara Gharum.
+
+— A Oficina — responde Thar'Gorun.
+
+— O Saber me despertou bastante interesse — comenta Lethárien.
+
+— O Vale ainda é meu lar, mas agora compreendo melhor o que estamos ajudando a restaurar — afirma Tharandor.
+
+Vaeltharion deita-se na relva, próximo à água.
+
+— Eron, durante toda a visita fiquei pensando nas distâncias. Se soubermos identificar as regiões onde ficam as saídas externas, talvez eu consiga ajudá-lo a compreender a verdadeira extensão desse império. Conheço muitas cadeias montanhosas, costas e territórios.
+
+O dragão faz uma breve pausa.
+
+— E talvez exista uma saída consideravelmente mais próxima de Valdreon do que você imagina.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 17h45.
+- **NPCs Presentes e Relação:** Vaeltharion, Tharandor, Lethárien, Ssyraeth, Gharum e Thar'Gorun — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad, localização geográfica dos Caminhos e reunião familiar.
+- **Eventos Cruciais Ocorridos:** Visita guiada ao Salão e aos seis territórios concluída. Vaeltharion oferece auxílio no reconhecimento geográfico das regiões.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **18h00**. Nenhuma rolagem necessária. Ssyraeth permaneceu no Vale. Suas armas e aljava continuam junto à mesa. As distâncias geográficas reais ainda não foram determinadas; a duração da visita foi estabelecida pelo Mestre.
