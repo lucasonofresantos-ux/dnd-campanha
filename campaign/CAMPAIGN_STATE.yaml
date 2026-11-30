@@ -2261,3 +2261,18 @@ day50_vaeltharion_paths_question:
   xp_provisional: 3925
   last_saved_turn: 1297
   transcription_commit: "253f6b5c01c206b4976a5e0cacca8db798b03d23"
+
+
+day50_vaeltharion_visit_request:
+  time: "15h06"
+  scene: "Margem do reservatório de Barak-Zirak"
+  eron_assessment: "Considera possível acesso às entradas de cada Caminho, Salão e Lança; ressalva corredores menores."
+  dragon: "Solicita visita acompanhada ao Salão dos Seis e Dun-Khazâr."
+  system: "Propõe verificar dimensões antes da travessia; largura e altura exatas não localizadas nas fontes consultadas."
+  access_status: "Aguardando autorização; nenhuma travessia iniciada."
+  equipment: "Armas e aljava na relva."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1299
+  transcription_commit: "e73e4ccef048d06ee16ed84d5f805695163b379d"
