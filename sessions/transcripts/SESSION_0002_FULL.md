@@ -7039,3 +7039,47 @@ Ssyraeth agita a cauda na água.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem. Capacidade individual dos carneiros ainda precisa ser verificada, inclusive tamanho, peso suportado e treinamento. Nenhuma domesticação ou captura autorizada nesta interação.
+
+
+## [1186] JOGADOR
+
+- Vocês querem é me ver se jogado de cima deles kkkkkkkk, mas se puderem aos poucos ia os recolhendo treinando e mantendo a reprodução controlada agradeço, mas vamos pelos cavalos primeiro, o tombo deve ser mais engraçado kkkkkkkkk
+
+## [1187] MESTRE
+
+— Pelo menos, se cair de um cavalo, terá tempo suficiente para pensar no que fez de errado antes de atingir o chão! — responde Gharum, gargalhando.
+
+Lethárien sorri.
+
+— Deixe os cavalos comigo. Posso ajudá-los a se acostumarem com a presença dos construtos. Com paciência, alimento e confiança, conseguiremos melhores resultados do que simplesmente perseguindo-os pelos campos.
+
+Tharandor concorda, ressaltando a importância de preservar parte das populações em liberdade.
+
+## Dia 40 — 18h25 | Programa de criação de montarias
+
+O Sistema Central registra sua autorização:
+
+- Priorizar a aproximação e domesticação gradual dos cavalos.
+- Preparar estábulos, piquetes, bebedouros e áreas de treinamento.
+- Designar construtos especializados no manejo animal.
+- Controlar a reprodução, preservando a diversidade genética e as populações selvagens.
+- Posteriormente, iniciar o treinamento dos pôneis e carneiros de montaria.
+
+— O programa ficará sob a supervisão dos administradores do Vale, Guardião.
+
+Ssyraeth olha para você.
+
+— Quando for montar pela primeira vez, avise. Quero estar por perto!
+
+— Eu também! — responde Thar'Gorun.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 18h25.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos; investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Programa de domesticação e reprodução controlada autorizado, com prioridade para os cavalos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem. Manejo gradual delegado aos administradores do Vale; efetivo de construtos e infraestrutura ainda a dimensionar. Nenhum animal capturado, treinado ou acrescentado ao inventário pessoal até o momento.
