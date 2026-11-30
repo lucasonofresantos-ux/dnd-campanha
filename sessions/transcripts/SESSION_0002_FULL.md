@@ -14372,3 +14372,52 @@ Ele separa os mapas para copiar suas referências.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Experiência:** 3.950/6.500 XP provisórios; pesquisa ainda em andamento.
 - **Posse provisória:** Requerida, ainda não concedida.
+
+
+## [1422] JOGADOR
+
+- Vamos lá temos tempo ainda hoje
+
+Plode rolar oque precisar com vantagem já que vou fazer com calma e pode usar orientação
+
+## [1423] MESTRE
+
+### Dia 51 — 15h45–17h25 | Arquivo da Intendência
+
+Ed trabalha ao seu lado, enquanto Maela traz os volumes mais antigos. Vocês dividem a pesquisa entre concessões minerais e registros territoriais.
+
+| Pesquisa | Dados com vantagem | Orientação | Total | Resultado |
+|---|---|---:|---:|---|
+| Concessões minerais (CD 15) | [3, 7] → 7 + 6 | 1 | 14 | Inconclusivo |
+| Registros territoriais (CD 16) | [13, 13] → 13 + 6 | 4 | 23 | Sucesso |
+
+Nos livros minerais, vocês encontram referências a antigas autorizações de prospecção, mas parte do índice está incompleta. Não é possível determinar se alguma delas abrangia o Veyra sem consultar os documentos individuais.
+
+Já nos registros territoriais, a pesquisa rende frutos. Ed encontra uma cópia administrativa do ato de alteração dos limites, confirmando que o Monte Veyra e as terras altas imediatamente adjacentes estão sob a competência do Conselho das Três Fontes.
+
+— Excelente, Eron! Agora sabemos a quem dirigir o pedido prioritário. Podemos encaminhá-lo sem esperar a resposta das outras jurisdições.
+
+Maela separa as referências documentais para instruir o requerimento. A escritura definitiva ainda dependerá da identificação das terras disponíveis, da demarcação e da aprovação do Conselho.
+
+A luz começa a diminuir pelas janelas do arquivo.
+
+— A Intendência fecha às seis — avisa Maela.
+
+Ed esfrega os olhos e aponta para as referências minerais.
+
+— Ainda temos trinta e cinco minutos. Posso começar a localizar os processos individuais, mas provavelmente teremos de continuar amanhã.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Arquivo da Intendência, Dia 51, 17h25.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã.
+- **Linha de Missão Ativa:** Regularização territorial de toda a serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Competência administrativa local sobre o Monte Veyra confirmada por cópia do ato; pesquisa de concessões minerais inconclusiva.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Posse provisória:** Requerida, ainda não concedida.
+
+**Nota de auditoria:** As quatro rolagens deste turno foram efetivamente executadas em Python, com o script do repositório e hash conferido. No turno anterior, a Orientação de 2 foi apresentada sem execução comprovada. O resultado narrativo permanece, pois seu 18 natural +6 já era suficiente; não farei uma rerrolagem retroativa.
