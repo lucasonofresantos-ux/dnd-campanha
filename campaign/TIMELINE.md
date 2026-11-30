@@ -777,3 +777,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 15h04 — Barak-Zirak:** Vaeltharion declara nunca ter atravessado os Caminhos e pergunta se comportam seu tamanho; Eron menciona a distância até Valdreon. Turnos 1296–1297.
+
+
+- **Dia 50, 15h06 — Barak-Zirak:** Vaeltharion solicita visitar o Salão e Dun-Khazâr; Sistema propõe verificar dimensões. Nenhuma travessia iniciada. Turnos 1298–1299.
