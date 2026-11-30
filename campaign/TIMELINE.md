@@ -849,3 +849,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h29–09h35 — Vigília e ferraria:** Eron deixa a entrevista de Berric a Iria, que pretende esclarecer os pagamentos. Segue à ferraria, onde Durnak anuncia assunto e possível trabalho, ainda não detalhados. Sem rolagens ou alterações de recursos. Turnos 1344–1345.
+
+
+- **Dia 51, 09h36 — Ferraria:** Durnak oferece 3 PO para recuperar duas braçadeiras e fabricar seis dobradiças; apresenta fragmentos metálicos de origem alegadamente setentrional, um acinzentado azulado não identificado. Nenhum trabalho aceito ou exame realizado. Turnos 1346–1347.
