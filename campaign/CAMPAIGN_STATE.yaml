@@ -2628,3 +2628,21 @@ day51_iria_investigation_report:
   xp_provisional: 3925
   last_saved_turn: 1341
   transcription_commit: "a4b244a823e70ce064df011f3c5ae740eed0e50f"
+
+
+day51_berric_notebook_investigation:
+  time: "09h28"
+  scene: "Posto da Vigília, Pouso das Três Fontes"
+  investigation: {expression: "1d20+6", face: 9, subtotal: 15, guidance: 4, total: 19, dc: 16, success: true, attempts: 1, source: "container.exec real; script Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido"}
+  findings: ["Alguns empréstimos precederam chegada de cargas valiosas", "Três pagamentos de 5 PO a Marek anteriores aos roubos respectivos", "Referência recorrente P. Velha", "Duas cargas monitoradas aparentemente não atacadas"]
+  hypotheses: "Adiantamentos de compradores, remuneração por informações ou contratação de serviços; identidade dos pagadores não confirmada. Iria sugere Ponte Velha na Estrada do Cascalho, a algumas horas, sem confirmação."
+  notebook: "Examinado no posto; permanece sob custódia da Vigília."
+  next: "Iria sugere entrevistar Berric nas celas; Eron ainda não aceitou."
+  resources: "Orientação sem slots consumidos; sem concentração restante; PV39/39 CA16, slots2/2, inspiração disponível."
+  money: {gold: 153, silver: 7, copper: 2}
+  combat: false
+  dice_rolled: true
+  xp_awarded: 25
+  xp_provisional: 3950
+  last_saved_turn: 1343
+  transcription_commit: "0efb67807f25711f4c35892d26100b584c5f353c"
