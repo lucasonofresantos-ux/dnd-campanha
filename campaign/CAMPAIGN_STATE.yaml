@@ -3029,3 +3029,18 @@ day51_harlan_family_transport_quote:
   xp_provisional: 3950
   last_saved_turn: 1391
   transcription_commit: "77df92215c8c537f5eaf316c03fb39c924eb7c13"
+
+
+day51_harlan_trade_partnership:
+  time: "12h19"
+  scene: "Estalagem de Alda"
+  trade: "Eron aceita parceria comercial com Harlan, comissão de 6% condicionada à avaliação dos lotes. Harlan pode receber primeiro lote Dia52; primeiras vendas de mercadorias de circulação comum estimadas em 3–5 dias após recebimento, raridades em semanas. Prazos não garantidos; livro separado de prestação de contas."
+  transport: "Harlan propõe destinar parte da receita ao transporte familiar mediante autorização; consentimento dos passageiros necessário. Estimativa de 250 PO ainda não confirmada."
+  pending: "Harlan pergunta se Eron trará lote amanhã; nenhuma mercadoria entregue, venda, destinação de receita ou transporte iniciado."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1393
+  transcription_commit: "57793a042866247b059c39501a6e5edc5f8f9092"
