@@ -3454,3 +3454,18 @@ day52_harlan_arrival:
   dice_rolled: true
   last_saved_turn: 1443
   transcription_commit: "7e270643f5f0158b1335eb1ebda1a13539b715e8"
+
+
+day52_harlan_private_meeting:
+  time: "06h03"
+  scene: "Sala reservada do armazém de Harlan"
+  present: ["Harlan"]
+  trade: "Reafirma comissão de 6% sobre vendas realizadas, recibo de custódia e autorização prévia de despesas extraordinárias. Balança, pesos, pedra de toque e livro-caixa disponíveis; pergunta composição do lote e urgência de conversão."
+  custody: "64 barras ainda na Bolsa Porta-Tudo; nada apresentado, entregue, avaliado ou vendido."
+  money: {gold: 29, silver: 2, copper: 2}
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1445
+  transcription_commit: "19810403cc5a189dd4ab7e4bc7c9b87ff3412ec2"
