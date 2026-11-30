@@ -1780,3 +1780,42 @@ O emissor está disponível para você responder.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
 
 Nenhuma rolagem necessária. Resposta inicial de Thar'Gorun adjudicada pelo Mestre; relato de perdas ainda não verificado. Estado YAML e auditoria anterior pendentes.
+
+## [973] JOGADOR
+
+- Thar'Gorun vou ser sincero, não faço ideia do que aconteceu nem de quanto tempo está fechado aí, nem sei se sou capaz de reestabelecer isso mas posso tentar, pelo que vi este lugar está selado a milênios não faço ideia do que aconteceu ainda estou tentando entender e sou guardião a muito pouco tempo e devo ser o único que sabe que este lugar Existe, aliás me chamo Eron River
+
+## [974] MESTRE
+
+O emissor permanece silencioso por alguns instantes. Quando Thar'Gorun volta a falar, sua voz ainda é severa, mas já não carrega a mesma agressividade.
+
+— Milênios... Para os nossos, o tempo é diferente. Mas até a pedra se transforma quando abandonada por tanto tempo.
+
+— Eron River, se realmente desconhece o que aconteceu, então não carregarei sobre você a culpa daqueles que vieram antes. Mas também não lhe concederei a confiança que depositei neles.
+
+Gharum permanece imóvel, atento à conversa.
+
+— Quando a passagem se rompeu, tentei atravessá-la. A própria terra me rejeitou. Desde então, carrego em meu corpo uma dor que não cessa. Cada vez que a passagem pulsa, sinto como se minhas pedras fossem arrancadas umas das outras.
+
+— Foi por isso que afastei os demais. Não permitirei que outros sofram o mesmo destino.
+
+Thar'Gorun faz uma longa pausa.
+
+— Você diz que pode tentar. Isso é mais do que ouvi em muito tempo. Permitirei que se aproxime dos mecanismos, sob duas condições: que não tente ativar a passagem enquanto estivermos próximos dela e que não envie seus guerreiros de metal contra os meus semelhantes sem provocação.
+
+— Aceita, Eron River?
+
+Gharum olha em sua direção.
+
+— Ele nunca havia me contado sobre essa dor, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Galeria A, Karak-Mith, Dia 31, 21h39.
+- **NPCs Presentes e Relação:** Gharum cooperativo; Thar'Gorun em contato remoto, desconfiado, mas disposto a negociar; dez sentinelas e dois engenheiros elementais.
+- **Linha de Missão Ativa:** Negociar acesso aos mecanismos de estabilização planar.
+- **Eventos Cruciais Ocorridos:** Thar'Gorun relatou sofrimento associado à fenda e propôs duas condições para permitir a inspeção. Acordo ainda não aceito.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
+
+Nenhuma rolagem necessária para a proposta inicial. Relato de Thar'Gorun ainda não verificado. Estado YAML e auditoria anterior pendentes.
