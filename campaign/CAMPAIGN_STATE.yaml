@@ -3707,3 +3707,23 @@ day52_council_application_without_eron:
   dice_rolled: false
   last_saved_turn: 1469
   transcription_commit: "f4ce138b0223f1516bd1186559f1baa052c5a26e"
+
+
+day52_council_notification_arrangement:
+  time: "10h27"
+  scene: "Intendência das Três Fontes"
+  present: ["Maela Voss", "Ed Harren — saindo"]
+  notification: "Eron confirma que estará na estalagem de Alda; Maela enviará mensageiro após decisão do Conselho às 14h."
+  ed: "Sai para reunir equipe e conferir equipamentos; pretende almoçar na estalagem às 12h e relatar preparativos."
+  council_status: "Pendente; tempo não avançado até reunião."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 206
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1471
+  transcription_commit: "c361946ce919f55fe7f0faa4fa0a8066abf56c05"
