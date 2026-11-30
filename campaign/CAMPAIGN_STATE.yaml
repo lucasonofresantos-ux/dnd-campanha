@@ -3998,3 +3998,27 @@ day52_guard_escort_order:
   dice_rolled: false
   last_saved_turn: 1497
   transcription_commit: "430e69561706c7e4ba0d57a923b0c3008a143863"
+
+
+day52_guard_escort_prepaid:
+  time: "15h22"
+  scene: "Posto da Vigília, Pouso das Três Fontes"
+  present: ["Iria"]
+  activity: "Eron paga antecipadamente 6 PO do caixa territorial à Vigília pelas três diárias de Garrick; recibo assinado e selado entregue. Encontro Dia53 06h na estalagem; eventual prorrogação depende de nova avaliação. Eron ainda no posto."
+  council_status: "Posse provisória, reserva e levantamento deferidos; aquisição definitiva pendente."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  escort_daily_gp: 2
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1499
+  transcription_commit: "6adb67cf87dafb974818cb93626724e58970c7f8"
