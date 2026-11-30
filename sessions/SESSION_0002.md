@@ -419,3 +419,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [1499] Dia52 15h22. Eron paga 6 PO territoriais à Vigília, três diárias de Garrick quitadas; recibo entregue. Caixa territorial 170 PO. Sem XP ou rolagem.
 
 - [1501] Dia52 15h32. Eron visita Durnak e cumprimenta em anão; movimento sazonal na ferraria, Durnak pergunta sobre terras e Intendência. Sem compra, serviço, XP ou rolagem.
+
+- [1503] Dia52 15h35. Durnak informa que mercador Garrick Voss ainda não retornou, relata reabertura de galerias há semanas e uso antigo da pedreira para pedra comum, sem referência a mithral. Hipótese de depósito permanece não comprovada; sigilo respeitado. Sem rolagem ou XP.
