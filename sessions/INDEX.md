@@ -321,3 +321,5 @@
 - [1240–1241] Dia50 06h50–12h20. Sessão 0002, ERON-RIVER-ASTERION-001. Pesquisa documental aprofundada, resposta de Thoradin recuperada, inventário iniciado, +75XP, seis expressões verificadas. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1242–1243] Dia50 13h00. Sessão 0002, ERON-RIVER-ASTERION-001. Ordens de preservação rúnica, avaliação administrativa e reunião no Vale. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1472–1473] Dia52 10h35. Sessão 0002, ERON-RIVER-ASTERION-001. Eron oferece ajuda a Alda; tarefa a escolher. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
