@@ -2928,3 +2928,20 @@ day51_ed_detailed_survey_documentation_proposal:
   xp_provisional: 3950
   last_saved_turn: 1379
   transcription_commit: "a5a672e97cd4c5ee81839cac2f30fb0a10b0b9b8"
+
+
+day51_ed_survey_contract:
+  time: "11h59"
+  scene: "Estalagem de Alda"
+  contract: {total_gp: 420, detailed_survey_gp: 320, documentation_gp: 100, paid_gp: 126, balance_gp: 294, technical_duration_days: "60–90"}
+  bonuses: ["Mapa das cadeias montanhosas da região de Valdreon", "Carta celeste de Valdreon", "Carta celeste da região do Veyra"]
+  bonus_status: "Aceitos sem custo adicional; elaboração pendente, com base nos registros disponíveis e observações necessárias."
+  plan: "Eron e Ed consultarão Iria e depois Intendência sobre titularidade, concessões minerais, limites administrativos e direitos de passagem; nenhuma visita realizada ainda."
+  exclusions: "Aquisição, taxas oficiais e eventuais indenizações não incluídas; disponibilidade dos direitos não confirmada."
+  money: {gold: 30, silver: 7, copper: 2}
+  meal: "Conta pendente 3 PP e 4 PC; consumo não declarado."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1381
+  transcription_commit: "753003fdf8aafeec5b30a025e34f847bc413273c"
