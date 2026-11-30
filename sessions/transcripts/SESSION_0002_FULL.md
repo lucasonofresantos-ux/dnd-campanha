@@ -1819,3 +1819,42 @@ Gharum olha em sua direção.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
 
 Nenhuma rolagem necessária para a proposta inicial. Relato de Thar'Gorun ainda não verificado. Estado YAML e auditoria anterior pendentes.
+
+## [975] JOGADOR
+
+- Proposta melhor, os sentinelas ficam aqui e você não deixa que me matem mas vou levar alguns construtora comigo, pode ser?
+
+## [976] MESTRE
+
+Thar'Gorun permanece em silêncio por alguns segundos.
+
+— Deixaria seus guerreiros para trás e entraria em nossas galerias apenas com seus trabalhadores?
+
+A voz do elemental perde parte da severidade.
+
+— Aceito. Acompanharei você pessoalmente e impedirei que aqueles que ainda me respeitam o ataquem. Contudo, existem alguns que já não obedecem à minha palavra. Não posso prometer segurança absoluta.
+
+— Traga seus trabalhadores. Quero que examine a passagem e, se puder, descubra por que ela me causa tanto sofrimento.
+
+Gharum aproxima-se de você.
+
+— Também irei, Eron. Conheço os mecanismos antigos e posso ajudá-lo a conversar com os demais.
+
+O Sistema Administrativo manifesta-se em anão:
+
+— Guardião, recomendo levar os dois engenheiros elementais presentes e solicitar mais dois engenheiros rúnicos e dois estruturais. As dez sentinelas permanecerão aqui, protegendo a entrada e mantendo sua rota de retirada.
+
+Os sensores registram a grande assinatura de Thar'Gorun afastando-se da fenda e deslocando-se na direção da Galeria A.
+
+— Estou indo ao seu encontro, Eron River — anuncia o elemental pelo emissor.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Galeria A, Karak-Mith, Dia 31, 21h42.
+- **NPCs Presentes e Relação:** Gharum cooperativo; Thar'Gorun em aproximação, disposto a escoltar Eron; dez sentinelas e dois engenheiros elementais.
+- **Linha de Missão Ativa:** Inspecionar a passagem planar mediante acordo diplomático.
+- **Eventos Cruciais Ocorridos:** Contraproposta aceita; escolta elemental acordada; sentinelas permanecerão na entrada; reforços técnicos recomendados, ainda não solicitados.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
+
+Nenhuma rolagem necessária nesta negociação. Cooperação adjudicada pelo Mestre com base nos interesses dos NPCs; segurança não garantida. Estado YAML e auditoria anterior pendentes.
