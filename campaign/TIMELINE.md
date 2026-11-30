@@ -852,3 +852,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h36 — Ferraria:** Durnak oferece 3 PO para recuperar duas braçadeiras e fabricar seis dobradiças; apresenta fragmentos metálicos de origem alegadamente setentrional, um acinzentado azulado não identificado. Nenhum trabalho aceito ou exame realizado. Turnos 1346–1347.
+
+
+- **Dia 51, 09h36–09h48 — Ferraria:** Eron identifica minério de mithral com Investigação e Ferramentas de Ferreiro, vantagem e Orientação: [16,16] mantido índice0, +6+2=24, CD15, sucesso. Python e hash conferidos. Outros fragmentos ferro e quartzo; origem alegada ao norte não comprovada, sem evidência de ligação com Karak-Mith. Durnak pergunta se vale comprar. Nenhuma transferência de bens, XP ou pagamento. Turnos 1348–1349.
