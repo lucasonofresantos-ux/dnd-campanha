@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1288] JOGADOR — aceita sobrevoo e informa Percepção 19."
-  last_saved_dm_turn: "[1289] MESTRE — reconhecimento aéreo e convite."
+  last_saved_player_turn: "[1290] JOGADOR — solicita retorno do passeio aéreo."
+  last_saved_dm_turn: "[1291] MESTRE — pouso seguro junto ao reservatório."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2199,3 +2199,19 @@ day50_valley_aerial_reconnaissance:
   next_meal: "15h00"
   last_saved_turn: 1289
   transcription_commit: "13040cd6f0203a7ede2a8ce2313df7d8f486a32f"
+
+
+day50_vaeltharion_flight_return:
+  time: "14h36"
+  scene: "Margem do reservatório de Barak-Zirak"
+  flight: "Concluído com pouso seguro, a pedido de Eron; Vaeltharion abaixou o corpo para permitir desembarque."
+  relationship: "Amistosa; convite futuro à morada permanece válido."
+  system_report: "Retorno confirmado; nenhuma ameaça detectada durante ausência."
+  escort: "Recuada, ordem de não atacar permanece vigente."
+  equipment: "Armas e aljava junto ao reservatório, ainda não recolhidas."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  next_meal: "15h00"
+  last_saved_turn: 1291
+  transcription_commit: "818d2a5f9eab7c9025a6e11b3e466bbe5dbce53c"
