@@ -6870,3 +6870,45 @@ Gharum ergue novamente sua caneca vazia.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem. A autorização de circulação não implica abertura dos dois Caminhos ainda selados nem resolve as limitações de deslocamento de Ssyraeth.
+
+
+## [1178] JOGADOR
+
+- a isso também!
+
+Brindo e viro uma caneca
+
+- caramba isso está uma delícia é existem surpresas boas
+
+## [1179] MESTRE
+
+— Finalmente encontramos alguma coisa que você não precisa consertar! — comenta Lethárien, rindo.
+
+A cerveja de cevada possui um sabor levemente tostado, com um toque de mel e ervas aromáticas. O construto de serviço aproxima-se com a jarra.
+
+— Receita tradicional de Barak-Zirak, Guardião. Os procedimentos de fermentação encontram-se preservados nos arquivos agrícolas.
+
+Gharum observa sua caneca vazia.
+
+— É impressionante. Você passou o dia visitando a Mina, mergulhou nas profundezas do reservatório, descobriu instalações esquecidas e agora parece mais satisfeito com uma caneca de cerveja do que com tudo aquilo!
+
+Ssyraeth solta um ruído divertido, agitando a água junto à margem.
+
+— Talvez devêssemos incluir uma cervejaria entre as prioridades de recuperação do Vale.
+
+Tharandor responde com sua voz grave e tranquila:
+
+— Desde que não transformem toda a nossa cevada em cerveja.
+
+O grupo cai na gargalhada. A noite começa a tomar conta de Barak-Zirak, iluminado pelas luminárias rúnicas e pelos pequenos pontos luminosos que se movimentam sob a superfície do reservatório.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 40, aproximadamente 18h05.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, amigos e aliados.
+- **Linha de Missão Ativa:** Recuperação dos Caminhos do Saber e do Porto; investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron bebe uma caneca de cerveja; receita tradicional de fermentação mencionada pelo construto.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem necessária. Uma caneca consumida, volume não estabelecido. Cervejaria apenas sugerida em conversa; nenhuma construção autorizada. Sem alteração de condições.
