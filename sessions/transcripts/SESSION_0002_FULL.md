@@ -1365,3 +1365,48 @@ O Sistema Administrativo apresenta os últimos registros disponíveis.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.650/2.700 XP provisórios | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem nova. Registros e esquema adjudicados pelo Mestre; identificação das entidades não confirmada. Estado YAML e auditoria de rolagens anteriores pendentes.
+
+## [957] JOGADOR
+
+- Aceito vou lá fazer isso e pelo que vejo 10 sentinelas dessa devem da conta de 30 a 100 homens então vou estar bem seguro
+
+## [958] MESTRE
+
+— Contra combatentes convencionais, em condições favoráveis, dez sentinelas constituem uma força considerável, Guardião. Entretanto, criaturas elementais podem apresentar capacidades para as quais nossas unidades não foram projetadas. Recomendo cautela.
+
+## Dia 31 — 18h45 | Limite das galerias profundas
+
+Você segue acompanhado das dez sentinelas e das duas unidades de engenharia elemental. Conforme avança, o ruído dos equipamentos de mineração dá lugar a uma vibração grave e constante, proveniente das profundezas da montanha.
+
+Diante de vocês encontra-se uma enorme barreira de pedra e metal, atravessada por inscrições rúnicas luminosas. Há três terminais de inspeção instalados junto à estrutura.
+
+As sentinelas estabelecem um perímetro defensivo enquanto os especialistas examinam os terminais.
+
+— Guardião, identificamos três circuitos de monitoramento independentes:
+
+| Terminal | Função | Estado |
+|---|---|---|
+| I | Sensores de movimentação nas galerias | Sem resposta |
+| II | Comunicação com os construtos desaparecidos | Interrompida |
+| III | Monitoramento da atividade elemental | Parcialmente funcional |
+
+Subitamente, uma vibração mais intensa percorre o piso. Pequenos fragmentos de poeira desprendem-se do teto.
+
+— Oscilação detectada. Contenção estável — informa uma das unidades especializadas.
+
+— Sugiro começarmos pelo terceiro terminal. Dessa maneira, conheceremos melhor a atividade elemental antes de recuperar os demais.
+
+**Teste necessário:** Inteligência (Arcanismo), +6, com vantagem pelo auxílio dos especialistas e possibilidade de utilizar Orientação (1d4).
+
+Pode rolar 2d20kh1+6 e 1d4, ou autorizar minha rolagem.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, diante da barreira profunda, Dia 31, 18h45.
+- **NPCs Presentes e Relação:** Dez sentinelas e dois especialistas elementais, cooperativos.
+- **Linha de Missão Ativa:** Recuperar o monitoramento das galerias profundas.
+- **Eventos Cruciais Ocorridos:** Três terminais identificados; oscilação detectada; contenção mantida.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.650/2.700 XP provisórios.
+
+Teste pendente, nenhuma rolagem realizada. Força relativa das sentinelas não confirmada numericamente. Estado YAML e auditoria anterior pendentes.
