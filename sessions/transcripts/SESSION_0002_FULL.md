@@ -16264,3 +16264,52 @@ O anão cruza os braços.
 - **Patrimônio pessoal:** 29 PO e 2 PC.
 - **Caixa territorial:** 170 PO e quatro barras de ouro.
 - **Sigilo de Thûn-Khazad:** Preservado.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+As novas informações da pedreira foram introduzidas pelo Mestre como resultados das diligências de Durnak. A origem exata do mithral permanece desconhecida. Garrick Voss, o mercador, não deve ser confundido com Garrick, o guarda designado para a escolta.
+
+Nenhuma rolagem, despesa ou alteração de XP.
+
+## [1504] JOGADOR
+
+- Sim vou conseguir não tem nenhum requerimento e com a posse provisória ninguém pode requerer e já demonstrei interesse nesse direito, e a partir de agora da até de mandar ele parar de tirar na pedreira, mas vou terminar a medição e pegar fazer a aquisição definitiva da serra e do veyra
+
+## [1505] MESTRE
+
+### Dia 52 — 15h38 | Sala reservada da ferraria
+
+Durnak concorda, passando os dedos pela barba.
+
+— Está fazendo as coisas na ordem certa. Uma vez garantidos os direitos sobre a superfície e o subsolo, será muito mais difícil alguém iniciar uma exploração na montanha sem sua autorização.
+
+Ele aponta para o pergaminho sobre a bancada.
+
+— Mas precisamos descobrir se aquela pedreira está dentro dos limites abrangidos pela reserva do Conselho. Sabemos apenas que fica ao norte. Se estiver fora, sua autorização não terá efeito sobre ela. E, mesmo dentro da serra, ainda precisamos respeitar os direitos concedidos anteriormente.
+
+O anão aproxima seu banco.
+
+— De qualquer maneira, não acho prudente demonstrarmos interesse demais naquele mithral por enquanto. Quanto menos atenção despertarmos, melhor. Vou continuar investigando discretamente.
+
+Durnak sorri.
+
+— Quem diria, rapaz... Há algumas semanas você estava fabricando flechas na minha oficina. Agora está tentando adquirir uma serra inteira para proteger a herança dos nossos ancestrais. Gruner ficaria orgulhoso.
+
+Ele estende a mão.
+
+— Conte comigo, Eron Barba de Cobre.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada da ferraria, Dia 52, 15h38.
+- **NPCs Presentes e Relação:** Durnak — amigo e aliado sob juramento de confidencialidade.
+- **Missões Ativas:** Aquisição territorial do Veyra, direitos minerais e investigação da origem do mithral.
+- **Eventos Cruciais Ocorridos:** Mantida a estratégia de regularização territorial e investigação discreta da pedreira.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+- **Sigilo de Thûn-Khazad:** Preservado.
