@@ -11457,3 +11457,36 @@ O dragão inclina a cabeça, exibindo um sorriso entre suas enormes presas.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Nenhuma rolagem necessária. Armas e aljava permanecem na relva. Refeição das 15h00 servida, consumo ainda não confirmado.
+
+
+## [1296] JOGADOR
+
+- O problema que Valdreon fica do outro lado do mundo por aqui, mas agradeço a oferta, ah e já passou pelos caminhos alguma vez?
+
+## [1297] MESTRE
+
+### Dia 50 — 15h04 | Barak-Zirak
+
+— Valdreon? Realmente, seria uma longa viagem, mesmo para mim. Precisaríamos fazer algumas paradas pelo caminho.
+
+Vaeltharion ergue a cabeça, olhando na direção das montanhas.
+
+— Quanto aos Caminhos, nunca atravessei nenhum deles. Durante os quarenta anos em que vivi nesta região, sempre cheguei ao Vale por cima das montanhas. As antigas passagens permaneceram fechadas até você chegar.
+
+O dragão olha para o Sistema Central e depois novamente para você.
+
+— Confesso que tenho bastante curiosidade. Viajei por muitas terras durante meus duzentos e quarenta e três anos, mas nunca utilizei algo semelhante ao que você descreveu.
+
+— Aliás, Eron, essas passagens comportariam alguém do meu tamanho?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 15h04.
+- **NPCs Presentes e Relação:** Vaeltharion, Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados. Sistema Central e escolta recuada.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e reunião familiar.
+- **Eventos Cruciais Ocorridos:** Vaeltharion declara nunca ter atravessado os Caminhos e demonstra interesse em conhecê-los.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Nenhuma rolagem necessária. Armas e aljava permanecem na relva.
