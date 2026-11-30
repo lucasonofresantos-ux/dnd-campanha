@@ -14331,3 +14331,44 @@ Ed aponta para um mapa antigo, no qual os limites administrativos aparecem de ma
 - **Saldo contratual de Ed:** 294 PO.
 - **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
 - **Posse provisória:** Requerida, ainda não concedida.
+
+
+## [1420] JOGADOR
+
+18 e pode rolar orientação
+
+## [1421] MESTRE
+
+### Dia 51 — 15h10–15h45 | Arquivo da Intendência
+
+**Investigação com Orientação**
+- 1d20+6 → [18] +6 = 24.
+- Orientação: 1d4 → [2].
+- **Resultado final: 26 — sucesso.**
+
+Você e Ed comparam as descrições dos limites com os mapas antigos. Ao confrontar as referências de nascentes, divisores de águas e caminhos, vocês percebem que dois mapas aparentemente contraditórios foram produzidos antes e depois de uma alteração dos limites administrativos.
+
+Ed aproxima os pergaminhos.
+
+— Ah! Aqui está o problema. Estávamos comparando limites de épocas diferentes. O documento mais recente coloca o Monte Veyra e suas encostas imediatas sob a administração do Conselho das Três Fontes. A extremidade da serra, entretanto, ainda precisa ser confrontada com os registros das jurisdições vizinhas.
+
+Maela localiza a referência ao ato administrativo que alterou os limites. O documento original ainda deverá ser requisitado.
+
+— Isso nos poupará bastante trabalho — diz Ed. — Podemos instruir o pedido provisório do monte com uma fundamentação muito melhor, sem esperar o levantamento de toda a serra.
+
+Ele separa os mapas para copiar suas referências.
+
+— Agora quero examinar os livros de concessões minerais mais antigos. Se não houver direitos anteriores sobre o monte, teremos um obstáculo a menos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Arquivo da Intendência, Dia 51, 15h45.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã.
+- **Linha de Missão Ativa:** Aquisição e regularização da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Divergência cartográfica explicada; competência local sobre o monte indicada pelo registro mais recente, pendente de confirmação pelo ato original.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Experiência:** 3.950/6.500 XP provisórios; pesquisa ainda em andamento.
+- **Posse provisória:** Requerida, ainda não concedida.
