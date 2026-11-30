@@ -443,3 +443,47 @@ O Sistema transmite um segundo pulso. Desta vez, recebe uma sequência rúnica p
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Produção noturna e resposta diagnóstica adjudicadas pelo Mestre; consumo de materiais industriais ainda não quantificado. Estado YAML e lacunas anteriores pendentes.
+
+## [929] JOGADOR
+
+- Então estabeleça a comunicação administrativa antes de autorizar qualquer travessia
+
+## [930] MESTRE
+
+— Autorização recebida, Guardião. Iniciando comunicação administrativa com Karak-Mith. O bloqueio de trânsito permanecerá ativo nos dois sentidos.
+
+## Dia 29 — 06h32 | Salão dos Seis Caminhos
+
+O Sistema Central transmite suas credenciais de Guardião ao terminal remoto. Após três tentativas de sincronização, uma voz grave e irregular responde em anão:
+
+— Aqui Sistema Administrativo de Karak-Mith. Autoridade do Guardião reconhecida. Comunicação restabelecida.
+
+— Advertência: protocolo de contenção mineral ativo. Os setores profundos permanecem interditados. A rede de monitoramento apresenta falhas e diversas unidades de mineração estão incomunicáveis.
+
+O Sistema Central confirma a conexão.
+
+<card gap={2}>
+  **Karak-Mith — Estado da comunicação**
+  <divider/>
+  <row><text>Autoridade administrativa</text><spacer/><text color="success">Reconhecida</text></row>
+  <row><text>Comunicação remota</text><spacer/><text color="success">Estabelecida</text></row>
+  <row><text>Protocolo de contenção</text><spacer/><text color="warning">Ativo</text></row>
+  <row><text>Trânsito bidirecional</text><spacer/><icon name="lock"/> Bloqueado</row>
+</card>
+
+A voz de Karak-Mith prossegue:
+
+— Guardião, solicito autorização para apresentar o relatório de infraestrutura, reservas minerais, construtos e ocorrências de segurança registradas durante o isolamento.
+
+— Aguardo suas determinações.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, Dia 29, 06h32.
+- **NPCs Presentes e Relação:** Sistemas administrativos do Salão e Karak-Mith, cooperativos.
+- **Linha de Missão Ativa:** Avaliação de Karak-Mith e ampliação industrial de Khaz-Vardun.
+- **Eventos Cruciais Ocorridos:** Comunicação administrativa com a Mina estabelecida; protocolo de contenção ativo; passagem selada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Resposta administrativa e alerta adjudicados pelo Mestre; causa da contenção ainda não determinada.
