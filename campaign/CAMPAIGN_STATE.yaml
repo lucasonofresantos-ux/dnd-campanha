@@ -980,3 +980,20 @@ day40_evening_beer:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+day40_strategic_reflection:
+  time: "18h10 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  guardian_concerns: "Responsabilidade pela reconstrução; risco de descoberta externa e apropriação dos recursos, construtos e tecnologia estratégica dos Caminhos."
+  allies_discussed_strategic_risks: true
+  sealing_cause: unknown
+  external_threat_newly_confirmed: false
+  external_access_policy: sealed_camouflaged
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
