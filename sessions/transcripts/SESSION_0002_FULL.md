@@ -3463,3 +3463,42 @@ Lethárien olha na direção do reservatório.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. A divisão operacional das competências foi adjudicada pelo Mestre a partir da delegação do jogador; ratificação das dríades e auditoria de XP pendentes.
+
+## [1039] JOGADOR
+
+Aperto a mão dele e da dríade
+
+- Ótimo amigos, acham melhor deixar as sentinelas longe para conversar com o do lago?
+
+## [1040] MESTRE
+
+Tharandor envolve sua mão cuidadosamente entre os enormes dedos de madeira. Lethárien aperta sua mão em seguida, sorrindo.
+
+— Que esta amizade crie raízes profundas, Eron.
+
+Ao ouvir sua pergunta, a dríade olha para as sentinelas.
+
+— Acho prudente. A serpente costuma mergulhar quando percebe muita movimentação nas margens. Vinte sentinelas caminhando juntas provavelmente fariam com que ela se escondesse.
+
+Tharandor acrescenta:
+
+— Deixe-as a uns cinquenta metros da margem, em uma posição de onde possam observá-lo. Assim, terá proteção sem cercar a criatura. E permaneça em terra firme. Nunca descobrimos toda a extensão de suas capacidades.
+
+Lethárien aproxima-se do caminho que conduz ao reservatório.
+
+— Posso acompanhá-lo. Talvez minha presença familiar ajude a tranquilizá-la. Já Tharandor é um pouco barulhento quando caminha.
+
+O ente solta uma gargalhada profunda.
+
+— Nem todos podemos caminhar tão delicadamente quanto uma folha ao vento, minha amiga.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Floresta setentrional de Barak-Zirak, Dia 34, 12h40.
+- **NPCs Presentes e Relação:** Lethárien e três entes, aliados; vinte sentinelas.
+- **Linha de Missão Ativa:** Contato pacífico com a criatura do reservatório.
+- **Eventos Cruciais Ocorridos:** Aliança selada com aperto de mãos; afastamento da escolta recomendado, ainda não ordenado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Horário e recomendações dos NPCs adjudicados pelo Mestre; segurança não garantida. Estado YAML e auditoria de XP pendentes.
