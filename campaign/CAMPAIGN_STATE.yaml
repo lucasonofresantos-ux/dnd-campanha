@@ -4022,3 +4022,26 @@ day52_guard_escort_prepaid:
   dice_rolled: false
   last_saved_turn: 1499
   transcription_commit: "6adb67cf87dafb974818cb93626724e58970c7f8"
+
+
+day52_durnak_afternoon_visit:
+  time: "15h32"
+  scene: "Ferraria de Durnak, Pouso das Três Fontes"
+  present: ["Durnak Mão de Ferro"]
+  activity: "Eron deixa o posto da Vigília, vai à ferraria e cumprimenta Durnak em anão. Durnak responde em anão, relata movimento de ferraduras, ferramentas agrícolas e encomendas de lenhadores; soube de visitas à Intendência, pergunta sobre terras. Nenhum serviço ou compra solicitados ainda."
+  council_status: "Posse provisória, reserva e levantamento deferidos; aquisição definitiva pendente."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1501
+  transcription_commit: "07635ac72162ac46648648fed353ff21f52bf6e7"
