@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1284] JOGADOR — aceita demonstração e voo."
-  last_saved_dm_turn: "[1285] MESTRE — demonstração e primeiro voo."
+  last_saved_player_turn: "[1286] JOGADOR — agradece o primeiro voo."
+  last_saved_dm_turn: "[1287] MESTRE — passeio aéreo e aproximação pessoal."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2167,3 +2167,18 @@ day50_vaeltharion_first_flight:
   next_meal: "15h00"
   last_saved_turn: 1285
   transcription_commit: "03f45e2f8766cdbfa9b407d27a229515328734f7"
+
+
+day50_vaeltharion_flight_friendship:
+  time: "14h12"
+  scene: "Céus de Barak-Zirak"
+  flight: {passenger: "Eron River", mount: "Vaeltharion", height_m_approx: 300, status: "Voo planado tranquilo; dragão oferece conhecer restante do Vale antes de retornar."}
+  relationship: "Amizade em formação; Eron agradece, Vaeltharion retribui o tratamento amistoso."
+  visible: "Campos recuperados, cursos d’água, florestas, montanhas e grupos de animais nas pastagens."
+  equipment: "Armas e aljava permanecem junto ao reservatório."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  next_meal: "15h00"
+  last_saved_turn: 1287
+  transcription_commit: "58d6743b617ac4533af115659f7622fd17460eec"
