@@ -612,3 +612,13 @@ day40_valley_lunch:
   domestication_authorized: false
   baraz_khaz_path: sealed
   diagnostic_continues: true
+
+day40_dive_preparation:
+  time: "13h00"
+  scene: "Estação hidráulica inferior, Barak-Zirak"
+  guide: Ssyraeth
+  helmets_available: 2
+  legacy_item_approval_pending: true
+  attuned: false
+  immersion_started: false
+  baraz_khaz_path: sealed
