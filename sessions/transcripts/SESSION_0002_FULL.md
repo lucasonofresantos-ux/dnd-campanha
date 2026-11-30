@@ -4465,3 +4465,125 @@ Mais abaixo, você consegue distinguir uma segunda porta estanque e uma antiga s
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios. Nenhum espaço de magia consumido.
 
 Dez expressões executadas em Python com secrets.randbelow. Cópia local do código consultado executada, mas hash diferente do original no GitHub; não houve verificação de identidade exata. CDs, duração, auxílio técnico e consequências definidos pelo Mestre. Log de dados atualizado; estado YAML e auditoria de XP pendentes.
+
+
+## [1079] JOGADOR
+
+- Vamos com cautela e ligar este lugar ao sistema daqui também e assim ter relação e poder ter relatórios
+
+Pode rolar oque precisar até ter sucesso
+
+## [1080] MESTRE
+
+## Dia 34 — 18h05 | Estação Inferior de Regulação Hidráulica
+
+— Compreendido, Guardião. Priorizaremos a segurança estrutural, a comunicação e a integração ao Sistema Administrativo de Barak-Zirak.
+
+Acompanhado pelas sentinelas, você desce pela galeria técnica. O ruído dos mecanismos torna-se mais intenso à medida que se aproxima da segunda porta estanque. Antes de abri-la, você examina os instrumentos de pressão e os circuitos de comunicação.
+
+## 1. Inspeção e integração dos sistemas
+
+<card gap={3}>
+  <row align="center">
+    <box flex={1} gap=1>
+      **Investigação — Segurança hidráulica**
+      <caption>2d20kh1 [9, 13] → 13 + 6</caption>
+      <caption>Orientação: 1d4 [3]</caption>
+    </box>
+    <title size="2xl" color="success">22</title>
+  </row>
+  <caption>CD 16 — Sucesso.</caption>
+  <divider/>
+  <row align="center">
+    <box flex={1} gap=1>
+      **Funileiro — Comunicação**
+      <caption>2d20kh1 [2, 6] → 6 + 6</caption>
+      <caption>Orientação: 1d4 [4]</caption>
+    </box>
+    <title size="2xl" color="success">16</title>
+  </row>
+  <caption>CD 16 — Sucesso.</caption>
+  <divider/>
+  <row align="center">
+    <box flex={1} gap=1>
+      **Funileiro — Alimentação principal**
+      <caption>2d20kh1 [4, 6] → 6 + 6</caption>
+      <caption>Orientação: 1d4 [3]</caption>
+    </box>
+    <title size="2xl" color="danger">15</title>
+  </row>
+  <caption>CD 17 — Falha.</caption>
+</card>
+
+Você consegue estabelecer a comunicação entre a estação e o Sistema Administrativo do Vale. Entretanto, a alimentação principal apresenta uma falha em um dos módulos de distribuição.
+
+— Guardião, comunicação restabelecida. Já consigo receber os relatórios de pressão e funcionamento dos mecanismos. Sugiro utilizar a alimentação auxiliar para isolar o módulo defeituoso, evitando sobrecargas.
+
+## 2. Recuperação energética e abertura da câmara
+
+<card gap={3}>
+  <row align="center">
+    <box flex={1} gap=1>
+      **Funileiro — Isolamento do módulo defeituoso**
+      <caption>2d20kh1 [16, 2] → 16 + 6</caption>
+      <caption>Orientação: 1d4 [3]</caption>
+    </box>
+    <title size="2xl" color="success">25</title>
+  </row>
+  <caption>CD 17 — Sucesso.</caption>
+  <divider/>
+  <row align="center">
+    <box flex={1} gap=1>
+      **Investigação — Equalização da pressão**
+      <caption>2d20kh1 [20, 19] → 20 + 6</caption>
+      <caption>Orientação: 1d4 [3]</caption>
+    </box>
+    <title size="2xl" color="success">29</title>
+  </row>
+  <caption>20 natural — Sucesso no teste.</caption>
+</card>
+
+Após restabelecer a alimentação por um circuito alternativo e verificar a pressão dos compartimentos, você consegue abrir a segunda porta com segurança.
+
+## Dia 34 — 19h15 | Câmara subaquática
+
+A iluminação rúnica revela uma ampla instalação construída sob o reservatório. Grandes tubulações de bronze atravessam o salão, conectadas a válvulas, engrenagens e mecanismos de regulação hidráulica.
+
+Nas paredes existem espessas janelas transparentes através das quais você consegue observar as águas escuras do lago. Alguns peixes aproximam-se da iluminação recém-restaurada.
+
+Finalmente, você compreende a origem dos ruídos relatados por Ssyraeth: um enorme mecanismo de compensação hidráulica permaneceu funcionando com alimentação auxiliar durante o Selamento.
+
+<card gap={3}>
+  <title size="lg">Relatório da Estação Inferior</title>
+  {#each ["Comunicação com Barak-Zirak","Monitoramento hidráulico","Controle de acesso","Iluminação interna","Equalização de pressão","Alimentação por circuito alternativo"] as item}
+    <row align="center">
+      <icon name="check-circle" color="success" size="sm"/>
+      <text>{item}</text>
+      <spacer/>
+      <text color="success" size="xs">Operacional</text>
+    </row>
+  {/each}
+  <divider/>
+  <row>
+    <icon name="alert-triangle" color="warning"/>
+    <box flex={1} gap=1>
+      **Manutenção pendente**
+      <caption>Substituição do módulo energético defeituoso e inspeção integral dos equipamentos internos.</caption>
+    </box>
+  </row>
+</card>
+
+— Guardião, a estação está integrada à rede administrativa do Vale. Seus relatórios poderão ser consultados remotamente, inclusive pelos representantes autorizados.
+
+— Também identifiquei um depósito de equipamentos de manutenção subaquática e uma sala de registros técnicos. Ambos ainda precisam ser inspecionados.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Câmara subaquática da Estação Inferior, Dia 34, 19h15.
+- **NPCs Presentes e Relação:** Sistema Administrativo e vinte sentinelas, cooperativos.
+- **Linha de Missão Ativa:** Recuperação da estação e inspeção dos arquivos e equipamentos.
+- **Eventos Cruciais Ocorridos:** Comunicação integrada; energia alternativa restaurada; segunda porta aberta; origem dos ruídos identificada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios; nenhum espaço de magia consumido.
+
+Dez expressões efetivamente executadas em Python com o script de hash Git d35af70119bf684ea055619bb10678a1c4b03bbb, coincidente com o original consultado. CDs, duração, auxílio e infraestrutura adjudicados pelo Mestre. Estado YAML e auditoria de XP pendentes.
