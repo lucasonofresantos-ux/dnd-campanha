@@ -16023,3 +16023,49 @@ Ela pega uma folha de pergaminho.
 - **Crédito na Intendência:** 470 PO.
 - **Crédito com Alda:** 30 PO.
 - **Conta pendente na estalagem:** 12 PC.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+Nenhum guarda designado ainda. Nenhuma rolagem, despesa ou alteração de XP.
+
+## [1494] JOGADOR
+
+- Aqui a autorização e vamos medir o perímetro da serra e onde colocaram as restrições e proibições para o mapa e memorial e claro descontar da área, mas conflito que eu saiba não só quero por precaução
+
+## [1495] MESTRE
+
+### Dia 52 — 15h18 | Posto da Vigília
+
+Iria examina o documento atentamente, conferindo o selo do Conselho e as condições impostas à posse provisória.
+
+— Então conseguiu mesmo a autorização. Parabéns, Eron. Confesso que não esperava uma decisão tão rápida.
+
+Ela abre o livro de serviço e verifica a distribuição das patrulhas.
+
+— Sendo uma medida preventiva, consigo disponibilizar um guarda pelos primeiros três dias. Depois avaliamos a necessidade de manter o acompanhamento. Ele servirá como representante da autoridade local, testemunhará eventuais impedimentos e intervirá caso alguém tente obstruir ilegalmente os trabalhos.
+
+Iria devolve o documento.
+
+— Vou designar Garrick, um dos nossos guardas mais experientes nas patrulhas rurais. Conhece os caminhos das encostas inferiores e alguns dos proprietários da região. Isso também poderá ajudar na identificação dos confrontantes.
+
+Ela pega a pena para registrar a ordem de serviço.
+
+— A que horas e onde ele deverá encontrar vocês amanhã?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Posto da Vigília, Dia 52, 15h18.
+- **NPCs Presentes e Relação:** Iria — amistosa e colaborativa.
+- **NPC Designado:** Garrick — guarda com experiência em patrulhamento rural.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Autorização apresentada à Vigília; acompanhamento oficial aprovado por três dias, sujeito à reavaliação.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 176 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Crédito com Alda:** 30 PO.
+- **Conta pendente na estalagem:** 12 PC.
