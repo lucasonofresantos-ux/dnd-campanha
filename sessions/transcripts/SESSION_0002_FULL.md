@@ -11151,3 +11151,50 @@ Ele volta os olhos para você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Nenhuma rolagem necessária. As espécies dos dragões históricos permanecem indeterminadas. Armas e aljava ainda na relva.
+
+
+## [1282] JOGADOR
+
+- sim, as historias de dragões são sempre pragmaticas mas sempre contadas pelo mesmo lado, e tenho duas curiosidades sobre o sopro elemental e sobre como é voar, nunca vi um sopro elemental e voce é de bonze então não faço ideia de como é e sempre tive curiosidade de como é voar
+
+## [1283] MESTRE
+
+## Dia 50 — 13h59 | Barak-Zirak
+
+— É verdade. Raramente alguém pergunta a um dragão sua versão da história. Embora, nesses dois casos, não me pareça que meus semelhantes tivessem grandes justificativas para seus atos.
+
+Vaeltharion ergue o pescoço.
+
+— Meu sopro elemental é de relâmpagos, Eron. Imagine a descarga de uma tempestade concentrada em uma única direção. Também possuo um sopro de repulsão, capaz de arremessar criaturas para longe de mim. Nem sempre é necessário ferir alguém para afastá-lo.
+
+Ele abre parcialmente uma das asas, permitindo que a luz atravesse sua membrana.
+
+— Quanto a voar... Imagine não precisar procurar uma estrada, uma ponte ou uma passagem entre montanhas. Sentir as correntes de ar sustentando seu corpo, acompanhar os ventos e planar durante longos períodos sem bater as asas. Gosto especialmente de voar acima das nuvens ao amanhecer. É difícil explicar a alguém que nunca experimentou.
+
+Vaeltharion inclina a cabeça e olha para você com certa diversão.
+
+— Mas por que ficar apenas na explicação? Posso demonstrar meu sopro em algum lugar afastado, onde não coloquemos ninguém em perigo.
+
+Ele recolhe a asa.
+
+— E, se confiar em mim o suficiente, posso levá-lo para um passeio sobre o Vale. Começaríamos devagar.
+
+Gharum olha para Thar'Gorun.
+
+— Ainda nem conseguimos colocar nosso Guardião em cima de um cavalo e já querem colocá-lo em cima de um dragão!
+
+Lethárien começa a rir.
+
+*Referência mecânica: dragão de bronze adulto, regras revisadas de D&D 5e, SRD 5.2.1.*
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h59.
+- **NPCs Presentes e Relação:** Cinco amigos e aliados, Sistema Central, escolta recuada e Vaeltharion, vizinho cordial.
+- **Linha de Missão Ativa:** Relações diplomáticas e restauração de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Vaeltharion explica seus sopros e oferece uma demonstração e um passeio aéreo.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Nenhuma rolagem necessária. Nenhum sopro utilizado ou voo iniciado. Armas e aljava ainda na relva.
