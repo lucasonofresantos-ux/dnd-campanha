@@ -912,3 +912,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 12h02–12h14 — Estalagem:** Eron quita almoço (3 PP e 4 PC) e entrega 1 PO adicional para chamar Harlan. Alda envia mensageiro; Harlan chega e se senta à mesa. Saldo pessoal 29 PO, 3 PP e 8 PC; saldo contratual de Ed 294 PO. Nenhum transporte negociado ou teste. Turnos 1386–1387.
+
+
+- **Dia 51, 12h16 — Estalagem:** Eron pergunta a Harlan sobre entrega do presente a Gruner, transporte discreto de pessoas de Valdreon e comissão para venda confidencial de metais e gemas. Harlan confirma despacho, não entrega; oferece transporte com escolta, aguardando número de passageiros e bagagem. Comissões propostas: metais comuns 5%, ouro/prata/platina 7%, gemas 8%, metais raros 10%; despesas extraordinárias separadas mediante aprovação e procedência legítima exigida. Nenhum contrato ou transferência. Turnos 1388–1389.
