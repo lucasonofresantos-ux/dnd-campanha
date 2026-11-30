@@ -2795,3 +2795,50 @@ O Sistema Administrativo faz uma breve pausa.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente.
 
 Nenhuma rolagem necessária. Dimensões, efetivo e indicadores do Vale adjudicados pelo Mestre no cenário homebrew; registros históricos não equivalem a censo atual. Estado YAML e auditorias anteriores pendentes.
+
+## [1003–1006] PENDÊNCIA DE TRANSCRIÇÃO
+
+Abertura do Vale, trabalhos Dia32 e evolução para Ladino2/Artífice2 com relatório Dia33 ainda não transcritos integralmente. A execução Python alegada no Dia32 não está comprovada pelo histórico disponível. Ficha e YAML atualizados nos commits 74ca568 e 9c77c20.
+
+## [1007] JOGADOR
+
+- obrigado pela refeição e muito obrigado
+- Avise aos meus amigos que eu agradeço o esforço
+- Vamos lá vou seguir o recomendado e vamos voltar a rotina
+
+## [1008] MESTRE
+
+— Sempre à disposição, Guardião — responde UM-019.
+
+O Sistema transmite seu agradecimento a Karak-Mith. Pouco depois, recebe uma resposta de Gharum:
+
+— Não precisa agradecer sempre, meu amigo. Estamos cuidando da nossa montanha também. Boa sorte com o Vale!
+
+## Dia 33 — 07h00 | Barak-Zirak
+
+Você atravessa o Caminho acompanhado das vinte sentinelas de sua escolta. Os engenheiros e as equipes de manutenção aguardam na estação administrativa.
+
+— Guardião, seguiremos a ordem recomendada. A recuperação da água é essencial antes de retomarmos a produção agrícola.
+
+| Prioridade | Sistema | Estado inicial |
+|---:|---|---:|
+| 1 | Irrigação | 68% |
+| 2 | Drenagem agrícola | 57% |
+| 3 | Monitoramento ambiental | 61% |
+
+Paralelamente, os construtos continuarão a reativação das 60 unidades em repouso e a reparação das 136 avariadas. Nenhuma intervenção indiscriminada na vegetação será autorizada.
+
+### Primeiro teste — Irrigação
+
+Inteligência (Arcanismo), +6, com vantagem pelo auxílio dos engenheiros e Orientação (1d4). Pode informar os dados ou autorizar a rolagem automática de todos os testes do dia. A rotina será almoço às 12h, jantar às 20h e descanso às 22h.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estação administrativa de Barak-Zirak, Dia 33, 07h00.
+- **NPCs Presentes e Relação:** Vinte sentinelas de escolta, engenheiros e Sistema Administrativo, cooperativos.
+- **Linha de Missão Ativa:** Recuperar irrigação, drenagem e monitoramento ambiental.
+- **Eventos Cruciais Ocorridos:** Agradecimentos transmitidos aos elementais; equipes mobilizadas.
+- **Condições do Jogador:** Ladino 2 / Artífice 2 | 39/39 PV | CA 16 | 3.150/6.500 XP provisórios.
+
+Nenhuma rolagem realizada neste turno. Teste pendente. Estado YAML atualizado na interação anterior, posição atual ainda pendente de sincronização; auditoria anterior permanece necessária.
