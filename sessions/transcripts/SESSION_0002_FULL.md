@@ -12461,3 +12461,40 @@ Alda franze ligeiramente a testa.
 - **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
 
 Nenhuma rolagem necessária. As informações sobre os deslocamentos do cartógrafo são relatos de Alda, ainda não verificados pessoalmente.
+
+
+## [1336] JOGADOR
+
+- bom então mas venho almoçar aqui pode deixar, e mais alguem andou fazendo perguntas por mim ou sobre alguem com a minha descrição?
+
+## [1337] MESTRE
+
+### Dia 51 — 08h55 | Estalagem de Alda
+
+— Então vou guardar uma porção do ensopado para você.
+
+Ao ouvir sua segunda pergunta, Alda consulta novamente o caderno, passando os dedos pelas anotações.
+
+— Além de Iria e Ed, ninguém veio procurá-lo especificamente. Alguns moradores perguntaram quando você voltaria, principalmente aqueles que trabalharam na estrada.
+
+Ela fecha o caderno e baixa um pouco a voz.
+
+— Mas ninguém de fora veio perguntando por um homem com sua descrição. Nenhum guarda de outra cidade, mercenário ou viajante procurando alguém parecido com você. Pelo menos não aqui na estalagem.
+
+Alda observa seu rosto por um instante.
+
+— Está esperando que alguém venha atrás de você, Eron?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 08h55.
+- **NPCs Presentes e Relação:** Alda Tress — amiga.
+- **Linha de Missão Ativa:** Assuntos pendentes nas Três Fontes.
+- **Eventos Cruciais Ocorridos:** Nenhum desconhecido procurou Eron por sua descrição na estalagem, segundo Alda.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.925/6.500 XP provisórios.
+- **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
+
+Nenhuma rolagem necessária. O relato está limitado ao conhecimento de Alda.
