@@ -15575,3 +15575,55 @@ O cartógrafo ri, senta-se e coloca a pasta sobre a mesa.
 - **Crédito na Intendência:** 470 PO.
 
 **Reunião do Conselho:** daqui a duas horas.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+Nenhuma rolagem necessária para as tarefas rotineiras. Alda ofereceu a refeição e a cerveja espontaneamente, sem cobrança. Nenhum recurso ou XP alterado.
+
+## [1476] JOGADOR
+
+- Bom, então já vou almoçar e já vemos oque tem
+
+## [1477] MESTRE
+
+### Dia 52 — 12h10 | Estalagem de Alda
+
+Alda serve um ensopado de carne com batatas, legumes e pão fresco. Enquanto vocês almoçam, Ed abre sua pasta e estende um esboço da serra sobre a mesa.
+
+— Consegui reunir quatro auxiliares. Dois têm experiência com medições territoriais, um conhece bem as trilhas da região e o último ficará responsável pelas anotações e pelo transporte dos instrumentos.
+
+Ele apresenta seu planejamento preliminar.
+
+| Etapa | Trabalho previsto |
+|---|---|
+| 1 | Estabelecimento da linha de base e pontos de referência. |
+| 2 | Identificação dos marcos e confrontações existentes. |
+| 3 | Levantamento do perímetro da serra. |
+| 4 | Cálculo da área e elaboração dos memoriais. |
+| 5 | Levantamento detalhado do interior, relevo, hidrografia e acessos. |
+
+— Conferi as correntes de medição, bússolas e instrumentos angulares. Podemos sair amanhã cedo, desde que o Conselho autorize.
+
+Ed corta um pedaço de pão e continua:
+
+— Pretendo começar pelas encostas inferiores, especialmente pela concessão de ferro. Quero identificar exatamente onde terminam os direitos daquele concessionário antes de avançarmos.
+
+Ele toma um gole de cerveja.
+
+— Você pretende acompanhar os primeiros dias do levantamento ou prefere que eu conduza os trabalhos e lhe entregue relatórios periódicos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 12h10.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — amigo e cartógrafo contratado.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Equipe de cinco pessoas, incluindo Ed, reunida; planejamento preliminar apresentado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 206 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+
+**Horário da reunião do Conselho:** 14h00.
