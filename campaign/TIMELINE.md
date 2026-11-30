@@ -996,3 +996,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 07h40:** Eron paga 294 PO restantes dos honorários de Ed com recursos do adiantamento de Harlan. Honorários totais 420 PO, integralmente quitados; recibo emitido. Restam 706 PO territoriais e quatro barras, patrimônio pessoal 29 PO e 2 PC inalterado. Despesas de hospedagem e alimentação da equipe separadas. Ed reafirma prioridade do perímetro e documentação. Turnos 1458–1459.
+
+
+- **Dia 52, 08h00:** Eron e Ed retornam ao salão da estalagem e chegam pontualmente à Intendência; sem nova cobrança de café. Maela separa registros minerais; intendente apresenta mestre Othmar, avaliador da tesouraria, com balança e instrumentos. Nenhum ouro apresentado, taxa paga ou posse provisória concedida. Turnos 1460–1461.
