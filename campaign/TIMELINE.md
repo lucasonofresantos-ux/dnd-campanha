@@ -789,3 +789,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 17h48 — Barak-Zirak:** Vaeltharion comenta a Lança e o Saber, manifesta interesse na causa do Selamento e sugere examinar saídas externas do Salão. Nenhuma saída verificada. Turnos 1304–1305.
+
+
+- **Dia 50, 17h52 — Barak-Zirak:** Eron expõe hipótese de sabotagem interna, convida Lethárien a colaborar com o Saber e propõe mapas e observações estelares. Vaeltharion oferece auxílio. Sistema recomenda inspeção das saídas de Veyra, ainda sem rota confirmada. Turnos 1306–1307.
