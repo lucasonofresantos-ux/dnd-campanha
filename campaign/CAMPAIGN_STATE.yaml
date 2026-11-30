@@ -717,3 +717,19 @@ day40_botanical_inventory:
   ssyraeth_offers_collaboration: true
   samples_taken: false
   main_circulation: disabled
+
+day40_botanical_sync:
+  time: "14h55"
+  scene: "Estação de cultivo profundo, Barak-Zirak"
+  local_central_sync: complete
+  botanical_records_transferred: true
+  infrastructure_percent: {energy: 42, biological_preservation: 100, structure: 96, water_circulation: 28, temperature: 82, nutrients: 34, botanical_archives: 100, communication: 100}
+  cultivation_records: available
+  magical_recipes_complete: false
+  recovery_recommended: true
+  recovery_authorized: false
+  ssyraeth_supervision_offered: true
+  aquatic_constructs: {registered: 12, dormant_responding: 4, unresponsive: 8, operational: 0}
+  samples_taken: false
+  main_circulation: disabled
+  baraz_khaz_path: sealed
