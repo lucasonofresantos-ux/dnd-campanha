@@ -3078,3 +3078,40 @@ Lethárien observa novamente suas sentinelas.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Lethárien e a história local são criações narrativas homebrew; nenhum bloco de estatísticas foi aplicado. YAML e auditoria anterior pendentes.
+
+## [1021] JOGADOR
+
+- Olha anão não tem nenhum aqui ainda e sou só eu e elementais em Karak-Mith, mas quero uma convivência em paz, se mantinham convivência com os anões podem manter comigo
+
+## [1022] MESTRE
+
+Lethárien inclina a cabeça, surpresa.
+
+— Os elementais de Karak-Mith? Ainda estão vivos? É bom saber que não foram todos perdidos.
+
+A tensão entre as dríades diminui. Duas das figuras que permaneciam escondidas aproximam-se, embora não abandonem a sombra das árvores.
+
+— Podemos conviver em paz, Eron River. Você teve a consideração de permanecer fora de nosso bosque e pedir para conversar. Isso significa muito para nós.
+
+— Antigamente, auxiliávamos os anões no cultivo dos pomares, na fertilidade do solo e na preservação das florestas. Em troca, eles respeitavam nossas árvores vinculadas e protegiam o equilíbrio do Vale.
+
+Lethárien aponta para uma antiga macieira de tronco particularmente espesso.
+
+— Algumas dessas árvores são nossas próprias vidas. Destruí-las seria destruir-nos. Não somos contra a agricultura, a criação de animais ou a extração de madeira, desde que realizadas com responsabilidade.
+
+Ela sorri discretamente.
+
+— Se pretende restaurar Barak-Zirak, talvez possamos ajudá-lo. Conhecemos estas terras melhor do que suas máquinas.
+
+— Mas, antes de estabelecermos qualquer acordo, gostaria de conhecer melhor seus planos para o Vale.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Limite do pomar oriental, Barak-Zirak, Dia 34, 11h15.
+- **NPCs Presentes e Relação:** Lethárien e quatro dríades, receptivas ao diálogo; escolta ao longe.
+- **Linha de Missão Ativa:** Negociar a convivência pacífica em Barak-Zirak.
+- **Eventos Cruciais Ocorridos:** Intenção pacífica declarada; possibilidade de cooperação agrícola apresentada; proteção das árvores vinculadas discutida. Nenhum acordo formal concluído.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Reação social adjudicada pelo Mestre; tradições locais homebrew. YAML e auditoria anterior pendentes.
