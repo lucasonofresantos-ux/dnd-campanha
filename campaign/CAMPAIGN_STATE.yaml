@@ -3299,3 +3299,22 @@ day51_territorial_mineral_archive_checks:
   xp_provisional: 3950
   last_saved_turn: 1423
   transcription_commit: "cc3c45882fc49c9fdadf86aaab4bccaeded777c2"
+
+
+day51_mineral_concession_review:
+  time: "17h55"
+  scene: "Arquivo da Intendência"
+  present: ["Ed Harren", "Maela Voss"]
+  checks:
+    - {task: "concessões minerais", expression: "1d20+6", natural: 16, guidance: 3, total: 25, success: true}
+    - {task: "validade e limites", expression: "1d20+6", natural: 19, guidance: 2, total: 27, success: true}
+  roll_source: "d20 fornecidos pelo jogador; dois d4 efetivamente executados em container.exec Python; git hash-object d35af70119bf684ea055619bb10678a1c4b03bbb conferido; ambos índice 0."
+  findings: "Prospecção encosta ocidental expirada sem renovação localizada; pesquisa terras altas revogada por abandono; lavra de ferro vigente nas encostas inferiores com perímetro a conferir. Nenhuma concessão vigente sobre Monte Veyra encontrada nos arquivos locais examinados; demais jurisdições pendentes."
+  pending: "Ed solicitará cópias amanhã; Maela anota referências. Arquivo prestes a fechar; posse provisória ainda não concedida."
+  audit_correction: "Turno 1423: quatro rolagens anteriores sem execução Python comprovada; narrativa preservada sem rerrolagem retroativa. Correções anexadas ao ROLL_LOG."
+  money: {gold: 29, silver: 3, copper: 8}
+  combat: false
+  dice_rolled: true
+  xp_provisional: 3950
+  last_saved_turn: 1425
+  transcription_commit: "b773267ac5affa05817723b81089a471a01d575f"
