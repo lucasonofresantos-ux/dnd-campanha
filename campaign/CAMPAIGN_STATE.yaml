@@ -4136,3 +4136,25 @@ day52_ed_afternoon_reunion:
   dice_rolled: false
   last_saved_turn: 1509
   transcription_commit: "dbd5b8ab9dfe21eb7c0cc7f062485eb679cd240e"
+
+day52_ed_external_jurisdiction_request:
+  time: "15h50"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Ed Harren"]
+  activity: "Eron especifica pedido de posse do restante da serra na outra jurisdição. Ed propõe continuidade territorial como fundamento, anexar autorização local e solicitar posse provisória, reserva administrativa e levantamento, com delimitação definitiva posterior. Reúne documentos e se dispõe a acompanhar Eron à Intendência para consultar Maela."
+  council_status: "Posse provisória local, reserva e levantamento deferidos; extensão à serra, aquisição definitiva e direitos minerais pendentes. Pedido externo ainda não protocolado; competência, encaminhamento e efeito da preferência local a confirmar."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1511
+  transcription_commit: "3b5423c9970f61548bfaa6f97c2f2471fc550697"
