@@ -853,3 +853,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,day33_drenagem_guidance,1,1d4,"1","Python; combinado 22",1,true
 2026-11-29,ERON-RIVER-ASTERION-001,day33_monitoramento,1,2d20kh1+6,"2,12","Python secrets.randbelow; indice mantido 1",18,true
 2026-11-29,ERON-RIVER-ASTERION-001,day33_monitoramento_guidance,1,1d4,"3","Python; combinado 21",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day34_transporte,1,2d20kh1+6,"4,13","Python secrets.randbelow direto executado; indice 1",19,true
+2026-11-29,ERON-RIVER-ASTERION-001,day34_transporte_guidance,1,1d4,"4","Python direto executado; combinado 23",4,true
