@@ -5268,3 +5268,88 @@ Role a identificação até ter sucesso e o inventário de tudo
 ## [1103] MESTRE — REGISTRO ESTRUTURADO (ÍNTEGRA PENDENTE)
 
 Dia39 21h40–Dia40 00h10. Manutenção de 1362 peças iniciada pelas 64 unidades de armamentos. As 96 unidades de apoio pesado já contadas subdividem-se em Bastiões Rúnicos32, Artilheiros Rúnicos24, Colossos de Engenharia24, Guardiões da Fortaleza16 (homebrew; funções de apoio, fichas não definidas). 240 sentinelas convencionais, 24 balistas e 8 catapultas já contadas. Quatro guardiões liberam acesso aos seis cofres. Rolagens reais com script hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido: segurança CD17 [5,10]+6+3=19; catálogo CD16 [14,20]+6+1=27; runas CD18 [5,9]+6+2=17 falha; [5,5]+6+4=15 falha; [12,12]+6+4=22 sucesso. Cofres: I 12000PO 24000PP; II 24 lingotes mithral 12 adamantina (massa não estabelecida); III 40 gemas 50PO cada; IV 24 poções cura 8 cura maior; V 12 volumes engenharia militar e 6 manuais manutenção construtos; VI 6 insígnias legionárias, estandarte histórico, 4 chaves rúnicas de instalações. 37 itens já incluídos nas 7500 peças: 6 machados batalha+1,4 martelos guerra+1,6 lanças+1,4 espadas longas+1,2 adagas+1,3 bestas leves+1,6 escudos+1,2 placas+1,2 cotas mithral,2 placas adamantina. Referência regras oficiais 2024 https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z consultada. Identificação documental cruzada, não detecção automática de maldição. Nenhum item pessoal transferido, nenhuma sintonização. PV39/39 CA16 XP3300 provisórios. Dez expressões verificadas nesta interação; anteriores permanecem sob auditoria. Registro estruturado não substitui transcrição integral.
+
+
+## [1104] JOGADOR
+
+- ah de mithral eu posso usar? E no lugar de 20 sentinelas que tal guardiões da fortaleza? Ou outro qual acha melhor para a escolta?
+
+## [1105] MESTRE
+
+— Guardião, a armadura de mithral seria útil para alguém com suas habilidades de infiltração. Entretanto, há uma questão de treinamento que devemos considerar.
+
+## 1. Armadura de mithral
+
+A cota de malha encontrada é uma armadura **pesada**, mesmo sendo confeccionada em mithral.
+
+| Característica | Cota de malha de mithral |
+|---|---|
+| CA | 16 |
+| Exigência de Força | Nenhuma |
+| Desvantagem em Furtividade | Nenhuma |
+| Sintonização | Não exige |
+| Treinamento necessário | Armaduras pesadas |
+
+Como Ladino 2 / Artífice 2, você possui treinamento em armaduras leves, médias e escudos, mas não em armaduras pesadas.
+
+Você pode vesti-la, porém sofrerá as penalidades pela falta de treinamento, inclusive a impossibilidade de conjurar magias.
+
+**Uma meia armadura de mithral seria mais adequada para Eron.** Ela forneceria CA 15 + modificador de Destreza (máximo +2), sem prejudicar sua Furtividade. Podemos verificar se Khaz-Vardun possui os conhecimentos necessários para fabricá-la utilizando os lingotes encontrados.
+
+A regra oficial de D&D 2024 confirma que o mithral não altera a categoria da armadura nem dispensa seu treinamento. [Fontes efetivamente consultadas: regras de equipamento D&D Beyond 2024 e SRD 5.2.1 no RollCamp.]
+
+## 2. Qual construto seria melhor para sua escolta?
+
+— Guardião, não recomendaria substituir todas as sentinelas por Guardiões da Fortaleza. Uma escolta diversificada possuirá maior capacidade de resposta diante de situações desconhecidas.
+
+| Construto | Função principal | Adequação à escolta |
+|---|---|---|
+| Sentinela convencional | Patrulhamento e proteção | Alta |
+| Guardião da Fortaleza | Proteção de elite | Muito alta |
+| Bastião Rúnico | Defesa e contenção | Muito alta |
+| Artilheiro Rúnico | Apoio à distância | Alta |
+| Colosso de Engenharia | Obstáculos e estruturas | Situacional |
+
+### Composição recomendada pelo Sistema
+
+<card gap={3}>
+  <title size="lg">Escolta especializada do Guardião</title>
+  {#each [{n:"Guardiões da Fortaleza",v:8,c:"#587caa",d:"Proteção pessoal"},{n:"Bastiões Rúnicos",v:4,c:"#368568",d:"Defesa pesada"},{n:"Artilheiros Rúnicos",v:4,c:"#ae854c",d:"Apoio à distância"},{n:"Sentinelas convencionais",v:2,c:"#898989",d:"Vigilância e reconhecimento"},{n:"Colossos de Engenharia",v:2,c:"#8969a6",d:"Engenharia e exploração"}] as r}
+    <box gap={1}>
+      <row align="center">
+        <box size="12px" radius="sm" background={r.c}/>
+        <box flex={1} gap=0>
+          **{r.n}**
+          <caption>{r.d}</caption>
+        </box>
+        <title size="xl">{r.v}</title>
+      </row>
+      <box height={7} background="surface-tertiary" radius="full">
+        <box height={7} background={r.c} width={`${r.v/20*100}%`} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <row>
+    **Efetivo total**
+    <spacer/>
+    <title size="2xl">20</title>
+  </row>
+</card>
+
+— Essa composição seria especialmente adequada para explorar Baraz-Khaz e Thoradin, onde ainda desconhecemos os perigos existentes.
+
+— Entretanto, para deslocamentos discretos fora dos Caminhos, recomendo uma escolta reduzida ou nenhuma escolta visível, conforme sua necessidade de preservar nosso segredo.
+
+— Também podemos encaminhar os projetos desses cinco modelos para Khaz-Vardun, permitindo fabricar unidades adicionais sem comprometer as guarnições de Dun-Khazâr.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Câmara das reservas militares, Dun-Khazâr, Dia 40, 00h10.
+- **NPCs Presentes e Relação:** Sistema Administrativo e escolta atual, cooperativos.
+- **Linha de Missão Ativa:** Restauração dos Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Avaliação de armadura e proposta de escolta mista.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem, troca de equipamento, transferência de unidades ou ordem de fabricação executada. Modelos militares homebrew sem fichas mecânicas completas; composição recomendada, não ordenada. Fabricação de mithral depende de verificação de recursos e requisitos. Estado estruturado anterior e auditorias pendentes.
