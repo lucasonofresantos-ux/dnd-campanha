@@ -866,3 +866,23 @@ day40_surface_return:
   heroic_inspiration_available: false
   xp_provisional: 3300
   baraz_khaz_path: sealed
+
+day40_soil_exchange:
+  time: "17h10"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Gharum", "Thar'Gorun", "Tharandor", "Lethárien", "Ssyraeth"]
+  player_reported: ["Postos de monitoramento hidrológico", "Estação de cultivo profundo"]
+  soil_fertility_improvement_authorized: true
+  soil_trial_policy: "Pequenos experimentos sob responsabilidade dos especialistas locais antes de ampliação; preservar equilíbrio ecológico."
+  soil_trials_completed: false
+  food_habits_npc_specific:
+    Gharum: "Não necessita alimento comum; aprecia contato com minerais e terra profunda."
+    TharGorun: "Não necessita alimento comum nem consumir reservas minerais; aprecia repouso junto a formações ricas em energia."
+    Tharandor: "Água e nutrientes pelas raízes, luz pelas folhas."
+    Letharien: "Aprecia frutas, sementes, mel e água; ligação com árvores prioritária."
+  evening_meal: preparing
+  hp: 39
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
