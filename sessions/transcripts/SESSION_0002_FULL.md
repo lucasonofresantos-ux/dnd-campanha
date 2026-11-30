@@ -361,3 +361,85 @@ Você desperta após completar seu descanso longo. UM-021 aguarda junto à porta
 - **Recursos:** 2/2 espaços de magia, 4/4 usos de Magia de Funileiro, 3d8 Dados de Vida e Inspiração Heroica disponível.
 
 Nenhuma rolagem nova. Ordem anterior de seis sentinelas mantida, com prioridade industrial superior; nenhuma nova unidade contabilizada sem relatório. Estado YAML e lacunas anteriores pendentes.
+
+## [927] JOGADOR
+
+- Ótimo, ótimo, me diga quantos construtora foram feitos enquanto tomo café e mande um pulso para a mina enquanto eu estiver tomando café e me diga oque retornou
+
+## [928] MESTRE
+
+## Dia 29 — 06h25 | Refeitório do Salão dos Seis Caminhos
+
+— Bom dia, Guardião. A primeira remessa de fabricação foi concluída com sucesso — informa UM-021, enquanto UM-019 serve seu café da manhã.
+
+## Relatório de produção de Khaz-Vardun
+
+Durante a noite, foram fabricadas e certificadas **12 novas unidades de fabricação industrial**.
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Efetivo industrial anterior</caption>
+      <title size="2xl">32</title>
+    </grid-item>
+    <grid-item>
+      <caption>Efetivo industrial atual</caption>
+      <title size="2xl" color="success">44</title>
+      <caption>+37,5% em unidades industriais</caption>
+    </grid-item>
+  </grid>
+  <divider/>
+  | Categoria | Khaz-Vardun | Salão |
+  |---|---:|---:|
+  | Construção e manutenção | 96 | 5 |
+  | Fabricação industrial | 44 | 0 |
+  | Transporte | 40 | 0 |
+  | Sentinelas | 48 | 0 |
+  | Administração e reservas | 0 | 2 |
+  | Alimentação | 0 | 1 |
+  | **Total** | **228** | **8** |
+  <divider/>
+  <caption>Efetivo total sob sua autoridade</caption>
+  <title size="2xl" color="success">236 construtos</title>
+</card>
+
+— As novas unidades já foram incorporadas às equipes de fabricação. Entretanto, a ampliação da produção dependerá das reservas de matéria-prima. Recuperar Karak-Mith seria estrategicamente vantajoso.
+
+## Karak-Mith — Caminho da Mina
+
+Enquanto você toma seu café, o Sistema Central energiza o circuito de diagnóstico da Mina, mantendo a porta selada, e transmite um pulso de comunicação.
+
+— Primeiro pulso enviado.
+
+Alguns segundos se passam.
+
+— Retorno energético detectado. Intensidade superior à registrada inicialmente em Khaz-Vardun.
+
+O Sistema transmite um segundo pulso. Desta vez, recebe uma sequência rúnica parcialmente inteligível.
+
+— Identificação remota confirmada: Karak-Mith. Terminal administrativo localizado. Recebemos também um código de advertência operacional.
+
+<card gap={2}>
+  **Diagnóstico preliminar da Mina**
+  <divider/>
+  <row><text>Retorno energético</text><spacer/><text color="success">Detectado</text></row>
+  <row><text>Terminal administrativo</text><spacer/><text color="success">Identificado</text></row>
+  <row><text>Comunicação integral</text><spacer/>Não estabelecida</row>
+  <row><text>Advertência operacional</text><spacer/><text color="warning">Ativa</text></row>
+  <row><text>Passagem</text><spacer/><icon name="lock"/> Selada</row>
+</card>
+
+— Guardião, o código recebido corresponde a uma restrição de acesso a setores de extração mineral. A causa específica ainda não foi identificada.
+
+— Recomendo estabelecer comunicação administrativa antes de autorizar qualquer travessia.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 29, 06h25.
+- **NPCs Presentes e Relação:** UM-019, UM-021 e sistemas administrativos, cooperativos.
+- **Linha de Missão Ativa:** Ampliação industrial e diagnóstico de Karak-Mith.
+- **Eventos Cruciais Ocorridos:** 12 unidades industriais fabricadas; total de 236 construtos operacionais; Mina respondeu aos pulsos com advertência; porta selada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Produção noturna e resposta diagnóstica adjudicadas pelo Mestre; consumo de materiais industriais ainda não quantificado. Estado YAML e lacunas anteriores pendentes.
