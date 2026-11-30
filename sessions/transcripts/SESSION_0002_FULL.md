@@ -16346,3 +16346,38 @@ O anão cruza os braços e sorri.
 - **Sigilo de Thûn-Khazad:** Preservado.
 
 Nenhuma rolagem, despesa ou alteração de XP.
+
+GitHub sincronizado. Transcrição, estado e cronologia atualizados, com os três commits confirmados. A validade da preferência territorial na outra jurisdição permanece pendente de confirmação.
+
+## [1508] JOGADOR
+
+- Pode deixar agora vou ver o Ed
+- Ed precisamos fazer uma coisa ainda hoje
+
+## [1509] MESTRE
+
+### Dia 52 — 15h48 | Estalagem de Alda
+
+— Que a forja nunca se apague, meu amigo! — despede-se Durnak, em anão.
+
+Você encontra Ed numa das mesas da estalagem, conferindo os instrumentos e as anotações para o levantamento de amanhã. Ao ouvir você, ele deixa a pena sobre o tinteiro.
+
+— Claro, Eron. Ainda temos pouco mais de duas horas antes de fecharem os arquivos da Intendência.
+
+Ele afasta os pergaminhos e indica a cadeira à sua frente.
+
+— Do que precisamos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 15h48.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado e aliado profissional.
+- **Linha de Missão Ativa:** Aquisição territorial do Veyra e da serra.
+- **Eventos Cruciais Ocorridos:** Reencontro com Ed; levantamento programado para amanhã às 06h.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+
+Nenhuma rolagem ou despesa.
