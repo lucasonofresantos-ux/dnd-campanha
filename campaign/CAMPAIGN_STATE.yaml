@@ -2313,3 +2313,17 @@ day50_guided_tour_of_paths:
   xp_provisional: 3925
   last_saved_turn: 1303
   transcription_commit: "1cd982e30c884869b0625b46a75e3415740b9379"
+
+
+day50_vaeltharion_post_tour:
+  time: "17h48"
+  scene: "Margem do reservatório de Barak-Zirak"
+  dragon: "Admira a Lança pela união dos guerreiros e o Saber pela preservação do conhecimento; deseja conhecer a causa do Selamento quando descoberta."
+  external_exit: "Eron cogita o Salão como rota; Vaeltharion sugere exame pelo Sistema. Nenhuma saída externa verificada, aberta ou autorizada nesta interação."
+  equipment: "Armas e aljava permanecem junto à mesa."
+  next_meal: "18h00"
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1305
+  transcription_commit: "34fcb2c450bca703de0ab8565c50ef2df9104ca2"
