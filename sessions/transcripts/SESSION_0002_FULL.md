@@ -10912,3 +10912,53 @@ O Sistema Central manifesta-se:
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava ainda na relva.
 
 Nenhuma rolagem necessária. Nenhum alimento ou bebida adicional retirado dos estoques até o momento.
+
+
+## [1272] JOGADOR
+
+- traga para ele ou ela oque precisar
+- lamento minha ignorancia mas não sei dizer seu genero se é macho ou femea, e sinta se a vontade, e se quiser se mudar para algum lugar do vale não vejo problema, claro se os admininstradores daqui tambem não encontrarem problemas
+
+## [1273] MESTRE
+
+## Dia 50 — 13h30 | Barak-Zirak
+
+— Sou macho, Eron. Não precisa se desculpar. Imagino que distinguir essas características em um dragão não seja algo que lhe ensinaram durante a infância — responde Vaeltharion, com um riso grave.
+
+O Sistema Central encaminha suas ordens à cozinha. Enquanto os construtos preparam a refeição, o dragão volta a atenção para os administradores do Vale.
+
+Tharandor toma a palavra:
+
+— Não vejo razão para recusarmos sua presença, desde que respeitemos os territórios das demais criaturas e o equilíbrio da floresta.
+
+— E que a caça não comprometa nossos rebanhos — acrescenta Lethárien.
+
+Ssyraeth ergue a cabeça.
+
+— Podemos compartilhar as águas, desde que respeitemos a reprodução dos peixes. Seria agradável ter outro vizinho com quem conversar.
+
+Vaeltharion inclina a cabeça.
+
+— São condições razoáveis. Minha morada atual me agrada, mas agradeço o convite. Não pretendo abandoná-la por enquanto. Contudo, gostaria de poder visitar o Vale de tempos em tempos.
+
+Às 13h50, os construtos trazem quatro quilos de peixe, três quilos de carne assada, água fresca e um pequeno barril contendo cinco litros de cerveja. O dragão aproxima o focinho da bebida e experimenta um pouco.
+
+— Interessante... Agora compreendo por que estavam tão satisfeitos antes de minha chegada.
+
+Gharum ri.
+
+— Cuidado, Vaeltharion. Se gostar demais, nosso Guardião vai precisar construir uma cervejaria só para você!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h50.
+- **NPCs Presentes e Relação:** Cinco amigos e aliados, Sistema Central, escolta recuada e Vaeltharion, dragão de bronze macho, vizinho cordial.
+- **Linha de Missão Ativa:** Relações diplomáticas e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Hospitalidade oferecida; administradores do Vale favoráveis à convivência sob condições ecológicas; dragão prefere manter sua morada atual e solicita liberdade de visita.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava ainda na relva.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária. Foram retirados dos estoques do Vale 4 kg de peixe, 3 kg de carne e 5 litros de cerveja para servir ao convidado; saldo consolidado pendente de conciliação. Nenhuma mudança de residência autorizada ou realizada.
