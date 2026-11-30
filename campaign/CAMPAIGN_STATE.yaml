@@ -3954,3 +3954,24 @@ day52_guard_escort_request:
   dice_rolled: false
   last_saved_turn: 1493
   transcription_commit: "9f7e714148bc46b9a29416ab8124af4801252718"
+
+
+day52_guard_escort_approved:
+  time: "15h18"
+  scene: "Posto da Vigília, Pouso das Três Fontes"
+  present: ["Iria"]
+  activity: "Eron apresenta autorização do Conselho e esclarece finalidade preventiva; não conhece conflito concreto. Pretende medir perímetro, restrições e proibições, documentar e descontar áreas pertinentes. Iria aprova acompanhamento por guarda Garrick nos primeiros três dias, sujeito à reavaliação. Garrick conhece encostas inferiores e alguns proprietários; não está presente na cena. Ordem de serviço em preparação; horário e encontro aguardam resposta."
+  council_status: "Posse provisória, reserva e levantamento deferidos; aquisição definitiva pendente. Direitos anteriores preservados."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 176
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1495
+  transcription_commit: "9a3af9a593bbad81f7ce41c4e3cdd669ee08b604"
