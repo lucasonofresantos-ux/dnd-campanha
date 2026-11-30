@@ -4180,3 +4180,25 @@ day52_external_jurisdiction_local_protocol:
   dice_rolled: false
   last_saved_turn: 1513
   transcription_commit: "aef2d6949f9c3d600b5bcd6a6bf8a549e3f8a67a"
+
+day52_external_mineral_records_request:
+  time: "16h38"
+  scene: "Intendência das Três Fontes"
+  present: ["Ed Harren", "Maela Voss"]
+  activity: "Eron solicita que a resposta da outra jurisdição inclua requerimentos e lavras existentes. Maela incorpora ao expediente solicitação de certidões de requerimentos pendentes, pesquisa, prospecção, lavras vigentes, registros extintos e revogados, titulares, minerais, prazos e delimitações, ou certidão negativa. Ed planeja mapear sobreposições e distinguir direitos concedidos de pedidos."
+  council_status: "Posse provisória local, reserva e levantamento deferidos; extensão à serra, aquisição definitiva e direitos minerais pendentes. Pedido complementar protocolado localmente, com consulta mineral anexada; remessa amanhã, recepção, decisão e registros externos pendentes."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1515
+  transcription_commit: "f0406386403cea8e16fc500e235b30b9f6593262"
