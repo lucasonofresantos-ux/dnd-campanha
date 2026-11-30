@@ -5601,3 +5601,46 @@ Thar'Gorun acrescenta:
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Formação mineral homebrew, propriedades ainda hipotéticas. Nenhuma amostra retirada. Natureza elemental de Ssyraeth não confirmada.
+
+
+## [1120] JOGADOR
+
+- Meus amigos esse é território de vocês aqui vocês mandam, e aqui eu sou o último a falar e o primeiro a apanhar, fiquem a vontade kkkkkkkk
+- O elemental da água se chama (o nome dele e a aparência), gente boa também, até agora tive sorte com quem encontrei, todos muito queridos incluindo você gharun e o Thar'Gorun que tenho certeza que queria me arrancar a cabeça quando entrei em contato com ele kkkkkkkk
+
+## [1121] MESTRE
+
+Gharum bate uma das mãos contra o próprio peito rochoso, soltando uma gargalhada estrondosa.
+
+— O primeiro a apanhar? Pelo menos reconhece que não conseguiria vencer uma discussão a pedradas conosco!
+
+Você descreve Ssyraeth, a grande serpente aquática de aproximadamente oito metros de comprimento, sem asas, que habita o reservatório de Barak-Zirak.
+
+Thar'Gorun permanece alguns instantes em silêncio antes de responder:
+
+— Uma serpente aquática inteligente? Interessante. Gostaria de conhecê-la. Embora sua ligação com a água não signifique necessariamente que seja uma elemental como nós.
+
+Ele então volta a olhar para você.
+
+— Quanto a arrancar sua cabeça... você apareceu acompanhado de máquinas, diante de uma passagem que protegia nosso lar. Eu tinha razões para desconfiar. Mas admito que estava preparado para arremessá-lo contra uma parede.
+
+Gharum volta a gargalhar.
+
+— E agora olhe para nós! Administrando uma mina para um humano que pede licença dentro do próprio reino!
+
+Thar'Gorun apoia gentilmente uma enorme mão sobre seu ombro.
+
+— Você nos respeitou quando poderia ter tentado nos expulsar. Isso não será esquecido, Eron. Quanto aos cristais, estudaremos pequenas amostras com os engenheiros e preservaremos a formação principal.
+
+— Diga-me, meu amigo, pretende trazer habitantes para estes territórios algum dia? Ou continuará sendo o único humano no meio de milhares de máquinas?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Galerias profundas de Karak-Mith, Dia 40, aproximadamente 10h40.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, amigos e aliados; escolta especializada.
+- **Linha de Missão Ativa:** Visita aos elementais e diagnóstico remoto de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Autonomia civil da Mina reafirmada; estudo mineral autorizado; elementais informados sobre Ssyraeth.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Natureza de Ssyraeth e propriedades dos cristais ainda desconhecidas. Nenhuma amostra retirada até o momento.
