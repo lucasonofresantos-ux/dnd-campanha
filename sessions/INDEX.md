@@ -351,3 +351,5 @@
 - [1498–1499] Dia52 15h22. Sessão 0002, ERON-RIVER-ASTERION-001. Três diárias de escolta quitadas antecipadamente, recibo recebido. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1500–1501] Dia52 15h32. Sessão 0002, ERON-RIVER-ASTERION-001. Visita a Durnak, conversa em anão. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1502–1503] Dia52 15h35. Sessão 0002, ERON-RIVER-ASTERION-001. Durnak relata pistas preliminares sobre pedreira de origem do mithral, em conversa reservada. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
