@@ -1091,3 +1091,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-30,ERON-RIVER-ASTERION-001,day50_valley_aerial_perception,1,1d20+7,19,"Dado informado pelo jogador interpretado como face natural; total 26",26,true
 
 2026-11-30,ERON-RIVER-ASTERION-001,day50_delegated_hunt,2,2d20kh1+5,"8;7","container.exec real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; CD12 sucesso",13,true
+
+2026-11-30,ERON-RIVER-ASTERION-001,day50_delegated_hunt_audit_unverified,2,2d20kh1+5,"8;7","Execução anterior [1325] não comprovada; narrativa preservada; não rerrolar",13,false
