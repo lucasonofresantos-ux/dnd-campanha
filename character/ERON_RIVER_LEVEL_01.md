@@ -752,3 +752,5 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - **Dia 52, 12h25 — turno 1483:** 30 PO do caixa territorial entregues a Alda como crédito de hospedagem e alimentação de Ed e equipe, sem consumo ainda. Caixa territorial 176 PO e quatro barras de ouro; crédito na Intendência 470 PO; crédito com Alda 30 PO. Patrimônio pessoal preservado em 29 PO e 2 PC. Nenhum outro recurso alterado.
+
+- **Dia 52, 15h22 — turno 1499:** 6 PO do caixa territorial pagos antecipadamente à Vigília pelas três diárias de Garrick. Recibo assinado e selado em posse. Caixa territorial 170 PO e quatro barras; patrimônio pessoal 29 PO e 2 PC; crédito Intendência 470 PO, Alda 30 PO; conta pessoal pendente 12 PC. Sem alteração de outros recursos.
