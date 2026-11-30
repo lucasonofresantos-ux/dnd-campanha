@@ -3382,3 +3382,19 @@ day51_return_six_paths:
   xp_provisional: 3950
   last_saved_turn: 1435
   transcription_commit: "a5482299cc97c077c0eae354943e06113adc2bb5"
+
+
+day51_gold_funding_inventory:
+  time: "21h25"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  meal: "Carne assada, legumes, pão e cerveja servidos; consumo ainda não declarado."
+  gold: "Último balanço confirmado: 190 kg beneficiado, 3700 kg minério bruto. Conferência atual e distribuição em barras solicitadas, ainda pendentes."
+  valuation: "DMG 2024 Trade Goods, 50 PO/lb, barra comercial de 5 lb = 250 PO. Fonte https://roll20.net/compendium/dnd5e/Rules%3ATrade%20Goods?expansion=33359"
+  proposed_transfer: {bars: 64, weight_lb: 320, weight_kg_approx: 145.15, gross_gp: 16000, intendencia_bars: 4, harlan_bars: 60, harlan_commission_gp: 900, net_combined_gp: 15100}
+  status: "Proposta não autorizada; sem retirada, fabricação, avaliação comercial ou transferência efetuada. Patrimônio territorial separado do pessoal."
+  money: {gold: 29, silver: 2, copper: 2}
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1437
+  transcription_commit: "53ab4ef05153b6bb8d547f0ac108544056169735"
