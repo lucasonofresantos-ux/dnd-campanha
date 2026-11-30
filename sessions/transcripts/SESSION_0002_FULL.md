@@ -3988,3 +3988,39 @@ Lethárien sorri ao seu lado.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Horário e testemunho adjudicados pelo Mestre; origem dos ruídos e existência de ameaça não confirmadas. Terminal ainda pendente de instalação. Estado YAML, log de dados e auditoria de XP pendentes.
+
+
+## [1063] JOGADOR
+
+- Parece que agora tem pessoas capazes e que realmente vão cuidar das matas, Pomares e das águas e manter o equilíbrio e a produção, e isso é tudo que quero
+
+## [1064] MESTRE
+
+Lethárien sorri e observa a extensão do Vale.
+
+— E nós finalmente teremos alguém disposto a nos ouvir. Os antigos anões compreenderam que a prosperidade destas terras dependia do equilíbrio entre todos os seus habitantes. Espero que possamos recuperar isso juntos.
+
+Ssyraeth repousa a cabeça sobre uma das pedras da margem.
+
+— As águas serão bem cuidadas, meu amigo.
+
+**Sistema Administrativo:**
+
+— Guardião, a cooperação estabelecida com os habitantes de Barak-Zirak permitirá incorporar conhecimentos ambientais que não constam em nossos arquivos. Os construtos poderão executar os trabalhos sob orientação dos representantes locais, respeitando os limites acordados.
+
+— A recuperação das instalações produtivas continua em andamento. Quando estiver concluída, apresentarei um relatório consolidado de capacidade agrícola, pecuária e armazenamento.
+
+Lethárien volta-se para você.
+
+— Pretendo reunir minhas irmãs ainda hoje. Quando retornar ao Vale, espero que tenhamos boas notícias. Não precisa carregar sozinho toda a responsabilidade por este lugar, Eron.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h40.
+- **NPCs Presentes e Relação:** Lethárien e Ssyraeth (aliadas); vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Recuperação sustentável do Vale, formalização do conselho e investigação da instalação submersa.
+- **Eventos Cruciais Ocorridos:** Reafirmada a finalidade da administração compartilhada; recuperação produtiva em andamento; reunião das dríades prevista para hoje.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Horário e planos dos NPCs adjudicados pelo Mestre; reunião, terminal e relatório produtivo ainda não concluídos. Estado YAML, log de dados e auditoria de XP pendentes.
