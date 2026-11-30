@@ -2595,3 +2595,16 @@ day51_alda_inquiries:
   xp_provisional: 3925
   last_saved_turn: 1337
   transcription_commit: "b5ef53183d0947bdf2fe40e86bc84b40751cf2f9"
+
+
+day51_reunion_iria:
+  time: "09h05"
+  scene: "Posto da Vigília, Pouso das Três Fontes"
+  departure_alda: "Eron diz que cuidado nunca é demais; despede-se e segue ao posto."
+  iria: "Recebe Eron cordialmente; relata semanas relativamente tranquilas e deseja conversar sobre desdobramentos da investigação de Berric e Marek. Reúne documentos, mas ainda não comunica resultados. Pergunta como Eron está."
+  money: {gold: 153, silver: 7, copper: 2}
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1339
+  transcription_commit: "8a1f1aa672a37173550bdbeba6c8ae28e84fef8c"
