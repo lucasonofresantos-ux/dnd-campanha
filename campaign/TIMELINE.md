@@ -840,3 +840,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h05 — Posto da Vigília:** Eron despede-se de Alda e reencontra Iria, que deseja conversar sobre os desdobramentos de Berric e Marek. Documentos reunidos, resultados ainda não comunicados. Turnos 1338–1339.
+
+
+- **Dia 51, 09h08 — Posto da Vigília:** Iria informa recuperação do caderno de Berric, sete devedores identificados, recuperação parcial de ferramentas e cereais e registros no entreposto a leste. Marek deixou seu alojamento antes de ser preso, paradeiro desconhecido. Pagamentos anotados sem identificação dos pagadores; Iria oferece exame do caderno. Turnos 1340–1341.
