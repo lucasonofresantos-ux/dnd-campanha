@@ -9106,3 +9106,413 @@ O Sistema Central informa que são **19h55**. Sua próxima refeição e seu reco
 - **Linha de Missão Ativa:** Investigação do Grande Selamento e recuperação de Thoradin.
 - **Eventos Cruciais Ocorridos:** Hipótese de sabotagem interna levantada; produção de poções de cura autorizada; situação dos aliados verificada.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível | 3.650/6.500 XP provisórios.
+
+
+## [1232] JOGADOR
+
+- Bom muito bom, continue o trabalho e peça que analisem as runas e as matrizes atrás dessas discrepância e tente identificadas eu vou comer e dormir e acordar em 8 horas de sono vou para o café e me dá o relatório e inventario completo de todos os caminhos e como estamos e se conseguimos platina, e agradeça aos administradores e vou falar com eles assim que a balança estiver pronta, as porções da um olhada que acho que deve dar para produzir sem custo já que temos todos os materiais, boa noite
+
+## [1233] MESTRE
+
+— Ordens recebidas, Guardião. Os pesquisadores compararão as matrizes atuais com os projetos originais e os registros anteriores ao Grande Selamento. Nenhuma alteração experimental será realizada nos Caminhos ativos sem autorização.
+
+— Transmitirei seus agradecimentos a todos os administradores. Também verificaremos a disponibilidade dos ingredientes para fabricar as poções utilizando exclusivamente nossos próprios recursos.
+
+Às 22h, UM-019 serve sua última refeição. Você toma banho e se recolhe aos aposentos.
+
+---
+
+# Dia 46 — 06h00 | Refeitório do Guardião
+
+Após oito horas de sono, você desperta e segue para o café da manhã.
+
+UM-019 serve pão quente, ovos, queijo, frutas, mel e café. O Sistema Central apresenta o balanço solicitado.
+
+— Bom dia, Guardião. Temos novidades importantes, inclusive sobre a platina.
+
+## 1. Balanço geral de Thûn-Khazad
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Construtos operacionais</caption>
+      <title size="2xl">2.763</title>
+      <text color="success" size="sm">+24 unidades</text>
+    </grid-item>
+    <grid-item>
+      <caption>Caminhos recuperados</caption>
+      <title size="2xl">5/6</title>
+      <caption>Thoradin ainda selado</caption>
+    </grid-item>
+  </grid>
+  <divider/>
+  {#each [{n:"Salão dos Seis Caminhos",v:129,m:150},{n:"Khaz-Vardun — Oficina",v:444,m:561},{n:"Karak-Mith — Mina",v:438,m:609},{n:"Barak-Zirak — Vale",v:548,m:822},{n:"Dun-Khazâr — Lança",v:752,m:1200},{n:"Baraz-Khaz — Saber",v:432,m:432},{n:"Escolta pessoal",v:20,m:20}] as s}
+    <box gap={1}>
+      <row>
+        **{s.n}**
+        <spacer/>
+        <text tabularNums={true}>{s.v}/{s.m}</text>
+      </row>
+      <box height={3} radius="full" background="surface-tertiary" clip={true}>
+        <box width={`${s.v/s.m*100}%`} height="100%" background={s.v===s.m?"#35956B":"#B69B62"} radius="full"/>
+      </box>
+      <caption>{(100*s.v/s.m).toFixed(1).replace(".",",")}% {s.n.includes("Saber")?"do efetivo original":"da meta"}</caption>
+    </box>
+  {/each}
+  <divider/>
+  <caption>A meta anterior de 3.362 unidades não incluía Baraz-Khaz nem Thoradin. Nos territórios contemplados por ela, existem 2.331 unidades operacionais e faltam 1.031.</caption>
+</card>
+
+## 2. Inventário dos construtos por função
+
+| Especialização | Salão | Oficina | Mina | Vale | Lança | Saber |
+|---|---:|---:|---:|---:|---:|---:|
+| Administração e serviço | 21 | — | — | — | 48 | — |
+| Limpeza | 45 | 12 | 6 | 12 | — | 24 |
+| Manutenção | 12 | 118 | 108 | 114 | 128 | 60 |
+| Engenharia | 6 | 24 | 12 | 12 | 48 | 24 |
+| Fabricação industrial | — | 192 | — | — | — | — |
+| Extração mineral | — | — | 160 | — | — | — |
+| Logística e transporte | — | 48 | 80 | 64 | 112 | 24 |
+| Agricultura | — | — | — | 128 | — | — |
+| Pecuária | — | — | — | 52 | — | — |
+| Irrigação | — | — | — | 32 | — | — |
+| Processamento alimentar | — | — | — | 24 | — | — |
+| Monitoramento | — | — | 16 | 20 | — | — |
+| Cultivo e mudas adicionais | — | — | — | 36 | — | — |
+| Aquáticos recuperados | — | — | — | 4 | — | — |
+| Armamentos | — | — | — | — | 64 | — |
+| Medicina | — | — | — | — | 32 | 24 |
+| Bibliotecários | — | — | — | — | — | 72 |
+| Pesquisa arcana | — | — | — | — | — | 48 |
+| Alquimia | — | — | — | — | — | 36 |
+| Encantamento | — | — | — | — | — | 36 |
+| Inscrição rúnica | — | — | — | — | — | 36 |
+| Sentinelas | 45 | 50 | 56 | 50 | 240 | 48 |
+| Militares pesados | — | — | — | — | 80 | — |
+| **Total** | **129** | **444** | **438** | **548** | **752** | **432** |
+
+A escolta de vinte unidades é contabilizada separadamente.
+
+— A Oficina atingiu a meta de **192 construtos industriais**. Podemos agora direcionar a expansão principalmente às funções deficitárias, sem comprometer a capacidade produtiva.
+
+## 3. Karak-Mith — Inventário mineral
+
+Os administradores da Mina apresentam uma nova pesagem das reservas disponíveis. Os materiais já empregados nas obras não estão incluídos.
+
+| Material | Bruto | Beneficiado |
+|---|---:|---:|
+| Ferro | 220.000 kg | 25.100 kg |
+| Aço | — | 19.000 kg |
+| Cobre | 48.000 kg | 6.550 kg |
+| Bronze | — | 4.900 kg |
+| Estanho | 22.000 kg | 1.850 kg |
+| Carvão | 252.000 kg | — |
+| Prata | 7.400 kg | 430 kg |
+| Ouro | 3.700 kg | 190 kg |
+| Mithral | 990 kg | 318 kg |
+| Adamantina | 190 kg | 66 kg |
+| Cristais rúnicos | 1.500 kg | — |
+| **Total** | **555.780 kg** | **58.404 kg** |
+
+### Descoberta de platina
+
+<card gap={2}>
+  <row align="center">
+    <icon name="check-circle" color="success" size="xl"/>
+    <box gap={1}>
+      **Presença de platina confirmada**
+      <caption>Análise mineralógica preliminar</caption>
+    </box>
+  </row>
+  <divider/>
+  Duas das seis amostras encaminhadas ao laboratório de Baraz-Khaz apresentaram vestígios de platina.
+
+  Ainda não existe metal refinado disponível. Os engenheiros precisam delimitar o veio e determinar a concentração antes de iniciar sua exploração.
+</card>
+
+— Gharum e Thar'Gorun foram informados da descoberta. Qualquer ampliação das galerias respeitará os acordos de preservação elemental.
+
+### Inventário de pedras preciosas
+
+| Gema | Quantidade | Valor unitário | Valor total |
+|---|---:|---:|---:|
+| Ágata | 320 | 10 PO | 3.200 PO |
+| Jaspe | 180 | 50 PO | 9.000 PO |
+| Quartzo | 240 | 50 PO | 12.000 PO |
+| Ônix | 96 | 50 PO | 4.800 PO |
+| Ametista | 84 | 100 PO | 8.400 PO |
+| Granada | 62 | 100 PO | 6.200 PO |
+| Água-marinha | 24 | 500 PO | 12.000 PO |
+| Topázio | 18 | 500 PO | 9.000 PO |
+| Esmeralda | 12 | 1.000 PO | 12.000 PO |
+| Safira | 8 | 1.000 PO | 8.000 PO |
+| Rubi | 6 | 5.000 PO | 30.000 PO |
+| Diamante | 4 | 5.000 PO | 20.000 PO |
+| **Total** | **1.054** | — | **134.600 PO** |
+
+Inventário de gemas catalogadas, incluindo as reservas militares. Novas pedras ainda não classificadas não foram avaliadas.
+
+## 4. Khaz-Vardun — Oficina
+
+| Projeto | Situação |
+|---|---|
+| Infraestrutura conhecida | Operacional |
+| Construtos industriais | 192/192 |
+| Efetivo geral | 444/561 |
+| Fabricação desde último balanço | 24 unidades |
+| Meia armadura de mithral | Em fabricação |
+| Projeto do Manto Élfico | Localizado, aguardando encaminhamento |
+| Estoque de componentes rúnicos | Em classificação |
+| Ferramentas e peças de reposição | Disponíveis |
+
+Os novos construtos foram distribuídos em seis unidades para cada um dos seguintes territórios: Salão, Oficina, Mina e Vale.
+
+A meta industrial foi atingida; a expansão das demais especializações continua.
+
+## 5. Barak-Zirak — Vale
+
+<card gap={2}>
+  <caption>Reservas alimentares pesadas</caption>
+  <title size="2xl">16.912 kg</title>
+  <divider/>
+  {#each [{n:"Cereais",v:9500},{n:"Leguminosas",v:1920},{n:"Hortaliças",v:2600},{n:"Frutas frescas e secas",v:2390},{n:"Carnes e peixes conservados",v:322},{n:"Queijo e mel",v:180}] as a}
+    <box gap={1}>
+      <row>
+        {a.n}
+        <spacer/>
+        **{a.v.toLocaleString("pt-BR")} kg**
+      </row>
+      <box height={2} background="surface-tertiary" radius="full" clip={true}>
+        <box width={`${100*a.v/16912}%`} background="#799752" height="100%"/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+| Alimento | Estoque |
+|---|---:|
+| Trigo | 3.840 kg |
+| Cevada | 2.460 kg |
+| Aveia | 1.920 kg |
+| Centeio | 1.280 kg |
+| Feijão | 840 kg |
+| Ervilha | 620 kg |
+| Lentilha | 460 kg |
+| Hortaliças | 2.600 kg |
+| Frutas frescas | 2.050 kg |
+| Frutas secas | 340 kg |
+| Carne conservada | 190 kg |
+| Peixe conservado | 132 kg |
+| Queijo | 72 kg |
+| Mel | 108 kg |
+
+### Pecuária e montarias
+
+| Animal | Sob manejo | Selvagens observados* |
+|---|---:|---:|
+| Bovinos | 32 | 186 |
+| Ovinos | 84 | 312 |
+| Caprinos | 46 | 164 |
+| Suínos | 18 | 92 |
+| Aves | 126 | 380 |
+| Cavalos | 0 | 38 |
+| Pôneis | 0 | 24 |
+| Carneiros de montaria | 0 | 17 |
+
+<caption>* Último levantamento de fauna disponível; não constitui uma contagem atual de todos os animais selvagens.</caption>
+
+- Área cultivada: 96 hectares.
+- Pastagens manejadas: 74 hectares.
+- Pomares: 48 hectares.
+
+— Lethárien informa que os cavalos estão progressivamente mais habituados à presença dos construtos. Nenhum foi submetido a treinamento de montaria ainda.
+
+### Estação de cultivo profundo
+
+| Espécie | Último registro |
+|---|---:|
+| Alga prateada | 240 |
+| Lírio abissal | 36 |
+| Musgo de safira | 84 colônias |
+| Raiz de pérola | 48 |
+| Flor da corrente | 32 |
+| Erva do silêncio | 64 |
+| Coral rúnico vegetal | 18 colônias |
+| Lótus lunar | 12 |
+| Alga luminosa | 120 colônias |
+
+A recuperação da estação e dos postos hidrológicos continua sob supervisão de Ssyraeth. Os quatro construtos aquáticos restaurados já estão incluídos no efetivo do Vale. Os oito restantes ainda precisam ser conciliados com os registros físicos.
+
+## 6. Dun-Khazâr — Lança
+
+<grid columns={2}>
+  <grid-item>
+    <card gap={1}>
+      <caption>Guarnição territorial</caption>
+      <title size="xl">752</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>Armas, escudos e armaduras</caption>
+      <title size="xl">7.500</title>
+    </card>
+  </grid-item>
+</grid>
+
+### Arsenal
+
+| Equipamento | Quantidade |
+|---|---:|
+| Machados de batalha | 840 |
+| Martelos de guerra | 480 |
+| Lanças | 1.200 |
+| Espadas longas | 540 |
+| Adagas | 900 |
+| Bestas leves | 420 |
+| Bestas pesadas | 240 |
+| Escudos | 1.200 |
+| Cotas de malha | 600 |
+| Armaduras de placas | 360 |
+| Meias armaduras | 240 |
+| Bruneas | 300 |
+| Armaduras de couro batido | 180 |
+| Flechas | 18.600 |
+| Virotes | 38.400 |
+| Balistas | 24 |
+| Catapultas | 8 |
+| Kits de manutenção | 96 |
+| Kits de curandeiro | 42 |
+
+Do último inventário de conservação, 6.138 peças estavam preservadas e 1.362 necessitavam de manutenção. A contagem atualizada das peças reparadas ainda não foi concluída.
+
+### Tesouraria e reservas especiais
+
+| Recurso | Quantidade |
+|---|---:|
+| Peças de ouro | 12.000 |
+| Peças de prata | 24.000 |
+| Gemas de 50 PO | 40 |
+| Lingotes de mithral | 24 |
+| Lingotes de adamantina | 12 |
+| Poções de cura comuns | 24 |
+| Poções de cura maior | 8 |
+| Equipamentos potencialmente mágicos | 37 |
+| Volumes de engenharia | 12 |
+| Manuais de construtos | 6 |
+| Insígnias legionárias | 6 |
+| Estandartes | 1 |
+| Chaves rúnicas | 4 |
+
+Os lingotes e as gemas já estão incluídos nos inventários gerais de materiais. Não são reservas adicionais.
+
+### Defesa geral dos territórios
+
+| Unidade militar | Quantidade |
+|---|---:|
+| Sentinelas convencionais | 493 |
+| Guardiões da Fortaleza | 16 |
+| Bastiões rúnicos | 32 |
+| Artilheiros rúnicos | 24 |
+| Colossos de engenharia | 24 |
+| **Total** | **589** |
+
+Inclui a escolta do Guardião e as 48 sentinelas recuperadas de Baraz-Khaz.
+
+## 7. Baraz-Khaz — Saber
+
+| Instalação | Quantidade | Estado |
+|---|---:|---|
+| Grande Biblioteca | 1 | Operacional |
+| Arquivos especializados | 8 | Operacionais |
+| Laboratórios arcanos | 12 | Operacionais |
+| Laboratórios alquímicos | 8 | Operacionais |
+| Oficinas de encantamento | 6 | Operacionais |
+| Oficinas rúnicas | 6 | Operacionais |
+| Centros de ensino | 4 | Operacionais |
+| Centros de pesquisa elemental | 3 | Operacionais |
+| Observatórios | 2 | Operacionais |
+| Centros de cura | 2 | Operacionais |
+| Cofres de artefatos | 4 | Operacionais |
+| Jardins medicinais | 3 | Operacionais |
+
+### Artefatos catalogados
+
+| Artefato | Quantidade |
+|---|---:|
+| Esfera de Ressonância Espacial | 1 |
+| Lentes de Análise Rúnica | 3 |
+| Placas Matrizes de Encantamento | 6 |
+| Recipiente de Contenção Arcana | 1 |
+
+O recipiente permanece lacrado. A identificação individual dos demais conteúdos do acervo continua pendente.
+
+### Produção de poções de cura
+
+— Sua observação estava correta, Guardião. Encontramos os ingredientes necessários nos estoques e jardins medicinais.
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Poções fabricadas nesta noite</caption>
+      <title size="2xl" color="success">6</title>
+    </grid-item>
+    <grid-item>
+      <caption>Desembolso em moedas</caption>
+      <title size="2xl">0 PO</title>
+    </grid-item>
+    <grid-item>
+      <caption>Reserva geral de poções comuns</caption>
+      <title size="xl">30</title>
+    </grid-item>
+    <grid-item>
+      <caption>Reserva de poções de cura maior</caption>
+      <title size="xl">8</title>
+    </grid-item>
+  </grid>
+</card>
+
+Pelas regras de 2024, cada poção comum utiliza ingredientes equivalentes a 25 PO e oito horas de trabalho. Como possuímos os ingredientes, não precisamos comprá-los, embora sejam consumidos na fabricação. <Cite ref="turn197161search0"/>
+
+Os seis especialistas concluíram o primeiro lote utilizando 150 PO em valor equivalente de insumos próprios. A produção continuará conforme a disponibilidade de ingredientes.
+
+### Investigação das matrizes rúnicas
+
+— Temos um resultado preliminar, Guardião.
+
+Os pesquisadores identificaram que algumas configurações registradas nas últimas verificações históricas diferem dos projetos originais de estabilização espacial.
+
+Entretanto, ainda não foi possível estabelecer se as diferenças correspondem a modificações autorizadas, tentativas de reparação, sabotagem ou efeitos de outra anomalia mágica.
+
+Os especialistas solicitam mais tempo para reconstruir a sequência das alterações e localizar suas autorizações administrativas.
+
+## 8. Salão e Thoradin
+
+| Setor | Situação |
+|---|---|
+| Administração central | Operacional |
+| Forja e distribuição central | Operacionais |
+| Aposentos e refeitório | Operacionais |
+| Camuflagem dos acessos conhecidos | Mantida |
+| Escolta pessoal | 20 unidades |
+| Thoradin — Porto | Selado |
+| Inventário do Porto | Desconhecido |
+
+— Todos os administradores receberam seus agradecimentos. Estão disponíveis para conversar quando desejar.
+
+O Sistema Central conclui a apresentação.
+
+— Guardião, o balanço dos territórios conhecidos está pronto. Não recebemos alertas urgentes durante seu repouso. Seus aliados permanecem bem, e agora temos confirmação da presença de platina nas amostras da Mina.
+
+**Horário atual: Dia 46, 06h30. Próxima refeição às 09h00.**
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos.
+- **NPCs Presentes e Relação:** UM-019, Sistema Central e escolta; administradores disponíveis para reunião.
+- **Linha de Missão Ativa:** Investigar o Grande Selamento, analisar as matrizes e recuperar Thoradin.
+- **Eventos Cruciais Ocorridos:** Balanço apresentado; 2.763 construtos operacionais; vestígios de platina confirmados; seis poções fabricadas com recursos próprios.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível | 3.650/6.500 XP provisórios.

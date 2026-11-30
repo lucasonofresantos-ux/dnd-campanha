@@ -310,3 +310,5 @@
 - [1228–1229] Dia45 10h20–19h30. Sessão 0002, ERON-RIVER-ASTERION-001. Investigação histórica e técnica, relatório ausente localizado, pista Thoradin, projeto do Manto Élfico e quatro cofres; +100XP. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1230–1231] Dia45 19h55. Sessão 0002, ERON-RIVER-ASTERION-001. Hipótese de sabotagem, lote inicial de seis poções de cura autorizado, relatos dos aliados da Mina e Vale. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1232–1233] Dia45 noite–Dia46 06h30. Sessão 0002, ERON-RIVER-ASTERION-001. Balanço territorial, 2763 construtos, novos estoques pesados, vestígios de platina, seis poções produzidas, análise rúnica preliminar, oito horas de sono. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

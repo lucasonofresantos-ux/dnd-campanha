@@ -1605,3 +1605,49 @@ day45_evening_ally_report_and_potions:
   thoradin_path: sealed
   previous_roll_audit: "Oito expressões de [1229] não possuem chamada Python comprovada; certificação corrigida append-only, sem alterar narrativa e XP provisório."
   adjudication: "Relatos remotos narrativos, sem inspeção direta ou novo censo. Seis especialistas habilitados em herbalismo dentre efetivo existente; não são novas unidades. Nenhuma poção produzida ainda, débito de insumos pendente. Nenhuma rolagem nesta interação."
+
+
+day46_consolidated_census:
+  time: "06h30"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  sleep: {start: "Dia45 22h00", end: "Dia46 06h00", hours: 8, new_long_rest_benefits: false, previous_long_rest_end: "Dia45 10h00"}
+  meals: {last_evening: "22h00", breakfast: "06h00", next: "09h00"}
+  routine: "Refeições a cada três horas enquanto acordado; recolhimento às22h; despertar após8h conforme ordem atual."
+  administrators_thanked: true
+  meeting_pending: true
+  active: {hall: 129, workshop: 444, mine: 438, valley: 548, lance: 752, saber: 432, escort: 20, total: 2763}
+  prior_target_scope: {target: 3362, current: 2331, gap: 1031, excludes: ["Saber", "Porto"]}
+  new_fabrication: {hall_cleaning: 6, workshop_industrial: 6, mine_maintenance: 6, valley_light: 6, total: 24}
+  functions:
+    hall: {administration_service: 21, cleaning: 45, maintenance: 12, engineering: 6, sentinels: 45}
+    workshop: {industrial: 192, maintenance: 118, engineering: 24, logistics: 48, cleaning: 12, sentinels: 50}
+    mine: {extraction: 160, maintenance: 108, engineering: 12, logistics: 80, monitoring: 16, cleaning: 6, sentinels: 56}
+    valley: {agriculture: 128, livestock: 52, maintenance: 114, engineering: 12, irrigation: 32, logistics: 64, processing: 24, monitoring: 20, cleaning: 12, additional_light_cultivation: 36, aquatic_restored: 4, sentinels: 50}
+    lance: {administration_service: 48, maintenance: 128, engineering: 48, logistics: 112, armaments: 64, medical: 32, sentinels: 240, heavy: 80}
+    saber: {archivists: 72, arcane_research: 48, alchemy: 36, enchanting: 36, runes: 36, engineering: 24, medical: 24, maintenance: 60, logistics: 24, cleaning: 24, sentinels: 48}
+  raw_kg: {iron_ore: 220000, copper_ore: 48000, tin_ore: 22000, coal: 252000, silver_ore: 7400, gold_ore: 3700, mithral: 990, adamantine: 190, runic_crystals: 1500, total: 555780}
+  refined_available_kg: {iron: 25100, steel: 19000, copper: 6550, bronze: 4900, tin: 1850, silver: 430, gold: 190, mithral: 318, adamantine: 66, total: 58404}
+  platinum: {samples_analyzed: 6, samples_positive_trace: 2, refined_stock_kg: 0, exploitable_deposit_confirmed: false, next: "Delimitar ocorrência, concentração e viabilidade com respeito a acordos elementais."}
+  gems: {agate: 320, jasper: 180, quartz: 240, onyx: 96, amethyst: 84, garnet: 62, aquamarine: 24, topaz: 18, emerald: 12, sapphire: 8, ruby: 6, diamond: 4, count: 1054, value_gp: 134600}
+  gem_count_correction: "Dia40 total declarado1144 incorreto; soma correta1054; já apresentado corrigido Dia41."
+  food_kg: {wheat: 3840, barley: 2460, oats: 1920, rye: 1280, beans: 840, peas: 620, lentils: 460, vegetables: 2600, fresh_fruit: 2050, dried_fruit: 340, preserved_meat: 190, preserved_fish: 132, cheese: 72, honey: 108, total: 16912}
+  livestock_managed: {cattle: 32, sheep: 84, goats: 46, pigs: 18, poultry: 126, horses: 0, ponies: 0, riding_rams: 0}
+  wildlife_counts_reference: "Dia40; sem novo levantamento"
+  botanical_inventory_reference: "Dia40; contagem física e oito aquáticos restantes pendentes"
+  military_inventory_reference: "Dia39–40; conservação atualizada pendente"
+  military_total: {sentinels: 493, fortress_guardians: 16, runic_bastions: 32, runic_artillery: 24, engineering_colossi: 24, total: 589}
+  coins_territorial: {gold: 12000, silver: 24000}
+  potion_production: {new_common: 6, total_common: 30, total_greater: 8, common_in_lance: 24, common_in_saber: 6, specialists: 6, hours_per_unit: 8, material_gp_equivalent_consumed: 150, external_coin_cost: 0, personal_cost: 0, recipe_materials_found: true, ongoing: true, source: "https://www.dndbeyond.com/sources/dnd/br-2024/equipment"}
+  rune_research: {ordered: true, preliminary: "Registros históricos de algumas configurações divergem dos projetos originais de estabilização espacial.", cause_confirmed: false, authorization_chain_reconstruction: pending, experimental_modifications_authorized: false}
+  mithral_half_plate: in_progress
+  cloak_plan: located_not_sent_to_workshop
+  urgent_alerts: none_reported
+  inventory_gaps: ["Thoradin inacessível", "Componentes e ferramentas sem contagem individual", "Gemas novas sem classificação", "Fauna selvagem não recenseada", "Conservação militar atual pendente", "Acervo e artefatos não integralmente catalogados", "Matrículas e fluxos históricos ainda não reconciliados"]
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: true
+  xp_provisional: 3650
+  baraz_khaz_path: open
+  thoradin_path: sealed
+  adjudication: "Sono Dia45 22h–Dia46 06h, oito horas reais de campanha conforme pedido. Último descanso longo mecânico Dia45 10h; novo benefício não creditado por intervalo mínimo de 16h antes de iniciar outro descanso longo. Recursos já completos. Novos quantitativos de censo e estoques pesados, progresso dos NPCs e resultados preliminares de laboratório são adjudicações narrativas do Mestre, sem dados. Censo físico novo não equivale a conciliação histórica de todas as entradas e saídas. Inventário de Thoradin inacessível; registros antigos de fauna, conservação militar e estação aquática não atualizados. Sem confirmação de jazida economicamente explorável ou sabotagem. Interpretado balança como balanço administrativo."
