@@ -631,3 +631,28 @@ day40_dive_ready:
   immersion_started: false
   guide: Ssyraeth
   escort_location: shore
+
+day40_sync_checkpoint:
+  time: "14h30"
+  scene: "Margem do reservatório de Barak-Zirak"
+  guide: Ssyraeth
+  helmet_attuned: true
+  helmet_source: "Ghosts of Saltmarsh (2019), item legado aprovado para uso pela autorização atual"
+  helmet_swim_ft: 30
+  helmet_darkvision_ft: 60
+  helmet_underwater_breathing: true
+  helmet_custody: "Em uso por Eron, patrimônio do Vale; outro exemplar permanece na estação."
+  immersion_started: false
+  hp: 39
+  max_hp: 39
+  ac: 16
+  xp_provisional: 3300
+  gem_count_corrected: 1054
+  gem_value_gp: 134600
+  food_total_kg: 16014
+  raw_total_kg: 542424
+  active_constructs: 2183
+  target_constructs: 3362
+  unverified_roll_corrections_appended: 38
+  literal_transcript_gaps_pending: true
+  historical_inventory_and_xp_audit_pending: true
