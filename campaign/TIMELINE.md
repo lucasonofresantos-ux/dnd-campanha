@@ -825,3 +825,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 04h12–06h50:** Eron pede ao Sistema que avise os aliados quando disponíveis. Sai de Veyra discretamente e chega ao Pouso das Três Fontes, 27 dias após sua partida anterior. Dados naturais do jogador: Furtividade19+9=28, Sobrevivência20+5=25, Percepção18+7=25. Sem vigias ou seguidores identificados, entrada selada e camuflada, nenhuma trilha identificável até ela. Carga intacta. Turnos 1328–1329.
+
+
+- **Dia 51, 07h00–08h45 — Três Fontes:** Eron vende primeiro a Alda (33PP), depois Durnak (8PP), Bram (48PP), moradores (12PP), Belda (49PP) e Nessa (3PP). Receita 153PP, saldo pessoal 136PO4PP2PC → 151PO7PP2PC. Vendidos 46 kg de corço, 3,6 kg de lebre, oito peles e lotes secundários; restam 2 kg de corço e partes não vendidas. Alda e Durnak pedem conversa posterior. Nenhuma rolagem, dano ou XP. Turnos 1330–1331.
