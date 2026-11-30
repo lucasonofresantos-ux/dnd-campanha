@@ -4901,3 +4901,85 @@ Continue
 ## [1093] MESTRE — REGISTRO ESTRUTURADO, TRANSCRIÇÃO INTEGRAL PENDENTE
 
 Dia35 06h35. Diagnóstico remoto de Dun-Khazâr apresentado durante café da manhã. Caminho selado, autoridade reconhecida. Infraestrutura: energia71, estrutura88, fortificações86, portões79, defesa43, quartéis82, arsenais76, oficinas65, enfermarias58, transporte61, comunicação46, arquivos91. Média 70,5%. Inventário 768 originais: 112 ativos, 304 repouso, 208 avariados, 144 incomunicáveis. Especialidades ativos/originais: sentinelas40/240, apoio pesado8/96, manutenção24/128, engenharia8/48, logística16/112, armamentos8/64, apoio médico4/32, serviço4/48. Atividades desconhecidas: arsenal inferior (energia intermitente), fortificação norte (movimentação), galerias profundas (vibrações e sensores incomunicáveis). Sem ameaça detectada na recepção, sem confirmação de anões. Arquivos militares indexados, conteúdo integral não consultado. Recomendada recuperação da identificação de aliados e segurança antes da abertura, energia, defesas, construtos e investigação. Nenhuma rolagem. Registro estruturado, não transcrição literal da resposta. Decisões narrativas homebrew do Mestre.
+
+
+## [1094] JOGADOR
+
+- Obrigado pelo café
+- Pode trazer os construtors de Barak-Zirak e os engenheiros e os que achar necessário e claro as sentinelas vão junto abra o caminho vou seguir a recomendação
+
+Aqui volto a rotina de novo, trabalho como durmo
+
+## [1095] MESTRE
+
+— Disponha, Guardião — responde UM-019.
+
+O Sistema Central registra suas determinações.
+
+— Solicitarei reforços de Barak-Zirak em quantidade suficiente para auxiliar na recuperação de Dun-Khazâr, sem comprometer os trabalhos dos administradores do Vale. Também mobilizarei engenheiros especializados de Khaz-Vardun.
+
+## Dia 35 — 07h00 | Mobilização
+
+| Unidades mobilizadas | Quantidade | Origem |
+|---|---:|---|
+| Construção e manutenção | 24 | Barak-Zirak |
+| Engenharia rúnica | 4 | Khaz-Vardun |
+| Engenharia estrutural | 4 | Khaz-Vardun |
+| Engenharia mecânica | 4 | Khaz-Vardun |
+| Sentinelas de escolta | 20 | Salão |
+| **Total** | **56** | |
+
+Os construtos apresentam-se diante do Caminho da Lança, transportando ferramentas, materiais de reposição e instrumentos de diagnóstico.
+
+— Guardião, manteremos a rotina de recuperação, com refeições regulares e descanso noturno. As equipes continuarão os trabalhos autorizados durante sua ausência.
+
+## 07h15 | Abertura de Dun-Khazâr
+
+Antes de liberar a passagem, o Sistema transmite a identificação do Guardião e dos 56 construtos mobilizados aos dispositivos de segurança da câmara de recepção. Os mecanismos locais reconhecem as credenciais, embora a identificação nos setores mais distantes ainda permaneça comprometida.
+
+A enorme porta de pedra começa a se mover, revelando o corredor rúnico de cinquenta metros.
+
+<AsyncImage query="dark fantasy ancient dwarven underground military fortress entrance monumental stone pillars bronze gates banners underground mountain stronghold" aspectRatio="16:9"/>
+
+Ao atravessar o Caminho, você chega a um amplo salão militar. Colunas maciças sustentam o teto abobadado, enquanto estátuas de guerreiros anões ladeiam a entrada. Estandartes antigos, desbotados pelo tempo, permanecem suspensos sobre os corredores.
+
+Oito sentinelas locais encontram-se posicionadas na câmara de recepção. Ao reconhecerem sua autoridade, abaixam suas armas.
+
+— Guardião reconhecido. Aguardando ordens.
+
+## 07h25 | Início da recuperação
+
+| Prioridade | Serviço | Situação |
+|---:|---|---|
+| 1 | Identificação de aliados | Parcial |
+| 2 | Câmara de recepção e Caminho | Acesso estabelecido |
+| 3 | Distribuição energética | 71% |
+| 4 | Defesas automatizadas | 43% |
+| 5 | Reativação dos construtos | 304 pendentes |
+| 6 | Reparação dos construtos | 208 pendentes |
+| 7 | Investigação das anomalias | 3 setores |
+| 8 | Localização dos incomunicáveis | 144 pendentes |
+| 9 | Infraestrutura militar | A recuperar |
+
+Os engenheiros começam a inspecionar os circuitos de identificação, enquanto as equipes de manutenção organizam os materiais. Suas vinte sentinelas permanecem próximas.
+
+— Guardião, recomendo começarmos pela recuperação integral do sistema de identificação de aliados. Isso reduzirá o risco de sermos confundidos com invasores pelas antigas defesas.
+
+<card gap={2}>
+  **Primeiro teste — Inteligência (Arcanismo)**
+  <title size="2xl">2d20kh1 + 6</title>
+  <caption>Vantagem pelo auxílio dos engenheiros. Orientação disponível: +1d4.</caption>
+</card>
+
+A rotina será retomada com almoço às 12h, jantar às 20h e descanso às 22h, salvo imprevistos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Câmara de recepção de Dun-Khazâr, Dia 35, 07h25.
+- **NPCs Presentes e Relação:** Sistema Administrativo, 20 sentinelas de escolta, 36 reforços técnicos e oito sentinelas locais, cooperativos.
+- **Linha de Missão Ativa:** Recuperação da Lança.
+- **Eventos Cruciais Ocorridos:** Quarto Caminho aberto; reforços transferidos temporariamente; identificação local confirmada; recuperação geral ainda pendente.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhum dado lançado; aguardando teste ou autorização. Efetivo de reforços, horário e rotina adjudicados pelo Mestre; transferências não aumentam o total geral. Lacunas de transcrição anteriores e auditorias permanecem pendentes.
