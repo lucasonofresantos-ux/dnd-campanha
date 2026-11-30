@@ -6675,3 +6675,37 @@ Gharum solta uma risada grave, semelhante ao atrito de duas grandes pedras.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Hábitos individuais dos NPCs definidos narrativamente para o cenário; não constituem regras gerais para todas as criaturas dessas espécies. Experimentos ainda não realizados; nenhum consumo de estoque ou ganho de produção contabilizado.
+
+
+## [1168] JOGADOR
+
+- Sintam se avontade e curiosidade mesmo ssyraeth eu sei que come peixe, tava curioso para saber oque vocês se alimentam, mas quem quiser comer pode comer vamos por algo no estômago
+
+## [1169] MESTRE
+
+## Dia 40 — 17h30 | Jantar à margem do reservatório
+
+— Então aceito um peixe — responde Ssyraeth, aproximando a cabeça da margem. — Embora normalmente prefira capturá-los eu mesma.
+
+Os construtos servem peixe assado com ervas, pão fresco, legumes cozidos, queijo, frutas e mel. Lethárien acomoda-se sobre uma raiz de Tharandor e experimenta um pedaço de pão com mel. Gharum e Thar'Gorun permanecem junto ao grupo, apreciando a companhia.
+
+— Sabe, Eron — comenta Gharum —, durante muito tempo conhecemos apenas as profundezas da Mina. É agradável descobrir que existem outros lugares onde somos bem recebidos.
+
+— E ninguém precisa deixar sua casa para sempre — acrescenta Tharandor. — Podemos visitar uns aos outros. Há muito que a montanha pode ensinar à floresta, assim como a floresta pode ensinar à montanha.
+
+Ssyraeth termina seu peixe e repousa junto à margem.
+
+— Quando voltarmos a mergulhar, quero mostrar-lhe a outra extremidade do reservatório. Existem ruínas por lá que ainda não visitamos.
+
+O jantar prossegue tranquilamente, acompanhado pelo som das águas e pelas conversas entre seus amigos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 17h30.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, aliados; escolta de 20 construtos.
+- **Linha de Missão Ativa:** Recuperação territorial; diagnóstico de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Jantar entre aliados; Ssyraeth relata outras ruínas no reservatório.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem. Cardápio e relato das ruínas definidos pelo Mestre; ruínas não inspecionadas. Consumo alimentar ainda não quantificado no balanço territorial.
