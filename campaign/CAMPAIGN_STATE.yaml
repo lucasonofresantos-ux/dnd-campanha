@@ -2231,3 +2231,19 @@ day50_vaeltharion_friendship_toast:
   xp_provisional: 3925
   last_saved_turn: 1293
   transcription_commit: "a62cf50845237d91d0f8e866ceee350ab3fa67f9"
+
+
+day50_vaeltharion_travel_offer:
+  time: "15h02"
+  scene: "Margem do reservatório de Barak-Zirak"
+  relationship: "Eron reafirma amizade, convite para visitas e auxílio mútuo."
+  travel_offer: "Vaeltharion sugere transporte aéreo para futura viagem familiar; nenhum destino, data ou compromisso definido."
+  system: "Oferece relatório certificando voo e sopro, sem emissão solicitada."
+  equipment: "Armas e aljava ainda na relva."
+  meal_15h: "Servida, consumo não confirmado."
+  additional_stock_withdrawals: false
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1295
+  transcription_commit: "336e40b1238ac76506e74e98d511e9700461b5b7"
