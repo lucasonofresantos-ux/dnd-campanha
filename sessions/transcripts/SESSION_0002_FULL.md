@@ -5874,3 +5874,43 @@ Ssyraeth acompanha a preparação.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem realizada. Imersão e sintonização ainda não realizadas; equipamento legado pendente de aprovação.
+
+
+## [1134] JOGADOR
+
+- Deixa só eu almoçar primeiro aí depois já vamos mergulhar
+
+## [1135] MESTRE
+
+— Claro, Eron. Não temos pressa. O lago não vai sair daqui — responde Ssyraeth, mergulhando tranquilamente.
+
+Você termina seu almoço à margem do reservatório, aproveitando o peixe assado, as batatas e as frutas frescas. Gharum continua conversando com Tharandor, enquanto Lethárien explica a Thar'Gorun como as árvores absorvem nutrientes do solo.
+
+## Dia 40 — 13h30 | Preparação para o mergulho
+
+Após a refeição, os construtos disponibilizam um dos capacetes de ação subaquática para sua utilização. Você dedica uma hora à sintonização do equipamento, enquanto as unidades de manutenção providenciam uma corda em boas condições.
+
+**Propriedades do capacete:**
+- Respiração subaquática.
+- Visão no escuro de 18 metros.
+- Deslocamento de natação igual ao deslocamento de caminhada.
+- Requer sintonização.
+
+## 14h30 | Margem do reservatório
+
+Ssyraeth aproxima-se das águas rasas.
+
+— Entre devagar, meu amigo. Experimente respirar debaixo d'água antes de seguirmos para as profundezas. Quero que esteja confortável.
+
+Suas sentinelas permanecem na margem, acompanhando a preparação.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 14h30.
+- **NPCs Presentes e Relação:** Ssyraeth, amigo e guia; escolta e demais aliados na superfície.
+- **Linha de Missão Ativa:** Exploração subaquática e diagnóstico de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Almoço concluído; preparação e sintonização do capacete.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem. Interpretei a autorização de mergulho como autorização para preparar e sintonizar o capacete legado; adoção definitiva da fonte de 2019 ainda não expressamente aprovada. Imersão ainda não iniciada. Propriedades apresentadas provisoriamente, sem nova consulta externa.
