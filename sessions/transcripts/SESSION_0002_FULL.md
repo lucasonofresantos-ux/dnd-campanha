@@ -12977,3 +12977,44 @@ Durnak respira profundamente, tentando conter a enxurrada de perguntas.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1360] JOGADOR
+
+- Eu encontrei por acidente e sou o último descente dos barba de cobre e portando herdeiro da linhagem dos guardiões e reativei os 6 caminhos e infelizmente não haviam mais anões lá, estava fechado a 3 milenios
+
+## [1361] MESTRE
+
+### Dia 51 — 09h57 | Sala reservada da ferraria
+
+— Barba de Cobre...
+
+Durnak repete o nome lentamente. Seus olhos se arregalam.
+
+— Três milênios, Eron? Três milênios com as portas fechadas?
+
+O anão se recosta no banco, olhando para o chão. A notícia de que nenhum anão foi encontrado parece pesar mais do que a descoberta em si.
+
+— Pelos ancestrais... Quantas famílias desapareceram? Quantos mestres, guerreiros e artesãos? O que poderia levar um povo inteiro a abandonar seus próprios salões?
+
+Ele permanece em silêncio por alguns segundos antes de erguer novamente a cabeça.
+
+— Então Gruner lhe transmitiu uma herança muito maior do que imaginava. E agora você carrega a responsabilidade dos antigos Guardiões.
+
+Durnak olha na direção da porta fechada.
+
+— Agora compreendo por que deseja registrar toda a serra. Não está interessado simplesmente em possuir terras. Está tentando proteger aquele lugar.
+
+— Mas quando diz que reativou os seis caminhos... Está me dizendo que as antigas forjas, oficinas e máquinas ainda funcionam? Depois de três mil anos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada da ferraria de Durnak, Dia 51, 09h57.
+- **NPCs Presentes e Relação:** Durnak — amigo, sob juramento de confidencialidade.
+- **Linha de Missão Ativa:** Proteção territorial do Veyra e investigação de Marek.
+- **Eventos Cruciais Ocorridos:** Durnak informado sobre a herança dos Barba de Cobre, os Guardiões, a reativação dos seis caminhos e a ausência dos antigos anões.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
