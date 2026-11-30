@@ -12682,3 +12682,42 @@ Ele larga o martelo e limpa as mãos no avental.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1346] JOGADOR
+
+- Até o almoço estou disponível, oque tem para mim?
+
+## [1347] MESTRE
+
+### Dia 51 — 09h36 | Ferraria de Durnak
+
+— Até o almoço? Dá tempo de fazer alguma coisa.
+
+Durnak conduz você até uma bancada, onde estão algumas peças de ferro, ferramentas desgastadas e duas braçadeiras de eixo de carroça.
+
+— Desde que terminamos aquela estrada, o movimento aumentou bastante. Mais carroças, mais ferraduras, mais ferramentas quebradas. Não estou reclamando, claro, mas estou ficando atrasado com as encomendas.
+
+Ele aponta para as peças.
+
+— Preciso recuperar essas duas braçadeiras e fabricar seis dobradiças reforçadas para um armazém. Pago **3 peças de ouro** pelo serviço. Acho que conseguimos terminar antes do almoço, trabalhando juntos.
+
+Depois, retira debaixo da bancada uma pequena caixa de madeira contendo fragmentos metálicos, um deles acinzentado e ligeiramente azulado.
+
+— Agora, isso aqui é outra coisa. Um mercador trouxe esses fragmentos há uns dez dias. Disse que vieram de uma escavação ao norte. Não consegui identificar esse metal azulado. Pensei que você gostaria de dar uma olhada antes que eu tente fundi-lo.
+
+Ele empurra a caixa na sua direção.
+
+— O que me diz?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Ferraria de Durnak, Dia 51, 09h36.
+- **NPCs Presentes e Relação:** Durnak — amigo e parceiro profissional.
+- **Linha de Missão Ativa:** Iria investiga os pagamentos a Marek.
+- **Eventos Cruciais Ocorridos:** Oferta de trabalho por 3 PO e apresentação de fragmentos metálicos desconhecidos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
