@@ -2662,3 +2662,19 @@ day51_iria_delegation_and_forge:
   adjudication: "Deslocamento até ferraria interpretado como próxima ação declarada; horário estimado; nenhuma rolagem necessária."
   last_saved_turn: 1345
   transcription_commit: "4b29b7bdef16a435a5498ba0d939df4d9e13a165"
+
+
+day51_durnak_work_and_metal:
+  time: "09h36"
+  scene: "Ferraria de Durnak, Pouso das Três Fontes"
+  work_offer: "Recuperar duas braçadeiras de eixo e fabricar seis dobradiças reforçadas para armazém, junto a Durnak, por 3 PO; previsão antes do almoço, sem garantia; não aceito ainda."
+  metal: "Caixa com fragmentos metálicos, um acinzentado e ligeiramente azulado. Segundo Durnak, mercador trouxe há cerca de dez dias, alegando escavação ao norte. Identidade e origem não verificadas; não examinado, não transferido."
+  iria: "Interrogatório de Berric delegado; sem resultado informado."
+  money: {gold: 153, silver: 7, copper: 2}
+  resources: "PV39/39, CA16, slots2/2, inspiração disponível."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  adjudication: "Novas ofertas e relato de NPC estabelecidos pelo Mestre; nenhuma rolagem necessária."
+  last_saved_turn: 1347
+  transcription_commit: "122360633c1f2193f9b4a9e4bab862417e03d732"
