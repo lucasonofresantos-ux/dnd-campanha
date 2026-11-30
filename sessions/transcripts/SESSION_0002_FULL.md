@@ -3000,3 +3000,48 @@ Após uma breve pausa, o Sistema acrescenta:
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Dimensões estimadas adjudicadas pelo Mestre como leituras parciais dos sensores; não constituem identificação de espécie. YAML e auditorias anteriores pendentes.
+
+## [1017] JOGADOR
+
+- Eu vou para o pomar, vou chamar eles sem entrar no pomar
+
+Percepção 20
+
+- Bom dia tem alguém que possa me responder por favor?!
+
+## [1018] MESTRE
+
+## Dia 34 — 11h05 | Limite do antigo pomar oriental
+
+As antigas macieiras e pereiras cresceram livremente durante gerações. Seus galhos entrelaçados formam uma cobertura densa, sob a qual crescem samambaias, flores silvestres e arbustos carregados de frutos.
+
+Você permanece do lado de fora e chama pelos habitantes.
+
+**Percepção: 20 natural +7 = 27.**
+
+Antes mesmo de receber uma resposta, você identifica cinco figuras entre as árvores. Três estão parcialmente ocultas atrás dos troncos, uma observa de um galho elevado e outra se aproxima lentamente.
+
+A princípio, parece uma mulher élfica. Entretanto, sua pele apresenta tonalidades semelhantes às da casca das árvores, seus cabelos possuem folhas entrelaçadas e seus olhos são de um verde intenso.
+
+Pelo que consegue observar, nenhuma das figuras empunha armas.
+
+A criatura para a aproximadamente doze metros de você, sem abandonar a proteção das árvores, e responde em um élfico de sotaque incomum:
+
+— Bom dia, estrangeiro. Podemos ouvi-lo.
+
+Ela observa suas sentinelas ao longe e depois volta os olhos para você.
+
+— Faz muito tempo que não vemos alguém de carne chegar pelo antigo Caminho. As máquinas voltaram a despertar e a água voltou a correr pelos canais.
+
+— Foi você quem fez isso? Quem é você e o que deseja de nosso bosque?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Limite do pomar oriental, Barak-Zirak, Dia 34, 11h05.
+- **NPCs Presentes e Relação:** Cinco figuras humanoides de natureza desconhecida, cautelosas; vinte sentinelas de escolta ao longe.
+- **Linha de Missão Ativa:** Primeiro contato com os habitantes do pomar.
+- **Eventos Cruciais Ocorridos:** Contato verbal estabelecido em élfico, sem invasão do bosque.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Dado 20 interpretado como face natural informada pelo jogador, sem nova rolagem. Distância da escolta e tempo de deslocamento adjudicados pelo Mestre. YAML e auditoria anterior pendentes.
