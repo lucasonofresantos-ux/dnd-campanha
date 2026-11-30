@@ -997,3 +997,20 @@ day40_strategic_reflection:
   spell_slots_level_1: 2
   heroic_inspiration_available: false
   xp_provisional: 3300
+
+day40_sealing_hypotheses_discussion:
+  time: "18h15 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  player_hypotheses: ["Ameaça extremamente poderosa", "Conflito interno", "Ambição de utilizar os Caminhos para conquista"]
+  hypotheses_confirmed: false
+  sealing_cause: unknown
+  ssyraeth_hydrological_archive_support: reaffirmed
+  external_access_policy: sealed_camouflaged
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
