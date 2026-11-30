@@ -870,3 +870,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h56 — Sala reservada da ferraria:** Eron confirma a Durnak que encontrou o lugar das lendas anãs. Durnak manifesta surpresa e emoção, pergunta sobre o Salão e seus habitantes e pede relato desde o começo. Demais segredos não revelados; nenhum teste ou alteração de recursos. Turnos 1358–1359.
+
+
+- **Dia 51, 09h57 — Sala reservada da ferraria:** Eron informa Durnak sobre herança dos Barba de Cobre, Guardiões, descoberta acidental, seis caminhos reativados, três milênios de selamento e ausência de anões encontrados. Durnak manifesta pesar e pergunta sobre funcionamento das instalações. Sem testes ou alterações de recursos. Turnos 1360–1361.
