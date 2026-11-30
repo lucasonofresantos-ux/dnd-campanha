@@ -16069,3 +16069,55 @@ Ela pega a pena para registrar a ordem de serviço.
 - **Crédito na Intendência:** 470 PO.
 - **Crédito com Alda:** 30 PO.
 - **Conta pendente na estalagem:** 12 PC.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+Garrick e o período inicial de três dias foram definidos pelo Mestre. Nenhuma taxa de escolta foi anunciada, nenhuma rolagem realizada e nenhum XP concedido.
+
+## [1496] JOGADOR
+
+- as 6 hrs na estalagem da Alda, e eu pago a diária dele para a vigília pelo tempo que ele estiver lá, nada mais justo
+
+## [1497] MESTRE
+
+### Dia 52 — 15h20 | Posto da Vigília
+
+Iria sorri diante da sua proposta.
+
+— Justo da sua parte, Eron. Normalmente, o acompanhamento de trabalhos autorizados pelo Conselho faz parte de nossas atribuições. Mas, como teremos um homem destacado exclusivamente para sua equipe, podemos registrar uma contribuição de duas peças de ouro por dia à Vigília.
+
+Ela prepara a ordem de serviço, assina e aplica o selo da guarda.
+
+— Garrick estará na estalagem de Alda amanhã às seis horas. Os primeiros três dias ficarão em seis peças de ouro. Acertamos o pagamento ao término desse período e, se ainda precisarem dele, avaliamos a prorrogação.
+
+Ela guarda uma cópia da ordem e entrega a outra a você.
+
+— E, Eron, não deixe aquele cartógrafo levar meu guarda para o alto de um precipício só porque precisa medir um ângulo!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Posto da Vigília, Dia 52, 15h20.
+- **NPCs Presentes e Relação:** Iria — amistosa e colaborativa.
+- **Linha de Missão Ativa:** Aquisição definitiva da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Ordem de escolta emitida.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 176 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Crédito com Alda:** 30 PO.
+- **Conta pendente na estalagem:** 12 PC.
+
+**Programação da escolta**
+
+| Item | Definição |
+|---|---|
+| Guarda | Garrick |
+| Apresentação | Amanhã, 06h00, na estalagem |
+| Período inicial | 3 dias |
+| Diária | 2 PO |
+| Total previsto | 6 PO |
+| Pagamento | Ao término do serviço |
