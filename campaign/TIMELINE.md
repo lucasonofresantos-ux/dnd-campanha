@@ -807,3 +807,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 18h32 — Barak-Zirak:** Confraternização e brincadeiras sobre Nikka e Brakka; Vaeltharion declara indisponibilidade para voos comerciais. Nenhuma mudança de recursos ou autorização. Turnos 1316–1317.
+
+
+- **Dia 50, 18h35 — Barak-Zirak:** Eron relata episódio de Nikka e os guardas à beira do rio; aliados brincam sobre colher de mithral e adamantina. Nenhum projeto autorizado. Turnos 1318–1319.
