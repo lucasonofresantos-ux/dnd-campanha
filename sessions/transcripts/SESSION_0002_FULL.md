@@ -11092,3 +11092,62 @@ Lethárien sorri por cima de sua taça. A brisa volta a agitar as folhas junto �
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária. Armas e aljava ainda na relva. Nenhuma retirada adicional dos estoques.
+
+
+## [1280] JOGADOR
+
+- sistema pode contar as histórias dos dragões?
+
+## [1281] MESTRE
+
+## Dia 50 — 13h55 | Barak-Zirak
+
+— Certamente, Guardião. Os registros históricos preservam dois grandes conflitos envolvendo dragões durante os anos de prosperidade de Thûn-Khazad.
+
+Vaeltharion interrompe sua refeição e volta a atenção para a voz do Sistema.
+
+### O dragão e a montanha sem portas
+
+— O primeiro episódio ocorreu em Thoradin. Um dragão, atraído pelas riquezas comercializadas pelos anões, decidiu tomar o porto pela força.
+
+— Ao identificarem sua aproximação, os defensores recolheram as embarcações, evacuaram os acessos e fecharam os grandes portões. A precisão da engenharia anã era tamanha que, quando completamente fechados, os portões se tornavam indistinguíveis da própria montanha.
+
+— A criatura atacou a encosta, procurou entradas e tentou romper a rocha. Contudo, não conseguiu alcançar a população nem os tesouros. Por fim, abandonou sua tentativa.
+
+Vaeltharion começa a rir.
+
+— Imagino a indignação dele. Encontrar uma montanha cheia de riquezas e não conseguir sequer achar a porta!
+
+### A batalha do dragão de Dun-Khazâr
+
+— O segundo episódio foi consideravelmente mais violento — continua o Sistema.
+
+— Um poderoso dragão atacou as fortificações exteriores de Dun-Khazâr. Seu primeiro ataque destruiu estruturas, feriu soldados e obrigou algumas guarnições a abandonar suas posições.
+
+— As legiões anãs reorganizaram suas formações. Guerreiros, arqueiros, engenheiros e mestres rúnicos combateram em conjunto. As sentinelas auxiliaram na contenção da criatura, mas foram os próprios guerreiros anões que conduziram a batalha.
+
+— Após um confronto prolongado, com consideráveis perdas entre os defensores, o dragão foi derrotado. Dun-Khazâr permaneceu de pé.
+
+— Os registros históricos consultados não especificam a espécie dos dois dragões.
+
+Vaeltharion permanece em silêncio por alguns segundos.
+
+— Impressionante. Enfrentar um dragão exige coragem. Manter uma formação militar depois de sofrer seu primeiro sopro exige algo mais.
+
+Ele volta os olhos para você.
+
+— Agora compreendo melhor a preocupação de seu Sistema, Eron. Seus antigos senhores tinham motivos para serem cautelosos.
+
+*Relatos baseados nas crônicas canônicas de Thûn-Khazad, capítulos 30 e 31, páginas 55–60.*
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h58.
+- **NPCs Presentes e Relação:** Cinco amigos e aliados, Sistema Central, escolta recuada e Vaeltharion.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e relações diplomáticas.
+- **Eventos Cruciais Ocorridos:** Sistema compartilhou os registros históricos dos ataques a Thoradin e Dun-Khazâr com Vaeltharion.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Nenhuma rolagem necessária. As espécies dos dragões históricos permanecem indeterminadas. Armas e aljava ainda na relva.
