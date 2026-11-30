@@ -573,3 +573,14 @@ day40_crystal_visit:
   samples_taken: false
   study_proposed: true
   baraz_khaz_path: sealed
+
+day40_valley_invitation:
+  time: "10h45 aproximado"
+  scene: "Galerias profundas de Karak-Mith"
+  invited_allies: ["Gharum", "Thar'Gorun"]
+  invitation_accepted: true
+  travel_started: false
+  remaining_elementals_mine: 4
+  crystal_study_authorized: true
+  crystal_main_vein_preserved: true
+  settlement_position: "Investigar o Selamento antes de admitir habitantes; somente pessoas de confiança."
