@@ -7556,3 +7556,80 @@ Gharum volta-se para você.
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Compartilhamento das antigas histórias anãs transmitidas por Gruner.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
+
+
+## [1212] JOGADOR
+
+- Concordo meus amigos, mas eu agora vou terminar mais essa cerveja comer mais um pouco e vou dormir amanhã vou para o caminho do saber e vocês fiquem a vontade
+
+## [1213] MESTRE
+
+— Descanse, meu amigo. Amanhã será outro grande dia — responde Gharum.
+
+— E nada de enfrentar ursos-coruja no caminho! — acrescenta Ssyraeth, rindo.
+
+Lethárien e Tharandor desejam-lhe uma boa noite, enquanto Thar'Gorun permanece junto a Gharum, conversando à margem do reservatório.
+
+Você termina sua terceira caneca de cerveja, come mais um pouco de pão e queijo e retorna ao Salão dos Seis Caminhos acompanhado pela escolta. Os corredores permanecem iluminados pelos cristais rúnicos, e os construtos continuam trabalhando em seus respectivos setores.
+
+Por volta das 20h20, você se recolhe aos aposentos do Guardião. A noite transcorre sem interrupções.
+
+## Dia 41 — 10h00 | Aposentos do Guardião
+
+Você desperta descansado. Do outro lado da porta, ouve a movimentação habitual dos construtos.
+
+O Sistema Central anuncia:
+
+— Bom dia, Guardião. Os trabalhos de recuperação prosseguiram durante a noite. Os relatórios dos territórios estão disponíveis para consulta. O Caminho de Baraz-Khaz permanece selado.
+
+UM-019 aguarda para servir seu desjejum.
+
+<card gap={3}>
+  <title size="md">Descanso longo concluído</title>
+  <caption>Eron River — Ladino 2 / Artífice 2</caption>
+  <row align="center">
+    <text color="secondary">Pontos de vida</text>
+    <spacer/>
+    **39/39**
+  </row>
+  <box height={2} background="#29965B" radius="full"/>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <caption>Classe de armadura</caption>
+      <title size="xl" tabularNums={true}>16</title>
+    </grid-item>
+    <grid-item>
+      <caption>Espaços de magia</caption>
+      <title size="xl">2/2</title>
+    </grid-item>
+    <grid-item>
+      <caption>Dados de vida</caption>
+      <title size="lg">4d8</title>
+    </grid-item>
+    <grid-item>
+      <caption>Inspiração Heroica</caption>
+      <text color="success" weight="medium"><icon name="check-circle" size="sm" inline={true}/> Disponível</text>
+    </grid-item>
+  </grid>
+  <divider/>
+  <caption>Experiência provisória — Nível 4</caption>
+  <row align="center">
+    **3.300 / 6.500 XP**
+    <spacer/>
+    <caption>50,8%</caption>
+  </row>
+  <box height={2} background="surface-tertiary" radius="full" clip={true}>
+    <box width="50.77%" height="100%" background="#C39A43" radius="full"/>
+  </box>
+  <text color="secondary" size="sm">Nenhuma condição negativa ou nível de exaustão.</text>
+</card>
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Aposentos do Guardião, Salão dos Seis Caminhos, Dia 41, 10h00.
+- **NPCs Presentes e Relação:** UM-019, Sistema Central e escolta do Guardião.
+- **Linha de Missão Ativa:** Recuperação de Baraz-Khaz — O Caminho do Saber.
+- **Eventos Cruciais Ocorridos:** Confraternização encerrada, retorno ao Salão e descanso longo concluído.
+- **Condições do Jogador:** Plenamente descansado, recursos recuperados e Inspiração Heroica disponível.

@@ -1272,3 +1272,34 @@ day40_family_legends_disclosed:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day41_guardian_long_rest:
+  time: "10h00"
+  scene: "Aposentos do Guardião, Salão dos Seis Caminhos"
+  previous_scene: "Margem do reservatório de Barak-Zirak"
+  beer_mugs_consumed_day40: 3
+  additional_food: "Pão e queijo, quantidade não aferida; conciliação de estoque pendente."
+  returned_with_escort: true
+  sleep_started_approx: "Dia40 20h20"
+  previous_long_rest_finished: "Dia40 10h00"
+  long_rest_eligible_start: "Dia41 02h00"
+  long_rest_finished: "Dia41 10h00"
+  rest_completed: true
+  hp: 39
+  max_hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  hit_dice_available: "4d8"
+  tinkers_magic_available: 4
+  heroic_inspiration_available: true
+  conditions: []
+  exhaustion: 0
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
+  next_intended_destination: "Baraz-Khaz"
+  breakfast_consumed: false
+  overnight_reports_presented: false
+  overnight_production_census: pending
+  stock_reconciliation_pending: true
