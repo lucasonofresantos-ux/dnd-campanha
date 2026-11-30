@@ -847,3 +847,9 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,day32_vale_seguranca1_guidance,1,1d4,"3","Python direto; total combinado 13; CD 18",3,true
 2026-11-29,ERON-RIVER-ASTERION-001,day32_vale_seguranca2,1,2d20kh1+6,"20,11","Python secrets.randbelow direto confirmado; mantido indice 0",26,true
 2026-11-29,ERON-RIVER-ASTERION-001,day32_vale_seguranca2_guidance,1,1d4,"3","Python direto; total combinado 29; CD 18",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day33_irrigacao,1,2d20kh1+6,"20,4","Python secrets.randbelow; indice mantido 0",26,true
+2026-11-29,ERON-RIVER-ASTERION-001,day33_irrigacao_guidance,1,1d4,"1","Python; combinado 27",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,day33_drenagem,1,2d20kh1+6,"15,8","Python secrets.randbelow; indice mantido 0",21,true
+2026-11-29,ERON-RIVER-ASTERION-001,day33_drenagem_guidance,1,1d4,"1","Python; combinado 22",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,day33_monitoramento,1,2d20kh1+6,"2,12","Python secrets.randbelow; indice mantido 1",18,true
+2026-11-29,ERON-RIVER-ASTERION-001,day33_monitoramento_guidance,1,1d4,"3","Python; combinado 21",3,true
