@@ -12895,3 +12895,44 @@ Ele aproxima dois bancos de madeira e se senta.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1356] JOGADOR
+
+- Oque você já escutou sobre o Veyra e os antigos anões, mesmo história de conto de fada e para fazer crianças dormir?
+
+## [1357] MESTRE
+
+### Dia 51 — 09h55 | Sala reservada da ferraria
+
+Durnak passa os dedos pela barba e fica pensativo.
+
+— Sobre o Veyra propriamente dito? Pouca coisa. Mas sobre os antigos anões... Há histórias que escutei quando ainda era pequeno, sentado ao lado da fornalha do meu avô.
+
+Ele se inclina para a frente.
+
+— Uma delas falava de uma montanha cujo coração jamais esfriava. Dentro dela existia uma forja que nunca precisava de carvão. Diziam que os mestres daquele lugar conseguiam trabalhar metais que outros ferreiros sequer conseguiam derreter.
+
+— Outra falava de seis caminhos sob a pedra. Um viajante poderia atravessar montanhas, vales e reinos sem jamais ver a luz do sol. Meu avô dizia que os anões daquele tempo conheciam segredos da pedra que perdemos há muitas gerações.
+
+Durnak faz uma pausa, tentando recordar.
+
+— Também havia uma história sobre um grande salão onde seis povos de uma mesma nação se reuniam. Não lembro o nome do salão, mas lembro como terminava o conto. As portas foram fechadas, as fornalhas silenciaram e ninguém jamais encontrou o caminho de volta.
+
+— Quanto ao Veyra, alguns velhos caçadores dizem que a montanha respira durante o inverno. Outros afirmam ouvir ruídos nas profundezas. Sempre atribuí isso ao vento entre as rochas.
+
+O anão estreita os olhos.
+
+— Mas nunca ouvi ninguém associar diretamente aquelas histórias ao Veyra. Por que está me perguntando isso, Eron?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada da ferraria, Dia 51, 09h55.
+- **NPCs Presentes e Relação:** Durnak — amigo, sob juramento de confidencialidade.
+- **Linha de Missão Ativa:** Investigação de Marek e possível aquisição territorial do Veyra.
+- **Eventos Cruciais Ocorridos:** Durnak compartilhou antigas tradições orais dos anões e relatos populares sobre a montanha.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
