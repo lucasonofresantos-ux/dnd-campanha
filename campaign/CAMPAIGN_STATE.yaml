@@ -1504,3 +1504,45 @@ day43_saber_recovery_checkpoint:
   baraz_khaz_path: open
   thoradin_path: sealed
   adjudication: "CDs, avanços autônomos, produção e XP definidos pelo Mestre; nenhuma conclusão de reparos que falharam; estoques e matrículas pendentes."
+
+
+day45_saber_operational_complete:
+  time: "10h00"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  player_routine: {meals: ["10h00", "13h00", "16h00", "19h00", "22h00"], sleep: "22h00", reminder: "Sistema Central, tempo de campanha", authorized: true}
+  file_examination_deferred_until_restoration: true
+  checks:
+    laboratory: {day: 43, expression: "2d20kh1+6", faces: [16,17], kept_index: 1, guidance: 1, total: 24, dc: 17, success: true}
+    vault: {day: 43, expression: "2d20kh1+6", faces: [10,1], kept_index: 0, guidance: 2, total: 18, dc: 16, success: true}
+    missing_units: {day: 44, expression: "2d20kh1+6", faces: [12,4], kept_index: 0, guidance: 3, total: 21, dc: 16, success: true}
+    calibration: {day: 44, expression: "2d20kh1+6", faces: [4,7], kept_index: 1, guidance: 4, total: 17, dc: 15, success: true}
+  dice_execution: "Oito expressões realmente executadas em container.exec; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado."
+  previous_roll_audit: "Dia42 [1225] sete expressões não comprovadas; certificação invalidada por correções append-only. Narrativa e XP provisórios preservados."
+  infrastructure_percent: {energy: 100, energy_distribution: 100, communication: 100, structure: 100, monitoring: 100, security: 100, preservation_systems: 100, library_archives: 100, laboratories: 100, enchanting_workshops: 100, runic_workshops: 100, teaching_research: 100, medical_centers: 100, artifact_vault_systems: 100, medicinal_gardens: 100}
+  saber_original: {operational: 432, inactive_responding: 0, unresponsive: 0, total: 432}
+  saber_restored_since_previous: 108
+  saber_day44_operational: 392
+  temporary_workshop_team: {returned: 36, remaining: 0}
+  new_fabrication: {hall: 12, workshop: 12, mine: 12, valley: 12, total: 48}
+  operational_allocated: {hall: 123, workshop: 438, mine: 432, valley: 542, lance: 752, saber: 432, escort: 20, total: 2739}
+  artifact_vault: "Sistema recuperado, cofre fechado e conteúdo não inspecionado."
+  archive_contents_examined: false
+  lower_arcane_lab: operational
+  platinum_search: "Amostras ainda não analisadas; proposta de encaminhamento ao laboratório; jazida não confirmada."
+  inventory_reconciliation: pending
+  target_saber: pending
+  long_rest_finished: "Dia45 10h00"
+  long_rest_eligible_intervals: ["Dia44 02h00–10h00", "Dia45 02h00–10h00"]
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  hit_dice_available: "4d8"
+  tinkers_magic_available: 4
+  heroic_inspiration_available: true
+  conditions: []
+  exhaustion: 0
+  xp_award: 150
+  xp_provisional: 3550
+  baraz_khaz_path: open
+  thoradin_path: sealed
+  adjudication: "100% operacionalidade de instalações conhecidas, não integridade/conteúdo de acervo nem meta de efetivo futuro. Nenhuma descoberta histórica nova. Consumo de insumos e matrículas pendentes."

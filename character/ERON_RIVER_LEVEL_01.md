@@ -685,3 +685,7 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 ## Checkpoint Dia43 10h00 [1224–1225]
 - Ladino2/Artífice2, PV39/39 CA16, XP3400/6500 provisórios, slots2/2, Dados de Vida4d8, Tinker's Magic4/4, Inspiração Heroica recuperada após uso no laboratório; nenhuma condição/exaustão. Orientação em três testes, nenhum espaço consumido. Descanso elegível Dia43 02h–10h. +25 XP pelo acesso ao arquivo restrito. Sem alteração de equipamento. Auditoria do Dia41 corrigida, narrativa preservada.
+
+
+## Checkpoint Dia45 10h00 [1226–1227]
+- Ladino2/Artífice2, PV39/39 CA16, XP3550/6500 provisórios, slots2/2, Dados de Vida4d8, Tinker's Magic4/4, Inspiração Heroica disponível. Sem condições ou exaustão. Orientação quatro vezes, nenhuma magia de nível gasta. Descansos elegíveis dias44/45 02h–10h. Rotina de refeições a cada três horas enquanto acordado (10h,13h,16h,19h,22h) e dormir às22h, lembretes pelo Sistema em jogo. Nenhuma alteração de equipamentos. +150 XP por desafios técnicos distintos e recuperação final; sem duplicar reparos anteriores.
