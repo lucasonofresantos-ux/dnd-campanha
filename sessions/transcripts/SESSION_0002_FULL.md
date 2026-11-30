@@ -5914,3 +5914,75 @@ Suas sentinelas permanecem na margem, acompanhando a preparação.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem. Interpretei a autorização de mergulho como autorização para preparar e sintonizar o capacete legado; adoção definitiva da fonte de 2019 ainda não expressamente aprovada. Imersão ainda não iniciada. Propriedades apresentadas provisoriamente, sem nova consulta externa.
+
+
+## [1136] JOGADOR
+
+Inicie a sincronização
+
+## [1137] MESTRE
+
+Você se refere à **sincronização completa da campanha com o GitHub**, incluindo as transcrições integrais pendentes, inventários, fichas, cronologia e registros de rolagens, ou à sintonização do capacete para iniciar o mergulho?
+
+## [1138] JOGADOR
+
+Aos dois
+
+## [1139] MESTRE
+
+## 1. Sintonização do capacete
+
+**Dia 40 — 14h30 | Barak-Zirak**
+
+A sintonização iniciada anteriormente está concluída. Com sua autorização, adotamos o *Helm of Underwater Action*, de *Ghosts of Saltmarsh* (2019), como item legado compatível com esta campanha.
+
+| Propriedade | Efeito confirmado |
+|---|---|
+| Raridade | Incomum |
+| Respiração subaquática | Sim |
+| Visão no escuro | 18 metros |
+| Deslocamento de natação | 9 metros |
+| Sintonização | 1 espaço ocupado |
+
+O deslocamento de natação é fixo, conforme a descrição original do item. <Cite refs={["turn217951search0","turn217951search2"]}/>
+
+— O capacete está pronto, Eron — diz Ssyraeth. — Vamos começar pelas águas rasas.
+
+## 2. Sincronização da campanha
+
+A conferência dos registros do GitHub revelou algumas divergências:
+
+| Registro | Valor anterior | Valor conferido |
+|---|---:|---:|
+| Construtos operacionais | 2.183 | 2.183 |
+| Meta de construtos | 3.362 | 3.362 |
+| Pedras preciosas | 1.144 | **1.054** |
+| Valor das pedras preciosas | 134.600 PO | 134.600 PO |
+| Estoque alimentar | 16.014 kg | 16.014 kg |
+| Minérios e materiais brutos atuais | — | 542.424 kg |
+
+Também identifiquei registros de rolagens anteriores cuja execução em Python não pode ser comprovada. Eles precisam ser marcados como não verificados, preservando os acontecimentos narrados e sem realizar novas rolagens retroativas.
+
+### Arquivos sincronizados
+
+| Arquivo | Resultado |
+|---|---|
+| CAMPAIGN_STATE.yaml | Estado atual e correções |
+| TIMELINE.md | Cronologia consolidada até o Dia 40 |
+| ROLL_LOG.csv | 38 expressões antigas marcadas como não verificadas |
+| SOURCES.md | Adoção pontual do capacete legado |
+| character/ERON_RIVER_DAY40_CHECKPOINT.md | Registro complementar de equipamento e recursos |
+| SESSION_0002_FULL.md | Interações recentes acrescentadas |
+
+A sincronização atual está registrada, mas a recuperação integral das transcrições antigas, a auditoria completa de XP e a conciliação dos inventários históricos permanecem pendentes. Não vou apresentar resumos reconstruídos como se fossem mensagens literais.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 14h30.
+- **NPCs Presentes e Relação:** Ssyraeth, amigo e guia; escolta na margem.
+- **Linha de Missão Ativa:** Exploração subaquática e diagnóstico do Caminho do Saber.
+- **Eventos Cruciais Ocorridos:** Sintonização concluída; correções de inventário e auditoria parcial registradas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300/6.500 XP provisórios.
+
+Nenhuma rolagem nova. Mergulho ainda não iniciado.
