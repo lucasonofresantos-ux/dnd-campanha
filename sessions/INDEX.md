@@ -278,3 +278,5 @@
 - [1196–1197] Dia40 19h10 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. História pessoal até exílio revelada aos aliados; Ssyraeth pergunta sobre futura investigação de Pedra Branca. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1198–1199] Dia40 19h15 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Relato do sargento, pista "Gra", combustão inexplicada e motivação pessoal; aliados reagem e perguntam sobre contato com a família. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1200–1201] Dia40 19h20 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Relato de afastamento familiar por segurança, envio de mapa a Gruner e intenção futura de convidar a família; aliados favoráveis. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

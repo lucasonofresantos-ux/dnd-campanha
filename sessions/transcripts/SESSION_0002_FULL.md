@@ -7328,3 +7328,44 @@ Ssyraeth observa você por alguns instantes.
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Eron revela o interrogatório do sargento, sua morte por combustão inexplicada, a pista incompleta "Gra" e sua motivação pessoal.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
+
+
+## [1200] JOGADOR
+
+- Fiquei muito tempo sem entrar em contato para que eles não entrassem em perigo, mandei antes de vir para cá uma cópia muito mal feitas de um antigo mapa daqui, as runas foram copiadas tão errado que mal da de ler e mandei para o Gruner, ele vai adorar que mandei para ele e vai xingar todo dia o corno que fez a cagada das cópias kkkkkkkkkkk, depois desse lugar funcionando quero convidá-los a vir para cá, são boas pessoas
+
+## [1201] MESTRE
+
+Gharum volta a rir.
+
+— Um mapa anão com runas mal copiadas? Isso não é um presente, Eron, é uma provocação! Consigo imaginar Gruner sentado diante dele, corrigindo cada inscrição e amaldiçoando o responsável.
+
+Thar'Gorun acrescenta:
+
+— Quando ele descobrir que você encontrou o lugar original, provavelmente vai querer examinar cada parede do Salão.
+
+Lethárien sorri.
+
+— Quando decidir trazê-los, serão bem-vindos ao Vale. Gostaria especialmente de conhecer Nikka e ouvir a versão dela sobre aquela panela.
+
+Tharandor observa as últimas tonalidades do céu refletidas no reservatório.
+
+— Mas precisaremos ter cuidado com a viagem. Se você permaneceu afastado para protegê-los, seria imprudente expô-los agora.
+
+Ssyraeth concorda.
+
+— E quando chegarem, quero conhecer todos eles. Você nos apresentou um império perdido, Eron, mas gostaria de conhecer as pessoas que fizeram de você quem é.
+
+Gharum ergue a caneca.
+
+— Aos quatro responsáveis pela criação do Cavaleiro das Panelas!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 19h20.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien — amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron manifesta a intenção futura de trazer sua família adotiva aos Seis Caminhos. Aliados recebem a ideia favoravelmente.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.

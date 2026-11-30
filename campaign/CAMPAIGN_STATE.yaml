@@ -1159,3 +1159,21 @@ day40_sergeant_confession_disclosed:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day40_family_invitation_intention:
+  time: "19h20 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  player_account: "Evitou contato com família adotiva para protegê-la; relata ter enviado a Gruner, antes de vir ao local, uma cópia antiga de mapa com runas mal copiadas."
+  map_dispatch: "Relatado pelo jogador; recebimento não confirmado nesta cena."
+  family_invitation: "Intenção futura de convidar Gruner, Nikka, Brakka e Thaelion após recuperação do local; nenhum convite ou deslocamento executado nesta cena."
+  allies_reaction: "Acolhimento favorável; Tharandor recomenda cautela com a viagem."
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed

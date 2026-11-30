@@ -660,3 +660,8 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 - Eron relata que, após o exílio, encontrou Ralf e o sargento no pulgueiro e torturou o sargento durante dias diante de Ralf. O sargento pronunciou "Gra" antes de pegar fogo inexplicavelmente. Causa e identidade completa desconhecidas.
 - Segundo Eron, o responsável por incriminá-lo pela morte do comandante também matou seus pais biológicos; não houve comprovação adicional nesta cena. Eron não se importa com títulos perdidos; preocupa-se com a separação de sua família e a acusação pela morte de um comandante que considerava pai.
 - Os cinco aliados presentes receberam o relato. Nenhuma alteração mecânica.
+
+
+## Família adotiva — intenção futura [1200–1201]
+- Eron relata ter evitado contato com sua família para não colocá-la em perigo. Antes de vir aos Seis Caminhos, afirma ter enviado a Gruner cópia antiga de mapa com runas mal copiadas; recebimento não confirmado nesta cena.
+- Pretende convidar Gruner, Nikka, Brakka e Thaelion após recuperação do local. Aliados presentes favoráveis. Nenhum convite, viagem ou mudança de inventário executados nesta cena.
