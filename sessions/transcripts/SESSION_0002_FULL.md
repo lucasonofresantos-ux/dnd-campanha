@@ -12645,3 +12645,40 @@ Ela ergue os olhos.
 - **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
 
 Orientação utilizada sem consumo de espaço de magia. As novas pistas foram estabelecidas pelo Mestre; a identidade dos pagadores e o significado da abreviatura ainda não foram confirmados.
+
+
+## [1344] JOGADOR
+
+- Minha amiga aí deixo com você, da uma apertada nele que ele fala eu ainda quero ir na ferraria e almoçar na Alda, e tenho que ver mais umas coisas ainda
+
+## [1345] MESTRE
+
+### Dia 51 — 09h29 | Posto da Vigília
+
+Iria fecha o caderno e sorri de canto.
+
+— Pode deixar comigo. Agora que sabemos quais perguntas fazer, quero ver como Berric vai explicar esses pagamentos. Se descobrir alguma coisa interessante, mando alguém procurá-lo na ferraria ou na Alda.
+
+— E obrigada, Eron. Vinte minutos seus me pouparam algumas boas horas de trabalho.
+
+### 09h35 | Ferraria de Durnak
+
+O calor da forja contrasta com o ar frio da manhã. Durnak está martelando uma peça de ferro sobre a bigorna quando percebe sua chegada. Mergulha a peça na água, levantando uma nuvem de vapor.
+
+— Ora, ora! O caçador desaparecido! Vinte e sete dias fora e volta carregado de carne. Já estava achando que tinha resolvido morar naquela maldita montanha!
+
+Ele larga o martelo e limpa as mãos no avental.
+
+— Tem tempo para conversar? Tenho algumas coisas para lhe mostrar. E talvez um trabalho que seja do seu interesse.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Ferraria de Durnak, Pouso das Três Fontes.
+- **NPCs Presentes e Relação:** Durnak — amigo e parceiro profissional.
+- **Linha de Missão Ativa:** Investigação de Marek, temporariamente delegada a Iria.
+- **Eventos Cruciais Ocorridos:** Iria ficou encarregada de interrogar Berric.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
