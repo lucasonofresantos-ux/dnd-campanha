@@ -399,3 +399,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [1479] Dia52 12h15. Eron pretende acompanhar identificação de divisas; Ed compromete-se com padrão cartográfico verificável e propõe saída às 06h do Dia53 condicionada à autorização. Prateleiras e Conselho pendentes. Sem gasto ou rolagem.
 
 - [1481] Dia52 12h20. Ed concorda com medição angular, trigonometria e controle de fechamento. Almoço encerrado; Alda convida Eron a examinar prateleiras. Conselho pendente; sem gasto ou rolagem.
+
+- [1483] Dia52 12h25. Eron adianta 30 PO territoriais a Alda para alimentação/hospedagem da equipe (crédito integral disponível, caixa territorial 176 PO); Ed sai. Duas prateleiras danificadas mostradas, reparo pendente. Conselho às 14h. Sem XP ou rolagem.
