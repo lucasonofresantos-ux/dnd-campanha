@@ -855,3 +855,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h36–09h48 — Ferraria:** Eron identifica minério de mithral com Investigação e Ferramentas de Ferreiro, vantagem e Orientação: [16,16] mantido índice0, +6+2=24, CD15, sucesso. Python e hash conferidos. Outros fragmentos ferro e quartzo; origem alegada ao norte não comprovada, sem evidência de ligação com Karak-Mith. Durnak pergunta se vale comprar. Nenhuma transferência de bens, XP ou pagamento. Turnos 1348–1349.
+
+
+- **Dia 51, 09h49 — Ferraria:** Durnak atribui a amostra a Garrick Voss, mercador esperado em alguns dias. Relata antiga pedreira perto de afluente, cerca de dois dias ao norte, onde trabalhadores desobstruíram galeria; origem não confirmada. Pergunta a Eron sobre minas anãs. Auditoria: alegação de Python do turno 1349 não comprovada por execução efetiva; resultado narrativo preservado, sem rerrolagem. Turnos 1350–1351.
