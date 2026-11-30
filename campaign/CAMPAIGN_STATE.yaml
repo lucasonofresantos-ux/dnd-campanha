@@ -1331,3 +1331,32 @@ day41_breakfast_report:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day41_baraz_khaz_energized:
+  time: "10h30"
+  scene: "Entrada de Baraz-Khaz, Salão dos Seis Caminhos"
+  breakfast_consumed: true
+  escort: {fortress_guardians: 8, runic_bastions: 4, runic_artillery: 4, sentinels: 4}
+  audit_orders: ["Conciliar inventários e consumo", "Verificar platina em Karak-Mith e estoques", "Conferir fabricação e demais projetos", "Separar unidades fabricadas, restauradas, em fabricação, reparação e manutenção"]
+  platinum_interpretation: "Plantinha na minha interpretado como platina na mina; sujeito a correção do jogador."
+  platinum_in_last_inventory: not_listed
+  platinum_search: pending
+  last_operational_census: 2211
+  audit_results: pending
+  baraz_khaz_diagnostic_energy: active
+  baraz_khaz_communication: partial_improved
+  guardian_authenticated: true
+  preservation_core: reported_active
+  internal_security: unverified
+  path_integrity: diagnostic_pending
+  remote_request: "Sincronização dos registros administrativos"
+  synchronization_authorized: false
+  transit_authorized: false
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: true
+  xp_provisional: 3300

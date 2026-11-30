@@ -7894,3 +7894,80 @@ O Sistema Central prossegue:
 - **Linha de Missão Ativa:** Recuperação de Baraz-Khaz.
 - **Eventos Cruciais Ocorridos:** Relatórios apresentados, 28 construtos incorporados ao efetivo e café da manhã servido.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível | XP 3.300/6.500 provisórios.
+
+
+## [1216] JOGADOR
+
+- Obrigado pelo café&#x20;
+
+Vou a entrada do caminho do saber
+
+- Sistema refine o inventário e veja se tem plantinha na minha ou em estoque e também como anda a fabricação dos construtors e os demais e energize o caminho do saber sem permitir trânsito
+
+## [1217] MESTRE
+
+## Dia 41 — 10h30 | Salão dos Seis Caminhos
+
+— Disponha, Guardião. — UM-019 recolhe os utensílios.
+
+Acompanhado de sua escolta, você chega diante da grande porta de Baraz-Khaz. As inscrições em pedra representam livros, cristais, instrumentos de medição e círculos rúnicos entrelaçados.
+
+— Ordens recebidas — responde o Sistema Central.
+
+## 1. Ordens administrativas
+
+| Solicitação | Situação |
+|---|---|
+| Refinamento do inventário geral | Iniciado |
+| Conciliação de entradas e consumo de materiais | Iniciada |
+| Verificação de platina na Mina e nos estoques | Solicitada |
+| Conferência da fabricação de construtos | Solicitada |
+| Verificação dos demais projetos em execução | Solicitada |
+
+— Não há platina identificada no último inventário consolidado. Encaminhei uma solicitação aos administradores de Karak-Mith para examinarem os registros geológicos, os minérios ainda não classificados e as reservas de metais beneficiados.
+
+— Solicitarei também que os próximos relatórios distingam unidades fabricadas, restauradas, em fabricação, em reparação e em manutenção.
+
+## 2. Energização de Baraz-Khaz
+
+O Sistema direciona energia aos circuitos de diagnóstico e comunicação, mantendo os mecanismos de abertura bloqueados.
+
+Lentamente, as runas da grande porta começam a emitir uma luminosidade azulada. Um breve ruído atravessa a estrutura, seguido pelo surgimento de inscrições no terminal administrativo.
+
+<card gap={2}>
+  <title size="lg">Baraz-Khaz — Caminho do Saber</title>
+  <divider/>
+  {#each [{n:"Alimentação do circuito de diagnóstico",v:"Ativa",c:"success"},{n:"Identificação do território",v:"Confirmada",c:"success"},{n:"Autoridade do Guardião",v:"Reconhecida",c:"success"},{n:"Comunicação administrativa",v:"Parcialmente restabelecida",c:"success"},{n:"Núcleo de preservação",v:"Ativo, segundo terminal",c:"success"},{n:"Segurança interna",v:"Não verificada",c:"warning"},{n:"Integridade do Caminho",v:"Em diagnóstico",c:"warning"}] as a}
+    <row align="center">
+      <text size="sm">{a.n}</text>
+      <spacer/>
+      <text size="sm" color={a.c}>{a.v}</text>
+    </row>
+  {/each}
+  <divider/>
+  <row align="center">
+    **Autorização de trânsito**
+    <spacer/>
+    <icon name="lock" color="warning"/> **Bloqueada**
+  </row>
+</card>
+
+Uma voz fragmentada emerge do terminal:
+
+— ... Baraz-Khaz... autoridade reconhecida... sistemas de preservação operacionais... solicitamos sincronização dos registros administrativos...
+
+O Sistema Central intervém:
+
+— Guardião, conseguimos melhorar a comunicação sem abrir a passagem. Recomendo estabelecer contato administrativo integral e solicitar um diagnóstico interno antes de autorizar qualquer travessia.
+
+A grande porta permanece fechada diante de você.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Entrada de Baraz-Khaz, Salão dos Seis Caminhos, Dia 41, 10h30.
+- **NPCs Presentes e Relação:** Sistema Central e escolta de vinte construtos.
+- **Linha de Missão Ativa:** Recuperação do Caminho do Saber.
+- **Eventos Cruciais Ocorridos:** Auditoria de inventários e fabricação solicitada; busca por platina ordenada; circuitos de diagnóstico e comunicação de Baraz-Khaz energizados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível.
