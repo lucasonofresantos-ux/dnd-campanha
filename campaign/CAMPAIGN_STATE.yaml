@@ -3368,3 +3368,17 @@ day51_survey_priorities:
   xp_provisional: 3950
   last_saved_turn: 1433
   transcription_commit: "af835b79573a318d395c044ffa8cfc367d206d08"
+
+
+day51_return_six_paths:
+  time: "21h20"
+  scene: "Salão dos Seis Caminhos, Thûn-Khazad"
+  present: ["Sistema Central"]
+  travel: "Partida às 18h30, chegada estimada às 21h20. Furtividade natural20+9=29, Percepção18+7=25, Sobrevivência19+5=24; dados fornecidos pelo jogador. Sem observadores identificados ou trilha contínua até acesso. Entrada por Marca da Bigorna Velada; passagem fechada e camuflada após entrada."
+  status: "Sistema Central recebeu Eron; aguarda ordens. Compromissos Dia52 06h Harlan e 08h Intendência."
+  money: {gold: 29, silver: 2, copper: 2}
+  combat: false
+  dice_rolled: true
+  xp_provisional: 3950
+  last_saved_turn: 1435
+  transcription_commit: "a5482299cc97c077c0eae354943e06113adc2bb5"
