@@ -3890,3 +3890,25 @@ day52_celebration_and_tavern_perception:
   dice_rolled: true
   last_saved_turn: 1487
   transcription_commit: "dcaac4459a3696bb71d922acf2ea9e95610720a1"
+
+
+day52_guard_escort_intention:
+  time: "15h00"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Alda Tress", "Ed Harren"]
+  activity: "Eron pretende solicitar guarda a Iria para acompanhamento do levantamento. Ed concorda, sem substituir direitos dos confrontantes. Alda oferece organizar café antes da partida; nenhuma contratação ou refeição nova confirmada."
+  council_status: "Posse provisória, reserva e levantamento autorizados; aquisição definitiva pendente. 60% é estimativa do jogador, não garantia."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 176
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  audit: "Turno 1487: execução Python não comprovada, resultado narrativo preservado, rolagem não verificada."
+  last_saved_turn: 1489
+  transcription_commit: "6e9727b2127370095c7386666073d3ede3061abf"
