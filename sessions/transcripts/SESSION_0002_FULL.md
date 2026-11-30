@@ -14205,3 +14205,42 @@ O intendente estende a mão.
 - **Saldo contratual de Ed:** 294 PO.
 - **Primeiro pagamento à Intendência:** 30 PO, Dia 58.
 - **Posse provisória:** Requerida, aguardando decisão do Conselho.
+
+
+## [1414] JOGADOR
+
+- A pureza eu posso garantir que é o mais puro que já pegaram, a providência posso garantir que é meu e não foi extraído no Veyra e é legítimo mas o lugar ainda não posso falar
+
+## [1415] MESTRE
+
+### Dia 51 — 13h58 | Intendência
+
+O intendente observa você por alguns instantes.
+
+— Entendo. Não precisa me revelar a localização de uma mina para que eu avalie um lingote, Eron. Mas preciso distinguir a pureza do metal da legitimidade de sua origem. Uma coisa não comprova a outra.
+
+Ele cruza as mãos sobre a mesa.
+
+— Para as primeiras despesas, podemos avaliar o ouro e receber uma declaração assinada de propriedade e procedência lícita. Se houver alguma irregularidade, teremos de esclarecê-la. Para pagamentos de milhares de peças de ouro, provavelmente será necessária uma análise mais rigorosa da tesouraria.
+
+Ed acrescenta:
+
+— Podemos solicitar que eventuais informações comerciais sensíveis sejam tratadas reservadamente. Não vejo necessidade de incluir a localização da jazida nos documentos territoriais do Veyra, se ela não estiver relacionada à aquisição.
+
+O intendente concorda.
+
+— Traga uma amostra quando retornar. Se o ouro for tão puro quanto diz, certamente será interessante examiná-lo. Até lá, Maela dará andamento à documentação.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência, Dia 51, 13h58.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã; intendente — relação favorável.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Intendente admite avaliação de ouro e declaração de procedência para despesas iniciais; pagamentos maiores sujeitos à análise da tesouraria. Nenhuma localização de jazida revelada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Primeiro pagamento à Intendência:** 30 PO, Dia 58.
+- **Posse provisória:** Requerida, ainda não concedida.
