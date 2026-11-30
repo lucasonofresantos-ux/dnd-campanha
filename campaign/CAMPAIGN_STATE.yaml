@@ -1051,3 +1051,19 @@ day40_mount_program:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+day40_allied_stories:
+  time: "18h35 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  stories_shared: ["Gharum relata confusão de Thar'Gorun com vibração de água em fissura mineral", "Tharandor relata árvore que cresceu entre rochas"]
+  ssyraeth_asks_about_eron_childhood: true
+  potions_consumed: 0
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
