@@ -7083,3 +7083,50 @@ Ssyraeth olha para você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem. Manejo gradual delegado aos administradores do Vale; efetivo de construtos e infraestrutura ainda a dimensionar. Nenhum animal capturado, treinado ou acrescentado ao inventário pessoal até o momento.
+
+
+## [1188] JOGADOR
+
+- Pode deixar que aviso sim, mas por garantia vou deixar umas porções de cura a mão kkkkkkkkkkkkkkk
+- Descansar também faz bem, que dia agradável, e vocês tem alguma história para contar?
+
+## [1189] MESTRE
+
+— Nesse caso, vou pedir aos construtos que preparem um colchão de palha — brinca Lethárien. — Assim economizamos suas poções!
+
+Gharum acomoda-se junto a uma grande rocha.
+
+— Histórias? Tenho uma. Thar'Gorun provavelmente preferiria que eu não a contasse.
+
+— Gharum... — resmunga o outro elemental.
+
+— Certa vez, nas profundezas de Karak-Mith, encontramos uma formação de cristais que emitia uma vibração incomum. Nosso querido Thar'Gorun ficou convencido de que havia encontrado uma criatura aprisionada na rocha. Passou três dias tentando conversar com ela.
+
+— A vibração parecia uma voz! — protesta Thar'Gorun.
+
+— Era água passando por uma fissura!
+
+Lethárien começa a rir, enquanto Ssyraeth agita a cauda, espalhando água pela margem.
+
+Tharandor, por sua vez, conta uma história mais antiga.
+
+— Havia uma pequena árvore crescendo entre duas grandes rochas. Durante muitos anos, pensei que jamais sobreviveria. Entretanto, suas raízes encontraram pequenas fissuras, pouco a pouco, até separarem as pedras. Hoje, aquela árvore está entre as maiores da floresta.
+
+— Está falando de uma árvore ou tentando ensinar alguma coisa ao Eron? — pergunta Gharum.
+
+— De uma árvore, meu amigo. Nem toda história precisa esconder uma lição.
+
+Ssyraeth ergue a cabeça.
+
+— Agora é minha vez. Mas quero ouvir uma história sua também, Eron. Você falou algumas vezes de seu pai anão. Como foi crescer entre os anões sendo humano?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 18h35.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Histórias pessoais compartilhadas entre os aliados; Ssyraeth pergunta sobre a infância de Eron.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem. Relatos pessoais dos NPCs criados para a cena; nenhum novo fato sobre o Selamento confirmado. Nenhuma poção consumida ou retirada do estoque. Descanso informal, sem descanso curto ou longo concluído.
