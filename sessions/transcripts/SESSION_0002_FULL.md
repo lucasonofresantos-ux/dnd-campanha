@@ -11276,3 +11276,65 @@ Vaeltharion continua planando, sem movimentos bruscos.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Próxima refeição: **15h00**. Nenhuma rolagem necessária. Armas e aljava permanecem junto ao reservatório.
+
+
+## [1288] JOGADOR
+
+- por favor acho que não conheço 10% do vale, e realmente é uma ótima sensação
+
+Percepção 19 para observar o vale
+
+## [1289] MESTRE
+
+## Dia 50 — 14h12 | Sobrevoando Barak-Zirak
+
+**Percepção: 1d20 + 7 → [19] + 7 = 26.**
+
+— Então permita-me apresentar-lhe suas terras, Guardião! — responde Vaeltharion.
+
+O dragão inclina suavemente as asas e segue pelo Vale. Do alto, você consegue compreender melhor a distribuição dos 2.400 hectares de Barak-Zirak. Os antigos anões aproveitaram cuidadosamente o relevo, organizando suas terras sem ocupar toda a extensão natural disponível.
+
+<card gap={2}>
+  <title size="lg">Barak-Zirak — distribuição territorial</title>
+  <caption>24 km² de extensão total</caption>
+  {#each [{n:"Florestas e áreas naturais",v:960,c:"#356342"},{n:"Terras agrícolas",v:680,c:"#C2A15D"},{n:"Pastagens",v:420,c:"#8BAE69"},{n:"Pomares",v:160,c:"#BC8249"},{n:"Reservatórios, edificações e demais áreas",v:180,c:"#5B8BAF"}] as a}
+    <row align="center">
+      <box background={a.c} size="10px" radius="sm"/>
+      <box flex={1}><text size="sm">{a.n}</text></box>
+      <text weight="medium" tabularNums={true} size="sm">{a.v} ha</text>
+    </row>
+    <box height="7px" background="surface-tertiary" radius="full" clip={true}>
+      <box height="7px" width={`${a.v/2400*100}%`} background={a.c} radius="full"/>
+    </box>
+  {/each}
+</card>
+
+Seu olhar atento permite distinguir detalhes que dificilmente perceberia caminhando pelo solo:
+
+- Ao norte, a extensa floresta dos entes, com árvores que se elevam muito acima das demais.
+- A leste, os pomares das dríades, organizados entre áreas de vegetação preservada.
+- Nas pastagens, grupos de cavalos, caprinos e cervos circulam livremente.
+- Antigos canais de irrigação acompanham o relevo e distribuem água entre os campos.
+- Nas encostas mais afastadas, você identifica antigas construções de pedra parcialmente cobertas pela vegetação, cuja finalidade não consegue determinar do alto.
+
+Vaeltharion acompanha o contorno das montanhas.
+
+— Seus antecessores escolheram muito bem este lugar. Há água, terras férteis e proteção natural. Compreendo por que deseja preservá-lo.
+
+Ele aponta o focinho para uma das cristas montanhosas.
+
+— Minha morada fica além daquela cadeia de montanhas. Em outra ocasião, se desejar, poderei recebê-lo como meu convidado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Céus de Barak-Zirak, Dia 50, 14h28.
+- **NPCs Presentes e Relação:** Vaeltharion, amigo e anfitrião; demais aliados junto ao reservatório.
+- **Linha de Missão Ativa:** Exploração do Vale e convivência diplomática.
+- **Eventos Cruciais Ocorridos:** Reconhecimento aéreo de Barak-Zirak; antigas construções avistadas nas encostas, ainda não investigadas; convite para visitar a morada do dragão.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**. Voo em andamento. Armas e aljava junto ao reservatório.
+
+O 19 informado foi considerado a face natural do dado. As áreas apresentadas são as categorias territoriais do levantamento anterior, não um novo levantamento de precisão.
