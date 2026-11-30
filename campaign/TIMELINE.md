@@ -879,3 +879,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 10h00 — Sala reservada da ferraria:** Eron descreve a Durnak a situação dos seis territórios, hipótese de sabotagem interna e intenção de levá-lo ao Salão futuramente; adia revelar a Alda e Iria. Durnak oferece apoio e investigação discreta da origem do mithral e dos registros territoriais. Nenhuma diligência iniciada, teste ou alteração de recursos. Turnos 1364–1365.
+
+
+- **Dia 51, 10h01 — Ferraria:** Eron autoriza Durnak a ajudar com registros territoriais e esclarece preocupação com possíveis descobertas indevidas, não com o depósito em si. Durnak promete verificar titularidade, disponibilidade, autoridade e direitos minerais discretamente; propõe retomar o trabalho. Nenhum resultado fundiário, teste ou alteração de recursos. Turnos 1366–1367.
