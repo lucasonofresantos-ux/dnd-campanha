@@ -708,3 +708,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia51 04h00: armas e aljava recuperadas; caça delegada apresentada (5 corços, 3 lebres, 48 kg de carne de corço e 3,6 kg de lebre, 5 peles de corço e 3 de lebre, demais partes acondicionadas sem peso aferido). Transferência para Bolsa Porta-Tudo e peso/capacidade restantes pendentes. Sono 19h15–04h00 sem novos benefícios mecânicos; PV39/39, CA16, magias2/2, Inspiração Heroica disponível, XP provisório3925. Furtividade 1d20+9 solicitada, ainda sem resultado. Turno 1325.
+
+
+- Dia51 04h10: Eron acondiciona na Bolsa Porta-Tudo 51,6 kg de carne, 8 peles e demais partes da caça, peso adicional total estimado 78 kg; capacidade 226,8 kg, carga compatível com inventário registrado, peso anterior não aferido. Café consumido; saída aguarda Furtividade 1d20+9. Auditoria da caça [1325]: execução Python não comprovada, narrativa preservada. Turno 1327.
