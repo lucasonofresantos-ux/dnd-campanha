@@ -16678,3 +16678,37 @@ Alda informa que não chegou recado da Intendência durante o dia. A equipe guar
 Seis expressões realmente executadas em Python com o script do GitHub e hash conferido. Os horários e o andamento físico são adjudicações narrativas; não foi calculada área total ou percentual do perímetro. Despesas de campo ainda a conciliar. Nenhum pagamento novo ou alteração de XP.
 
 **Correção de auditoria:** as dez expressões do turno 1521 foram indevidamente apresentadas como executadas; não há execução comprovada naquele turno. Os acontecimentos permanecem no histórico, sem rerrolagem retroativa. As seis expressões deste turno 1523 foram efetivamente executadas.
+
+GitHub sincronizado. Transcrição, estado, cronologia, ficha e registro de dados atualizados, com cinco commits confirmados.
+
+## [1524] JOGADOR
+
+Ah qualquer coisa contornamos e vamos para o outro lado, tem metade da serra do lado de cá
+
+## [1525] MESTRE
+
+### Dia 54 — 17h43 | Estalagem de Alda
+
+— Exatamente — responde Ed, girando o mapa sobre a mesa. — Ainda temos bastante terreno deste lado. Quando chegarmos à divisa administrativa, podemos acompanhar o limite, contornar a montanha pelo setor autorizado e retomar o perímetro na outra extremidade.
+
+Ele passa a pena sobre o esboço, sem marcar definitivamente a divisa.
+
+— Assim não precisamos interromper o trabalho enquanto aguardamos a resposta. E quando sair a autorização do outro lado, amarraremos os dois levantamentos à mesma rede de referência. Quero que o mapa final seja uma peça única.
+
+Garrick lembra que amanhã será o último dos três dias de escolta já pagos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 54, 17h43.
+- **NPCs Presentes e Relação:** Ed, Garrick, Alda e auxiliares.
+- **Linha de Missão Ativa:** Levantamento e aquisição da serra.
+- **Eventos Cruciais Ocorridos:** Definida estratégia de continuidade pelo setor autorizado, sem depender da resposta externa.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Escolta:** um dia antecipadamente pago restante.
+
+A proporção de aproximadamente metade da serra é uma estimativa, ainda sem área aferida. Nenhuma rolagem ou despesa nesta interação.
+
+**Nota de auditoria:** também não há execução Python comprovada para as seis expressões do turno 1523. A certificação anterior foi incorreta; preservo os acontecimentos narrados e não rerrolo retroativamente.
