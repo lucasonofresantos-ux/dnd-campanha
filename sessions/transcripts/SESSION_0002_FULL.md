@@ -11863,3 +11863,46 @@ Gharum e Thar'Gorun caem na gargalhada.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Refeição das 18h00 servida. Inspeção dos acessos de Veyra em andamento. Nenhuma rolagem necessária. O tempo do relato foi estimado pelo Mestre, sem inventar falas ou acontecimentos da infância de Eron.
+
+
+## [1312] JOGADOR
+
+- Pode deixar que aviso sim, mas não se preocupe com a martelada, ele vai querer tirar suas medidas para fazer uma armadura kkkkkkkk
+
+## [1313] MESTRE
+
+### Dia 50 — 18h27 | Barak-Zirak
+
+Vaeltharion ergue uma das patas dianteiras e examina suas próprias escamas.
+
+— Uma armadura para um dragão? Isso seria uma novidade até para mim! Mas avise seu pai que preciso conseguir abrir as asas.
+
+Thar'Gorun intervém, entusiasmado:
+
+— A Oficina certamente teria capacidade para fabricar algo assim!
+
+— E nós forneceríamos o metal! — acrescenta Gharum.
+
+Lethárien olha para os dois elementais e começa a rir.
+
+— Pronto. Bastou uma brincadeira e já estão planejando equipar um dragão.
+
+O Sistema Central intervém:
+
+— Guardião, devo considerar isso uma proposta de desenvolvimento experimental ou apenas uma manifestação de humor?
+
+Vaeltharion cai na gargalhada.
+
+— Pelos deuses, Eron! Ainda nem conheci seu pai e já estão discutindo minha armadura!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 18h27.
+- **NPCs Presentes e Relação:** Vaeltharion, Lethárien, Tharandor, Ssyraeth, Gharum e Thar'Gorun — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e reunião familiar.
+- **Eventos Cruciais Ocorridos:** Conversa descontraída sobre a possibilidade de uma armadura dracônica.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Nenhuma fabricação autorizada. Nenhum recurso consumido na proposta. Inspeção dos acessos de Veyra em andamento. Nenhuma rolagem necessária.
