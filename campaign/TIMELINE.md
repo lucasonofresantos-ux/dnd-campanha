@@ -959,3 +959,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 51, 18h15:** Eron paga quatro cervejas (16 PC), recusa hospedagem e anuncia saída posterior. Saldo 29 PO, 2 PP e 2 PC. Duas novas canecas servidas; ainda na estalagem. Turnos 1430–1431.
 
 - **Dia 51, 18h20:** Eron define prioridade ao perímetro e documentação antes da cartografia interna; Ed propõe linha de base, triangulação, conferência e fechamento, identificação de marcos e registro de confrontações e passagens. Eron permanece na estalagem. Turnos 1432–1433.
+
+- **Dia 51, 18h30–21h20:** Eron deixa a estalagem e retorna discretamente ao Salão dos Seis Caminhos. Testes fornecidos pelo jogador: Furtividade 29, Percepção 25, Sobrevivência 24. Entrada fechada e camuflada, nenhum observador identificado. Sistema Central recebe Eron. Turnos 1434–1435.
