@@ -656,3 +656,16 @@ day40_sync_checkpoint:
   unverified_roll_corrections_appended: 38
   literal_transcript_gaps_pending: true
   historical_inventory_and_xp_audit_pending: true
+
+day40_first_dive:
+  time: "14h35"
+  scene: "Reservatório de Barak-Zirak, aproximadamente 5 m de profundidade"
+  helmet_attuned: true
+  immersion_started: true
+  underwater_breathing_working: true
+  guide: Ssyraeth
+  escort_location: shore
+  observed: ["Terraços de cultivo aquático", "Porta de pedra entre colunas com inscrições anãs, aproximadamente 15 m de profundidade"]
+  submerged_door_examined: false
+  submerged_door_opened: false
+  baraz_khaz_path: sealed
