@@ -6581,3 +6581,45 @@ O posto agora possui comunicação administrativa, embora seus instrumentos aind
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica consumida | 3.300 XP provisórios.
 
 Utilizei a Inspiração Heroica disponível em função da autorização ampla de reparo; não houve consumo de espaço de magia. Os testes, CDs e duração do reparo foram adjudicados pelo Mestre. A restauração dos postos permanece pendente, sem acréscimo imediato ao efetivo. Auditoria: os quatro dados da interação 1161 também não tiveram execução comprovada; as descobertas narrativas são preservadas, sem rerrolagem retroativa. Os sete dados novos desta interação foram executados em container Python com hash git conferido d35af70119bf684ea055619bb10678a1c4b03bbb.
+
+
+## [1164] JOGADOR
+
+Volto para a casa da ssyraeth
+
+- Minha amiga tem mais 4 destes, por favor tente localizamos depois, eu agora vou voltar para a superfície e ver como nossos amigos estão lá
+
+## [1165] MESTRE
+
+## Dia 40 — 16h50 | Morada de Ssyraeth
+
+— Mais quatro? Então realmente existe uma rede de monitoramento das águas! Vou procurar os postos que estiverem ao meu alcance e pedir auxílio aos construtos para localizar os demais. Se encontrar alguma coisa, avisarei pelo Sistema.
+
+Ssyraeth acompanha você durante o retorno à superfície.
+
+## 17h05 | Margem do reservatório
+
+Ao emergir, você encontra Gharum e Thar'Gorun próximos a Tharandor e Lethárien. Os elementais da terra parecem particularmente interessados nas raízes das árvores e na maneira como elas se desenvolvem entre as rochas.
+
+— Guardião! — chama Gharum. — Este lugar é extraordinário. Estávamos conversando sobre a possibilidade de utilizar alguns dos minerais de Karak-Mith para melhorar a fertilidade dos solos, naturalmente com a aprovação de nossos amigos daqui.
+
+Lethárien sorri.
+
+— E estamos ensinando a eles que nem sempre uma árvore precisa de mais minerais. Às vezes, precisa apenas de tempo.
+
+Thar'Gorun observa você retirar o capacete.
+
+— E então, Eron? Encontrou alguma coisa interessante debaixo d'água? Ficou bastante tempo lá.
+
+As vinte sentinelas permanecem distribuídas nas proximidades, enquanto os construtos de serviço começam a preparar a refeição do final da tarde.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 17h05.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, aliados; escolta de 20 construtos.
+- **Linha de Missão Ativa:** Recuperação da estação botânica e dos cinco postos hidrológicos; diagnóstico de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Retorno à superfície; busca dos quatro postos restantes delegada a Ssyraeth; intercâmbio de conhecimentos entre os aliados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Capacete retirado, mas permanece sintonizado e sob custódia temporária de Eron. A aplicação de minerais no solo é apenas proposta, não executada. Os quatro postos restantes ainda não foram localizados fisicamente. A escolta mantém sua composição especializada anterior; o termo sentinelas na narração é coletivo, não alteração de efetivo.
