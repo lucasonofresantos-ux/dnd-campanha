@@ -6395,3 +6395,45 @@ Observando a passagem, você percebe que os primeiros metros foram alargados art
 - **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
 
 Teste bem-sucedido na primeira tentativa. Passagem ainda não atravessada. Inscrições e CD definidos pelo Mestre; nenhuma Orientação utilizada.
+
+
+## [1158] JOGADOR
+
+- Se é o IV então deve ter mais 3 pelo menos não sei se são todos no Rio ou fora mas vou dá um olhada nesse aqui
+
+E entro com percepção pode rolar
+
+## [1159] MESTRE
+
+— Faz sentido, Eron. Talvez existam outros postos próximos às nascentes que ainda não conheço — responde Ssyraeth. — Estarei aqui quando voltar.
+
+## Dia 40 — 15h27 | Galeria das águas profundas
+
+**Sabedoria (Percepção)**
+
+12
+
+1d20 [5] + 7 = 12
+
+Rolagem executada em Python com o script original do GitHub, hash conferido.
+
+Você atravessa a abertura estreita, nadando contra uma corrente fria. Depois de aproximadamente trinta metros, a passagem torna-se mais ampla. As paredes naturais dão lugar a trechos revestidos de pedra trabalhada, com marcações anãs indicando distâncias.
+
+Após percorrer cerca de 130 metros, você chega a uma câmara parcialmente inundada. Uma escadaria de pedra conduz acima da superfície da água, onde existe uma plataforma seca.
+
+Na parede, uma placa de bronze apresenta a inscrição:
+
+**POSTO DE OBSERVAÇÃO IV — MONITORAMENTO HIDROLÓGICO**
+
+Da água, você consegue distinguir uma porta metálica entreaberta, uma bancada de instrumentos e tubulações que penetram nas paredes da montanha. Nenhum movimento chama sua atenção, mas parte da câmara permanece fora do seu campo de visão.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Posto de Observação IV, Barak-Zirak, Dia 40, 15h27.
+- **NPCs Presentes e Relação:** Eron sozinho; Ssyraeth aguarda em sua morada.
+- **Linha de Missão Ativa:** Exploração das águas profundas e dos postos de monitoramento.
+- **Eventos Cruciais Ocorridos:** Galeria atravessada; Posto IV localizado; demais postos não confirmados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
+
+A rolagem atual foi efetivamente executada. Correção de auditoria: a rolagem de Investigação da interação anterior foi registrada como executada em Python, mas não houve execução comprovada. A tradução permanece canônica; a rolagem anterior fica não verificada, sem rerrolagem retroativa. A distância da galeria é aproximada e os detalhes do posto são homebrew.
