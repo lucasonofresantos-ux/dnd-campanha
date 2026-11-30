@@ -11490,3 +11490,36 @@ O dragão olha para o Sistema Central e depois novamente para você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Nenhuma rolagem necessária. Armas e aljava permanecem na relva.
+
+
+## [1298] JOGADOR
+
+- Olha acredito que sim pelo que vi, da um olhada elas tem aquela dimensão lá, claro alguns corredores você não passa mas acredito que no salão dos 6 e na lança você passa tranquilo e na sala de entrada de cada caminho
+
+## [1299] MESTRE
+
+### Dia 50 — 15h06 | Barak-Zirak
+
+Vaeltharion vira a cabeça na direção da entrada do Caminho, observando atentamente o arco de pedra.
+
+— Impressionante. Foram realmente construídos para movimentar exércitos e grandes carregamentos. Com as asas recolhidas, acredito que consiga passar.
+
+O Sistema Central intervém:
+
+— Guardião, podemos verificar a compatibilidade das dimensões antes da travessia. As galerias principais foram projetadas para grandes movimentações de tropas, máquinas e mercadorias. Os corredores secundários, entretanto, apresentam restrições.
+
+Vaeltharion ergue-se sobre as quatro patas, espreguiçando as asas antes de recolhê-las junto ao corpo.
+
+— Confesso que fiquei curioso para conhecer esse Salão dos Seis. E também gostaria de ver a fortaleza daqueles guerreiros que conseguiram derrotar um dos meus semelhantes. Se me permite, gostaria de acompanhá-lo numa visita.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 15h06.
+- **NPCs Presentes e Relação:** Vaeltharion, Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Vaeltharion solicita conhecer o Salão dos Seis e Dun-Khazâr.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Nenhuma rolagem necessária. As dimensões transversais exatas dos Caminhos não foram localizadas nos registros consultados; a compatibilidade ainda deverá ser verificada.
