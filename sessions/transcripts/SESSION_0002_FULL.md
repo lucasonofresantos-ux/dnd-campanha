@@ -15150,3 +15150,39 @@ Ed afasta os pergaminhos para abrir espaço.
 - **Próximo compromisso:** Intendência, às 08h00.
 
 Café da manhã: 2 PP, pagamento pendente. Nenhuma rolagem necessária.
+
+
+## [1456] JOGADOR
+
+- Bom dia e quando foi que não cumpri uma promessa aqui o pagamento do café da manhã
+- Ed bom dia bom ver que já está na lida e sim já me acertei com ele e pode me acompanhar até um lugar mais reservado
+
+## [1457] MESTRE
+
+### Dia 52 — 07h35 | Estalagem de Alda
+
+— Nunca, até onde me lembro. Mas isso não me impede de me preocupar com você, seu teimoso! — responde Alda, sorrindo enquanto recolhe as duas moedas de prata.
+
+Depois do café da manhã, Ed reúne seus pergaminhos.
+
+— Claro, Eron. Vamos conversar no meu quarto.
+
+Ele conduz você até o andar superior da estalagem. O quarto é simples, com uma cama, uma escrivaninha e diversos estojos de mapas. Ed fecha a porta e coloca seus documentos sobre a escrivaninha.
+
+— Pronto, meu amigo. Aqui podemos conversar à vontade. O que aconteceu?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Quarto de Ed, estalagem de Alda, Dia 52, 07h35.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado e amigo.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Café da manhã consumido e quitado; conversa reservada com Ed iniciada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 1.000 PO em moedas e quatro barras de ouro.
+- **Saldo contratual de Ed:** 294 PO.
+- **Próximo compromisso:** Intendência, às 08h00.
+
+O quarto de Ed foi definido pelo Mestre como local reservado para a conversa. Nenhuma rolagem necessária.
