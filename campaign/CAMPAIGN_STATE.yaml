@@ -886,3 +886,17 @@ day40_soil_exchange:
   heroic_inspiration_available: false
   xp_provisional: 3300
   baraz_khaz_path: sealed
+
+day40_evening_meal:
+  time: "17h30"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  evening_meal: in_progress
+  food_served: ["Peixe assado", "Pão", "Legumes", "Queijo", "Frutas", "Mel"]
+  food_consumption_quantification_pending: true
+  ssyraeth_report: "Ruínas na outra extremidade do reservatório; visita futura oferecida, não realizada."
+  hp: 39
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
