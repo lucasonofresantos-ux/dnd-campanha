@@ -3434,3 +3434,23 @@ day52_early_breakfast_and_report:
   dice_rolled: false
   last_saved_turn: 1441
   transcription_commit: "7bfaf63a08e1ab9bd64e88ad5e04e62900d1fd04"
+
+
+day52_harlan_arrival:
+  time: "06h00"
+  scene: "Armazém de Harlan, Pouso das Três Fontes"
+  present: ["Harlan"]
+  system_order: "Transmitir agradecimentos de Eron aos administradores; Sistema aceita."
+  travel: "Saída 04h12; entrada selada e camuflada após passagem. Descida em ritmo mais intenso e percurso familiar, terreno firme, sem observadores identificados ou trilha contínua até acesso. Chegada pontual 06h00 ao armazém; tempo adjudicado pelo Mestre, sem regra permanente de velocidade."
+  checks: {stealth: {natural: 20, modifier: 9, total: 29}, perception: {natural: 18, modifier: 7, total: 25}, survival: {natural: 19, modifier: 5, total: 24}}
+  roll_source: "Faces naturais fornecidas pelo jogador; sem Python."
+  trade_status: "Harlan oferece sala reservada, balança e instrumentos; pergunta se Eron trouxe mercadorias. Nenhuma entrega, avaliação ou nova negociação concluída."
+  gold_bars_in_custody: 64
+  next_appointment: "Intendência 08h00"
+  money: {gold: 29, silver: 2, copper: 2}
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: true
+  last_saved_turn: 1443
+  transcription_commit: "7e270643f5f0158b1335eb1ebda1a13539b715e8"
