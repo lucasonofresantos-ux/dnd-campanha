@@ -6623,3 +6623,55 @@ As vinte sentinelas permanecem distribuídas nas proximidades, enquanto os const
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Capacete retirado, mas permanece sintonizado e sob custódia temporária de Eron. A aplicação de minerais no solo é apenas proposta, não executada. Os quatro postos restantes ainda não foram localizados fisicamente. A escolta mantém sua composição especializada anterior; o termo sentinelas na narração é coletivo, não alteração de efetivo.
+
+
+## [1166] JOGADOR
+
+- Achei postos de monitoramento e uma espécie de estufa botânica para plantas subaquáticas, os anões realmente eram incríveis e aposto que tem muita coisa a ser descoberta na superfície ainda e nos outros caminhos, quem construiu aqui não deixa de me surpreender, e vocês estão se dando bem e aprendendo algumas coisas? Se tiver como tornar mais fértil pode fazer conforme acharem necessário aqui vocês são os especialistas. É uma coisa Thar'Gorun e gharun oque vocês comem e você tharandor e letharien?
+
+## [1167] MESTRE
+
+## Dia 40 — 17h10 | Margem do reservatório
+
+— Uma estufa debaixo d'água? — pergunta Gharum, admirado. — Esses anões realmente encontravam uma utilidade para cada canto da montanha.
+
+Tharandor inclina seus grandes galhos.
+
+— Estamos aprendendo bastante uns com os outros, Guardião. Gharum conhece as rochas e os minerais como eu conheço as árvores. Com sua autorização, faremos pequenos experimentos no solo antes de aplicarmos qualquer mudança em grandes áreas.
+
+Ao ouvir sua pergunta sobre alimentação, os quatro respondem.
+
+**Gharum:**
+
+— Nós, elementais da terra, não precisamos comer como você. Entretanto, apreciamos o contato com determinados minerais. Cristais naturais, ferro, cobre... Cada rocha possui características próprias. O contato com a terra profunda é particularmente agradável.
+
+**Thar'Gorun:**
+
+— É difícil explicar para uma criatura de carne. Aquilo que você sente ao beber água fresca depois de uma longa caminhada é semelhante ao que sentimos quando repousamos junto de uma formação mineral rica em energia. Mas não precisamos consumir as reservas de Karak-Mith para sobreviver.
+
+**Tharandor:**
+
+— Minhas raízes absorvem água e nutrientes da terra, e minhas folhas recebem a luz. Posso permanecer imóvel durante dias, alimentando-me como qualquer grande árvore. Uma terra saudável é tudo de que necessito.
+
+**Lethárien:**
+
+— Eu posso comer frutas, sementes, mel e beber água fresca. Mas minha ligação com as árvores é mais importante do que qualquer refeição. Aliás, o mel produzido neste vale é particularmente agradável.
+
+Ela observa os construtos preparando a refeição e acrescenta, sorrindo:
+
+— Se estiver nos convidando para jantar novamente, aceito com prazer.
+
+Gharum solta uma risada grave, semelhante ao atrito de duas grandes pedras.
+
+— E nós aceitamos a companhia, mesmo que não possamos apreciar seu peixe assado!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 17h10.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth, aliados; escolta de 20 construtos.
+- **Linha de Missão Ativa:** Recuperação territorial e intercâmbio entre Mina e Vale; diagnóstico de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Autorizados estudos e melhorias da fertilidade do solo sob responsabilidade dos especialistas locais; hábitos alimentares dos quatro aliados esclarecidos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Hábitos individuais dos NPCs definidos narrativamente para o cenário; não constituem regras gerais para todas as criaturas dessas espécies. Experimentos ainda não realizados; nenhum consumo de estoque ou ganho de produção contabilizado.
