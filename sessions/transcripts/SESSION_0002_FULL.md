@@ -6912,3 +6912,48 @@ O grupo cai na gargalhada. A noite começa a tomar conta de Barak-Zirak, ilumina
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem necessária. Uma caneca consumida, volume não estabelecido. Cervejaria apenas sugerida em conversa; nenhuma construção autorizada. Sem alteração de condições.
+
+
+## [1180] JOGADOR
+
+- Nem se preocupe não bebo tanto assim kkkkkkkkkkk
+- Estou maravilhado com tudo, até a cerveja deles é incrível, mas ainda assim preocupado é uma boa responsabilidade e só espero não fazer cagada nenhuma, caminhos que com 50 passos se atravessa distância monumentais, um vale fértil que produz de tudo e com seres maravilhosos, uma mina que se regenera e com seres que jamais imaginei que no começo queriam arrancar minha cabeça kkkkkkk, uma oficina capaz de criar construtors e autônomos mais diversos para automatizar tudo, um forte militar praticamente invencível, e mais dois caminhos que ainda vou explorar, e isso tudo e nem estava procurando... Mas além de maravilhoso é perigoso, e por isso tenho receio que outros descubram este lugar
+
+## [1181] MESTRE
+
+Gharum solta uma gargalhada.
+
+— Em nossa defesa, Eron, quando apareceu na Mina, não sabíamos se você era um invasor ou apenas um humano extremamente perdido!
+
+Thar'Gorun ri, mas logo assume uma postura mais séria.
+
+— Sua preocupação é legítima. Imagine alguém tomando o controle dos Caminhos e utilizando-os para transportar um exército. As muralhas de outros reinos poderiam tornar-se inúteis. E nenhuma fortaleza é verdadeiramente invencível, principalmente quando a ameaça vem de dentro.
+
+Tharandor permanece em silêncio por alguns instantes.
+
+— Conheço o valor das terras férteis. Outros enxergariam nossas florestas como madeira, nossas águas como recursos e nossos habitantes como obstáculos. Nem todos respeitariam os acordos que fizemos.
+
+Lethárien pousa sua taça sobre uma pedra.
+
+— Você não precisa contar ao mundo o que encontrou. Mas também não precisa carregar sozinho todas essas responsabilidades. Foi por isso que aceitamos ajudá-lo.
+
+Ssyraeth observa as águas iluminadas do reservatório.
+
+— Existe algo que me intriga, Eron. Os anões tinham riquezas, alimento, conhecimento, exércitos e meios extraordinários de atravessar grandes distâncias. Mesmo assim, decidiram fechar seus Caminhos.
+
+Ela volta os olhos para você.
+
+— **De que eles tinham tanto medo?**
+
+Por alguns instantes, apenas o movimento das águas rompe o silêncio.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 18h10.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, amigos e aliados.
+- **Linha de Missão Ativa:** Investigação do Grande Selamento e recuperação do Saber e do Porto.
+- **Eventos Cruciais Ocorridos:** Eron compartilha suas preocupações estratégicas; aliados reconhecem os riscos da exposição de Thûn-Khazad.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem. As hipóteses dos aliados não constituem revelação da causa do Selamento. Nenhuma nova ameaça externa confirmada; políticas de segurança permanecem inalteradas.
