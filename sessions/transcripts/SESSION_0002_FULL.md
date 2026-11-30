@@ -5678,3 +5678,55 @@ Os dois elementais aguardam você para seguirem juntos até Barak-Zirak.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Deslocamento ao Vale ainda não iniciado; quatro elementais permanecerão na Mina. Destino dos antigos habitantes continua desconhecido.
+
+
+## [1124] JOGADOR
+
+- Vamos então vou te apresentar a eles e quem sabe podem conversar um pouco o sistema pode traduzir
+
+## [1125] MESTRE
+
+— Excelente! Nunca conversei com uma árvore que pudesse me responder — comenta Gharum, seguindo você.
+
+## Dia 40 — 11h10 | Barak-Zirak, Caminho do Vale
+
+Após atravessarem o Salão dos Seis Caminhos, vocês chegam ao Vale. A luz que ilumina os campos, o cheiro da vegetação e a umidade do ar contrastam profundamente com as galerias da Mina. Gharum para por alguns instantes, admirando a paisagem.
+
+— Thar'Gorun, olhe o tamanho dessas árvores!
+
+O Sistema comunica sua chegada aos administradores locais. Próximo à margem do reservatório, Tharandor e Lethárien vêm recebê-los, enquanto Ssyraeth emerge lentamente das águas.
+
+— Bem-vindo, Guardião. Vejo que trouxe visitantes — diz Tharandor.
+
+— Estabelecendo tradução simultânea entre os idiomas dos presentes — informa o Sistema.
+
+Thar'Gorun inclina respeitosamente a cabeça diante do ente.
+
+— Saudações, guardião das raízes. Sou Thar'Gorun, e este é Gharum. Habitamos as profundezas de Karak-Mith.
+
+Ssyraeth ergue parte de seu corpo acima da superfície, observando curiosamente os dois seres de pedra.
+
+— Habitantes das profundezas da terra... sejam bem-vindos às minhas águas.
+
+Gharum olha para a enorme serpente e depois para você.
+
+— Eron, quando disse que tinha encontrado um amigo no lago, não imaginei que fosse desse tamanho!
+
+Lethárien ri discretamente.
+
+— E nós não imaginávamos que nossos vizinhos da Mina fossem tão falantes.
+
+Tharandor volta-se para você.
+
+— É bom reunir os responsáveis por estes territórios. Talvez possamos aprender bastante uns com os outros.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 11h10.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth, aliados; escolta especializada e Sistema Central.
+- **Linha de Missão Ativa:** Integração entre os administradores territoriais e diagnóstico remoto de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Primeira reunião presencial dos representantes da Mina e do Vale, com tradução do Sistema.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Horário de chegada e reunião adjudicados pelo Mestre. Nenhum novo acordo formal estabelecido.
