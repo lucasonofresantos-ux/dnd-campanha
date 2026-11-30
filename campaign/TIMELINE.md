@@ -771,3 +771,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 50, 14h28–14h36 — [1290–1291]:** Eron manifesta intenção de visitar futuramente a morada de Vaeltharion e pede retorno do passeio. Dragão pousa junto ao reservatório e abaixa o corpo para desembarque. Sistema não detectou ameaças durante ausência. Amigos reunidos, escolta recuada, armas e aljava ainda não recolhidas. Sem rolagens, combate, perda de PV, retirada adicional de recursos ou XP novo.
 
 - **Dia 50, 14h36–15h00 — [1292–1293]:** Eron propõe brinde à amizade e pede mais comida e bebidas. Sistema providencia celebração e serve refeição das 15h00, consumo ainda não confirmado. Vaeltharion declara amizade com as terras e oferece auxílio quando procurado, sem obrigação militar formal. Retirados adicionalmente 5 L cerveja, 1 L vinho, 2 kg peixe, 2 kg carne, 1 kg pão, 0,5 kg queijo e 1 kg frutas; conciliação dos estoques pendente. Armas permanecem na relva. Sem rolagem, combate ou alteração de XP.
+
+
+- **Dia 50, 15h02 — Barak-Zirak:** Eron reafirma amizade e auxílio mútuo com Vaeltharion. O dragão sugere transporte aéreo para uma futura viagem à família; nenhuma viagem definida. Turnos 1294–1295.
