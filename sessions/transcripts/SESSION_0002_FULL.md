@@ -3603,3 +3603,33 @@ A aproximadamente quinze metros de distância, ela permanece imóvel, com a cabe
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 D20 fornecidos pelo jogador; d4 executado em Python diretamente com secrets.randbelow, sem execução do arquivo original. Natureza escolhida pelo Mestre para identificação anatômica. Espécie precisa ainda desconhecida. YAML, log de dados e auditoria de XP pendentes.
+
+## [1045] JOGADOR
+
+- Sistema tente identificar um idioma
+- Boa tarde sou Eron River, gostaria de uma palavra
+
+## [1046] MESTRE
+
+A serpente ergue um pouco mais a cabeça ao ouvir sua voz. Suas pupilas estreitas permanecem fixas em você. Ela abre ligeiramente a boca, emitindo um silvo grave e prolongado, seguido de dois sons mais curtos.
+
+**Sistema Administrativo:**
+
+— Guardião, analisando vocalização... Não identifico correspondência conclusiva com os idiomas registrados. Recomendo continuar a tentativa de comunicação. Uma única vocalização é insuficiente para determinar se existe uma linguagem estruturada.
+
+Lethárien permanece ao seu lado, observando atentamente.
+
+— Curioso... Normalmente ela mergulha quando nos aproximamos tanto.
+
+A serpente desliza sobre as pedras, reduzindo a distância entre vocês para aproximadamente dez metros. Permanece com parte do corpo submersa e a cabeça erguida. Não demonstra intenção imediata de atacar, mas também não responde com palavras reconhecíveis.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h13.
+- **NPCs Presentes e Relação:** Lethárien (aliada), serpente (atenta), vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Comunicação pacífica com a serpente.
+- **Eventos Cruciais Ocorridos:** Primeiro contato verbal; vocalização não identificada; criatura aproxima-se.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma nova rolagem. A execução do d4 de Orientação do turno anterior não foi comprovada; resultado 23 preservado como registro narrativo, sem nova rolagem. Distância e reação adjudicadas pelo Mestre. YAML, log de dados e auditoria de XP pendentes.
