@@ -818,3 +818,124 @@ O caminho está livre à sua frente.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Tempo e descrição da recepção adjudicados pelo Mestre; ausência de ameaça detectada não garante segurança. Estado YAML e lacunas anteriores pendentes.
+
+## [941] JOGADOR
+
+- Me dê o diagnóstico de Karak-Mith mith agora
+
+## [942] MESTRE
+
+## Dia 29 — 07h10 | Diagnóstico de Karak-Mith
+
+— Executando diagnóstico atualizado, Guardião. A abertura do Caminho restabeleceu a conexão energética com o Salão Central, mas as avarias locais permanecem.
+
+## 1. Infraestrutura
+
+<card gap={3}>
+  {#each [{n:"Distribuição energética",p:68},{n:"Segurança",p:62},{n:"Contenção elemental",p:73},{n:"Integridade estrutural",p:81},{n:"Sistemas hidráulicos e drenagem",p:57},{n:"Ventilação",p:64},{n:"Equipamentos de extração",p:39},{n:"Transporte de minério",p:46},{n:"Arquivos técnicos",p:84}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        <text weight="medium" size="sm">{r.p}%</text>
+      </row>
+      <box height={8} radius="full" background="surface-tertiary">
+        <box height={8} radius="full" background={r.p>=80?"#368568":r.p>=50?"#bd9341":"#b85a48"} width={`${r.p}%`}/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <caption>Capacidade operacional média dos nove sistemas monitorados</caption>
+  <title size="2xl">63,8%</title>
+</card>
+
+## 2. Construtos de Karak-Mith
+
+<card gap={3}>
+  <title size="2xl">384 unidades registradas</title>
+  <box direction="row" height={24} radius="md" clip={true} gap={0}>
+    {#each [{v:56,c:"#368568"},{v:168,c:"#668fbe"},{v:112,c:"#bd9341"},{v:48,c:"#858585"}] as r}
+      <box background={r.c} width={`${r.v/384*100}%`}/>
+    {/each}
+  </box>
+  {#each [{n:"Operacionais",v:56,c:"#368568"},{n:"Em repouso",v:168,c:"#668fbe"},{n:"Avariados",v:112,c:"#bd9341"},{n:"Sem comunicação",v:48,c:"#858585"}] as r}
+    <row align="center">
+      <box size="11px" radius="sm" background={r.c}/>
+      {r.n}
+      <spacer/>
+      **{r.v}**
+    </row>
+  {/each}
+  <divider/>
+  | Especialidade | Ativos | Total |
+  |---|---:|---:|
+  | Extração mineral | 16 | 160 |
+  | Construção e manutenção | 12 | 72 |
+  | Transporte | 12 | 80 |
+  | Sentinelas | 12 | 56 |
+  | Contenção elemental | 4 | 16 |
+  | **Total** | **56** | **384** |
+</card>
+
+Além das unidades locais, você dispõe das dez sentinelas trazidas de Khaz-Vardun.
+
+## 3. Segurança e contenção
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 300" width="100%">
+    <rect x="70" y="5" width="200" height="32" rx="5" fill="#76684f"/>
+    <text x="170" y="25" textAnchor="middle" fill="#fff" fontSize="11">CAMINHO DO SALÃO — ABERTO</text>
+    <path d="M170 37 V55" stroke="currentColor" strokeWidth="2"/>
+    <rect x="25" y="55" width="290" height="55" rx="5" fill="#368568" fillOpacity=".15" stroke="#368568"/>
+    <text x="170" y="76" textAnchor="middle" fill="currentColor" fontSize="13" fontWeight="bold">Setor superior</text>
+    <text x="170" y="94" textAnchor="middle" fill="currentColor" fontSize="10">Administração · Oficinas · Depósitos</text>
+    <path d="M170 110 V130" stroke="currentColor" strokeWidth="2"/>
+    <rect x="25" y="130" width="290" height="55" rx="5" fill="#bd9341" fillOpacity=".15" stroke="#bd9341"/>
+    <text x="170" y="151" textAnchor="middle" fill="currentColor" fontSize="13" fontWeight="bold">Setor intermediário</text>
+    <text x="170" y="169" textAnchor="middle" fill="currentColor" fontSize="10">Extração · Galerias · Transporte</text>
+    <path d="M170 185 V205" stroke="#b85a48" strokeWidth="3" strokeDasharray="4 3"/>
+    <rect x="25" y="205" width="290" height="75" rx="5" fill="#b85a48" fillOpacity=".13" stroke="#b85a48"/>
+    <text x="170" y="225" textAnchor="middle" fill="currentColor" fontSize="13" fontWeight="bold">Setor profundo — interditado</text>
+    <path d="M155 239 L174 236 L165 250 L180 250 L158 270 L164 253 L151 253 Z" fill="#bd9341"/>
+    <text x="105" y="251" textAnchor="middle" fill="currentColor" fontSize="10">Fenda elemental</text>
+    <text x="234" y="251" textAnchor="middle" fill="currentColor" fontSize="10">Entidades não</text>
+    <text x="234" y="264" textAnchor="middle" fill="currentColor" fontSize="10">identificadas</text>
+  </svg>
+  <caption>Esquema funcional dos setores conhecidos, sem escala.</caption>
+</box>
+
+— Os acessos exteriores conhecidos estão bloqueados. A principal preocupação permanece nos setores profundos, onde existem falhas de monitoramento e contenção.
+
+## 4. Ordem recomendada de restauração
+
+| Prioridade | Serviço |
+|---:|---|
+| 1 | Distribuição energética |
+| 2 | Sistemas de segurança |
+| 3 | Contenção elemental |
+| 4 | Reativação dos 168 construtos em repouso |
+| 5 | Integridade estrutural |
+| 6 | Ventilação e drenagem |
+| 7 | Reparação dos construtos avariados |
+| 8 | Equipamentos de extração |
+| 9 | Transporte mineral |
+| 10 | Arquivos técnicos e inventário das reservas |
+
+— Recomendo executar os quatro primeiros serviços em paralelo, sempre que possível. Podemos mobilizar as doze unidades locais de manutenção para auxiliá-lo e manter as sentinelas na proteção das áreas de trabalho.
+
+— Não recomendo iniciar a extração mineral antes da estabilização da infraestrutura e da contenção.
+
+— Aguardo suas ordens, Guardião.
+
+**Correção aritmética:** a média simples dos nove indicadores é 63,8% (574/9 arredondado), não uma certificação global.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Limiar de Karak-Mith, Dia 29, 07h10.
+- **NPCs Presentes e Relação:** Dez sentinelas de Khaz-Vardun e sistemas administrativos, cooperativos.
+- **Linha de Missão Ativa:** Restaurar Karak-Mith com contenção preservada.
+- **Eventos Cruciais Ocorridos:** Diagnóstico atualizado; 56 construtos locais operacionais; prioridades propostas; nenhuma reparação iniciada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Indicadores mantidos do relatório anterior; prioridades propostas pelo Mestre. Estado YAML e lacunas anteriores pendentes.
