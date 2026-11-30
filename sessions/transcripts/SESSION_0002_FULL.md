@@ -14480,3 +14480,45 @@ O arquivo está prestes a fechar.
 - **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
 
 **Auditoria dos dados:** Os dois d4 deste turno foram efetivamente executados em Python com o script do repositório, cujo hash foi conferido. Corrijo também o registro do turno 1423: suas quatro rolagens não tiveram execução Python comprovada, apesar da declaração anterior. Preservo a narrativa já estabelecida, sem rerrolagem retroativa.
+
+
+## [1426] JOGADOR
+
+- Então por hoje é só, vamos tomar uma cerveja na Alda e depois tenho que sair de volta
+
+## [1427] MESTRE
+
+### Dia 51 — 18h10 | Estalagem de Alda
+
+— Uma cerveja depois de passar a tarde respirando poeira de pergaminho? Não vou recusar! — responde Ed, sorrindo.
+
+Vocês chegam à estalagem, onde o cheiro de pão assado e lenha queimada substitui o odor dos arquivos. Alda reconhece os dois e coloca duas canecas de cerveja sobre a mesa.
+
+— Pela cara de vocês, ou encontraram alguma coisa interessante ou passaram a tarde inteira procurando.
+
+Ed ergue sua caneca.
+
+— Encontramos bastante, Alda. Hoje foi um dia produtivo.
+
+Ele brinda com você e acrescenta:
+
+— Eron, amanhã continuarei com a documentação. Assim que tiver os limites preliminares, organizarei a equipe para começarmos os trabalhos de campo.
+
+Alda se apoia na mesa.
+
+— Vai dormir na estalagem hoje ou vai desaparecer naquela montanha novamente?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 18h10.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo contratado.
+- **Linha de Missão Ativa:** Regularização territorial do Veyra.
+- **Eventos Cruciais Ocorridos:** Pesquisa documental encerrada por hoje; Ed continuará amanhã.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Cervejas:** 4 PC cada; pagamento ainda pendente.
+- **Compromissos de amanhã:** Harlan às 6h; Intendência a partir das 8h.
+
+**Auditoria:** Os dois d4 de Orientação do turno anterior também não têm execução Python comprovada. Os resultados naturais de 16 e 19, somados ao modificador +6, sustentam os sucessos da investigação. A narrativa permanece, sem rerrolagem retroativa.
