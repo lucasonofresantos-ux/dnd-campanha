@@ -762,3 +762,16 @@ day40_spring_visit:
   cave_entered: false
   helmet_attuned: true
   escort_location: shore
+
+day40_ssyraeth_home:
+  time: "15h20"
+  scene: "Morada subaquática de Ssyraeth, Barak-Zirak"
+  guide: Ssyraeth
+  cave_length_m_approx: 20
+  collection: "Conchas, pedras coloridas, cristais e objetos antigos anões ainda não examinados; propriedade de Ssyraeth."
+  narrow_passage: {width_m_approx: 1, height_m_approx: 1.5, tool_marks: true, dwarven_rune_observed: true, cold_current: true, shiny_particles: true}
+  rune_translated: false
+  passage_entered: false
+  passive_perception_used: 17
+  helmet_attuned: true
+  escort_location: shore
