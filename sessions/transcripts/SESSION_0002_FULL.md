@@ -16217,3 +16217,50 @@ Ele sorri por baixo da barba.
 - **Crédito na Intendência:** 470 PO.
 - **Crédito com Alda:** 30 PO.
 - **Conta pendente na estalagem:** 12 PC.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+Nenhuma compra, despesa, rolagem ou alteração de XP nesta interação.
+
+## [1502] JOGADOR
+
+- (ainda em anão), consegui a posse provisória sobre o Veyra e a serra, vou começar a medir amanhã, e oque descobriu do mithral?
+
+## [1503] MESTRE
+
+### Dia 52 — 15h35 | Ferraria de Durnak
+
+Durnak abre um sorriso ao ouvir a notícia.
+
+— Já conseguiu a posse provisória? Pelas barbas de Moradin, você não perdeu tempo!
+
+Ao mencionar o mithral, o anão fica mais sério. Ele conduz você até a sala reservada nos fundos e fecha a porta, continuando a conversar em anão.
+
+— Garrick Voss, o mercador, ainda não retornou. Entretanto, conversei com um fornecedor de ferramentas que conhece aquela região. A pedreira fica a aproximadamente dois dias de viagem ao norte, próxima de um afluente do rio. Aparentemente, começaram a desobstruir suas antigas galerias há algumas semanas.
+
+Durnak retira um pergaminho de uma gaveta.
+
+— Descobri que o local era utilizado para extração de pedra comum. Não encontrei referência a nenhuma exploração histórica de mithral naquela pedreira. Isso torna sua hipótese de um depósito antigo interessante, embora ainda não tenhamos provas.
+
+Ele abaixa a voz.
+
+— Não mencionei o Salão, os Caminhos ou sua ligação com os antigos Guardiões. Assim que Garrick retornar, procurarei descobrir quem está financiando as escavações e o que mais encontraram.
+
+O anão cruza os braços.
+
+— E quanto ao Veyra, conseguiu incluir os direitos sobre o subsolo ou ainda estão negociando essa parte?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada da ferraria, Dia 52, 15h35.
+- **NPCs Presentes e Relação:** Durnak — amigo e aliado sob juramento de confidencialidade.
+- **Missões Ativas:** Regularização territorial do Veyra e investigação da origem do mithral.
+- **Eventos Cruciais Ocorridos:** Obtidas informações preliminares sobre a antiga pedreira e a retomada das escavações.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+- **Sigilo de Thûn-Khazad:** Preservado.
