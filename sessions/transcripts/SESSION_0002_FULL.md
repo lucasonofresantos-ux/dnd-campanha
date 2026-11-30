@@ -6309,3 +6309,43 @@ Mais adiante, entre duas formações rochosas, você percebe a entrada de uma ca
 - **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária para o deslocamento guiado. Caverna e passagem ainda não exploradas; características das nascentes e do abrigo adjudicadas pelo Mestre como elementos do cenário.
+
+
+## [1154] JOGADOR
+
+- Ah deixa eu ver essa passagem e sua casa também
+
+## [1155] MESTRE
+
+— Claro, Eron. Seja bem-vindo à minha casa — responde Ssyraeth, conduzindo você para dentro da caverna.
+
+## Dia 40 — 15h20 | Morada de Ssyraeth
+
+A caverna possui aproximadamente vinte metros de comprimento. Cristais esverdeados crescem entre as rochas, iluminando suavemente a água. Pequenos peixes encontram abrigo nas reentrâncias das paredes, enquanto plantas aquáticas cobrem parte do fundo.
+
+Em uma depressão natural, Ssyraeth mantém uma coleção de conchas, pedras coloridas, cristais e alguns objetos antigos encontrados no reservatório.
+
+— Gosto de guardar coisas interessantes que encontro por aí. Algumas pertenciam aos anões, embora eu desconheça suas utilidades.
+
+Ela conduz você até o fundo da caverna, onde existe uma abertura de aproximadamente um metro de largura por um metro e meio de altura.
+
+— É esta passagem. Sinto uma corrente de água mais fria vindo de dentro, mas nunca consegui descobrir aonde leva.
+
+Sua **Percepção passiva de 17** permite notar três detalhes:
+
+- A passagem é predominantemente natural, mas existem marcas de ferramentas nas laterais.
+- Uma pequena runa anã está gravada na rocha, quase completamente encoberta por depósitos minerais.
+- A corrente traz pequenas partículas brilhantes de uma região mais profunda.
+
+— Se decidir entrar, ficarei esperando aqui. Não consigo acompanhá-lo por essa abertura — explica Ssyraeth.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Morada subaquática de Ssyraeth, Barak-Zirak, Dia 40, 15h20.
+- **NPCs Presentes e Relação:** Ssyraeth, amiga e guia.
+- **Linha de Missão Ativa:** Exploração das nascentes e do reservatório.
+- **Eventos Cruciais Ocorridos:** Morada visitada; passagem estreita, marcas de ferramentas e runa anã observadas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
+
+Utilizada Percepção passiva, sem rolagem. Passagem ainda não atravessada; runa não traduzida e objetos da coleção não examinados.
