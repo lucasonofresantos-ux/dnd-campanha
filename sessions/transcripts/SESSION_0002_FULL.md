@@ -12318,3 +12318,74 @@ Você está novamente nas Três Fontes, com toda a caça guardada na bolsa e sem
 A Bolsa Porta-Tudo contém os produtos dos cinco corços e das três lebres. Nenhuma perda, dano ou gasto durante o percurso.
 
 Os dados informados foram interpretados como faces naturais, aplicando os modificadores da ficha. O horário de chegada foi estimado pelo Mestre considerando a descida cautelosa.
+
+
+## [1330] JOGADOR
+
+vou vender oque conseguir da caça primeiro a alda depois a ferraria e depois para quem quiser comprar
+
+## [1331] MESTRE
+
+### Dia 51 — 07h00 | Estalagem de Alda
+
+Assim que você entra, Alda interrompe o que está fazendo.
+
+— Eron?! Pelos deuses, homem! Vinte e sete dias sem aparecer! Já estava pensando que tinha resolvido morar na montanha!
+
+Ela abre um sorriso ao ver a quantidade de carne que você trouxe.
+
+— Cinco corços e três lebres? Pelo jeito a caça foi boa! Posso ficar com doze quilos de corço e toda a carne das lebres. Mais do que isso não consigo conservar adequadamente.
+
+Alda paga **3 PO e 3 PP**.
+
+— Ah, quando tiver um tempo, passe aqui para conversarmos. Temos bastante assunto acumulado.
+
+### 07h25 | Ferraria de Durnak
+
+— Ora, ora! O caçador desaparecido! — exclama Durnak, apoiando o martelo na bancada. — Pensei que tivesse encontrado uma montanha de ouro e esquecido dos amigos!
+
+O anão examina a carne e compra quatro quilos de corço para seu próprio consumo, pagando **8 PP**.
+
+— Quando terminar suas vendas, apareça. Quero saber por onde andou.
+
+### 07h40–08h45 | Mercado das Três Fontes
+
+Você passa pelo açougue de Bram, pela oficina de Belda, pela banca de Nessa e oferece a carne restante aos comerciantes interessados.
+
+Receita total das vendas
+
+15 PO e 3 PP
+
+| Comprador / produto | Recebido |
+|---|---:|
+| Alda — 12 kg de corço e 3,6 kg de lebre | 33 PP |
+| Durnak — 4 kg de corço | 8 PP |
+| Bram — 24 kg de corço | 48 PP |
+| Outros moradores — 6 kg de corço | 12 PP |
+| Belda — 5 peles de corço | 35 PP |
+| Belda — 3 peles de lebre | 6 PP |
+| Belda — ossos e tendões selecionados | 8 PP |
+| Nessa — partes menores aproveitáveis | 3 PP |
+
+Patrimônio pessoal atualizado
+
+Ouro: 151 PO
+Prata: 7 PP
+Cobre: 2 PC
+
+**Restante da caça na bolsa:** 2 kg de carne de corço e partes secundárias que os comerciantes não compraram. Todas as peles foram vendidas.
+
+São 08h45 e você está na praça do mercado. Tanto Alda quanto Durnak demonstraram interesse em conversar com você.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Mercado das Três Fontes, Dia 51, 08h45.
+- **NPCs Presentes e Relação:** Alda, Durnak, Bram, Belda e Nessa — conhecidos amistosos.
+- **Linha de Missão Ativa:** Assuntos pendentes no povoado.
+- **Eventos Cruciais Ocorridos:** Comercialização da maior parte da caça.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+- **Patrimônio pessoal:** 151 PO, 7 PP e 2 PC.
+
+Preços baseados nas vendas anteriores; quantidades aceitas pelos compradores e valores dos lotes secundários definidos pelo Mestre conforme a demanda local. Nenhuma rolagem necessária.
