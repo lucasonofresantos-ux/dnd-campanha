@@ -10472,3 +10472,57 @@ Ssyraeth movimenta a cauda lentamente sob a água.
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária. A duração é aproximada: há registro recuperado de trabalho na Oficina no Dia 25, mas a hora exata do retorno inicial ao complexo não foi localizada. A transcrição do GitHub contém lacunas anteriores.
+
+
+## [1252] JOGADOR
+
+- Caralho estou aqui a 25 dias? O povo das três fontes deve estar preocupado já, tenho que encontrar uma boa desculpa para justificar 25 dias aqui em cima.
+- Ah faz muito tempo sim estou pensando em mandar chamar eles, preciso de alguém para a oficina o saber a lança e o porto e acho que eles encaixam bem nisso sem fala que estou com saudades e aqui eles não vão nunca mais se preocupar em comida ou minério
+
+(Confira vim um dia depois de mandar o mapa para o Gruner)
+
+## [1253] MESTRE
+
+**Correção cronológica:** Você deixou o mapa e o dinheiro com Alda na noite do Dia 23. Saiu da estalagem às 04h10 do Dia 24 e chegou ao Salão naquela mesma manhã. Hoje é o Dia 50. Portanto, são **26 dias desde seu retorno a Thûn-Khazad**. O despacho efetivo do mapa e seu recebimento por Gruner ainda não foram confirmados.
+
+## Dia 50 — 13h15 | Barak-Zirak
+
+Gharum começa a rir.
+
+— Vinte e seis dias! Diga que encontrou uma boa caverna e ficou procurando pedras. Não seria exatamente mentira!
+
+Lethárien balança a cabeça, sorrindo.
+
+— Talvez estejam preocupados, especialmente aqueles que gostam de você. Mas você também nos contou que costumava sair para caçar sem dizer quando voltaria.
+
+Tharandor volta sua atenção para a questão da família.
+
+— Trazer aqueles em quem confia parece sensato. Entretanto, permita que conheçam este lugar antes de lhes oferecer responsabilidades. Talvez desejem uma vida diferente daquela que você imagina para eles.
+
+— Quero conhecer o anão que ensinou nosso Guardião a trabalhar! — declara Gharum. — E descobrir se ele realmente consegue encontrar erros em qualquer trabalho de forja.
+
+Ssyraeth sorri.
+
+— E eu quero conhecer Nikka. Tenho a impressão de que ela teria histórias muito interessantes sobre o pequeno cavaleiro das panelas.
+
+O Sistema Central acrescenta:
+
+— A Oficina, o Saber, a Lança e a Balança ainda não possuem administradores autônomos. Há condições materiais para receber sua família. Recomendo preservar o sigilo dos acessos durante o contato inicial.
+
+Lethárien olha para você.
+
+— Pretende ir pessoalmente buscá-los ou mandar aquele mensageiro de confiança de que nos falou?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h15.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien, Ssyraeth, Sistema Central e escolta.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad, investigação do Grande Selamento e intenção de reunir a família adotiva.
+- **Eventos Cruciais Ocorridos:** Cronologia corrigida para 26 dias desde o retorno; possibilidade de convidar Gruner, Nikka, Brakka e Thaelion discutida. Nenhum convite enviado ou cargo atribuído.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária. Datas recuperadas do histórico de conversa e confrontadas com os registros do GitHub; ainda existem lacunas na transcrição antiga.
