@@ -915,3 +915,17 @@ day40_allied_free_transit:
   spell_slots_level_1: 2
   heroic_inspiration_available: false
   xp_provisional: 3300
+
+day40_sunset:
+  time: "17h45"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  escort: 20
+  ssyraeth_sea_interest: true
+  drinks: "Construto relata bebidas fermentadas nas despensas; quantidade e conservação ainda não verificadas; nenhuma servida."
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
+  hp: 39
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
