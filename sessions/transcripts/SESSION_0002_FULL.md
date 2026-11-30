@@ -4813,3 +4813,78 @@ Enquanto você toma seu café da manhã, o Sistema Administrativo manifesta-se:
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios; recursos restaurados.
 
 Nenhuma nova rolagem. Refeições, deslocamento e horários adjudicados pelo Mestre, sem débito pessoal estabelecido. A execução Python do d4 do turno anterior não foi comprovada; resultado narrativo preservado. Atualização do estado estruturado e auditoria de XP pendentes.
+
+
+## [1087] JOGADOR — PENDÊNCIA RECUPERADA
+
+- Por favor pode me passar tudo e oque os administradores falaram os balanços relatórios pode mandar
+
+## [1088] MESTRE — PENDÊNCIA
+
+Resposta integral ainda não sincronizada. O balanço estruturado foi registrado no commit b189ba346d63180d8037288ccc22bf3c49cc80d7; não se apresenta reconstrução como transcrição literal.
+
+## [1089] JOGADOR
+
+- O restante de Barak-Zirak os administradores podem comandar, eles sabem melhor do que eu oque pode ou não ser feito e onde está a pecuária salvagem para domesticar e restaurar a produção incluindo da agricultura, e agradeça a eles pela ajuda e fico feliz que concordaram. Da mina mande meus agradecimentos. E diga a todos que se sintam a vontade. Faça os pulsos e a comunicação com a lança por favor
+
+## [1090] MESTRE
+
+— Compreendido, Guardião. Os administradores de Barak-Zirak terão autonomia para concluir a recuperação agrícola e pecuária, identificar os antigos rebanhos asselvajados e estabelecer um manejo adequado, sem comprometer o equilíbrio ambiental.
+
+— Transmitirei seus agradecimentos a Tharandor, Lethárien, Ssyraeth, Gharum e Thar'Gorun. Também reiterarei que possuem liberdade administrativa dentro dos acordos estabelecidos.
+
+## Dia 35 — 06h15 | Salão dos Seis Caminhos
+
+Você se encontra diante da porta de **Dun-Khazâr — O Caminho da Lança**.
+
+Diferentemente das portas dos territórios anteriores, esta apresenta relevos de guerreiros anões organizados em formações militares, empunhando lanças, machados e escudos. Acima deles encontra-se o antigo brasão das legiões de Thûn-Khazad.
+
+— Iniciando alimentação do circuito de comunicação, Guardião.
+
+As runas ao redor da porta começam a brilhar.
+
+O primeiro pulso atravessa o circuito. As runas oscilam brevemente antes de estabilizarem.
+
+— Retorno energético confirmado. Transmitindo segundo pulso para autenticação administrativa.
+
+Desta vez, a resposta demora alguns segundos. Uma sequência de símbolos militares aparece no terminal.
+
+— Identificação territorial confirmada. Estabelecendo comunicação.
+
+Uma voz grave, diferente das demais vozes administrativas, manifesta-se em anão:
+
+— Aqui Sistema Administrativo de Dun-Khazâr. Protocolo de isolamento militar vigente. Identifique sua autoridade.
+
+O Sistema Central transmite sua autenticação como Guardião dos Seis Caminhos.
+
+Após alguns instantes, a voz responde:
+
+— Autoridade reconhecida. Saudações, Guardião Eron River. Aguardando determinações.
+
+<card gap={2}>
+  <title size="lg">Dun-Khazâr — Comunicação preliminar</title>
+  | Sistema | Situação |
+  |---|---|
+  | Retorno energético | Confirmado |
+  | Comunicação administrativa | Estabelecida |
+  | Autoridade do Guardião | Reconhecida |
+  | Protocolo de isolamento | Ativo |
+  | Efetivo militar | Aguardando diagnóstico |
+  | Integridade territorial | Desconhecida |
+  | Caminho | Selado |
+</card>
+
+— Guardião, existem setores militares que não respondem à rede administrativa. Alguns registros de segurança apresentam inconsistências. Recomendo realizar um diagnóstico completo antes de autorizar a abertura do Caminho.
+
+— Aguardando suas ordens, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, diante de Dun-Khazâr, Dia 35, 06h15.
+- **NPCs Presentes e Relação:** Sistema Central e Sistema Administrativo da Lança, cooperativos.
+- **Linha de Missão Ativa:** Avaliação de Dun-Khazâr.
+- **Eventos Cruciais Ocorridos:** Autonomia produtiva do Vale reafirmada; agradecimentos encaminhados; comunicação com a Lança estabelecida; Caminho permanece selado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Respostas dos sistemas, horário e condições preliminares adjudicados pelo Mestre. Diagnóstico integral não realizado.
