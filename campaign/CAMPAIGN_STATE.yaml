@@ -2608,3 +2608,23 @@ day51_reunion_iria:
   xp_provisional: 3925
   last_saved_turn: 1339
   transcription_commit: "8a1f1aa672a37173550bdbeba6c8ae28e84fef8c"
+
+
+day51_iria_investigation_report:
+  time: "09h08"
+  scene: "Posto da Vigília, Pouso das Três Fontes"
+  iria_report:
+    berric: "Sob custódia, cooperando; caderno recuperado da arca debaixo da cama conforme indicação anterior."
+    debtors: "Sete pessoas identificadas como destinatárias de propostas de quitação mediante informações ou serviços; nem todas sabiam da atividade criminosa."
+    stolen_goods: "Parte das ferramentas e cereais recuperada."
+    eastern_depot: "Registros de negociações compatíveis com cargas roubadas encontrados."
+    marek: "Abandonou alojamento antes da prisão; paradeiro desconhecido."
+    outstanding_evidence: "Anotações de pagamentos a Marek sem identificação dos pagadores; compradores ou outros envolvidos são hipóteses não comprovadas."
+  notebook: "Iria oferece exame a Eron; ele ainda não declarou aceitar nem examinou as páginas em detalhe."
+  continuity: "Contexto anterior do caderno e operação recuperado via histórico; desdobramentos durante ausência adjudicados pelo Mestre. Relato de Iria, não onisciência do personagem."
+  money: {gold: 153, silver: 7, copper: 2}
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1341
+  transcription_commit: "a4b244a823e70ce064df011f3c5ae740eed0e50f"
