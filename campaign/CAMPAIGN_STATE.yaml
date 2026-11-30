@@ -2503,3 +2503,24 @@ day51_cargo_and_sensor_check:
   xp_provisional: 3925
   last_saved_turn: 1327
   transcription_commit: "67d56aa1de287a2e7522b49d06d2ec77df5b18e5"
+
+
+day51_return_three_fountains:
+  time: "06h50"
+  scene: "Entrada do Pouso das Três Fontes"
+  departure_time: "04h12, Monte Veyra"
+  notification: "Sistema instruído a avisar administradores e Vaeltharion quando disponíveis; entrega ainda não confirmada."
+  checks:
+    stealth: {expression: "1d20+9", face: 19, total: 28, source: "Jogador"}
+    survival: {expression: "1d20+5", face: 20, total: 25, source: "Jogador"}
+    perception: {expression: "1d20+7", face: 18, total: 25, source: "Jogador"}
+  outcome: "Três sucessos; sem vigias ou sinais recentes identificados, sem trilha identificável que conduza à entrada, nenhum seguidor identificado; entrada novamente selada e camuflada."
+  town: "Estrada em uso, carroça passando, ferraria ativa e estalagem iluminada; nenhum contato direto ainda."
+  elapsed_since_last_departure_days: 27
+  cargo: "Produtos dos cinco corços e três lebres permanecem na Bolsa Porta-Tudo; sem perdas ou gastos."
+  adjudication: "Faces naturais informadas pelo jogador; tempo de percurso estimado pelo Mestre. Nenhum sorteio novo."
+  combat: false
+  dice_rolled: true
+  xp_provisional: 3925
+  last_saved_turn: 1329
+  transcription_commit: "dacb7af9f762d7e3e72f0c99e50132d749b23b76"
