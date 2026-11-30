@@ -746,3 +746,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia52 07h40: quitados honorários de Ed, 294 PO do adiantamento territorial. Total pago 420 PO; saldo contratual zero; recibo emitido. Caixa territorial 706 PO e quatro barras; saldo pessoal 29PO0PP2PC. PV39/39, CA16, slots2/2 e inspiração disponível. Turno1459.
+
+
+- Dia52 08h25: 500 PO territoriais entregues à Intendência, 30 PO aplicados às certidões iniciais e 470 PO em crédito administrativo restituível se não utilizado. Recibo autenticado e parecer de avaliação comercial recebidos; quatro barras permanecem com Eron. Caixa territorial 206 PO; patrimônio pessoal 29PO0PP2PC. PV39/39, CA16, magias2/2, inspiração disponível. Turno1465.
