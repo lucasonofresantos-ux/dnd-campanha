@@ -12202,3 +12202,59 @@ Você se prepara para deixar Veyra. Lá fora, ainda é noite.
 Você dormiu por 8h45, mas ainda não cumpriu o intervalo regulamentar para receber novos benefícios de descanso longo. Seus recursos já estavam completos.
 
 Os rendimentos da caça foram estimados pelo Mestre. O peso total dos produtos e o espaço restante na Bolsa Porta-Tudo ainda precisam ser conciliados. A inspeção das saídas alternativas de Veyra permanece pendente.
+
+
+## [1326] JOGADOR
+
+Quardo tudo na bolsa e vou tomar um café
+
+- Sistema veja se detecta algo nos sensores externos
+
+## [1327] MESTRE
+
+### Dia 51 — 04h10 | Salão dos Seis Caminhos
+
+Você acomoda os produtos da caça na Bolsa Porta-Tudo e segue para o refeitório. O café está quente, acompanhado de pão fresco, queijo e ovos.
+
+— Consultando os sensores exteriores, Guardião.
+
+Após alguns segundos, o Sistema apresenta o relatório.
+
+| Monitoramento | Resultado |
+|---|---|
+| Presença de humanoides | Nenhuma detectada |
+| Movimentação animal | Pequenos animais nas encostas |
+| Proximidade da entrada | Nenhuma presença detectada |
+| Camuflagem exterior | Operacional |
+| Mecanismo de selamento | Operacional |
+| Ameaças identificadas | Nenhuma |
+
+— As condições são favoráveis à sua saída. Entretanto, não posso garantir a ausência de indivíduos além da cobertura dos sensores. A temperatura exterior está baixa e ainda não amanheceu.
+
+### Carga adicionada à Bolsa Porta-Tudo
+
+| Material | Quantidade |
+|---|---:|
+| Carne de corço | 48 kg |
+| Carne de lebre | 3,6 kg |
+| Peles | 8 unidades |
+| Ossos, tendões e demais partes | Acondicionados |
+| Peso adicional estimado | 78 kg |
+
+A carga está dentro da capacidade conhecida da bolsa, considerando os pertences pessoais registrados.
+
+— Deseja mais café antes de partir, Guardião?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 51, 04h10.
+- **NPCs Presentes e Relação:** Sistema Central e construtos de serviço.
+- **Linha de Missão Ativa:** Retorno às Três Fontes.
+- **Eventos Cruciais Ocorridos:** Caça acondicionada; sensores exteriores consultados, sem ameaças detectadas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+**Furtividade: `1d20+9`**, pendente para a saída.
+
+Nota de auditoria: a execução Python da rolagem de caça apresentada no turno anterior não foi efetivamente comprovada. Preservo o acontecimento narrado, mas corrigirei o registro de execução. O peso da carga é uma estimativa do Mestre.
