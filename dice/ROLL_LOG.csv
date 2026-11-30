@@ -823,3 +823,11 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,day31_terminal_II_inspecao_guidance,1,1d4,"2","Python confirmado; combinado 25; CD 18",2,true
 2026-11-29,ERON-RIVER-ASTERION-001,day31_terminal_II_manutencao,1,2d20kh1+7,"11,7","Python confirmado; hash original d35af70119bf684ea055619bb10678a1c4b03bbb; mantido indice 0",18,true
 2026-11-29,ERON-RIVER-ASTERION-001,day31_terminal_II_manutencao_guidance,1,1d4,"3","Python confirmado; combinado 21; CD 18",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_funcionamento,1,2d20kh1+6,"18,1","container Python secrets.randbelow direto; mantido indice 0",24,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_funcionamento_guidance,1,1d4,"2","Python direto; combinado 26; CD 18",2,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_diagnostico1,1,2d20kh1+6,"7,1","container Python secrets.randbelow direto; mantido indice 0",13,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_diagnostico1_guidance,1,1d4,"3","Python direto; combinado 16; CD 19",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_diagnostico2,1,2d20kh1+6,"18,17","container Python secrets.randbelow direto; mantido indice 0",24,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_diagnostico2_guidance,1,1d4,"3","Python direto; combinado 27; CD 19",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_reparo,1,2d20kh1+6,"18,17","container Python secrets.randbelow direto; mantido indice 0",24,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_reparo_guidance,1,1d4,"3","Python direto; combinado 27; CD 20",3,true
