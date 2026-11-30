@@ -3189,3 +3189,44 @@ Lethárien ri suavemente.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Acordo limitado às dríades presentes; demais habitantes ainda não consultados. Descrição da serpente é testemunho, não identificação conclusiva. YAML e auditoria anterior pendentes.
+
+## [1027] JOGADOR
+
+- Por favor me apresente a eles, as sentinelas vão junto pois não sei oque posso encontrar pelo caminho mas não são ameaça
+
+## [1028] MESTRE
+
+## Dia 34 — 12h05 | Floresta setentrional de Barak-Zirak
+
+— Compreendo, Guardião. As sentinelas podem nos acompanhar, mas recomendo que mantenham suas armas abaixadas. Os entes se recordam das antigas máquinas dos anões, porém nem todas lhes trazem boas lembranças.
+
+Lethárien conduz você e as vinte sentinelas por um antigo caminho de pedras, parcialmente coberto por musgo e raízes. A vegetação torna-se progressivamente mais densa. Carvalhos enormes dominam a paisagem, enquanto pequenos animais circulam entre samambaias e troncos caídos. O som da água corrente mistura-se ao canto dos pássaros.
+
+Ao alcançar uma clareira, Lethárien chama em élfico:
+
+— Tharandor! Trouxe alguém que gostaria de conhecer vocês.
+
+Aquilo que parecia ser um enorme carvalho começa a se mover. Suas raízes desprendem-se do solo, revelando pernas robustas, e uma face antiga torna-se visível entre as fissuras do tronco. A criatura possui aproximadamente cinco metros de altura. Outros dois entes emergem lentamente da vegetação.
+
+Lethárien faz as apresentações:
+
+— Este é Eron River, o atual Guardião dos Seis Caminhos. Foi ele quem restaurou os canais e despertou os antigos construtos. Estabelecemos um acordo de convivência e acredito que vocês deveriam ouvi-lo.
+
+O maior dos três entes observa as sentinelas antes de voltar sua atenção para você.
+
+— Guardião... Há muito tempo não ouço esse título. Conheci aqueles que o carregavam antes de você.
+
+Sua voz profunda lembra o ranger de uma árvore durante uma tempestade.
+
+— Diga-me, Eron River. Como um humano se tornou Guardião de Thûn-Khazad? E o que pretende fazer com aquilo que os anões deixaram para trás?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Floresta setentrional de Barak-Zirak, Dia 34, 12h05.
+- **NPCs Presentes e Relação:** Lethárien (aliada), Tharandor e dois entes (cautelosos), vinte sentinelas de escolta.
+- **Linha de Missão Ativa:** Recuperação sustentável do Vale e negociação com os entes.
+- **Eventos Cruciais Ocorridos:** Apresentação aos três entes; diálogo iniciado pacificamente.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Tharandor e deslocamento definidos pelo Mestre. Atualização do YAML e auditoria anteriores pendentes.
