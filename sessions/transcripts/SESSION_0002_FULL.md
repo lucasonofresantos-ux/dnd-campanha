@@ -13846,3 +13846,44 @@ Ela afasta os relatórios.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
+
+
+## [1398] JOGADOR
+
+- Iria quero documentar a serra do Veyra e o Veyra no meu nome e agora que o Ed pode te passar os detalhes legais melhor do que eu
+
+## [1399] MESTRE
+
+### Dia 51 — 12h34 | Posto da Guarda
+
+Iria ergue as sobrancelhas.
+
+— A serra inteira, Eron? Não apenas o monte?
+
+Ed abre seu mapa sobre a mesa.
+
+— Exatamente. Fui contratado para levantar o perímetro, estabelecer os limites naturais e preparar os documentos necessários à aquisição em nome de Eron. Também pretendemos verificar a possibilidade de obter direitos minerais, florestais e hídricos, licenças de construção e controle de acesso. Antes de começar, precisamos conhecer os títulos existentes, as concessões e os direitos de passagem.
+
+Iria examina o mapa por alguns instantes.
+
+— A guarda conhece as trilhas, os locais de patrulhamento e os problemas da região. Mas não somos responsáveis pelos registros de propriedade. A Intendência é o primeiro lugar onde devem procurar.
+
+Ela devolve o mapa a Ed.
+
+— Posso preparar uma carta de apresentação e solicitar que consultem também os registros de ocorrências e disputas territoriais da serra. Isso não lhes dará preferência na aquisição, mas facilitará a pesquisa.
+
+Iria olha diretamente para você.
+
+— Agora, por curiosidade, meu amigo... o que pretende fazer com uma serra inteira?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Posto da Guarda, Dia 51, 12h34.
+- **NPCs Presentes e Relação:** Iria — contato de confiança; Ed Harren — cartógrafo contratado.
+- **Linha de Missão Ativa:** Aquisição e regularização de toda a serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Objetivo territorial apresentado à guarda; Iria ofereceu carta de apresentação e auxílio na consulta de ocorrências.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
