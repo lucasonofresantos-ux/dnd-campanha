@@ -1017,3 +1017,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 10h35:** Eron chega à estalagem e oferece ajuda a Alda enquanto espera. Lenha, batatas e duas prateleiras disponíveis; tarefa ainda não escolhida. Ed previsto às 12h, Conselho às 14h. Sem despesa ou rolagem. Turnos 1472–1473.
+
+
+- **Dia 52, 10h35–12h00:** Eron corta e empilha lenha, descasca batatas e ajuda a preparar almoço na estalagem. Alda oferece cerveja e almoço; consumo ainda não confirmado. Prateleiras previstas para a tarde. Ed chega às 12h com pasta de anotações e propõe conversar sobre preparativos para amanhã. Conselho às 14h, decisão pendente. Sem gasto, XP ou rolagem. Turnos 1474–1475.
