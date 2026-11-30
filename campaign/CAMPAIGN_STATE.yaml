@@ -3318,3 +3318,18 @@ day51_mineral_concession_review:
   xp_provisional: 3950
   last_saved_turn: 1425
   transcription_commit: "b773267ac5affa05817723b81089a471a01d575f"
+
+
+day51_evening_ale_with_ed:
+  time: "18h10"
+  scene: "Estalagem de Alda"
+  present: ["Ed Harren", "Alda"]
+  events: "Eron encerra pesquisa do dia, convida Ed para cerveja e informa que precisa sair depois. Chegam à estalagem, duas canecas servidas a 4 PC cada; nenhum pagamento ou consumo integral confirmado. Ed continuará pesquisa amanhã e organizará equipe após limites preliminares. Alda pergunta onde Eron dormirá."
+  status: "Eron ainda na estalagem; retorno ao complexo não realizado. Compromissos Dia52 Harlan 06h e Intendência a partir 08h; posse provisória pendente."
+  audit_correction: "Turno 1425: dois d4 de Orientação (3 e 2) não tiveram execução Python comprovada; naturais 16 e 19 do jogador +6 sustentam sucessos; narrativa preservada sem rerrolagem."
+  money: {gold: 29, silver: 3, copper: 8}
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1427
+  transcription_commit: "dc5eb76f5f447a0078d1685733539e42dbc68926"
