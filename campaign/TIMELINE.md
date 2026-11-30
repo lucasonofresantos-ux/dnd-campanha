@@ -774,3 +774,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 15h02 — Barak-Zirak:** Eron reafirma amizade e auxílio mútuo com Vaeltharion. O dragão sugere transporte aéreo para uma futura viagem à família; nenhuma viagem definida. Turnos 1294–1295.
+
+
+- **Dia 50, 15h04 — Barak-Zirak:** Vaeltharion declara nunca ter atravessado os Caminhos e pergunta se comportam seu tamanho; Eron menciona a distância até Valdreon. Turnos 1296–1297.
