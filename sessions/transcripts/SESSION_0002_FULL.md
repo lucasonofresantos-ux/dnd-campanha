@@ -15074,3 +15074,44 @@ Harlan abre o cofre e separa dez sacos de cem moedas de ouro, conferindo a conta
 - **Próximo compromisso:** Intendência, às 08h00.
 
 As moedas do adiantamento são registradas separadamente do patrimônio pessoal. O transporte ainda não foi contratado e depende da confirmação dos custos, da rota e do consentimento dos familiares. Nenhuma venda efetivada ou despesa de transporte descontada até agora. Nenhuma rolagem necessária.
+
+
+## [1452] JOGADOR
+
+- Ah ne da aqui um papel deixa eu mandar pro Gruner e ele reúne os outros vou escrever uma mensagem a ele
+
+Gruner quem vos fala é o caçador de urso corujas com armadura de panela, por favor reúna o orelhudo e os verdes e toda família traga só oque precisar o resto tem aqui, e que a forja nunca esfrie e prometo pagar o martelo quando chegar.
+
+Dobro em 6 e entrego para o Harlan
+
+- Aqui com isso vai saber que fui eu que chamei ele
+
+## [1453] MESTRE
+
+### Dia 52 — 07h10 | Armazém de Harlan
+
+Harlan lhe oferece papel, pena e tinta. Quando você termina de escrever e entrega a mensagem dobrada em seis, ele a recebe sem tentar abri-la.
+
+— Uma mensagem que só seu pai saberá reconhecer? Melhor ainda, meu amigo.
+
+O comerciante coloca a carta dentro de um envelope de proteção e o lacra.
+
+— Providenciarei a entrega diretamente nas mãos de Gruner. Ele poderá reunir sua família e combinar a partida com meus representantes. Vou instruí-los a aguardar a confirmação dele antes de organizar o embarque.
+
+Harlan guarda a correspondência em uma gaveta trancada.
+
+— Eron, quando eles chegarem, espero finalmente conhecer as pessoas de quem você tanto fala. Cuide dos seus assuntos por aqui. Deixe essa parte comigo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Armazém de Harlan, Dia 52, 07h10.
+- **NPCs Presentes e Relação:** Harlan — parceiro comercial e contato de confiança.
+- **Linha de Missão Ativa:** Reunião familiar e aquisição da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Carta pessoal destinada a Gruner entregue a Harlan, com referências familiares para autenticação.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Recursos em mãos:** 29 PO, 2 PP e 2 PC pessoais; 1.000 PO territoriais e quatro barras de ouro.
+- **Próximo compromisso:** Intendência, às 08h00.
+
+Carta sob custódia de Harlan, ainda não despachada. Entrega, consentimento dos familiares e data da viagem pendentes. Nenhuma despesa nova ou rolagem necessária.
