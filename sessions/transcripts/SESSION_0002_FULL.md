@@ -13980,3 +13980,41 @@ Maela coloca os primeiros volumes sobre uma mesa de consulta. Ed começa a traba
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
 - **Taxas oficiais:** Nenhuma paga até o momento.
+
+
+## [1404] JOGADOR
+
+- Vamos lá e avisa o intendente que estou aqui fiz a obra da estrada
+
+## [1405] MESTRE
+
+### Dia 51 — 13h38 | Intendência
+
+— Foi você quem resolveu aquele trecho da estrada? — pergunta Maela. — As carroças já não precisam atravessar aquele lamaçal. Vou avisá-lo.
+
+A escrivã encaminha o recado e retorna aos arquivos. Enquanto isso, Ed compara os mapas territoriais com os índices de concessões.
+
+— Eron, já temos uma direção. Os registros das encostas baixas precisam ser examinados individualmente. Quanto às terras altas, teremos de verificar até onde vai a competência do Conselho das Três Fontes e onde começa a de outras autoridades de Avenhar. Ainda não encontrei uma concessão mineral que identifique expressamente o Monte Veyra, mas a pesquisa não terminou.
+
+Pouco depois, um homem de meia-idade, vestido com um gibão escuro e trazendo um molho de chaves à cintura, aproxima-se da mesa. Maela o apresenta como intendente.
+
+— Eron! O responsável pela estrada. Recebi boas notícias daquela obra. Diga-me, o que o traz à Intendência?
+
+Ed começa a explicar o projeto de aquisição e delimitação da serra, incluindo os direitos de uso comum que deverão ser preservados.
+
+O intendente observa atentamente o mapa.
+
+— Uma pretensão dessa extensão merece ser examinada pelo Conselho. Posso ajudar a identificar quais terras estão sob nossa administração e encaminhar a consulta às demais autoridades. Mas gostaria de saber uma coisa: pretende adquirir as terras de uma só vez ou aceita concluir a aquisição por setores, conforme descobrirmos quem detém os direitos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência, Dia 51, 13h38.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã; intendente — receptivo em razão da obra da estrada.
+- **Linha de Missão Ativa:** Aquisição e regularização da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Intendente chamado e apresentado ao projeto; pesquisa documental em andamento.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Taxas oficiais:** Nenhuma paga.
