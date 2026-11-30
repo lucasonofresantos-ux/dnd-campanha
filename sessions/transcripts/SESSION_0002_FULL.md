@@ -4296,3 +4296,62 @@ O Sistema indica que a pesquisa consumiu aproximadamente duas horas. A galeria o
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 O 18 foi interpretado como face natural válida, sem segunda face informada; nenhuma rolagem adicional ou Orientação aplicada. Conteúdo documental e duração adjudicados pelo Mestre. Estado YAML, log de dados e auditoria de XP pendentes.
+
+
+## [1075] JOGADOR
+
+Vou ver esta estação inferior de regulação hidráulica
+
+## [1076] MESTRE
+
+## Dia 34 — 17h00 | Margem ocidental de Barak-Zirak
+
+Seguindo as plantas recuperadas, você e as vinte sentinelas chegam a uma construção parcialmente encoberta pela vegetação, próxima à encosta rochosa do reservatório.
+
+Uma escadaria de pedra desce até uma porta metálica, sobre a qual estão gravadas inscrições em anão:
+
+**ESTAÇÃO INFERIOR DE REGULAÇÃO HIDRÁULICA**  
+*Acesso técnico — Pessoal autorizado.*
+
+O Sistema reconhece a instalação.
+
+— Guardião, encontramos o acesso indicado nas plantas. Entretanto, esta estação não responde aos comandos remotos. Sua alimentação energética local parece estar interrompida.
+
+A porta apresenta sinais de corrosão superficial, mas não parece ter sofrido danos estruturais graves. Ao lado dela existe um terminal rúnico apagado e uma caixa de manutenção.
+
+Enquanto observa a entrada, você ouve um ruído metálico abafado vindo do interior, seguido por uma leve vibração no piso.
+
+— Guardião, detectada vibração estrutural. Origem desconhecida. Recomendo inspeção antes da abertura.
+
+<box border radius="lg" padding={3} gap={3}>
+  **Testes solicitados**
+  <row align="center">
+    <icon name="eye" size="xl"/>
+    <box flex={1} gap=0>
+      **Percepção**
+      <caption>Localizar a origem dos ruídos e possíveis perigos.</caption>
+    </box>
+    <title size="lg">1d20+7</title>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="search" size="xl"/>
+    <box flex={1} gap=0>
+      **Investigação**
+      <caption>Examinar a entrada, o mecanismo e a alimentação energética.</caption>
+    </box>
+    <title size="lg">2d20kh1+6</title>
+  </row>
+  <caption>Vantagem em Investigação pelo auxílio técnico do Sistema. Orientação aplicável se conjurada.</caption>
+</box>
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada terrestre da Estação Inferior de Regulação Hidráulica, Dia 34, 17h00.
+- **NPCs Presentes e Relação:** Sistema Administrativo e vinte sentinelas, cooperativos.
+- **Linha de Missão Ativa:** Investigação da instalação submersa.
+- **Eventos Cruciais Ocorridos:** Acesso terrestre localizado; terminal inativo; ruído e vibração detectados. Porta ainda fechada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Aguardando rolagens. Deslocamento, características locais e auxílio técnico adjudicados pelo Mestre. Estado YAML, log de dados e auditoria de XP pendentes.
