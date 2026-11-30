@@ -13887,3 +13887,44 @@ Iria olha diretamente para você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
+
+
+## [1400] JOGADOR
+
+- Evitar curiosos e que quando estiver caçando alguém me avise de invasão e gosto de lá e por favor está carta ajuda muito
+
+## [1401] MESTRE
+
+### Dia 51 — 12h40 | Posto da Guarda
+
+Iria sorri.
+
+— Você realmente gosta daquele lugar. A maioria das pessoas procura uma casa tranquila. Você quer uma serra inteira para ter sossego!
+
+Ela puxa uma folha de pergaminho, escreve algumas linhas e aplica o selo da guarda.
+
+— Aqui está. Recomendei que a Intendência lhes dê acesso aos registros territoriais, às concessões e às disputas existentes. Quanto às invasões, quando você tiver os títulos e os limites reconhecidos, poderemos registrar a propriedade junto à guarda. Se nossas patrulhas identificarem uma invasão, poderemos deixar um recado na estalagem ou na ferraria. Só não posso prometer vigilância permanente de uma área tão extensa.
+
+Ela entrega a carta a você.
+
+— Procurem também saber se existem trilhas de uso comum e direitos tradicionais de caça ou coleta. É melhor resolver essas questões antes de demarcar as terras.
+
+Ed guarda seus mapas e se levanta.
+
+— Com esta carta, já podemos começar a pesquisa documental.
+
+Iria sorri novamente.
+
+— Boa sorte, senhor das montanhas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Posto da Guarda, Dia 51, 12h40.
+- **NPCs Presentes e Relação:** Iria — amiga e contato na guarda; Ed Harren — cartógrafo contratado.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Carta de apresentação à Intendência recebida; possibilidade de comunicação de invasões discutida, condicionada à regularização e à capacidade da guarda.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
