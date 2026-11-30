@@ -6748,3 +6748,46 @@ Ssyraeth repousa a cabeça sobre uma rocha junto à margem.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem. Possível transporte aquático de Ssyraeth é apenas sugestão, não projeto autorizado ou viabilidade confirmada. Ambos os Caminhos restantes continuam selados.
+
+
+## [1172] JOGADOR
+
+- Hoje foi um bom dia, falta uma cerveja ou um vinho para comemorar
+- Se os anões tivessem feito isso naquele tempo, deixado vocês como responsáveis estes dois caminhos estariam funcionando perfeitamente hoje, mas já estamos a meio caminho e espero que no saber eu encontrei algo, e o por do sol daqui deve ser muito bonito, fico feliz que fizemos amizade e se ssyraeth puder visitar os outros caminhos melhor ainda se bem que as águas tem muita coisa e é lindo ali de baixo
+
+## [1173] MESTRE
+
+## Dia 40 — 17h45 | Margem do reservatório
+
+— Vinho ou cerveja, Guardião? — pergunta um construto de serviço. — As despensas do Vale possuem bebidas fermentadas. Posso verificar as reservas conservadas.
+
+Tharandor contempla o reservatório, cujas águas começam a refletir os tons dourados do céu.
+
+— Os antigos anões eram grandes construtores, Eron, mas talvez nem sempre compreendessem que preservar um lugar é diferente de administrá-lo. Nós conhecemos esta terra porque fazemos parte dela.
+
+Gharum concorda.
+
+— Você nos confiou responsabilidades sem exigir que deixássemos de ser aquilo que somos. Isso tem valor para nós.
+
+Ssyraeth ergue a cabeça acima da água.
+
+— E se algum dia recuperar o Porto, gostaria muito de conhecer o mar. Nunca estive nele. Será que suas águas são tão vastas quanto dizem?
+
+Lethárien sorri, observando o horizonte.
+
+— Por hoje, deixe os mistérios descansarem um pouco. Veja.
+
+A luz do sol começa a desaparecer atrás das montanhas, tingindo as nuvens de vermelho e dourado. O reservatório transforma-se num enorme espelho, enquanto as primeiras criaturas luminosas surgem entre as árvores e nas águas rasas.
+
+Por alguns instantes, o Vale parece novamente habitado, não por seus antigos construtores, mas por aqueles que agora encontraram nele um lar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 17h45.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, amigos e aliados; escolta de 20 construtos.
+- **Linha de Missão Ativa:** Recuperação do Saber e do Porto; investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Conversa entre aliados ao pôr do sol; Ssyraeth manifesta interesse em conhecer o mar.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem. Bebidas mencionadas pelo construto, disponibilidade para consumo e quantidade ainda não conferidas; nenhuma servida. Opiniões dos aliados sobre o passado não constituem confirmação histórica da causa do Selamento.
