@@ -10427,3 +10427,48 @@ Gharum aponta para sua caneca de cerveja.
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária.
+
+
+## [1250] JOGADOR
+
+- Aos seus caminhos e aos amigos que encontramos neles !!?
+
+E entorno a caneca
+
+- Eu nem sei a quanto tempo estou aqui já perdi as contas
+
+## [1251] MESTRE
+
+## Dia 50 — 13h15 | Barak-Zirak
+
+— Aos nossos Caminhos! — corrige Gharum, rindo.
+
+Você entorna a caneca. A cerveja de cevada tem aquele sabor tostado que conheceu nas noites anteriores. Lethárien aproxima a jarra, deixando-a ao seu alcance.
+
+O Sistema Central responde:
+
+— Guardião, estamos no quinquagésimo dia da nossa cronologia de referência. O senhor está nesta etapa de restauração há aproximadamente vinte e cinco dias.
+
+Thar'Gorun olha para Gharum.
+
+— Vinte e cinco dias? Para uma montanha, isso não é absolutamente nada.
+
+— Para ele é bastante — responde Lethárien. — Principalmente quando passa quase todos os dias trabalhando.
+
+Ssyraeth movimenta a cauda lentamente sob a água.
+
+— E há quanto tempo não vê seu pai, Eron? Você nos contou tanto sobre ele. Imagino que teria muitas histórias para lhe contar agora.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h15.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien, Ssyraeth, Sistema Central e escolta.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Brinde aos Seis Caminhos; uma caneca de cerveja consumida; aproximadamente 25 dias de restauração nesta etapa.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Nenhuma condição negativa.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária. A duração é aproximada: há registro recuperado de trabalho na Oficina no Dia 25, mas a hora exata do retorno inicial ao complexo não foi localizada. A transcrição do GitHub contém lacunas anteriores.
