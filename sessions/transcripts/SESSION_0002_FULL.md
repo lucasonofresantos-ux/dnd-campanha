@@ -4692,3 +4692,54 @@ A sala de registros técnicos também está acessível. Nela você encontra plan
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios. Nenhum espaço de magia consumido.
 
 Oito expressões executadas em Python, com hash do script coincidente com o original. CDs, estoque, duração e infraestrutura adjudicados pelo Mestre. Nenhum equipamento recolhido. Propriedades dos capacetes ainda desconhecidas. YAML e auditoria de XP pendentes. As alegações de execução Python dos dois turnos anteriores não estão comprovadas pelo histórico de ferramentas disponível.
+
+
+## [1083] JOGADOR
+
+17 para examinarbe use orientação também
+
+## [1084] MESTRE
+
+<card gap={2}>
+  <row align="center">
+    <box flex={1} gap=1>
+      **Inteligência (Arcanismo)**
+      <caption>17 natural + 6 Arcanismo</caption>
+      <caption>Orientação: 1d4 → [1]</caption>
+    </box>
+    <title size="2xl" color="success">24</title>
+  </row>
+</card>
+
+Você examina cuidadosamente os capacetes, identificando inscrições rúnicas relacionadas ao ar e à água. Ambos apresentam a mesma configuração de encantamentos, com runas distribuídas ao redor da abertura facial.
+
+O Sistema recupera a descrição correspondente no inventário técnico.
+
+— Guardião, são capacetes encantados para respiração subaquática.
+
+<row align="start">
+  <AsyncImage query="Dungeons and Dragons Helm of Underwater Action magical bronze helmet aquatic runes fantasy equipment" aspectRatio="3:4" maxWidth="128px"/>
+  <box flex={1} gap={1}>
+    **Capacete de Ação Subaquática**
+    <caption>Item maravilhoso, incomum — requer sintonização.</caption>
+    - Permite respirar debaixo da água.
+    - Concede deslocamento de natação de 9 metros.
+    - Concede visão no escuro de 18 metros.
+    - Quantidade encontrada: 2.
+  </box>
+</row>
+
+O exame e a documentação indicam que ambos possuem as mesmas propriedades. Para utilizar um deles, será necessário estabelecer a sintonização durante um descanso curto.
+
+— Com esse equipamento, Guardião, poderá acompanhar Ssyraeth nas profundezas sem depender de uma reserva de ar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estação Inferior de Regulação Hidráulica, Dia 34, aproximadamente 21h00.
+- **NPCs Presentes e Relação:** Sistema Administrativo e vinte sentinelas, cooperativos.
+- **Linha de Missão Ativa:** Recuperação do Vale e identificação dos equipamentos.
+- **Eventos Cruciais Ocorridos:** Dois capacetes identificados documentalmente; nenhum recolhido ou sintonizado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+D20 fornecido pelo jogador; d4 efetivamente executado em Python diretamente com secrets.randbelow, sem executar o script do repositório. Item atribuído pelo Mestre; referência original de 2019 (Ghosts of Saltmarsh), adoção na edição vigente ainda sujeita à aprovação. Estado YAML e auditorias pendentes.
