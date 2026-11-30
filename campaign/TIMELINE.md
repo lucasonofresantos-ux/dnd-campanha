@@ -1029,3 +1029,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 12h20:** Eron aceita planejamento e sugere medição angular e trigonometria. Ed concorda e descreve instrumento e verificações de fechamento. Almoço concluído; Alda convida Eron a examinar prateleiras. Conselho às 14h, autorização pendente. Sem gasto, XP ou rolagem. Turnos 1480–1481.
+
+
+- **Dia 52, 12h25:** Eron entrega 30 PO do caixa territorial a Alda como crédito para hospedagem/alimentação de Ed e equipe; saldo territorial 176 PO, quatro barras; crédito com Alda 30 PO. Ed sai para planejamento. Alda mostra duas prateleiras danificadas e indica materiais disponíveis. Reparos ainda não iniciados; Conselho pendente. Sem XP ou rolagem. Turnos 1482–1483.
