@@ -3975,3 +3975,26 @@ day52_guard_escort_approved:
   dice_rolled: false
   last_saved_turn: 1495
   transcription_commit: "9a3af9a593bbad81f7ce41c4e3cdd669ee08b604"
+
+
+day52_guard_escort_order:
+  time: "15h20"
+  scene: "Posto da Vigília, Pouso das Três Fontes"
+  present: ["Iria"]
+  activity: "Eron marca encontro Dia53 06h na estalagem de Alda e oferece pagar diária à Vigília. Iria fixa contribuição de 2 PO/dia, total previsto 6 PO por três dias iniciais, pagamento ao término do período. Ordem de serviço assinada e selada, cópia entregue a Eron. Prorrogação sujeita à reavaliação; nenhum pagamento efetuado."
+  council_status: "Posse provisória, reserva e levantamento deferidos; aquisição definitiva pendente."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 176
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  escort_daily_gp: 2
+  escort_estimated_gp: 6
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1497
+  transcription_commit: "430e69561706c7e4ba0d57a923b0c3008a143863"
