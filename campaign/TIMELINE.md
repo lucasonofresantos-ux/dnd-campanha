@@ -957,3 +957,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 51, 18h10:** Eron e Ed encerram consulta e seguem à estalagem de Alda para cerveja. Duas canecas servidas, 4 PC cada, pagamento pendente. Ed seguirá pesquisa amanhã; Eron ainda não partiu. Auditoria: d4 do turno 1425 não comprovados; sucessos sustentados pelos dados naturais informados, sem rerrolagem. Turnos 1426–1427.
 
 - **Dia 51, 18h15:** Eron paga quatro cervejas (16 PC), recusa hospedagem e anuncia saída posterior. Saldo 29 PO, 2 PP e 2 PC. Duas novas canecas servidas; ainda na estalagem. Turnos 1430–1431.
+
+- **Dia 51, 18h20:** Eron define prioridade ao perímetro e documentação antes da cartografia interna; Ed propõe linha de base, triangulação, conferência e fechamento, identificação de marcos e registro de confrontações e passagens. Eron permanece na estalagem. Turnos 1432–1433.
