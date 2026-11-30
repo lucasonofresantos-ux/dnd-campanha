@@ -900,3 +900,18 @@ day40_evening_meal:
   heroic_inspiration_available: false
   xp_provisional: 3300
   baraz_khaz_path: sealed
+
+day40_allied_free_transit:
+  time: "17h35 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allied_transit_reaffirmed: true
+  scope: "Aliados entre territórios recuperados; não autoriza abertura de Caminhos selados."
+  ssyraeth_aquatic_transport: "Sugestão dos aliados; viabilidade não estabelecida, execução não autorizada."
+  further_reservoir_exploration: deferred_by_player
+  priorities: ["Recuperar Baraz-Khaz", "Recuperar Thoradin", "Investigar causa do Grande Selamento"]
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
+  hp: 39
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
