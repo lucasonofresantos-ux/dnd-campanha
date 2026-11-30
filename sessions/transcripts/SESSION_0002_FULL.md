@@ -15115,3 +15115,38 @@ Harlan guarda a correspondência em uma gaveta trancada.
 - **Próximo compromisso:** Intendência, às 08h00.
 
 Carta sob custódia de Harlan, ainda não despachada. Entrega, consentimento dos familiares e data da viagem pendentes. Nenhuma despesa nova ou rolagem necessária.
+
+
+## [1454] JOGADOR
+
+- Boa viagem e vá em segurança meu amigo vou até a Alda ver o Ed e também comer alguma coisa
+
+## [1455] MESTRE
+
+### Dia 52 — 07h20 | Estalagem de Alda
+
+— Obrigado, meu amigo. Pode deixar que cuidarei de tudo — responde Harlan, despedindo-se.
+
+Ao entrar na estalagem, você encontra Ed sentado perto da janela, com uma caneca de café e seus pergaminhos espalhados pela mesa. Alda sai da cozinha carregando uma cesta de pão fresco.
+
+— Bom dia, Eron! Pelo menos cumpriu a promessa de voltar inteiro! — brinca ela, colocando diante de você pão, ovos, queijo e café. — Duas peças de prata pelo café da manhã.
+
+Ed afasta os pergaminhos para abrir espaço.
+
+— Bom dia, meu amigo. Estava justamente organizando as referências de ontem. Assim que a Intendência abrir, podemos solicitar as cópias dos registros e acompanhar o requerimento de posse provisória. Conseguiu resolver seus assuntos com Harlan?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 07h20.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo contratado.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Encontro com Ed; café da manhã servido.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
+- **Recursos territoriais:** 1.000 PO em moedas e quatro barras de ouro.
+- **Saldo contratual de Ed:** 294 PO.
+- **Próximo compromisso:** Intendência, às 08h00.
+
+Café da manhã: 2 PP, pagamento pendente. Nenhuma rolagem necessária.
