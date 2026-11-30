@@ -1002,3 +1002,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 08h15:** Othmar avalia quatro barras apresentadas por Eron, valor comercial 1.000 PO, pureza aparente excelente; parecer em redação, nenhuma custódia transferida. Intendente confirma taxa inicial 30 PO (vencimento Dia58, pagamento antecipado possível); demais taxas estimadas 210–470 PO, total administrativo 240–500 PO, excluindo aquisição e exploração. Maela informa encaminhamento do pedido de posse provisória ao Conselho nesta manhã, resposta pendente. Nenhum pagamento ou direito concedido. Turnos 1462–1463.
+
+
+- **Dia 52, 08h25:** Eron entrega 500 PO do caixa territorial como adiantamento administrativo; 30 PO quitam certidões iniciais, crédito restante 470 PO, restituível se não utilizado. Recibo autenticado e parecer de avaliação dos quatro lingotes entregues. Caixa territorial 206 PO e quatro barras; patrimônio pessoal inalterado. Ed solicita documentos de limites e concessão de ferro vigente. Posse provisória pendente. Turnos 1464–1465.
