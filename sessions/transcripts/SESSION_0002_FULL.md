@@ -4101,3 +4101,93 @@ Lethárien sorri.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Competências detalhadas pelo Mestre conforme a delegação do jogador; ratificação do conselho e configuração das permissões ainda pendentes. Estado YAML, log de dados e auditoria de XP pendentes.
+
+
+## [1069] JOGADOR
+
+- O mesmo para os elementais da mina e o que tem para fazer agora?
+
+## [1070] MESTRE
+
+**Sistema Administrativo:**
+
+— Compreendido, Guardião. Estenderei a mesma autonomia administrativa aos elementais de Karak-Mith, mediante sua concordância. Poderão coordenar os construtos civis, supervisionar a mineração, preservar a estabilidade das galerias e proteger a ligação com o Plano Elemental da Terra.
+
+— Também poderão solicitar apoio das sentinelas em situações de perigo, sem assumir o comando militar.
+
+— Quanto às atividades restantes, apresentarei a situação atual dos territórios.
+
+<card gap={3}>
+  <title size="lg">Situação dos Seis Caminhos</title>
+  <row align="start">
+    <AsyncImage query="fantasy dwarven underground forge magma industrial machinery" aspectRatio="5:4" maxWidth="96px"/>
+    <box flex={1} gap=1>
+      **Khaz-Vardun — Oficina**
+      <text color="success" size="sm">Reativado</text>
+      Produção e recuperação de construtos.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy dwarven underground crystal mineral mine elemental earth" aspectRatio="5:4" maxWidth="96px"/>
+    <box flex={1} gap=1>
+      **Karak-Mith — Mina**
+      <text color="success" size="sm">Reativado</text>
+      Seis elementais aliados. Autonomia administrativa autorizada.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy secluded fertile mountain valley orchards farms lake medieval" aspectRatio="5:4" maxWidth="96px"/>
+    <box flex={1} gap=1>
+      **Barak-Zirak — Vale**
+      <text color="warning" size="sm">Em recuperação</text>
+      Administração delegada aos habitantes locais. Instalações produtivas em recuperação.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="dark fantasy dwarven fortress barracks military mountain stone gates" aspectRatio="5:4" maxWidth="96px"/>
+    <box flex={1} gap=1>
+      **Dun-Khazâr — Lança**
+      <text color="secondary" size="sm">Selado</text>
+      Território militar e sede das antigas legiões.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy dwarven ancient underground library glowing runes stone halls" aspectRatio="5:4" maxWidth="96px"/>
+    <box flex={1} gap=1>
+      **Baraz-Khaz — Saber**
+      <text color="secondary" size="sm">Selado</text>
+      Conhecimento, pesquisa, runas e cura.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy dwarven coastal mountain harbor stone docks ocean river" aspectRatio="5:4" maxWidth="96px"/>
+    <box flex={1} gap=1>
+      **Thoradin — Porto e Balança**
+      <text color="secondary" size="sm">Selado</text>
+      Comércio, navegação e abastecimento externo.
+    </box>
+  </row>
+  <caption>Imagens ilustrativas dos territórios, não representações cartográficas canônicas.</caption>
+</card>
+
+— Em Barak-Zirak, ainda temos quatro assuntos pendentes: concluir a recuperação produtiva, recuperar os construtos avariados, formalizar a administração local e investigar a instalação submersa.
+
+— A maior parte dos trabalhos de recuperação pode prosseguir sem sua presença. Quanto à instalação submersa, Baraz-Khaz talvez possua registros de magias ou artefatos que permitam respirar debaixo da água.
+
+— A decisão sobre qual Caminho investigar a seguir permanece sua, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h46.
+- **NPCs Presentes e Relação:** Lethárien e Ssyraeth (aliadas); Sistema Administrativo; vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Restauração dos Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Autonomia civil autorizada também para os elementais de Karak-Mith, sujeita à aceitação; balanço dos territórios apresentado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Horário e competências administrativas adjudicados pelo Mestre. Possíveis recursos em Baraz-Khaz são hipótese, não descoberta confirmada. Estado YAML, log de dados e auditoria de XP pendentes.
