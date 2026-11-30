@@ -3115,3 +3115,40 @@ Ela sorri discretamente.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Reação social adjudicada pelo Mestre; tradições locais homebrew. YAML e auditoria anterior pendentes.
+
+## [1023] JOGADOR
+
+- Planos... Bem quero restaurar este lugar, vou respeitar oque pedirem para respeitar e se puderem me ajudar sou grato, não quero confronto nem nada, só preciso de ajuda é este lugar é enorme e sabe oque tem na floresta e no lago?
+
+## [1024] MESTRE
+
+Lethárien sorri.
+
+— Restaurar um reino sozinho? Realmente, você precisará de muita ajuda, Guardião. Podemos auxiliá-lo a recuperar os pomares, identificar as terras férteis e orientar seus construtos. Também podemos indicar quais árvores devem ser preservadas.
+
+— Somos cinco neste bosque, mas existem outras dríades espalhadas pelo Vale. Posso conversar com elas em seu nome.
+
+Ao ouvir sua pergunta sobre as outras criaturas, uma das dríades aproxima-se e responde:
+
+— Na floresta vivem três entes. São seres antigos, semelhantes a grandes árvores que caminham e falam. Protegem a floresta e não apreciam aqueles que destroem árvores indiscriminadamente.
+
+Lethárien continua:
+
+— Quanto ao reservatório, existe uma enorme serpente aquática. Já a vimos emergir para caçar peixes. Vive ali há muitas gerações e, até onde sabemos, não possui interesse em abandonar aquelas águas. Nunca conseguimos conversar com ela.
+
+— Os entes, por outro lado, são nossos amigos. Posso apresentá-lo a eles, se desejar. Um deles chegou a conhecer os antigos anões.
+
+Ela olha para os canais recentemente restaurados.
+
+— E devo agradecer por ter devolvido a água ao Vale. As árvores já começam a sentir a diferença.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Limite do pomar oriental, Barak-Zirak, Dia 34, 11h20.
+- **NPCs Presentes e Relação:** Lethárien e quatro dríades, amistosas e dispostas a cooperar; escolta ao longe.
+- **Linha de Missão Ativa:** Restaurar Barak-Zirak e estabelecer relações com seus habitantes.
+- **Eventos Cruciais Ocorridos:** Oferta de auxílio das dríades; relato de três entes na floresta e uma serpente aquática no reservatório; possibilidade de apresentação aos entes.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Identificações baseadas no testemunho das dríades, ainda não verificadas presencialmente. Ecologia e relações locais adjudicadas pelo Mestre. YAML e auditoria anterior pendentes.
