@@ -6158,3 +6158,73 @@ Ssyraeth acompanha atentamente a tradução.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Espécies e aplicações homebrew; efeitos mecânicos e receitas ainda não definidos. Inventário fornecido pelo terminal, sujeito à inspeção física. Os doze construtos não foram somados ao efetivo operacional nem ao total histórico do Vale, pois sua vinculação ao inventário anterior precisa ser conferida. Nenhuma amostra retirada.
+
+
+## [1148] JOGADOR
+
+- Concordo, aqui tem para alimentação, filtragem e absorção de impurezas, iluminação, preparo para porções e medicina energia encantamentos e até para porção de respirar de baixo d'água, assim não preciso disso tudo, peça ao sistema como da para fazer mas pelo jeito é bem sensível
+- Sincronizar com o sistema daqui e o sistema geral
+
+## [1149] MESTRE
+
+— Se conseguirmos cultivar essas plantas sem prejudicar o reservatório, teremos muitos benefícios — responde Ssyraeth. — Mas prefiro que primeiro compreendamos suas necessidades.
+
+O terminal recebe sua ordem e estabelece comunicação com o Sistema Central através da rede administrativa de Barak-Zirak.
+
+## Dia 40 — 14h55 | Sincronização da estação subaquática
+
+— Autoridade confirmada. Transferência dos registros botânicos concluída. Estação de cultivo profundo incorporada à rede administrativa.
+
+### Diagnóstico preliminar
+
+| Sistema | Operacionalidade |
+|---|---:|
+| Alimentação energética | 42% |
+| Preservação biológica | 100% |
+| Integridade estrutural | 96% |
+| Circulação de água | 28% |
+| Controle de temperatura | 82% |
+| Distribuição de nutrientes | 34% |
+| Arquivos botânicos | 100% |
+| Comunicação administrativa | 100% |
+
+## Procedimentos de cultivo e utilização
+
+| Espécie | Exigências de cultivo | Processamento |
+|---|---|---|
+| Alga-prateada | Água mineralizada e luz moderada | Secagem e moagem |
+| Lírio-abissal | Água fria e pouca luminosidade | Extração medicinal |
+| Musgo-de-safira | Corrente constante de água | Filtragem biológica |
+| Raiz-de-pérola | Sedimentos ricos em nutrientes | Colheita e processamento alimentar |
+| Flor-da-corrente | Correntes controladas e temperatura estável | Preparação alquímica |
+| Erva-do-silêncio | Baixa luminosidade | Processamento medicinal especializado |
+| Coral-rúnico vegetal | Fluxo energético estável | Pesquisa e armazenamento rúnico |
+| Lótus-lunar | Ciclos específicos de luminosidade mágica | Pesquisa de encantamentos |
+| Alga-luminosa | Água limpa e nutrientes controlados | Cultivo em suportes submersos |
+
+— Guardião, os registros incluem procedimentos históricos de cultivo e processamento. Entretanto, a fabricação de poções mágicas dependerá também das fórmulas, dos demais ingredientes e das competências alquímicas necessárias.
+
+A Flor-da-corrente constitui um possível ingrediente para a **Poção de Respiração Aquática**, que permite respirar debaixo d'água durante uma hora. A planta isoladamente não concede esse benefício.
+
+### Recuperação recomendada pelo Sistema
+
+- Recuperar os doze construtos de manutenção aquática.
+- Restabelecer gradualmente a energia, circulação e distribuição de nutrientes.
+- Preservar os exemplares originais e multiplicar as espécies em câmaras isoladas.
+- Solicitar engenheiros hidráulicos, botânicos e especialistas em alquimia.
+- Compartilhar os conhecimentos com Baraz-Khaz assim que o Caminho do Saber for recuperado.
+
+Ssyraeth aproxima-se dos canteiros.
+
+— Posso supervisionar pessoalmente esta estação, Eron. Conheço as águas e suas correntes melhor do que qualquer uma dessas máquinas. Com a ajuda dos engenheiros, poderemos recuperar os jardins sem colocar as outras espécies em risco.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estação de cultivo profundo, Barak-Zirak, Dia 40, 14h55.
+- **NPCs Presentes e Relação:** Ssyraeth, aliada; Sistema local e Sistema Central conectados.
+- **Linha de Missão Ativa:** Exploração subaquática e preservação da reserva botânica.
+- **Eventos Cruciais Ocorridos:** Sincronização administrativa concluída; diagnóstico preliminar e procedimentos históricos recuperados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária para consulta e sincronização administrativa. Percentuais e requisitos botânicos adjudicados pelo Mestre como elementos homebrew; receitas mágicas completas não confirmadas. Reparações e produção ainda não iniciadas. Ssyraeth oferece supervisão, aguardando resposta.
