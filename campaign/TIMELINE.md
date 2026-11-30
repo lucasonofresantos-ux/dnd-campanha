@@ -966,3 +966,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 21h50:** Eron autoriza retirada de 64 barras de ouro (320 lb, ~145,15 kg, 16.000 PO de referência), acondicionadas na Bolsa Porta-Tudo após conferência de capacidade. Quatro destinadas à Intendência e sessenta a Harlan; nenhuma venda ou entrega ainda. Reserva beneficiada 190 → ~44,85 kg. Karak-Mith inicia beneficiamento do minério bruto (3.700 kg antes do processamento), meta ~145,15 kg de reposição; rendimento e prazo desconhecidos. Patrimônio pessoal inalterado, sem rolagens. Turnos 1438–1439.
+
+
+- **Dia 51, 22h00–Dia 52, 04h10:** Eron janta e dorme seis horas sem interrupção, sem completar descanso longo. Café servido e relatório do Sistema apresentado: operações mantidas, nenhuma intrusão detectada, ouro em beneficiamento sem lote novo certificado, investigação das saídas para Vaeltharion pendente. Sem alteração dos inventários não conferidos. Alerta de possível atraso ao compromisso com Harlan às 06h; Eron ainda no refeitório. Turnos 1440–1441.
