@@ -834,3 +834,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 08h53 — Estalagem:** Eron relata a Alda ter passado tempo no Veyra caçando e descansando, sem revelar Thûn-Khazad. Segundo Alda, Ed Harren está no quarto cinco, pesquisou arredores e saiu às 07h para conversar com lenhador ao norte; esperado no almoço. Localização atual não verificada. Turnos 1334–1335.
+
+
+- **Dia 51, 08h55 — Estalagem:** Eron pretende retornar para almoçar e pergunta se alguém o procurou por nome ou descrição. Alda relata consultas de Iria, Ed e moradores locais, nenhuma consulta por descrição de estranhos na estalagem; pergunta se Eron espera alguém atrás dele. Turnos 1336–1337.
