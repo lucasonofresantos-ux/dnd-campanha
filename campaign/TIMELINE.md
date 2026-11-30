@@ -931,3 +931,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 51, 12h40:** Eron declara desejar tranquilidade, evitar curiosos e receber avisos de invasão. Iria entrega carta selada de apresentação à Intendência e oferece avisos condicionados à regularização e às patrulhas. Ed pronto para pesquisa documental. Turnos 1400–1401.
 
 - **Dia 51, 13h15:** Eron acompanha Ed à Intendência e delega condução técnica. Maela Voss recebe a carta de Iria e permite consulta inicial. Índice preliminar aponta ocupações nas encostas inferiores e terras altas majoritariamente comuns sem demarcação individual; disponibilidade ainda não confirmada. Ed inicia pesquisa. Nenhuma taxa paga. Turnos 1402–1403.
+
+- **Dia 51, 13h38:** A pedido de Eron, Maela chama o intendente, que reconhece a reputação favorável decorrente da estrada. Ed apresenta projeto de aquisição da serra. Intendente oferece auxílio na delimitação da competência administrativa e pergunta se Eron aceita aquisição por setores. Pesquisa mineral incompleta; nenhuma taxa paga ou direito adquirido. Turnos 1404–1405.
