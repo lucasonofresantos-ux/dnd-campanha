@@ -5644,3 +5644,37 @@ Thar'Gorun apoia gentilmente uma enorme mão sobre seu ombro.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Natureza de Ssyraeth e propriedades dos cristais ainda desconhecidas. Nenhuma amostra retirada até o momento.
+
+
+## [1122] JOGADOR
+
+- Quem sabe mas primeiro tenho saber oque aconteceu, não posso trazer pessoas aqui assim sem saber oque fez parar, e só posso trazer pessoas de confiança também, isso nas mãos erradas seria um grande problema, e querem ir ao vale comigo?
+
+## [1123] MESTRE
+
+Thar'Gorun assente lentamente.
+
+— Uma decisão sensata. Ainda desconhecemos o motivo pelo qual os anões abandonaram estas instalações. E esses Caminhos... transportar um exército de uma montanha a outra em poucos instantes é um poder que muitos desejariam possuir.
+
+Gharum olha para Thar'Gorun.
+
+— Conhecer o Vale? Por que não? Faz muito tempo que não vejo árvores vivas!
+
+— Aceitamos seu convite, Eron — responde Thar'Gorun. — Os outros quatro permanecerão aqui supervisionando a Mina. Gostaria de conversar com os entes e conhecer essa serpente de quem tanto fala.
+
+Gharum aproxima-se da saída da câmara.
+
+— Só espero que seu amigo aquático não queira nos levar para nadar. Não somos particularmente bons nisso!
+
+Os dois elementais aguardam você para seguirem juntos até Barak-Zirak.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Galerias profundas de Karak-Mith, Dia 40, aproximadamente 10h45.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, amigos e aliados; escolta especializada.
+- **Linha de Missão Ativa:** Visita aos aliados e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron declara cautela quanto ao povoamento e à segurança dos Caminhos; ambos os elementais aceitam visitar o Vale.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Deslocamento ao Vale ainda não iniciado; quatro elementais permanecerão na Mina. Destino dos antigos habitantes continua desconhecido.
