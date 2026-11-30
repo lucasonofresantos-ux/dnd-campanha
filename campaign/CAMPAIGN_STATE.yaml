@@ -3354,3 +3354,17 @@ day51_evening_ale_payment:
   xp_provisional: 3950
   last_saved_turn: 1431
   transcription_commit: "3bde8f2ca6df09c765dbc916552ea8b3a71c7d11"
+
+
+day51_survey_priorities:
+  time: "18h20"
+  scene: "Estalagem de Alda"
+  present: ["Alda", "Ed Harren"]
+  survey_priority: "Eron determina prioridade ao perímetro e documentação; cartografia interna detalhada posteriormente. Ed propõe linha de base, triangulação, conferência de distâncias, fechamento do levantamento, identificação e descrição de marcos, registro separado de confrontantes e direitos de passagem; posteriormente escala, orientação, hidrografia e relevo."
+  status: "Eron afirma que deve retornar cedo amanhã; ainda na estalagem. Nenhum novo gasto, rolagem, levantamento de campo ou acesso ao complexo concedido."
+  money: {gold: 29, silver: 2, copper: 2}
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1433
+  transcription_commit: "af835b79573a318d395c044ffa8cfc367d206d08"
