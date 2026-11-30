@@ -856,3 +856,9 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,day34_transporte,1,2d20kh1+6,"4,13","Python secrets.randbelow direto executado; indice 1",19,true
 2026-11-29,ERON-RIVER-ASTERION-001,day34_transporte_guidance,1,1d4,"4","Python direto executado; combinado 23",4,true
 2026-11-29,ERON-RIVER-ASTERION-001,day34_pomar_percepcao,1,1d20+7,"20","Face informada pelo jogador; sem execução Python",27,true
+2026-11-30,ERON-RIVER-ASTERION-001,day34_estacao_percepcao,1,1d20+7,"11","Python executado; combinado 19; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac",18,true
+2026-11-30,ERON-RIVER-ASTERION-001,day34_estacao_percepcao_guidance,1,1d4,"1","Python executado; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day34_estacao_investigacao,1,2d20kh1+6,"4,15","Python executado; mantido indice 1; combinado 22; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac",21,true
+2026-11-30,ERON-RIVER-ASTERION-001,day34_estacao_investigacao_guidance,1,1d4,"1","Python executado; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day34_estacao_monitoramento,1,2d20kh1+6,"1,8","Python executado; mantido indice 1; combinado 16; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac",14,true
+2026-11-30,ERON-RIVER-ASTERION-001,day34_estacao_monitoramento_guidance,1,1d4,"2","Python executado; copia local hash 904653df03a2a496ab40c8816ca3177a5808f0ac",2,true
