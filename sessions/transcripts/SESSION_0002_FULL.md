@@ -15485,3 +15485,45 @@ Ele se despede e segue em direção à saída. Maela retorna aos documentos, dei
 - **Próximos eventos:** Ed na estalagem ao meio-dia; Conselho às 14h00.
 
 Nenhuma autorização concedida, despesa ou rolagem nova. O tempo não avançou até a reunião.
+
+
+## [1472] JOGADOR
+
+- Ok eu já vou para a Alda vou ajudar ela para passar o tempo sou obrigado a estar fazendo alguma coisa
+
+## [1473] MESTRE
+
+### Dia 52 — 10h35 | Estalagem de Alda
+
+Ao entrar na estalagem, você encontra Alda atrás do balcão, cortando legumes enquanto uma grande panela de ensopado começa a ferver na cozinha. O cheiro de cebola, alho e pão fresco toma conta do salão.
+
+— Já voltou, Eron? Não me diga que resolveu todos os problemas da serra antes do almoço!
+
+Quando você oferece ajuda, ela ri e aponta para a cozinha.
+
+— Você realmente não consegue ficar parado, não é? Tem lenha para cortar, batatas para descascar e duas prateleiras na despensa que estão precisando de conserto.
+
+Ela coloca um avental sobre o balcão.
+
+— Escolha o que quiser fazer. E, pelo amor dos deuses, não invente de reformar minha estalagem inteira enquanto estou preparando o almoço!
+
+Alda volta a cortar os legumes, ainda sorrindo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Pouso das Três Fontes.
+- **NPCs Presentes e Relação:** Alda Tress — amiga.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Aguardando deliberação do Conselho.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 206 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+
+**Próximos acontecimentos:**
+- 12h00 — Almoço com Ed.
+- 14h00 — Reunião do Conselho.
+
+*Nota de registro: horário de chegada e tarefas de Alda definidos pelo Mestre; nenhuma rolagem ou despesa; nenhuma decisão do Conselho.*
