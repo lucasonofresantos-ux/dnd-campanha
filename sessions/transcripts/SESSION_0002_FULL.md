@@ -10785,3 +10785,50 @@ O dragão faz uma breve pausa.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava ainda sobre a relva.
 
 Nenhuma rolagem necessária. Vaeltharion é um NPC original da campanha; suas declarações representam seu próprio relato.
+
+
+## [1266] JOGADOR
+
+- herdei de gruner barba de cobre, e pelo jeito é descendete do primeiro guardião, mas o salão acabou virando conto de fadas, eu acabei de reativar os seis caminhos, minha inteção é literalmente reativar preservar, descobrir por que foi selado e tentar manter a paz com os que encontrar nos caminhos, alias aqueles ali admininstram o vale e os dois a mina, entendem mais que eu e assim não interfiro e não gero desequilibrio. e prazer em conhecer você, vive a quanto tempo no vale e chegou a conhecer os anões?
+
+## [1267] MESTRE
+
+## Dia 50 — 13h26 | Barak-Zirak
+
+— Barba de Cobre... — repete Vaeltharion, demorando-se sobre o sobrenome. — Não conheço Gruner, mas seria interessante descobrir quanto da antiga história sobreviveu nas tradições de sua família.
+
+O dragão volta os olhos para Tharandor e os demais.
+
+— Entregar a administração destas terras àqueles que as conhecem demonstra sensatez. Ainda assim, espero que compreenda a responsabilidade de possuir caminhos capazes de unir territórios tão distantes.
+
+Vaeltharion acomoda-se sobre a relva.
+
+— Tenho duzentos e quarenta e três anos. Estabeleci minha morada além das montanhas que cercam este vale há aproximadamente quarenta anos. Não habito propriamente Barak-Zirak.
+
+— Conheci muitos anões durante minhas viagens, mas nenhum que tenha vivido neste império antes de seu fechamento. Sou muito jovem para ter testemunhado aqueles acontecimentos.
+
+Ele observa as antigas construções junto ao reservatório.
+
+— Encontrei vestígios de obras anãs do outro lado das montanhas. Algumas são semelhantes às que vejo aqui. Nunca consegui determinar quem as construiu, tampouco se pertenciam ao mesmo povo.
+
+Tharandor intervém:
+
+— Estas terras permaneceram isoladas por muito tempo. Também desconhecíamos sua presença nas montanhas, Vaeltharion.
+
+O dragão inclina a cabeça para o ente, antes de voltar a falar com você.
+
+— Se realmente deseja preservar este lugar, talvez possamos manter uma boa convivência. Não tenho interesse em tomar suas terras.
+
+— Mas diga-me, Guardião: encontrou alguma explicação para o desaparecimento dos anões?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 50, 13h26.
+- **NPCs Presentes e Relação:** Cinco amigos e aliados, Sistema Central, escolta recuada e Vaeltharion, dragão de bronze em diálogo cordial.
+- **Linha de Missão Ativa:** Relações diplomáticas e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Vaeltharion declara ter 243 anos e viver além das montanhas há cerca de 40 anos. Relata vestígios de construções anãs na região exterior, ainda não investigados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava permanecem na relva.
+
+Nenhuma rolagem necessária. Os dados biográficos do dragão são elementos originais do cenário apresentados por meio de seu relato.
