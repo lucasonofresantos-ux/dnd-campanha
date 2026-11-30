@@ -846,3 +846,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h08–09h28 — Posto da Vigília:** Eron examina o caderno de Berric com Orientação: Investigação9+6+4=19, CD16, sucesso na primeira tentativa, Python executado e hash conferido. Identifica três pagamentos antecipados de 5PO a Marek, referência P. Velha e duas cargas monitoradas não atacadas. Iria sugere Ponte Velha como hipótese e nova conversa com Berric. +25XP, total provisório3950. Turnos 1342–1343.
+
+
+- **Dia 51, 09h29–09h35 — Vigília e ferraria:** Eron deixa a entrevista de Berric a Iria, que pretende esclarecer os pagamentos. Segue à ferraria, onde Durnak anuncia assunto e possível trabalho, ainda não detalhados. Sem rolagens ou alterações de recursos. Turnos 1344–1345.
