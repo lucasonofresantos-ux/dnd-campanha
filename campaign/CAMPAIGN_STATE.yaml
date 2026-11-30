@@ -3668,3 +3668,22 @@ day52_intendencia_administrative_advance:
   dice_rolled: false
   last_saved_turn: 1465
   transcription_commit: "8f75baf5b87f74ee2574ee260c6cdae67ef305de"
+
+
+day52_territorial_documents_and_council_meeting:
+  time: "10h20"
+  scene: "Arquivo da Intendência"
+  present: ["Ed Harren", "Maela Voss"]
+  findings: "Conferência ordinária dos documentos confirma competência local sobre Veyra e terras altas adjacentes; prospecção ocidental expirada, pesquisa nas terras altas revogada, concessão de ferro vigente nas encostas inferiores com marcos antigos a identificar em campo. Nenhum título particular do monte localizado nos registros locais consultados; outros direitos não excluídos."
+  council: "Reunião Dia52 14h00; intendente concorda apresentar requerimento. Maela propõe autorização de levantamento independente caso posse provisória não aprovada e oferece solicitar palavra para Eron. Aguardando decisão do jogador. Nenhum direito concedido."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 206
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1467
+  transcription_commit: "2a90d7a15b7600cd9b97e58a1f363fb4a78f636e"
