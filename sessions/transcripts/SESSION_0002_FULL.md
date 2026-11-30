@@ -12085,3 +12085,61 @@ O Sistema prossegue:
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 **Preparativos pendentes:** cinco corços, três lebres, protocolos de emergência e relatório dos acessos exteriores de Veyra. Nenhum animal abatido nesta interação. A proposta administrativa mantém as autoridades existentes, sem novas nomeações. Nenhuma rolagem necessária.
+
+
+## [1322] JOGADOR
+
+- Se conseguirem agradeço, queria eu mesmo caçar mas acho que vai levar um tempo para isso
+- Bem se alguém nos atacar defenda, ninguém abre de fora mesmo com a chave só abre para mim e os que estão aqui podem gerir e tomar as decisões, mas acho difícil alguém por em perigo, afinal ninguém sabe que este lugar Existe além de nós, e com a quantidade de sentinelas, construtora militares e os daqui duvido muito que alguém consiga algo
+
+## [1323] MESTRE
+
+### Dia 50 — 18h41 | Barak-Zirak
+
+— Deixe a caça conosco, Eron — responde Lethárien. — Organizaremos tudo com os construtos, respeitando a população selvagem. Também providenciaremos a preparação e conservação das carnes e das peles.
+
+O Sistema Central confirma suas diretrizes:
+
+— Entendido, Guardião. Durante sua ausência, manteremos a administração descentralizada e a continuidade das atividades produtivas.
+
+### Protocolo de administração durante a ausência
+
+| Assunto | Diretriz |
+|---|---|
+| Acessos exteriores | Permanecerão selados e camuflados. |
+| Autenticação externa | Exclusiva de Eron River. A posse da chave não será suficiente. |
+| Defesa | Autorizada em caso de ameaça ou agressão. |
+| Administração | Autonomia dos responsáveis dentro de suas atribuições. |
+| Produção | Continuidade das atividades e prioridades estabelecidas. |
+| Emergências | Isolamento preventivo de setores ameaçados, quando necessário à defesa. |
+| Registros | Todas as decisões e ocorrências serão documentadas. |
+| Autoridade do Guardião | Permanece exclusivamente com Eron. |
+
+— Nossa capacidade defensiva é considerável. Entretanto, manterei os protocolos de vigilância independentemente da ausência de ameaças conhecidas.
+
+Vaeltharion concorda.
+
+— Também observarei as montanhas durante minhas viagens. Se perceber algo estranho, avisarei seus amigos.
+
+Tharandor estende uma das mãos na sua direção.
+
+— Vá cuidar de seus assuntos, meu amigo. Quando retornar, encontrará um Vale que continuou crescendo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, Dia 50, 18h41.
+- **NPCs Presentes e Relação:** Vaeltharion, Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Retorno às Três Fontes.
+- **Eventos Cruciais Ocorridos:** Caça delegada aos responsáveis pelo Vale; administração e defesa autorizadas durante a ausência do Guardião.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+**Preparativos para amanhã:**
+
+- Cinco corços e três lebres — solicitados, ainda não abatidos.
+- Preparação e conservação da caça — pendente.
+- Inspeção das saídas de Veyra — em andamento.
+- Administração temporária — definida.
+
+Nenhuma rolagem necessária nesta interação. O isolamento preventivo foi interpretado como parte da autorização defensiva, sem transferência da autoridade do Guardião.
