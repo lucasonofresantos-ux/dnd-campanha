@@ -11523,3 +11523,50 @@ Vaeltharion ergue-se sobre as quatro patas, espreguiçando as asas antes de reco
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Nenhuma rolagem necessária. As dimensões transversais exatas dos Caminhos não foram localizadas nos registros consultados; a compatibilidade ainda deverá ser verificada.
+
+
+## [1300] JOGADOR
+
+- Sistema verifique as dimensões por favor
+- Se passar posso apresentar sim, e reintero se precisar de algo só pedir e mesmo que seja para uma ajuda de defesa e acredito que em algum tempo os rebanhos já vão estar bons o bastante para fornecer alimento até para sua fome
+
+## [1301] MESTRE
+
+### Dia 50 — 15h10 | Barak-Zirak
+
+— Um momento, Guardião. Estou consultando as matrizes estruturais e comparando as dimensões do visitante com as passagens.
+
+Após alguns instantes, o Sistema apresenta o resultado.
+
+| Estrutura | Dimensões livres | Acesso |
+|---|---|---|
+| Arcos dos Seis Caminhos | 8 m × 9 m | Permitido |
+| Corredores principais | 8 m × 9 m × 50 m | Permitido |
+| Salão das Seis Portas | 40 m de diâmetro e 15 m de altura | Permitido |
+| Entrada de Dun-Khazâr | 12 m × 10 m | Permitido |
+
+— Vaeltharion poderá atravessar os Caminhos com as asas recolhidas. Recomendo restringir sua circulação às galerias principais e aos espaços previamente verificados.
+
+O dragão parece satisfeito.
+
+— Quanto aos alimentos, Eron, agradeço a generosidade, mas deixe seus rebanhos crescerem primeiro. Sei muito bem cuidar da minha própria alimentação. E, quanto à defesa, espero que nenhum de nós precise recorrer à ajuda do outro, embora seja reconfortante saber que podemos contar com ela.
+
+Tharandor acrescenta:
+
+— Com o tempo, certamente teremos alimento suficiente para receber nosso amigo regularmente.
+
+Vaeltharion olha novamente para a passagem.
+
+— Então, meu amigo, vamos conhecer essa maravilha dos anões?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, Dia 50, 15h10.
+- **NPCs Presentes e Relação:** Vaeltharion, Tharandor, Lethárien, Ssyraeth, Gharum e Thar'Gorun — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e visita diplomática.
+- **Eventos Cruciais Ocorridos:** Compatibilidade dimensional confirmada; auxílio mútuo reafirmado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+**Nota do Mestre:** As medidas de largura, altura e diâmetro foram estabelecidas nesta sessão, pois não constavam numericamente no lore anterior. O comprimento original de 50 metros foi preservado. Nenhuma rolagem necessária. Suas armas e aljava continuam junto à mesa.
