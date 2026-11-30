@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1290] JOGADOR — solicita retorno do passeio aéreo."
-  last_saved_dm_turn: "[1291] MESTRE — pouso seguro junto ao reservatório."
+  last_saved_player_turn: "[1292] JOGADOR — brinde e pedido de comida e bebidas."
+  last_saved_dm_turn: "[1293] MESTRE — celebração e compromisso amistoso."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2215,3 +2215,19 @@ day50_vaeltharion_flight_return:
   next_meal: "15h00"
   last_saved_turn: 1291
   transcription_commit: "818d2a5f9eab7c9025a6e11b3e466bbe5dbce53c"
+
+
+day50_vaeltharion_friendship_toast:
+  time: "15h00"
+  scene: "Margem do reservatório de Barak-Zirak"
+  relationship: "Vaeltharion declara amizade com Eron e as terras; oferece auxílio quando procurado, sem obrigação militar formal."
+  celebration_withdrawals: {beer_l: 5, wine_l: 1, fish_kg: 2, meat_kg: 2, bread_kg: 1, cheese_kg: 0.5, fruit_kg: 1}
+  inventory_reconciliation: "Pendente; quantidades retiradas adicionais registradas, consumo individual não confirmado."
+  meal_15h: "Servida, consumo ainda não confirmado."
+  escort: "Recuada, ordem de não atacar vigente."
+  equipment: "Armas e aljava junto ao reservatório, ainda não recolhidas."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1293
+  transcription_commit: "a62cf50845237d91d0f8e866ceee350ab3fa67f9"
