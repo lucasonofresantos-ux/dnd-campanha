@@ -2471,3 +2471,20 @@ day50_absence_protocol_and_delegated_hunt:
   xp_provisional: 3925
   last_saved_turn: 1323
   transcription_commit: "3039b91e439f9419cb114290fb0fd4f9a1fb7a2d"
+
+
+day51_departure_preparation:
+  time: "04h00"
+  scene: "Salão dos Seis Caminhos"
+  sleep: "Dia50 19h15–Dia51 04h00, 8h45; sem novos benefícios de descanso longo devido ao intervalo desde Dia50 06h; recursos completos."
+  hunt_roll: {expression: "2d20kh1+5", rolls: [8, 7], kept_index: 0, total: 13, dc: 12, source: "Python secrets.randbelow, script Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado", success: true}
+  hunt_yield: {roe_deer: 5, hares: 3, roe_deer_meat_kg: 48, hare_meat_kg: 3.6, roe_deer_hides: 5, hare_hides: 3, other_parts: "Acondicionados separadamente, quantidades e peso pendentes"}
+  custody: "Caça preparada e apresentada a Eron; acondicionamento na Bolsa Porta-Tudo e capacidade restante pendentes de conciliação."
+  equipment: "Armas e aljava recolhidas antes do sono."
+  breakfast: "Disponibilizado, consumo não declarado."
+  inspection: "Saídas alternativas de Veyra ainda em levantamento."
+  departure: "Ainda no Salão, aguardando teste de Furtividade 1d20+9 do jogador; descida não resolvida."
+  combat: false
+  xp_provisional: 3925
+  last_saved_turn: 1325
+  transcription_commit: "d37afdf0953dacb3dbe2c54930e89fa3292c6059"
