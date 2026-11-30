@@ -11906,3 +11906,39 @@ Vaeltharion cai na gargalhada.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Nenhuma fabricação autorizada. Nenhum recurso consumido na proposta. Inspeção dos acessos de Veyra em andamento. Nenhuma rolagem necessária.
+
+
+## [1314] JOGADOR
+
+- Calma sistema deixa meu pai chegar e não duvido disso kkkkkkkk
+- Da minha família você vai ter o pai Gruner querendo te fazer uma armadura e te pegar algumas escama e meus irmãos os filhos da mãe nikka e do pai Brakka te puxando a calda e te incomodando para voar kkkkkkkkkk, mas mais que isso acho que não e pai (o nome do elfo) curioso com você e como você caça
+
+## [1315] MESTRE
+
+### Dia 50 — 18h30 | Barak-Zirak
+
+— Entendido, Guardião. Aguardarei a chegada de Gruner antes de registrar qualquer projeto — responde o Sistema.
+
+Vaeltharion olha para a própria cauda e a aproxima do corpo.
+
+— Então terei um ferreiro examinando minhas escamas, crianças penduradas na minha cauda e um caçador estudando meus hábitos? Começo a suspeitar que sua família seja mais perigosa do que uma legião de anões!
+
+Lethárien e os demais caem na gargalhada.
+
+— Quanto às escamas, posso guardar algumas que se desprenderem naturalmente para Gruner. E seus irmãos poderão experimentar o voo, desde que seus pais permitam. Quanto a **Thaelion Vento-Cinzento**, ficarei satisfeito em trocar experiências de caça com ele. Talvez tenha algo a me ensinar também.
+
+O dragão inclina a cabeça, curioso.
+
+— E sua mãe Nikka? Devo esperar alguma surpresa dela ou é a única pessoa sensata dessa família?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 18h30.
+- **NPCs Presentes e Relação:** Vaeltharion, Lethárien, Tharandor, Ssyraeth, Gharum e Thar'Gorun — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e reunião familiar.
+- **Eventos Cruciais Ocorridos:** Vaeltharion oferece futuras escamas naturalmente desprendidas a Gruner e demonstra interesse em conhecer os irmãos de Eron e Thaelion.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Nenhuma fabricação iniciada, nenhuma escama entregue e nenhuma rolagem necessária. Inspeção dos acessos de Veyra em andamento.
