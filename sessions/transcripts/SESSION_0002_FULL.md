@@ -13101,3 +13101,45 @@ Durnak permanece pensativo por um instante.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1366] JOGADOR
+
+- Por favor se puder me ajudar com os registros agradeço, o depósito não me preocupa é se tentarem encontrar algo que não devia
+
+## [1367] MESTRE
+
+### Dia 51 — 10h01 | Sala reservada da ferraria
+
+Durnak assente lentamente.
+
+— Compreendo. O problema não é o mithral que encontraram, mas o que a descoberta desse mithral pode incentivá-los a procurar.
+
+Ele cruza os braços.
+
+— Vou consultar os registros antigos e descobrir quais terras possuem proprietários, quais estão disponíveis e quem tem autoridade para concedê-las. Também verificarei se existem direitos de mineração concedidos a terceiros. Farei tudo discretamente.
+
+— Não mencionarei o Salão, tampouco sua ligação com a montanha. Para quem perguntar, sou apenas um ferreiro interessado nas possibilidades de exploração mineral da região.
+
+Durnak se levanta e estende a mão.
+
+— Você tem minha palavra, Eron Barba de Cobre. Vamos proteger a herança dos nossos ancestrais.
+
+Um sorriso retorna ao rosto do anão.
+
+— Agora, vamos trabalhar? Ainda temos duas braçadeiras e seis dobradiças para fazer. E não pretendo deixar Alda esperando por você no almoço!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Ferraria de Durnak, Dia 51, 10h01.
+- **NPCs Presentes e Relação:** Durnak — amigo e colaborador de confiança.
+- **Missões Ativas:** 
+  - Regularização territorial de toda a serra do Veyra.
+  - Investigação de Marek, delegada a Iria.
+- **Eventos Cruciais Ocorridos:** Durnak autorizado a investigar discretamente os registros territoriais e direitos minerais.
+- **Trabalho Disponível:** Duas braçadeiras e seis dobradiças, remuneração de 3 PO.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
