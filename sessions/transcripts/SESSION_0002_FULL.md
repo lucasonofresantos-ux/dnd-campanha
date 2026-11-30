@@ -3307,3 +3307,37 @@ Ele estende uma de suas enormes mãos de madeira em sua direção.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Presença e abundância das espécies de caça ainda não verificadas. Testemunho de Tharandor e horário adjudicados pelo Mestre. Auditoria de XP pendente.
+
+## [1033] JOGADOR
+
+- Ah eu estou querendo descobrir também, mas acho que uma hora chego lá.
+- Conheço a maldade do meu povo e se descobrirem uma maravilha dessa a ganância pode tomar conta, e estou admirado com oque os anões fizerem minha ideia é restaurar e preservar, então corços e lebres, e vou precisar de algumas uma para cada dia que estiver fora da cidade, não uma de cada, um indivíduo para cada dia que estive fora para justificar minha saída se concorda, aqui posso comer cabra, ovelha ou boi, mas acho que nessa quantidade de caça não vou gerar desequilíbrio. E posso pedir mais uma coisa a vocês?
+
+## [1034] MESTRE
+
+Tharandor recolhe a mão e inclina lentamente a cabeça.
+
+— Uma lebre ou um corço por dia de ausência? Não vejo problema, desde que exista abundância suficiente. Conhecemos as épocas de reprodução e os territórios dos animais. Podemos orientá-lo para que sua caça não prejudique o equilíbrio da floresta.
+
+Lethárien concorda:
+
+— E, caso alguma população diminua, podemos indicar outra região de caça. Quanto aos animais de criação, alguns antigos rebanhos dos anões sobreviveram e se tornaram selvagens ao longo das gerações.
+
+Tharandor olha para as montanhas que cercam o Vale.
+
+— Compreendo seu temor em relação à ganância. Seria lamentável ver alguém destruir por ambição aquilo que os anões levaram gerações para construir. Entretanto, não julgaremos os demais humanos antes de conhecê-los, assim como não julgamos você quando chegou acompanhado de vinte guerreiros de metal.
+
+Ele volta os olhos para você.
+
+— Mas diga, Guardião. O que mais deseja nos pedir?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Floresta setentrional de Barak-Zirak, Dia 34, aproximadamente 12h25.
+- **NPCs Presentes e Relação:** Lethárien e três entes, aliados; vinte sentinelas.
+- **Linha de Missão Ativa:** Recuperação sustentável do Vale.
+- **Eventos Cruciais Ocorridos:** Aceita a proposta de caça de um corço ou uma lebre por dia de ausência, condicionada à abundância; oferta de orientação ambiental.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Relato dos rebanhos asselvajados e horário definidos pelo Mestre; disponibilidade de caça ainda não aferida. Estado YAML e auditoria de XP pendentes.
