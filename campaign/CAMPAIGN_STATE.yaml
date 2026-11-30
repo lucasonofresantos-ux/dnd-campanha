@@ -3144,3 +3144,21 @@ day51_intendant_audience:
   xp_provisional: 3950
   last_saved_turn: 1405
   transcription_commit: "d870c00798f6b04c40bdd76521b28fcddc825fac"
+
+
+day51_intendant_cost_estimate:
+  time: "13h43"
+  scene: "Intendência do Pouso das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "Intendente"]
+  road_maintenance: "Intendente relata inspeções e limpeza de duas valas após primeiras chuvas; aceita estabelecer inspeção semanal, execução futura não confirmada."
+  acquisition_strategy: "Eron aceita processo integral ou aquisição por setores, conforme rapidez e simplicidade. Intendente propõe processo único com tratamento separado por setores, condicionado à competência e aprovação; Ed sugere priorizar Monte Veyra e terras altas contíguas."
+  administrative_estimate_gp: {certificates: [20,40], notices: [30,60], registration: [80,160], licenses: [100,250], subtotal: [230,510], with_ed_balance: [524,804]}
+  exclusions: "Preço de terras e direitos minerais, indenizações e outras jurisdições ainda desconhecidos. Valores estimativos homebrew definidos pelo Mestre, não taxas exigíveis ou pagamentos."
+  pending: "Intendente oferece encaminhar consulta ao Conselho em nome de Eron, sem obrigação de compra ou pagamento; aguarda autorização. Nenhum direito adquirido."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1407
+  transcription_commit: "89dd96b1feba3016bfaeb9c99b5b3adb7112bf98"
