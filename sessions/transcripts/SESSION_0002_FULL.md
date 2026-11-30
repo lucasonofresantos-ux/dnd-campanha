@@ -13570,3 +13570,46 @@ Alda olha para você.
 - **Patrimônio pessoal:** 30 PO, 7 PP e 2 PC.
 - **Saldo contratual:** 294 PO.
 - **Conta do almoço:** 3 PP e 4 PC, pendente.
+
+
+## [1386] JOGADOR
+
+- Preciso organizar algumas coisas com ele e aqui o pagamento e mais um PO para mandar chamar ele
+
+## [1387] MESTRE
+
+### Dia 51 — 12h02 | Estalagem de Alda
+
+Alda recolhe o pagamento e observa a moeda de ouro adicional.
+
+— Por uma peça de ouro, mando buscar até o intendente! — brinca, sorrindo.
+
+Ela chama um rapaz que está recolhendo as canecas.
+
+— Vá até os armazéns e procure Harlan. Diga que Eron precisa conversar com ele.
+
+O rapaz sai pela porta da estalagem.
+
+### 12h14
+
+Harlan chega carregando uma pequena bolsa de couro e alguns registros comerciais. Ao reconhecer você, aproxima-se da mesa.
+
+— Eron! Quanto tempo! Alda mandou me chamar. Precisa organizar algum transporte?
+
+Ele puxa uma cadeira e se senta ao lado de Ed.
+
+— Em que posso ajudá-lo?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 12h14.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo contratado; Harlan — contato comercial.
+- **Missões Ativas:** Regularização territorial do Veyra, transporte da família de Valdreon e investigação de Marek.
+- **Eventos Cruciais Ocorridos:** Harlan chamado e presente.
+- **Despesas:** 3 PP e 4 PC pelo almoço; 1 PO pelo recado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
