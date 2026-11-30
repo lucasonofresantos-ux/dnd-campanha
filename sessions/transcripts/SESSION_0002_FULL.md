@@ -13757,3 +13757,50 @@ Ele guarda suas anotações.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
 - **Transporte familiar estimado:** 250 PO.
+
+
+## [1394] JOGADOR
+
+- Sim pretendo trazer em pedras preciosas e ouro ou só pedras mesmo da menos volume amanhã às 7 está bom?
+- Ed acha que esse montante basta para documentar a serra do Veyra pagar as taxas e comprar as licenças?
+
+## [1395] MESTRE
+
+### Dia 51 — 12h20 | Estalagem de Alda
+
+Harlan concorda com um aceno.
+
+— Amanhã, às sete, no meu armazém. Pedras preciosas facilitam o transporte, mas traga também algum ouro, se tiver. É mais fácil converter ouro em moeda do que encontrar compradores para pedras muito valiosas. Faremos a avaliação juntos.
+
+Ed Harren deixa o mapa sobre a mesa e responde:
+
+— Dez mil peças de ouro é uma quantia considerável, Eron. Para o levantamento e a documentação, certamente basta. Para adquirir toda a serra e seus direitos de exploração, ainda não posso assegurar.
+
+Ele faz algumas contas no pergaminho.
+
+| Destinação | Valor |
+|---|---:|
+| Mercadorias vendidas | 10.000 PO |
+| Comissão de Harlan (6%) | −600 PO |
+| Saldo dos meus serviços | −294 PO |
+| Transporte estimado da família | −250 PO |
+| **Disponível para aquisição, taxas e licenças** | **8.856 PO** |
+
+— Isso supondo que consiga vender tudo pelo valor esperado e que não haja despesas adicionais. Precisamos descobrir se a serra pertence à Intendência, se existem proprietários particulares e se os direitos sobre o subsolo podem ser adquiridos separadamente.
+
+Ed enrola o mapa.
+
+— Vamos falar com Iria e depois com a Intendência. Com os registros em mãos, poderei estimar quanto realmente precisaremos. Não gostaria que você comprasse a montanha e descobrisse depois que outra pessoa possui o direito de minerá-la.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 12h20.
+- **NPCs Presentes e Relação:** Harlan — parceiro comercial; Ed Harren — cartógrafo contratado; Alda — amiga.
+- **Linha de Missão Ativa:** Regularização de toda a serra do Veyra, financiamento e transporte familiar.
+- **Eventos Cruciais Ocorridos:** Encontro comercial marcado para o Dia 52, às 7h; custo territorial ainda depende de consulta aos registros.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
