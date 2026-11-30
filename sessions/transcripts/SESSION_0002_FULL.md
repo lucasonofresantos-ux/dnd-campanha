@@ -15273,3 +15273,51 @@ O avaliador prepara a balança.
 - **Honorários de Ed:** integralmente quitados.
 
 O café da manhã de Eron já havia sido consumido e pago, portanto não foi cobrado novamente. O avaliador Othmar foi introduzido pelo Mestre como NPC do cenário. Nenhuma barra apresentada, taxa paga ou autorização provisória concedida nesta interação. Nenhuma rolagem necessária.
+
+
+## [1462] JOGADOR
+
+- Trouxe sim aqui mas também consegui algumas moedas se der já deixo pago oque precisar, tem o valor inicial?
+
+## [1463] MESTRE
+
+### Dia 52 — 08h15 | Intendência das Três Fontes
+
+Othmar observa as quatro barras que você coloca à sua disposição. Ele pesa cada uma, confere suas dimensões e examina o ouro com a pedra de toque.
+
+— Cinco libras cada. Excelente uniformidade e pureza aparente. Para fins de avaliação comercial, posso atribuir ao conjunto o valor de mil peças de ouro.
+
+O intendente olha para Maela, que abre o livro de taxas.
+
+— Quanto ao pagamento inicial, Eron, são apenas trinta peças de ouro pelas primeiras certidões e cópias autenticadas. O vencimento ficou para o dia 58, mas podemos receber hoje, se preferir.
+
+| Etapa | Valor |
+|---|---:|
+| Certidões e cópias iniciais | 30 PO |
+| Publicações e notificações | 30–60 PO |
+| Registro territorial e licenças | 180–410 PO |
+| Total administrativo estimado | 240–500 PO |
+
+— Isso não inclui o preço das terras nem dos direitos de exploração. Como trouxe moedas, recomendo pagar as trinta peças em espécie e conservar os lingotes por enquanto. Não há necessidade de imobilizar mil peças antes de conhecermos o valor da aquisição.
+
+Maela acrescenta:
+
+— O requerimento de posse provisória foi encaminhado ao Conselho nesta manhã. Ainda aguardamos a deliberação. Enquanto isso, podemos adiantar as certidões e a pesquisa dos limites.
+
+Othmar devolve as quatro barras à sua disposição e começa a redigir o parecer de avaliação.
+
+— Deseja quitar as trinta peças agora? — pergunta o intendente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Gabinete da Intendência, Dia 52, 08h15.
+- **NPCs Presentes e Relação:** Ed Harren, Maela Voss, intendente e mestre Othmar.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Quatro barras avaliadas comercialmente em 1.000 PO; requerimento encaminhado ao Conselho; taxa inicial confirmada em 30 PO.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 706 PO em moedas e quatro barras de ouro.
+
+A avaliação comercial não certifica a composição exata do metal. Nenhuma taxa paga, barra depositada ou posse provisória concedida ainda. Os demais valores continuam estimativos. Nenhuma rolagem necessária.
