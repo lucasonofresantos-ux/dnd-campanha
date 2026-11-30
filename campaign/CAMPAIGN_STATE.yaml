@@ -3469,3 +3469,23 @@ day52_harlan_private_meeting:
   dice_rolled: false
   last_saved_turn: 1445
   transcription_commit: "19810403cc5a189dd4ab7e4bc7c9b87ff3412ec2"
+
+
+day52_harlan_gold_presentation:
+  time: "06h10"
+  scene: "Sala reservada do armazém de Harlan"
+  present: ["Harlan"]
+  presented_bars: 60
+  in_bag_bars: 4
+  gold_weight_lb_nominal: 300
+  valuation_gp_estimated: {gross: 15000, commission: 900, net: 14100}
+  appraisal: "Uma barra pesa 5 lb; exame preliminar favorável com pedra de toque; restante e pureza integral pendentes. Harlan surpreendido, aceita trabalhar com volume, planeja distribuir vendas e estima primeiras em 3–5 dias, prazo integral indefinido."
+  pending: "Harlan pergunta prioridade de recebimento e autorização de reserva para transporte familiar; nenhuma venda, entrega definitiva de custódia, recibo ou destinação de receita ainda."
+  custody: "60 barras sobre mesa sob controle de Eron; 4 na Bolsa Porta-Tudo para Intendência."
+  money: {gold: 29, silver: 2, copper: 2}
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1447
+  transcription_commit: "86f82e38bff2921d2af213a8219aadc2746b0b71"
