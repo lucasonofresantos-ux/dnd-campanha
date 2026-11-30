@@ -2657,3 +2657,141 @@ Uma segunda voz manifesta-se em anão:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente.
 
 Nenhuma rolagem necessária. Quantidades de sentinelas baseadas no último balanço provisório, sujeitas à auditoria; encomendas não equivalem a fabricação concluída. Preservação das seis sentinelas excedentes da Mina e meta de 27 unidades de serviço separadas das sentinelas são interpretações do Mestre. Caminho do Vale selado; acessos exteriores dos complexos recuperados permanecem bloqueados e camuflados. Estado YAML e auditorias anteriores pendentes.
+
+## [1001] JOGADOR
+
+- Diagnóstico por favor
+
+## [1002] MESTRE
+
+## Dia 32 — 16h00 | Barak-Zirak — Caminho do Vale
+
+— Autorização recebida, Guardião. Apresentando diagnóstico administrativo, ambiental e operacional de Barak-Zirak.
+
+— Diferentemente de Khaz-Vardun e Karak-Mith, nosso território possui um ecossistema vivo. Durante o isolamento, a fauna e a flora continuaram se desenvolvendo sem o controle adequado das unidades agrícolas.
+
+## 1. Diagnóstico da infraestrutura
+
+<card gap={3}>
+  {#each [{n:"Distribuição energética",p:76},{n:"Integridade estrutural",p:85},{n:"Irrigação e distribuição de água",p:54},{n:"Drenagem agrícola",p:42},{n:"Controle das áreas de cultivo",p:28},{n:"Instalações pecuárias",p:36},{n:"Processamento de alimentos",p:48},{n:"Armazéns e conservação",p:71},{n:"Transporte interno",p:58},{n:"Sistemas de segurança",p:63},{n:"Monitoramento ambiental",p:47},{n:"Arquivos técnicos",p:89}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        **{r.p}%**
+      </row>
+      <box height={8} radius="full" background="surface-tertiary">
+        <box height={8} radius="full" background={r.p>=80?"#368568":r.p>=50?"#bd9341":"#b85a48"} width={`${r.p}%`}/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <caption>Média simples dos sistemas monitorados</caption>
+  <title size="2xl">58,1%</title>
+</card>
+
+## 2. Características territoriais
+
+— Barak-Zirak foi estabelecido num extenso vale entre montanhas, alimentado por nascentes, cursos de água e um reservatório central. Sua função original era garantir a autonomia alimentar de Thûn-Khazad.
+
+| Característica | Registro histórico |
+|---|---:|
+| Área territorial | 2.400 hectares |
+| Terras destinadas à agricultura | 680 hectares |
+| Pastagens | 420 hectares |
+| Pomares | 160 hectares |
+| Florestas e áreas naturais | 960 hectares |
+| Reservatórios, edificações e demais áreas | 180 hectares |
+| Capacidade alimentar histórica | Aproximadamente 30 mil habitantes |
+
+— As áreas originalmente destinadas à agricultura encontram-se parcialmente tomadas pela vegetação. Os limites atuais necessitam de levantamento.
+
+## 3. Efetivo de construtos
+
+<card gap={3}>
+  <title size="2xl">512 unidades registradas</title>
+  <box direction="row" height={24} radius="md" clip={true} gap={0}>
+    {#each [{v:84,c:"#368568"},{v:216,c:"#668fbe"},{v:148,c:"#bd9341"},{v:64,c:"#858585"}] as r}
+      <box background={r.c} width={`${r.v/512*100}%`}/>
+    {/each}
+  </box>
+  {#each [{n:"Operacionais",v:84,c:"#368568"},{n:"Em repouso",v:216,c:"#668fbe"},{n:"Avariados",v:148,c:"#bd9341"},{n:"Incomunicáveis",v:64,c:"#858585"}] as r}
+    <row align="center">
+      <box size="11px" radius="sm" background={r.c}/>
+      {r.n}
+      <spacer/>
+      **{r.v}**
+    </row>
+  {/each}
+  <divider/>
+  | Especialidade | Ativos | Originais |
+  |---|---:|---:|
+  | Agricultura | 24 | 144 |
+  | Pecuária | 8 | 64 |
+  | Construção e manutenção | 16 | 96 |
+  | Irrigação e hidráulica | 8 | 40 |
+  | Transporte | 12 | 64 |
+  | Processamento de alimentos | 4 | 32 |
+  | Monitoramento ambiental | 4 | 24 |
+  | Sentinelas | 8 | 48 |
+  | **Total** | **84** | **512** |
+</card>
+
+## 4. Fauna e flora
+
+— Os registros ambientais indicam que numerosas espécies sobreviveram ao isolamento.
+
+| Categoria | Espécies registradas |
+|---|---|
+| Cereais | Trigo, cevada, aveia e centeio |
+| Legumes | Feijão, ervilha, lentilha e raízes comestíveis |
+| Frutíferas | Macieiras, pereiras, videiras e ameixeiras |
+| Animais de criação | Bovinos, ovinos, caprinos, suínos e aves |
+| Fauna selvagem | Cervídeos, javalis, lebres, lobos e aves de rapina |
+| Recursos naturais | Madeira, plantas medicinais, mel e cogumelos |
+
+— Parte dos antigos animais domésticos tornou-se selvagem ao longo das gerações. Não possuímos um censo atualizado das populações.
+
+— Também existem assinaturas de criaturas não catalogadas nas regiões florestais. Não conseguimos determinar se representam ameaças.
+
+## 5. Segurança territorial
+
+| Indicador | Situação |
+|---|---|
+| Caminho para o Salão | Selado |
+| Acessos exteriores conhecidos | Bloqueados |
+| Sensores exteriores | Parcialmente operacionais |
+| Presença de habitantes civilizados | Não confirmada |
+| Criaturas desconhecidas | Detectadas |
+| Câmara de recepção | Sem ameaças detectadas |
+
+## 6. Prioridades recomendadas
+
+1. Recuperar a distribuição energética.
+2. Restaurar os sistemas de segurança e sensores exteriores.
+3. Reativar os 216 construtos em repouso.
+4. Recuperar a irrigação e a drenagem.
+5. Realizar um levantamento atualizado da fauna e da flora.
+6. Reparar os 148 construtos avariados.
+7. Recuperar as áreas agrícolas e pecuárias.
+8. Restaurar o processamento e a conservação de alimentos.
+9. Localizar os 64 construtos incomunicáveis.
+
+O Sistema Administrativo faz uma breve pausa.
+
+— Guardião, recomendo que não autorizemos o desmatamento nem a retomada indiscriminada das antigas áreas agrícolas antes de compreender o ecossistema atual.
+
+— Após tanto tempo, Barak-Zirak deixou de ser simplesmente um complexo agrícola. Tornou-se um território natural por direito próprio.
+
+— Aguardo sua autorização para abrir o Caminho.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, diante de Barak-Zirak, Dia 32, 16h00.
+- **NPCs Presentes e Relação:** Dez sentinelas de escolta e sistemas administrativos, cooperativos.
+- **Linha de Missão Ativa:** Recuperação de Barak-Zirak e avaliação ambiental.
+- **Eventos Cruciais Ocorridos:** Diagnóstico remoto recebido; 512 construtos registrados, 84 operacionais; criaturas não catalogadas detectadas; Caminho permanece selado.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente.
+
+Nenhuma rolagem necessária. Dimensões, efetivo e indicadores do Vale adjudicados pelo Mestre no cenário homebrew; registros históricos não equivalem a censo atual. Estado YAML e auditorias anteriores pendentes.
