@@ -2488,3 +2488,18 @@ day51_departure_preparation:
   xp_provisional: 3925
   last_saved_turn: 1325
   transcription_commit: "d37afdf0953dacb3dbe2c54930e89fa3292c6059"
+
+
+day51_cargo_and_sensor_check:
+  time: "04h10"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  cargo: {destination: "Bolsa Porta-Tudo de Eron", meat_kg: 51.6, hides: 8, other_parts: "Acondicionados", total_added_weight_kg_estimated: 78, capacity_kg: 226.8, capacity_assessment: "Compatível com pertences registrados; peso total anterior não aferido"}
+  breakfast: "Café consumido; pão, queijo e ovos servidos, consumo não declarado."
+  external_sensors: "Nenhum humanoide ou ameaça detectados dentro da cobertura; pequenos animais nas encostas; camuflagem e selamento operacionais. Não garante ausência fora da cobertura."
+  departure: "Aguardando teste do jogador, Furtividade 1d20+9; nenhuma saída realizada."
+  hunt_roll_audit: "A alegação de execução Python no turno 1325 não possui chamada efetiva ao executor. Resultado narrativo e caça preservados; entrada de auditoria false no ROLL_LOG; não rerrolar retroativamente."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1327
+  transcription_commit: "67d56aa1de287a2e7522b49d06d2ec77df5b18e5"
