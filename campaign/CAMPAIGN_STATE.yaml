@@ -584,3 +584,13 @@ day40_valley_invitation:
   crystal_study_authorized: true
   crystal_main_vein_preserved: true
   settlement_position: "Investigar o Selamento antes de admitir habitantes; somente pessoas de confiança."
+
+day40_valley_meeting:
+  time: "11h10"
+  scene: "Margem do reservatório de Barak-Zirak"
+  present_allies: ["Gharum", "Thar'Gorun", "Tharandor", "Lethárien", "Ssyraeth"]
+  translation: "Sistema Central"
+  remaining_elementals_mine: 4
+  escort: 20
+  new_agreements: []
+  baraz_khaz_path: sealed
