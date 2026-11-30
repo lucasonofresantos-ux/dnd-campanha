@@ -15186,3 +15186,46 @@ Ele conduz você até o andar superior da estalagem. O quarto é simples, com um
 - **Próximo compromisso:** Intendência, às 08h00.
 
 O quarto de Ed foi definido pelo Mestre como local reservado para a conversa. Nenhuma rolagem necessária.
+
+
+## [1458] JOGADOR
+
+- Aqui o restante do pagamento
+
+## [1459] MESTRE
+
+### Dia 52 — 07h40 | Quarto de Ed
+
+Ed observa as moedas que você lhe entrega e ergue as sobrancelhas.
+
+— Já conseguiu o restante? Pelos deuses, Eron, quando disse que precisava de alguns dias, imaginei que fossem mais do que algumas horas!
+
+Ele confere as 294 peças de ouro, registra o pagamento e prepara um recibo de quitação dos honorários contratados.
+
+— Muito obrigado, meu amigo. Agora posso organizar a equipe com tranquilidade. Quanto ao levantamento, mantenho nossa prioridade: perímetro, confrontações e documentação. Só depois nos dedicaremos aos detalhes internos da serra.
+
+Ed guarda as moedas em seu baú.
+
+— Temos alguns minutos antes de a Intendência abrir. Precisava conversar sobre mais alguma coisa?
+
+| Honorários de Ed | Valor |
+|---|---:|
+| Valor contratado | 420 PO |
+| Adiantamento anterior | 126 PO |
+| Pagamento atual | 294 PO |
+| Saldo de honorários | **0 PO** |
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Quarto de Ed, estalagem de Alda, Dia 52, 07h40.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado e amigo.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Honorários de Ed integralmente quitados; recibo emitido.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais restantes:** 706 PO em moedas e quatro barras de ouro, avaliadas em 1.000 PO.
+- **Próximo compromisso:** Intendência, às 08h00.
+
+Pagamento efetuado com o adiantamento recebido de Harlan, conforme a finalidade declarada anteriormente. Despesas adicionais de hospedagem e alimentação da equipe permanecem separadas. Nenhuma rolagem necessária.
