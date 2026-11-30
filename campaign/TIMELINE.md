@@ -978,3 +978,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 06h10:** Eron apresenta 60 barras a Harlan, mantendo quatro na Bolsa Porta-Tudo para a Intendência. Uma amostra pesa 5 lb e tem avaliação preliminar favorável. Lote nominal 300 lb, estimativa bruta 15.000 PO, comissão 900 PO e líquido 14.100 PO. Harlan propõe vendas distribuídas e pergunta prioridade de recebimento e reserva para transporte familiar; conferência integral, recibo e transferência ainda pendentes. Turnos 1446–1447.
+
+
+- **Dia 52, 06h45:** Harlan conclui pesagem e testes preliminares das 60 barras, peso uniforme e pureza aparente excepcional; composição exata não certificada. Eron declara legitimidade e propriedade e solicita 1.000 PO com urgência. Harlan oferece adiantamento sem juros antes do meio-dia, descontado das vendas, e estimativas de receita líquida acumulada: 3–5 mil nos dias 55–57, 8–10 mil nos dias 62–67, até 14.100 nos dias 72–82. Acordo de consignação e adiantamento ainda não aceitos, sem entrega ou pagamento; quatro barras permanecem na bolsa. Turnos 1448–1449.
