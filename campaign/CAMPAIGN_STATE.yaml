@@ -2646,3 +2646,19 @@ day51_berric_notebook_investigation:
   xp_provisional: 3950
   last_saved_turn: 1343
   transcription_commit: "0efb67807f25711f4c35892d26100b584c5f353c"
+
+
+day51_iria_delegation_and_forge:
+  time: "09h35"
+  scene: "Ferraria de Durnak, Pouso das Três Fontes"
+  iria: "Eron deixa o interrogatório de Berric a Iria; ela pretende investigar pagamentos e enviar recado se descobrir algo. Nenhum resultado do interrogatório ainda."
+  durnak: "Recebe Eron cordialmente; anuncia coisas para mostrar e possível trabalho, ainda sem detalhes ou aceitação."
+  lunch: "Eron pretende almoçar na Alda; não consumido."
+  money: {gold: 153, silver: 7, copper: 2}
+  resources: "PV39/39, CA16, slots2/2, inspiração disponível."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  adjudication: "Deslocamento até ferraria interpretado como próxima ação declarada; horário estimado; nenhuma rolagem necessária."
+  last_saved_turn: 1345
+  transcription_commit: "4b29b7bdef16a435a5498ba0d939df4d9e13a165"
