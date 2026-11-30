@@ -411,3 +411,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [1491] Dia52 15h02. Conversa bem-humorada com Alda e Ed; Eron confirma intenção de solicitar guarda posteriormente. Ainda na estalagem. Sem gasto ou rolagem.
 
 - [1493] Dia52 15h12. Eron solicita escolta no posto da Vigília. Iria pede autorização, duração, regiões e informação sobre ameaça concreta. Nenhum guarda designado, sem gasto ou rolagem.
+
+- [1495] Dia52 15h18. Autorização apresentada a Iria; escolta preventiva aprovada por três dias com Garrick, sujeito à reavaliação. Horário e local de encontro pendentes. Sem gasto ou rolagem.
