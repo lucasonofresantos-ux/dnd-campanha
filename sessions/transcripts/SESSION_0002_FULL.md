@@ -1731,3 +1731,52 @@ O Sistema acrescenta:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
 
 Nenhuma rolagem necessária. Mecanismos planares são elementos homebrew adjudicados pelo Mestre. Estado YAML e auditoria anterior pendentes.
+
+## [971] JOGADOR
+
+- Tem como pedir para ele vir falar comigo, perdão mas não quero tirar os selos com um elemental que pode tentar arrancar minha cabeça por ai
+
+## [972] MESTRE
+
+Gharum emite um ruído grave, semelhante a um deslizamento de pedras. Pela tradução do Sistema, parece ser uma risada.
+
+— Não precisa pedir perdão, Guardião. Sua cabeça parece consideravelmente mais frágil que a minha. Compreendo sua preocupação.
+
+— Posso pedir que venha conversar, mas não posso obrigá-lo. Thar'Gorun já não reconhece a autoridade dos nossos antigos acordos.
+
+O Sistema Administrativo intervém:
+
+— Guardião, podemos estabelecer comunicação com ele através dos emissores da Galeria B, próxima à fenda. Assim, não será necessário deslocar-se até seu território nem desativar os selos.
+
+## Dia 31 — 21h35 | Galeria A
+
+Com auxílio do Sistema, Gharum transmite uma mensagem em Terran:
+
+— Thar'Gorun, um novo Guardião chegou. Ele deseja restaurar a passagem para nossa terra. Venha conversar. Não precisamos continuar aprisionados nesta montanha.
+
+Durante quase um minuto, nenhuma resposta é recebida. Então, uma voz muito mais profunda que a de Gharum ressoa pelo emissor.
+
+— **Outro Guardião? Onde estavam os Guardiões quando a passagem se rompeu? Onde estavam quando nossos semelhantes foram esmagados pela montanha?**
+
+Gharum responde:
+
+— Este não é um dos antigos. Ele veio para reparar o que foi quebrado.
+
+— Então que fale. Quero ouvir suas palavras.
+
+O Sistema informa reservadamente:
+
+— Guardião, a assinatura energética de Thar'Gorun permanece próxima à fenda. Ele aceitou conversar pelo emissor, mas ainda não demonstrou intenção de vir pessoalmente. Todos os selos de estabilização permanecem ativos.
+
+O emissor está disponível para você responder.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Galeria A, Karak-Mith, Dia 31, 21h35.
+- **NPCs Presentes e Relação:** Gharum cooperativo; Thar'Gorun em contato remoto, desconfiado; dez sentinelas e dois engenheiros elementais.
+- **Linha de Missão Ativa:** Negociar com Thar'Gorun e restaurar a passagem planar.
+- **Eventos Cruciais Ocorridos:** Contato remoto estabelecido; Thar'Gorun aceitou ouvir Eron; selos preservados.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
+
+Nenhuma rolagem necessária. Resposta inicial de Thar'Gorun adjudicada pelo Mestre; relato de perdas ainda não verificado. Estado YAML e auditoria anterior pendentes.
