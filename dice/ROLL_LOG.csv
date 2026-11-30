@@ -1036,3 +1036,12 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_vault_catalogue_guidance,1,1d4,2,"container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",2,true
 2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_arcana,2,2d20kh1+6,"19;5","container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 27 CD16 sucesso",25,true
 2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_arcana_guidance,1,1d4,2,"container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",2,true
+
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_index_audit_unverified,2,2d20kh1+6,"13;13","Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",19,false
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_index_guidance_audit_unverified,1,1d4,4,"Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",4,false
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_cross_reference_audit_unverified,2,2d20kh1+6,"20;16","Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",26,false
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_cross_reference_guidance_audit_unverified,1,1d4,3,"Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",3,false
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_vault_catalogue_audit_unverified,2,2d20kh1+6,"12;4","Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",18,false
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_vault_catalogue_guidance_audit_unverified,1,1d4,2,"Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",2,false
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_arcana_audit_unverified,2,2d20kh1+6,"19;5","Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",25,false
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_arcana_guidance_audit_unverified,1,1d4,2,"Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",2,false

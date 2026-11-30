@@ -1582,3 +1582,26 @@ day45_saber_archive_and_vaults:
   xp_provisional: 3650
   baraz_khaz_path: open
   thoradin_path: sealed
+
+
+day45_evening_ally_report_and_potions:
+  time: "19h55"
+  scene: "Grande Biblioteca de Baraz-Khaz"
+  sabotage_hypothesis: "Eron suspeita alteração deliberada interna de matrizes; não comprovada. Especialista propõe comparação com projetos e últimas inspeções; degradação e interferência externa não descartadas."
+  potion_production: {authorized: true, priority: "Poção de Cura comum", specialists_assigned: 6, batch_planned: 6, units_completed: 0, work_hours_per_unit: 8, raw_material_gp_equivalent_per_unit: 25, batch_material_gp_equivalent: 150, material_availability: pending, ingredient_separation: initiated, personal_cost: 0, source: "https://www.dndbeyond.com/sources/dnd/br-2024/equipment"}
+  mine_report: "Gharum e Thar'Gorun bem, nenhuma instabilidade grave comunicada nas galerias monitoradas; acordo respeitado. Último censo432."
+  valley_report: "Tharandor, Lethárien e Ssyraeth bem; cercamentos e abrigos avançam; plantações saudáveis; alguns cavalos toleram aproximação, nenhum pronto para montaria; instalações submersas em recuperação. Último censo542."
+  new_urgent_alerts: none_reported
+  platinum_search: "Amostras aguardam análise, nenhum resultado novo."
+  inventory_reconciliation: pending
+  last_confirmed_construct_census: 2739
+  next_meal_and_sleep: "22h00"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: true
+  xp_provisional: 3650
+  baraz_khaz_path: open
+  thoradin_path: sealed
+  previous_roll_audit: "Oito expressões de [1229] não possuem chamada Python comprovada; certificação corrigida append-only, sem alterar narrativa e XP provisório."
+  adjudication: "Relatos remotos narrativos, sem inspeção direta ou novo censo. Seis especialistas habilitados em herbalismo dentre efetivo existente; não são novas unidades. Nenhuma poção produzida ainda, débito de insumos pendente. Nenhuma rolagem nesta interação."

@@ -8985,3 +8985,124 @@ Você fez as pausas para alimentação às 13h, 16h e 19h, conforme os lembretes
 - **Linha de Missão Ativa:** Investigar o Grande Selamento e recuperar Thoradin.
 - **Eventos Cruciais Ocorridos:** Relatório técnico localizado, novas pistas documentais sobre o Selamento, projeto do Manto Élfico encontrado e inspeção preliminar dos quatro cofres.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível | Alimentação em dia. Nenhum descanso longo adicional concluído.
+
+
+## [1230] JOGADOR
+
+- Discrepância nas matrizes rúnicas... Elas são fabricadas então alguém tentou alterar, caiu por dentro no final... E se dá para fabricar porções comece pelas de cura e por favor veja se está tudo bem na mina e no vale
+
+## [1231] MESTRE
+
+## Dia 45 — 19h40 | Grande Biblioteca de Baraz-Khaz
+
+O especialista em engenharia rúnica observa os documentos espalhados sobre a mesa.
+
+— Uma possibilidade, Guardião. As matrizes foram fabricadas com tolerâncias extremamente rigorosas. Uma alteração deliberada poderia comprometer seu funcionamento. Entretanto, também precisamos considerar degradação dos componentes ou interferências mágicas externas.
+
+— Se alguém realmente tentou modificar os Caminhos, a comparação entre os projetos originais e os registros das últimas inspeções poderá revelar vestígios dessa intervenção.
+
+O Sistema Central acrescenta:
+
+— Registrarei sua hipótese de sabotagem interna como linha de investigação, sem descartar as demais possibilidades.
+
+## Produção de poções
+
+— Os laboratórios alquímicos e os centros de cura estão operacionais. Podemos iniciar a fabricação imediatamente, Guardião.
+
+O administrador do Saber destina seis especialistas habilitados em herbalismo ao primeiro lote.
+
+<card gap={3}>
+  <row align="start">
+    <AsyncImage query="fantasy red healing potion glass vial cork stopper medieval alchemy" aspectRatio="3:4" maxWidth="100px"/>
+    <box flex={1} gap={1}>
+      **Poção de Cura**
+
+      <caption>Item comum — D&D 2024</caption>
+      **Cura:** 2d4 + 2 PV
+
+      **Produção:** 8 horas de trabalho por unidade.
+
+      **Insumos:** 25 PO por unidade. <Cite ref="turn618160search0"/>
+    </box>
+  </row>
+  <divider/>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Primeiro lote programado</caption>
+      <title size="xl">6 poções</title>
+    </grid-item>
+    <grid-item>
+      <caption>Insumos necessários</caption>
+      <title size="xl">150 PO</title>
+    </grid-item>
+  </grid>
+  <caption>Separação dos ingredientes iniciada. Produção condicionada à disponibilidade das matérias-primas.</caption>
+</card>
+
+As reservas serão destinadas ao patrimônio territorial, sem despesas em sua bolsa pessoal.
+
+## Relatório dos aliados
+
+<box gap={3}>
+  **Karak-Mith — Mina**
+
+  <row align="start">
+    <AsyncImage query="fantasy massive friendly earth elemental stone body glowing crystals underground cavern" aspectRatio="1:1" maxWidth="96px"/>
+    <box flex={1} gap={1}>
+      **Gharum**
+
+      — Estamos bem, meu amigo! Os engenheiros estão aprendendo a respeitar os ritmos da montanha. Quando tiver tempo, venha nos visitar.
+    </box>
+  </row>
+  <row align="start">
+    <AsyncImage query="fantasy elder earth elemental ancient stone giant amber glowing crystal armor" aspectRatio="1:1" maxWidth="96px"/>
+    <box flex={1} gap={1}>
+      **Thar'Gorun**
+
+      — Nenhuma instabilidade grave foi detectada nas galerias monitoradas. A extração continua respeitando nosso acordo.
+    </box>
+  </row>
+  <caption>Último efetivo consolidado: 432 construtos. Amostras minerais aguardam análise de platina.</caption>
+  <divider/>
+  **Barak-Zirak — Vale**
+
+  <row align="start">
+    <AsyncImage query="fantasy ancient wise treant green forest peaceful tree guardian" aspectRatio="1:1" maxWidth="96px"/>
+    <box flex={1} gap={1}>
+      **Tharandor**
+
+      — Os cercamentos e abrigos estão progredindo. As plantações permanecem saudáveis e não temos problemas relevantes.
+    </box>
+  </row>
+  <row align="start">
+    <AsyncImage query="fantasy woodland dryad green leaves beautiful forest spirit beside wild horses" aspectRatio="1:1" maxWidth="96px"/>
+    <box flex={1} gap={1}>
+      **Lethárien**
+
+      — Alguns cavalos já aceitam nossa aproximação. Ainda não estão preparados para montaria. Tenha paciência, Cavaleiro das Panelas!
+    </box>
+  </row>
+  <row align="start">
+    <AsyncImage query="fantasy friendly enormous aquatic serpent turquoise scales peaceful freshwater lake" aspectRatio="1:1" maxWidth="96px"/>
+    <box flex={1} gap={1}>
+      **Ssyraeth**
+
+      — As águas estão tranquilas. Os pequenos construtos continuam recuperando as instalações submersas. Senti falta da nossa conversa.
+    </box>
+  </row>
+  <caption>Último efetivo consolidado: 542 construtos. Nenhuma emergência comunicada.</caption>
+</box>
+
+— Guardião, ambos os territórios permanecem estáveis. Seus aliados estão bem.
+
+O Sistema Central informa que são **19h55**. Sua próxima refeição e seu recolhimento estão previstos para as 22h.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Grande Biblioteca de Baraz-Khaz, Dia 45, 19h55.
+- **NPCs Presentes e Relação:** Especialistas do Saber, Sistema Central e escolta; aliados da Mina e do Vale em comunicação remota.
+- **Linha de Missão Ativa:** Investigação do Grande Selamento e recuperação de Thoradin.
+- **Eventos Cruciais Ocorridos:** Hipótese de sabotagem interna levantada; produção de poções de cura autorizada; situação dos aliados verificada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível | 3.650/6.500 XP provisórios.
