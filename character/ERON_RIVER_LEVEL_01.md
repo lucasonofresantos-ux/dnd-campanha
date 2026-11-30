@@ -717,3 +717,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia51 08h45: vendas da caça: Alda 33PP (12kg corço e 3,6kg lebre), Durnak 8PP (4kg corço), Bram 48PP (24kg corço), outros moradores 12PP (6kg corço), Belda 35PP (5 peles corço), 6PP (3 peles lebre) e 8PP (ossos/tendões selecionados), Nessa 3PP (partes menores). Receita153PP; saldo 136PO4PP2PC → 151PO7PP2PC. Restam na Bolsa Porta-Tudo 2kg carne de corço e partes secundárias não vendidas, quantidades e peso não aferidos; nenhuma pele desta caça restante. Eron na praça do mercado, PV39/39 CA16, magias2/2, Inspiração Heroica disponível, XP provisório3925. Sem rolagens. Turno1331.
+
+
+- Dia51 08h50: presenteados a Alda os 2 kg de carne de corço e todas as partes secundárias restantes da caça delegada; lote Dia51 totalmente descarregado. Alda restitui 2 PO do adiantamento de 10 PO para transporte anônimo do mapa, custo informado 8 PO, entrega a Gruner não confirmada. Saldo pessoal 153PO7PP2PC. PV39/39 CA16, magias2/2, Inspiração Heroica disponível, XP provisório3925. Turno1333.
