@@ -4114,3 +4114,25 @@ day52_external_jurisdiction_intention:
   dice_rolled: false
   last_saved_turn: 1507
   transcription_commit: "f1d2d25eb87f4138176afedd4a7f7c8042dc16ae"
+
+day52_ed_afternoon_reunion:
+  time: "15h48"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Ed Harren"]
+  activity: "Eron despede-se de Durnak e encontra Ed conferindo preparativos do levantamento; informa que precisam fazer algo ainda hoje. Ed pergunta qual tarefa, lembra fechamento da Intendência às 18h. Pedido específico ainda não informado."
+  council_status: "Posse provisória local, reserva e levantamento deferidos; extensão à serra, aquisição definitiva e direitos minerais pendentes. Pedido externo ainda não protocolado."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1509
+  transcription_commit: "dbd5b8ab9dfe21eb7c0cc7f062485eb679cd240e"
