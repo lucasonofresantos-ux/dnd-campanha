@@ -622,3 +622,12 @@ day40_dive_preparation:
   attuned: false
   immersion_started: false
   baraz_khaz_path: sealed
+
+day40_dive_ready:
+  time: "14h30"
+  scene: "Margem do reservatório de Barak-Zirak"
+  lunch_completed: true
+  helmet: "Um capacete disponibilizado; uma hora de sintonização narrada, adoção mecânica legada ainda provisória."
+  immersion_started: false
+  guide: Ssyraeth
+  escort_location: shore
