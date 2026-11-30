@@ -10697,3 +10697,48 @@ O dragão altera a inclinação das asas e começa a perder altitude sobre o res
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Rolagem física informada pelo jogador. Nenhuma iniciativa iniciada.
+
+
+## [1262] JOGADOR
+
+- ah sistema me diz que fala draconico
+
+saio da mesa tirando as armas e deixando no campo de forma que possa ver e me afasto delas e paro em uma região aberta
+
+- boa tarde, posso ajudar em algo?!
+
+## [1263] MESTRE
+
+## Dia 50 — 13h24 | Barak-Zirak
+
+— Possuo registros do idioma dracônico, Guardião. Posso atuar como intérprete — responde o Sistema Central.
+
+Você deixa a espada curta de Gruner, as duas adagas, o arco e a aljava sobre a relva e se afasta, permanecendo em terreno aberto. A escolta mantém a posição distante, sem erguer as armas.
+
+O bater das asas torna-se audível. A criatura descreve uma curva sobre o reservatório e pousa a cerca de vinte metros de você. O deslocamento de ar agita a relva e as folhas das árvores. Suas escamas de bronze reluzem à luz da tarde, e seus olhos percorrem as instalações, seus companheiros e os construtos.
+
+O Sistema traduz sua saudação para o dracônico. O dragão observa as armas que você deixou no chão e então responde, surpreendentemente, em Comum:
+
+— Boa tarde, humano. Não é necessário um intérprete.
+
+Ele recolhe lentamente as asas.
+
+— Durante muitos anos, estas construções permaneceram silenciosas. Agora vejo campos cultivados, máquinas em movimento e criaturas que antes raramente deixavam seus territórios.
+
+Seu olhar retorna a você.
+
+— Quem é você, e com que autoridade despertou este lugar?
+
+O dragão permanece onde pousou. Não demonstra intenção imediata de atacar, mas aguarda sua resposta atentamente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Campo aberto junto ao reservatório de Barak-Zirak, Dia 50, 13h24.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien, Ssyraeth, Sistema Central, escolta recuada e dragão de bronze desconhecido.
+- **Linha de Missão Ativa:** Primeiro contato diplomático com o dragão; administração de Thûn-Khazad e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron depôs suas armas; dragão pousou a aproximadamente 20 metros e iniciou diálogo em Comum.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava no chão, ainda não recuperadas.
+
+Nenhuma rolagem necessária. Nenhum combate iniciado.
