@@ -1633,3 +1633,51 @@ Gharum continua:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
 
 Nenhuma rolagem necessária. Relato de Gharum não corroborado; detalhes narrativos homebrew adjudicados pelo Mestre. Estado YAML e auditoria anterior pendentes.
+
+## [967] JOGADOR
+
+- Eu vou abrir por favor vamos ter uma conversa civilizada e se possível ajudar vocês a voltar não tem por que não
+- Sistema abra
+
+## [968] MESTRE
+
+— Guardião, confirmo a autorização. Abrirei a porta de acesso às galerias, mantendo os mecanismos de contenção da fenda elemental ativos — responde o Sistema.
+
+## Dia 31 — 21h27 | Galeria A de Karak-Mith
+
+As engrenagens começam a girar. A pesada porta de contenção recua lentamente, revelando uma galeria de pedra escura, entrecortada por veios minerais e antigos trilhos de transporte.
+
+A poucos metros da abertura encontra-se Gharum. Uma criatura de aproximadamente três metros de altura, constituída por grandes blocos de rocha sobrepostos, com pequenos cristais incrustados pelo corpo. Dois pontos luminosos ocupam o lugar dos olhos.
+
+As dez sentinelas permanecem em posição defensiva, sem atacar.
+
+Gharum observa você e os construtos. Então, abaixa lentamente seus enormes braços.
+
+— Abriu a porta... Os últimos Guardiões que conheci também cumpriam suas palavras.
+
+Ele recua alguns passos, deixando espaço suficiente para que você possa entrar.
+
+— Não desejo lutar com você, Eron River. Posso falar com alguns dos meus semelhantes. Entretanto, não respondo por todos. Há aqueles que ainda se lembram dos antigos acordos e aqueles que já não escutam ninguém.
+
+Gharum aponta para as profundezas da galeria.
+
+— Aquele junto à passagem era conhecido como **Thar'Gorun**. Era um dos nossos mais antigos. Desde a Ruptura, tornou-se territorial e violento. Não permite que nos aproximemos da passagem.
+
+O Sistema traduz suas palavras e acrescenta:
+
+— Guardião, os sensores confirmam que Gharum permanece diante de nós. As outras três assinaturas da Galeria A não demonstram aproximação neste momento.
+
+Gharum volta a dirigir-se a você:
+
+— Antes de irmos até ele, talvez devêssemos conversar sobre como restaurar a passagem. Conhece os mecanismos que os antigos construíram ao redor dela?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Limiar da Galeria A, Karak-Mith, Dia 31, 21h27.
+- **NPCs Presentes e Relação:** Gharum, receptivo ao diálogo; dez sentinelas, dois engenheiros elementais e Sistema Administrativo, cooperativos.
+- **Linha de Missão Ativa:** Restabelecer a passagem elemental e negociar o retorno das entidades.
+- **Eventos Cruciais Ocorridos:** Porta de acesso aberta; encontro presencial com Gharum; Thar'Gorun identificado pelo relato de Gharum.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
+
+Nenhuma rolagem necessária. A autorização foi interpretada como abertura da porta de acesso, não desativação da contenção da fenda. Relato sobre Thar'Gorun ainda não corroborado. Estado YAML e auditoria anterior pendentes.
