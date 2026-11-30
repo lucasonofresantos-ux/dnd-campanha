@@ -3786,3 +3786,92 @@ Ssyraeth continua:
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Testemunho e diagnóstico narrativo adjudicados pelo Mestre; acesso terrestre ainda não confirmado. YAML, log de dados e auditoria de XP pendentes.
+
+
+## [1055] JOGADOR
+
+- Obrigado por avisar mas eu não respiro debaixo de água infelizmente, e que tal eu te fazer a mesma proposta que as driades e aos entes? (Explico oque propus a eles e ofereço que ela administre as águas assim não tenho como incomodar ela)
+
+## [1056] MESTRE
+
+Ssyraeth permanece em silêncio enquanto o Sistema traduz sua proposta. A serpente inclina a cabeça, olhando alternadamente para você e Lethárien.
+
+— Você entregaria os cuidados das águas a mim? Mesmo tendo poder para controlá-las?
+
+Ela mergulha brevemente a cabeça e volta à superfície.
+
+— Aceito, Eron River. Conheço as correntes, os peixes, as nascentes submersas e as profundezas. Mas não compreendo as máquinas dos anões. Precisarei que seus servos de metal me auxiliem.
+
+Lethárien aproxima-se um pouco mais da margem.
+
+— Podemos trabalhar juntas, Ssyraeth. As águas alimentam nossas árvores, e nossas florestas protegem suas nascentes.
+
+A serpente responde com um silvo suave, traduzido pelo Sistema:
+
+— Então cuidaremos deste lugar juntos.
+
+**Sistema Administrativo:**
+
+— Guardião, posso disponibilizar um terminal de comunicação junto à margem, configurado para tradução em aquan, permitindo que Ssyraeth transmita solicitações, receba informações e coordene intervenções hidráulicas sem depender de sua presença.
+
+— Recomendo também integrar os três representantes à administração compartilhada de Barak-Zirak.
+
+<card gap={3}>
+  <title size="lg">Conselho Administrativo de Barak-Zirak</title>
+  <caption>Sob a autoridade de Eron River, Guardião dos Seis Caminhos.</caption>
+  <row align="center">
+    <box background="#52744818" radius="lg" size="48px" align="center" justify="center">
+      <icon name="trees" size="2xl" color="#688a50"/>
+    </box>
+    <box flex={1} gap=1>
+      **Tharandor — Entes**
+      <caption>Florestas, fauna terrestre, conservação e caça.</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <box background="#52744818" radius="lg" size="48px" align="center" justify="center">
+      <icon name="sprout" size="2xl" color="#688a50"/>
+    </box>
+    <box flex={1} gap=1>
+      **Lethárien — Dríades**
+      <caption>Agricultura, pomares, fertilidade e manejo vegetal. Representação provisória.</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <box background="#438cb318" radius="lg" size="48px" align="center" justify="center">
+      <icon name="waves" size="2xl" color="#438cb3"/>
+    </box>
+    <box flex={1} gap=1>
+      **Ssyraeth — Habitante das águas**
+      <caption>Reservatório, fauna aquática, qualidade das águas e supervisão hidráulica.</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <box background="surface-tertiary" radius="lg" size="48px" align="center" justify="center">
+      <icon name="settings" size="2xl"/>
+    </box>
+    <box flex={1} gap=1>
+      **Sistema Administrativo**
+      <caption>Engenharia, comunicação, monitoramento e coordenação dos construtos.</caption>
+    </box>
+  </row>
+  <caption>Pecuária e demais atividades produtivas permanecem sob administração compartilhada.</caption>
+</card>
+
+Ssyraeth aproxima sua cabeça um pouco mais.
+
+— Nunca pensei que alguém que caminha sobre a terra me pediria para cuidar das águas. Obrigada, meu amigo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h30.
+- **NPCs Presentes e Relação:** Lethárien e Ssyraeth (aliadas); vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Recuperação sustentável do Vale e investigação da instalação submersa.
+- **Eventos Cruciais Ocorridos:** Ssyraeth aceita administrar as águas; integração ao conselho e terminal de comunicação propostos pelo Sistema.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Terminal ainda não instalado; organização do conselho apresentada como proposta operacional, aguardando formalização. Tradução ainda aproximada. YAML, log de dados e auditoria de XP pendentes.
