@@ -12389,3 +12389,41 @@ São 08h45 e você está na praça do mercado. Tanto Alda quanto Durnak demonstr
 - **Patrimônio pessoal:** 151 PO, 7 PP e 2 PC.
 
 Preços baseados nas vendas anteriores; quantidades aceitas pelos compradores e valores dos lotes secundários definidos pelo Mestre conforme a demanda local. Nenhuma rolagem necessária.
+
+
+## [1332] JOGADOR
+
+vou a alda primeiro
+
+- alda aqui fique com esta carne e as partes secundarias é presente e me conte as novidades
+
+## [1333] MESTRE
+
+### Dia 51 — 08h50 | Estalagem de Alda
+
+— Presente? Obrigada, Eron! Vou aproveitar a carne no ensopado e os ossos para preparar o caldo.
+
+Alda guarda tudo na cozinha e retorna com duas canecas de chá. Senta-se à mesa e abre um pequeno caderno.
+
+— Bom, vamos por partes. Primeiro, aquele mapa que você deixou comigo. Harlan conseguiu um transportador de confiança para levá-lo à ferraria do seu pai, em Valdreon. O pacote foi despachado sem identificação do remetente, como você pediu. Ainda não recebi confirmação da entrega. O transporte custou oito peças de ouro, então aqui estão as duas que sobraram.
+
+Ela coloca as moedas sobre a mesa.
+
+— Iria passou aqui duas vezes procurando você. Disse que não era urgente, mas gostaria de conversar pessoalmente. Aquele cartógrafo, Ed Harren, também apareceu perguntando se você havia retornado. Disse a ambos que você estava ausente e que não sabia quando voltaria.
+
+Alda toma um gole de chá.
+
+— A estrada que vocês construíram está funcionando muito bem. Os comerciantes estão satisfeitos e o movimento da estalagem melhorou bastante. No restante, o povoado continua relativamente tranquilo. Mas me diga uma coisa, Eron: passou mesmo esses vinte e sete dias caçando?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 08h50.
+- **NPCs Presentes e Relação:** Alda Tress — amiga.
+- **Linha de Missão Ativa:** Assuntos pendentes nas Três Fontes.
+- **Eventos Cruciais Ocorridos:** Mapa despachado para Gruner; Iria e Ed procuraram Eron durante sua ausência.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+- **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
+
+Os produtos restantes desta caça foram presenteados a Alda. O custo do transporte e os acontecimentos ocorridos durante a ausência foram definidos pelo Mestre. Nenhuma rolagem necessária.
