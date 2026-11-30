@@ -993,3 +993,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 07h35:** Eron quita café da manhã por 2 PP pessoais, informa Ed de que acertou assuntos com Harlan e solicita conversa reservada. Após refeição, Ed conduz Eron a seu quarto na estalagem e aguarda assunto. Saldo pessoal 29 PO e 2 PC; recursos territoriais e saldo contratual de Ed inalterados. Sem rolagens. Turnos 1456–1457.
+
+
+- **Dia 52, 07h40:** Eron paga 294 PO restantes dos honorários de Ed com recursos do adiantamento de Harlan. Honorários totais 420 PO, integralmente quitados; recibo emitido. Restam 706 PO territoriais e quatro barras, patrimônio pessoal 29 PO e 2 PC inalterado. Despesas de hospedagem e alimentação da equipe separadas. Ed reafirma prioridade do perímetro e documentação. Turnos 1458–1459.
