@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1244] JOGADOR — saudação e consulta aos administradores."
-  last_saved_dm_turn: "[1245] MESTRE — abertura da reunião e necessidades territoriais."
+  last_saved_player_turn: "[1246] JOGADOR — comemoração e delegação de fabricação."
+  last_saved_dm_turn: "[1247] MESTRE — celebração e ordens registradas."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -1840,3 +1840,24 @@ day50_administrators_opening_reports:
   xp_provisional: 3925
   next_meal: "15h00"
   transcription_commit: "6c1363b8beda9ad331ed6f71ad7eb02f310b0ec9"
+
+
+day50_celebration_and_delegation:
+  time: "13h10"
+  scene: "Barak-Zirak, margem do reservatório"
+  meeting_status: ongoing
+  fabrication_priorities_delegated: true
+  fabrication_coordination: "Administradores territoriais; manutenção, reposição e necessidades produtivas prioritárias; comunicação de decisões de maior impacto."
+  mining_policy: "Extração dentro da capacidade de regeneração, preferencialmente abaixo; suspensão autorizada; respeitar acordo com elementais."
+  raw_ore_processing: authorized
+  gemstone_cataloguing: authorized
+  platinum: "Vestígios em duas de seis amostras previamente analisadas; jazida explorável não confirmada; prospecção cautelosa."
+  interpretation: "Plantinha interpretada como platina pelo contexto; sujeito a correção."
+  sabotage: "Hipótese de Eron, não comprovada; morte dos responsáveis não estabelecida."
+  beer_mugs_served: 1
+  beer_mugs_consumed: 0
+  dice_rolled: false
+  xp_provisional: 3925
+  next_meal: "15h00"
+  last_saved_turn: 1247
+  transcription_commit: "3af4eab90380b3c9befafa9bbb43df434f6a6feb"
