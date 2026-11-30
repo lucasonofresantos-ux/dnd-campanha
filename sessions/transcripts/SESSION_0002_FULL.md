@@ -487,3 +487,135 @@ A voz de Karak-Mith prossegue:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Resposta administrativa e alerta adjudicados pelo Mestre; causa da contenção ainda não determinada.
+
+## [931] JOGADOR
+
+- Tem autorização pode fazer
+
+## [932] MESTRE
+
+— Autorização recebida, Guardião. Consolidando registros de infraestrutura, efetivo operacional, reservas minerais e incidentes de segurança.
+
+A transmissão demora mais do que a de Khaz-Vardun. Algumas informações chegam incompletas, exigindo que o Sistema Central solicite novamente determinados registros.
+
+## Dia 29 — 06h40 | Karak-Mith — Caminho da Mina
+
+### 1. Infraestrutura
+
+<card gap={3}>
+  {#each [{n:"Distribuição energética",p:68},{n:"Integridade estrutural",p:81},{n:"Sistemas hidráulicos e drenagem",p:57},{n:"Ventilação",p:64},{n:"Equipamentos de extração",p:39},{n:"Transporte de minério",p:46},{n:"Sistemas de segurança",p:62},{n:"Contenção elemental",p:73},{n:"Arquivos técnicos",p:84}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        <text weight="medium" size="sm">{r.p}%</text>
+      </row>
+      <box height={8} radius="full" background="surface-tertiary">
+        <box height={8} radius="full" background={r.p>=80?"#368568":r.p>=50?"#bd9341":"#b85a48"} width={`${r.p}%`}/>
+      </box>
+    </box>
+  {/each}
+  <caption>Estimativas limitadas aos setores que ainda respondem ao monitoramento.</caption>
+</card>
+
+### 2. Construtos
+
+<card gap={3}>
+  <title size="2xl">384 unidades registradas</title>
+  <box direction="row" height={22} radius="md" clip={true} gap={0}>
+    {#each [{v:56,c:"#368568"},{v:168,c:"#668fbe"},{v:112,c:"#bd9341"},{v:48,c:"#858585"}] as r}
+      <box background={r.c} width={`${r.v/384*100}%`}/>
+    {/each}
+  </box>
+  {#each [{n:"Operacionais",v:56,c:"#368568"},{n:"Em repouso",v:168,c:"#668fbe"},{n:"Avariados",v:112,c:"#bd9341"},{n:"Sem comunicação",v:48,c:"#858585"}] as r}
+    <row align="center">
+      <box size="11px" radius="sm" background={r.c}/>
+      {r.n}
+      <spacer/>
+      **{r.v}**
+    </row>
+  {/each}
+</card>
+
+| Especialidade | Operacionais | Registrados |
+|---|---:|---:|
+| Extração mineral | 16 | 160 |
+| Construção e manutenção | 12 | 72 |
+| Transporte de minério | 12 | 80 |
+| Sentinelas | 12 | 56 |
+| Monitoramento e contenção | 4 | 16 |
+| **Total** | **56** | **384** |
+
+### 3. Reservas minerais
+
+— Guardião, Karak-Mith foi estabelecida sobre uma ligação natural com o Plano Elemental da Terra. Determinados veios minerais apresentam capacidade de regeneração, embora em ritmos diferentes.
+
+| Recurso | Disponibilidade registrada |
+|---|---|
+| Ferro | Muito abundante |
+| Cobre | Abundante |
+| Estanho | Abundante |
+| Prata | Reservas significativas |
+| Ouro | Reservas significativas |
+| Mithral | Veios registrados |
+| Adamantina | Veios profundos |
+| Cristais rúnicos | Reservas expressivas |
+| Pedras preciosas | Diversificadas |
+
+— Existem estoques de minério previamente extraído nos armazéns. Entretanto, suas quantidades atuais ainda necessitam de inventário físico.
+
+### 4. Protocolo de contenção
+
+A voz do sistema torna-se mais grave.
+
+— Durante o isolamento, foram registradas alterações na atividade da fenda elemental. Ocorreram desmoronamentos, interrupções de comunicação e movimentações de entidades não identificadas nas galerias profundas.
+
+— Os mecanismos de contenção permanecem parcialmente operacionais. Não recomendo sua desativação.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Classificação dos setores**
+  <divider/>
+  <row align="start">
+    <AsyncImage query="ancient dwarven underground mine entrance administrative hall stone bronze fantasy" aspectRatio="4:3" maxWidth="108px"/>
+    <box flex={1} gap={1}>
+      **Setor superior**
+      <text color="success" size="sm">Monitorado</text>
+      Administração, oficinas, alojamentos e depósitos.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="vast abandoned dwarven mine tunnels rails mineral crystals dark fantasy" aspectRatio="4:3" maxWidth="108px"/>
+    <box flex={1} gap={1}>
+      **Setor intermediário**
+      <text color="warning" size="sm">Parcialmente interditado</text>
+      Galerias de extração, transporte e estações de manutenção.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="deep fantasy underground elemental earth plane rift glowing mineral crystals ancient dwarven sealed stone gate" aspectRatio="4:3" maxWidth="108px"/>
+    <box flex={1} gap={1}>
+      **Setor profundo**
+      <text color="danger" size="sm">Interditado</text>
+      Fenda elemental, veios raros e mecanismos de contenção.
+    </box>
+  </row>
+</box>
+
+— Guardião, recomendo recuperar primeiro a distribuição energética, os sistemas de segurança e os mecanismos de contenção. Podemos iniciar a reativação gradual das 168 unidades em repouso nos setores acessíveis.
+
+— A entrada administrativa não apresenta ameaça detectada neste momento. Entretanto, não posso certificar a segurança das galerias profundas.
+
+— O Caminho permanece selado. Aguardo suas ordens.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, Dia 29, 06h40.
+- **NPCs Presentes e Relação:** Sistemas administrativos do Salão e de Karak-Mith, cooperativos.
+- **Linha de Missão Ativa:** Avaliação e recuperação de Karak-Mith.
+- **Eventos Cruciais Ocorridos:** Relatório recebido; 384 construtos registrados, 56 operacionais; contenção elemental parcialmente funcional; Mina permanece selada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Efetivo, percentuais e detalhes do relatório adjudicados pelo Mestre no cenário homebrew. Reservas físicas não quantificadas e ameaças profundas não identificadas. Estado YAML e lacunas anteriores pendentes.
