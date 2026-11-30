@@ -4743,3 +4743,73 @@ O exame e a documentação indicam que ambos possuem as mesmas propriedades. Par
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 D20 fornecido pelo jogador; d4 efetivamente executado em Python diretamente com secrets.randbelow, sem executar o script do repositório. Item atribuído pelo Mestre; referência original de 2019 (Ghosts of Saltmarsh), adoção na edição vigente ainda sujeita à aprovação. Estado YAML e auditorias pendentes.
+
+
+## [1085] JOGADOR
+
+- Ótimo agora vou comer e dormir e amanhã de manhã vou levantar e tomar café da manhã mantenha os trabalhos e avise os administradores daqui por favor que estou indo dormir
+
+## [1086] MESTRE
+
+— Compreendido, Guardião. Informarei Tharandor, Lethárien e Ssyraeth de que estará descansando. As equipes de recuperação continuarão trabalhando durante a noite. Caso surja alguma emergência, será avisado.
+
+## Dia 34 — 21h40 | Salão dos Seis Caminhos
+
+Você retorna ao Salão acompanhado pelas sentinelas. Os construtos de serviço preparam seu jantar, composto por carne assada, legumes e pão.
+
+Após a refeição, você segue para seus aposentos e repousa. Durante a noite, nenhuma emergência exige sua intervenção.
+
+## Dia 35 — 06h00 | Amanhecer
+
+Você desperta após uma noite tranquila e dirige-se ao refeitório. Os construtos servem pão, ovos, queijo e uma infusão quente de ervas.
+
+<card gap={3}>
+  <title size="lg">Descanso longo concluído</title>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      <caption>Pontos de vida</caption>
+      <title size="2xl" color="success">39/39</title>
+    </grid-item>
+    <grid-item>
+      <caption>Classe de Armadura</caption>
+      <title size="2xl">16</title>
+    </grid-item>
+    <grid-item>
+      <caption>Espaços de magia — Nv. 1</caption>
+      <title size="xl">2/2</title>
+    </grid-item>
+    <grid-item>
+      <caption>Dados de vida</caption>
+      <title size="xl">4d8</title>
+    </grid-item>
+    <grid-item>
+      <caption>Magia de Funileiro</caption>
+      <title size="xl">4/4</title>
+    </grid-item>
+    <grid-item>
+      <caption>Experiência provisória</caption>
+      <title size="xl">3.300/6.500</title>
+    </grid-item>
+  </grid>
+  <box background="surface-secondary" radius="md" padding={2}>
+    <row align="center">
+      <icon name="sparkles" color="#c99b36"/>
+      **Inspiração Heroica disponível**
+    </row>
+  </box>
+</card>
+
+Enquanto você toma seu café da manhã, o Sistema Administrativo manifesta-se:
+
+— Bom dia, Guardião. As atividades noturnas prosseguiram e não houve necessidade de interromper seu descanso. Estou disponível para apresentar o balanço dos trabalhos e as comunicações dos administradores territoriais.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 35, 06h00.
+- **NPCs Presentes e Relação:** Sistema Administrativo e construtos de serviço, cooperativos; administradores territoriais aliados.
+- **Linha de Missão Ativa:** Restauração dos Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Aviso aos administradores solicitado; trabalhos mantidos; jantar, descanso longo e café da manhã realizados. Balanço noturno ainda não apresentado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios; recursos restaurados.
+
+Nenhuma nova rolagem. Refeições, deslocamento e horários adjudicados pelo Mestre, sem débito pessoal estabelecido. A execução Python do d4 do turno anterior não foi comprovada; resultado narrativo preservado. Atualização do estado estruturado e auditoria de XP pendentes.
