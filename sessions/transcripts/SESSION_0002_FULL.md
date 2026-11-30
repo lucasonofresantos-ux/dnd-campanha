@@ -10867,3 +10867,48 @@ Vaeltharion observa a jarra de cerveja e as frutas.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava ainda na relva.
 
 Nenhuma rolagem necessária.
+
+
+## [1270] JOGADOR
+
+- por favor não pretendo inteferir em seu territorio, e se quiser se juntar a comemoração peço para trazer algo para voce, oque voce bebe ou come? e precisa de algo? se tem um ninho talvez tenha uma cria, e se precisar de ajuda não exite em chamar
+
+## [1271] MESTRE
+
+## Dia 50 — 13h28 | Barak-Zirak
+
+Vaeltharion inclina respeitosamente a cabeça.
+
+— Aceito sua hospitalidade, Eron River. E agradeço sua disposição em ajudar. É agradável encontrar alguém que pergunta do que um dragão necessita antes de perguntar o que ele guarda em sua morada.
+
+Uma espécie de riso profundo escapa de sua garganta.
+
+— Gosto particularmente de peixe, mas também aprecio carne assada. Quanto à bebida, água fresca me satisfaz, embora esteja curioso para experimentar essa cerveja. Um pequeno barril seria mais conveniente do que uma caneca.
+
+Gharum solta uma gargalhada.
+
+— Finalmente alguém capaz de beber mais do que o nosso Guardião!
+
+Vaeltharion olha para o elemental, divertido.
+
+— Quanto às crias, não tenho nenhuma. Vivo sozinho em minha morada e, por enquanto, não me falta alimento. Mas lembrarei de sua oferta, caso algum dia necessite de auxílio.
+
+O dragão aproxima-se alguns passos da margem e acomoda-se sobre a relva, deixando espaço suficiente entre ele e os demais.
+
+— Se não se importarem com o tamanho do convidado, ficarei um pouco. Também gostaria de conhecer melhor aqueles com quem compartilharei estas montanhas.
+
+O Sistema Central manifesta-se:
+
+— Guardião, temos peixe, carne e cerveja disponíveis. Aguardando suas instruções para servir nosso convidado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h28.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth, amigos e aliados; Sistema Central; escolta recuada; Vaeltharion, vizinho cordial.
+- **Linha de Missão Ativa:** Relações diplomáticas e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Entendimento verbal de respeito territorial estabelecido; Vaeltharion aceita participar da celebração e declara não ter crias.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava ainda na relva.
+
+Nenhuma rolagem necessária. Nenhum alimento ou bebida adicional retirado dos estoques até o momento.
