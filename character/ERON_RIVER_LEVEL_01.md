@@ -737,3 +737,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia52 06h10: 60 barras territoriais retiradas da Bolsa Porta-Tudo e apresentadas sobre a mesa de Harlan, ainda sob controle de Eron; 4 barras permanecem na bolsa para Intendência. Sem venda, transferência definitiva ou recebimento. Saldo pessoal 29PO2PP2PC, PV39/39, CA16, espaços2/2, inspiração disponível. Turno1447.
+
+
+- Dia52 07h05: 60 barras consignadas a Harlan, recibo em posse de Eron; recebeu 1.000 PO em dez sacos de 100 moedas, recursos territoriais e adiantamento sem juros a deduzir das vendas. Quatro barras continuam na Bolsa Porta-Tudo. Saldo pessoal 29PO2PP2PC inalterado. Nenhum pagamento a Ed ou Intendência realizado, transporte familiar autorizado mas sem despesa efetivada. Turno1451.
