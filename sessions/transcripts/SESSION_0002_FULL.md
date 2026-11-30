@@ -11942,3 +11942,44 @@ O dragão inclina a cabeça, curioso.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Nenhuma fabricação iniciada, nenhuma escama entregue e nenhuma rolagem necessária. Inspeção dos acessos de Veyra em andamento.
+
+
+## [1316] JOGADOR
+
+- A mãe Nikka vai te achar magro e vai querer te enfiar comida e se bobear te bota de castigo, e acredite ela da mais medo que um exército quando está brava KKKKKKKKK. Brakka vai querer vender voos de dragão mas não deixe kkkkkkkkkkk
+
+## [1317] MESTRE
+
+### Dia 50 — 18h32 | Barak-Zirak
+
+Vaeltharion olha para a própria barriga, aparentemente ofendido.
+
+— Magro?! Eron, tenho mais de duzentos anos e jamais alguém me acusou de estar mal alimentado!
+
+Ssyraeth agita a cauda na água de tanto rir.
+
+— Quero estar presente quando Nikka mandar você terminar o prato!
+
+O Sistema Central intervém:
+
+— Recomendo revisar as reservas alimentares antes da chegada da senhora Nikka.
+
+Até Tharandor deixa escapar uma gargalhada profunda.
+
+— Quanto a Brakka — continua Vaeltharion —, diga-lhe que não estou disponível para serviços comerciais. Mas admito que gostaria de conhecer alguém com coragem suficiente para tentar transformar um dragão em negócio.
+
+O dragão balança a cabeça, divertido.
+
+— Um ferreiro, um caçador, um comerciante e uma mulher capaz de colocar um dragão de castigo. Eron, começo a entender por que você não demonstrou medo quando me viu pela primeira vez. Depois de sobreviver à infância nessa família, pouca coisa deve assustá-lo!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 18h32.
+- **NPCs Presentes e Relação:** Vaeltharion, Lethárien, Tharandor, Ssyraeth, Gharum e Thar'Gorun — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e reunião familiar.
+- **Eventos Cruciais Ocorridos:** Fortalecimento dos vínculos de amizade durante a confraternização.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Inspeção dos acessos de Veyra em andamento. Nenhuma rolagem necessária.
