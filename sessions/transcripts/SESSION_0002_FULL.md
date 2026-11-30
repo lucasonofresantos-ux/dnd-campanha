@@ -11198,3 +11198,50 @@ Lethárien começa a rir.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Nenhuma rolagem necessária. Nenhum sopro utilizado ou voo iniciado. Armas e aljava ainda na relva.
+
+
+## [1284] JOGADOR
+
+- primeiro o sopro, (o nome do ente), (o nome da driade) e ( o nome do elemental da agua), tem algum lugar que ele possa demonstrar? e depois o voo não vou negar a experiencia, deve ser algo muito bom
+
+## [1285] MESTRE
+
+## Dia 50 — 14h00 | Barak-Zirak
+
+— Há um afloramento rochoso mais adiante, sem vegetação — responde Tharandor.
+
+Lethárien confirma que não existem ninhos conhecidos naquele trecho, e Ssyraeth indica a direção que mantém a descarga longe das águas. Vaeltharion examina o local antes de se afastar.
+
+— Observem daqui. Eron, isto é o que os meus semelhantes chamam de sopro de relâmpagos.
+
+O dragão posiciona-se diante da rocha nua. Pequenos arcos azulados percorrem suas mandíbulas antes que uma descarga branco-azulada irrompa de sua boca. O estrondo reverbera pelo Vale como um trovão próximo. Fragmentos de pedra se desprendem da superfície atingida, deixando uma marca escurecida. Por alguns instantes, o cheiro de ozônio permanece no ar.
+
+— Esse é o sopro que utilizo quando preciso combater — explica Vaeltharion, retornando ao grupo. — O de repulsão não precisa ferir, mas prefiro não demonstrá-lo contra nenhum de vocês.
+
+## Dia 50 — 14h08 | O primeiro voo
+
+Vaeltharion abaixa o corpo para facilitar sua subida.
+
+— Acomode-se entre meus ombros, segure-se firmemente e não toque nas articulações das asas. Começaremos com calma.
+
+Com você acomodado, o dragão abre as enormes asas. Algumas batidas vigorosas levantam a poeira da relva, e então o chão começa a se afastar. A mesa, os amigos e a escolta tornam-se cada vez menores. O reservatório reflete o céu, enquanto os campos cultivados revelam seus desenhos geométricos entre a floresta e as montanhas.
+
+Vaeltharion estende as asas e passa a planar suavemente sobre Barak-Zirak.
+
+— Bem-vindo ao céu, Eron River!
+
+A cerca de cem metros de altura, o vento sopra continuamente contra seu rosto. Pela primeira vez, você contempla o Vale de uma perspectiva completamente diferente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sobrevoando Barak-Zirak, Dia 50, 14h08.
+- **NPCs Presentes e Relação:** Vaeltharion, vizinho cordial e anfitrião do voo; demais aliados junto ao reservatório.
+- **Linha de Missão Ativa:** Convivência diplomática e exploração de Barak-Zirak.
+- **Eventos Cruciais Ocorridos:** Demonstração do sopro de relâmpagos em rocha nua; primeiro voo de Eron, a aproximadamente 100 metros de altura.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária nesta demonstração sem alvos vivos e no início do voo tranquilo. Armas e aljava permanecem junto ao reservatório. Voo em andamento.
