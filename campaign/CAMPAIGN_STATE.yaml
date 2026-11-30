@@ -523,3 +523,33 @@ day40_audit_orders:
   mineral_metal_gem_inventory_pending: true
   food_livestock_inventory_pending: true
   sleep_declared: false
+
+day40_breakfast_census:
+  time: "10h00"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  long_rest_completed: true
+  active: {hall: 93, workshop: 408, mine: 402, valley: 508, lance: 752, escort: 20, total: 2183}
+  target: 3362
+  gap: 1179
+  military_total_including_engineering: 541
+  conventional_sentinels_including_escort: 445
+  industrial: 156
+  returns_completed: true
+  escort: {fortress_guardians: 8, runic_bastions: 4, runic_artillery: 4, sentinels: 4}
+  raw_kg: {iron_ore: 214000, copper_ore: 46000, tin_ore: 21000, coal: 248000, silver_ore: 7200, gold_ore: 3600, mithral: 960, adamantine: 184, runic_crystals: 1480}
+  refined_available_kg: {iron: 24800, steel: 18600, copper: 6400, bronze: 4800, tin: 1800, silver: 420, gold: 186, mithral: 312, adamantine: 64}
+  gems: {agate: 320, jasper: 180, quartz: 240, onyx: 96, amethyst: 84, garnet: 62, aquamarine: 24, topaz: 18, emerald: 12, sapphire: 8, ruby: 6, diamond: 4}
+  gem_count: 1144
+  gem_value_gp: 134600
+  food_kg: {wheat: 3840, barley: 2460, oats: 1920, rye: 1280, beans: 840, peas: 620, lentils: 460, vegetables: 2140, fresh_fruit: 1680, dried_fruit: 320, preserved_meat: 186, preserved_fish: 124, cheese: 48, honey: 96}
+  food_total_kg: 16014
+  livestock_managed: {cattle: 32, sheep: 84, goats: 46, pigs: 18, poultry: 126}
+  livestock_wild_observed: {cattle: 186, sheep: 312, goats: 164, pigs: 92, poultry: 380}
+  daily_food: {milk_l: 84, eggs: 72, cheese_kg: 6, butter_kg: 2, vegetables_kg: 120, fruit_kg: 95, fish_kg: 12, honey_kg: 2}
+  managed_ha: {agriculture: 96, pasture: 74, orchard: 48}
+  elemental_engineers_assigned: 6
+  light_nursery_constructs_assigned: 6
+  mithral_half_plate: "Em fabricação, materiais reservados."
+  cloak_plan: not_found
+  historic_serial_reconciliation_pending: true
+  valley_nonoperational_reconciliation_pending: true
