@@ -15452,3 +15452,36 @@ Maela acomoda o processo sobre sua mesa.
 - **Reunião do Conselho:** hoje, às 14h00.
 
 Nenhuma autorização concedida ainda. O início do levantamento amanhã é uma previsão de Ed, condicionada à autorização e à disponibilidade da equipe. Nenhuma despesa ou rolagem nova.
+
+
+## [1470] JOGADOR
+
+- Sim estarei lá
+
+## [1471] MESTRE
+
+### Dia 52 — 10h27 | Intendência das Três Fontes
+
+— Combinado, senhor River. Assim que tivermos a decisão, enviarei um mensageiro à estalagem — responde Maela.
+
+Ed acomoda os mapas debaixo do braço.
+
+— Vou aproveitar a manhã para reunir o pessoal e conferir os equipamentos. Passarei na Alda para almoçar ao meio-dia e lhe conto como estão os preparativos.
+
+Ele se despede e segue em direção à saída. Maela retorna aos documentos, deixando você livre para cuidar de seus assuntos até a reunião do Conselho.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência das Três Fontes, Dia 52, 10h27.
+- **NPCs Presentes e Relação:** Maela Voss — escrivã; Ed Harren — cartógrafo contratado, saindo para organizar a equipe.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Estalagem de Alda definida como local de recebimento da decisão do Conselho.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 206 PO em moedas e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Próximos eventos:** Ed na estalagem ao meio-dia; Conselho às 14h00.
+
+Nenhuma autorização concedida, despesa ou rolagem nova. O tempo não avançou até a reunião.
