@@ -13188,3 +13188,58 @@ Pode rolar os dados ou autorizar que eu execute a rolagem.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1370] JOGADOR
+
+Pode rolar com vantagem até conseguir
+
+## [1371] MESTRE
+
+### Dia 51 — 10h02–11h42 | Ferraria de Durnak
+
+**Destreza — Ferramentas de Ferreiro**
+
+2d20kh1+7 · Vantagem · CD 15
+19 (Mantido)
+3 (Descartado)
+19 + 7
+26
+Sucesso
+Python — secrets.randbelow(). Sucesso na primeira tentativa.
+
+O som dos martelos preenche a ferraria durante toda a manhã. Trabalhando em sintonia, vocês recuperam as braçadeiras, fabricam as dobradiças e verificam o alinhamento de cada peça.
+
+Durnak inspeciona o serviço e coloca três moedas de ouro sobre a bancada.
+
+— Excelente trabalho, como sempre. Seu pai realmente lhe ensinou bem.
+
+**Serviço concluído**
+- 2 braçadeiras recuperadas.
+- 6 dobradiças reforçadas fabricadas.
+Remuneração: +3 PO
+Patrimônio: **156 PO, 7 PP e 2 PC**
+
+— Vá almoçar, meu amigo. Começarei a verificar aqueles documentos ainda hoje. Assim que souber alguma coisa, aviso você.
+
+### 11h50 | Estalagem de Alda
+
+Ao entrar, você sente o aroma de carne cozida, cebolas, ervas e pão recém-assado.
+
+Alda o vê da cozinha.
+
+— Chegou cedo! Seu ensopado está quase pronto. E o cartógrafo acabou de voltar.
+
+Ed Harren está sentado numa mesa próxima à janela, examinando seus mapas e tomando uma caneca de cerveja.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 11h50.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo conhecido.
+- **Missões Ativas:** Registro territorial do Veyra, investigação de Marek e transporte da família desde Valdreon.
+- **Eventos Cruciais Ocorridos:** Serviço concluído e recebido 3 PO; Durnak iniciará a consulta territorial hoje.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 156 PO, 7 PP e 2 PC.
