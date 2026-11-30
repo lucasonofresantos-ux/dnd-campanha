@@ -1917,3 +1917,48 @@ Thar'Gorun aguarda diante de você, mantendo a mão estendida.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
 
 Nenhuma rolagem necessária. Composição da equipe e aparência de Thar'Gorun adjudicadas pelo Mestre. Segurança condicionada ao acordo, não garantida. Estado YAML e auditoria anterior pendentes.
+
+## [979–980] PENDÊNCIA
+
+Avaliação planar anterior ainda não transcrita integralmente. Commit 451ac31 registra resultados de dados cuja execução Python não está confirmada no histórico disponível. Diagnóstico narrativo provisório.
+
+## [981] JOGADOR
+
+- Sim existe e está dessincronizado vou precisar da ajuda de vocês para sincronizar isso talvez alivia a dor e depois de concertado deve abrir a passagem, mas não é garantido e pode piorar estão de acordo?
+
+## [982] MESTRE
+
+Thar'Gorun observa a fenda. A luminosidade dourada reflete nas fraturas que atravessam seu corpo.
+
+— Já conheço essa dor, Eron River. Convivo com ela desde a Ruptura. Se existe uma possibilidade de acabar com esse sofrimento, estou disposto a correr o risco.
+
+Gharum posiciona-se ao lado dele.
+
+— Também estou de acordo. Auxiliarei na sincronização, como fazia com os antigos anões. Posso reconhecer a frequência de nossa terra, mesmo que a passagem esteja distorcida.
+
+Thar'Gorun volta-se para você.
+
+— Peço apenas que interrompa o procedimento se perceber que estamos perdendo o controle. Não quero que os outros sofram por causa da minha decisão.
+
+O Sistema Administrativo manifesta-se em anão:
+
+— Guardião, registrarei continuamente as oscilações planares e as alterações energéticas no corpo de Thar'Gorun. Caso sejam identificadas instabilidades críticas, emitirei um alerta imediato.
+
+— Os doze construtos estão preparados. Recomendo iniciar pelos pilares II e IV, mantendo o núcleo de ressonância desenergizado durante os reparos físicos.
+
+Gharum aproxima-se do primeiro pilar avariado.
+
+— Estamos prontos, Eron. Diga-nos o que precisamos fazer.
+
+**Ambos os elementais consentiram voluntariamente com o procedimento, cientes dos riscos.**
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Câmara da Fenda Elemental, Karak-Mith, Dia 32, 00h08.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, cooperativos; doze construtos técnicos.
+- **Linha de Missão Ativa:** Restaurar a passagem elemental.
+- **Eventos Cruciais Ocorridos:** Consentimento dos elementais; monitoramento contínuo previsto; reparações ainda não iniciadas.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
+
+Nenhuma rolagem nova. Consentimento adjudicado pelo Mestre. A execução Python alegada na avaliação anterior não está confirmada no histórico disponível. Auditoria, transcrição anterior e estado YAML pendentes.
