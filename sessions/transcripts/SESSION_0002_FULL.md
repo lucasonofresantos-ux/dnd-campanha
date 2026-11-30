@@ -2130,3 +2130,190 @@ O Sistema Central manifesta-se em anão:
 - **Evolução:** Nível 4 disponível, ainda não aplicado.
 
 Nenhuma rolagem necessária. Abertura interpretada como liberação dos acessos internos, preservando a contenção planar e os bloqueios exteriores. Produção e recuperação durante o descanso ainda não quantificadas. Estado YAML e auditoria anterior pendentes.
+
+## [991] JOGADOR
+
+- Vou comer então e me dá o relatório e pergunta para os elementais se está tudo bem
+
+## [992] MESTRE
+
+## Dia 32 — 14h40 | Refeitório do Salão dos Seis Caminhos
+
+UM-019 serve um ensopado de carne com legumes, pão quente e uma caneca de chá.
+
+— Boa tarde, Guardião. Espero que tenha descansado adequadamente.
+
+O Sistema Central inicia a apresentação dos relatórios acumulados desde a manhã do Dia 31.
+
+## 1. Khaz-Vardun — Oficina
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Novos construtos industriais</caption>
+      <title size="2xl" color="success">+42</title>
+    </grid-item>
+    <grid-item>
+      <caption>Efetivo industrial atual</caption>
+      <title size="2xl">128</title>
+    </grid-item>
+    <grid-item>
+      <caption>Novos engenheiros especializados</caption>
+      <title size="2xl" color="success">+12</title>
+    </grid-item>
+    <grid-item>
+      <caption>Novos construtos de manutenção</caption>
+      <title size="2xl" color="success">+24</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  <caption>Evolução do efetivo industrial</caption>
+  {#each [{d:"Dia 28",v:32},{d:"Dia 29",v:44},{d:"Dia 30",v:62},{d:"Dia 31",v:86},{d:"Dia 32",v:128}] as r}
+    <row align="center">
+      <text size="sm" width="52px">{r.d}</text>
+      <box flex={1}>
+        <box height={22} radius="sm" background="#368568" width={`${r.v/128*100}%`}/>
+      </box>
+      **{r.v}**
+    </row>
+  {/each}
+  <caption>Efetivo industrial quatro vezes maior que o original.</caption>
+</card>
+
+— O abastecimento mineral proveniente de Karak-Mith permitiu manter a expansão industrial. A fundição e o beneficiamento dos minérios estão em funcionamento.
+
+### Efetivo presente na Oficina
+
+| Especialidade | Quantidade |
+|---|---:|
+| Fabricação industrial | 128 |
+| Construção e manutenção | 112 |
+| Transporte | 40 |
+| Sentinelas | 44 |
+| Engenharia especializada | 22 |
+| **Total** | **346** |
+
+## 2. Karak-Mith — Mina
+
+— Guardião, a colaboração dos elementais acelerou consideravelmente a recuperação das galerias profundas.
+
+<card gap={3}>
+  {#each [{n:"Infraestrutura dos setores superiores",p:100},{n:"Infraestrutura dos setores intermediários",p:100},{n:"Infraestrutura das galerias profundas",p:94},{n:"Estabilização planar",p:100},{n:"Contenção elemental",p:100},{n:"Equipamentos de extração inspecionados",p:100},{n:"Arquivos técnicos recuperáveis",p:100}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        **{r.p}%**
+      </row>
+      <box height={8} radius="full" background="surface-tertiary">
+        <box height={8} radius="full" background={r.p===100?"#368568":"#bd9341"} width={`${r.p}%`}/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+### Recuperação dos 48 construtos desaparecidos
+
+| Condição | Quantidade |
+|---|---:|
+| Reativados após período de repouso | 24 |
+| Reparados | 14 |
+| Localizados e recuperados dos escombros | 7 |
+| Localizados, aguardando reparação | 3 |
+| **Total** | **48** |
+
+<card gap={2}>
+  <caption>Efetivo original de Karak-Mith recuperado</caption>
+  <title size="2xl" color="success">381 / 384</title>
+  <box height={12} radius="full" background="surface-tertiary">
+    <box height={12} radius="full" background="#368568" width="99.22%"/>
+  </box>
+  <caption>99,22% dos construtos originais operacionais.</caption>
+</card>
+
+— Thar'Gorun auxiliou diretamente na remoção de grandes blocos de rocha que impediam o acesso a algumas unidades. Os últimos três construtos apresentam avarias severas, mas foram encaminhados às oficinas.
+
+## 3. Situação dos elementais
+
+O Sistema estabelece comunicação com Karak-Mith e transmite sua pergunta.
+
+A voz de Gharum chega ao refeitório:
+
+— Estamos bem, meu amigo! A passagem continua funcionando. Alguns dos nossos já retornaram para casa. Outros decidiram permanecer.
+
+Thar'Gorun assume a comunicação:
+
+— Continuo sem sentir aquela dor. Trabalhar novamente com a pedra, sem aquele sofrimento constante, é algo que havia esquecido.
+
+— Encontrei todos os nossos semelhantes que estavam nas galerias. Nenhum se opôs violentamente ao acordo. Alguns apenas desejavam partir.
+
+| Situação dos elementais | Quantidade |
+|---|---:|
+| Retornaram ao Plano Elemental da Terra | 8 |
+| Decidiram permanecer em Karak-Mith | 6 |
+| **Total identificado** | **14** |
+
+Entre os seis que decidiram permanecer estão Gharum e Thar'Gorun.
+
+— Também gostaria de conversar com você posteriormente sobre os antigos acordos de mineração — acrescenta Thar'Gorun. — Podemos ensinar seus construtos a identificar veios e trabalhar a rocha com menos desperdício.
+
+— Por enquanto, estamos bem. Aproveite sua refeição, Eron.
+
+## 4. Salão dos Seis Caminhos
+
+| Sistema | Estado |
+|---|---|
+| Infraestrutura monitorada | 100% |
+| Construtos permanentes | 8/8 |
+| Sensores exteriores | Ativos |
+| Acessos exteriores | Selados e camuflados |
+| Alertas exteriores | Nenhum |
+| Caminhos abertos | 2 de 6 |
+
+## 5. Efetivo geral sob sua administração
+
+<card gap={3}>
+  <title size="2xl" color="success">771 construtos operacionais</title>
+  {#each [{n:"Khaz-Vardun",v:346,c:"#ad854c"},{n:"Karak-Mith, incluindo reforços",v:417,c:"#648caa"},{n:"Salão dos Seis Caminhos",v:8,c:"#368568"}] as r}
+    <box gap={1}>
+      <row>
+        {r.n}
+        <spacer/>
+        **{r.v}**
+      </row>
+      <box height={18} radius="sm" background="surface-tertiary">
+        <box height={18} radius="sm" background={r.c} width={`${r.v/771*100}%`}/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Construtos em reparação</caption>
+      <title size="xl">3</title>
+    </grid-item>
+    <grid-item>
+      <caption>Elementais aliados voluntários</caption>
+      <title size="xl">6</title>
+    </grid-item>
+  </grid>
+</card>
+
+O Sistema Central conclui:
+
+— Guardião, neste momento não identificamos nenhuma intervenção técnica urgente que exija sua presença. Os engenheiros especializados possuem os conhecimentos necessários para concluir as reparações restantes de Karak-Mith.
+
+— Se desejar, poderemos iniciar a avaliação remota de Barak-Zirak, o Caminho do Vale, e verificar as condições das antigas instalações de produção alimentar.
+
+**Retificação do inventário:** dos 346 construtos da Oficina, 16 são especialistas e 118 são de construção e manutenção, para conciliar a distribuição com os seis especialistas já transferidos à Mina. A classificação anterior contava seis especialistas duas vezes e subestimava a manutenção em seis; o total por complexo permanece 346 conforme o balanço agregado de produção, mas a distribuição por especialidade fica provisória até auditoria.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 32, 14h40.
+- **NPCs Presentes e Relação:** UM-019 e Sistema Central, cooperativos; Gharum e Thar'Gorun, amigos e aliados em Karak-Mith.
+- **Linha de Missão Ativa:** Concluir a recuperação de Karak-Mith e preparar a avaliação do Vale.
+- **Eventos Cruciais Ocorridos:** 78 novos construtos fabricados; 45 dos 48 desaparecidos recuperados; oito elementais retornaram ao plano natal e seis permaneceram voluntariamente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; descanso longo concluído; nível 4 pendente.
+
+Nenhuma rolagem necessária. Produção, reparações e decisões dos elementais adjudicadas pelo Mestre. Consumo de matéria-prima, composição por especialidade e estado YAML pendentes de auditoria e sincronização.
