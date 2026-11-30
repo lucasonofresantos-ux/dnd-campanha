@@ -14685,3 +14685,49 @@ O brilho das runas ilumina os corredores, acompanhado pelo som distante dos meca
 - **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
 
 Os dados foram interpretados como faces naturais. O horário de chegada é uma estimativa do Mestre considerando a subida cautelosa. Nenhuma rolagem automática realizada.
+
+
+## [1436] JOGADOR
+
+- Preciso de uma janta eq de um inventário de barras de ouro que temos, preciso de algo por volta de 15 mil moedas de ouro
+
+## [1437] MESTRE
+
+### Dia 51 — 21h25 | Refeitório do Salão dos Seis Caminhos
+
+— Imediatamente, Guardião. Providenciarei sua refeição e solicitarei a conferência do estoque de ouro de Karak-Mith.
+
+Uma unidade de serviço traz carne assada, legumes, pão fresco e uma caneca de cerveja. Enquanto a refeição é servida, o Sistema apresenta o último inventário confirmado da Mina.
+
+| Reserva | Quantidade | Valor de referência |
+|---|---:|---:|
+| Ouro beneficiado | 190 kg | Aproximadamente 20.944 PO |
+| Minério de ouro bruto | 3.700 kg | A determinar após beneficiamento |
+
+— Temos ouro beneficiado suficiente para a quantia solicitada, segundo o último balanço. A pesagem atual e a distribuição em lingotes ainda serão conferidas. Considerando barras comerciais de cinco libras, cada uma equivale a 250 peças de ouro.
+
+| Destinação proposta | Barras | Valor bruto |
+|---|---:|---:|
+| Intendência | 4 | 1.000 PO |
+| Harlan | 60 | 15.000 PO |
+| **Total** | **64** | **16.000 PO** |
+
+— Se Harlan comercializar todo o lote pelo valor de referência, descontando sua comissão de 6%, receberá 14.100 peças de ouro. Somadas às mil destinadas à Intendência, serão 15.100 peças em valor líquido, antes de eventuais despesas adicionais.
+
+— As 64 barras pesariam aproximadamente 145,15 kg. Podemos preparar esse lote para transporte, mediante sua autorização. O ouro pertence às reservas territoriais de Thûn-Khazad e a retirada será registrada separadamente de seu patrimônio pessoal.
+
+O Sistema aguarda sua decisão.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 51, 21h25.
+- **NPCs Presentes e Relação:** Sistema Central e unidade de serviço.
+- **Linha de Missão Ativa:** Financiamento da regularização territorial do Veyra.
+- **Eventos Cruciais Ocorridos:** Jantar servido; conferência do ouro solicitada; proposta de lote de 64 barras.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
+- **Ouro territorial:** 190 kg no último inventário confirmado; nenhuma retirada efetuada.
+
+Referência de avaliação: Dungeon Master's Guide 2024, 50 PO por libra de ouro; barras comerciais de 5 libras valem 250 PO. A quantidade de barras existentes ainda não foi confirmada.
