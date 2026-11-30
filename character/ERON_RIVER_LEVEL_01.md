@@ -734,3 +734,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia52 04h10: jantar consumido, sono 22h–04h sem interrupções, seis horas não completam descanso longo. Café servido; PV39/39 CA16 espaços2/2 Inspiração Heroica disponível, XP provisório3950. Saldo pessoal 29PO2PP2PC, 64 barras em custódia territorial na Bolsa Porta-Tudo. Sem deslocamento ou gasto adicional. Turno1441.
+
+
+- Dia52 06h10: 60 barras territoriais retiradas da Bolsa Porta-Tudo e apresentadas sobre a mesa de Harlan, ainda sob controle de Eron; 4 barras permanecem na bolsa para Intendência. Sem venda, transferência definitiva ou recebimento. Saldo pessoal 29PO2PP2PC, PV39/39, CA16, espaços2/2, inspiração disponível. Turno1447.
