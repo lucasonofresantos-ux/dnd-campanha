@@ -1035,3 +1035,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 12h25–14h50:** Eron repara duas prateleiras de Alda com ferramentas e truque Consertar; sem gasto ou teste. Mensageiro chega 14h45, Ed retorna minutos depois. Conselho defere posse provisória das terras públicas disponíveis do Monte Veyra, reserva administrativa e levantamento territorial, com prazo inicial 120 dias prorrogável, preservação de direitos anteriores, mapas e memoriais exigidos. Extensão à serra condicionada a identificação de limites e direitos; domínio definitivo e direitos de recursos naturais pendentes. Partida prevista Dia53 06h. Alda coloca três canecas à mesa, consumo não confirmado. Sem nova despesa ou XP. Turnos 1484–1485.
+
+
+- **Dia 52, 14h55:** Eron solicita rodada de três cervejas, servidas por Alda, conta pessoal pendente 12 PC. Percepção 1d20+7 [5]+7=12, executada em Python; observa frequentadores em atividades comuns, sem notar atenção especial à mesa; conversas baixas indistintas. Nenhum XP, dano ou pagamento. Turnos 1486–1487.
