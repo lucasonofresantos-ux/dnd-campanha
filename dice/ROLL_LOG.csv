@@ -831,3 +831,13 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_diagnostico2_guidance,1,1d4,"3","Python direto; combinado 27; CD 19",3,true
 2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_reparo,1,2d20kh1+6,"18,17","container Python secrets.randbelow direto; mantido indice 0",24,true
 2026-11-29,ERON-RIVER-ASTERION-001,day32_planar_reparo_guidance,1,1d4,"3","Python direto; combinado 27; CD 20",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_restauracao_pilarII,1,1d20+7,"20","face informada pelo jogador; sem sorteio Python; CD 18",27,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_restauracao_pilarIV,1,1d20+7,"16","face informada pelo jogador; sem sorteio Python; CD 18",23,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_restauracao_pilarIII,1,1d20+6,"19","face informada pelo jogador; sem sorteio Python; CD 19",25,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_restauracao_nucleo,1,1d20+7,"14","face informada pelo jogador; sem sorteio Python; CD 20",21,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_restauracao_reguladores,1,1d20+7,"18","face informada pelo jogador; sem sorteio Python; CD 18",25,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_restauracao_sincronizacao,1,1d20+6,"17","face informada pelo jogador; sem sorteio Python; CD 20",23,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_restauracao_frequencia,1,1d20+6,"20","face informada pelo jogador; sem sorteio Python; CD 22",26,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_restauracao_ressonancia,1,1d20+6,"20","face informada pelo jogador; sem sorteio Python; CD 22",26,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_restauracao_estabilidade,1,1d20+6,"19","face informada pelo jogador; sem sorteio Python; CD 21",25,true
+2026-11-29,ERON-RIVER-ASTERION-001,day32_restauracao_anel,1,1d20+7,"18","face informada pelo jogador; sem sorteio Python; CD 20",25,true
