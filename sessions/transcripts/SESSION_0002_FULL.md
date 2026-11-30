@@ -2032,3 +2032,47 @@ O Sistema apresenta o resultado da operação.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 ainda não aplicado; aproximadamente 23 horas acordado.
 
 Nenhuma nova rolagem necessária: travessia experimental adjudicada com base nos testes anteriores bem-sucedidos. A abertura não autoriza trânsito irrestrito. Estado YAML, transcrições anteriores e auditoria pendentes.
+
+## [987] JOGADOR
+
+- Podem ficar, quem quiser ficar pode só peço que em paz, e se precisar de qualquer coisa avise o sistema enquanto eu estiver no salão ou em outro lugar podem me chamar mas aviso que passo uns dias fora, se quiserem ficar e ajudar são bem vindos e obrigado pela confiança dos dois
+
+## [988] MESTRE
+
+Gharum inclina a cabeça em agradecimento.
+
+— Fomos nós que depositamos nossa esperança em você, Eron River. E você nos devolveu algo que acreditávamos perdido. Transmitirei suas palavras aos demais.
+
+Thar'Gorun contempla a passagem durante alguns instantes.
+
+— Permanecerei em Karak-Mith por enquanto. Quero ajudar meus semelhantes e recuperar as galerias que foram destruídas. Conhecemos estas rochas melhor do que qualquer máquina construída pelos anões.
+
+— Não serei seu servo, Guardião, mas poderá contar comigo como amigo e aliado. E aqueles que escolherem permanecer deverão respeitar a paz que estabelecemos aqui.
+
+O Sistema Administrativo registra o entendimento em anão:
+
+— Convivência pacífica autorizada. Colaboração voluntária entre elementais e construtos. Comunicação direta com a administração de Karak-Mith estabelecida. Eventuais conflitos serão comunicados ao Guardião.
+
+Gharum observa você novamente.
+
+— Os antigos anões costumavam descansar depois de seus trabalhos. Pelo que percebo, você ainda não aprendeu essa parte dos costumes deles.
+
+Thar'Gorun emite uma risada profunda.
+
+— Vá descansar, Eron River. Desta vez, a montanha não precisa que alguém permaneça acordado por ela.
+
+**Relações diplomáticas estabelecidas:**
+- **Gharum:** Amistoso e colaborador voluntário.
+- **Thar'Gorun:** Aliado declarado e interlocutor entre os elementais.
+- **Demais elementais:** Convivência autorizada, adesão individual ainda desconhecida.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Câmara da Fenda Elemental, Karak-Mith, Dia 32, 05h32.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, aliados voluntários; doze construtos técnicos.
+- **Linha de Missão Ativa:** Consolidar a convivência pacífica e recuperar as galerias profundas.
+- **Eventos Cruciais Ocorridos:** Permanência pacífica autorizada; colaboração voluntária acordada; Thar'Gorun decidiu permanecer temporariamente.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente; aproximadamente 23 horas acordado.
+
+Nenhuma rolagem necessária. Não foi presumida adesão dos demais elementais nem autorização de trânsito irrestrito. Estado YAML e auditoria anterior pendentes.
