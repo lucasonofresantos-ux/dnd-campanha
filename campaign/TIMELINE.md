@@ -837,3 +837,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 08h55 — Estalagem:** Eron pretende retornar para almoçar e pergunta se alguém o procurou por nome ou descrição. Alda relata consultas de Iria, Ed e moradores locais, nenhuma consulta por descrição de estranhos na estalagem; pergunta se Eron espera alguém atrás dele. Turnos 1336–1337.
+
+
+- **Dia 51, 09h05 — Posto da Vigília:** Eron despede-se de Alda e reencontra Iria, que deseja conversar sobre os desdobramentos de Berric e Marek. Documentos reunidos, resultados ainda não comunicados. Turnos 1338–1339.
