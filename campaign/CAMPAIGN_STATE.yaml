@@ -2711,3 +2711,19 @@ day51_garrick_mithral_lead:
   audit_correction: "Turno 1349: afirmação de execução Python não corresponde a chamada efetiva do executor; números não verificáveis. Identificação narrativa preservada, sem rerrolagem retroativa; correção adicionada ao ROLL_LOG."
   last_saved_turn: 1351
   transcription_commit: "e24aaaf4bd19f90ca26b73f5d6b13b1eaf6d679f"
+
+
+day51_veyra_land_registration_inquiry:
+  time: "09h51"
+  scene: "Ferraria de Durnak, Pouso das Três Fontes"
+  eron_hypothesis: "Mithral pode ser de depósito antigo, não de veio local; hipótese não comprovada."
+  objective: "Consultar possibilidade de documentar Monte Veyra e terras circundantes sem dono em nome de Eron."
+  durnak_advice: "Começar pelo Conselho das Três Fontes; autoridade local limitada. Consultar Iria sobre registros e Ed Harren sobre delimitação. Registro territorial amplo provavelmente requer autoridade de Avenhar; consultar títulos e reivindicações, levantar limites, publicar pretensão, obter aprovação e pagar taxas. Direitos superficiais e minerais podem ser distintos."
+  legal_status: "Procedimento homebrew apresentado como conhecimento de Durnak, sujeito à confirmação pela autoridade competente; nenhuma terra confirmada como sem dono, nenhum pedido formal, pagamento ou título."
+  pending_dialogue: "Durnak pergunta se Eron pretende registrar apenas monte ou toda serra."
+  combat: false
+  dice_rolled: false
+  money: {gold: 153, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1353
+  transcription_commit: "efaa98a44c4f95e72dfea0e77a0138dc26d0ce60"
