@@ -16417,3 +16417,40 @@ Ed se levanta, pronto para acompanhá-lo.
 - **Caixa territorial:** 170 PO e quatro barras de ouro.
 
 Nenhuma despesa ou rolagem.
+
+GitHub sincronizado. Transcrição, estado e cronologia atualizados, com commits confirmados.
+
+## [1512] JOGADOR
+
+- Vamos lá então e deixo isso com você
+
+## [1513] MESTRE
+
+### Dia 52 — 16h35 | Intendência das Três Fontes
+
+— Pode deixar comigo — responde Ed.
+
+Vocês seguem até a Intendência, onde Ed apresenta a situação a Maela. Após conferir o ato de divisão administrativa e a autorização concedida pelo Conselho, os dois preparam o requerimento, acompanhando-o de uma cópia autenticada da decisão e do mapa preliminar da serra.
+
+— Conseguimos registrar o pedido aqui e remetê-lo à autoridade competente — explica Maela, pressionando o selo sobre a cera. — A continuidade territorial e a reserva que você já possui fundamentam a solicitação de preferência. Vou pedir expressamente que seja reconhecida do outro lado. A confirmação, porém, cabe à outra jurisdição.
+
+Ed recebe a cópia do protocolo local e entrega-a a você.
+
+— Pronto, Eron. Solicitei a posse provisória, a reserva das terras disponíveis e a autorização para levantar o restante da serra. O expediente seguirá na próxima remessa oficial. Eu acompanho a tramitação. Amanhã, às seis, seguimos com o perímetro autorizado.
+
+Maela informa que a remessa será despachada amanhã pela manhã. Eventuais taxas da outra jurisdição serão comunicadas posteriormente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência das Três Fontes, Dia 52, 16h35.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — colaboradora administrativa.
+- **Linha de Missão Ativa:** Aquisição integral do Veyra e da serra.
+- **Eventos Cruciais Ocorridos:** Pedido complementar registrado na Intendência local, aguardando remessa, recebimento e decisão da outra jurisdição.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+- **Crédito administrativo:** 470 PO.
+
+Nenhuma nova cobrança ou rolagem.
