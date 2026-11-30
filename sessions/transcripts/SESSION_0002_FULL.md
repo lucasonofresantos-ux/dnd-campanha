@@ -317,3 +317,47 @@ Nenhuma rolagem nova. Produção ainda não concluída; custos e duração depen
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Classificação das unidades multifuncionais por função predominante; distribuição específica das unidades de limpeza de Khaz-Vardun ainda não estabelecida.
+
+## [925] JOGADOR
+
+- Bom... Mantenha as saídas seladas e os sensores externos funcionando, e no momento foque nos construtors de fabricação industrial, quanto mais tiver mais rápido se faz construtors. Eu vou dormir e amanhã vamos avaliar a mina e mantenha tudo funcionando e trabalhando enquanto isso
+
+## [926] MESTRE
+
+— Ordens recebidas, Guardião. A prioridade industrial será alterada para a fabricação de unidades especializadas em produção. A ampliação do efetivo permitirá operar mais estações simultaneamente, respeitando a capacidade dos equipamentos e as reservas de matéria-prima.
+
+— As 32 unidades industriais existentes iniciarão os trabalhos. As demais continuarão desempenhando suas funções de manutenção, transporte, limpeza e segurança.
+
+### Ordens permanentes
+
+| Setor | Determinação |
+|---|---|
+| Fabricação industrial | Prioridade máxima para novas unidades industriais |
+| Sentinelas | Manter as 48 existentes operacionais |
+| Manutenção | Preservar a infraestrutura dos dois complexos |
+| Acessos exteriores | Manter selados e camuflados |
+| Sensores exteriores | Vigilância contínua e alerta imediato |
+| Karak-Mith — Mina | Manter selada até nova autorização |
+| Demais Caminhos | Manter selados |
+
+Você retorna ao Salão dos Seis Caminhos e segue para seus aposentos privativos. Durante a noite, as forjas de Khaz-Vardun continuam funcionando.
+
+## Dia 29 — 06h15 | Aposentos do Guardião
+
+Você desperta após completar seu descanso longo. UM-021 aguarda junto à porta.
+
+— Bom dia, Guardião. A produção industrial prosseguiu durante a noite. Nenhuma presença suspeita foi comunicada pelos sensores exteriores.
+
+— Seu café da manhã está preparado. Também solicitei ao Sistema Central a organização dos registros disponíveis sobre Karak-Mith para sua avaliação.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Aposentos do Guardião, Salão dos Seis Caminhos, Dia 29, 06h15.
+- **NPCs Presentes e Relação:** UM-021 e sistemas administrativos, cooperativos.
+- **Linha de Missão Ativa:** Ampliação da capacidade industrial e avaliação de Karak-Mith.
+- **Eventos Cruciais Ocorridos:** Produção industrial priorizada; descanso longo concluído; Mina selada; último efetivo confirmado de 224 construtos, produção noturna ainda não contabilizada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP (saldo narrativo) | 136 PO, 4 PP e 2 PC.
+- **Recursos:** 2/2 espaços de magia, 4/4 usos de Magia de Funileiro, 3d8 Dados de Vida e Inspiração Heroica disponível.
+
+Nenhuma rolagem nova. Ordem anterior de seis sentinelas mantida, com prioridade industrial superior; nenhuma nova unidade contabilizada sem relatório. Estado YAML e lacunas anteriores pendentes.
