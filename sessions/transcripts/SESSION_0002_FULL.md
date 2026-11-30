@@ -4058,3 +4058,46 @@ Lethárien olha para você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Horário adjudicado pelo Mestre. Formalização do conselho, terminal, atualização do YAML, log de dados e auditoria de XP pendentes.
+
+
+## [1067] JOGADOR
+
+- De a eles a autoridade que precisarem, acho que a única coisa que eles mesmo não vão querer é sobre as sentinelas mas se precisarem para defender este lugar eles podem pedir
+
+## [1068] MESTRE
+
+**Sistema Administrativo:**
+
+— Compreendido, Guardião. A administração de Barak-Zirak receberá autonomia para gerir os recursos naturais, as instalações produtivas e os construtos destinados às atividades civis.
+
+— Quanto às sentinelas, os representantes poderão solicitar apoio defensivo, patrulhamento e proteção dos habitantes. O comando militar permanecerá subordinado à autoridade central do Guardião.
+
+Lethárien sorri.
+
+— É mais do que suficiente, Eron. Não desejamos comandar exércitos, apenas garantir que nossa casa permaneça segura.
+
+<card gap={2}>
+  <title size="lg">Autoridade administrativa delegada</title>
+  {#each ["Agricultura, pomares e pecuária","Gestão das florestas e da fauna","Gestão das águas e da pesca","Distribuição e armazenamento de alimentos","Coordenação dos construtos civis","Manutenção das instalações do Vale","Solicitação de reforços técnicos","Solicitação de proteção militar"] as item}
+    <row align="center">
+      <icon name="check-circle" color="success" size="sm"/>
+      <text>{item}</text>
+    </row>
+  {/each}
+  <divider/>
+  <caption>Competências reservadas ao Guardião</caption>
+  **Comando militar, segurança estratégica, controle dos Seis Caminhos e decisões de alcance imperial.**
+</card>
+
+— Registrarei essas permissões, Guardião. Os representantes poderão administrar Barak-Zirak durante suas ausências, sem necessidade de solicitar autorização para cada atividade cotidiana.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h44.
+- **NPCs Presentes e Relação:** Lethárien e Ssyraeth (aliadas); vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Restauração do Vale e investigação da instalação submersa.
+- **Eventos Cruciais Ocorridos:** Autonomia administrativa civil autorizada; representantes autorizados a solicitar proteção militar, sem comando direto das sentinelas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Competências detalhadas pelo Mestre conforme a delegação do jogador; ratificação do conselho e configuração das permissões ainda pendentes. Estado YAML, log de dados e auditoria de XP pendentes.
