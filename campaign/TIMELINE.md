@@ -909,3 +909,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 12h01 — Estalagem:** Eron pergunta por Harlan. Alda relata tê-lo visto pela manhã perto dos armazéns e espera que fique no povoado à tarde. Sugere possíveis notícias da caravana com presente de Gruner; Ed oferece aguardar. Nenhuma localização atual ou entrega confirmada, nenhuma despesa ou rolagem. Turnos 1384–1385.
+
+
+- **Dia 51, 12h02–12h14 — Estalagem:** Eron quita almoço (3 PP e 4 PC) e entrega 1 PO adicional para chamar Harlan. Alda envia mensageiro; Harlan chega e se senta à mesa. Saldo pessoal 29 PO, 3 PP e 8 PC; saldo contratual de Ed 294 PO. Nenhum transporte negociado ou teste. Turnos 1386–1387.
