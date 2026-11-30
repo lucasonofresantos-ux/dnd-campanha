@@ -3528,3 +3528,23 @@ day52_harlan_consignment_and_family_transport:
   dice_rolled: false
   last_saved_turn: 1451
   transcription_commit: "af58c0c20d4cdcdc4e532dbc8da35731845ccfa8"
+
+
+day52_letter_to_gruner:
+  time: "07h10"
+  scene: "Armazém de Harlan"
+  present: ["Harlan"]
+  letter: "Carta literal em SESSION_0002_FULL.md, turno1452; referências pessoais para autenticação, pedido para reunir família e trazer apenas necessário; dobrada em seis, entregue a Harlan sem leitura por ele, acondicionada em envelope lacrado e gaveta trancada."
+  delivery: "Harlan promete entrega direta a Gruner e coordenação da partida após confirmação; despacho, recebimento, consentimento e data pendentes."
+  family_transport_expenses_paid_gp: 0
+  territorial_cash_with_eron_gp: 1000
+  bars_with_eron: 4
+  bars_with_harlan: 60
+  personal_money: {gold: 29, silver: 2, copper: 2}
+  next_appointment: "Intendência 08h00"
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1453
+  transcription_commit: "99aabb9e5007e3bdd442fefb265ef8d67710ad77"
