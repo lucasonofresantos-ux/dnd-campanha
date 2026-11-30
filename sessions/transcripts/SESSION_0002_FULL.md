@@ -5435,3 +5435,15 @@ Pelas regras de fabricação de 2024, o encantamento incomum exige normalmente 1
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem. Ajuste de escolta proposto pelo Mestre, transferência ainda não executada. Nenhum item adquirido ou material consumido. Confirmação da Oficina pendente.
+
+
+## [1108] JOGADOR
+
+(eu tenho todo o material então é só o tempo para produzir mesmo)
+
+- Obrigado e pode colocar em produção
+- E me dá o relatório e inventario de todos os caminhos e do salão por favor
+
+## [1109] MESTRE — REGISTRO ESTRUTURADO, ÍNTEGRA PENDENTE
+
+Dia40 00h25 Dun-Khazâr. Produção de meia armadura mithral autorizada usando reservas, sem débito pessoal; prazo encantamento referência 10 dias úteis mais base se necessária, conclusão não confirmada. Manto Élfico plano ainda não localizado. Reorganização de escolta: 8 guardiões fortaleza,4 bastiões,4 artilheiros,4 sentinelas convencionais; 16 sentinelas anteriores destinadas ao Salão, saldo projetado 42/50, reposição 8 pendente; Lança após transferência 752 (240 sentinelas,8 guardiões,28 bastiões,20 artilheiros,24 colossos,128 manutenção,48 engenharia,112 logística,64 armamentos,32 médico,48 serviço). Transferências não somam efetivo geral. Balanço geral estimativo 1977 = 1209 anterior +768 Lança, pendente conciliação de novas fabricações. Oficina referência 350 (132 industriais,118 manutenção,40 transporte,44 sentinelas,16 especialistas; datas diferentes, não censo atual). Salão serviço27. Mina 384 originais,56 sentinelas incluídas,6 elementais. Estoque histórico minério ferro186t,cobre42t,estanho18t,carvão240t,prata6t,aurífero3t,mithral bruto820kg,adamantina140kg,cristais1250kg, saldo líquido desconhecido. Vale 364 originais ativos,96 avariados,52 incomunicáveis,56 reforços,24 emprestados,396 presentes de referência; 24 disponíveis para retorno, não retornados. Área 2400ha, agricultura680,pasto420,pomar160,floresta960,demais180. Estação hidráulica operacional, 2 capacetes,4 pares botas,3 conjuntos ferramentas,8 recipientes,6 cordas e4 trajes deteriorados. Censo produtivo atualizado pendente. Lança arsenal 7500 peças com 37 mágicas inclusas conforme [1101–1103], 38400 virotes,18600 flechas,96 kits manutenção,42 kits curandeiro,24 balistas,8 catapultas. Tesouraria 12000PO,24000PP,40 gemas50PO, valor equivalente16400PO, 24 lingotes mithral,12 adamantina,24 poções cura,8 cura maior,12 volumes,6 manuais,6 insígnias,1 estandarte,4 chaves. Baraz-Khaz e Thoradin selados, inventários desconhecidos. 39/39 PV CA16 XP3300 provisório. Sem rolagem ou aquisição pessoal. Relatório usa últimos registros de datas diferentes; não censo integral atual. Registro estruturado não substitui íntegra.
