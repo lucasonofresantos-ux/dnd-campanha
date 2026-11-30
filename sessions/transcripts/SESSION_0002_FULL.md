@@ -15980,3 +15980,46 @@ Ela balança a cabeça e volta para o balcão.
 - **Conta pendente:** 12 PC.
 
 **Próxima diligência:** solicitar acompanhamento da Vigília à Iria.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados. Pendências de sincronização anteriores regularizadas, incluindo a correção de auditoria da rolagem de Percepção.
+
+Nenhuma nova rolagem, despesa ou alteração de XP.
+
+## [1492] JOGADOR
+
+- Somos dois malucos ficcionados com detalhes e mapas kkkkkkkkkk, vou a iria pedir um guarda de escolta
+
+## [1493] MESTRE
+
+### Dia 52 — 15h12 | Posto da Vigília
+
+— Finalmente alguém que compreende minha profissão! — responde Ed, rindo.
+
+Você se despede e segue até o posto da Vigília. Iria está junto à mesa de serviço, conferindo os relatórios das patrulhas da manhã. Ao perceber sua chegada, fecha um dos livros.
+
+— Boa tarde, Eron. Soube que esteve bastante ocupado na Intendência. Conseguiu alguma coisa com o Conselho?
+
+Ao ouvir seu pedido de escolta para o levantamento territorial, Iria apoia os cotovelos sobre a mesa.
+
+— Posso verificar a disponibilidade dos meus homens. Se existe uma autorização oficial, podemos acompanhar a equipe para garantir a ordem e evitar conflitos com os confrontantes. Mas preciso saber por quanto tempo e em quais regiões pretendem trabalhar.
+
+Ela pega uma folha de pergaminho.
+
+— Trouxe a autorização do Conselho? E existe alguma ameaça concreta ou você está apenas tomando precauções?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Posto da Vigília, Pouso das Três Fontes, Dia 52, 15h12.
+- **NPCs Presentes e Relação:** Iria — autoridade da Vigília, relação profissional amistosa.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial do Veyra.
+- **Eventos Cruciais Ocorridos:** Solicitado acompanhamento da guarda para o levantamento.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 176 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Crédito com Alda:** 30 PO.
+- **Conta pendente na estalagem:** 12 PC.
