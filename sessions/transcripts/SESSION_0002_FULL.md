@@ -5353,3 +5353,85 @@ A regra oficial de D&D 2024 confirma que o mithral não altera a categoria da ar
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem, troca de equipamento, transferência de unidades ou ordem de fabricação executada. Modelos militares homebrew sem fichas mecânicas completas; composição recomendada, não ordenada. Fabricação de mithral depende de verificação de recursos e requisitos. Estado estruturado anterior e auditorias pendentes.
+
+
+## [1106] JOGADOR
+
+- aceito a recomendação e por favor se tiver uma meia armadura de mithral que possa usar me ajuda muito e veja se eles tem os planos do manto élfico para aumentar a furtividade e o colosso da engenharia não acha meio grande de mais?
+
+## [1107] MESTRE
+
+— Concordo, Guardião. Os Colossos de Engenharia são excelentes para recuperar instalações, mas seu tamanho dificulta a exploração de corredores estreitos e compromete a discrição. Podemos requisitá-los especificamente quando houver necessidade de trabalhos pesados.
+
+## 1. Composição definitiva da escolta
+
+Sugiro substituir os dois Colossos por sentinelas convencionais, mantendo uma escolta equilibrada.
+
+<card gap={3}>
+  {#each [{n:"Guardiões da Fortaleza",v:8,c:"#587caa",d:"Proteção pessoal de elite"},{n:"Bastiões Rúnicos",v:4,c:"#368568",d:"Proteção defensiva pesada"},{n:"Artilheiros Rúnicos",v:4,c:"#ae854c",d:"Cobertura à distância"},{n:"Sentinelas convencionais",v:4,c:"#898989",d:"Reconhecimento e vigilância"}] as r}
+    <box gap={1}>
+      <row align="center">
+        <box flex={1} gap=0>
+          **{r.n}**
+          <caption>{r.d}</caption>
+        </box>
+        <title size="xl">{r.v}</title>
+      </row>
+      <box height={8} background="surface-tertiary" radius="full">
+        <box height={8} background={r.c} width={`${r.v/20*100}%`} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <row>
+    **Total da escolta**
+    <spacer/>
+    <title size="2xl">20</title>
+  </row>
+</card>
+
+— Os Colossos permanecerão disponíveis em Dun-Khazâr. Encaminharei também os projetos dos modelos militares para Khaz-Vardun, para recomposição das unidades transferidas.
+
+## 2. Meia armadura de mithral
+
+— Não encontramos uma meia armadura de mithral pronta nos arsenais da Lança. Entretanto, possuímos matéria-prima e oficinas especializadas. Encaminharei uma solicitação de fabricação a Khaz-Vardun.
+
+<card gap={2}>
+  **Meia armadura de mithral**
+  <caption>Armadura média • Incomum • Sem sintonização</caption>
+  <title size="2xl">CA 17</title>
+  | Propriedade | Benefício |
+  |---|---|
+  | Furtividade | Sem desvantagem |
+  | Conjuração | Permitida |
+  | Treinamento | Compatível com Eron |
+  | CA com escudo +1 | 20 |
+</card>
+
+Pelas regras de fabricação de 2024, o encantamento incomum exige normalmente 10 dias de trabalho e 200 PO em materiais, além da fabricação ou aquisição da armadura-base. A Oficina deverá confirmar sua capacidade de produção. [Fontes consultadas: D&D Beyond Basic Rules 2024 Magic Items e Mithral Half Plate.]
+
+## 3. Manto Élfico
+
+— Consultamos os índices dos manuais militares. Não encontramos um projeto completo desse encantamento em Dun-Khazâr. Encaminharei a consulta aos arquivos da Oficina. Caso não esteja lá, poderemos procurá-lo em Baraz-Khaz.
+
+<card gap={2}>
+  **Manto Élfico — Cloak of Elvenkind**
+  <caption>Item maravilhoso • Incomum • Requer sintonização</caption>
+  - Vantagem nos testes de Furtividade.
+  - Desvantagem nos testes de Percepção realizados para enxergar você.
+  - Não exige espaços de magia para funcionar.
+  <caption>Benefícios condicionados ao uso do capuz. [Fonte: D&D Beyond Cloak of Elvenkind 2024.]</caption>
+</card>
+
+— A combinação da meia armadura de mithral com o Manto Élfico preservaria suas capacidades de infiltração sem sacrificar a proteção.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Dun-Khazâr, Dia 40, 00h20.
+- **NPCs Presentes e Relação:** Sistema Administrativo e escolta, cooperativos.
+- **Linha de Missão Ativa:** Restauração dos Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Escolta mista aceita; composição sem colossos proposta; solicitações de fabricação e pesquisa encaminhadas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem. Ajuste de escolta proposto pelo Mestre, transferência ainda não executada. Nenhum item adquirido ou material consumido. Confirmação da Oficina pendente.
