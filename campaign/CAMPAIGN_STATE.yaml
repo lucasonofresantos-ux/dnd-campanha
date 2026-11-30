@@ -945,3 +945,20 @@ day40_friendship_toast:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+day40_allied_transit_security_reaffirmed:
+  time: "18h00 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allied_transit: authorized_recovered_paths
+  external_access_policy: sealed_camouflaged
+  exterior_surveillance: maintained
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
+  ssyraeth_transport_solution: not_established
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  escort: 20
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
