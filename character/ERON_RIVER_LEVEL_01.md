@@ -740,3 +740,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia52 07h05: 60 barras consignadas a Harlan, recibo em posse de Eron; recebeu 1.000 PO em dez sacos de 100 moedas, recursos territoriais e adiantamento sem juros a deduzir das vendas. Quatro barras continuam na Bolsa Porta-Tudo. Saldo pessoal 29PO2PP2PC inalterado. Nenhum pagamento a Ed ou Intendência realizado, transporte familiar autorizado mas sem despesa efetivada. Turno1451.
+
+
+- Dia52 07h35: café da manhã consumido e quitado a Alda por 2 PP pessoais. Saldo pessoal 29PO0PP2PC. Recursos territoriais 1.000 PO e quatro barras inalterados. Saldo contratual de Ed 294 PO. PV39/39, CA16, slots2/2, inspiração disponível. Turno1457.
