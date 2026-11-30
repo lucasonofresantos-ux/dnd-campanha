@@ -3380,3 +3380,86 @@ Lethárien sorri.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Reações e testemunhos dos NPCs adjudicados pelo Mestre; não constituem confirmação da espécie da serpente ou ausência de dragões. Estado YAML e auditoria de XP pendentes.
+
+## [1037] JOGADOR
+
+- Uma serpente grande me tira o sono e não gosto de lutas sem sentido, e está feito e vocês administram tudo aqui, animais, agricultura, floresta, pecuária... Qualquer coisa podem pedir para falar comigo pelo sistema ou me procurar e já aviso que as vezes me ausento para a cidade por alguns dias. Temos uma aliança e uma amizade então
+
+## [1038] MESTRE
+
+Tharandor estende novamente sua mão de madeira.
+
+— Uma aliança e uma amizade, Eron River. Que ambas durem mais do que nossas próprias vidas.
+
+Lethárien sorri.
+
+— Conversarei com minhas irmãs e com as demais dríades do Vale. Precisaremos conhecer o funcionamento dos construtos agrícolas e estabelecer uma maneira de transmitir nossas orientações ao Sistema Administrativo.
+
+— Quanto à sua ausência, não se preocupe — acrescenta Tharandor. — Administramos estas terras durante gerações sem a presença dos anões. Agora teremos os recursos deles para nos auxiliar. Se surgir alguma questão que ultrapasse nossa autoridade, procuraremos você.
+
+Lethárien olha na direção do reservatório.
+
+— E sobre a serpente, se desejar conhecê-la, posso acompanhá-lo até a margem. Conheço um lugar onde costuma descansar sobre as pedras. Não precisamos entrar na água nem provocá-la.
+
+**Sistema Administrativo — Barak-Zirak**
+
+— Guardião, compreendi sua determinação. Registrarei a delegação administrativa do Vale, preservando as competências militares e a autoridade central do Guardião.
+
+<card gap={3}>
+  <title size="lg">Administração de Barak-Zirak</title>
+  <caption>Estrutura administrativa estabelecida pelo Guardião</caption>
+  <box border radius="md" padding={3} align="center">
+    **Eron River**
+
+    <caption>Guardião dos Seis Caminhos</caption>
+  </box>
+  <box align="center">
+    <icon name="arrow-down" color="secondary"/>
+  </box>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box border radius="md" padding={2} align="center">
+        <icon name="trees" size="2xl" color="#688a50"/>
+        **Tharandor**
+        <caption>Representante dos entes</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box border radius="md" padding={2} align="center">
+        <icon name="sprout" size="2xl" color="#688a50"/>
+        **Lethárien**
+        <caption>Representante provisória das dríades</caption>
+      </box>
+    </grid-item>
+  </grid>
+  <box align="center">
+    <icon name="arrow-down" color="secondary"/>
+  </box>
+  <box border radius="md" padding={3} align="center">
+    **Sistema Administrativo e construtos**
+    <caption>Suporte técnico e execução operacional</caption>
+  </box>
+  <divider/>
+  **Competências compartilhadas**
+
+  {#each ["Agricultura e pomares","Pecuária e manejo animal","Florestas e biodiversidade","Caça sustentável","Irrigação e recursos hídricos","Recuperação ambiental","Produção de alimentos"] as item}
+    <row align="center">
+      <icon name="check-circle" color="success" size="sm"/>
+      <text>{item}</text>
+    </row>
+  {/each}
+  <caption>Segurança militar e controle dos Caminhos permanecem sob autoridade do Guardião. A representação definitiva das dríades aguarda aprovação das demais.</caption>
+</card>
+
+— Dessa maneira, Guardião, a administração cotidiana de Barak-Zirak não dependerá mais exclusivamente de sua presença.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Floresta setentrional de Barak-Zirak, Dia 34, aproximadamente 12h35.
+- **NPCs Presentes e Relação:** Tharandor, Lethárien e dois entes, aliados; vinte sentinelas; Sistema Administrativo.
+- **Linha de Missão Ativa:** Recuperação sustentável do Vale e identificação da serpente.
+- **Eventos Cruciais Ocorridos:** Administração civil e ambiental delegada; aliança reafirmada; oferta de acompanhamento até o reservatório.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. A divisão operacional das competências foi adjudicada pelo Mestre a partir da delegação do jogador; ratificação das dríades e auditoria de XP pendentes.
