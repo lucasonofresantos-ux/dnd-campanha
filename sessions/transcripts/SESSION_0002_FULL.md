@@ -2557,3 +2557,103 @@ Ele olha diretamente para você.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente.
 
 Nenhuma rolagem necessária. Relatos são testemunhos limitados dos NPCs, com informações indiretas e não corroboradas; detalhes narrativos homebrew. Estado YAML e auditorias anteriores pendentes.
+
+## [999] JOGADOR
+
+- Obrigado meu amigos e se precisarem de algo só chamar vou ver Barak-Zirak agora, e vou pedir para que sejam providenciadas mais sentinelas para cá mas não é por medo ou guerra de vocês é para ter um número minimo em casa lugar
+- Sistema os construtors emprestados podem voltar já e as 10 sentinelas me acompanham e por favor pode diminuir a fábricacao dos industriais e começar dos construtora para cada caminho, o salão tem até o número 27 então era para ter pelo menos 27 construtors, foque nisso agora por favor e nos construtora necessários e gostaria que o salão tivesse 50 sentinelas e a mina e a oficina também e mais 20 extras para situaçoes de minha escolta
+
+## [1000] MESTRE
+
+Thar'Gorun concorda.
+
+— Não precisa justificar a presença de seus guardiões de metal, Eron. Uma montanha possui muitos perigos além daqueles que habitam suas pedras. Coordenaremos a segurança com o Sistema.
+
+Gharum despede-se:
+
+— Boa sorte no Vale, meu amigo. Quando retornar, espero que Karak-Mith esteja completamente recuperada.
+
+O Sistema Central registra suas novas determinações.
+
+## Reorganização administrativa e industrial
+
+— Guardião, reduzirei a prioridade da fabricação de unidades industriais, mantendo as 128 existentes em atividade. A produção será direcionada às necessidades específicas de cada Caminho.
+
+### Retorno das unidades emprestadas
+
+| Unidade | Quantidade | Destino |
+|---|---:|---|
+| Construção e manutenção | 20 | Khaz-Vardun |
+| Engenharia rúnica | 2 | Khaz-Vardun |
+| Engenharia estrutural | 2 | Khaz-Vardun |
+| Engenharia elemental | 2 | Khaz-Vardun |
+| Sentinelas | 10 | Escolta do Guardião |
+
+Karak-Mith conservará seus construtos originais e continuará sob a administração de Gharum e Thar'Gorun.
+
+### Meta de segurança
+
+<card gap={3}>
+  {#each [{n:"Salão dos Seis Caminhos",a:0,m:50},{n:"Khaz-Vardun",a:44,m:50},{n:"Karak-Mith",a:56,m:50},{n:"Escolta do Guardião",a:10,m:20}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        **{r.a}/{r.m}**
+      </row>
+      <box height={10} radius="full" background="surface-tertiary">
+        <box height={10} radius="full" background="#368568" width={`${Math.min(100,r.a/r.m*100)}%`}/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Meta mínima de sentinelas</caption>
+      <title size="2xl">170</title>
+    </grid-item>
+    <grid-item>
+      <caption>Novas sentinelas encomendadas</caption>
+      <title size="2xl">66</title>
+    </grid-item>
+  </grid>
+  <caption>As seis sentinelas excedentes da Mina serão preservadas no território. Efetivo projetado após fabricação: 176.</caption>
+</card>
+
+### Recomposição do efetivo do Salão
+
+— Sua observação sobre a unidade UM-027 é pertinente. Entretanto, a existência dessa identificação não comprova, isoladamente, que todas as 27 unidades estiveram simultaneamente operacionais. Consultarei os registros originais para identificar as funções ausentes.
+
+| Efetivo | Quantidade |
+|---|---:|
+| Construtos permanentes existentes | 8 |
+| Novos construtos de serviço encomendados | 19 |
+| Sentinelas encomendadas | 50 |
+| **Efetivo projetado do Salão** | **77** |
+
+— A produção dos demais Caminhos será planejada de acordo com suas necessidades após os respectivos diagnósticos.
+
+## Dia 32 — 15h55 | Caminho de Barak-Zirak
+
+Você retorna ao Salão acompanhado das dez sentinelas. Ao aproximar-se da porta do Vale, percebe inscrições representando espigas de trigo, árvores frutíferas, animais e canais de irrigação.
+
+— Guardião, concluímos a autenticação administrativa de Barak-Zirak. A comunicação foi estabelecida.
+
+Uma segunda voz manifesta-se em anão:
+
+— Aqui Sistema Administrativo de Barak-Zirak. Autoridade do Guardião reconhecida. Bem-vindo ao Caminho do Vale.
+
+— Advertência: os sistemas de controle agrícola apresentam avarias. A vegetação expandiu-se para além dos limites originalmente estabelecidos e existem registros de atividade animal não catalogada.
+
+— O Caminho permanece selado. Estou disponível para apresentar o diagnóstico completo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, diante de Barak-Zirak, Dia 32, 15h55.
+- **NPCs Presentes e Relação:** Dez sentinelas de escolta e sistemas administrativos, cooperativos; Gharum e Thar'Gorun administram Karak-Mith.
+- **Linha de Missão Ativa:** Avaliar Barak-Zirak e recompor os efetivos dos territórios.
+- **Eventos Cruciais Ocorridos:** Retorno de 26 unidades técnicas ordenado; 66 sentinelas e 19 unidades de serviço encomendadas; comunicação com o Vale estabelecida.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente.
+
+Nenhuma rolagem necessária. Quantidades de sentinelas baseadas no último balanço provisório, sujeitas à auditoria; encomendas não equivalem a fabricação concluída. Preservação das seis sentinelas excedentes da Mina e meta de 27 unidades de serviço separadas das sentinelas são interpretações do Mestre. Caminho do Vale selado; acessos exteriores dos complexos recuperados permanecem bloqueados e camuflados. Estado YAML e auditorias anteriores pendentes.
