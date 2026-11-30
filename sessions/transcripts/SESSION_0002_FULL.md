@@ -1551,3 +1551,42 @@ A entidade permanece próxima ao emissor, aparentemente aguardando uma resposta.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
 
 Nenhuma rolagem necessária. Resposta da entidade e capacidade de tradução do sistema adjudicadas pelo Mestre. Estado YAML e auditoria anterior pendentes.
+
+## [963] JOGADOR
+
+- Terran? Porra isso é bem velho então
+- Traduza para mim e avise que a tradução é aproximada
+- Boa tarde eu sou Eron River, hoje o guardião dos 6 caminhos, como posso te chamar e realmente não faço ideia do que aconteceu e do que está acontecendo
+
+## [964] MESTRE
+
+— Afirmativo, Guardião. Informarei que nossa tradução pode apresentar imprecisões.
+
+O Sistema transmite suas palavras em Terran. A entidade permanece em silêncio durante alguns instantes, antes de responder. Sua voz ressoa pelo emissor como pedras sendo arrastadas umas contra as outras.
+
+— Eron... Guardião dos Seis. Faz muito tempo que não escuto esse título. Pode me chamar de **Gharum**.
+
+— Os pequenos seres de metal voltaram a se mover. As águas voltaram a correr pelos canais. Pensei que os filhos da pedra haviam retornado.
+
+Uma breve pausa precede suas próximas palavras.
+
+— Você diz que desconhece o que aconteceu. Então não foi você quem nos aprisionou?
+
+O Sistema Central intervém, falando exclusivamente para você em anão:
+
+— Guardião, a tradução do último termo admite três interpretações: aprisionar, confinar ou impedir o retorno. Recomendo esclarecer a que ele se refere.
+
+Gharum volta a falar:
+
+— Você veio retirar as pedras da montanha, como os antigos, ou veio abrir o caminho para que possamos retornar ao nosso lar?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, barreira profunda, Dia 31, 21h20.
+- **NPCs Presentes e Relação:** Dez sentinelas, dois engenheiros elementais, Sistema Administrativo e Gharum, interlocutor não hostil até o momento.
+- **Linha de Missão Ativa:** Investigar o confinamento das entidades e negociar uma solução.
+- **Eventos Cruciais Ocorridos:** Gharum apresentou-se, reconheceu o título de Guardião e manifestou desejo de retornar ao lar.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
+
+Nenhuma rolagem necessária. Declarações de Gharum ainda não verificadas independentemente; contenção permanece ativa. Estado YAML e auditoria anterior pendentes.
