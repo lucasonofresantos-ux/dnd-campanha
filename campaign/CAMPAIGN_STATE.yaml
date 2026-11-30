@@ -3197,3 +3197,19 @@ day51_provisional_possession_request:
   xp_provisional: 3950
   last_saved_turn: 1411
   transcription_commit: "b0e9a358e9e5f5c38fe130082e457383cbc41620"
+
+
+day51_intendencia_credit_and_gold_payment:
+  time: "13h56"
+  scene: "Intendência do Pouso das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "Intendente"]
+  credit: "Reputação favorável pela obra da estrada permite início sem adiantamento; não há saldo de crédito monetário estabelecido. Primeiro pagamento de 30 PO prorrogado do Dia56 para Dia58."
+  accepted_payment: "Moedas; barras ou lingotes de ouro mediante pesagem, avaliação de pureza e procedência legítima. Pedras preciosas condicionadas à avaliação independente e autorização da tesouraria; não há avaliador permanente na Intendência. Condições administrativas homebrew adjudicadas pelo Mestre."
+  status: "Intendente autoriza início da tramitação hoje; resposta do Conselho e posse provisória ainda pendentes. Nenhum pagamento, aquisição ou licença concluída."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1413
+  transcription_commit: "0c6df00d9777d336d7950a0b00d2e8e0a6925996"
