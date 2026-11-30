@@ -785,3 +785,14 @@ day40_deep_gallery_inscription:
   passage_entered: false
   observation_post_verified: false
   guide: Ssyraeth
+
+day40_observation_post_iv:
+  time: "15h27"
+  scene: "Posto de Observação IV, Barak-Zirak, na água diante da escadaria"
+  guide_location: "Ssyraeth aguarda na morada"
+  gallery_distance_m_approx: 130
+  check: {skill: Perception, expression: "1d20+7", face: 5, kept_indices: [0], total: 12, executor: "Python via container.exec", script_blob: d35af70119bf684ea055619bb10678a1c4b03bbb}
+  observed: ["Câmara parcialmente inundada", "Escadaria para plataforma seca", "Placa Posto de Observação IV — monitoramento hidrológico", "Porta metálica entreaberta", "Bancada de instrumentos", "Tubulações"]
+  platform_entered: false
+  other_posts_confirmed: false
+  prior_inscription_roll_audit: "Não verificada; tradução canônica preservada"
