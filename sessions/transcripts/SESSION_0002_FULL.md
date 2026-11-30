@@ -11053,3 +11053,42 @@ Ele toma mais um pouco da cerveja.
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária. Armas e aljava continuam na relva. Nenhuma nova autorização de acesso ou retirada de estoque.
+
+
+## [1278] JOGADOR
+
+- é possivel fechar as passagens mas não quero que isso aconteça novamente, e agradeço a ajuda, e muito, mas tenho tempo tambem, este lugar este vazio por milenios, vamos devagar que tudo da certo, não tem necessidade de se afobar e que bom que gostou da cerveja e em relação as amizades eu gosto de novas amizades, é sempre bom ter amigos e aliados, e não ligue o sistema em relação a escolta e segurança os anões daqui ja tiverem problema com dragões uma vez
+
+## [1279] MESTRE
+
+## Dia 50 — 13h54 | Barak-Zirak
+
+— Milênios de silêncio... Realmente, alguns anos de trabalho não são nada diante disso — responde Vaeltharion. — E não guardo ressentimento contra suas sentinelas. Se eu encontrasse vinte criaturas armadas diante de minha morada, também tomaria precauções.
+
+Ele recolhe um peixe com as mandíbulas e o engole. Ao ouvir sobre os antigos conflitos, ergue novamente a cabeça.
+
+— Mas agora despertou minha curiosidade. Os anões daqui enfrentaram dragões? Sabe de que espécie eram?
+
+Gharum olha para Vaeltharion.
+
+— Espero que não fossem parentes seus.
+
+O dragão solta uma gargalhada.
+
+— Gharum, tenho parentes cuja companhia nem eu suportaria! Ser da mesma espécie não significa compartilhar das mesmas ambições.
+
+Lethárien sorri por cima de sua taça. A brisa volta a agitar as folhas junto à margem, e Vaeltharion acomoda as asas contra o corpo, interessado em ouvir a história dos antigos anões.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h54.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth, amigos e aliados; Sistema Central; escolta recuada; Vaeltharion, vizinho cordial.
+- **Linha de Missão Ativa:** Restauração gradual de Thûn-Khazad, reunião da família e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron reafirma a intenção de preservar os Caminhos abertos e avançar sem pressa; Vaeltharion demonstra interesse na história dos conflitos entre anões e dragões.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária. Armas e aljava ainda na relva. Nenhuma retirada adicional dos estoques.
