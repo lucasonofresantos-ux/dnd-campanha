@@ -5730,3 +5730,39 @@ Tharandor volta-se para você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Horário de chegada e reunião adjudicados pelo Mestre. Nenhum novo acordo formal estabelecido.
+
+
+## [1126] JOGADOR
+
+- Claro podem conversar a vontade se alguém quiser visitar uns aos outros podem ir, sem problema, e esse lugar é lindo
+
+## [1127] MESTRE
+
+Lethárien sorri, contemplando as árvores próximas ao reservatório.
+
+— E ficará ainda mais bonito, Eron. Muitas plantas estão voltando a florescer agora que as antigas correntes de irrigação foram restauradas.
+
+Tharandor aproxima-se de Thar'Gorun.
+
+— Gostaria de conhecer sua montanha. As raízes e as pedras possuem uma relação mais profunda do que muitos imaginam. Talvez possamos compartilhar conhecimentos sobre a fertilidade do solo.
+
+— Será bem recebido — responde o elemental.
+
+Gharum acomoda-se sobre uma grande rocha à margem do lago e começa a conversar com Ssyraeth sobre as águas subterrâneas. O Sistema mantém a tradução entre todos.
+
+Uma brisa suave percorre o Vale. Ao longe, construtos trabalham nos cercamentos, algumas aves sobrevoam os campos e pequenos cardumes movimentam-se nas águas cristalinas.
+
+Lethárien volta-se para você:
+
+— Eron, você passa tanto tempo restaurando estes lugares que raramente desfruta deles. Por que não almoça conosco hoje? Podemos preparar algo com os frutos do Vale.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 11h15.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth, amigos e aliados; escolta especializada.
+- **Linha de Missão Ativa:** Integração territorial e diagnóstico de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Visitas recíprocas autorizadas entre os aliados; intercâmbio de conhecimentos iniciado; convite para almoço.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Visitas futuras ainda não realizadas; deslocamentos sujeitos às condições físicas e de segurança dos Caminhos. Almoço ainda não aceito.
