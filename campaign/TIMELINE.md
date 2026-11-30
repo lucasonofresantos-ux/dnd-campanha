@@ -915,3 +915,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 12h16 — Estalagem:** Eron pergunta a Harlan sobre entrega do presente a Gruner, transporte discreto de pessoas de Valdreon e comissão para venda confidencial de metais e gemas. Harlan confirma despacho, não entrega; oferece transporte com escolta, aguardando número de passageiros e bagagem. Comissões propostas: metais comuns 5%, ouro/prata/platina 7%, gemas 8%, metais raros 10%; despesas extraordinárias separadas mediante aprovação e procedência legítima exigida. Nenhum contrato ou transferência. Turnos 1388–1389.
+
+
+- **Dia 51, 12h18 — Estalagem:** Eron informa a Harlan que pretende transportar cerca de sete pessoas, pouca bagagem salvo ferramentas de Gruner, e vender mercadorias de valor entre 1.000 e 10.000 PO. Harlan estima transporte em 250 PO (duas carroças, quatro cavalos, dois condutores, quatro guardas), sujeito a confirmação, e propõe comissão única de 6% condicionada à avaliação, despesas extraordinárias à parte e parceria permanente. Nenhuma contratação ou despesa. Turnos 1390–1391.
