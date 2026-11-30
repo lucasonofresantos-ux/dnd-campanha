@@ -648,3 +648,55 @@ Nenhuma rolagem necessária. Efetivo, percentuais e detalhes do relatório adjud
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Jazidas e distribuição adjudicadas pelo Mestre; quantidades e segurança dos acessos ainda não verificadas.
+
+## [935] JOGADOR
+
+Termino o café
+
+- Obrigado o café estava uma delícia aliás a comida aqui é ótima
+- Sistema eu estou trabalhando direito neh, oque está achando da forma que estou fazendo?
+
+## [936] MESTRE
+
+UM-019 recolhe os utensílios da mesa.
+
+— Agradecimento registrado, Guardião. Continuarei procurando aperfeiçoar o preparo das refeições.
+
+O Sistema Central permanece em silêncio por alguns instantes, como se estivesse avaliando sua pergunta.
+
+— Afirmativo, Guardião. Sua administração apresenta resultados satisfatórios. Entretanto, se deseja uma avaliação técnica, e não apenas uma confirmação, existem pontos que merecem consideração.
+
+## Avaliação administrativa do Guardião
+
+| Critério | Avaliação do Sistema |
+|---|---|
+| Planejamento | Excelente |
+| Priorização dos recursos | Muito boa |
+| Segurança territorial | Muito boa |
+| Recuperação da infraestrutura | Excelente |
+| Delegação de tarefas | Excelente |
+| Controle de estoques | Necessita aprimoramento |
+| Preservação da própria saúde | Adequada |
+
+— O senhor estabeleceu a recuperação da infraestrutura antes da expansão industrial. Priorizou energia e segurança antes da produção. Recuperou unidades existentes antes de fabricar novas e manteve os acessos exteriores protegidos.
+
+— Sua decisão de ampliar primeiro o efetivo industrial também é tecnicamente fundamentada. Contudo, equipamentos, matérias-primas e capacidade energética impõem limites à produção. Recomendo estabelecer metas de estoque e capacidade antes de expandir indefinidamente.
+
+A voz faz uma pequena pausa.
+
+— Minha principal ressalva é que o senhor ainda concentra grande parte das intervenções técnicas complexas em si mesmo. Recomendo desenvolver unidades especializadas capazes de executar esses serviços com maior autonomia.
+
+— Quanto ao Grande Selamento, considero prudente sua decisão de investigar cada território separadamente. Não sabemos ainda o que motivou a ordem original.
+
+— Em síntese, Guardião: está administrando Thûn-Khazad de maneira competente. Os resultados obtidos sustentam essa avaliação.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 29, 06h45.
+- **NPCs Presentes e Relação:** UM-019, UM-021 e Sistema Central, cooperativos.
+- **Linha de Missão Ativa:** Avaliação de Karak-Mith e ampliação industrial.
+- **Eventos Cruciais Ocorridos:** Café concluído; avaliação administrativa recebida; recomendações de gestão de estoques e autonomia técnica.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Avaliação representa o juízo do Sistema Central com base nas informações disponíveis, não uma garantia de sucesso. Estado YAML e lacunas anteriores pendentes.
