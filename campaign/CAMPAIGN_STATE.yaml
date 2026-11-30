@@ -3279,3 +3279,23 @@ day51_administrative_boundaries_investigation:
   xp_provisional: 3950
   last_saved_turn: 1421
   transcription_commit: "57fcd841147086a56ef207c37585ab3cc6c46c70"
+
+
+day51_territorial_mineral_archive_checks:
+  time: "17h25"
+  scene: "Arquivo da Intendência"
+  present: ["Ed Harren", "Maela Voss"]
+  checks:
+    - {task: "concessões minerais", expression: "2d20kh1+6", rolls: [3,7], kept_index: 1, subtotal: 13, guidance: 1, total: 14, dc: 15, success: false}
+    - {task: "registros territoriais", expression: "2d20kh1+6", rolls: [13,13], kept_index: 0, subtotal: 19, guidance: 4, total: 23, dc: 16, success: true}
+  roll_source: "container.exec Python, quatro expressões executadas, git hash-object d35af70119bf684ea055619bb10678a1c4b03bbb conferido."
+  findings: "Índice mineral incompleto, antigas autorizações de prospecção sem cobertura do Veyra determinada. Cópia administrativa do ato de alteração de limites confirma competência do Conselho das Três Fontes sobre Monte Veyra e terras altas imediatamente adjacentes; propriedade e disponibilidade ainda pendentes. Maela separa referências. Arquivo fecha às 18h; Ed propõe localizar processos individuais."
+  audit_correction: "Turno 1421: Orientação 2 não teve execução Python comprovada, ao contrário do registro anterior. Dado natural 18 informado pelo jogador +6 =24 suficiente; narrativa preservada sem rerrolagem. Correção anexada ao log."
+  adjudication: "Vantagem pela colaboração de Ed, CDs15 e16, tempo, resultados documentais e horário de fechamento definidos pelo Mestre. Sem XP adicional nesta etapa, sem gasto ou alteração de condições."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: true
+  xp_provisional: 3950
+  last_saved_turn: 1423
+  transcription_commit: "cc3c45882fc49c9fdadf86aaab4bccaeded777c2"
