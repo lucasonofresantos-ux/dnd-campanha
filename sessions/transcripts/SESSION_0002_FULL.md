@@ -13372,3 +13372,68 @@ Ed olha para você com curiosidade.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 156 PO, 7 PP e 2 PC.
 - **Conta pendente:** 3 PP e 4 PC.
+
+
+## [1378] JOGADOR
+
+- estou calculando quanto gastaria mas vou querer todos os direitos sobre a serra e o Veyra e seria a detalhada, só preciso de uns dias para conseguir o dinheiro, e quanto sairia a consultoria para a parte documental?
+
+## [1379] MESTRE
+
+### Dia 51 — 11h57 | Estalagem de Alda
+
+Ed abandona a caneca e pega uma folha limpa de pergaminho.
+
+— Nesse caso, estamos falando de algo consideravelmente maior do que um simples levantamento cartográfico. Precisaremos instruir um pedido de reconhecimento territorial, incluindo os direitos sobre o subsolo e os recursos naturais.
+
+Ele começa a escrever.
+
+**Proposta preliminar — Serra do Veyra**
+
+| Serviço | Valor |
+|---|---:|
+| Levantamento territorial detalhado | 320 PO |
+| Pesquisa de títulos e concessões existentes | 25 PO |
+| Elaboração de documentos e memoriais territoriais | 30 PO |
+| Instrução dos pedidos de direitos minerais e florestais | 25 PO |
+| Acompanhamento administrativo | 20 PO |
+| **Total** | **420 PO** |
+
+Levantamento técnico
+
+320 PO
+
+Consultoria documental completa
+
+100 PO
+
+Prazo técnico estimado: 60–90 dias. Prazo administrativo indeterminado.
+
+— Isso não inclui o valor de aquisição das terras, taxas oficiais ou eventuais indenizações. Também não posso garantir que todos os direitos estejam disponíveis antes de consultar os registros.
+
+— Minha sugestão seria solicitar expressamente os seguintes direitos:
+
+- Domínio territorial da superfície.
+- Exploração mineral e domínio do subsolo, quando juridicamente concedidos.
+- Aproveitamento dos recursos florestais e hídricos.
+- Construção de estradas, edificações e instalações.
+- Controle de acesso às propriedades, respeitando caminhos públicos e servidões existentes.
+
+Ed dobra o pergaminho e entrega a você.
+
+— Não precisa conseguir todo o dinheiro imediatamente. Aceito um adiantamento de 30%, ou seja, **126 peças de ouro**, e o restante conforme avançarmos.
+
+— Mas confesso que estou curioso. O que pretende fazer com uma serra inteira?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 11h57.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — potencial prestador de serviços.
+- **Missão Ativa:** Regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Proposta técnica e documental de 420 PO recebida.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 156 PO, 7 PP e 2 PC.
+- **Conta pendente:** 3 PP e 4 PC.
