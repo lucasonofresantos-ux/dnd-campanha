@@ -13495,3 +13495,38 @@ Ele olha para sua tigela de ensopado.
 - **Patrimônio pessoal:** 30 PO, 7 PP e 2 PC.
 - **Saldo contratual:** 294 PO.
 - **Conta do almoço:** 3 PP e 4 PC, pendente.
+
+
+## [1382] JOGADOR
+
+- E claro sigilo meu amigo e eu pago os custos de hospedagem e comida do pessoal mas como falei me dá alguns dias para levantar o restante do pagamento
+
+## [1383] MESTRE
+
+### Dia 51 — 12h00 | Estalagem de Alda
+
+Ed estende a mão para selar o acordo.
+
+— Naturalmente, meu amigo. Os mapas, as medições e os documentos produzidos para você serão confidenciais. Meus ajudantes também serão instruídos a manter sigilo. Apenas divulgaremos aquilo que for legalmente necessário para o registro das terras.
+
+— Quanto à alimentação e à hospedagem, podemos descontar essas despesas do saldo contratual, para que não pague duas vezes pelos mesmos custos. Guardarei todos os recibos.
+
+Ele guarda as moedas em sua bolsa.
+
+— Não se preocupe com o restante por enquanto. O adiantamento é suficiente para iniciar os trabalhos. Temos bastante documentação para consultar antes de mobilizar uma equipe de campo.
+
+— Assim que terminar de comer, vamos conversar com Iria. Quero descobrir até onde se estende a jurisdição das Três Fontes.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 12h00.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo contratado.
+- **Missão Ativa:** Regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Acordo de confidencialidade e prestação de contas com Ed.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 30 PO, 7 PP e 2 PC.
+- **Saldo contratual:** 294 PO.
+- **Conta do almoço:** 3 PP e 4 PC, pendente.
