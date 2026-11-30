@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1282] JOGADOR — curiosidade sobre sopro e voo."
-  last_saved_dm_turn: "[1283] MESTRE — Vaeltharion oferece demonstração e voo."
+  last_saved_player_turn: "[1284] JOGADOR — aceita demonstração e voo."
+  last_saved_dm_turn: "[1285] MESTRE — demonstração e primeiro voo."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2151,3 +2151,19 @@ day50_vaeltharion_breath_and_flight:
   next_meal: "15h00"
   last_saved_turn: 1283
   transcription_commit: "b4604ed112ce29c37d52d2ba1644e396ce431095"
+
+
+day50_vaeltharion_first_flight:
+  time: "14h08"
+  scene: "Espaço aéreo de Barak-Zirak"
+  demonstration: {time: "14h00", location: "Afloramento rochoso sem vegetação, afastado das águas", breath: "Relâmpagos", effect: "Marca escurecida e fragmentos desprendidos; nenhum alvo vivo ou dano a instalações", repulsion_used: false}
+  flight: {passenger: "Eron River", mount: "Vaeltharion", height_m_approx: 100, status: "Em voo planado tranquilo sobre o Vale"}
+  allies: "Tharandor, Lethárien, Ssyraeth, Gharum, Thar’Gorun, Sistema e escolta junto ao reservatório."
+  equipment: "Armas e aljava de Eron junto ao reservatório; não recuperadas."
+  adjudication: "Aceitação explícita do voo interpretada como consentimento para embarque e início; local, horário e altura definidos pelo Mestre. Sem teste por ausência de risco incerto relevante no trecho inicial. Nenhum gasto adicional de estoque."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  next_meal: "15h00"
+  last_saved_turn: 1285
+  transcription_commit: "03f45e2f8766cdbfa9b407d27a229515328734f7"
