@@ -3933,3 +3933,24 @@ day52_tavern_banter:
   dice_rolled: false
   last_saved_turn: 1491
   transcription_commit: "7f89741a40a8735a43564a42a1018b5012f01bb4"
+
+
+day52_guard_escort_request:
+  time: "15h12"
+  scene: "Posto da Vigília, Pouso das Três Fontes"
+  present: ["Iria"]
+  activity: "Eron saiu da estalagem e solicitou escolta a Iria. Ela pede autorização do Conselho, duração, regiões e se há ameaça concreta; disponibilidade ainda será verificada. Nenhum guarda designado."
+  council_status: "Posse provisória, reserva e levantamento deferidos; aquisição definitiva pendente."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 176
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1493
+  transcription_commit: "9f7e714148bc46b9a29416ab8124af4801252718"
