@@ -268,3 +268,5 @@
 - [540] Dia12 17h15. Eron chega ao posto da Vigília. Iria apresenta ocorrência três semanas antes do caso Neral: outro comerciante, quatro caixas recebidas, uma ausente pela manhã, fechadura íntegra. Encarregado declarou que carreteiro sem nome retornou após fechar para acertar uma conta. Iria pergunta se Tavin relatou origem ou data da dívida; detalhes não registrados. Vínculo entre casos incerto.
 
 - [542] Dia12 17h17. Eron confirma que não perguntou sobre a origem/data da dívida e oferece verificar. Iria pede ouvir Tavin sem antecipar registro anterior, colher data, motivo, palavras e eventuais testemunhas. Sugere depósito de Neral e Lessa; paradeiro não confirmado. Eron permanece no posto.
+
+- [1190–1191] Dia40 18h40 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Conversa informal com aliados à margem do reservatório de Barak-Zirak; relato da infância de Eron e pergunta de Ssyraeth. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

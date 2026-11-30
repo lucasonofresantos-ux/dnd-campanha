@@ -1067,3 +1067,19 @@ day40_allied_stories:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day40_childhood_stories:
+  time: "18h40 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  player_account: "Criado por anões, goblins e um elfo noturno; relata ter apanhado dos quatro em momentos diferentes de um mesmo dia durante a infância."
+  ssyraeth_asks_details: true
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed

@@ -668,3 +668,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia40 10h00 — Descanso longo concluído. Censo narrativo 2183 operacionais; inventários consolidados, 1054 gemas (correção aritmética), valor 134600 PO, alimentos 16014 kg, materiais brutos 542424 kg.
 - Dia40 10h20–11h15 — Visita à Mina, formação cristalina apresentada, estudo autorizado sem destruir veio principal; pulso do Saber responde parcialmente, permanece selado. Gharum e Thar'Gorun visitam Vale; intercâmbio e visitas recíprocas autorizados.
 - Dia40 12h00–14h30 — Almoço com aliados; montarias observadas sem domesticação; preparação de mergulho. Sintonização do capacete concluída após autorização do jogador; mergulho ainda não iniciado.
+
+- Dia40 18h40 aproximado [1190–1191] — À margem do reservatório, Eron relata ter sido criado por anões, goblins e um elfo noturno; conta ter apanhado dos quatro em momentos diferentes de um mesmo dia. Aliados reagem com humor, Ssyraeth pergunta pelas travessuras. Nenhuma rolagem, alteração mecânica ou descanso concluído.

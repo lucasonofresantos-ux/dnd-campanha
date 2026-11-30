@@ -7130,3 +7130,42 @@ Ssyraeth ergue a cabeça.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem. Relatos pessoais dos NPCs criados para a cena; nenhum novo fato sobre o Selamento confirmado. Nenhuma poção consumida ou retirada do estoque. Descanso informal, sem descanso curto ou longo concluído.
+
+
+## [1190] JOGADOR
+
+- Não cresci só entre anões, fui criado por anões, goblins e elfos... Elfo noturno singular, foi bom eu aprontava muito sempre levava uma surra e por razão teve um dia que apanhei dos 4 em períodos diferentes do mesmo dia kkkkkkkkkk
+
+## [1191] MESTRE
+
+Ssyraeth solta uma gargalhada, agitando a cauda na água. Lethárien leva a mão à boca, tentando conter o riso.
+
+— Quatro vezes no mesmo dia?! — exclama Gharum. — Pelas profundezas da terra, Eron! Nem os aprendizes mais desastrados das antigas forjas conseguiam tamanha façanha!
+
+Thar'Gorun olha para Gharum.
+
+— Pelo menos agora sabemos de onde vem a resistência dele.
+
+— E a teimosia — acrescenta Tharandor, com um sorriso discreto.
+
+Lethárien acomoda-se sobre a relva, demonstrando curiosidade.
+
+— Anões, goblins e um elfo noturno criando juntos uma criança humana... Uma família bastante incomum, Eron.
+
+Ssyraeth repousa a cabeça junto à margem, olhando diretamente para você.
+
+— Mas agora você precisa contar! O que conseguiu aprontar para apanhar dos quatro no mesmo dia? Foi uma única travessura ou você teve quatro ideias ruins diferentes?
+
+Gharum volta a gargalhar.
+
+— Aposto que foram quatro ideias ruins!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 18h40.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron compartilha lembranças de sua infância e de sua criação entre diferentes povos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica indisponível.
