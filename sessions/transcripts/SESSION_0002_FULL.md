@@ -10317,3 +10317,62 @@ Os presentes aguardam sua resposta.
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária.
+
+
+## [1246] JOGADOR
+
+- Ah eu hoje quero uma cerveja e comemorar que os seis caminhos finalmente estão ativos, as ordens de fabricação ficam por conta de vocês e sim que seja respeitada a capacidade da montanha de extrair os minérios, aliás se precisar parar pode parar tem muito minério bruto para processar e também pedras preciosas para catálogar só a plantinha que precisamos de uma fonte e claro dentro dos limites ou até um pouco abaixo da capacidade de regeneração, temos mais riqueza que maioria dos reinos, e pelo jeito os caminhos caíram por sabotagem pelo que tudo indica, trabalho interno, mas não tenho provas ainda, o lado bom de 3000 anos parado é que quem sabotou ou fazia parte de uma conspiração já morreu ou deixou de existir nesse tempo
+
+## [1247] MESTRE
+
+## Dia 50 — 13h10 | Barak-Zirak
+
+— Cerveja! Finalmente uma ordem que não envolve consertar alguma coisa! — exclama Gharum, arrancando uma risada de Lethárien.
+
+Um construto de serviço traz uma jarra de cerveja de cevada, fresca e de espuma abundante, e coloca uma caneca cheia diante de você.
+
+— Aos Seis Caminhos! — brinda Lethárien.
+
+O administrador de Khaz-Vardun inclina a cabeça.
+
+— Assumiremos as prioridades de fabricação em conjunto com os demais administradores. Manutenção, reposição de equipamentos e necessidades produtivas terão precedência. Comunicaremos ao senhor as decisões de maior impacto.
+
+Gharum bate de leve a mão sobre a mesa.
+
+— Quanto à montanha, pode ficar tranquilo. Se os veios precisarem descansar, descansaremos. Temos bastante minério para beneficiar e pedras para examinar.
+
+— Duas das seis amostras já apresentaram vestígios de platina — acrescenta Thar'Gorun. — Agora precisamos encontrar uma concentração que justifique a extração. Não abriremos galerias desnecessariamente.
+
+O Sistema Central registra suas determinações. A extração deverá permanecer abaixo da capacidade de regeneração sempre que possível, com liberdade para suspender os trabalhos. Os estoques brutos serão aproveitados e as pedras preciosas catalogadas.
+
+Quando você menciona a possível sabotagem, Tharandor permanece em silêncio por alguns instantes.
+
+— Três mil anos são muito tempo para os homens e mesmo para os anões, Eron. Mas não para todas as criaturas deste mundo.
+
+Ssyraeth concorda.
+
+— Mesmo que os responsáveis estejam mortos, aquilo que fizeram pode permanecer. Não sabemos ainda o que aconteceu com os antigos habitantes.
+
+O administrador de Baraz-Khaz acrescenta:
+
+— Temos indícios de intervenções nas matrizes anteriores ao Selamento, mas ainda não podemos distinguir uma sabotagem deliberada de uma tentativa malsucedida de corrigir um problema. Continuaremos investigando.
+
+Gharum olha para os demais e depois para você.
+
+— Mas hoje podemos comemorar. Amanhã ainda haverá pedras para virar e mistérios para resolver.
+
+O vento agita as folhas das árvores junto ao reservatório. A cerveja está diante de você, e seus amigos permanecem reunidos à mesa.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h10.
+- **NPCs Presentes e Relação:** Seis administradores, Sistema Central, Gharum, Thar'Gorun, Tharandor, Lethárien, Ssyraeth e escolta; relações cooperativas.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Prioridades de fabricação delegadas; extração sustentável reafirmada; beneficiamento dos minérios e catalogação das gemas autorizados; celebração iniciada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária. Uma caneca servida, ainda não consumida. Interpretei “plantinha” como “platina”, conforme as ordens anteriores. A sabotagem e o destino dos possíveis responsáveis permanecem hipóteses, não fatos comprovados.
