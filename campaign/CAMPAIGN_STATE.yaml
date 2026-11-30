@@ -3508,3 +3508,23 @@ day52_harlan_gold_appraisal_advance_offer:
   dice_rolled: false
   last_saved_turn: 1449
   transcription_commit: "ee29b7dfd69a08a9e07a48686ee86993bf03e05a"
+
+
+day52_harlan_consignment_and_family_transport:
+  time: "07h05"
+  scene: "Armazém de Harlan"
+  present: ["Harlan"]
+  consignment: {bars: 60, nominal_gp: 15000, commission_percent: 6, commission_estimated_gp: 900, receipt_received: true, custody: "Harlan", sales_completed_gp: 0}
+  advance: {gp: 1000, paid: true, interest: 0, additional_commission: 0, deduction_from_future_sales: true, custody: "Eron"}
+  projected_remaining_gp: 13100
+  family_transport: {authorized: true, expense_authority: "necessário para transporte da família, com registro de despesas", preliminary_estimate_gp: 250, contracted: false, expenses_paid_gp: 0, projected_remaining_after_transport_gp: 12850, passenger_consent_pending: true}
+  remaining_bars_with_eron: 4
+  territorial_cash_with_eron_gp: 1000
+  personal_money: {gold: 29, silver: 2, copper: 2}
+  next_appointment: "Intendência 08h00"
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1451
+  transcription_commit: "af58c0c20d4cdcdc4e532dbc8da35731845ccfa8"
