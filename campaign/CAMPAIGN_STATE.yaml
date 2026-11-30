@@ -3248,3 +3248,19 @@ day51_gold_assay_appointment:
   xp_provisional: 3950
   last_saved_turn: 1417
   transcription_commit: "109c06a24ea55c9e46d5fc647763c1b4e5809617"
+
+
+day51_territorial_index_review:
+  time: "15h10"
+  scene: "Arquivo da Intendência do Pouso das Três Fontes"
+  present: ["Ed Harren", "Maela Voss"]
+  preliminary_findings: "Monte Veyra aparece como referência territorial sem título individualizado localizado neste índice; terras altas predominantemente comuns; ocupações particulares nas encostas inferiores a conferir; nenhuma concessão mineral específica do monte localizada nesta primeira consulta; referências a caminhos de caça e coleta sem delimitação precisa."
+  caveat: "Consulta inicial não comprova ausência de direitos; arquivos antigos e de outras localidades ainda pendentes. Elementos documentais e tempo adjudicados pelo Mestre no cenário homebrew."
+  pending_check: "Investigação INT 1d20+6, Orientação opcional, para auxiliar Ed a comparar mapas e limites administrativos. Aguardando rolagem ou autorização; pesquisa ordinária continua independentemente do teste."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1419
+  transcription_commit: "6a4faf27d1fd0a8593a00d7c6701813f09fe4b0f"
