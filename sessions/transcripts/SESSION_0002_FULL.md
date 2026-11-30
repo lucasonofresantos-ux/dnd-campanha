@@ -3916,3 +3916,36 @@ A serpente movimenta suavemente a cauda.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Ssyraeth não conhece meios de conceder respiração aquática; nenhum efeito mágico aplicado. Disponibilidade de equipamentos e acesso terrestre ainda desconhecida. Horário e reação adjudicados pelo Mestre. Estado YAML, log de dados e auditoria de XP pendentes.
+
+## [1059] JOGADOR
+
+- Você por acaso consegue fazer uma bola de ar de baixo da água e manter ela?
+
+## [1060] MESTRE
+
+Ssyraeth inclina a cabeça, considerando sua pergunta.
+
+— Uma bolsa de ar? Já vi bolhas ficarem presas sob as pedras, mas nunca tentei criar uma.
+
+A serpente mergulha e, alguns instantes depois, retorna à superfície.
+
+— Consigo deslocar a água com meu corpo, mas não consigo impedir que ela volte a ocupar o espaço. Não possuo esse domínio sobre as águas.
+
+O Sistema Administrativo intervém:
+
+— Guardião, uma câmara de ar portátil ou um artefato de respiração aquática seriam alternativas. Entretanto, ainda precisamos verificar a disponibilidade desses recursos.
+
+Ssyraeth acrescenta:
+
+— Nas profundezas existem algumas cavidades onde há ar. Posso mostrar onde ficam, mas não sei se esse ar é adequado para você respirar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h36.
+- **NPCs Presentes e Relação:** Ssyraeth e Lethárien (aliadas); vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Investigação da instalação submersa.
+- **Eventos Cruciais Ocorridos:** Ssyraeth declara não conseguir manter bolhas de ar; relata cavidades subaquáticas com ar de qualidade desconhecida.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Capacidades declaradas e cavidades adjudicadas pelo Mestre; segurança e equipamentos não confirmados. Estado YAML, log de dados e auditoria de XP pendentes.
