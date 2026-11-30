@@ -726,3 +726,5 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - **Dia 51, 12h14 — Atualização financeira (turnos 1386–1387):** saldo anterior 30 PO, 7 PP e 2 PC; almoço 3 PP e 4 PC, recado a Harlan 1 PO. Saldo pessoal atualizado: **29 PO, 3 PP e 8 PC**. Contrato de Ed: 126 PO já pagos, 294 PO a pagar; sem novo compromisso de transporte. PV 39/39, CA 16, XP provisórios 3950/6500.
+
+- Dia51 18h15, turno1431: pagamento de quatro cervejas (16 PC); saldo pessoal 29 PO, 2 PP, 2 PC. Nenhum quarto contratado, nenhuma alteração de PV, magias, XP ou condições.
