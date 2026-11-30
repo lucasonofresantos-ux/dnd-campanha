@@ -2801,3 +2801,18 @@ day51_durnak_discreet_assistance:
   xp_provisional: 3950
   last_saved_turn: 1363
   transcription_commit: "6bd787357ab7af5f309731c7780a527feefd9312"
+
+
+day51_durnak_six_territories_disclosure:
+  time: "10h00"
+  scene: "Sala reservada da ferraria de Durnak"
+  disclosure: "Eron informa recuperação do Vale, operação e extração da Mina, atividade da Oficina, sentinelas da Lança, Porto pronto para abrir e conhecimento preservado no Saber. Relata hipótese de sabotagem interna e fechamento decretado; causa não comprovada. Pretende levar Durnak quando possível e recrutar pessoas de confiança; adia revelar o Salão a Alda e Iria."
+  durnak: "Impressionado, aconselha selecionar colaboradores pelo caráter, concorda com adiar revelações e oferece apoio como ferreiro, conselheiro e amigo. Sugere investigar discretamente origem do mithral com Garrick e registros territoriais."
+  offer_status: "Aguarda aceitação específica; nenhuma diligência iniciada. Visita prometida para ocasião futura, sem data ou acesso concedido."
+  confidentiality: "Juramento pessoal vigente; Alda e Iria não foram informadas."
+  combat: false
+  dice_rolled: false
+  money: {gold: 153, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1365
+  transcription_commit: "6efbcc579669fd2d1e143e82769d40f3460f2b48"
