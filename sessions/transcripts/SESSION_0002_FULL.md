@@ -15838,3 +15838,54 @@ Alda coloca três canecas sobre a mesa.
 - **Crédito com Alda:** 30 PO.
 
 **Início previsto do levantamento:** Dia 53, às 06h00.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+O prazo de 120 dias e as condições administrativas foram estabelecidos pelo Mestre conforme a legislação fictícia de Avenhar. Os reparos não exigiram rolagem. Nenhum gasto adicional, espaço de magia consumido ou alteração de XP.
+
+## [1486] JOGADOR
+
+- uma noticia boa, 120 dias para o perimetro da e sobra, e uma rodada de cerveja por favor
+
+role percepção para o salão
+
+## [1487] MESTRE
+
+### Dia 52 — 14h55 | Estalagem de Alda
+
+— Agora sim temos algo para comemorar! — responde Ed. — Cento e vinte dias são mais que suficientes para o perímetro, desde que não encontremos grandes dificuldades com os confrontantes.
+
+Alda enche as três canecas.
+
+— Ao futuro proprietário de uma montanha inteira!
+
+Ed ergue sua caneca.
+
+— E aos mapas que não dão vontade de arrancar os olhos!
+
+**Teste de Percepção — salão da estalagem**
+
+1d20 + 7 — Percepção
+12
+Natural 5 + modificador 7
+
+Ao observar discretamente o salão, você identifica dois trabalhadores tomando cerveja perto da entrada, um casal de viajantes fazendo uma refeição e três homens jogando dados numa mesa próxima à janela.
+
+O mensageiro da Intendência está recolhendo seus pertences para partir. As conversas parecem comuns, e você não percebe ninguém observando diretamente sua mesa ou prestando atenção especial ao documento. O movimento do salão, entretanto, dificulta distinguir as conversas mais baixas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 14h55.
+- **NPCs Presentes e Relação:** Alda e Ed — amigos; mensageiro e frequentadores.
+- **Linha de Missão Ativa:** Regularização territorial do Veyra.
+- **Eventos Cruciais Ocorridos:** Celebração da posse provisória.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 176 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Crédito com Alda:** 30 PO para a equipe.
+- **Conta da rodada:** 1 PP e 2 PC, ainda não paga.
