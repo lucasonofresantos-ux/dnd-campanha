@@ -333,3 +333,5 @@
 - [1480–1481] Dia52 12h20. Sessão 0002, ERON-RIVER-ASTERION-001. Método angular e trigonométrico discutido, almoço concluído e prateleiras pendentes. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1482–1483] Dia52 12h25. Sessão 0002, ERON-RIVER-ASTERION-001. Crédito de 30 PO com Alda para equipe, Ed sai e Eron chega à despensa. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1484–1485] Dia52 12h25–14h50. Sessão 0002, ERON-RIVER-ASTERION-001. Prateleiras reparadas; Conselho defere posse provisória e reserva sobre terras públicas disponíveis do Veyra, e levantamento; aquisição definitiva pendente. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
