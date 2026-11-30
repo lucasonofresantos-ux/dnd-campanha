@@ -9516,3 +9516,264 @@ O Sistema Central conclui a apresentação.
 - **Linha de Missão Ativa:** Investigar o Grande Selamento, analisar as matrizes e recuperar Thoradin.
 - **Eventos Cruciais Ocorridos:** Balanço apresentado; 2.763 construtos operacionais; vestígios de platina confirmados; seis poções fabricadas com recursos próprios.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível | 3.650/6.500 XP provisórios.
+
+
+## [1234] JOGADOR
+
+- sem pressa para os cavalos eles sabem oque fazem, mas peça para a mina da uma atenção a platina e claro respeitando o acordo eles vão saber melhor que eu como retirar, 1 platina vale 10 ouro, então com bem pouco peso ou minério da de fazer muita coisa.
+- Energize Thoradin mas não abra trânsito assim vamos poder ter um relatório de lá faça isso enquanto termino o café da manhã
+
+## [1235] MESTRE
+
+## Dia 46 — 06h35 | Refeitório do Salão dos Seis Caminhos
+
+— Compreendido, Guardião. Lethárien manterá a aproximação gradual dos cavalos, sem qualquer pressão por resultados. Gharum e Thar'Gorun terão autonomia para orientar a prospecção e eventual extração da platina, respeitando os acordos estabelecidos.
+
+— Uma peça de platina equivale, de fato, a dez peças de ouro. Entretanto, precisamos determinar a concentração do minério e sua pureza antes de estimar o valor das reservas.
+
+Enquanto você termina seu café da manhã, o Sistema Central inicia a energização dos circuitos de diagnóstico de Thoradin.
+
+## Thoradin — Caminho da Balança
+
+Após alguns minutos, o Sistema recebe uma resposta energética. Um segundo pulso estabelece contato intermitente com o terminal administrativo do Porto.
+
+<card gap={3}>
+  <title size="lg">Diagnóstico preliminar de Thoradin</title>
+  <divider/>
+  {#each [{n:"Retorno energético",v:"Confirmado",c:"success"},{n:"Terminal administrativo",v:"Localizado",c:"success"},{n:"Autoridade do Guardião",v:"Reconhecida",c:"success"},{n:"Comunicação",v:"Intermitente",c:"warning"},{n:"Integridade estrutural",v:"Não verificada",c:"warning"},{n:"Segurança portuária",v:"Desconhecida",c:"warning"},{n:"Monitoramento marítimo",v:"Sem resposta",c:"warning"}] as a}
+    <row align="center">
+      <text size="sm">{a.n}</text>
+      <spacer/>
+      <text size="sm" color={a.c}>{a.v}</text>
+    </row>
+  {/each}
+  <divider/>
+  <row>
+    **Trânsito pelo Caminho**
+    <spacer/>
+    <icon name="lock" color="warning"/> Bloqueado
+  </row>
+</card>
+
+Uma transmissão fragmentada chega ao terminal:
+
+— ... Thoradin... autoridade reconhecida... protocolo de isolamento portuário vigente... comportas exteriores bloqueadas... solicitando restabelecimento da comunicação administrativa...
+
+O Sistema Central consegue recuperar parte do cadastro histórico das instalações.
+
+| Setores identificados | Estado atual |
+|---|---|
+| Porto marítimo | Desconhecido |
+| Porto fluvial | Desconhecido |
+| Armazéns comerciais | Não verificado |
+| Estaleiros | Não verificado |
+| Alfândega e tesouraria | Não verificado |
+| Fortificações costeiras | Não verificado |
+| Administração portuária | Resposta parcial |
+| Comportas exteriores | Bloqueadas, segundo terminal |
+
+— Guardião, recomendo restabelecer a comunicação integral para obtermos o inventário de construtos, mercadorias, embarcações e instalações. Também poderemos solicitar os registros das medições rúnicas enviadas pelos estudiosos de Baraz-Khaz.
+
+— Nenhuma autorização de trânsito foi concedida.
+
+**Horário atual: 06h50.** Sua próxima refeição está prevista para as 09h00.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 46.
+- **NPCs Presentes e Relação:** UM-019, Sistema Central e escolta.
+- **Linha de Missão Ativa:** Recuperação de Thoradin e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Prospecção de platina priorizada; autonomia dos aliados preservada; primeiro contato com Thoradin estabelecido.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.650/6.500 XP.
+
+## [1236] JOGADOR
+
+- Faça e peça um relatório e o inventário de lá
+
+## [1237] MESTRE
+
+## Dia 46 — 07h10 | Refeitório do Salão dos Seis Caminhos
+
+— Sincronização autorizada, Guardião. Manterei o Caminho fechado.
+
+Após alguns minutos, a comunicação se estabiliza.
+
+— Aqui é o Sistema Administrativo de Thoradin. Reconhecemos a autoridade do Guardião dos Seis Caminhos. Protocolo de isolamento vigente. Enviando relatório territorial.
+
+## 1. Thoradin — Caminho da Balança
+
+A documentação descreve uma fortaleza comercial construída no interior de uma montanha costeira, com acesso ao oceano e a um rio navegável. Suas instalações permitiam receber mercadorias por ambas as rotas, armazená-las e distribuí-las pelos Seis Caminhos.
+
+<card gap={3}>
+  <title size="lg">Diagnóstico da infraestrutura</title>
+  {#each [{n:"Energia",v:46},{n:"Distribuição energética",v:38},{n:"Comunicação administrativa",v:100},{n:"Integridade estrutural",v:84},{n:"Porto marítimo",v:42},{n:"Porto fluvial",v:56},{n:"Comportas",v:78},{n:"Estaleiros",v:32},{n:"Armazéns",v:87},{n:"Fortificações",v:74},{n:"Defesas automatizadas",v:41},{n:"Monitoramento",v:35},{n:"Arquivos comerciais",v:94}] as a}
+    <box gap={1}>
+      <row>
+        <text size="sm">{a.n}</text>
+        <spacer/>
+        **{a.v}%**
+      </row>
+      <box height={2} radius="full" background="surface-tertiary" clip={true}>
+        <box height="100%" width={`${a.v}%`} background={a.v>=90?"#35956B":a.v>=60?"#B99B55":"#BC6952"} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <row>
+    **Trânsito interno e exterior**
+    <spacer/>
+    <icon name="lock" color="warning"/> Bloqueado
+  </row>
+</card>
+
+## 2. Inventário dos construtos
+
+<card gap={3}>
+  <caption>Efetivo original de Thoradin</caption>
+  <title size="2xl">540 construtos</title>
+  <box direction="row" height={5} radius="full" clip={true} gap={0}>
+    {#each [{v:96,c:"#35956B"},{v:252,c:"#648DB8"},{v:120,c:"#C49A43"},{v:72,c:"#858585"}] as a}
+      <box width={`${100*a.v/540}%`} background={a.c}/>
+    {/each}
+  </box>
+  {#each [{n:"Operacionais",v:96,c:"#35956B"},{n:"Adormecidos",v:252,c:"#648DB8"},{n:"Avariados",v:120,c:"#C49A43"},{n:"Incomunicáveis",v:72,c:"#858585"}] as a}
+    <row>
+      <box size="10px" background={a.c} radius="sm"/>
+      {a.n}
+      <spacer/>
+      **{a.v}**
+    </row>
+  {/each}
+</card>
+
+| Especialização | Original | Operacionais |
+|---|---:|---:|
+| Logística e transporte | 120 | 20 |
+| Operações portuárias | 96 | 16 |
+| Manutenção | 72 | 16 |
+| Construção naval | 48 | 4 |
+| Engenharia | 36 | 8 |
+| Administração comercial | 36 | 8 |
+| Alfândega e fiscalização | 24 | 4 |
+| Limpeza | 24 | 4 |
+| Sentinelas | 60 | 12 |
+| Unidades médicas | 24 | 4 |
+| **Total** | **540** | **96** |
+
+As 96 unidades operacionais ainda não foram incorporadas ao efetivo dos territórios recuperados.
+
+## 3. Instalações comerciais e navais
+
+| Instalação | Quantidade registrada |
+|---|---:|
+| Porto marítimo | 1 |
+| Porto fluvial | 1 |
+| Cais marítimos | 8 |
+| Cais fluviais | 4 |
+| Docas secas | 4 |
+| Estaleiros | 3 |
+| Grandes armazéns | 24 |
+| Armazéns de preservação | 6 |
+| Armazéns alfandegários | 4 |
+| Casas de comércio | 12 |
+| Tesourarias | 2 |
+| Torres de vigilância | 8 |
+| Faróis | 2 |
+| Grandes comportas exteriores | 2 |
+
+### Frota naval original
+
+| Embarcação | Quantidade registrada |
+|---|---:|
+| Navios mercantes oceânicos | 8 |
+| Navios de escolta | 4 |
+| Embarcações fluviais de carga | 12 |
+| Barcos de patrulha | 8 |
+| Embarcações auxiliares | 16 |
+| **Total** | **48** |
+
+— Não podemos confirmar quantas embarcações permanecem presentes ou em condições de navegar. Os sistemas de monitoramento das docas estão parcialmente desativados.
+
+## 4. Último inventário comercial preservado
+
+O administrador consegue recuperar os registros de armazenamento anteriores ao isolamento.
+
+| Mercadoria | Quantidade histórica |
+|---|---:|
+| Madeira para construção | 280 m³ |
+| Madeira naval selecionada | 96 m³ |
+| Tecidos comuns | 1.800 rolos |
+| Tecidos finos | 320 rolos |
+| Seda | 84 rolos |
+| Couro tratado | 960 peças |
+| Cordas | 12.000 metros |
+| Sal | 18.000 kg |
+| Especiarias | 420 kg |
+| Resinas e óleos | 2.400 litros |
+| Cerâmica comercial | 3.600 peças |
+| Vidraria | 1.200 peças |
+
+### Tesourarias comerciais
+
+<grid columns={2}>
+  <grid-item>
+    <card gap={1}>
+      <caption>Peças de cobre registradas</caption>
+      <title size="xl">120.000</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>Peças de prata registradas</caption>
+      <title size="xl">64.000</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>Peças de ouro registradas</caption>
+      <title size="xl">38.000</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>Peças de platina registradas</caption>
+      <title size="xl">2.400</title>
+    </card>
+  </grid-item>
+</grid>
+
+— Guardião, são registros históricos, não uma contagem física atual. As tesourarias permanecem lacradas e precisam ser inspecionadas antes de incorporarmos esses valores às nossas reservas.
+
+## 5. Ocorrências que exigem atenção
+
+O administrador apresenta três advertências.
+
+- **Comporta marítima:** os sensores externos não respondem. A posição fechada é indicada pelo mecanismo interno, mas falta confirmação visual.
+- **Docas inferiores:** existem sinais de infiltração em setores desconectados.
+- **Fortificação costeira:** parte dos dispositivos de defesa permanece inacessível ao controle administrativo.
+
+## 6. Documentos sobre o Grande Selamento
+
+— Localizamos a referência à solicitação de medições independentes enviada pelos estudiosos de Baraz-Khaz.
+
+— Existe um registro de resposta elaborado pelo observatório portuário. O documento encontra-se no arquivo técnico local, cujo acesso remoto está indisponível.
+
+O Sistema Central prossegue:
+
+— Recomendo que iniciemos pela verificação da passagem, da câmara de recepção e dos bloqueios exteriores. Podemos preparar tudo isso antes de permitir a travessia, mantendo Thoradin oculto do mundo exterior.
+
+— Aguardo suas ordens, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 46, 07h10.
+- **NPCs Presentes e Relação:** Sistema Central, UM-019, administrador de Thoradin e escolta.
+- **Linha de Missão Ativa:** Recuperação do último Caminho e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Comunicação integral com Thoradin restabelecida; inventário histórico recebido; 540 construtos registrados e nova referência documental localizada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.650/6.500 XP provisórios.
+
+Próxima refeição: **09h00**.

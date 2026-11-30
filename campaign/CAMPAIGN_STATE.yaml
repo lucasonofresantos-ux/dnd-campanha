@@ -1651,3 +1651,43 @@ day46_consolidated_census:
   baraz_khaz_path: open
   thoradin_path: sealed
   adjudication: "Sono Dia45 22h–Dia46 06h, oito horas reais de campanha conforme pedido. Último descanso longo mecânico Dia45 10h; novo benefício não creditado por intervalo mínimo de 16h antes de iniciar outro descanso longo. Recursos já completos. Novos quantitativos de censo e estoques pesados, progresso dos NPCs e resultados preliminares de laboratório são adjudicações narrativas do Mestre, sem dados. Censo físico novo não equivale a conciliação histórica de todas as entradas e saídas. Inventário de Thoradin inacessível; registros antigos de fauna, conservação militar e estação aquática não atualizados. Sem confirmação de jazida economicamente explorável ou sabotagem. Interpretado balança como balanço administrativo."
+
+
+day46_thoradin_remote_report:
+  time: "07h10"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  horse_program: "Sem pressa; autonomia de Lethárien e aliados."
+  platinum_order: "Priorizar prospecção e eventual extração orientadas por Gharum e Thar'Gorun, respeitando acordo; nenhuma jazida explorável ou produção confirmada."
+  platinum_refined_kg: 0
+  breakfast_finished: true
+  next_meal: "09h00"
+  diagnostic_energy_active: true
+  administrative_communication: complete
+  guardian_authenticated: true
+  thoradin_path: sealed
+  internal_transit_authorized: false
+  exterior_transit_authorized: false
+  passage_integrity_verified: false
+  reception_security_verified: false
+  exterior_gates: "Bloqueadas segundo terminal, sem confirmação visual da comporta marítima."
+  infrastructure_percent: {energy: 46, energy_distribution: 38, communication: 100, structure: 84, maritime_port: 42, river_port: 56, gates: 78, shipyards: 32, warehouses: 87, fortifications: 74, automated_defense: 41, monitoring: 35, commercial_archives: 94}
+  original_constructs: 540
+  construct_status: {operational: 96, dormant: 252, damaged: 120, unresponsive: 72}
+  specializations_original: {logistics: 120, port_operations: 96, maintenance: 72, shipbuilding: 48, engineering: 36, administration: 36, customs: 24, cleaning: 24, sentinels: 60, medical: 24}
+  specializations_operational: {logistics: 20, port_operations: 16, maintenance: 16, shipbuilding: 4, engineering: 8, administration: 8, customs: 4, cleaning: 4, sentinels: 12, medical: 4}
+  recovered_territory_census: 2763
+  thoradin_units_in_census: false
+  registered_facilities: {maritime_port: 1, river_port: 1, maritime_quays: 8, river_quays: 4, dry_docks: 4, shipyards: 3, warehouses: 24, preservation_warehouses: 6, customs_warehouses: 4, trade_houses: 12, treasuries: 2, watchtowers: 8, lighthouses: 2, exterior_gates: 2}
+  historical_fleet: {ocean_merchant: 8, escort: 4, river_cargo: 12, patrol: 8, auxiliary: 16, total: 48, seaworthy_confirmed: 0}
+  historical_trade_inventory: {construction_wood_m3: 280, naval_wood_m3: 96, common_cloth_rolls: 1800, fine_cloth_rolls: 320, silk_rolls: 84, leather_pieces: 960, rope_m: 12000, salt_kg: 18000, spices_kg: 420, resins_oils_l: 2400, ceramics: 3600, glassware: 1200}
+  historical_treasury: {cp: 120000, sp: 64000, gp: 38000, pp: 2400, physical_count_verified: false, added_to_reserves: false}
+  anomalies: {maritime_gate: "Sensores externos sem resposta, fechamento apenas indicado internamente", lower_docks: "Sinais de infiltração em setores desconectados", coastal_fortification: "Parte das defesas inacessível ao controle"}
+  historical_clue: "Referência de resposta às medições de Baraz-Khaz elaborada pelo observatório portuário, conteúdo indisponível remotamente."
+  sealing_cause_confirmed: false
+  baraz_khaz_path: open
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: true
+  xp_provisional: 3650
+  adjudication: "Diagnóstico e registros históricos novos de cenário, definidos pelo Mestre, não inspeção física; sem rolagem. Transcrição interrompida [1234–1235] recuperada literalmente do contexto. Divergência de apresentação em [1233] ainda pendente de conciliação literal."

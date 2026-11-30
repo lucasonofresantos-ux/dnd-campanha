@@ -312,3 +312,6 @@
 - [1230–1231] Dia45 19h55. Sessão 0002, ERON-RIVER-ASTERION-001. Hipótese de sabotagem, lote inicial de seis poções de cura autorizado, relatos dos aliados da Mina e Vale. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1232–1233] Dia45 noite–Dia46 06h30. Sessão 0002, ERON-RIVER-ASTERION-001. Balanço territorial, 2763 construtos, novos estoques pesados, vestígios de platina, seis poções produzidas, análise rúnica preliminar, oito horas de sono. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1234–1235] Dia46 06h35–06h50. Sessão 0002, ERON-RIVER-ASTERION-001. Autonomia aliados, platina priorizada, diagnóstico de Thoradin sem trânsito; resposta interrompida recuperada.
+- [1236–1237] Dia46 07h10. Sessão 0002, ERON-RIVER-ASTERION-001. Relatório remoto do Porto, 540 originais, frota e tesourarias históricas, pista documental. Caminho selado. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
