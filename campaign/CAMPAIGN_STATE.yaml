@@ -1546,3 +1546,39 @@ day45_saber_operational_complete:
   baraz_khaz_path: open
   thoradin_path: sealed
   adjudication: "100% operacionalidade de instalações conhecidas, não integridade/conteúdo de acervo nem meta de efetivo futuro. Nenhuma descoberta histórica nova. Consumo de insumos e matrículas pendentes."
+
+
+day45_saber_archive_and_vaults:
+  time: "19h30"
+  scene: "Grande Biblioteca de Baraz-Khaz"
+  escort: 20
+  dice_execution: "container.exec real; script Git d35af70119bf684ea055619bb10678a1c4b03bbb; oito expressões"
+  checks: {index: {faces: [13,13], kept_index: 0, guidance: 4, total: 23, dc: 15}, cross_reference: {faces: [20,16], kept_index: 0, guidance: 3, total: 29, dc: 17}, vault_catalogue: {faces: [12,4], kept_index: 0, guidance: 2, total: 20, dc: 16}, arcana: {faces: [19,5], kept_index: 0, guidance: 2, total: 27, dc: 16}}
+  previous_roll_audit: "Oito expressões [1227] sem execução comprovada; certificação anterior invalidada append-only, narrativa preservada."
+  missing_dun_khazar_report_identified: true
+  documents: ["Verificações extraordinárias: discrepâncias nas matrizes espaciais, recomendação de restrição e repetição de medições", "Cópia local do relatório ausente de Dun-Khazâr: suspensão de deslocamentos militares não essenciais, sem atribuição causal", "Atas incompletas do Conselho: discussão de isolamento preventivo, sem prova de evacuação total", "Solicitação de medições independentes a Thoradin, resposta ausente"]
+  sealing_cause_confirmed: false
+  population_fate_confirmed: false
+  archive_contents_examined: partially
+  technical_catalogue_examined: true
+  cloak_plan: located_not_sent_to_workshop
+  vaults_opened: 4
+  territorial_technical_artifacts: {spatial_resonance_sphere: 1, runic_analysis_lenses: 3, enchanting_matrix_plates: 6, arcane_containment_vessel: 1}
+  containment_vessel_opened: false
+  artifacts_function_tested: false
+  personal_acquisitions: none
+  detect_magic: ritual
+  platinum_search: "Amostras requerem análise; laboratório disponível; sem confirmação de platina."
+  inventory_reconciliation: pending
+  last_confirmed_construct_census: 2739
+  meals: ["10h00", "13h00", "16h00", "19h00"]
+  next_meal_and_sleep: "22h00"
+  last_long_rest_finished: "Dia45 10h00"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: true
+  xp_award: 100
+  xp_provisional: 3650
+  baraz_khaz_path: open
+  thoradin_path: sealed

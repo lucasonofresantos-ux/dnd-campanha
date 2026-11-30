@@ -1019,3 +1019,20 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-30,ERON-RIVER-ASTERION-001,day44_saber_missing_units_guidance,1,1d4,3,"Python container.exec real; hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",3,true
 2026-11-30,ERON-RIVER-ASTERION-001,day44_saber_final_calibration,2,2d20kh1+6,"4;7","Python container.exec real; hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 1; combinado 17 CD15 sucesso",13,true
 2026-11-30,ERON-RIVER-ASTERION-001,day44_saber_final_calibration_guidance,1,1d4,4,"Python container.exec real; hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",4,true
+
+2026-11-30,ERON-RIVER-ASTERION-001,day43_saber_lab_distributor_audit_unverified,2,2d20kh1+6,"16;17","Correção: execução não comprovada em [1227]; certificação anterior inválida; narrativa preservada",23,false
+2026-11-30,ERON-RIVER-ASTERION-001,day43_saber_lab_distributor_guidance_audit_unverified,1,1d4,1,"Correção: execução não comprovada em [1227]; certificação anterior inválida; narrativa preservada",1,false
+2026-11-30,ERON-RIVER-ASTERION-001,day43_saber_vault_secondary_audit_unverified,2,2d20kh1+6,"10;1","Correção: execução não comprovada em [1227]; certificação anterior inválida; narrativa preservada",16,false
+2026-11-30,ERON-RIVER-ASTERION-001,day43_saber_vault_secondary_guidance_audit_unverified,1,1d4,2,"Correção: execução não comprovada em [1227]; certificação anterior inválida; narrativa preservada",2,false
+2026-11-30,ERON-RIVER-ASTERION-001,day44_saber_missing_units_audit_unverified,2,2d20kh1+6,"12;4","Correção: execução não comprovada em [1227]; certificação anterior inválida; narrativa preservada",18,false
+2026-11-30,ERON-RIVER-ASTERION-001,day44_saber_missing_units_guidance_audit_unverified,1,1d4,3,"Correção: execução não comprovada em [1227]; certificação anterior inválida; narrativa preservada",3,false
+2026-11-30,ERON-RIVER-ASTERION-001,day44_saber_final_calibration_audit_unverified,2,2d20kh1+6,"4;7","Correção: execução não comprovada em [1227]; certificação anterior inválida; narrativa preservada",13,false
+2026-11-30,ERON-RIVER-ASTERION-001,day44_saber_final_calibration_guidance_audit_unverified,1,1d4,4,"Correção: execução não comprovada em [1227]; certificação anterior inválida; narrativa preservada",4,false
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_index,2,2d20kh1+6,"13;13","container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 23 CD15 sucesso",19,true
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_index_guidance,1,1d4,4,"container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",4,true
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_cross_reference,2,2d20kh1+6,"20;16","container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 29 CD17 sucesso",26,true
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_cross_reference_guidance,1,1d4,3,"container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",3,true
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_vault_catalogue,2,2d20kh1+6,"12;4","container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 20 CD16 sucesso",18,true
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_vault_catalogue_guidance,1,1d4,2,"container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",2,true
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_arcana,2,2d20kh1+6,"19;5","container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 27 CD16 sucesso",25,true
+2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_arcana_guidance,1,1d4,2,"container.exec Python real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",2,true

@@ -8809,3 +8809,179 @@ Foram recuperados 108 construtos originais do Saber e fabricadas 48 novas unidad
 - **Condições do Jogador:** Descanso longo concluído, alimentação regular, recursos completos e nenhuma condição negativa.
 
 **Auditoria:** As oito expressões desta interação foram executadas de fato em container.exec, com hash Git do script conferido. A vantagem decorre da ajuda especializada, não da calma por si só. Não foi necessário repetir nenhum teste ou gastar Inspiração Heroica. As sete expressões do Dia42 [1225] não tiveram execução comprovada apesar da certificação anterior; a correção foi anexada ao CSV, preservando os acontecimentos e XP provisórios. Quantitativos e duração de recuperação/fabricação adjudicados pelo Mestre; consumo de materiais ainda não conciliado. A rotina de alimentação e sono é em tempo de campanha, não lembrete externo.
+
+
+## [1228] JOGADOR
+
+- Ótimo vou examinar os arquivos e artefatos agora
+
+Aqui pode rolar e usar oque precisar até ter sucesso
+
+## [1229] MESTRE
+
+# Dia 45 — 10h20 | Baraz-Khaz, o Caminho do Saber
+
+Ao entrar na Grande Biblioteca, você encontra enormes estantes de pedra e madeira escura, distribuídas por três níveis. Escadarias conduzem às galerias superiores, enquanto cristais rúnicos iluminam milhares de volumes, pergaminhos e placas metálicas gravadas.
+
+Os bibliotecários aproximam-se.
+
+— Bem-vindo, Guardião. Todos os setores estão preparados para sua consulta. Preservamos os documentos em suas posições originais.
+
+## 1. Investigação dos arquivos históricos
+
+**Investigação — CD 15**
+
+2d20kh1 [13, ~~13~~] + 6 + Orientação [4] = **23 — Sucesso.**
+
+Com o auxílio dos arquivistas, você localiza os registros relevantes e organiza a pesquisa cronologicamente.
+
+**Cruzamento dos documentos — CD 17**
+
+2d20kh1 [20, ~~16~~] + 6 + Orientação [3] = **29 — Sucesso.**
+
+<box gap={3}>
+  **Documento I — Verificações extraordinárias dos Caminhos**
+
+  Os estudiosos haviam detectado discrepâncias nas matrizes rúnicas responsáveis pela estabilização espacial de determinadas passagens. Recomendaram restringir o trânsito até que as medições fossem repetidas.
+
+  <divider/>
+
+  **Documento II — Correspondência com Dun-Khazâr**
+
+  Você encontra a cópia local do relatório técnico mencionado nos registros militares. O documento confirma que os estudiosos solicitaram a suspensão de deslocamentos militares não essenciais.
+
+  Entretanto, não atribui as irregularidades a sabotagem, defeito natural ou intervenção externa.
+
+  <divider/>
+
+  **Documento III — Deliberações do Conselho dos Seis**
+
+  Os registros demonstram que o Conselho discutiu medidas de isolamento preventivo antes da ordem definitiva de fechamento.
+
+  Parte das atas está incompleta. Não consta uma decisão documentada sobre a evacuação de toda a população.
+
+  <divider/>
+
+  **Documento IV — Correspondência com Thoradin**
+
+  Uma última solicitação de medições independentes foi encaminhada ao Porto. A resposta correspondente não está presente no arquivo.
+</box>
+
+— Guardião, agora possuímos uma sequência documental mais consistente. Entretanto, ainda não conseguimos determinar a causa definitiva do Grande Selamento.
+
+**Thoradin poderá conter outra parte dessa investigação.**
+
+## 2. Arquivos de conhecimento técnico
+
+Além dos registros históricos, os bibliotecários apresentam o catálogo de conhecimentos preservados.
+
+| Área | Conhecimentos disponíveis |
+|---|---|
+| Engenharia rúnica | Matrizes, circuitos e estabilização |
+| Construtos | Projetos, fabricação e manutenção |
+| Metalurgia | Ligas metálicas e tratamento de mithral e adamantina |
+| Engenharia elemental | Contenção e interação planar |
+| Alquimia | Poções, reagentes e conservação |
+| Medicina | Tratamentos e equipamentos de cura |
+| Agricultura | Fertilidade, cultivo e botânica |
+| Magia | Grimórios e pesquisas arcanas |
+| Encantamento | Fabricação de equipamentos mágicos |
+| Engenharia espacial | Manutenção dos Seis Caminhos |
+| Astronomia | Cartografia celeste e observações |
+
+Entre os projetos de encantamento, os arquivistas localizam algo que você havia solicitado anteriormente:
+
+<row align="start">
+  <AsyncImage query="dark green elven cloak silver leaf clasp fantasy enchanted cloak on display" aspectRatio="3:4" maxWidth="112px"/>
+  <box flex={1} gap={1}>
+    **Projeto do Manto Élfico**
+
+    <text color="success" weight="medium" size="sm">Localizado</text>
+
+    O manual contém instruções de fabricação e encantamento. A Oficina poderá avaliar os materiais necessários e sua capacidade de produção.
+  </box>
+</row>
+
+O projeto não foi ainda encaminhado para fabricação.
+
+## 3. Inspeção dos quatro cofres de artefatos
+
+**Investigação — CD 16**
+
+2d20kh1 [12, ~~4~~] + 6 + Orientação [2] = **20 — Sucesso.**
+
+**Arcanismo — CD 16**
+
+2d20kh1 [19, ~~5~~] + 6 + Orientação [2] = **27 — Sucesso.**
+
+Você utiliza Detectar Magia como ritual, sem consumir espaços de magia, e cruza as inscrições dos objetos com os registros de armazenamento.
+
+Os cofres são abertos sob supervisão das unidades especializadas.
+
+<box gap={3}>
+  <row align="start">
+    <AsyncImage query="ancient dwarven magical golden armillary sphere blue glowing runes fantasy artifact" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex={1} gap={1}>
+      **Esfera de Ressonância Espacial**
+
+      Instrumento experimental destinado a medir distorções espaciais e avaliar a estabilidade dos Caminhos.
+
+      <caption>Artefato técnico do cenário — homebrew</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy magical dwarven brass monocle crystal lens blue runes intricate arcane magnifying device" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex={1} gap={1}>
+      **Lentes de Análise Rúnica**
+
+      Três instrumentos utilizados para examinar inscrições e identificar irregularidades em matrizes de encantamento.
+
+      <caption>Instrumentos técnicos — homebrew</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy ancient dwarven engraved mithril metal tablets glowing silver runes" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex={1} gap={1}>
+      **Placas Matrizes de Encantamento**
+
+      Seis placas destinadas à fabricação e reprodução de determinadas inscrições arcanas.
+
+      <caption>Equipamentos industriais — homebrew</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="ancient dwarven sealed adamantine reliquary chest silver runes arcane vault fantasy" aspectRatio="1:1" maxWidth="112px"/>
+    <box flex={1} gap={1}>
+      **Recipiente de Contenção Arcana**
+
+      Um recipiente lacrado, projetado para isolar materiais de pesquisa potencialmente instáveis. Seu conteúdo permanece desconhecido.
+
+      <caption>Não aberto durante a inspeção</caption>
+    </box>
+  </row>
+</box>
+
+Os especialistas recomendam testar os instrumentos em condições controladas antes de utilizá-los. Nenhum objeto é retirado do patrimônio de Baraz-Khaz.
+
+## Dia 45 — 19h30 | Grande Biblioteca
+
+Você fez as pausas para alimentação às 13h, 16h e 19h, conforme os lembretes do Sistema Central.
+
+— Guardião, concluímos a primeira etapa de pesquisa. Recomendo preservar os documentos originais e produzir cópias de trabalho. Os laboratórios também estão disponíveis para a análise das amostras minerais de Karak-Mith.
+
+— Sua próxima refeição e o horário de recolhimento estão previstos para as 22h.
+
+**Experiência adquirida:** +100 XP pela investigação documental e identificação dos instrumentos. Total provisório: **3.650/6.500 XP**.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Grande Biblioteca de Baraz-Khaz, Dia 45, 19h30.
+- **NPCs Presentes e Relação:** Bibliotecários, especialistas arcanos, Sistema Central e escolta pessoal.
+- **Linha de Missão Ativa:** Investigar o Grande Selamento e recuperar Thoradin.
+- **Eventos Cruciais Ocorridos:** Relatório técnico localizado, novas pistas documentais sobre o Selamento, projeto do Manto Élfico encontrado e inspeção preliminar dos quatro cofres.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível | Alimentação em dia. Nenhum descanso longo adicional concluído.

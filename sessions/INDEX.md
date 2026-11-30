@@ -306,3 +306,5 @@
 - [1224–1225] Dia42–43 10h00. Sessão 0002, ERON-RIVER-ASTERION-001. Arquivo liberado, laboratório e cofre falharam, 76 restaurados e 24 fabricados, censo2583; +25XP, descanso longo. Auditoria de rolagens anteriores corrigida. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1226–1227] Dia43–45 10h00. Sessão 0002, ERON-RIVER-ASTERION-001. Saber 100% operacional, 432 originais recuperados, reforços devolvidos, censo2739, +150XP, rotina de alimentação/sono; quatro testes verificados, auditoria anterior corrigida. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1228–1229] Dia45 10h20–19h30. Sessão 0002, ERON-RIVER-ASTERION-001. Investigação histórica e técnica, relatório ausente localizado, pista Thoradin, projeto do Manto Élfico e quatro cofres; +100XP. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

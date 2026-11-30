@@ -689,3 +689,7 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 ## Checkpoint Dia45 10h00 [1226–1227]
 - Ladino2/Artífice2, PV39/39 CA16, XP3550/6500 provisórios, slots2/2, Dados de Vida4d8, Tinker's Magic4/4, Inspiração Heroica disponível. Sem condições ou exaustão. Orientação quatro vezes, nenhuma magia de nível gasta. Descansos elegíveis dias44/45 02h–10h. Rotina de refeições a cada três horas enquanto acordado (10h,13h,16h,19h,22h) e dormir às22h, lembretes pelo Sistema em jogo. Nenhuma alteração de equipamentos. +150 XP por desafios técnicos distintos e recuperação final; sem duplicar reparos anteriores.
+
+
+## Checkpoint Dia45 19h30 [1228–1229]
+- Ladino2/Artífice2, PV39/39 CA16, XP3650/6500 provisórios, slots2/2, Inspiração Heroica disponível, nenhuma alteração de equipamento ou patrimônio pessoal. Orientação em quatro testes e Detectar Magia ritual, sem gasto de slots. Projeto Manto Élfico localizado, sem encomenda adicional. Conhecimento das pistas documentais e quatro categorias de instrumentos territoriais; sem benefícios mecânicos novos. Último descanso Dia45 10h00, próxima ceia/recolhimento22h. Auditoria de dados anteriores corrigida.
