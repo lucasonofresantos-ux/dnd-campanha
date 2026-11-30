@@ -826,3 +826,24 @@ day40_observation_post_iv_explored:
   hp: 39
   spell_slots_level_1: 2
   baraz_khaz_path: sealed
+
+day40_post_iv_link_repaired:
+  time: "16h45"
+  scene: "Posto IV, Barak-Zirak"
+  central_connection: restored
+  hydrological_archive_sync: complete
+  recovery_orders: {I: locate_recover, II: locate_recover, III: locate_recover, IV: restore_instruments, V: locate_recover}
+  recovery_staffing_policy: "2 ativos para 1 reserva; quantitativos pendentes"
+  checks:
+    diagnosis: {d20: 5, modifier: 6, guidance: 2, total: 13, dc: 15, success: false}
+    bypass: {d20: 5, modifier: 6, guidance: 2, total: 13, dc: 14, success: false}
+    isolate_segments: {d20: 1, modifier: 6, guidance: 1, total: 8, dc: 12, success: false}
+    heroic_inspiration_reroll: {d20: 12, modifier: 6, guidance_retained: 1, total: 19, dc: 12, success: true}
+  heroic_inspiration_available: false
+  spell_slots_level_1: 2
+  hp: 39
+  previous_1161_rolls_audit: unverified
+  actual_script_hash: d35af70119bf684ea055619bb10678a1c4b03bbb
+  guide_location: "Morada de Ssyraeth"
+  instrument_restoration_complete: false
+  baraz_khaz_path: sealed
