@@ -900,3 +900,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 11h57 — Estalagem:** Eron manifesta intenção de levantamento detalhado e aquisição de todos os direitos disponíveis sobre Veyra, mas ainda reúne fundos. Ed propõe levantamento 320 PO, consultoria documental 100 PO, total 420 PO, adiantamento opcional de 126 PO (30%); exclui aquisição, taxas e indenizações. Nenhuma contratação, despesa ou rolagem. Turnos 1378–1379.
+
+
+- **Dia 51, 11h59 — Estalagem:** Eron contrata Ed por 420 PO e entrega adiantamento de 126 PO; saldo contratual 294 PO, patrimônio pessoal 30PO7PP2PC. Ed aceita incluir mapa das cadeias montanhosas de Valdreon e cartas celestes de Valdreon e Veyra sem custo adicional. Recibo emitido; planejam consultar Iria e Intendência após almoço. Nenhuma visita, mapa entregue ou rolagem ainda. Turnos 1380–1381.
