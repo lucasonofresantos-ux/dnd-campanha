@@ -2877,3 +2877,18 @@ day51_ed_harren_lunch_reunion:
   audit_correction: "Turno 1371: não houve chamada efetiva ao executor Python apesar da declaração; dados 19,3 não verificáveis. Resultado narrativo do serviço e pagamento mantidos, sem rerrolagem retroativa. Correção adicionada ao ROLL_LOG."
   last_saved_turn: 1373
   transcription_commit: "7736a71d7a54c5184bc963ce11a9692cfb918450"
+
+
+day51_ed_cartography_proposal:
+  time: "11h54"
+  scene: "Estalagem de Alda"
+  ed_report: "Mapa antigo sem escala confiável; Ed suspeita de representação de ligações entre lugares, hipótese não comprovada. Novo levantamento preliminar da serra, cumeadas, hidrografia, caminhos e relatos de construções antigas não verificados. Usa distâncias percorridas, medições angulares e triangulação; linha de base precisa pendente."
+  offer: "Ed propõe colaboração em levantamento detalhado da serra; Eron ainda não aceitou."
+  disclosure: "Eron diz sentir paz no Veyra; nenhum segredo do Salão revelado."
+  meal: "Servida, consumo não declarado; conta pendente 3 PP e 4 PC."
+  combat: false
+  dice_rolled: false
+  money: {gold: 156, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1375
+  transcription_commit: "3059ac119845ef0445f2416eb4b7a57b6be62464"
