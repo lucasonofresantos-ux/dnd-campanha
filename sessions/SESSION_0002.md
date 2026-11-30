@@ -407,3 +407,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [1487] Dia52 14h55. Rodada de três cervejas, conta pessoal pendente 12 PC; Percepção 1d20+7 [5]+7=12, executada em Python a partir do código consultado. Frequentadores em atividades comuns, sem atenção especial percebida. Nenhum XP ou pagamento.
 
 - [1489] Dia52 15h00. Eron planeja solicitar guarda a Iria para levantamento; Ed concorda. Direitos anteriores preservados; guarda ainda não solicitado. Auditoria: Percepção do turno 1487 não verificada; narrativa preservada. Sem nova rolagem ou gasto.
+
+- [1491] Dia52 15h02. Conversa bem-humorada com Alda e Ed; Eron confirma intenção de solicitar guarda posteriormente. Ainda na estalagem. Sem gasto ou rolagem.
