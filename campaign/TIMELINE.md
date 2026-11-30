@@ -885,3 +885,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 10h02 — Ferraria:** Eron aceita trabalho de 3 PO e pretende chegar à Alda ao meio-dia e organizar viagem da família de Valdreon. Durnak indica Harlan, prepara ferro e oferece auxílio. Teste de Destreza (Ferramentas de Ferreiro) com vantagem +7 pendente; Orientação opcional. Nenhum pagamento ou fabricação concluída. Turnos 1368–1369.
+
+
+- **Dia 51, 10h02–11h50 — Ferraria e estalagem:** Fabricação com vantagem 2d20kh1+7 [19,3] mantido19+7=26, CD15, Python executado e hash conferido; duas braçadeiras recuperadas, seis dobradiças fabricadas, serviço aprovado às11h42. +3PO, saldo156PO7PP2PC. Eron chega à Alda às11h50; ensopado quase pronto, Ed Harren presente. Sem XP ou gastos de recursos. Turnos 1370–1371.
