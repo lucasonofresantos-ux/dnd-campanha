@@ -2567,3 +2567,17 @@ day51_alda_gift_and_news:
   xp_provisional: 3925
   last_saved_turn: 1333
   transcription_commit: "858bcb730940e47fa16912cedfd7e03028419cb4"
+
+
+day51_alda_ed_whereabouts:
+  time: "08h53"
+  scene: "Estalagem de Alda"
+  player_account_to_alda: "Eron diz ter passado tempo no Veyra caçando, comendo parte da caça e descansando dos problemas; não revelou Thûn-Khazad."
+  alda_report: "Ed Harren permanece hospedado no quarto cinco; fez viagens e entrevistas com moradores, lenhadores e caçadores durante a ausência. Saiu por volta das 07h para conversar com velho lenhador ao norte do povoado, com instrumentos; retorno esperado no almoço."
+  evidence: "Relato de Alda, não confirmação direta do paradeiro ou dos resultados das pesquisas."
+  money: {gold: 153, silver: 7, copper: 2}
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1335
+  transcription_commit: "665f6c4f8f11c22d96782b150e622eabfe914630"
