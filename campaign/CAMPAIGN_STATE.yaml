@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1085] JOGADOR — jantar e dormir."
-  last_saved_dm_turn: "[1086] MESTRE — descanso longo concluído Dia35 06h00."
+  last_saved_player_turn: "[1244] JOGADOR — saudação e consulta aos administradores."
+  last_saved_dm_turn: "[1245] MESTRE — abertura da reunião e necessidades territoriais."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -1816,3 +1816,27 @@ day50_valley_administrators_meeting:
   heroic_inspiration_available: true
   xp_provisional: 3925
   adjudication: "Nenhuma rolagem nova. Os 3.399 são o último censo operacional (inclui fabricação, não somente restauração). Avaliação é parecer administrativo qualitativo do Sistema, não confirmação de segurança absoluta. Comparecimento dos aliados e horário adjudicados pelo Mestre. Divergência literal de [1233] permanece pendente."
+
+
+day50_administrators_opening_reports:
+  time: "13h00"
+  scene: "Margem do reservatório de Barak-Zirak"
+  meeting_status: started
+  last_saved_turn: 1245
+  attendees: ["Seis administradores", "Sistema Central", "Gharum", "Thar’Gorun", "Tharandor", "Lethárien", "Ssyraeth", "Escolta"]
+  requests:
+    mine: "Prospecção de platina respeitando ritmo das galerias e veios; sem necessidade imediata de reforços."
+    workshop: "Definir prioridades de fabricação de construtos e equipamentos."
+    valley: "Recuperação agrícola e pecuária, aproximação gradual dos cavalos; sem expansão territorial solicitada."
+    lance: "Protocolos permanentes de defesa e emergência; sem pedido de abertura exterior."
+    saber: "Preservar capacidade de pesquisa e concluir verificações independentes das matrizes."
+    thoradin: "Concluir inventário de duas tesourarias, 34 armazéns e 48 embarcações históricas."
+  ssyraeth: "Interesse pelo mar, sem solicitar abertura insegura."
+  emergencies_reported: false
+  new_orders: []
+  operational_census_last_confirmed: 3399
+  exterior_transit_authorized: false
+  dice_rolled: false
+  xp_provisional: 3925
+  next_meal: "15h00"
+  transcription_commit: "6c1363b8beda9ad331ed6f71ad7eb02f310b0ec9"
