@@ -972,3 +972,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 04h12–06h00:** Eron pede ao Sistema transmitir agradecimentos aos administradores; desce Veyra mais rapidamente e discretamente. Dados naturais do jogador: Furtividade20+9=29, Percepção18+7=25, Sobrevivência19+5=24. Acesso selado e camuflado, nenhum observador identificado, nenhuma trilha contínua até entrada. Chegada pontual ao armazém de Harlan; sala reservada e balança oferecidas; 64 barras em custódia, nada entregue. Turnos 1442–1443.
+
+
+- **Dia 52, 06h03:** Eron aceita conversar em sala reservada do armazém de Harlan. Comerciante reafirma comissão de 6%, recibos e autorização prévia de despesas extraordinárias; pergunta composição e urgência do lote. Nenhuma barra apresentada ou entregue; sem rolagens. Turnos 1444–1445.
