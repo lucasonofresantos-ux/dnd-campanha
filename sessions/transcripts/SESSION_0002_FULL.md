@@ -7517,3 +7517,42 @@ Ssyraeth ergue a cabeça acima da água.
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Eron esclarece que Gruner conhecia Thûn-Khazad apenas por meio de lendas familiares e desconhecia a verdadeira função da chave herdada.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
+
+
+## [1210] JOGADOR
+
+- (conto oque Gruner me contava)
+
+## [1211] MESTRE
+
+Você começa a relembrar as antigas histórias que Gruner contava sobre as fortalezas anãs das montanhas de Khar-Dûm. Seus amigos escutam com atenção, interessados em como a memória daquele povo sobreviveu no mundo exterior, mesmo depois de tanto tempo.
+
+Gharum permanece pensativo.
+
+— Pelo menos uma parte da nossa história sobreviveu. Ainda que na forma de contos infantis.
+
+Tharandor contempla a floresta.
+
+— As pedras preservaram os registros, mas foram as pessoas que preservaram as histórias. Mesmo sem saber se eram verdadeiras, seu pai continuou a contá-las.
+
+Ssyraeth sorri.
+
+— Espero que ele venha nos visitar. Gostaria muito de ouvir essas histórias da boca dele.
+
+Thar'Gorun olha para o céu estrelado.
+
+— Quando encontrarmos os registros de Baraz-Khaz, talvez possamos descobrir quanto dessas antigas histórias corresponde ao que realmente aconteceu.
+
+Gharum volta-se para você.
+
+— E pensar que tudo começou com uma caçada e uma pequena herança de família. Que belo acidente, realmente!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 19h50.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Compartilhamento das antigas histórias anãs transmitidas por Gruner.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.

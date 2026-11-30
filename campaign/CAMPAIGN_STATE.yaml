@@ -1253,3 +1253,22 @@ day40_family_legends_and_key:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day40_family_legends_disclosed:
+  time: "19h50 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  legends_disclosed_by_reference: true
+  documented_legend_subject: "Antigas fortalezas anãs das montanhas de Khar-Dûm, menção geral na versão anterior do histórico pessoal."
+  specific_legend_content_recovered: false
+  new_historical_evidence: false
+  beer_mugs_consumed_by_eron: 2
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
