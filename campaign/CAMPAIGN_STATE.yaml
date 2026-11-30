@@ -2344,3 +2344,17 @@ day50_veyra_exit_preliminary:
   xp_provisional: 3925
   last_saved_turn: 1307
   transcription_commit: "4f8c89febdcd701d3ff5f244ee55c18297c20f4f"
+
+
+day50_veyra_exit_inspection_order:
+  time: "17h55"
+  scene: "Margem do reservatório de Barak-Zirak"
+  inspection: "Autorizada; Sistema encaminha equipe de construtores para levantamento dos acessos exteriores de Veyra; resultados pendentes. Nenhuma abertura ou modificação autorizada."
+  dragon: "Declara possuir tesouros próprios e valorizar conhecimento, histórias e experiências; manifesta admiração sem cobiça pela Mina. Pergunta sobre infância de Eron e criação por Gruner."
+  meal_18h: "Em preparação."
+  equipment: "Armas e aljava junto à mesa, sem recolhimento declarado."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1309
+  transcription_commit: "36a3e9a19ba2fcf9db29172aec7a554ed1545fa9"
