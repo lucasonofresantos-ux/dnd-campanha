@@ -11824,3 +11824,42 @@ Os construtos começam a preparar a refeição das dezoito horas, enquanto o sol
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Nenhuma rolagem necessária. Levantamento dos acessos pendente de conclusão, sem abertura dos selamentos.
+
+
+## [1310] JOGADOR
+
+- Conto minha história para ele. E essa é a minha história e como cheguei aqui e conheci vocês
+
+## [1311] MESTRE
+
+### Dia 50 — 18h25 | Barak-Zirak
+
+Vaeltharion ouve sua história atentamente, sem interrompê-lo. Durante o relato, os construtos servem a refeição das dezoito horas, enquanto a luz dourada do entardecer se reflete nas águas do reservatório.
+
+— Gostaria de conhecer Gruner algum dia. Um anão que acolheu um humano como filho e lhe transmitiu seu ofício, seu nome e sua herança. Pelo que me contou, parece ser um homem digno de respeito.
+
+O dragão contempla os demais presentes.
+
+— Agora compreendo melhor por que você nos recebeu como iguais, em vez de nos considerar criaturas que deveriam ser temidas ou dominadas. Sua família certamente lhe ensinou muito sobre as diferenças entre os povos.
+
+Tharandor concorda lentamente.
+
+— Algumas das raízes mais fortes são aquelas que crescem onde ninguém esperava.
+
+Vaeltharion volta a olhar para você.
+
+— Quando finalmente trouxer sua família para cá, gostaria de estar presente para recebê-los. Embora talvez seja prudente avisar seu pai sobre mim antes. Não quero receber uma martelada no focinho como cumprimento!
+
+Gharum e Thar'Gorun caem na gargalhada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 18h25.
+- **NPCs Presentes e Relação:** Vaeltharion, Lethárien, Tharandor, Ssyraeth, Gharum e Thar'Gorun — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e reunião familiar.
+- **Eventos Cruciais Ocorridos:** Eron compartilhou sua história pessoal com Vaeltharion, que manifesta interesse em conhecer sua família.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Refeição das 18h00 servida. Inspeção dos acessos de Veyra em andamento. Nenhuma rolagem necessária. O tempo do relato foi estimado pelo Mestre, sem inventar falas ou acontecimentos da infância de Eron.
