@@ -11245,3 +11245,34 @@ A cerca de cem metros de altura, o vento sopra continuamente contra seu rosto. P
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária nesta demonstração sem alvos vivos e no início do voo tranquilo. Armas e aljava permanecem junto ao reservatório. Voo em andamento.
+
+
+## [1286] JOGADOR
+
+- Porra isso é incrível obrigado meu amigo, isso realmente eu não vou esquecer
+
+## [1287] MESTRE
+
+## Dia 50 — 14h12 | Céus de Barak-Zirak
+
+— Não há de quê, meu amigo! — responde Vaeltharion, soltando uma gargalhada que você consegue sentir vibrar através de suas escamas.
+
+Ele aproveita uma corrente de ar ascendente e ganha altitude suavemente. A cerca de trezentos metros do solo, a extensão de Barak-Zirak torna-se mais evidente: os campos recuperados, os cursos d'água, as extensas florestas e as montanhas que cercam o Vale. Ao longe, pequenos grupos de animais atravessam as pastagens.
+
+— Sabe, Eron, já visitei muitos lugares durante meus duzentos e quarenta e três anos. É raro encontrar alguém que me receba com comida, cerveja e amizade, sem esperar riquezas ou poder em troca. Também me lembrarei deste dia.
+
+Vaeltharion continua planando, sem movimentos bruscos.
+
+— Quer conhecer o restante do Vale pelo céu antes de voltarmos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Céus de Barak-Zirak, Dia 50, 14h12, aproximadamente 300 metros de altitude.
+- **NPCs Presentes e Relação:** Vaeltharion, amizade em formação; demais aliados junto ao reservatório.
+- **Linha de Missão Ativa:** Convivência diplomática e restauração de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Primeiro passeio aéreo em andamento; aproximação pessoal entre Eron e Vaeltharion.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**. Nenhuma rolagem necessária. Armas e aljava permanecem junto ao reservatório.
