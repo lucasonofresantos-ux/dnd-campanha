@@ -10037,3 +10037,134 @@ O Sistema Central conclui:
 - **Condições do Jogador:** Descansado, alimentado, recursos completos e nenhuma condição negativa.
 
 Próxima refeição: **09h00**.
+
+
+## [1240] JOGADOR
+
+- Antes da reunião vou ver os documentos que você tinha falado que foram encontrados no caminho do saber e enquanto isso comece o inventário de Thoradin
+
+Aqui role e use orientação até ter sucesso nos arquivos ditos
+
+## [1241] MESTRE
+
+## Dia 50 — 06h50 | Grande Biblioteca de Baraz-Khaz
+
+— Conforme suas ordens, Guardião. Os administradores de Thoradin iniciarão o inventário físico das tesourarias, armazéns, embarcações e equipamentos portuários.
+
+Ao chegar à biblioteca, você encontra os especialistas reunidos diante de uma grande mesa. Sobre ela estão os projetos originais dos Caminhos, os relatórios das últimas inspeções e as atas recuperadas do Conselho dos Seis.
+
+Solicitam também uma cópia do relatório do observatório de Thoradin, agora acessível.
+
+## 1. Reconstrução da cronologia do Grande Selamento
+
+**Investigação — CD 16**
+
+<card gap={2}>
+  <caption>Vantagem pelo auxílio dos arquivistas</caption>
+  2d20kh1 [~~3~~, 11] + 6 + Orientação [2]
+  <title size="xl" color="success">19 — Sucesso</title>
+</card>
+
+Você consegue ordenar os acontecimentos que antecederam o fechamento do império.
+
+<list connector="solid" marker="number" gap={2}>
+  <list-item>Os estudiosos detectaram divergências nas configurações das matrizes rúnicas.</list-item>
+  <list-item>Foram solicitadas verificações independentes para determinar a origem das irregularidades.</list-item>
+  <list-item>O Conselho discutiu restrições preventivas de circulação.</list-item>
+  <list-item>Dun-Khazâr recebeu ordens de prontidão extraordinária.</list-item>
+  <list-item>Thoradin realizou medições próprias e elaborou uma resposta técnica.</list-item>
+  <list-item>O Salão emitiu a ordem definitiva de isolamento dos Seis Caminhos.</list-item>
+</list>
+
+As discrepâncias, portanto, **já existiam antes do Grande Selamento**.
+
+## 2. Análise das matrizes rúnicas
+
+**Arcanismo — CD 18**
+
+<card gap={2}>
+  2d20kh1 [19, ~~9~~] + 6 + Orientação [3]
+  <title size="xl" color="success">28 — Sucesso</title>
+</card>
+
+Ao comparar os projetos originais com os registros técnicos das últimas inspeções, você identifica diferenças na configuração das runas de estabilização e nos parâmetros de distribuição energética.
+
+Um dos engenheiros aponta para duas placas documentais.
+
+— Observe, Guardião. Estas configurações não correspondem aos projetos originais. Há referências a intervenções de manutenção, mas os registros de autorização estão incompletos.
+
+— Não conseguimos identificar quem executou essas intervenções, nem determinar se foram realizadas para provocar as irregularidades ou para tentar corrigi-las.
+
+Sua hipótese de sabotagem interna ganha relevância, embora ainda não exista prova conclusiva.
+
+## 3. Relatório independente de Thoradin
+
+**Investigação — CD 16**
+
+<card gap={2}>
+  2d20kh1 [16, ~~1~~] + 6 + Orientação [3]
+  <title size="xl" color="success">25 — Sucesso</title>
+</card>
+
+A cópia do relatório portuário chega à biblioteca. As medições independentes confirmam que as irregularidades não eram exclusivas dos instrumentos de Baraz-Khaz.
+
+Os técnicos de Thoradin repetiram parte das verificações utilizando alimentação auxiliar independente. Mesmo assim, registraram discrepâncias.
+
+— Isso indica que não se tratava simplesmente de uma leitura incorreta do Sistema Central — explica o engenheiro.
+
+O documento termina com uma recomendação de inspeção física das matrizes e suspensão preventiva do trânsito pelas passagens afetadas.
+
+## 4. O que sabemos até agora
+
+| Hipótese | Situação |
+|---|---|
+| Fechamento acidental por falta de energia | Contrariado pelos documentos |
+| Alterações nas configurações rúnicas | Documentadas |
+| Sabotagem interna | Possível, não comprovada |
+| Falha exclusivamente nos instrumentos de medição do Saber | Contrariada pelas medições independentes |
+| Invasão estrangeira | Sem evidência documental conclusiva |
+| Destino dos 30 mil habitantes | Desconhecido |
+
+— Guardião, recomendo preservar as matrizes atuais e comparar suas configurações com os registros antigos, sem realizar alterações experimentais nos Caminhos ativos.
+
+## 5. Inventário de Thoradin
+
+Às 12h20, após sua pausa para o almoço, o Sistema Central apresenta o andamento dos trabalhos no Porto.
+
+| Setor | Situação |
+|---|---|
+| Duas tesourarias | Conferência física iniciada |
+| 34 armazéns | Contagem e avaliação da conservação |
+| 48 embarcações históricas | Localização e inspeção |
+| Equipamentos portuários | Catalogação |
+| Mercadorias comerciais | Separação por estado de conservação |
+| Arquivos comerciais | Reconciliação documental |
+
+Os valores históricos das tesourarias ainda não foram incorporados ao patrimônio disponível.
+
+**Experiência:** +75 XP pela investigação histórica e análise comparativa.
+
+<card gap={2}>
+  <caption>Eron River — Nível 4</caption>
+  <title size="xl">3.925 / 6.500 XP</title>
+  <box height={3} radius="full" background="surface-tertiary" clip={true}>
+    <box width="60.38%" height="100%" background="#B99B55"/>
+  </box>
+  <caption>60,4% do progresso acumulado até o limiar do nível 5.</caption>
+</card>
+
+— Os seis administradores continuam disponíveis para a reunião, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Grande Biblioteca de Baraz-Khaz, Dia 50, 12h20.
+- **NPCs Presentes e Relação:** Arquivistas, engenheiros, Sistema Central e escolta.
+- **Linha de Missão Ativa:** Investigação do Grande Selamento e administração de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Cronologia reconstruída, discrepâncias rúnicas documentadas, relatório independente de Thoradin recuperado e inventário portuário iniciado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+**Auditoria:** Seis expressões atuais executadas em container.exec; hash Git conferido d35af70119bf684ea055619bb10678a1c4b03bbb. Todos os três testes passaram na primeira tentativa; vantagem pelo auxílio especializado e Orientação; sem consumo de slots. Certificação das 16 expressões anteriores [1239] não comprovada no histórico disponível; novas entradas false sem alterar narrativa ou XP provisório. Divergência de [1233] pendente. Novas pistas e XP adjudicados pelo Mestre; causa e destino permanecem desconhecidos.

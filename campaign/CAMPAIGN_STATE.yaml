@@ -1756,3 +1756,38 @@ day50_thoradin_operational_complete:
   xp_award: 200
   xp_provisional: 3850
   adjudication: "16 expressões efetivamente executadas no container.exec, Python, script reproduzido byte a byte e git hash-object confirmado d35af70119bf684ea055619bb10678a1c4b03bbb. Oito testes, sete sucessos e uma falha; repetição após desmontagem/reparo, não rerrolagem gratuita. Vantagem por auxílio especializado. Orientação conjurada antes de cada teste, Consertar apenas em pequenas rupturas compatíveis, sem restaurar encantamentos. Nenhuma Inspiração ou slot gasto. Quantitativos, tempo e XP adjudicados pelo Mestre. 100% refere-se às instalações conhecidas e efetivo original, não à frota, tesouraria, patrimônio histórico ou segurança exterior. Divergência de apresentação de [1233] segue pendente."
+
+
+day50_sealing_document_crosscheck:
+  time: "12h20"
+  scene: "Grande Biblioteca de Baraz-Khaz"
+  checks:
+    chronology: {faces: [3,11], kept_index: 1, modifier: 6, guidance: 2, total: 19, dc: 16, success: true}
+    matrix_analysis: {faces: [19,9], kept_index: 0, modifier: 6, guidance: 3, total: 28, dc: 18, success: true}
+    port_response: {faces: [16,1], kept_index: 0, modifier: 6, guidance: 3, total: 25, dc: 16, success: true}
+  dice_execution: "Seis expressões realmente executadas em container.exec, hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido."
+  previous_roll_audit: "16 expressões [1239] não comprovadas no histórico disponível, correções append-only, narrativa preservada."
+  chronology: ["Divergências detectadas", "Verificações independentes solicitadas", "Restrições preventivas discutidas", "Prontidão extraordinária de Dun-Khazâr", "Resposta técnica de Thoradin", "Ordem de isolamento do Salão"]
+  new_evidence: ["Configurações de estabilização e distribuição divergentes dos projetos originais", "Referências a manutenção com autorização incompleta, autores e relação causal não estabelecidos", "Medições independentes de Thoradin, inclusive com alimentação auxiliar, confirmam discrepâncias anteriores ao Selamento"]
+  thoradin_response_document: recovered_copy_examined
+  sabotage_confirmed: false
+  sealing_cause_confirmed: false
+  population_fate_confirmed: false
+  current_matrices_physical_comparison: recommended_not_authorized
+  experimental_modifications_authorized: false
+  thoradin_inventory: {ordered: true, started: true, treasuries: 2, warehouses: 34, historical_vessels: 48, equipment: cataloguing, goods: inspection, commercial_records: reconciliation, physical_totals: pending, treasury_added_to_general_reserves: false}
+  administrators_meeting: available_not_started
+  last_confirmed_operational_census: 3399
+  all_six_paths_open: true
+  exterior_transit_authorized: false
+  meals: ["06h00", "09h00", "12h00"]
+  next_meal: "15h00"
+  bedtime: "22h00"
+  last_long_rest: "Dia50 06h00"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: true
+  xp_award: 75
+  xp_provisional: 3925
+  adjudication: "Seis expressões atuais executadas em container.exec; hash Git conferido d35af70119bf684ea055619bb10678a1c4b03bbb. Todos os três testes passaram na primeira tentativa; vantagem pelo auxílio especializado e Orientação; sem consumo de slots. Certificação das 16 expressões anteriores [1239] não comprovada no histórico disponível; novas entradas false sem alterar narrativa ou XP provisório. Divergência de [1233] pendente. Novas pistas e XP adjudicados pelo Mestre; causa e destino permanecem desconhecidos."

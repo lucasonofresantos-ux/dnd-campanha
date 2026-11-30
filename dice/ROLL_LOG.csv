@@ -1062,3 +1062,26 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-30,ERON-RIVER-ASTERION-001,day48_thoradin_incomunicaveis_attempt1_guidance,1,1d4,2,"container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",2,true
 2026-11-30,ERON-RIVER-ASTERION-001,day49_thoradin_calibracao_attempt1,2,2d20kh1+6,"3;9","container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 1; combinado 18 CD16 sucesso",15,true
 2026-11-30,ERON-RIVER-ASTERION-001,day49_thoradin_calibracao_attempt1_guidance,1,1d4,3,"container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",3,true
+
+2026-11-30,ERON-RIVER-ASTERION-001,day46_thoradin_recepcao_attempt1_audit_unverified,2,2d20kh1+6,"20;14","Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",26,false
+2026-11-30,ERON-RIVER-ASTERION-001,day46_thoradin_recepcao_attempt1_guidance_audit_unverified,1,1d4,3,"Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",3,false
+2026-11-30,ERON-RIVER-ASTERION-001,day46_thoradin_energia_attempt1_audit_unverified,2,2d20kh1+6,"6;12","Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",18,false
+2026-11-30,ERON-RIVER-ASTERION-001,day46_thoradin_energia_attempt1_guidance_audit_unverified,1,1d4,2,"Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",2,false
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_comportas_attempt1_audit_unverified,2,2d20kh1+6,"4;8","Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",14,false
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_comportas_attempt1_guidance_audit_unverified,1,1d4,2,"Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",2,false
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_comportas_attempt2_audit_unverified,2,2d20kh1+6,"13;9","Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",19,false
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_comportas_attempt2_guidance_audit_unverified,1,1d4,1,"Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",1,false
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_infiltracao_attempt1_audit_unverified,2,2d20kh1+6,"18;12","Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",24,false
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_infiltracao_attempt1_guidance_audit_unverified,1,1d4,2,"Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",2,false
+2026-11-30,ERON-RIVER-ASTERION-001,day48_thoradin_defesas_attempt1_audit_unverified,2,2d20kh1+6,"11;9","Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",17,false
+2026-11-30,ERON-RIVER-ASTERION-001,day48_thoradin_defesas_attempt1_guidance_audit_unverified,1,1d4,1,"Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",1,false
+2026-11-30,ERON-RIVER-ASTERION-001,day48_thoradin_incomunicaveis_attempt1_audit_unverified,2,2d20kh1+6,"5;15","Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",21,false
+2026-11-30,ERON-RIVER-ASTERION-001,day48_thoradin_incomunicaveis_attempt1_guidance_audit_unverified,1,1d4,2,"Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",2,false
+2026-11-30,ERON-RIVER-ASTERION-001,day49_thoradin_calibracao_attempt1_audit_unverified,2,2d20kh1+6,"3;9","Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",15,false
+2026-11-30,ERON-RIVER-ASTERION-001,day49_thoradin_calibracao_attempt1_guidance_audit_unverified,1,1d4,3,"Execução anterior [1239] não comprovada no histórico disponível; narrativa preservada",3,false
+2026-11-30,ERON-RIVER-ASTERION-001,day50_saber_chronology,2,2d20kh1+6,"3;11","container.exec real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 1; combinado 19 CD16 sucesso",17,true
+2026-11-30,ERON-RIVER-ASTERION-001,day50_saber_chronology_guidance,1,1d4,2,"container.exec real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",2,true
+2026-11-30,ERON-RIVER-ASTERION-001,day50_saber_matrix_analysis,2,2d20kh1+6,"19;9","container.exec real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 28 CD18 sucesso",25,true
+2026-11-30,ERON-RIVER-ASTERION-001,day50_saber_matrix_analysis_guidance,1,1d4,3,"container.exec real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",3,true
+2026-11-30,ERON-RIVER-ASTERION-001,day50_saber_port_response,2,2d20kh1+6,"16;1","container.exec real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 25 CD16 sucesso",22,true
+2026-11-30,ERON-RIVER-ASTERION-001,day50_saber_port_response_guidance,1,1d4,3,"container.exec real; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",3,true

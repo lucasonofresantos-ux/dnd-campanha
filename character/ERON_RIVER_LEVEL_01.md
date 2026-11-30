@@ -701,3 +701,7 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 ## Checkpoint Dia50 06h30 [1238–1239]
 - Ladino2/Artífice2, PV39/39 CA16 XP3850/6500 provisórios (+200 pela recuperação de Thoradin), slots2/2, Dados de Vida4d8, Tinker's Magic4/4, Inspiração Heroica disponível, sem condições/exaustão. Descansos válidos às06h dias47–50. Rotina refeições06/09/12/15/18/21h e dormir22h. Orientação oito vezes e Consertar onde compatível; nenhum slot gasto. Nenhuma aquisição pessoal, frota e patrimônio do Porto não inventariados. Todos os Caminhos internos abertos; exteriores fechados.
+
+
+## Checkpoint Dia50 12h20 [1240–1241]
+- Ladino2/Artífice2, PV39/39, CA16, slots2/2, Inspiração Heroica disponível, XP3925/6500 provisórios (+75 investigação aprofundada, distinta da localização anterior). Orientação em três testes, sem gasto de slots, nenhuma aquisição pessoal. Conhecimento da cronologia, configurações divergentes, manutenção com registros incompletos e confirmação por medições independentes. Refeições06/09/12h, próxima15h; último descanso06h. Reunião ainda não iniciada.
