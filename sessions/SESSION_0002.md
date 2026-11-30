@@ -409,3 +409,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [1489] Dia52 15h00. Eron planeja solicitar guarda a Iria para levantamento; Ed concorda. Direitos anteriores preservados; guarda ainda não solicitado. Auditoria: Percepção do turno 1487 não verificada; narrativa preservada. Sem nova rolagem ou gasto.
 
 - [1491] Dia52 15h02. Conversa bem-humorada com Alda e Ed; Eron confirma intenção de solicitar guarda posteriormente. Ainda na estalagem. Sem gasto ou rolagem.
+
+- [1493] Dia52 15h12. Eron solicita escolta no posto da Vigília. Iria pede autorização, duração, regiões e informação sobre ameaça concreta. Nenhum guarda designado, sem gasto ou rolagem.
