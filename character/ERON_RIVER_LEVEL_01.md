@@ -632,3 +632,6 @@ Dia12 19h05: três cervejas na hospedagem de Alda por 12 PC (4 PC cada, preço a
 - [844] Dia23 19h10: duas cervejas pagas por 8 PC; saldo 148 PO 4 PP 2 PC. PV e XP inalterados.
 
 - [860] Dia23 19h23: compra pergaminho cartográfico antigo com inscrições anãs deterioradas e estojo de couro por 2 PO. Saldo 146 PO 4 PP 2 PC. Itens em posse, peso não aferido; Ed mantém anotações.
+
+## Atualização Dia33 — nível total 4
+Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; proficiência +2; PV 39/39 (30 + 5 fixo +2 CON +2 Vigoroso), 4d8 Dados de Vida. XP 3150 provisório, próximo limiar 6500. Valores históricos anteriores não substituem esta atualização. Método fixo adotado para PV, sujeito à confirmação do jogador.
