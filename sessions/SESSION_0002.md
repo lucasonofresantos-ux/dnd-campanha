@@ -421,3 +421,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [1501] Dia52 15h32. Eron visita Durnak e cumprimenta em anão; movimento sazonal na ferraria, Durnak pergunta sobre terras e Intendência. Sem compra, serviço, XP ou rolagem.
 
 - [1503] Dia52 15h35. Durnak informa que mercador Garrick Voss ainda não retornou, relata reabertura de galerias há semanas e uso antigo da pedreira para pedra comum, sem referência a mithral. Hipótese de depósito permanece não comprovada; sigilo respeitado. Sem rolagem ou XP.
+
+- [1505] Dia52 15h38. Eron reafirma aquisição definitiva e direitos minerais; Durnak alerta que localização da pedreira relativamente à reserva é incerta e continuará investigação discreta. Nenhuma paralisação, gasto, XP ou rolagem.
