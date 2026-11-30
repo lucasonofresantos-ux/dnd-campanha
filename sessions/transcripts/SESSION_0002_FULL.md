@@ -6957,3 +6957,39 @@ Por alguns instantes, apenas o movimento das águas rompe o silêncio.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem. As hipóteses dos aliados não constituem revelação da causa do Selamento. Nenhuma nova ameaça externa confirmada; políticas de segurança permanecem inalteradas.
+
+
+## [1182] JOGADOR
+
+- Isso eu quero descobrir, soube que enfrentaram e venceram dragões e exércitos, em suma eram praticamente inderrotaveis... Ou algo muito poderoso ou algo de dentro, pelo que li o guardião era da linhagem dos barba de cobre e pelo meu pai posso dizer que são justos, as vezes alguém queria usar o poder dos caminhos para dominar outros reinos ou algo assim, as vezes a ganância toma conta, mas quero descobrir por que fecharam, melhor aprender com os erros deles que cometer os mesmos erros. Mas isso temos tempo
+
+## [1183] MESTRE
+
+Thar'Gorun apoia suas grandes mãos sobre os joelhos.
+
+— Uma fortaleza pode resistir a milhares de inimigos e ainda assim cair pela decisão de um único indivíduo que possua autoridade suficiente. Mas não devemos condenar os antigos sem conhecer suas razões.
+
+Tharandor inclina seus galhos em concordância.
+
+— Talvez o Selamento tenha sido um erro. Talvez tenha sido a decisão mais sábia que aquele Guardião poderia tomar. Antes de julgar sua escolha, precisamos compreender as circunstâncias.
+
+— E enquanto você procura essas respostas, nós cuidaremos deste lugar — acrescenta Lethárien. — Não precisamos reconstruir em quarenta dias aquilo que os anões levaram gerações para erguer.
+
+Ssyraeth aproxima-se da margem.
+
+— Se os registros das águas profundas puderem ajudar a esclarecer o que aconteceu, farei questão de recuperá-los. Talvez existam acontecimentos que as pedras, as árvores e as águas ainda guardem, mesmo que ninguém esteja aqui para contá-los.
+
+Gharum ergue sua caneca vazia mais uma vez.
+
+— Por enquanto, meu amigo, temos paz, um lugar para viver e uma boa companhia. Não é pouco.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 18h15.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, amigos e aliados.
+- **Linha de Missão Ativa:** Recuperar o Saber e o Porto; esclarecer o Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Discussão sobre a responsabilidade dos Guardiões e possíveis causas do Selamento; Ssyraeth reafirma colaboração na recuperação dos registros hidrológicos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem. As possibilidades discutidas são hipóteses dos personagens, não fatos históricos confirmados. Nenhum novo indício material encontrado.
