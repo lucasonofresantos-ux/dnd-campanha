@@ -694,3 +694,26 @@ day40_deep_cultivation_open:
   biological_inventory_consulted: false
   samples_taken: false
   pending_check: null
+
+day40_botanical_inventory:
+  time: "14h50"
+  scene: "Estação de cultivo profundo, Barak-Zirak"
+  source: "Registros do terminal, inspeção física pendente"
+  species:
+    alga_prateada: {count: 240, use: "Alimentação, farinha e suplementos minerais"}
+    lirio_abissal: {count: 36, use: "Preparados medicinais"}
+    musgo_de_safira: {colonies: 84, use: "Filtragem da água"}
+    raiz_de_perola: {count: 48, use: "Alimentação e amido"}
+    flor_da_corrente: {count: 32, use: "Pesquisa de preparados de respiração aquática"}
+    erva_do_silencio: {count: 64, use: "Extratos calmantes e anestésicos"}
+    coral_runico_vegetal: {colonies: 18, use: "Armazenamento de pequenas quantidades de energia mágica"}
+    lotus_lunar: {count: 12, use: "Pesquisa de encantamentos"}
+    alga_luminosa: {colonies: 120, use: "Iluminação subaquática"}
+  homebrew: true
+  mechanics_and_recipes_defined: false
+  reproductive_reserve: present_unquantified
+  facilities: {isolated_chambers: 4, beds: 24, nutrient_tanks: 8, research_benches: 3, preservation_containers: 48}
+  aquatic_constructs: {registered: 12, dormant_responding: 4, unresponsive: 8, operational: 0, historical_census_reconciliation_pending: true}
+  ssyraeth_offers_collaboration: true
+  samples_taken: false
+  main_circulation: disabled
