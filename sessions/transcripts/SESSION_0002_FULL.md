@@ -4983,3 +4983,135 @@ A rotina será retomada com almoço às 12h, jantar às 20h e descanso às 22h, 
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhum dado lançado; aguardando teste ou autorização. Efetivo de reforços, horário e rotina adjudicados pelo Mestre; transferências não aumentam o total geral. Lacunas de transcrição anteriores e auditorias permanecem pendentes.
+
+
+## [1096] JOGADOR
+
+Aqui sigo como nos outros dias pode rolar oque precisar, mesma rotina dos últimos caminhos e como vou com calma tenho vantagem e vou até ter sucesso
+
+## [1097] MESTRE
+
+## Dia 35 — Recuperação de Dun-Khazâr
+
+— Compreendido, Guardião. Seguiremos os procedimentos adotados nos outros Caminhos, sem acelerar os trabalhos em detrimento da segurança.
+
+As equipes dividem-se entre os setores acessíveis. Você trabalha diretamente com os engenheiros nas intervenções mais complexas, enquanto os demais construtos executam reparações independentes.
+
+### 07h25–09h10 | Identificação de aliados
+
+**Arcanismo — CD 16**
+
+2d20kh1 [13, ~~12~~] + 6 + Orientação [3] = **22 — Sucesso.**
+
+Os dispositivos de identificação dos setores conectados passam a reconhecer suas credenciais e as dos construtos autorizados.
+
+### 09h10–10h30 | Integridade do Caminho
+
+**Investigação — CD 15**
+
+2d20kh1 [15, ~~7~~] + 6 + Orientação [2] = **23 — Sucesso.**
+
+A passagem e a câmara de recepção são verificadas. Nenhuma falha estrutural relevante é encontrada nesses locais.
+
+### 10h30–15h20 | Distribuição energética
+
+Você interrompe os trabalhos ao meio-dia para almoçar e retorna posteriormente.
+
+**Arcanismo — CD 18**
+
+2d20kh1 [~~4~~, 17] + 6 + Orientação [3] = **26 — Sucesso.**
+
+A distribuição energética dos setores conectados é recuperada, permitindo reativar equipamentos anteriormente inacessíveis.
+
+### 15h20–19h40 | Defesas automatizadas
+
+<card gap={2}>
+  <row align="center">
+    <box flex={1} gap=1>
+      **Primeira tentativa — CD 18**
+      <caption>2d20kh1 [1, 3] → 3 + 6 + Orientação [1]</caption>
+    </box>
+    <title size="xl" color="danger">10</title>
+  </row>
+  <caption>Falha. Um circuito secundário impede a sincronização das defesas. O sistema permanece isolado por segurança.</caption>
+  <divider/>
+  <row align="center">
+    <box flex={1} gap=1>
+      **Segunda tentativa — CD 18**
+      <caption>2d20kh1 [11, 16] → 16 + 6 + Orientação [4]</caption>
+    </box>
+    <title size="xl" color="success">26</title>
+  </row>
+  <caption>Sucesso após a substituição do circuito defeituoso.</caption>
+</card>
+
+— Guardião, recuperamos o controle das defesas conectadas à rede. Os três setores anômalos permanecem isolados. Não autorizarei sua reativação indiscriminada.
+
+## 20h00 | Balanço do primeiro dia
+
+<card gap={3}>
+  {#each [{n:"Identificação de aliados conectados",a:100},{n:"Integridade estrutural geral estimada",a:91},{n:"Distribuição energética",a:100},{n:"Defesas automatizadas",a:82}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        **{r.a}%**
+      </row>
+      <box height={9} background="surface-tertiary" radius="full">
+        <box height={9} background="#368568" width={`${r.a}%`} radius="full"/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+### Recuperação dos construtos
+
+| Situação | Início do dia | Final do dia |
+|---|---:|---:|
+| Operacionais | 112 | 268 |
+| Em repouso | 304 | 176 |
+| Avariados | 208 | 180 |
+| Incomunicáveis | 144 | 144 |
+| **Total original** | **768** | **768** |
+
+Foram reativadas 128 unidades adormecidas e reparadas outras 28. Os 56 reforços e integrantes da escolta não estão incluídos nesse inventário.
+
+## Dia 36 — 06h00 | Salão dos Seis Caminhos
+
+Após jantar e retornar aos seus aposentos às 22h, você conclui seu descanso longo. Pela manhã, UM-019 serve seu café.
+
+As equipes permaneceram trabalhando durante a noite, respeitando os limites de segurança estabelecidos.
+
+— Bom dia, Guardião. Nenhuma emergência durante seu repouso. Podemos continuar a recuperação das unidades e instalações militares. Contudo, recomendo que esteja presente quando iniciarmos a investigação dos setores anômalos.
+
+<card gap={2}>
+  <caption>Efetivo original de Dun-Khazâr após os trabalhos noturnos</caption>
+  <title size="2xl" color="success">356/768 operacionais</title>
+  {#each [{n:"Operacionais",v:356,c:"#368568"},{n:"Em repouso",v:112,c:"#668fbe"},{n:"Avariados",v:156,c:"#bd9447"},{n:"Incomunicáveis",v:144,c:"#858585"}] as r}
+    <row align="center">
+      <box size="10px" background={r.c} radius="sm"/>
+      <text>{r.n}</text>
+      <spacer/>
+      **{r.v}**
+    </row>
+  {/each}
+  <box direction="row" height={16} radius="md" clip={true} gap={0}>
+    {#each [{v:356,c:"#368568"},{v:112,c:"#668fbe"},{v:156,c:"#bd9447"},{v:144,c:"#858585"}] as r}
+      <box width={`${r.v/768*100}%`} background={r.c}/>
+    {/each}
+  </box>
+  <caption>244 unidades originais recuperadas desde a abertura do Caminho.</caption>
+</card>
+
+Os trabalhos de manutenção rotineira continuarão conforme sua autorização. A investigação das três anomalias permanece pendente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 36, 06h00.
+- **NPCs Presentes e Relação:** UM-019 e Sistema Central, cooperativos.
+- **Linha de Missão Ativa:** Recuperação de Dun-Khazâr.
+- **Eventos Cruciais Ocorridos:** Identificação, energia e defesas conectadas recuperadas; 244 construtos restaurados; três setores isolados; descanso longo concluído.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Dez expressões executadas realmente em Python, script com hash Git d35af70119bf684ea055619bb10678a1c4b03bbb. Vantagem pelo auxílio efetivo dos engenheiros, não apenas pela calma; Orientação em cada teste. CDs, duração, produção e avanços autônomos adjudicados pelo Mestre. XP e inventário geral pendentes de auditoria.
