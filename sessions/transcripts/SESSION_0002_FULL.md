@@ -14731,3 +14731,46 @@ O Sistema aguarda sua decisão.
 - **Ouro territorial:** 190 kg no último inventário confirmado; nenhuma retirada efetuada.
 
 Referência de avaliação: Dungeon Master's Guide 2024, 50 PO por libra de ouro; barras comerciais de 5 libras valem 250 PO. A quantidade de barras existentes ainda não foi confirmada.
+
+
+## [1438] JOGADOR
+
+- Vou levar na bolsa devoradora e já comece o benefíciamento do ouro bruto para barras para repor o retirado
+
+## [1439] MESTRE
+
+### Dia 51 — 21h50 | Salão dos Seis Caminhos
+
+— Como ordenar, Guardião. Karak-Mith iniciará o beneficiamento do minério de ouro armazenado, com prioridade para recompor a quantidade retirada.
+
+Enquanto o jantar permanece servido, os construtos conferem a reserva beneficiada, preparam 64 barras comerciais de cinco libras e as transportam até o Salão. Após verificarem a capacidade restante da sua Bolsa Porta-Tudo, acomodam os lingotes em seu interior, sem exceder o limite de carga.
+
+— A retirada está registrada como recurso territorial destinado à aquisição e regularização da serra. As equipes de beneficiamento determinarão o rendimento do minério antes de estabelecer um prazo para a reposição integral.
+
+| Inventário de ouro beneficiado | Quantidade |
+|---|---:|
+| Reserva antes da retirada | 190 kg |
+| Barras retiradas | 64 |
+| Peso retirado | 145,15 kg |
+| Valor de referência retirado | 16.000 PO |
+| Reserva beneficiada restante | 44,85 kg |
+| Minério bruto antes do processamento | 3.700 kg |
+| Meta de reposição | 145,15 kg |
+
+— Separei contabilmente quatro barras para a Intendência e sessenta para Harlan. Nenhuma moeda territorial foi retirada. Informarei quando a primeira remessa de ouro beneficiado estiver disponível.
+
+O Sistema encerra o registro, e os construtos retornam às suas funções.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Salão dos Seis Caminhos, Dia 51, 21h50.
+- **NPCs Presentes e Relação:** Sistema Central — subordinado ao Guardião.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** 64 barras acondicionadas na Bolsa Porta-Tudo; beneficiamento autorizado e iniciado, rendimento e prazo ainda desconhecidos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
+- **Compromissos do Dia 52:** Harlan às 6h e Intendência às 8h.
+
+Nenhuma rolagem necessária. O horário e a preparação do lote foram definidos pelo Mestre. O peso exato dos demais pertences na bolsa permanece sem registro numérico; sua capacidade foi conferida na cena.
