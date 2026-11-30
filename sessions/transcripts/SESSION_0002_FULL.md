@@ -10579,3 +10579,44 @@ Após uma breve pausa, Gharum pergunta:
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária. Uma caneca consumida anteriormente e um gole da segunda; nenhuma condição negativa aplicada.
+
+
+## [1256] JOGADOR
+
+- então isso eu tambem quero ver a cara dele, mas acho que não vai se arrepender de ter me dado como herança e como reconhecimento de descente dos barba de cobre, ele se faz de durão mas vai chorar e depois vai querer garantir que esta tudo perfeito, vai encontrar um defeito para reclamar e vai ficar pegando no pé dos construtors kkkkkkkkkkkk.
+- nikka vai ter varias histórias e o brakka tambem, na verdade todos eles, eu era bem atentado quando pequeno kkkkkkkkkkkkkk
+- é pessoal voces estão vendo uma coisa voando para ca ou é só eu... parece meio grande e ta bem longe, la aquela sombra no céu
+
+## [1257] MESTRE
+
+## Dia 50 — 13h22 | Barak-Zirak
+
+— Então os construtos finalmente conhecerão o verdadeiro significado da palavra manutenção! — brinca Thar'Gorun.
+
+Gharum ainda está rindo quando você chama a atenção para o céu. Lethárien vira-se na direção que você indica, protegendo os olhos da claridade com uma das mãos.
+
+— Estou vendo também, Eron...
+
+Uma silhueta escura destaca-se contra o céu, acima das montanhas distantes. Por alguns instantes desaparece contra o relevo, mas volta a surgir, aparentemente planando na direção do Vale. A distância impede que você distinga sua forma com precisão.
+
+Tharandor ergue a cabeça. Ssyraeth permanece imóvel junto à margem, observando. Duas sentinelas da sua escolta voltam-se para a mesma direção.
+
+— Estranho... — murmura Lethárien.
+
+**Faça um teste de Sabedoria (Percepção): 1d20 + 7.**
+
+O teste determinará o que Eron consegue distinguir da silhueta a essa distância.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 50, 13h22.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien, Ssyraeth, Sistema Central e escolta.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Silhueta aérea não identificada avistada ao longe; natureza e intenções desconhecidas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+Teste de Percepção solicitado, aguardando sua rolagem. Nenhuma iniciativa iniciada.
