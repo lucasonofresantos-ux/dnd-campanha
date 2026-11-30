@@ -4236,3 +4236,63 @@ Entre os índices disponíveis, você encontra referências a:
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Aguardando rolagem. Horário, organização dos índices e vantagem por auxílio adjudicados pelo Mestre; conteúdo dos documentos ainda não revelado. Estado YAML, log de dados e auditoria de XP pendentes.
+
+
+## [1073] JOGADOR
+
+18
+
+## [1074] MESTRE
+
+**Investigação: 18 natural + 6 = 24.**
+
+Com o auxílio do Sistema Administrativo, você inicia a leitura dos documentos, cruzando as informações dos diferentes setores.
+
+## Arquivos de Barak-Zirak
+
+**1. Agricultura e pecuária**
+
+Os registros descrevem um sistema de produção diversificado, com rotação de culturas, pomares, pastagens, criação de bovinos, ovinos, caprinos e aves. Os anões utilizavam os construtos para os trabalhos pesados, enquanto agricultores especializados supervisionavam a produção.
+
+Há registros históricos da colaboração das dríades e dos entes no manejo ambiental, confirmando o que seus novos aliados lhe contaram.
+
+**2. Recursos hídricos**
+
+Você encontra as plantas do reservatório central, incluindo estruturas de captação, comportas, canais de irrigação e mecanismos de controle do nível das águas.
+
+Uma instalação chama sua atenção:
+
+**Estação Inferior de Regulação Hidráulica.**
+
+Os documentos indicam uma ligação subterrânea entre a estação e uma galeria técnica acessível por terra, na margem ocidental do reservatório.
+
+— Guardião, esta instalação apresenta características compatíveis com a construção descrita por Ssyraeth. Existe a possibilidade de acessá-la sem mergulhar.
+
+**3. Equipamentos de manutenção**
+
+O inventário histórico menciona equipamentos de proteção para trabalhos subaquáticos e artefatos destinados à respiração aquática. Entretanto, os registros não confirmam se ainda existem exemplares utilizáveis.
+
+**4. Administração territorial**
+
+Você encontra antigos protocolos de distribuição de alimentos entre os Seis Caminhos, manutenção de reservas estratégicas e controle da produção.
+
+Esses documentos poderão auxiliar diretamente os novos administradores do Vale.
+
+**5. Últimos registros históricos**
+
+As últimas correspondências legíveis mencionam a suspensão das exportações de alimentos, a concentração dos trabalhadores nas instalações protegidas e uma ordem de emergência proveniente do Salão dos Seis Caminhos.
+
+A causa da emergência não aparece nos documentos recuperados.
+
+O Sistema indica que a pesquisa consumiu aproximadamente duas horas. A galeria ocidental pode ser inspecionada, mas seu estado atual é desconhecido.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Arquivo administrativo de Barak-Zirak, Dia 34, 16h25.
+- **NPCs Presentes e Relação:** Sistema Administrativo e vinte sentinelas, cooperativos.
+- **Linha de Missão Ativa:** Recuperação do Vale e investigação da estação submersa.
+- **Eventos Cruciais Ocorridos:** Planta com possível acesso terrestre localizada; inventário histórico de recursos subaquáticos identificado; registros de emergência recuperados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+O 18 foi interpretado como face natural válida, sem segunda face informada; nenhuma rolagem adicional ou Orientação aplicada. Conteúdo documental e duração adjudicados pelo Mestre. Estado YAML, log de dados e auditoria de XP pendentes.
