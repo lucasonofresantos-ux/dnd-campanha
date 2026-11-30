@@ -795,3 +795,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 17h55 — Barak-Zirak:** Eron autoriza inspeção dos acessos exteriores de Veyra, sem abrir ou modificar selamentos. Vaeltharion comenta seu apreço por conhecimento e pergunta sobre a infância de Eron. Turnos 1308–1309.
+
+
+- **Dia 50, 17h55–18h25 — Barak-Zirak:** Eron relata sua história a Vaeltharion, que manifesta interesse em conhecer Gruner e receber sua família. Refeição das 18h00 servida; inspeção de Veyra em andamento. Turnos 1310–1311.
