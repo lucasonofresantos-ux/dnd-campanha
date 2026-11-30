@@ -14164,3 +14164,44 @@ O intendente fecha o livro de registros.
 - **Saldo contratual de Ed:** 294 PO.
 - **Primeiro pagamento à Intendência:** 30 PO previstos para o Dia 56.
 - **Posse provisória:** Requerida, ainda não concedida.
+
+
+## [1412] JOGADOR
+
+- Intendente acho que tenho algum crédito aqui pode dar entrada e em 7 dias levanto o pagamento necessário a não ser que aceite o pagamento em ouro ou pedras preciosas
+
+## [1413] MESTRE
+
+### Dia 51 — 13h56 | Intendência
+
+O intendente apoia os braços sobre a mesa.
+
+— Você tem uma boa reputação conosco, Eron. A obra da estrada foi bem executada e cumpriu seus compromissos. Posso autorizar o início da tramitação sem exigir o adiantamento das certidões.
+
+Ele se volta para Maela.
+
+— Altere o prazo do primeiro pagamento para o Dia 58.
+
+— Quanto ao ouro, aceitamos moedas e podemos receber ouro em barras ou lingotes, desde que seja pesado, avaliado quanto à pureza e tenha procedência legítima. Para pedras preciosas, precisaríamos de uma avaliação independente e da autorização da tesouraria. Não temos um avaliador permanente aqui.
+
+Ed olha para você.
+
+— Se puder pagar diretamente em ouro, talvez nem precise recorrer a Harlan para quitar as despesas administrativas.
+
+O intendente estende a mão.
+
+— Começaremos a tramitação hoje. Daqui a sete dias, você retorna para acertarmos as primeiras despesas e, espero, já teremos alguma resposta do Conselho sobre o Monte Veyra.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência, Dia 51, 13h56.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã; intendente — relação favorável.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Tramitação autorizada sem adiantamento; primeiro pagamento prorrogado para o Dia 58; possibilidade de pagamento direto em ouro mediante avaliação.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Primeiro pagamento à Intendência:** 30 PO, Dia 58.
+- **Posse provisória:** Requerida, aguardando decisão do Conselho.
