@@ -1032,3 +1032,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 12h25:** Eron entrega 30 PO do caixa territorial a Alda como crédito para hospedagem/alimentação de Ed e equipe; saldo territorial 176 PO, quatro barras; crédito com Alda 30 PO. Ed sai para planejamento. Alda mostra duas prateleiras danificadas e indica materiais disponíveis. Reparos ainda não iniciados; Conselho pendente. Sem XP ou rolagem. Turnos 1482–1483.
+
+
+- **Dia 52, 12h25–14h50:** Eron repara duas prateleiras de Alda com ferramentas e truque Consertar; sem gasto ou teste. Mensageiro chega 14h45, Ed retorna minutos depois. Conselho defere posse provisória das terras públicas disponíveis do Monte Veyra, reserva administrativa e levantamento territorial, com prazo inicial 120 dias prorrogável, preservação de direitos anteriores, mapas e memoriais exigidos. Extensão à serra condicionada a identificação de limites e direitos; domínio definitivo e direitos de recursos naturais pendentes. Partida prevista Dia53 06h. Alda coloca três canecas à mesa, consumo não confirmado. Sem nova despesa ou XP. Turnos 1484–1485.
