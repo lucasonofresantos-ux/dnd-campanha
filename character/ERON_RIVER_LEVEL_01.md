@@ -669,3 +669,7 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 ## Formação rúnica — relato do Dia40 [1206–1207]
 - Eron afirma não cometer erros na escrita de runas anãs desde os doze anos. Gruner exigia horas de repetição e mil cópias de runas erradas. Informação biográfica sobre a escrita aprendida, não garantia de decifração de runas arcanas ou desconhecidas nem bônus mecânico novo. Os cinco aliados presentes ouviram o relato.
+
+
+## Herança familiar e tradição oral — Dia40 [1208–1209]
+- Gruner contava histórias sobre Thûn-Khazad como fábulas e contos de fadas. Entregou a chave como herança de família; nem ele nem Eron conheciam então sua verdadeira função. Eron relata ter encontrado a entrada acidentalmente. Os cinco aliados presentes ouviram o relato. Conteúdo específico das lendas ainda não relatado nesta cena; nenhum novo direito, item ou efeito mecânico concedido.

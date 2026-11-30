@@ -686,3 +686,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia40 19h30 aproximado [1204–1205] — Eron cogita enviar recado à família adotiva por mensageiro goblin de confiança, procurando evitar riscos, e explica o caráter jocoso do mapa enviado a Gruner. Tharandor recomenda preservar a localização dos Caminhos. Nenhum mensageiro selecionado, recado enviado ou convite executado nesta cena. Sem rolagem ou alteração mecânica.
 
 - Dia40 19h35 aproximado [1206–1207] — Eron relata treinamento rigoroso da escrita rúnica anã com Gruner, afirma não errar runas desde os doze anos. Gharum pergunta o que Gruner sabe dos antepassados, Guardiões e Seis Caminhos. Sem nova evidência histórica, rolagem ou alteração mecânica.
+
+- Dia40 19h40 aproximado [1208–1209] — Eron relata que Gruner contava histórias sobre Thûn-Khazad como fábulas e lhe entregou a chave como herança familiar, sem que ambos conhecessem sua verdadeira função; a entrada foi encontrada acidentalmente. Ssyraeth pergunta sobre o conteúdo das lendas. Nenhuma nova evidência histórica ou alteração mecânica.

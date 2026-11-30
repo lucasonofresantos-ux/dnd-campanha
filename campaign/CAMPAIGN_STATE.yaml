@@ -1234,3 +1234,22 @@ day40_runic_childhood_training:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day40_family_legends_and_key:
+  time: "19h40 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  player_account: "Gruner contava histórias sobre o lugar como fábulas e contos de fadas; entregou a chave como herança familiar sem conhecer sua função real. Eron também desconhecia a função e encontrou a entrada por acidente."
+  ssyraeth_asks_about_legends: true
+  specific_legend_content_disclosed: false
+  new_historical_evidence: false
+  beer_mugs_consumed_by_eron: 2
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed

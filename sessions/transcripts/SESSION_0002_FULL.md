@@ -7480,3 +7480,40 @@ Gharum concorda entusiasmado.
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Eron revela o rigor de seu aprendizado da escrita rúnica anã com Gruner e seu domínio desde os doze anos.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
+
+
+## [1208] JOGADOR
+
+- Este lugar virou história de loucos, ele me contava como fabulas, contos de fadas, e me deu a chave daqui como herança de família, nem eu nem ele fazia ideia do que era, literalmente encontrei por acidente a entrada, e que belo acidente
+
+## [1209] MESTRE
+
+Gharum observa você por alguns instantes e começa a rir.
+
+— Então, durante todos esses anos, Gruner guardou a chave de Thûn-Khazad sem sequer saber o que possuía!
+
+Thar'Gorun balança a cabeça.
+
+— Exércitos inteiros teriam marchado em busca dessa chave, e ela estava nas mãos de um ferreiro que a entregou ao filho como herança.
+
+Tharandor contempla as estrelas.
+
+— É curioso como a história se transforma. Os acontecimentos tornam-se relatos, os relatos tornam-se lendas, e as lendas acabam sendo contadas às crianças antes de dormir. Até que alguém encontra aquilo que todos julgavam impossível.
+
+Lethárien sorri.
+
+— Imagine quando puder dizer ao seu pai que aquelas histórias eram verdadeiras.
+
+Ssyraeth ergue a cabeça acima da água.
+
+— Mas fiquei curiosa, Eron. O que exatamente Gruner contava sobre os antigos Guardiões? As histórias que sobreviveram lá fora podem ser diferentes daquelas que conhecemos aqui.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 19h40.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron esclarece que Gruner conhecia Thûn-Khazad apenas por meio de lendas familiares e desconhecia a verdadeira função da chave herdada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
