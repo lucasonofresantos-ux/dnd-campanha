@@ -981,3 +981,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 06h45:** Harlan conclui pesagem e testes preliminares das 60 barras, peso uniforme e pureza aparente excepcional; composição exata não certificada. Eron declara legitimidade e propriedade e solicita 1.000 PO com urgência. Harlan oferece adiantamento sem juros antes do meio-dia, descontado das vendas, e estimativas de receita líquida acumulada: 3–5 mil nos dias 55–57, 8–10 mil nos dias 62–67, até 14.100 nos dias 72–82. Acordo de consignação e adiantamento ainda não aceitos, sem entrega ou pagamento; quatro barras permanecem na bolsa. Turnos 1448–1449.
+
+
+- **Dia 52, 07h05:** Eron aceita consignar 60 barras a Harlan, recebe recibo e adiantamento de 1.000 PO sem juros, dedutível das vendas. Comissão 6%, saldo projetado 13.100 PO antes de transporte. Autoriza despesas necessárias à reunião familiar; estimativa 250 PO, saldo projetado após transporte 12.850 PO, nenhum transporte contratado ou despesa paga. Quatro barras e 1.000 PO territoriais com Eron; patrimônio pessoal inalterado. Sem rolagens. Turnos 1450–1451.
