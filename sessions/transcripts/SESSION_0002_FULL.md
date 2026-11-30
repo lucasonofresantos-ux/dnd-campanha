@@ -1962,3 +1962,73 @@ Gharum aproxima-se do primeiro pilar avariado.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
 
 Nenhuma rolagem nova. Consentimento adjudicado pelo Mestre. A execução Python alegada na avaliação anterior não está confirmada no histórico disponível. Auditoria, transcrição anterior e estado YAML pendentes.
+
+## [983–984] PENDÊNCIA DE TRANSCRIÇÃO
+
+Restauração planar anterior: dez faces fornecidas pelo jogador registradas no commit 31e8bd3; transcrição literal pendente. Saldo narrativo de 3.050 XP, evolução não aplicada.
+
+## [985] JOGADOR
+
+- Thar'Gorun lamento por isso é pela dor que aumentou mas avisei que podia acontecer e não posso nem culpa o último guardião sem saber oque aconteceu, mas fico feliz de conseguir concertar
+- &#x20;Gharun é por sua conta e risco, a princípio está tudo certo mas não sei oque pode acontecer
+- Sistema abra a passagem
+
+## [986] MESTRE
+
+Thar'Gorun ergue-se lentamente.
+
+— Não precisa lamentar, Eron River. Aquela última dor foi breve diante de tudo o que suportei. Quanto ao antigo Guardião, talvez eu também tenha sido injusto ao julgá-lo sem compreender o que aconteceu.
+
+Gharum aproxima-se do anel de travessia.
+
+— Conheço os riscos e aceito enfrentá-los. Se não retornar, não considere isso uma dívida.
+
+## Dia 32 — 05h25 | Primeira travessia planar
+
+— Autorização recebida. Iniciando abertura controlada da passagem — anuncia o Sistema.
+
+Os quatro pilares brilham simultaneamente. Uma onda de energia percorre o anel, e a imagem das montanhas do outro lado torna-se mais nítida.
+
+Gharum estende um braço através da abertura. Permanece assim durante alguns segundos, antes de atravessá-la completamente.
+
+— Travessia concluída. Nenhuma instabilidade detectada — informa o Sistema.
+
+Dois minutos depois, Gharum retorna.
+
+— **Eron! É a nossa terra! A passagem funciona!**
+
+Thar'Gorun aproxima-se do anel, contemplando o outro plano. Pela primeira vez desde que você o encontrou, sua voz soa tranquila.
+
+— Depois de tanto tempo...
+
+Ele volta-se para você.
+
+— Guardião, gostaria de permanecer mais algum tempo neste mundo. Preciso reunir meus semelhantes e comunicar-lhes que podem regressar. Nem todos desejarão partir. Alguns talvez prefiram permanecer aqui, caso esteja disposto a restabelecer o antigo entendimento entre nossos povos.
+
+Gharum acrescenta:
+
+— Aqueles que permanecerem poderão novamente trabalhar ao lado dos seus construtos, como fazíamos com os antigos anões. Naturalmente, por nossa própria vontade.
+
+O Sistema apresenta o resultado da operação.
+
+| Indicador | Situação |
+|---|---|
+| Estabilidade planar | Normal |
+| Travessia de ida | Bem-sucedida |
+| Travessia de retorno | Bem-sucedida |
+| Contenção elemental | Operacional |
+| Sofrimento de Thar'Gorun | Cessado, segundo seu relato |
+| Trânsito dos demais elementais | Aguardando autorização |
+
+— Guardião, a primeira travessia bidirecional foi concluída com sucesso.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Câmara da Fenda Elemental, Karak-Mith, Dia 32, 05h28.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, amistosos; doze construtos técnicos.
+- **Linha de Missão Ativa:** Viabilizar o retorno dos elementais e negociar a convivência voluntária.
+- **Eventos Cruciais Ocorridos:** Primeira travessia bidirecional concluída; passagem estável durante o teste; proposta de restabelecimento do antigo entendimento.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 ainda não aplicado; aproximadamente 23 horas acordado.
+
+Nenhuma nova rolagem necessária: travessia experimental adjudicada com base nos testes anteriores bem-sucedidos. A abertura não autoriza trânsito irrestrito. Estado YAML, transcrições anteriores e auditoria pendentes.
