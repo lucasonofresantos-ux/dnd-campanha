@@ -705,3 +705,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 ## Checkpoint Dia50 12h20 [1240–1241]
 - Ladino2/Artífice2, PV39/39, CA16, slots2/2, Inspiração Heroica disponível, XP3925/6500 provisórios (+75 investigação aprofundada, distinta da localização anterior). Orientação em três testes, sem gasto de slots, nenhuma aquisição pessoal. Conhecimento da cronologia, configurações divergentes, manutenção com registros incompletos e confirmação por medições independentes. Refeições06/09/12h, próxima15h; último descanso06h. Reunião ainda não iniciada.
+
+
+- Dia51 04h00: armas e aljava recuperadas; caça delegada apresentada (5 corços, 3 lebres, 48 kg de carne de corço e 3,6 kg de lebre, 5 peles de corço e 3 de lebre, demais partes acondicionadas sem peso aferido). Transferência para Bolsa Porta-Tudo e peso/capacidade restantes pendentes. Sono 19h15–04h00 sem novos benefícios mecânicos; PV39/39, CA16, magias2/2, Inspiração Heroica disponível, XP provisório3925. Furtividade 1d20+9 solicitada, ainda sem resultado. Turno 1325.
