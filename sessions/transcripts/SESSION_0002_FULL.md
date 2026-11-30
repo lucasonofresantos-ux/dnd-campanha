@@ -15411,3 +15411,44 @@ Ed aponta para os registros.
 - **Crédito na Intendência:** 470 PO.
 
 A reunião do Conselho e seu horário foram definidos pelo Mestre. A ausência de títulos encontrados não comprova inexistência de outros direitos. Posse provisória e autorização de levantamento ainda não concedidas. A conferência ordinária dos documentos não exigiu rolagem.
+
+
+## [1468] JOGADOR
+
+- Não é necessária a minha presença, é um pedido simples com base legal para a posse provisória não vejo motivo para negarem e para precisar de defesa
+
+## [1469] MESTRE
+
+### Dia 52 — 10h25 | Intendência das Três Fontes
+
+Maela concorda.
+
+— Sua presença não é obrigatória. Trata-se de um requerimento administrativo, não de uma audiência de defesa. O intendente apresentará os documentos e os fundamentos do pedido.
+
+Ela reúne as certidões e amarra o conjunto com um cordão.
+
+— A única ressalva é que a posse provisória deverá respeitar os direitos anteriormente constituídos. Isso pode ser resolvido mediante condições expressas na autorização, sem necessariamente impedir sua concessão.
+
+Ed enrola os mapas.
+
+— Enquanto o Conselho delibera, vou reunir minha equipe, conferir os instrumentos e preparar o planejamento de campo. Se recebermos a autorização hoje, poderemos iniciar os trabalhos amanhã.
+
+Maela acomoda o processo sobre sua mesa.
+
+— Assim que houver uma decisão, mandarei um recado. Posso encontrá-lo na estalagem de Alda?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência das Três Fontes, Dia 52, 10h25.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Eron dispensa participação pessoal na reunião; processo documental preparado para apresentação pelo intendente.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 206 PO em moedas e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Reunião do Conselho:** hoje, às 14h00.
+
+Nenhuma autorização concedida ainda. O início do levantamento amanhã é uma previsão de Ed, condicionada à autorização e à disponibilidade da equipe. Nenhuma despesa ou rolagem nova.
