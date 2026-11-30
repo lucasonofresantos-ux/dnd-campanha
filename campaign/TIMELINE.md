@@ -831,3 +831,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 08h50 — Estalagem:** Eron presenteia Alda com 2 kg de corço e partes secundárias restantes da caça. Ela informa despacho anônimo do mapa para Gruner, sem confirmação da entrega; custo 8 PO dos 10 PO adiantados, restituição 2 PO. Saldo 153PO7PP2PC. Iria procurou Eron duas vezes e Ed Harren perguntou por ele; Alda preservou sigilo do destino. Estrada e movimento comercial melhoraram segundo Alda. Turnos 1332–1333.
+
+
+- **Dia 51, 08h53 — Estalagem:** Eron relata a Alda ter passado tempo no Veyra caçando e descansando, sem revelar Thûn-Khazad. Segundo Alda, Ed Harren está no quarto cinco, pesquisou arredores e saiu às 07h para conversar com lenhador ao norte; esperado no almoço. Localização atual não verificada. Turnos 1334–1335.
