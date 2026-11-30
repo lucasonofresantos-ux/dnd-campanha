@@ -2787,3 +2787,17 @@ day51_durnak_guardian_disclosure:
   xp_provisional: 3950
   last_saved_turn: 1361
   transcription_commit: "24dacb3292a4373bb6dc17380991d1c085fd9d59"
+
+
+day51_durnak_discreet_assistance:
+  time: "09h58"
+  scene: "Sala reservada da ferraria de Durnak"
+  durnak: "Recomenda não divulgar descoberta ao Conselho antes de assegurar direitos territoriais. Oferece investigar procedimento de aquisição discretamente, sem citar Eron ou despertar interesse pela montanha. Deseja visitar Salão quando Eron considerar seguro e pergunta causa do selamento."
+  offer_status: "Aguarda aceitação; nenhuma diligência iniciada, nenhuma visita autorizada."
+  confidentiality: "Juramento pessoal vigente; nenhuma nova informação revelada por Eron."
+  combat: false
+  dice_rolled: false
+  money: {gold: 153, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1363
+  transcription_commit: "6bd787357ab7af5f309731c7780a527feefd9312"
