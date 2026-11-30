@@ -5829,3 +5829,48 @@ O Sistema mantém o diagnóstico de Baraz-Khaz em andamento, sem interromper seu
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Censo de montarias é observacional e definido pelo Mestre; nenhuma domesticação autorizada ou montaria adquirida.
+
+
+## [1132] JOGADOR
+
+- Concordo, e hoje quero testar os equipamentos de mergulho e conhecer as águas com o ssyraeth, e quem sabe não encontramos mais algo nesse vale
+
+## [1133] MESTRE
+
+Ssyraeth ergue a cabeça, demonstrando interesse.
+
+— Finalmente, Eron! Há lugares sob estas águas que os antigos anões raramente visitavam. Ficarei feliz em acompanhá-lo.
+
+Tharandor observa o reservatório.
+
+— Aproveite o passeio, Guardião. Seus companheiros estarão em boa companhia aqui na superfície.
+
+## Dia 40 — 13h00 | Estação hidráulica inferior
+
+Os construtos apresentam os equipamentos de mergulho encontrados durante a recuperação da estação. Antes da imersão, o Sistema recomenda uma inspeção de segurança.
+
+| Equipamento | Disponibilidade |
+|---|---|
+| Capacetes de ação subaquática | 2 |
+| Botas com contrapesos | 4 pares |
+| Ferramentas subaquáticas | 3 conjuntos |
+| Recipientes estanques | 8 |
+| Cordas | 6, deterioradas |
+| Trajes de manutenção | 4, deteriorados |
+
+— Guardião, podemos testar inicialmente o capacete nas águas rasas, próximo à margem. Recomendo substituir as cordas deterioradas e evitar os trajes até que sejam reparados.
+
+Ssyraeth acompanha a preparação.
+
+— Posso mostrar-lhe os jardins submersos, as antigas construções de pedra e as regiões mais profundas. Mas existem cavidades que nem eu costumo visitar. Se encontrarmos algo desconhecido, examinaremos juntos.
+
+**Antes do mergulho:** os capacetes foram associados anteriormente ao Helm of Underwater Action (Ghosts of Saltmarsh, 2019). Sua adoção mecânica nesta campanha 2024 ainda precisa de aprovação. Se aceitar a utilização desse item legado, o teste inicial será feito após a sintonização, sem arriscar uma descida profunda.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estação hidráulica inferior, Barak-Zirak, Dia 40, 13h00.
+- **NPCs Presentes e Relação:** Ssyraeth, amigo e guia; construtos de manutenção; demais aliados nas proximidades do reservatório.
+- **Linha de Missão Ativa:** Exploração subaquática e diagnóstico remoto de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Equipamentos apresentados; Ssyraeth aceita acompanhar a exploração.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem realizada. Imersão e sintonização ainda não realizadas; equipamento legado pendente de aprovação.
