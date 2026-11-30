@@ -1040,3 +1040,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 52, 14h55:** Eron solicita rodada de três cervejas, servidas por Alda, conta pessoal pendente 12 PC. Percepção 1d20+7 [5]+7=12, executada em Python; observa frequentadores em atividades comuns, sem notar atenção especial à mesa; conversas baixas indistintas. Nenhum XP, dano ou pagamento. Turnos 1486–1487.
 
 - **Dia 52, 15h00:** Eron pretende solicitar à Vigília acompanhamento do levantamento; Ed concorda, preservados direitos de terceiros. Alda propõe desjejum da equipe antes da partida. Nenhum guarda solicitado ainda, sem gasto ou rolagem. Auditoria: rolagem 1487 não comprovada, narrativa preservada. Turnos 1488–1489.
+
+- **Dia 52, 15h02:** Eron confirma que solicitará acompanhamento à Iria posteriormente; conversa descontraída com Alda e Ed. Permanece na estalagem. Sem despesa, XP ou rolagem. Turnos 1490–1491.
