@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1280] JOGADOR — solicita relato histórico dos dragões."
-  last_saved_dm_turn: "[1281] MESTRE — Sistema relata crônicas dos dragões."
+  last_saved_player_turn: "[1282] JOGADOR — curiosidade sobre sopro e voo."
+  last_saved_dm_turn: "[1283] MESTRE — Vaeltharion oferece demonstração e voo."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2135,3 +2135,19 @@ day50_dragon_chronicles:
   next_meal: "15h00"
   last_saved_turn: 1281
   transcription_commit: "37c31ad28d98c9ee9594981754f8a8f363d20a13"
+
+
+day50_vaeltharion_breath_and_flight:
+  time: "13h59"
+  scene: "Margem do reservatório de Barak-Zirak"
+  disclosed_abilities: ["Sopro de relâmpagos", "Sopro de repulsão", "Voo"]
+  mechanical_source: "Dragão de bronze adulto, D&D revisado / SRD 5.2.1; D&D Beyond https://www.dndbeyond.com/monsters/5198155-adult-bronze-dragon; consulta efetiva."
+  offers: ["Demonstrar sopro em local afastado e seguro", "Passeio aéreo sobre o Vale, começando devagar"]
+  status: "Aguardando decisão de Eron; nenhum sopro ou voo iniciado."
+  equipment: "Armas e aljava na relva."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  next_meal: "15h00"
+  last_saved_turn: 1283
+  transcription_commit: "b4604ed112ce29c37d52d2ba1644e396ce431095"
