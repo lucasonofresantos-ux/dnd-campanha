@@ -10620,3 +10620,36 @@ O teste determinará o que Eron consegue distinguir da silhueta a essa distânci
 Próxima refeição: **15h00**.
 
 Teste de Percepção solicitado, aguardando sua rolagem. Nenhuma iniciativa iniciada.
+
+
+## [1258] JOGADOR
+
+- sentinelas recuem agora, se for oque estou pensando tudo que eu não quero é que ache que queremos confronto
+
+## [1259] MESTRE
+
+## Dia 50 — 13h22 | Barak-Zirak
+
+— Conforme sua ordem, Guardião.
+
+Os vinte construtos da escolta recuam imediatamente, afastando-se da margem e posicionando-se atrás das árvores próximas. Nenhum deles ergue suas armas.
+
+Lethárien permanece ao seu lado, acompanhando a silhueta com os olhos. Tharandor fala em voz baixa:
+
+— Prudente, Eron. Primeiro precisamos saber quem está vindo.
+
+Ssyraeth mantém a cabeça acima da água. Gharum e Thar'Gorun interrompem a conversa. A silhueta continua se aproximando, ainda distante demais para uma identificação segura.
+
+**Percepção: 1d20 + 7 — aguardando sua rolagem.**
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 50, 13h22.
+- **NPCs Presentes e Relação:** Cinco amigos e aliados, Sistema Central e escolta recuada.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Recuo da escolta por ordem de Eron, evitando demonstração de hostilidade diante da silhueta desconhecida.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Nenhum combate iniciado. Teste pendente.
