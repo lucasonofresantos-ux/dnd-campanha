@@ -2358,3 +2358,19 @@ day50_veyra_exit_inspection_order:
   xp_provisional: 3925
   last_saved_turn: 1309
   transcription_commit: "36a3e9a19ba2fcf9db29172aec7a554ed1545fa9"
+
+
+day50_eron_story_vaeltharion:
+  time: "18h25"
+  scene: "Margem do reservatório de Barak-Zirak"
+  disclosure: "Eron relata sua história pessoal e como chegou ao complexo e conheceu os aliados; conteúdo literal não fornecido pelo jogador, sem inventar detalhes."
+  dragon: "Ouve o relato, manifesta respeito por Gruner e interesse em receber a família quando vier."
+  meal_18h: "Servida; consumo não declarado."
+  inspection: "Em andamento; sem resultado ou abertura de acessos."
+  equipment: "Armas e aljava permanecem junto à mesa."
+  adjudication: "Duração do relato estimada pelo Mestre; nenhuma rolagem necessária."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1311
+  transcription_commit: "af29a6207322cb21b785c7ccbacc7abcfef97e81"
