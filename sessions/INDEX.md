@@ -347,3 +347,5 @@
 - [1494–1495] Dia52 15h18. Sessão 0002, ERON-RIVER-ASTERION-001. Iria aprova escolta preventiva por três dias; Garrick designado, encontro pendente. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1496–1497] Dia52 15h20. Sessão 0002, ERON-RIVER-ASTERION-001. Ordem de escolta emitida, encontro às 06h e contribuição de 2 PO/dia. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1498–1499] Dia52 15h22. Sessão 0002, ERON-RIVER-ASTERION-001. Três diárias de escolta quitadas antecipadamente, recibo recebido. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
