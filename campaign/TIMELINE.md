@@ -873,3 +873,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h57 — Sala reservada da ferraria:** Eron informa Durnak sobre herança dos Barba de Cobre, Guardiões, descoberta acidental, seis caminhos reativados, três milênios de selamento e ausência de anões encontrados. Durnak manifesta pesar e pergunta sobre funcionamento das instalações. Sem testes ou alterações de recursos. Turnos 1360–1361.
+
+
+- **Dia 51, 09h58 — Sala reservada da ferraria:** Durnak oferece investigar discretamente aquisição territorial, recomenda preservar sigilo e manifesta desejo de visitar o Salão; pergunta causa do selamento. Oferta e visita ainda não autorizadas. Eron não revelou novos detalhes. Turnos 1362–1363.
