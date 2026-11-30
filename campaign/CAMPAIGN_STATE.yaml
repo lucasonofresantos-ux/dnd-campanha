@@ -733,3 +733,21 @@ day40_botanical_sync:
   samples_taken: false
   main_circulation: disabled
   baraz_khaz_path: sealed
+
+day40_botanical_recovery_order:
+  time: "15h00"
+  scene: "Estação de cultivo profundo, Barak-Zirak"
+  civil_supervisor: Ssyraeth
+  recovery_authorized: true
+  infrastructure_target_percent: 100
+  staffing_targets: {aquatic_maintenance: 12, botanical_cultivation: 18, hydraulic_engineering: 3, runic_engineering: 3, environmental_engineering: 3, alchemical_research: 3, aquatic_cleaning: 6, monitoring_security: 6}
+  staffing_total_target: 54
+  active_target: 36
+  reserve_target: 18
+  recover_original_12_first: true
+  staffing_reconciliation_with_valley_pending: true
+  preservation_must_remain_active: true
+  species_release_requires_ssyraeth_approval: true
+  new_constructs_confirmed: 0
+  spring_visit_offered: true
+  repairs_completed: false
