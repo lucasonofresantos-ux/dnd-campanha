@@ -819,3 +819,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 18h45–Dia 51, 04h00:** Eron recolhe armas, termina cerveja e dorme 19h15–04h00. Caça delegada bem-sucedida: cinco corços, três lebres, 51,6 kg de carne, oito peles e partes adicionais. Despertar no Salão; Furtividade solicitada para saída discreta, ainda não realizada. Turnos 1324–1325.
+
+
+- **Dia 51, 04h10 — Salão:** Eron acondiciona caça na Bolsa Porta-Tudo (78 kg adicionais estimados), toma café e consulta sensores exteriores; nenhuma ameaça detectada na cobertura. Saída aguarda Furtividade. Auditoria: execução da rolagem de caça do turno 1325 não comprovada; narrativa preservada. Turnos 1326–1327.
