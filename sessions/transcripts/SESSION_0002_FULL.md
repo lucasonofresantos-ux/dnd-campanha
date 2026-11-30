@@ -10376,3 +10376,54 @@ O vento agita as folhas das árvores junto ao reservatório. A cerveja está dia
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária. Uma caneca servida, ainda não consumida. Interpretei “plantinha” como “platina”, conforme as ordens anteriores. A sabotagem e o destino dos possíveis responsáveis permanecem hipóteses, não fatos comprovados.
+
+
+## [1248] JOGADOR
+
+(Baraz-Khaz, Thoradin e Khaz-Vardun não tem administradores se lembra, assim como a lança também não quem tem administradores é a mina que são os elementais e o vale que é o ente a dríade e o elemental da água)
+
+- Deu trabalho mas valeu a pena 6 caminhos e o salão a 100% e ainda fiz bons amigos, para mim isso é uma vitória maior que vencer uma guerra
+
+## [1249] MESTRE
+
+**Correção do Mestre:** Você tem razão. Confundi os construtos responsáveis pelas operações com administradores autônomos. Os únicos administradores nomeados são Gharum e Thar'Gorun, na Mina, e Tharandor, Lethárien e Ssyraeth, no Vale. A Oficina, a Lança, o Saber e a Balança permanecem sob sua autoridade e a coordenação operacional do Sistema Central. Os relatórios desses quatro Caminhos foram apresentados pelo Sistema, não por administradores próprios. Nenhum novo cargo foi criado.
+
+## Dia 50 — 13h10 | Barak-Zirak
+
+Gharum contempla o reservatório por um instante.
+
+— Uma guerra teria deixado cadáveres, Eron. Você chegou aqui sozinho e conseguiu devolver movimento a estas terras sem precisar conquistar nenhuma delas.
+
+Thar'Gorun solta uma risada grave.
+
+— E pensar que, quando apareceu na Mina, nem sabíamos o que fazer com você.
+
+Lethárien ergue sua taça.
+
+— Você poderia ter tratado este vale como propriedade sua. Em vez disso, perguntou o que precisávamos e nos deixou cuidar dele. Isso fez diferença.
+
+Tharandor repousa uma de suas mãos de madeira junto à mesa.
+
+— Restaurar pedras e máquinas é uma grande obra. Restaurar a confiança entre aqueles que vivem entre elas é outra, muito mais demorada.
+
+Ssyraeth ergue a cabeça junto à margem.
+
+— E ainda temos muito para descobrir juntos, meu amigo.
+
+Gharum aponta para sua caneca de cerveja.
+
+— Pois então, Cavaleiro das Panelas, brinde conosco! Aos Seis Caminhos e aos amigos que encontramos neles!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h10.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, administradores da Mina; Tharandor, Lethárien e Ssyraeth, administradores do Vale; Sistema Central e escolta. Os cinco são seus amigos e aliados.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Celebração da recuperação dos seis Caminhos e do Salão; estrutura administrativa corrigida.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária.
