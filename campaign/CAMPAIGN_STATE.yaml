@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1274] JOGADOR — visitas autorizadas e pedido para recolher armas."
-  last_saved_dm_turn: "[1275] MESTRE — convivência e pergunta sobre repovoamento."
+  last_saved_player_turn: "[1276] JOGADOR — prioridade à família e cautela com os Caminhos."
+  last_saved_dm_turn: "[1277] MESTRE — oferta de alerta externo e pergunta de Vaeltharion."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2089,3 +2089,18 @@ day50_vaeltharion_visits:
   next_meal: "15h00"
   last_saved_turn: 1275
   transcription_commit: "aab13d7d5b0c25116298d670dd6506fab6dc2f64"
+
+
+day50_population_and_path_security:
+  time: "13h53"
+  scene: "Margem do reservatório de Barak-Zirak"
+  population_intent: "Trazer primeiro a família; eventual acolhimento de outros habitantes ainda indefinido. Nenhuma convocação ou admissão autorizada."
+  eron_concern: "Poder estratégico dos Caminhos em mãos erradas e suspeita não comprovada de sabotagem interna histórica."
+  vaeltharion: "Oferece alertar Eron se identificar interessados hostis; pergunta se a tomada do Salão permitiria controlar todos os territórios ou se estes podem fechar suas próprias passagens. Nenhuma resposta ou permissão adicional concedida."
+  equipment: "Armas e aljava na relva."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  next_meal: "15h00"
+  last_saved_turn: 1277
+  transcription_commit: "537e84e846785a8bae205ee6b3df9b5ce1934f6e"
