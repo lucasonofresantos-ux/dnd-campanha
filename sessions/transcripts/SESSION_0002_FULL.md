@@ -13804,3 +13804,45 @@ Ed enrola o mapa.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
+
+
+## [1396] JOGADOR
+
+- Ah mas para minerar mesmo que tenha a lavra se eu tiver direito sobre a superfície ele não pode entrar sem minha autorização
+- Ouro então para amanhã às 6
+- Agora quer terminei de comer vamos a Iria
+
+## [1397] MESTRE
+
+### Dia 51 — 12h21 | Estalagem de Alda
+
+Ed concorda parcialmente.
+
+— Em princípio, sim. Mas uma concessão mineral antiga pode incluir direitos de passagem ou de ocupação da superfície. Precisamos verificar se existem essas cláusulas antes de adquirir as terras. Se não houver direitos anteriores, sua posição será muito mais forte.
+
+Harlan recolhe suas anotações.
+
+— Às seis, então. Estarei no armazém antes de amanhecer. Traga o ouro e faremos a pesagem em particular.
+
+### 12h30 | Posto da Guarda
+
+Após terminar a refeição, você segue com Ed até o posto da guarda. Iria está diante de uma mesa coberta de relatórios, conversando com um dos guardas. Ao reconhecer vocês, encerra a conversa e aponta para duas cadeiras.
+
+— Eron! E o nosso cartógrafo. Pela quantidade de pergaminhos que vocês estão carregando, imagino que não vieram apenas me desejar uma boa tarde.
+
+Ela afasta os relatórios.
+
+— Em que posso ajudá-los?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Posto da Guarda, Pouso das Três Fontes, Dia 51, 12h30.
+- **NPCs Presentes e Relação:** Iria — contato de confiança na guarda; Ed Harren — cartógrafo contratado.
+- **Linha de Missão Ativa:** Regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Encontro com Harlan antecipado para o Dia 52, às 6h; almoço concluído; chegada ao posto da guarda.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
