@@ -711,3 +711,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia51 04h10: Eron acondiciona na Bolsa Porta-Tudo 51,6 kg de carne, 8 peles e demais partes da caça, peso adicional total estimado 78 kg; capacidade 226,8 kg, carga compatível com inventário registrado, peso anterior não aferido. Café consumido; saída aguarda Furtividade 1d20+9. Auditoria da caça [1325]: execução Python não comprovada, narrativa preservada. Turno 1327.
+
+
+- Dia51 06h50: chegada à entrada do Pouso das Três Fontes, após saída de Veyra 04h12. Furtividade19+9=28, Sobrevivência20+5=25 e Percepção18+7=25, faces naturais do jogador. Carga da caça intacta na Bolsa Porta-Tudo; nenhum gasto, dano ou XP novo. PV39/39 CA16, slots2/2, Inspiração Heroica disponível, XP provisório3925. Turno 1329.
