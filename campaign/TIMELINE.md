@@ -656,3 +656,15 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia23 19h20 — [856] Eron dispensa pagamento e afirma ter sido criado por anão. Ed guarda mapa e declara intenção de consultar historiador; nenhuma viagem ou consulta confirmada.
 
 - Dia23 19h23 — [860] Eron compra mapa e estojo de Ed por 2 PO. Ed mantém anotações e declara intenção de consultar moradores antigos. Saldo 146PO4PP2PC.
+
+
+## Continuidade recuperada — Dias 24–40 (resumo, não transcrição)
+
+- Dias 24–28 — Descoberta e recuperação do Salão e de Khaz-Vardun; consultar transcrições da sessão 2 para a cronologia granular. Lacunas anteriores ainda não auditadas.
+- Dias 29–33 — Recuperação de Karak-Mith, aliança voluntária com seis elementais, expansão industrial; abertura de Barak-Zirak e contatos com habitantes. Dia33: 132 industriais no último balanço.
+- Dias 34–35 — Estação hidráulica inferior do Vale recuperada; dois capacetes encontrados; autonomia civil do Vale e Mina; abertura de Dun-Khazâr Dia35 às 07h15.
+- Dias 35–39 — Recuperação da Lança; Dia39 18h30, 768 originais operacionais antes das transferências; infraestrutura conhecida operacional. 21h30 inventário de arsenais e documentos: ordem autenticada de isolamento, referência a verificações rúnicas de Baraz-Khaz; causa do Selamento desconhecida.
+- Dia40 00h10–01h10 — Cofres e itens catalogados; produção de meia armadura de mithral autorizada; escolta reorganizada; política de rodízio 2N ativos/N reserva, metas 3362; prioridade às solicitações dos aliados; auditoria ordenada.
+- Dia40 10h00 — Descanso longo concluído. Censo narrativo 2183 operacionais; inventários consolidados, 1054 gemas (correção aritmética), valor 134600 PO, alimentos 16014 kg, materiais brutos 542424 kg.
+- Dia40 10h20–11h15 — Visita à Mina, formação cristalina apresentada, estudo autorizado sem destruir veio principal; pulso do Saber responde parcialmente, permanece selado. Gharum e Thar'Gorun visitam Vale; intercâmbio e visitas recíprocas autorizados.
+- Dia40 12h00–14h30 — Almoço com aliados; montarias observadas sem domesticação; preparação de mergulho. Sintonização do capacete concluída após autorização do jogador; mergulho ainda não iniciado.
