@@ -331,3 +331,5 @@
 - [1478–1479] Dia52 12h15. Sessão 0002, ERON-RIVER-ASTERION-001. Eron manifesta interesse em acompanhar levantamento; Ed estabelece padrão técnico e sugere partida às 06h. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1480–1481] Dia52 12h20. Sessão 0002, ERON-RIVER-ASTERION-001. Método angular e trigonométrico discutido, almoço concluído e prateleiras pendentes. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1482–1483] Dia52 12h25. Sessão 0002, ERON-RIVER-ASTERION-001. Crédito de 30 PO com Alda para equipe, Ed sai e Eron chega à despensa. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
