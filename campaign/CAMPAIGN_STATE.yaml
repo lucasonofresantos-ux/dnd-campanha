@@ -2772,3 +2772,18 @@ day51_durnak_initial_disclosure:
   xp_provisional: 3950
   last_saved_turn: 1359
   transcription_commit: "72b699c34ed9b5189273e3bd9ed0093954ead77d"
+
+
+day51_durnak_guardian_disclosure:
+  time: "09h57"
+  scene: "Sala reservada da ferraria de Durnak"
+  disclosure: "Eron relata descoberta acidental, identifica-se como último descendente dos Barba de Cobre e herdeiro dos Guardiões, afirma ter reativado os seis caminhos e não encontrado anões após três milênios de selamento."
+  qualification: "Último descendente é afirmação do personagem, não comprovação genealógica; vínculo adotivo e autoridade autenticada permanecem canônicos."
+  durnak: "Emocionado, associa objetivo territorial à proteção do local, pergunta se antigas forjas, oficinas e máquinas funcionam."
+  confidentiality: "Juramento pessoal vigente."
+  combat: false
+  dice_rolled: false
+  money: {gold: 153, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1361
+  transcription_commit: "24dacb3292a4373bb6dc17380991d1c085fd9d59"
