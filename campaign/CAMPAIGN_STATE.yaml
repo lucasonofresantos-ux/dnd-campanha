@@ -490,3 +490,25 @@ day40_report:
   technical_reinforcements_return_pending: 36
   military_coffers: {gold: 12000, silver: 24000, gems_50gp: 40, mithral_ingots: 24, adamantine_ingots: 12, healing_potions: 24, greater_healing_potions: 8, engineering_volumes: 12, construct_manuals: 6, legion_insignia: 6, banner: 1, runic_keys: 4}
   sealed_paths: ["Baraz-Khaz", "Thoradin"]
+
+day40_rotation_policy:
+  time: "01h00"
+  minimum_multiplier: 3
+  active_multiplier: 2
+  reserve_multiplier: 1
+  minimum_engineers_per_territory: 3
+  permanent_cleaning: true
+  targets_provisional: {hall: 150, workshop: 561, mine: 609, valley: 822, lance: 1200, escort: 20, total: 3362}
+  territorial_sentinel_target: 657
+  previous_active_estimate: 1977
+  net_expansion_estimate: 1385
+  returns_ordered: {valley_maintenance: 24, workshop_engineers: 12, hall_sentinels: 16}
+  arrivals_confirmed: false
+  council_requests:
+    TharGorun: "Engenheiros de contenção elemental e ensino sobre veios."
+    Gharum: "Visita a formações cristalinas."
+    Tharandor: "Cercamentos, abrigos e unidades pecuárias."
+    Letharien: "Construtos leves para mudas; duas outras dríades contatadas, adesão pendente."
+    Ssyraeth: "Convite a conhecer seu lar; nenhum reforço aquático solicitado."
+  no_urgent_reports: true
+  sealed_paths_excluded: ["Baraz-Khaz", "Thoradin"]
