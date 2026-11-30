@@ -3013,3 +3013,19 @@ day51_harlan_transport_and_trade_offer:
   xp_provisional: 3950
   last_saved_turn: 1389
   transcription_commit: "169748c5d010795f19da67d0e52564b6555768df"
+
+
+day51_harlan_family_transport_quote:
+  time: "12h18"
+  scene: "Estalagem de Alda"
+  family: "Cerca de sete pessoas; bagagem reduzida, exceto ferramentas de Gruner. Harlan propõe duas carroças cobertas, quatro cavalos, dois condutores e quatro guardas. Estimativa 250 PO, sujeita à confirmação de rota, peso e consentimento dos passageiros."
+  transport_quote_gp: {wagons_animals_drivers: 80, escort: 100, food_lodging: 50, organization_contingency: 20, total: 250}
+  trade: "Volume informado de 1000 a 10000 PO. Harlan oferece comissão única de 6% condicionada à avaliação das mercadorias; despesas extraordinárias previamente autorizadas à parte, registros privados e prestação de contas. Propõe parceria permanente."
+  status: "Propostas ainda não aceitas; nenhum transporte contratado, bem entregue ou venda realizada."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1391
+  transcription_commit: "77df92215c8c537f5eaf316c03fb39c924eb7c13"
