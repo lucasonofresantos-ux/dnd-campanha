@@ -2830,3 +2830,17 @@ day51_durnak_land_records_authorized:
   xp_provisional: 3950
   last_saved_turn: 1367
   transcription_commit: "0ae800c111cfc9e6cea91034e36c429c0822433a"
+
+
+day51_durnak_work_accepted:
+  time: "10h02"
+  scene: "Ferraria de Durnak"
+  work: "Eron aceita recuperar duas braçadeiras e fabricar seis dobradiças por 3 PO; Durnak prepara ferro e auxilia. Prazo pretendido antes do meio-dia. Aguarda teste de Destreza com Ferramentas de Ferreiro 2d20kh1+7; Orientação opcional. Nenhum resultado, pagamento ou avanço temporal de fabricação ainda."
+  family_travel: "Eron pretende descobrir como trazer família de Valdreon; Durnak indica Harlan e possível caravana. Nenhuma viagem contratada."
+  lunch: "Pretende estar na Alda ao meio-dia."
+  combat: false
+  dice_rolled: false
+  money: {gold: 153, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1369
+  transcription_commit: "3cc31a87e892d1bd0197b1075f3caa0f72a118eb"
