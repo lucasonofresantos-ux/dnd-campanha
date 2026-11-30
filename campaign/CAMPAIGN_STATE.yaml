@@ -475,3 +475,18 @@ dun_khazar_day39:
   discovered_documents: ["Prontidão extraordinária", "Correspondência Baraz-Khaz sobre verificações rúnicas; anexo ausente", "Ordem autenticada de isolamento", "Registros legionários incompletos"]
   sealing_cause: unknown
   next_scene: "Dun-Khazâr, inventário preliminar concluído; aguarda ordens."
+
+day40_report:
+  time: "00h25"
+  scene: "Dun-Khazâr, relatório geral"
+  active_estimate: 1977
+  reconciliation_pending: true
+  escort_authorized: {fortress_guardians: 8, runic_bastions: 4, runic_artillery: 4, sentinels: 4}
+  hall_sentinels_projected: 42
+  dun_khazar_garrison_projected: 752
+  mithral_half_plate: "Produção autorizada; reservas disponíveis; prazo de referência 10 dias de trabalho para encantamento, base a confirmar."
+  cloak_of_elvenkind: "Pesquisa de plano pendente."
+  personal_equipment_changed: false
+  technical_reinforcements_return_pending: 36
+  military_coffers: {gold: 12000, silver: 24000, gems_50gp: 40, mithral_ingots: 24, adamantine_ingots: 12, healing_potions: 24, greater_healing_potions: 8, engineering_volumes: 12, construct_manuals: 6, legion_insignia: 6, banner: 1, runic_keys: 4}
+  sealed_paths: ["Baraz-Khaz", "Thoradin"]
