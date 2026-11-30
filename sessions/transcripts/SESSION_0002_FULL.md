@@ -16313,3 +16313,36 @@ Ele estende a mão.
 - **Patrimônio pessoal:** 29 PO e 2 PC.
 - **Caixa territorial:** 170 PO e quatro barras de ouro.
 - **Sigilo de Thûn-Khazad:** Preservado.
+
+## [1506] JOGADOR
+
+- (em anão) então eu já estou vendo a parte do Veyra que fica fora do conselho para pedir também, e com a posse provisória daqui me garante do outro lado também, só vou encaminhar o pedido hoje
+
+## [1507] MESTRE
+
+### Dia 52 — 15h39 | Sala reservada da ferraria
+
+Durnak assente lentamente, mantendo a conversa em anão.
+
+— Então encaminhe isso ainda hoje. A autorização que conseguiu aqui é uma boa prova de que já existe um processo sobre o Veyra. Se houver um acordo entre as duas jurisdições, melhor ainda. Só confirme com a Maela se a preferência se estende automaticamente ao outro lado ou se depende do novo protocolo.
+
+O anão cruza os braços e sorri.
+
+— Enquanto você cuida das terras, eu cuido das informações sobre o mithral. Não vou mencionar seu nome nem demonstrar interesse pela compra da pedreira. Quero descobrir quem está por trás daquelas escavações primeiro.
+
+— E, quando terminar de medir a serra, quero ver esse mapa. Estou curioso para saber o tamanho da montanha que você pretende chamar de sua.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Ferraria de Durnak, Dia 52, 15h39.
+- **NPCs Presentes e Relação:** Durnak — amigo e aliado.
+- **Linha de Missão Ativa:** Aquisição do Veyra e da serra; investigação do mithral.
+- **Eventos Cruciais Ocorridos:** Eron anuncia intenção de encaminhar hoje o pedido relativo à outra jurisdição. Protocolo ainda não realizado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+- **Sigilo de Thûn-Khazad:** Preservado.
+
+Nenhuma rolagem, despesa ou alteração de XP.
