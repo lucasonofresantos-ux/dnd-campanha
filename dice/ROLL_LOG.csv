@@ -962,3 +962,4 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-30,ERON-RIVER-ASTERION-001,day39_runas_guidance_audit_unverified,2,1d4,"4","Correção: execução Python não comprovada no histórico disponível; faces narradas preservadas; substitui validação anterior",4,false
 2026-11-30,ERON-RIVER-ASTERION-001,day39_runas_audit_unverified,3,2d20kh1+6,"12,12","Correção: execução Python não comprovada no histórico disponível; faces narradas preservadas; substitui validação anterior",18,false
 2026-11-30,ERON-RIVER-ASTERION-001,day39_runas_guidance_audit_unverified,3,1d4,"4","Correção: execução Python não comprovada no histórico disponível; faces narradas preservadas; substitui validação anterior",4,false
+2026-11-30,ERON-RIVER-ASTERION-001,day40_deep_cultivation_arcana,1,1d20+6,16,"Face informada pelo jogador; CD17; sucesso; sem Orientação",22,true
