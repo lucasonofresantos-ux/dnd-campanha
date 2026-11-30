@@ -12859,3 +12859,39 @@ Ele cruza os braços.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
+
+
+## [1354] JOGADOR
+
+- Toda a serra do Veyra, Durnak juro pelas fornalhas dos anões e que a pedra se feche sobre mim se eu trair um amigo e te conto tudo em um lugar reservado mas se jurar o mesmo que oque eu te contar não sai daqui
+
+## [1355] MESTRE
+
+### Dia 51 — 09h52 | Ferraria de Durnak
+
+O sorriso de Durnak desaparece ao ouvir seu juramento. O anão permanece em silêncio por alguns instantes, encarando seus olhos.
+
+— Não se invocam as fornalhas dos anões levianamente, Eron. Gruner certamente lhe ensinou isso.
+
+Ele caminha até a entrada da ferraria, fecha a porta e vira a placa de atendimento. Depois, conduz você até uma pequena sala nos fundos, utilizada para guardar ferramentas, livros de encomendas e pertences pessoais. Fecha a porta atrás de si.
+
+Durnak coloca o punho direito sobre o peito.
+
+— Juro pelas fornalhas dos meus ancestrais, pelo martelo que empunho e pela pedra que sustenta nossos salões. Que a pedra se feche sobre mim e minha forja jamais volte a arder se eu trair sua confiança. O que me contar aqui não sairá de minha boca sem sua permissão.
+
+Ele aproxima dois bancos de madeira e se senta.
+
+— Agora fale, meu amigo. Estou ouvindo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada da ferraria de Durnak, Dia 51, 09h54.
+- **NPCs Presentes e Relação:** Durnak — amigo, juramento de confidencialidade firmado.
+- **Linha de Missão Ativa:** Investigação de Marek, delegada a Iria.
+- **Objetivo Territorial:** Obter o domínio de toda a serra do Veyra, respeitando direitos preexistentes.
+- **Eventos Cruciais Ocorridos:** Juramento mútuo de lealdade e confidencialidade. Nenhum segredo revelado até o momento.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
