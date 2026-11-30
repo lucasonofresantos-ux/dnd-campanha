@@ -12537,3 +12537,50 @@ Iria reúne alguns documentos sobre a mesa.
 - **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
 
 Nenhuma rolagem necessária.
+
+
+## [1340] JOGADOR
+
+- Ah eu gosto de caçar, mas me conta oque descobriu
+
+## [1341] MESTRE
+
+### Dia 51 — 09h08 | Posto da Vigília
+
+Iria abre uma pasta e retira um caderno de capa escura.
+
+— Você estava certo sobre Berric. Encontramos o caderno exatamente onde ele disse que estaria. Dentro da arca, debaixo da cama.
+
+Ela abre algumas páginas, mostrando anotações de dívidas, nomes de comerciantes, mercadorias e datas de transporte.
+
+— Durante sua ausência, conseguimos avançar bastante.
+
+- **Berric:** continua sob custódia e está cooperando com a investigação.
+- **Devedores:** identificamos sete pessoas que receberam propostas para quitar dívidas mediante informações ou serviços.
+- **Mercadorias roubadas:** conseguimos recuperar parte das ferramentas e dos cereais desaparecidos.
+- **Entreposto a leste:** encontramos registros de negociação de mercadorias compatíveis com as cargas roubadas.
+- **Marek:** abandonou seu alojamento antes que conseguíssemos prendê-lo. Sua localização permanece desconhecida.
+
+Iria cruza os braços.
+
+— O sistema funcionava exatamente como você suspeitava. Berric identificava pessoas em dificuldades financeiras, enquanto Marek utilizava essas informações para escolher cargas e oportunidades. Nem todos os devedores sabiam que estavam colaborando com criminosos.
+
+Ela empurra o caderno na sua direção.
+
+— Há algo que ainda não consegui esclarecer. Algumas anotações mencionam pagamentos recebidos por Marek, mas não identificam quem pagou. Podem ser compradores das mercadorias roubadas ou outros envolvidos. Ainda não tenho provas suficientes para afirmar nenhuma das duas coisas.
+
+— Gostaria de examinar o caderno?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Posto da Vigília, Dia 51, 09h08.
+- **NPCs Presentes e Relação:** Iria — aliada profissional.
+- **Linha de Missão Ativa:** Investigação da rede de roubos e localização de Marek.
+- **Eventos Cruciais Ocorridos:** Recuperação do caderno de Berric; identificação de devedores e recuperação parcial das mercadorias.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.925/6.500 XP provisórios.
+- **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
+
+Os desdobramentos da investigação durante os 27 dias de ausência foram definidos pelo Mestre, preservando as descobertas anteriores. Nenhuma rolagem necessária até o momento.
