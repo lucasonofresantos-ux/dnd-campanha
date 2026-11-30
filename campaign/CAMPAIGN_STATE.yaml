@@ -3489,3 +3489,22 @@ day52_harlan_gold_presentation:
   dice_rolled: false
   last_saved_turn: 1447
   transcription_commit: "86f82e38bff2921d2af213a8219aadc2746b0b71"
+
+
+day52_harlan_gold_appraisal_advance_offer:
+  time: "06h45"
+  scene: "Armazém de Harlan"
+  present: ["Harlan"]
+  appraisal: "60 barras pesadas individualmente, 5 lb cada; pedra de toque indica pureza excepcional e uniforme, sem sinais de adulteração nos testes; composição exata não certificada. Eron declara propriedade e origem legítima, declaração do personagem."
+  advance_offer: {gp: 1000, deadline: "Dia52 antes do meio-dia", interest: 0, additional_commission: 0, deducted_from_sales: true, accepted: false, paid: false}
+  cumulative_net_estimates_gp: {day52: 1000, day55_to_57: [3000,5000], day62_to_67: [8000,10000], day72_to_82: 14100}
+  conditions: "Estimativas não garantidas; consignação proposta a 6%, recibo pendente, identidade reservada perante compradores; despesas extraordinárias dependem de autorização prévia. Prazos e disponibilidade de capital adjudicados pelo Mestre."
+  custody: "60 barras sobre mesa sob controle de Eron; 4 na Bolsa Porta-Tudo para Intendência; nenhuma consignação, venda ou transferência ainda."
+  family_transport_authorized: false
+  money: {gold: 29, silver: 2, copper: 2}
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1449
+  transcription_commit: "ee29b7dfd69a08a9e07a48686ee86993bf03e05a"
