@@ -389,3 +389,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [540] Dia12 17h15. Eron chega ao posto da Vigília. Iria apresenta ocorrência três semanas antes do caso Neral: outro comerciante, quatro caixas recebidas, uma ausente pela manhã, fechadura íntegra. Encarregado declarou que carreteiro sem nome retornou após fechar para acertar uma conta. Iria pergunta se Tavin relatou origem ou data da dívida; detalhes não registrados. Vínculo entre casos incerto.
 
 - [542] Dia12 17h17. Eron confirma que não perguntou sobre a origem/data da dívida e oferece verificar. Iria pede ouvir Tavin sem antecipar registro anterior, colher data, motivo, palavras e eventuais testemunhas. Sugere depósito de Neral e Lessa; paradeiro não confirmado. Eron permanece no posto.
+
+- [1473] Dia52 10h35. Eron chega à estalagem de Alda e oferece ajuda. Alda indica lenha, batatas e duas prateleiras. Tarefa não escolhida; sem gasto ou rolagem. Conselho pendente.
