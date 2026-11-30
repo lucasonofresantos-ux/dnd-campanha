@@ -1127,3 +1127,173 @@ Produção e reparações noturnas adjudicados pelo Mestre, sem novas rolagens. 
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.400/2.700 XP provisórios | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Transferência ordenada, ainda não concluída. Plano técnico adjudicado pelo Mestre; estado YAML e auditoria anterior pendentes.
+
+## [949–950] PENDÊNCIA DE TRANSCRIÇÃO
+
+Turno de reparações do Dia 30: transcrição literal ainda pendente. O commit 740435b registra resultados alegadamente executados em Python; não há confirmação de execução no histórico disponível. XP e reparações associados permanecem provisórios.
+
+## [951] JOGADOR
+
+- Ótimo sigam com o trabalho vou comer dormir e amanhã vou tomar café da manhã depois de acordar e você me dá os relatórios como de costume
+
+## [952] MESTRE
+
+— Ordem recebida, Guardião. As equipes continuarão os trabalhos durante a noite. A fabricação dos componentes de reposição dos equipamentos de extração terá prioridade em Khaz-Vardun.
+
+Você retorna ao Salão, recebe sua refeição, toma banho e recolhe-se aos aposentos.
+
+## Dia 31 — 06h25 | Refeitório do Salão dos Seis Caminhos
+
+— Bom dia, Guardião! — anuncia UM-019, servindo seu café da manhã.
+
+O Sistema Central inicia a apresentação dos relatórios enquanto você come.
+
+## 1. Khaz-Vardun — Oficina
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Novos construtos industriais</caption>
+      <title size="2xl" color="success">+24</title>
+    </grid-item>
+    <grid-item>
+      <caption>Efetivo industrial atual</caption>
+      <title size="2xl">86</title>
+    </grid-item>
+    <grid-item>
+      <caption>Novos especialistas</caption>
+      <title size="2xl" color="success">+8</title>
+    </grid-item>
+    <grid-item>
+      <caption>Novos construtos de manutenção</caption>
+      <title size="2xl" color="success">+12</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  **Produção industrial acumulada**
+  {#each [{d:"Dia 28",v:32},{d:"Dia 29",v:44},{d:"Dia 30",v:62},{d:"Dia 31",v:86}] as r}
+    <row align="center">
+      <text width="55px" size="sm">{r.d}</text>
+      <box flex={1}>
+        <box height={22} radius="sm" background="#368568" width={`${r.v/86*100}%`}/>
+      </box>
+      <text weight="medium" width="30px" textAlign="end">{r.v}</text>
+    </row>
+  {/each}
+  <caption>Crescimento do efetivo industrial desde o início da expansão: 168,75%.</caption>
+</card>
+
+— Os componentes de reposição solicitados para Karak-Mith foram fabricados e entregues. As equipes locais iniciaram sua instalação.
+
+## 2. Karak-Mith — Mina
+
+<card gap={3}>
+  {#each [{n:"Distribuição energética",p:100},{n:"Segurança",p:100},{n:"Contenção elemental",p:100},{n:"Integridade estrutural",p:100},{n:"Drenagem e hidráulica",p:100},{n:"Ventilação",p:100},{n:"Equipamentos de extração",p:67},{n:"Transporte de minério",p:100},{n:"Arquivos técnicos",p:98}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        <text weight="medium" size="sm">{r.p}%</text>
+      </row>
+      <box height={8} radius="full" background="surface-tertiary">
+        <box height={8} radius="full" background={r.p===100?"#368568":"#bd9341"} width={`${r.p}%`}/>
+      </box>
+    </box>
+  {/each}
+  <caption>Diagnóstico limitado aos sistemas conhecidos e inspecionados.</caption>
+</card>
+
+### Recuperação dos construtos locais
+
+<card gap={3}>
+  <title size="2xl" color="success">294/384 operacionais</title>
+  <box direction="row" height={24} radius="md" clip={true} gap={0}>
+    {#each [{v:294,c:"#368568"},{v:42,c:"#bd9341"},{v:48,c:"#858585"}] as r}
+      <box background={r.c} width={`${r.v/384*100}%`}/>
+    {/each}
+  </box>
+  | Condição | Dia 30 — manhã | Dia 31 — manhã |
+  |---|---:|---:|
+  | Operacionais | 187 | 294 |
+  | Em repouso | 43 | 0 |
+  | Avariados | 106 | 42 |
+  | Sem comunicação | 48 | 48 |
+  | **Total** | **384** | **384** |
+</card>
+
+— Todas as unidades em repouso foram reativadas. As duas unidades de engenharia elemental também foram validadas e estão plenamente operacionais.
+
+## 3. Inventário mineral
+
+— Concluímos o inventário dos depósitos acessíveis do setor superior.
+
+| Material | Estoque identificado |
+|---|---:|
+| Minério de ferro | 186 toneladas |
+| Minério de cobre | 42 toneladas |
+| Minério de estanho | 18 toneladas |
+| Carvão mineral | 240 toneladas |
+| Minério de prata | 6 toneladas |
+| Minério aurífero | 3 toneladas |
+| Mithral bruto | 820 kg |
+| Adamantina bruta | 140 kg |
+| Cristais rúnicos brutos | 1.250 kg |
+
+— Esses materiais ainda precisam ser beneficiados. Entretanto, representam uma reserva importante para sustentar a produção industrial sem necessidade imediata de explorar as galerias profundas.
+
+## 4. Salão dos Seis Caminhos
+
+| Sistema | Situação |
+|---|---|
+| Infraestrutura monitorada | 100% |
+| Construtos permanentes | 8/8 |
+| Sensores exteriores | Ativos |
+| Acessos exteriores | Selados e camuflados |
+| Alertas exteriores | Nenhum |
+| Caminhos abertos | 2/6 |
+
+## 5. Efetivo geral de Thûn-Khazad
+
+<card gap={3}>
+  <title size="2xl" color="success">606 construtos operacionais</title>
+  {#each [{n:"Khaz-Vardun",v:268,c:"#ad854c"},{n:"Karak-Mith",v:330,c:"#648caa"},{n:"Salão",v:8,c:"#368568"}] as r}
+    <box gap={1}>
+      <row>
+        {r.n}
+        <spacer/>
+        **{r.v}**
+      </row>
+      <box height={16} radius="sm" background="surface-tertiary">
+        <box height={16} radius="sm" background={r.c} width={`${r.v/606*100}%`}/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  **90 unidades ainda necessitam de recuperação ou localização.**
+</card>
+
+## Prioridades para hoje
+
+— Guardião, restam quatro assuntos principais em Karak-Mith:
+
+1. Concluir a recuperação dos equipamentos de extração.
+2. Recuperar as 42 unidades avariadas.
+3. Concluir a recuperação dos arquivos técnicos.
+4. Investigar o paradeiro das 48 unidades incomunicáveis.
+
+— Recomendo também iniciar o transporte das reservas minerais para Khaz-Vardun, onde poderão ser processadas.
+
+— Existe, contudo, uma questão pendente. Os registros de localização das 48 unidades incomunicáveis apontam para setores interditados. Para recuperá-las, precisaremos avaliar pessoalmente as condições dessas galerias.
+
+— A contenção permanece ativa. Nenhuma incursão foi realizada sem sua autorização.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 31, 06h25.
+- **NPCs Presentes e Relação:** UM-019 e Sistema Central, cooperativos.
+- **Linha de Missão Ativa:** Recuperação de Karak-Mith e expansão industrial.
+- **Eventos Cruciais Ocorridos:** 44 novos construtos fabricados; 107 unidades locais recuperadas desde a manhã anterior; inventário mineral concluído; setores profundos interditados.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.500/2.700 XP provisórios | 136 PO, 4 PP e 2 PC. Descanso longo concluído.
+
+Nenhuma rolagem nova. Produção, estoques e recuperação adjudicados pelo Mestre como desenvolvimento do cenário homebrew; consumo industrial ainda não quantificado. A execução Python alegada no Dia 30 não tem confirmação verificável. Transcrição anterior e estado YAML pendentes.
