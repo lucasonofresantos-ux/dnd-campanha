@@ -6791,3 +6791,41 @@ Por alguns instantes, o Vale parece novamente habitado, não por seus antigos co
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem. Bebidas mencionadas pelo construto, disponibilidade para consumo e quantidade ainda não conferidas; nenhuma servida. Opiniões dos aliados sobre o passado não constituem confirmação histórica da causa do Selamento.
+
+
+## [1174] JOGADOR
+
+- se tem bebida traga não sei qual deles pode beber mas vamos brindar a amizade e a reconstrução dos 6 caminhos
+
+## [1175] MESTRE
+
+## Dia 40 — 17h55 | Um brinde aos Seis Caminhos
+
+O construto retorna trazendo uma jarra de cerveja de cevada e uma garrafa de vinho de frutas do próprio Vale, ambas verificadas antes de serem servidas.
+
+Lethárien aceita uma pequena taça de vinho. Ssyraeth prefere permanecer com a água do reservatório, enquanto Gharum e Thar'Gorun erguem duas canecas vazias para participar do gesto. Tharandor estende um de seus galhos sobre o grupo.
+
+— À amizade e à reconstrução dos Seis Caminhos! — proclama Gharum.
+
+— Que as águas jamais deixem de correr — acrescenta Ssyraeth.
+
+— Que as raízes permaneçam firmes — declara Tharandor.
+
+— E que a montanha nunca mais precise fechar suas portas por medo — completa Lethárien.
+
+Thar'Gorun ergue sua caneca.
+
+— Ao dia em que poderemos atravessar os seis Caminhos e encontrar amigos do outro lado de cada um deles!
+
+As canecas se encontram. O último brilho do sol desaparece atrás das montanhas, enquanto as antigas luminárias rúnicas do Vale começam a acender-se, uma após a outra.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 17h55.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Brinde coletivo à amizade e à reconstrução de Thûn-Khazad.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem. Bebidas e preferências dos NPCs definidas narrativamente; uma jarra de cerveja e uma garrafa de vinho disponibilizadas, consumo e estoque remanescente ainda não quantificados. Nenhuma condição de embriaguez aplicada.
