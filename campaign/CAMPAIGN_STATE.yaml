@@ -2420,3 +2420,19 @@ day50_nikka_brakka_jokes:
   xp_provisional: 3925
   last_saved_turn: 1317
   transcription_commit: "e59bf39d32903b43bd1febd8c3f5159022013c1d"
+
+
+day50_nikka_wooden_spoon_story:
+  time: "18h35"
+  scene: "Margem do reservatório de Barak-Zirak"
+  player_account: "Nikka, goblin e mãe adotiva de Eron, lavava panelas junto ao rio quando guardas disseram que não podia; bateu neles com uma colher de pau e eles fugiram, conforme relato do jogador."
+  dragon: "Diverte-se e ensaia explicar sua constituição física saudável a Nikka."
+  spoon_project: "Brincadeira de Gharum e Thar'Gorun sobre colher de mithral e adamantina; nenhuma fabricação autorizada."
+  inspection: "Acessos de Veyra em levantamento; resultado pendente."
+  meal_18h: "Servida; consumo não declarado."
+  equipment: "Armas e aljava junto à mesa."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1319
+  transcription_commit: "2f4b4967bb14318c87130f338ac8b1ff0ddadfe1"
