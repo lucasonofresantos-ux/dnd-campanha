@@ -14069,3 +14069,48 @@ O intendente aproxima o mapa.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
 - **Taxas oficiais:** Nenhuma paga.
+
+
+## [1408] JOGADOR
+
+- Sim autorizo só preciso de alguns dias para levantar o valos todo mas uma estimativa de todo gasto tem? Só para eu saber e já começa a reunir o montante
+
+## [1409] MESTRE
+
+### Dia 51 — 13h48 | Intendência
+
+— Autorização recebida. Maela, prepare a consulta ao Conselho — diz o intendente, antes de voltar sua atenção para você.
+
+— Se deseja apenas uma referência para reunir dinheiro, posso lhe dar uma previsão bastante preliminar. Terras montanhosas de difícil aproveitamento costumam valer menos que terras agrícolas. Entretanto, a extensão da serra e os direitos minerais podem alterar consideravelmente o preço.
+
+Ele conversa brevemente com Ed e anota uma estimativa de planejamento, supondo que a maior parte das terras esteja disponível e não existam concessões valiosas a indenizar.
+
+| Despesa | Estimativa |
+|---|---:|
+| Saldo dos serviços de Ed | 294 PO |
+| Taxas, registros e licenças | 230–510 PO |
+| Aquisição das terras | 4.000–9.000 PO |
+| Aquisição dos direitos de exploração | 1.000–3.000 PO |
+| Reserva para imprevistos | 1.000–2.000 PO |
+| **Total estimado restante** | **6.524–14.804 PO** |
+
+— Eu procuraria reunir **15.000 peças de ouro**. Não é uma avaliação oficial nem um compromisso de venda. Se encontrarmos grandes propriedades particulares, concessões minerais valiosas ou impedimentos jurídicos, o custo poderá ultrapassar essa quantia, e algumas áreas poderão nem estar disponíveis.
+
+Ed concorda.
+
+— E não precisa reunir tudo imediatamente, Eron. Enquanto você providencia os recursos, eu avanço com os documentos. Se conseguirmos adquirir por etapas, também poderemos distribuir os pagamentos.
+
+Maela registra a autorização para encaminhamento da consulta. Nenhum pagamento é exigido neste momento.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência, Dia 51, 13h48.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã; intendente — colaborativo.
+- **Linha de Missão Ativa:** Aquisição e regularização de toda a serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Consulta ao Conselho autorizada; orçamento preliminar de 6.524–14.804 PO, sem garantia de disponibilidade ou preço.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Taxas oficiais:** Nenhuma paga.
