@@ -512,3 +512,14 @@ day40_rotation_policy:
     Ssyraeth: "Convite a conhecer seu lar; nenhum reforço aquático solicitado."
   no_urgent_reports: true
   sealed_paths_excluded: ["Baraz-Khaz", "Thoradin"]
+
+day40_audit_orders:
+  time: "01h10"
+  ally_requests_first: true
+  target_total: 3362
+  target_lance: 1200
+  historical_industrial_increase_day28_33: 100
+  serial_census_pending: true
+  mineral_metal_gem_inventory_pending: true
+  food_livestock_inventory_pending: true
+  sleep_declared: false
