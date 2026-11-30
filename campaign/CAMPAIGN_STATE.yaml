@@ -2910,3 +2910,21 @@ day51_ed_survey_estimates:
   xp_provisional: 3950
   last_saved_turn: 1377
   transcription_commit: "3a39661c6996c8d97cc11e12c334eaf3b51ad0a7"
+
+
+day51_ed_detailed_survey_documentation_proposal:
+  time: "11h57"
+  scene: "Estalagem de Alda"
+  player_intent: "Levantamento detalhado e todos os direitos disponíveis sobre a serra e Monte Veyra; pretende reunir dinheiro em alguns dias. Consulta documental, sem contratação expressa."
+  proposal_gp: {detailed_survey: 320, title_research: 25, memorials: 30, mineral_forest_petitions: 25, administrative_followup: 20, documentation_total: 100, total: 420, down_payment: 126}
+  technical_duration_days: "60–90"
+  excluded: "Aquisição de terras, taxas oficiais e eventuais indenizações; disponibilidade dos direitos não confirmada e prazo administrativo indeterminado."
+  rights_scope: "Superfície, subsolo e minerais quando concedidos, recursos florestais e hídricos, construção e controle de acesso respeitando direitos existentes."
+  offer_status: "Proposta entregue, adiantamento de 30% oferecido; nenhum pagamento, contratação ou início de serviço."
+  meal: "Conta pendente 3 PP e 4 PC."
+  combat: false
+  dice_rolled: false
+  money: {gold: 156, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1379
+  transcription_commit: "a5a672e97cd4c5ee81839cac2f30fb0a10b0b9b8"
