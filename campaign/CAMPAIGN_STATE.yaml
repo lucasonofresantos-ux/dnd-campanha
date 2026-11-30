@@ -3109,3 +3109,21 @@ day51_iria_letter_issued:
   xp_provisional: 3950
   last_saved_turn: 1401
   transcription_commit: "87d149f57631abdbedeb96379d141ab3fc96a570"
+
+
+day51_intendencia_initial_research:
+  time: "13h15"
+  scene: "Intendência do Pouso das Três Fontes"
+  present: ["Ed Harren", "Maela Voss — escrivã"]
+  delegation: "Eron acompanha Ed e delega condução técnica; declara não se preocupar com usuários de direitos comuns."
+  letter: "Carta de Iria apresentada; acesso inicial aos livros concedido."
+  preliminary_index: "Serra não registrada como propriedade única; ocupações nas encostas inferiores; maior parte das terras altas aparece como território comum sem demarcação individual em mapas antigos. Disponibilidade não confirmada."
+  research: "Ed iniciou consulta territorial e cruzamento mineral; também previstos registros florestais, hídricos, limites administrativos e disputas. Certidões e cópias autenticadas terão taxas próprias; alienação de terras comuns depende da autoridade competente."
+  status: "Nenhum título, licença, preço, concessão específica ou área verificado; nenhuma taxa paga. Maela e dados preliminares introduzidos pelo Mestre como elementos do cenário homebrew."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1403
+  transcription_commit: "528c89c60dad9e486963ffd7dcaab491a3fe6c58"
