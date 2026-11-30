@@ -798,3 +798,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 17h55–18h25 — Barak-Zirak:** Eron relata sua história a Vaeltharion, que manifesta interesse em conhecer Gruner e receber sua família. Refeição das 18h00 servida; inspeção de Veyra em andamento. Turnos 1310–1311.
+
+
+- **Dia 50, 18h27 — Barak-Zirak:** Eron brinca sobre Gruner fabricar uma armadura para Vaeltharion; Sistema pede esclarecimento. Nenhum projeto autorizado. Turnos 1312–1313.
