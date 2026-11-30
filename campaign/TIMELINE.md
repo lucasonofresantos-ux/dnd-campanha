@@ -903,3 +903,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 11h59 — Estalagem:** Eron contrata Ed por 420 PO e entrega adiantamento de 126 PO; saldo contratual 294 PO, patrimônio pessoal 30PO7PP2PC. Ed aceita incluir mapa das cadeias montanhosas de Valdreon e cartas celestes de Valdreon e Veyra sem custo adicional. Recibo emitido; planejam consultar Iria e Intendência após almoço. Nenhuma visita, mapa entregue ou rolagem ainda. Turnos 1380–1381.
+
+
+- **Dia 51, 12h00 — Estalagem:** Eron solicita sigilo, oferece custear alimentação e hospedagem da equipe e pede alguns dias para reunir o saldo. Ed aceita confidencialidade ressalvada divulgação legal necessária, propõe abater despesas comprovadas do saldo de 294 PO e iniciar com o adiantamento recebido. Nenhuma nova despesa, visita ou rolagem. Turnos 1382–1383.
