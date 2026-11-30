@@ -1112,3 +1112,9 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 
 2026-11-30,ERON-RIVER-ASTERION-001,day51_territorial_boundary_investigation,1,1d20+6,18,"Face natural informada pelo jogador; combinado 26 com Orientação; sucesso",24,true
 2026-11-30,ERON-RIVER-ASTERION-001,day51_territorial_boundary_guidance,1,1d4,2,"container.exec Python executado; hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 0",2,true
+
+2026-11-30,ERON-RIVER-ASTERION-001,audit_correction_turn1421_guidance,1,1d4,,"Execução anterior não comprovada; face 2 não verificável; dado do jogador 18+6=24 suficiente; narrativa preservada sem rerrolagem",,false
+2026-11-30,ERON-RIVER-ASTERION-001,day51_mineral_archive_investigation,1,2d20kh1+6,"3,7","container.exec Python; hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 1; combinado 14 CD15 falha",13,true
+2026-11-30,ERON-RIVER-ASTERION-001,day51_mineral_archive_guidance,1,1d4,1,"container.exec Python; índice 0; hash conferido",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day51_territorial_act_investigation,1,2d20kh1+6,"13,13","container.exec Python; hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 0; combinado 23 CD16 sucesso",19,true
+2026-11-30,ERON-RIVER-ASTERION-001,day51_territorial_act_guidance,1,1d4,4,"container.exec Python; índice 0; hash conferido",4,true
