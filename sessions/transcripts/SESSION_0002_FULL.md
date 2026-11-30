@@ -15024,3 +15024,53 @@ Harlan vira o livro na sua direção.
 - **Receita líquida estimada:** 14.100 PO, incluindo o eventual adiantamento.
 
 Os prazos e a disponibilidade de capital de Harlan foram definidos pelo Mestre como condições comerciais do cenário. O exame de pureza é preliminar, sem certificação laboratorial. Nenhuma moeda recebida, consignação formalizada ou despesa familiar autorizada ainda. Nenhuma rolagem necessária.
+
+
+## [1450] JOGADOR
+
+- Pode sim, e referente a minha família pode usar oque for necessário, e com estas 1000 PO já dá para pagar o cartógrafo e as taxas da intendência e me sobra um pouco e confio em vocês saem não não teria proposto, poderia trazer menos volume com pedras preciosas mas você disse que ouro era mais rápido
+
+## [1451] MESTRE
+
+### Dia 52 — 07h05 | Armazém de Harlan
+
+Harlan estende a mão e aperta a sua firmemente.
+
+— Agradeço a confiança, meu amigo. E você fez bem em trazer ouro. Uma pedra preciosa de mil peças precisa encontrar o comprador certo. O ouro pode ser negociado em quantidades menores com muito mais facilidade.
+
+Ele redige dois exemplares do recibo de consignação, assina-os e entrega um a você.
+
+— Quanto à sua família, começarei a organizar a viagem hoje. Vou procurar os transportadores de confiança, confirmar a rota e providenciar uma escolta. As ferramentas de Gruner terão espaço reservado. Não pouparei nos cuidados necessários, mas também não desperdiçarei seu dinheiro. Todas as despesas serão registradas.
+
+Harlan abre o cofre e separa dez sacos de cem moedas de ouro, conferindo a contagem diante de você.
+
+— Aqui estão suas mil peças. Não precisa esperar até o meio-dia.
+
+**Demonstrativo comercial**
+
+| Descrição | Valor |
+|---|---:|
+| Ouro consignado — 60 barras | 15.000 PO |
+| Comissão prevista — 6% | −900 PO |
+| Adiantamento entregue | −1.000 PO |
+| Saldo estimado a receber | 13.100 PO |
+| Transporte familiar — estimativa inicial | −250 PO |
+| Saldo projetado após transporte | 12.850 PO |
+
+— Assim que tiver notícias da entrega do presente ao seu pai ou da organização da viagem, mandarei avisá-lo. E, se precisar de mais moedas antes de concluirmos as vendas, venha conversar comigo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Armazém de Harlan, Dia 52, 07h05.
+- **NPCs Presentes e Relação:** Harlan — parceiro comercial e contato de confiança.
+- **Linha de Missão Ativa:** Aquisição da serra do Veyra e reunião familiar.
+- **Eventos Cruciais Ocorridos:** Consignação formalizada; recibo recebido; adiantamento de 1.000 PO entregue; organização do transporte familiar autorizada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal anterior:** 29 PO, 2 PP e 2 PC.
+- **Recursos territoriais em mãos:** 1.000 PO em moedas e quatro barras de ouro equivalentes a 1.000 PO.
+- **Ouro sob custódia de Harlan:** 60 barras.
+- **Próximo compromisso:** Intendência, às 08h00.
+
+As moedas do adiantamento são registradas separadamente do patrimônio pessoal. O transporte ainda não foi contratado e depende da confirmação dos custos, da rota e do consentimento dos familiares. Nenhuma venda efetivada ou despesa de transporte descontada até agora. Nenhuma rolagem necessária.
