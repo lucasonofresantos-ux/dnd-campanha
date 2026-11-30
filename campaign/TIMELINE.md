@@ -739,3 +739,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 50, 13h22 — [1258–1259]:** Eron ordena recuo da escolta para evitar aparência hostil. Vinte construtos recuam para trás das árvores, sem erguer armas. Silhueta ainda não identificada; teste de Percepção pendente. Sem combate ou alteração de recursos.
 
 - **Dia 50, 13h23 — [1260–1261]:** Percepção 20 natural informado pelo jogador +7=27; Orientação não aplicada após rolagem. Eron distingue dragão de escamas aparentemente bronzeadas, não filhote, aproximando-se em descida. Escolta de vinte construtos recua para campo aberto, armas abaixadas, proibida de atacar. Sem iniciativa, dano ou mudança de XP.
+
+- **Dia 50, 13h24 — [1262–1263]:** Eron depõe espada curta de Gruner, duas adagas, arco e aljava na relva e se afasta. Sistema confirma capacidade de tradução dracônica. Dragão de bronze pousa a cerca de 20 m, responde em Comum e pergunta identidade e autoridade de Eron. Escolta recuada, sem ataque, sem rolagens ou alteração de XP. Armas ainda no chão.
