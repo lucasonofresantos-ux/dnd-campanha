@@ -861,3 +861,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h51 — Ferraria:** Eron suspeita de depósito antigo de mithral e pergunta como documentar Veyra e arredores sem dono. Durnak indica Conselho local, autoridade territorial de Avenhar, Iria e cartógrafo; descreve procedimento provável e distingue direitos de mineração e superfície. Pergunta extensão pretendida. Nenhum domínio confirmado, pedido, taxa ou título. Turnos 1352–1353.
+
+
+- **Dia 51, 09h52–09h54 — Ferraria:** Eron esclarece intenção de registrar toda a serra do Veyra e pede juramento de confidencialidade. Durnak fecha o estabelecimento, conduz Eron à sala reservada e jura sigilo. Nenhum segredo revelado ainda, nenhum teste ou alteração de recursos. Turnos 1354–1355.
