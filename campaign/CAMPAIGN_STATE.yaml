@@ -2844,3 +2844,21 @@ day51_durnak_work_accepted:
   xp_provisional: 3950
   last_saved_turn: 1369
   transcription_commit: "3cc31a87e892d1bd0197b1075f3caa0f72a118eb"
+
+
+day51_durnak_work_completed:
+  time: "11h50"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  work: "Duas braçadeiras recuperadas e seis dobradiças fabricadas com auxílio de Durnak, 10h02–11h42; inspecionadas e aprovadas. Pagamento recebido 3 PO."
+  check: {expression: "2d20kh1+7", rolls: [19, 3], kept_index: 0, total: 26, dc: 15, success: true, attempts: 1, source: "container.exec Python; secrets.randbelow; Git hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido"}
+  durnak: "Pretende iniciar diligência territorial hoje; nenhum resultado ainda."
+  alda: "Ensopado quase pronto, não consumido; Ed Harren presente examinando mapas."
+  family_travel: "Harlan indicado, ainda não consultado."
+  resources: "PV39/39 CA16 slots2/2 inspiração disponível; Orientação não utilizada."
+  money: {gold: 156, silver: 7, copper: 2}
+  combat: false
+  dice_rolled: true
+  xp_provisional: 3950
+  adjudication: "CD15 e duração de 100 minutos definidos pelo Mestre; deslocamento à Alda conforme plano expresso. Sem XP por trabalho rotineiro."
+  last_saved_turn: 1371
+  transcription_commit: "cb614f7b8da7c9c4afb9e63bb49776076c696a09"
