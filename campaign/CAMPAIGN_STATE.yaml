@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1246] JOGADOR — comemoração e delegação de fabricação."
-  last_saved_dm_turn: "[1247] MESTRE — celebração e ordens registradas."
+  last_saved_player_turn: "[1248] JOGADOR — correção administrativa e comemoração."
+  last_saved_dm_turn: "[1249] MESTRE — retificação de governança e brinde."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -1861,3 +1861,24 @@ day50_celebration_and_delegation:
   next_meal: "15h00"
   last_saved_turn: 1247
   transcription_commit: "3af4eab90380b3c9befafa9bbb43df434f6a6feb"
+
+
+day50_governance_correction:
+  supersedes: ["day50_valley_administrators_meeting.meeting", "day50_administrators_opening_reports.attendees", "day50_celebration_and_delegation.fabrication_coordination"]
+  time: "13h10"
+  scene: "Barak-Zirak, margem do reservatório"
+  guardian: "Eron River"
+  autonomous_administrators:
+    karak_mith: ["Gharum", "Thar\u0027Gorun"]
+    barak_zirak: ["Tharandor", "Lethárien", "Ssyraeth"]
+  no_autonomous_administrator: ["Khaz-Vardun", "Dun-Khazâr", "Baraz-Khaz", "Thoradin", "Salão dos Seis Caminhos"]
+  operational_coordination: "Sistema Central sob autoridade de Eron, com construtos técnicos e operacionais; prioridades de fabricação delegadas sem criação de cargos."
+  attendees: ["Gharum", "Thar\u0027Gorun", "Tharandor", "Lethárien", "Ssyraeth", "Sistema Central", "Escolta"]
+  correction: "Relatórios dos quatro Caminhos sem administradores foram apresentados pelo Sistema; menções anteriores a seis administradores territoriais e falas de administradores próprios foram erro do Mestre, não nomeações. Registro literal anterior preservado."
+  celebration: ongoing
+  beer_mugs_served: 1
+  beer_mugs_consumed: 0
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1249
+  transcription_commit: "2af73c396c2cd59248427a1c9287ad0a8d88d98e"
