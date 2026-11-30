@@ -16381,3 +16381,39 @@ Ele afasta os pergaminhos e indica a cadeira à sua frente.
 - **Caixa territorial:** 170 PO e quatro barras de ouro.
 
 Nenhuma rolagem ou despesa.
+
+GitHub sincronizado. Transcrição, estado e cronologia atualizados, com commits confirmados.
+
+## [1510] JOGADOR
+
+- O pedido da posse do restante da serra na outra jurisdição
+
+## [1511] MESTRE
+
+### Dia 52 — 15h50 | Estalagem de Alda
+
+— Ah, claro! O restante da serra. Melhor encaminharmos isso antes de começarmos o levantamento.
+
+Ed abre uma de suas pastas e estende sobre a mesa a cópia do mapa administrativo que vocês consultaram.
+
+— Podemos fundamentar o pedido na continuidade territorial da serra e anexar uma cópia da autorização que você recebeu hoje. Pediremos a posse provisória, a reserva administrativa e a autorização de levantamento das terras disponíveis do outro lado, deixando a delimitação definitiva para depois das medições.
+
+Ele reúne os documentos e guarda os instrumentos.
+
+— Vamos falar com Maela. Precisamos verificar se a Intendência pode encaminhar o requerimento diretamente à outra jurisdição e se a reserva que já obtivemos nos dá preferência por lá. Ainda temos tempo.
+
+Ed se levanta, pronto para acompanhá-lo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 15h50.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado.
+- **Linha de Missão Ativa:** Aquisição integral do Veyra e da serra.
+- **Eventos Cruciais Ocorridos:** Definida a estratégia para o pedido de posse provisória na jurisdição vizinha. Encaminhamento ainda pendente.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+
+Nenhuma despesa ou rolagem.
