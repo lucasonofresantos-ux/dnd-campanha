@@ -7369,3 +7369,42 @@ Gharum ergue a caneca.
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Eron manifesta a intenção futura de trazer sua família adotiva aos Seis Caminhos. Aliados recebem a ideia favoravelmente.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
+
+
+## [1202] JOGADOR
+
+- Você não vai esquecer dessa história não é mesmo kkkkkkk ah eles
+
+E entorno a caneca
+
+- É boa mas é forte se continuar bebendo assim vou ter que ser carregado para dentro
+
+## [1203] MESTRE
+
+— Esquecer? E perder a oportunidade de contar essa história ao próprio Gruner quando ele vier nos visitar? Jamais! — responde Gharum, gargalhando.
+
+Você vira a caneca, e o sabor intenso da cerveja de cevada permanece no paladar, acompanhado de uma sensação de calor.
+
+— Não se preocupe, Guardião — brinca Thar'Gorun. — Temos vinte construtos de escolta. Certamente algum deles será capaz de carregá-lo até seus aposentos.
+
+— Ou podemos colocá-lo em cima de um daqueles carneiros! — sugere Ssyraeth, provocando novas gargalhadas.
+
+Lethárien aproxima uma jarra de água e um prato com queijo e pão.
+
+— Coma um pouco mais, meu amigo. Amanhã você ainda tem um império para reconstruir.
+
+A noite finalmente toma conta de Barak-Zirak. Pequenos insetos luminosos começam a aparecer entre a vegetação próxima ao reservatório, enquanto o céu estrelado se reflete nas águas tranquilas. Ao longe, os construtos continuam seus trabalhos, e a brisa traz o aroma das árvores e da terra úmida.
+
+Tharandor contempla a paisagem.
+
+— Fazia muito tempo que não tínhamos uma noite assim.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 19h25.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Confraternização entre os aliados. Segunda caneca de cerveja consumida.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível | Leve calor provocado pela bebida, sem penalidades mecânicas.

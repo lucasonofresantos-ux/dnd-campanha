@@ -1177,3 +1177,22 @@ day40_family_invitation_intention:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day40_evening_second_beer:
+  time: "19h25 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  beer_mugs_consumed_by_eron: 2
+  beer_volume_and_strength: unquantified
+  effect: "Leve calor narrativo, sem penalidade mecânica; não foi aplicado teste."
+  offered_food_and_water: "Jarra de água, queijo e pão aproximados por Lethárien; consumo não declarado."
+  nightfall: true
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
