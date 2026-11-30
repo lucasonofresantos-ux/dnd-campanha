@@ -3417,3 +3417,20 @@ day51_gold_transfer_and_replenishment:
   dice_rolled: false
   last_saved_turn: 1439
   transcription_commit: "a7a5d97d98fbddad5ce2342e0c8b9bf7a4a163b3"
+
+
+day52_early_breakfast_and_report:
+  time: "04h10"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  sleep: {start: "Dia51 22h00", end: "Dia52 04h00", hours: 6, uninterrupted: true, long_rest_completed: false}
+  meals: "Jantar consumido; café, pão, ovos, queijo e frutas servidos; Eron tomando café."
+  operational_report: "Energia estável; nenhuma intrusão detectada durante noite. Mina beneficiamento iniciado, nenhum novo lote certificado, rendimento pendente; platina sem jazida explorável confirmada. Oficina manutenção e meia-armadura mithral em produção. Vale mantém atividades, nenhuma montaria nova confirmada. Lança vigilância, Saber pesquisas e poções, Thoradin inventário e conservação em curso. Saídas para Vaeltharion não certificadas, nenhum acesso exterior aberto. Sem ocorrência urgente comunicada."
+  gold: {refined_kg_approx: 44.85, bars_in_custody: 64, gross_gp: 16000, last_confirmed_territorial_gp: 12000, last_confirmed_territorial_sp: 24000, new_certified_gold_kg: 0}
+  appointments: "Harlan 06h00; Intendência a partir das 08h00. Sistema alerta que descida em ritmo anterior pode levar à chegada perto das 07h00. Eron ainda não saiu."
+  money: {gold: 29, silver: 2, copper: 2}
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1441
+  transcription_commit: "7bfaf63a08e1ab9bd64e88ad5e04e62900d1fd04"
