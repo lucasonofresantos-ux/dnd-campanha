@@ -6054,3 +6054,47 @@ Para determinar se o mecanismo ainda funciona e se é seguro abrir a passagem, f
 - **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
 
 Nenhuma rolagem realizada. Teste de Arcanismo pendente. Estrutura e inscrições são elementos próprios do cenário.
+
+
+## [1144] JOGADOR
+
+- (traduzo a escrita para ela) pelo jeito sim, deixa eu ver se consigo abrir isso
+
+Inteligencia 16
+
+## [1145] MESTRE
+
+— Preservação de espécies? — repete Ssyraeth, intrigada. — Talvez os anões guardassem aqui plantas que não crescem naturalmente no reservatório.
+
+**Inteligência (Arcanismo) — CD 17**
+
+1d20 [16] + 6 = **22 — Sucesso.**
+
+Você identifica que o mecanismo não está avariado, mas permanece em estado de repouso. Os três discos rúnicos controlam a abertura, a equalização da pressão da água e o isolamento da instalação.
+
+Ao ajustar os discos e tocar o terminal, uma tênue luminosidade esverdeada percorre as inscrições.
+
+— Autoridade do Guardião reconhecida. Sistema de preservação em funcionamento auxiliar.
+
+A porta desliza lentamente para dentro da parede, revelando uma galeria inundada. Pequenas luminárias rúnicas começam a acender-se sucessivamente, mostrando canais de cultivo, recipientes de cristal e canteiros subaquáticos.
+
+Mais adiante, você distingue uma segunda câmara, separada por uma parede transparente. No interior existem plantas de coloração azulada e prateada, diferentes daquelas encontradas no reservatório.
+
+Ssyraeth aproxima-se da entrada.
+
+— Eron, nunca vi essas plantas em minhas águas.
+
+O terminal emite uma nova mensagem:
+
+— Reserva botânica preservada. Circulação principal desativada. Inventário biológico disponível mediante consulta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada da estação de cultivo profundo, Barak-Zirak, Dia 40, 14h47.
+- **NPCs Presentes e Relação:** Ssyraeth, amiga e guia.
+- **Linha de Missão Ativa:** Exploração subaquática e diagnóstico de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Porta aberta; terminal reativado; reserva botânica descoberta.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
+
+O 16 informado foi interpretado como face natural do d20; sem Orientação. Nenhuma rolagem automática. Espécies e propriedades ainda não identificadas; nenhuma amostra recolhida.
