@@ -737,3 +737,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 50, 13h22 — [1256–1257]:** Durante a celebração, Eron aponta silhueta aérea distante; Lethárien confirma avistamento. Entidade não identificada. Solicitado teste de Percepção 1d20+7, aguardando jogador. Sem combate, dados ou XP novos.
 
 - **Dia 50, 13h22 — [1258–1259]:** Eron ordena recuo da escolta para evitar aparência hostil. Vinte construtos recuam para trás das árvores, sem erguer armas. Silhueta ainda não identificada; teste de Percepção pendente. Sem combate ou alteração de recursos.
+
+- **Dia 50, 13h23 — [1260–1261]:** Percepção 20 natural informado pelo jogador +7=27; Orientação não aplicada após rolagem. Eron distingue dragão de escamas aparentemente bronzeadas, não filhote, aproximando-se em descida. Escolta de vinte construtos recua para campo aberto, armas abaixadas, proibida de atacar. Sem iniciativa, dano ou mudança de XP.
