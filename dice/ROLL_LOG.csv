@@ -1045,3 +1045,20 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_vault_catalogue_guidance_audit_unverified,1,1d4,2,"Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",2,false
 2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_arcana_audit_unverified,2,2d20kh1+6,"19;5","Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",25,false
 2026-11-30,ERON-RIVER-ASTERION-001,day45_saber_arcana_guidance_audit_unverified,1,1d4,2,"Correção: execução não comprovada em [1229]; certificação anterior inválida; narrativa preservada",2,false
+
+2026-11-30,ERON-RIVER-ASTERION-001,day46_thoradin_recepcao_attempt1,2,2d20kh1+6,"20;14","container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 29 CD15 sucesso",26,true
+2026-11-30,ERON-RIVER-ASTERION-001,day46_thoradin_recepcao_attempt1_guidance,1,1d4,3,"container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",3,true
+2026-11-30,ERON-RIVER-ASTERION-001,day46_thoradin_energia_attempt1,2,2d20kh1+6,"6;12","container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 1; combinado 20 CD17 sucesso",18,true
+2026-11-30,ERON-RIVER-ASTERION-001,day46_thoradin_energia_attempt1_guidance,1,1d4,2,"container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",2,true
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_comportas_attempt1,2,2d20kh1+6,"4;8","container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 1; combinado 16 CD18 falha",14,true
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_comportas_attempt1_guidance,1,1d4,2,"container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",2,true
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_comportas_attempt2,2,2d20kh1+6,"13;9","container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 20 CD18 sucesso",19,true
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_comportas_attempt2_guidance,1,1d4,1,"container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_infiltracao_attempt1,2,2d20kh1+6,"18;12","container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 26 CD17 sucesso",24,true
+2026-11-30,ERON-RIVER-ASTERION-001,day47_thoradin_infiltracao_attempt1_guidance,1,1d4,2,"container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",2,true
+2026-11-30,ERON-RIVER-ASTERION-001,day48_thoradin_defesas_attempt1,2,2d20kh1+6,"11;9","container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0; combinado 18 CD18 sucesso",17,true
+2026-11-30,ERON-RIVER-ASTERION-001,day48_thoradin_defesas_attempt1_guidance,1,1d4,1,"container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day48_thoradin_incomunicaveis_attempt1,2,2d20kh1+6,"5;15","container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 1; combinado 23 CD16 sucesso",21,true
+2026-11-30,ERON-RIVER-ASTERION-001,day48_thoradin_incomunicaveis_attempt1_guidance,1,1d4,2,"container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",2,true
+2026-11-30,ERON-RIVER-ASTERION-001,day49_thoradin_calibracao_attempt1,2,2d20kh1+6,"3;9","container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 1; combinado 18 CD16 sucesso",15,true
+2026-11-30,ERON-RIVER-ASTERION-001,day49_thoradin_calibracao_attempt1_guidance,1,1d4,3,"container.exec efetivamente executado; git hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice 0",3,true

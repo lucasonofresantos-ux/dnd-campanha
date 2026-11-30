@@ -315,3 +315,5 @@
 
 - [1234–1235] Dia46 06h35–06h50. Sessão 0002, ERON-RIVER-ASTERION-001. Autonomia aliados, platina priorizada, diagnóstico de Thoradin sem trânsito; resposta interrompida recuperada.
 - [1236–1237] Dia46 07h10. Sessão 0002, ERON-RIVER-ASTERION-001. Relatório remoto do Porto, 540 originais, frota e tesourarias históricas, pista documental. Caminho selado. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1238–1239] Dia46–50 06h30. Sessão 0002, ERON-RIVER-ASTERION-001. Thoradin restaurado, seis Caminhos internos abertos, 540 originais, censo3399, 54 poções comuns, +200XP; 16 expressões verificadas. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

@@ -9777,3 +9777,263 @@ O Sistema Central prossegue:
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.650/6.500 XP provisórios.
 
 Próxima refeição: **09h00**.
+
+
+## [1238] JOGADOR
+
+- obrigado pelo café
+- Vamos para a balança traga os construtors que foram enviados para o caminho do saber e se tiver mais disponíveis na oficina pode mandar também e vou seguir a ordem de reparo que você indicar
+
+Aqui pode rolar oque precisar e usar orientação e concerto onde couber e rolê até ter sucesso vou manter a rotina comer de 3 em 3 horas e dormir às 22 horas assim posso acordar às 6 e vou seguir nessa rotina até Thoradin estar a 100%
+
+## [1239] MESTRE
+
+## Dia 46 — 07h25 | Entrada de Thoradin
+
+— Disponha, Guardião — responde UM-019.
+
+O Sistema Central mobiliza os mesmos 36 construtos que auxiliaram na recuperação de Baraz-Khaz, acrescentando outras doze unidades disponíveis em Khaz-Vardun.
+
+### Equipe de recuperação
+
+| Especialização | Quantidade |
+|---|---:|
+| Manutenção | 30 |
+| Engenharia rúnica | 2 |
+| Engenharia estrutural | 2 |
+| Engenharia mecânica | 2 |
+| Engenharia elemental | 2 |
+| Transporte e logística | 10 |
+| **Total** | **48** |
+
+Os 192 construtos industriais permanecem na Oficina, garantindo a continuidade da fabricação.
+
+O procedimento de recuperação será executado sem abrir os acessos exteriores de Thoradin.
+
+## Dia 46 — Abertura e recuperação energética
+
+**Integridade da passagem e recepção — Investigação, CD 15**
+
+2d20kh1 [20, ~~14~~] + 6 + Orientação [3] = **29 — Sucesso.**
+
+A passagem é estabilizada e as sentinelas locais confirmam a segurança da recepção. O último dos Seis Caminhos é aberto para trânsito interno.
+
+Você atravessa o corredor acompanhado de sua escolta e da equipe técnica. Do outro lado, encontra uma imensa estrutura escavada na montanha. O som distante das ondas atravessa a rocha, misturando-se ao ruído das antigas máquinas portuárias.
+
+— Bem-vindo a Thoradin, Guardião.
+
+**Núcleo e distribuição energética — Arcanismo, CD 17**
+
+2d20kh1 [~~6~~, 12] + 6 + Orientação [2] = **20 — Sucesso.**
+
+Os circuitos principais são recuperados. Os setores danificados permanecem isolados até sua inspeção.
+
+## Dia 47 — Comportas e docas
+
+**Recuperação das comportas — Arcanismo, CD 18**
+
+<card gap={2}>
+  <caption>Primeira tentativa</caption>
+  2d20kh1 [~~4~~, 8] + 6 + Orientação [2]
+
+  <title size="xl" color="danger">16 — Falha</title>
+  Um mecanismo de transmissão permanece desalinhado. A equipe precisa desmontá-lo e substituir os componentes comprometidos.
+  <divider/>
+  <caption>Segunda tentativa, após os reparos</caption>
+  2d20kh1 [13, ~~9~~] + 6 + Orientação [1]
+
+  <title size="xl" color="success">20 — Sucesso</title>
+  As comportas são recuperadas e seu fechamento confirmado localmente.
+</card>
+
+**Infiltrações das docas inferiores — Investigação, CD 17**
+
+2d20kh1 [18, ~~12~~] + 6 + Orientação [2] = **26 — Sucesso.**
+
+As equipes localizam as infiltrações, recuperam os sistemas de bombeamento e substituem as vedações deterioradas. Você utiliza Consertar nas pequenas rupturas compatíveis com o truque.
+
+## Dia 48 — Segurança e recuperação dos construtos
+
+**Defesas costeiras — Arcanismo, CD 18**
+
+2d20kh1 [11, ~~9~~] + 6 + Orientação [1] = **18 — Sucesso.**
+
+Os sistemas defensivos voltam a reconhecer a autoridade administrativa. As fortificações são recuperadas sem expor a existência do complexo.
+
+**Localização dos incomunicáveis — Investigação, CD 16**
+
+2d20kh1 [~~5~~, 15] + 6 + Orientação [2] = **23 — Sucesso.**
+
+As 72 unidades anteriormente incomunicáveis são localizadas. Os construtos de manutenção iniciam os reparos necessários.
+
+## Dia 49 — Calibração e recuperação final
+
+**Sincronização geral — Arcanismo, CD 16**
+
+2d20kh1 [~~3~~, 9] + 6 + Orientação [3] = **18 — Sucesso.**
+
+As últimas instalações são calibradas. Os estaleiros, armazéns, mecanismos de transporte e sistemas portuários conhecidos passam pelos testes operacionais.
+
+Durante os quatro dias, o Sistema Central mantém rigorosamente seus horários.
+
+| Horário | Rotina |
+|---|---|
+| 06h00 | Despertar e café |
+| 09h00 | Lanche |
+| 12h00 | Almoço |
+| 15h00 | Lanche |
+| 18h00 | Jantar |
+| 21h00 | Ceia |
+| 22h00 | Recolhimento |
+
+# Dia 50 — 06h30 | Relatório de conclusão
+
+— Bom dia, Guardião. A recuperação operacional das instalações conhecidas de Thoradin foi concluída.
+
+<card gap={3}>
+  <title size="2xl" color="success">Thoradin — 100% operacional</title>
+  <box height={3} radius="full" background="#35956B"/>
+  {#each ["Núcleo energético","Distribuição energética","Integridade estrutural","Comunicação administrativa","Porto marítimo","Porto fluvial","Comportas","Estaleiros e docas secas","Armazéns","Fortificações","Defesas automatizadas","Monitoramento","Arquivos comerciais"] as n}
+    <row>
+      <icon name="check-circle" color="success" size="sm"/>
+      <text size="sm">{n}</text>
+      <spacer/>
+      **100%**
+    </row>
+  {/each}
+  <divider/>
+  <row>
+    Acessos exteriores
+    <spacer/>
+    <icon name="lock" color="warning"/> Fechados
+  </row>
+</card>
+
+## 1. Efetivo de Thoradin
+
+<card gap={2}>
+  <caption>Construtos originais recuperados</caption>
+  <title size="2xl">540 / 540</title>
+  <box height={3} radius="full" background="#35956B"/>
+  <text color="success" size="sm">444 unidades restauradas desde a abertura.</text>
+</card>
+
+| Especialização | Operacionais |
+|---|---:|
+| Logística e transporte | 120 |
+| Operações portuárias | 96 |
+| Manutenção | 72 |
+| Construção naval | 48 |
+| Engenharia | 36 |
+| Administração comercial | 36 |
+| Alfândega e fiscalização | 24 |
+| Limpeza | 24 |
+| Sentinelas | 60 |
+| Unidades médicas | 24 |
+| **Total** | **540** |
+
+Os 48 construtos emprestados retornaram a Khaz-Vardun.
+
+A frota histórica de 48 embarcações ainda exige inventário físico e inspeção individual de navegabilidade. A recuperação dos estaleiros não significa que todos os navios estejam prontos para navegar.
+
+## 2. Thûn-Khazad — Os Seis Caminhos
+
+<card gap={3}>
+  <svg viewBox="0 0 340 320" width="100%">
+    {#each [{x:170,y:42,n:"Karak-Mith",s:"Mina"},{x:281,y:101,n:"Khaz-Vardun",s:"Oficina"},{x:281,y:221,n:"Barak-Zirak",s:"Vale"},{x:170,y:280,n:"Dun-Khazâr",s:"Lança"},{x:59,y:221,n:"Baraz-Khaz",s:"Saber"},{x:59,y:101,n:"Thoradin",s:"Balança"}] as a}
+      <line x1="170" y1="160" x2={a.x} y2={a.y} stroke="#B99B55" strokeWidth="7" opacity=".3"/>
+      <line x1="170" y1="160" x2={a.x} y2={a.y} stroke="#D2B770" strokeWidth="2.5"/>
+      <rect x={a.x-53} y={a.y-27} width="106" height="54" rx="7" fill="#243D35" stroke="#579875" strokeWidth="1.5"/>
+      <text x={a.x} y={a.y-7} fill="#F1E0B8" fontSize="11" fontWeight="bold" textAnchor="middle">{a.n}</text>
+      <text x={a.x} y={a.y+7} fill="#D0DCD4" fontSize="10" textAnchor="middle">{a.s}</text>
+      <text x={a.x} y={a.y+20} fill="#81DBA5" fontSize="9" textAnchor="middle">ABERTO</text>
+    {/each}
+    <circle cx="170" cy="160" r="47" fill="#292E35" stroke="#C7A65F" strokeWidth="2"/>
+    <circle cx="170" cy="160" r="40" fill="none" stroke="#C7A65F" strokeDasharray="3 5" opacity=".65"/>
+    <text x="170" y="145" textAnchor="middle" fill="#E8D3A1" fontSize="12" fontWeight="bold">SALÃO</text>
+    <text x="170" y="160" textAnchor="middle" fill="#E8D3A1" fontSize="10">DOS SEIS</text>
+    <text x="170" y="174" textAnchor="middle" fill="#E8D3A1" fontSize="10">CAMINHOS</text>
+    <text x="170" y="189" textAnchor="middle" fill="#81DBA5" fontSize="9">6/6</text>
+  </svg>
+  <caption>Diagrama das conexões rúnicas, sem representação das distâncias geográficas reais.</caption>
+</card>
+
+— Guardião, pela primeira vez desde que iniciou os trabalhos, os seis territórios estão conectados ao Salão.
+
+### Efetivo geral atualizado
+
+| Território | Dia 46 | Dia 50 |
+|---|---:|---:|
+| Salão | 129 | 150 |
+| Oficina | 444 | 468 |
+| Mina | 438 | 462 |
+| Vale | 548 | 575 |
+| Lança | 752 | 752 |
+| Saber | 432 | 432 |
+| Balança | — | 540 |
+| Escolta | 20 | 20 |
+| **Total** | **2.763** | **3.399** |
+
+Durante a recuperação, foram fabricados mais 96 construtos destinados aos demais territórios. A expansão militar continua em prioridade secundária.
+
+## 3. Outros projetos
+
+| Projeto | Situação |
+|---|---|
+| Poções de cura comuns | 54 em estoque |
+| Poções de cura maior | 8 em estoque |
+| Platina | Prospecção em andamento |
+| Cavalos | Aproximação gradual |
+| Meia armadura de mithral | Em fabricação |
+| Manto Élfico | Projeto disponível |
+| Matrizes rúnicas | Investigação em andamento |
+
+Outras 24 poções comuns foram fabricadas com ingredientes próprios, sem desembolso em moedas.
+
+As tesourarias, mercadorias, embarcações e documentos históricos de Thoradin estão disponíveis para inspeção. Seus valores ainda não foram incorporados às reservas gerais.
+
+## 4. Estado de Eron River
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Pontos de vida</caption>
+      <title size="xl">39/39</title>
+    </grid-item>
+    <grid-item>
+      <caption>Classe de armadura</caption>
+      <title size="xl">16</title>
+    </grid-item>
+    <grid-item>
+      <caption>Espaços de magia</caption>
+      <title size="lg">2/2</title>
+    </grid-item>
+    <grid-item>
+      <caption>Inspiração Heroica</caption>
+      <text color="success">Disponível</text>
+    </grid-item>
+  </grid>
+  <divider/>
+  <caption>Ladino 2 / Artífice 2 — Nível 4</caption>
+  <title size="xl">3.850 / 6.500 XP</title>
+  <box height={3} radius="full" background="surface-tertiary" clip={true}>
+    <box width="59.23%" height="100%" background="#B99B55"/>
+  </box>
+  <text color="success" size="sm">+200 XP pelos desafios da recuperação de Thoradin.</text>
+</card>
+
+O Sistema Central conclui:
+
+— **A totalidade dos Seis Caminhos está operacional, Guardião.** Os administradores aguardam suas determinações e estão disponíveis para a reunião que o senhor mencionou anteriormente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 50, 06h30.
+- **NPCs Presentes e Relação:** UM-019, Sistema Central e escolta. Seis administradores territoriais disponíveis.
+- **Linha de Missão Ativa:** Investigação do Grande Selamento e administração de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Thoradin recuperado; seis Caminhos abertos; 3.399 construtos operacionais; 54 poções comuns em reserva.
+- **Condições do Jogador:** Descansado, alimentado, recursos completos e nenhuma condição negativa.
+
+Próxima refeição: **09h00**.

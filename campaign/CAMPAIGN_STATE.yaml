@@ -1691,3 +1691,68 @@ day46_thoradin_remote_report:
   heroic_inspiration_available: true
   xp_provisional: 3650
   adjudication: "Diagnóstico e registros históricos novos de cenário, definidos pelo Mestre, não inspeção física; sem rolagem. Transcrição interrompida [1234–1235] recuperada literalmente do contexto. Divergência de apresentação em [1233] ainda pendente de conciliação literal."
+
+
+day50_thoradin_operational_complete:
+  time: "06h30"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  routine: {wake: "06h00", meals: ["06h00", "09h00", "12h00", "15h00", "18h00", "21h00"], sleep: "22h00", next_meal: "09h00"}
+  player_automatic_rolls_authorized: true
+  opening_authorized: true
+  thoradin_path: open
+  all_six_paths_open: true
+  internal_transit_authorized: true
+  exterior_transit_authorized: false
+  exterior_gates_closed_verified_locally: true
+  exterior_geography_and_threats_surveyed: false
+  temporary_workshop_team: {maintenance: 30, runic_engineering: 2, structural_engineering: 2, mechanical_engineering: 2, elemental_engineering: 2, logistics: 10, total: 48, returned: 48}
+  initial_workshop_industrial_retained: 192
+  checks:
+    - {day: 46, task: "recepcao", attempt: 1, expression: "2d20kh1+6", faces: [20, 14], kept_index: 0, guidance: 3, total: 29, dc: 15, success: true}
+    - {day: 46, task: "energia", attempt: 1, expression: "2d20kh1+6", faces: [6, 12], kept_index: 1, guidance: 2, total: 20, dc: 17, success: true}
+    - {day: 47, task: "comportas", attempt: 1, expression: "2d20kh1+6", faces: [4, 8], kept_index: 1, guidance: 2, total: 16, dc: 18, success: false}
+    - {day: 47, task: "comportas", attempt: 2, expression: "2d20kh1+6", faces: [13, 9], kept_index: 0, guidance: 1, total: 20, dc: 18, success: true}
+    - {day: 47, task: "infiltracao", attempt: 1, expression: "2d20kh1+6", faces: [18, 12], kept_index: 0, guidance: 2, total: 26, dc: 17, success: true}
+    - {day: 48, task: "defesas", attempt: 1, expression: "2d20kh1+6", faces: [11, 9], kept_index: 0, guidance: 1, total: 18, dc: 18, success: true}
+    - {day: 48, task: "incomunicaveis", attempt: 1, expression: "2d20kh1+6", faces: [5, 15], kept_index: 1, guidance: 2, total: 23, dc: 16, success: true}
+    - {day: 49, task: "calibracao", attempt: 1, expression: "2d20kh1+6", faces: [3, 9], kept_index: 1, guidance: 3, total: 18, dc: 16, success: true}
+  dice_execution: "container.exec real, 16 expressões, hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido."
+  mending: "Pequenas rupturas compatíveis com truque, sem restaurar propriedades mágicas."
+  inspiration_used: false
+  infrastructure_percent: {energy: 100, energy_distribution: 100, communication: 100, structure: 100, maritime_port: 100, river_port: 100, gates: 100, shipyards: 100, warehouses: 100, fortifications: 100, automated_defense: 100, monitoring: 100, commercial_archives: 100}
+  thoradin_original: {operational: 540, dormant: 0, damaged: 0, unresponsive: 0, total: 540}
+  thoradin_restored: 444
+  original_fleet_registered: 48
+  fleet_physical_inventory: pending
+  seaworthiness_inspection: pending
+  thoradin_treasury_and_goods_count: pending
+  thoradin_historical_response_to_saber: "Referência localizada, conteúdo ainda não consultado."
+  sealing_cause_confirmed: false
+  operational_allocated: {hall: 150, workshop: 468, mine: 462, valley: 575, lance: 752, saber: 432, thoradin: 540, escort: 20, total: 3399}
+  new_fabrication: {hall: 21, workshop: 24, mine: 24, valley: 27, total: 96}
+  new_fabrication_individual_functions_pending: true
+  hall_target_total_reached: true
+  previous_target_scope_current: 2427
+  previous_target_scope_gap: 935
+  saber_and_thoradin_future_targets: pending
+  potion_production: {new_common: 24, total_common: 54, total_greater: 8, common_in_lance: 24, common_in_saber: 30, equivalent_material_gp_consumed: 600, external_coin_cost: 0, personal_cost: 0}
+  platinum_search: "Prospecção respeitando acordo elemental; sem novo resultado quantitativo comunicado."
+  horses: "Aproximação gradual; nenhuma nova montaria confirmada."
+  mithral_half_plate: in_progress
+  cloak_plan: located_not_sent_to_workshop
+  rune_research: ongoing
+  administrators_meeting: available_not_started
+  inventories_and_consumption_reconciliation: pending
+  long_rest_finished: "Dia50 06h00"
+  long_rest_intervals: ["Dia46 22h–Dia47 06h", "Dia47 22h–Dia48 06h", "Dia48 22h–Dia49 06h", "Dia49 22h–Dia50 06h"]
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  hit_dice_available: "4d8"
+  tinkers_magic_available: 4
+  heroic_inspiration_available: true
+  conditions: []
+  exhaustion: 0
+  xp_award: 200
+  xp_provisional: 3850
+  adjudication: "16 expressões efetivamente executadas no container.exec, Python, script reproduzido byte a byte e git hash-object confirmado d35af70119bf684ea055619bb10678a1c4b03bbb. Oito testes, sete sucessos e uma falha; repetição após desmontagem/reparo, não rerrolagem gratuita. Vantagem por auxílio especializado. Orientação conjurada antes de cada teste, Consertar apenas em pequenas rupturas compatíveis, sem restaurar encantamentos. Nenhuma Inspiração ou slot gasto. Quantitativos, tempo e XP adjudicados pelo Mestre. 100% refere-se às instalações conhecidas e efetivo original, não à frota, tesouraria, patrimônio histórico ou segurança exterior. Divergência de apresentação de [1233] segue pendente."
