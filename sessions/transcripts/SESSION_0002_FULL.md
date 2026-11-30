@@ -12809,3 +12809,53 @@ Ele volta a olhar para a amostra.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
 
 **Nota de auditoria:** A execução Python declarada no turno 1349 não foi efetivamente realizada. O resultado narrativo da identificação permanece canônico, sem rerrolagem retroativa; os dados anteriores não são verificáveis como sorteios. Nenhuma rolagem nova neste turno.
+
+
+## [1352] JOGADOR
+
+- No Veyra não e acredito que não é um veio mas um depósito antigo que não é deles não existe este material na região, Durnak me diga aonde eu consigo documentar o Veyra e os arredores sem dono no meu nome
+
+## [1353] MESTRE
+
+### Dia 51 — 09h51 | Ferraria de Durnak
+
+Durnak apoia os braços sobre a bancada.
+
+— Um depósito antigo? É possível. Se for isso, talvez estejam saqueando alguma construção sem sequer compreender o que encontraram.
+
+O anão arqueia uma sobrancelha diante da sua segunda pergunta.
+
+— Pretende comprar o Veyra inteiro, rapaz?
+
+Ele solta uma breve gargalhada, mas, percebendo a seriedade da pergunta, prossegue:
+
+— Estamos nas Terras Livres de Avenhar. Não precisamos pedir autorização a nenhum rei de Valdren. Começaria pelo Conselho das Três Fontes, mas a autoridade deles é limitada às terras do povoado. Para registrar uma extensão daquele tamanho, provavelmente precisará recorrer à autoridade territorial de Avenhar.
+
+— Pelo que conheço, o procedimento costuma envolver algumas coisas:
+
+- **Consulta aos registros territoriais:** verificar proprietários, antigas concessões e reivindicações existentes.
+- **Levantamento das terras:** delimitar a área, incluindo montanhas, florestas, rios e confrontantes.
+- **Publicação da reivindicação:** permitir que eventuais interessados apresentem oposição.
+- **Reconhecimento da posse e emissão do título:** mediante aprovação da autoridade competente e pagamento das taxas.
+
+Durnak aponta para o fragmento de mithral.
+
+— Mas preste atenção aos direitos de mineração. Ser dono da superfície não significa necessariamente ser dono de tudo o que existe debaixo dela. Eu procuraria garantir ambos.
+
+— Iria deve saber onde ficam os registros. E aquele cartógrafo hospedado na Alda talvez possa ajudá-lo com a delimitação.
+
+Ele cruza os braços.
+
+— Mas me diga uma coisa, Eron. Está pensando somente na montanha ou em toda a serra do Veyra?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Ferraria de Durnak, Dia 51, 09h51.
+- **NPCs Presentes e Relação:** Durnak — amigo e parceiro profissional.
+- **Linha de Missão Ativa:** Investigação de Marek, delegada a Iria.
+- **Novo objetivo:** Investigar a possibilidade de aquisição e registro territorial do Veyra e das terras circundantes, incluindo direitos de mineração.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
