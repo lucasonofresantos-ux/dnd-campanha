@@ -961,3 +961,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 51, 18h20:** Eron define prioridade ao perímetro e documentação antes da cartografia interna; Ed propõe linha de base, triangulação, conferência e fechamento, identificação de marcos e registro de confrontações e passagens. Eron permanece na estalagem. Turnos 1432–1433.
 
 - **Dia 51, 18h30–21h20:** Eron deixa a estalagem e retorna discretamente ao Salão dos Seis Caminhos. Testes fornecidos pelo jogador: Furtividade 29, Percepção 25, Sobrevivência 24. Entrada fechada e camuflada, nenhum observador identificado. Sistema Central recebe Eron. Turnos 1434–1435.
+
+- **Dia 51, 21h25:** Sistema serve jantar e solicita conferência das reservas de ouro. Último balanço: 190 kg beneficiados e 3700 kg minério bruto. Proposta de 64 barras comerciais, 16.000 PO brutos, 15.100 PO após comissão de Harlan sobre 60 barras e destinação de quatro à Intendência. Nenhuma retirada autorizada ou realizada. Turnos 1436–1437.
