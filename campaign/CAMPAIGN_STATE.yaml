@@ -3548,3 +3548,22 @@ day52_letter_to_gruner:
   dice_rolled: false
   last_saved_turn: 1453
   transcription_commit: "99aabb9e5007e3bdd442fefb265ef8d67710ad77"
+
+
+day52_alda_breakfast_with_ed:
+  time: "07h20"
+  scene: "Estalagem de Alda"
+  present: ["Alda", "Ed Harren"]
+  meal: "Pão, ovos, queijo e café servidos por 2 PP; pagamento e consumo pendentes."
+  ed: "Organiza referências documentais, pretende solicitar cópias e acompanhar requerimento de posse provisória às 08h; pergunta sobre Harlan."
+  personal_money: {gold: 29, silver: 2, copper: 2}
+  territorial_cash_gp: 1000
+  bars_with_eron: 4
+  ed_contract_balance_gp: 294
+  next_appointment: "Intendência 08h00"
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1455
+  transcription_commit: "196f43464e90dbec0d2d2ef6afce2938ed3c4eb1"
