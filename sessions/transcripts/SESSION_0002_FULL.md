@@ -14627,3 +14627,61 @@ Ed ergue novamente a caneca.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
 - **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
+
+
+## [1434] JOGADOR
+
+- Nem fala o cara que fez aquilo tem que ser proibido de pegar em uma pena até para escrever o nome kkkkkkkkkkkkk
+- Ed já que terminei a cerveja eu tenho que ir
+
+Furtividade 20
+
+Percepção 18
+
+Sobrevivência 19
+
+Para ir sem ser visto e sem deixar pegadas até o salão dos 6
+
+## [1435] MESTRE
+
+### Dia 51 — 18h30 | Pouso das Três Fontes
+
+Ed cai na gargalhada.
+
+— Nem uma pena, nem um pedaço de carvão! Até amanhã, meu amigo.
+
+Você se despede e deixa a estalagem.
+
+**Testes de deslocamento — dados fornecidos pelo jogador**
+
+| Teste | Dado natural | Modificador | Total |
+|---|---:|---:|---:|
+| Furtividade | 20 | +9 | 29 |
+| Percepção | 18 | +7 | 25 |
+| Sobrevivência | 19 | +5 | 24 |
+
+Os três testes são bem-sucedidos.
+
+Sob a escuridão crescente, você sobe a serra utilizando os trechos pedregosos e evitando terrenos que conservem pegadas. Não identifica ninguém seguindo você, nem sinais recentes de vigilância nas proximidades do acesso secreto. Não fica uma trilha contínua identificável que conduza à entrada.
+
+### 21h20 | Salão dos Seis Caminhos — Thûn-Khazad
+
+A Marca da Bigorna Velada permite sua entrada. A passagem se fecha atrás de você, novamente camuflada.
+
+O brilho das runas ilumina os corredores, acompanhado pelo som distante dos mecanismos em funcionamento.
+
+— Bem-vindo de volta, Guardião Eron — anuncia o Sistema Central, em anão. — Seu retorno foi registrado. Em que posso auxiliá-lo?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Salão dos Seis Caminhos, Dia 51, 21h20.
+- **NPCs Presentes e Relação:** Sistema Central — subordinado à autoridade do Guardião.
+- **Linha de Missão Ativa:** Regularização territorial e preparação dos recursos para os compromissos comerciais.
+- **Eventos Cruciais Ocorridos:** Retorno discreto ao Salão; acesso novamente fechado e camuflado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
+- **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
+
+Os dados foram interpretados como faces naturais. O horário de chegada é uma estimativa do Mestre considerando a subida cautelosa. Nenhuma rolagem automática realizada.
