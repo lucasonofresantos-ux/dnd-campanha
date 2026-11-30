@@ -4191,3 +4191,48 @@ Nenhuma rolagem necessária. Competências detalhadas pelo Mestre conforme a del
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Horário e competências administrativas adjudicados pelo Mestre. Possíveis recursos em Baraz-Khaz são hipótese, não descoberta confirmada. Estado YAML, log de dados e auditoria de XP pendentes.
+
+
+## [1071] JOGADOR
+
+- Vou ver os arquivos daqui agora os construtors podem continuar recuperando o resto
+
+## [1072] MESTRE
+
+— Ordem recebida, Guardião. As equipes continuarão recuperando as instalações produtivas e os construtos avariados, respeitando as áreas protegidas pelos nossos novos aliados.
+
+Lethárien despede-se e segue em direção ao pomar. Ssyraeth desliza para dentro do reservatório, desaparecendo lentamente sob a superfície.
+
+## Dia 34 — 14h25 | Arquivo administrativo de Barak-Zirak
+
+Acompanhado novamente pelas vinte sentinelas, você chega às instalações administrativas do Vale. O Sistema ativa os terminais de consulta, iluminando as inscrições rúnicas gravadas nas paredes.
+
+— Guardião, os arquivos locais contêm registros de diferentes setores. Parte da documentação permanece comprometida pelo tempo.
+
+Entre os índices disponíveis, você encontra referências a:
+
+- **Agricultura e pecuária:** produção histórica, espécies cultivadas e manejo dos rebanhos.
+- **Hidráulica:** reservatórios, canais, drenagem e instalações de manutenção.
+- **Engenharia:** plantas territoriais, galerias técnicas e equipamentos.
+- **Administração:** população, distribuição de alimentos e registros de abastecimento.
+- **História:** correspondências administrativas e registros das atividades anteriores ao Selamento.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Teste de Inteligência (Investigação)**
+
+  <title size="2xl">2d20kh1 + 6</title>
+  <caption>Vantagem pelo auxílio do Sistema Administrativo na pesquisa documental.</caption>
+
+  Orientação disponível: +1d4, caso utilize o truque.
+</box>
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Arquivo administrativo de Barak-Zirak, Dia 34, 14h25.
+- **NPCs Presentes e Relação:** Sistema Administrativo e vinte sentinelas, cooperativos; Lethárien e Ssyraeth retornaram aos seus habitats.
+- **Linha de Missão Ativa:** Pesquisa dos arquivos do Vale e investigação da instalação submersa.
+- **Eventos Cruciais Ocorridos:** Recuperação restante delegada aos construtos; índices documentais apresentados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Aguardando rolagem. Horário, organização dos índices e vantagem por auxílio adjudicados pelo Mestre; conteúdo dos documentos ainda não revelado. Estado YAML, log de dados e auditoria de XP pendentes.
