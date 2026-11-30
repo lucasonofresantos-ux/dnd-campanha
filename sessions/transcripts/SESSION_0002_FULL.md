@@ -13530,3 +13530,43 @@ Ele guarda as moedas em sua bolsa.
 - **Patrimônio pessoal:** 30 PO, 7 PP e 2 PC.
 - **Saldo contratual:** 294 PO.
 - **Conta do almoço:** 3 PP e 4 PC, pendente.
+
+
+## [1384] JOGADOR
+
+- Ótimo&#x20;
+- Alda o Harlan está na cidade?
+
+## [1385] MESTRE
+
+### Dia 51 — 12h01 | Estalagem de Alda
+
+Alda se aproxima da mesa, trazendo uma cesta com mais pão.
+
+— Está sim, querido. Vi Harlan esta manhã, conversando com uns carroceiros perto dos armazéns. Pelo que sei, está organizando os próximos transportes comerciais. Deve ficar por aqui durante a tarde.
+
+Ela ajeita a cesta sobre a mesa.
+
+— Ah, se for perguntar sobre aquele presente que mandou para seu pai, talvez ele já tenha notícias da caravana.
+
+Ed enrola seus mapas.
+
+— Se precisar resolver alguma coisa com Harlan antes de irmos à Intendência, não há problema. Posso aproveitar para organizar meus documentos.
+
+Alda olha para você.
+
+— Precisa mandar outra encomenda para Valdreon?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 12h01.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo contratado.
+- **Missões Ativas:** Regularização territorial do Veyra, transporte da família e investigação de Marek.
+- **Eventos Cruciais Ocorridos:** Harlan está no povoado, segundo Alda.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 30 PO, 7 PP e 2 PC.
+- **Saldo contratual:** 294 PO.
+- **Conta do almoço:** 3 PP e 4 PC, pendente.
