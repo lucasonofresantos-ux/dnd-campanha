@@ -963,3 +963,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 51, 18h30–21h20:** Eron deixa a estalagem e retorna discretamente ao Salão dos Seis Caminhos. Testes fornecidos pelo jogador: Furtividade 29, Percepção 25, Sobrevivência 24. Entrada fechada e camuflada, nenhum observador identificado. Sistema Central recebe Eron. Turnos 1434–1435.
 
 - **Dia 51, 21h25:** Sistema serve jantar e solicita conferência das reservas de ouro. Último balanço: 190 kg beneficiados e 3700 kg minério bruto. Proposta de 64 barras comerciais, 16.000 PO brutos, 15.100 PO após comissão de Harlan sobre 60 barras e destinação de quatro à Intendência. Nenhuma retirada autorizada ou realizada. Turnos 1436–1437.
+
+
+- **Dia 51, 21h50:** Eron autoriza retirada de 64 barras de ouro (320 lb, ~145,15 kg, 16.000 PO de referência), acondicionadas na Bolsa Porta-Tudo após conferência de capacidade. Quatro destinadas à Intendência e sessenta a Harlan; nenhuma venda ou entrega ainda. Reserva beneficiada 190 → ~44,85 kg. Karak-Mith inicia beneficiamento do minério bruto (3.700 kg antes do processamento), meta ~145,15 kg de reposição; rendimento e prazo desconhecidos. Patrimônio pessoal inalterado, sem rolagens. Turnos 1438–1439.
