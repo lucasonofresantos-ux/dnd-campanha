@@ -2327,3 +2327,20 @@ day50_vaeltharion_post_tour:
   xp_provisional: 3925
   last_saved_turn: 1305
   transcription_commit: "34fcb2c450bca703de0ab8565c50ef2df9104ca2"
+
+
+day50_veyra_exit_preliminary:
+  time: "17h52"
+  scene: "Barak-Zirak, margem do reservatório"
+  eron_hypothesis: "Sabotagem interna motivada por ambição expansionista e oposição do Guardião; hipótese não comprovada."
+  letharien: "Autorizada por Eron a conhecer o Saber; deseja compartilhar conhecimento de plantas, ervas medicinais e recuperação florestal."
+  mine_allies: "Eron permite solicitar recursos da Oficina pelo Sistema; Thar'Gorun deseja voltar."
+  geographic_plan: "Eron pretende reunir mapas e observações estelares; Vaeltharion oferece auxílio de orientação astronômica."
+  exit_review: "Sistema apresenta avaliação preliminar da entrada principal, saídas de emergência e acessos técnicos; nenhuma rota integralmente confirmada para Vaeltharion. Recomenda inspeção por construtos preservando selamentos; aguarda ordem."
+  source: "Lore do Salão e crônicas consultados; avaliação de compatibilidade preliminar adjudicada sem inventar dimensões das saídas."
+  next_meal: "18h00"
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1307
+  transcription_commit: "4f8c89febdcd701d3ff5f244ee55c18297c20f4f"
