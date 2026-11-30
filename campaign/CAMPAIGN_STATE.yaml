@@ -2742,3 +2742,18 @@ day51_durnak_confidentiality_oath:
   xp_provisional: 3950
   last_saved_turn: 1355
   transcription_commit: "eaa9d706162e99051f811cd39eb2d78a978e06da"
+
+
+day51_durnak_dwarven_folklore:
+  time: "09h55"
+  scene: "Sala reservada da ferraria de Durnak"
+  folklore: "Durnak recorda contos do avô sobre montanha de coração quente e forja sem carvão, seis caminhos subterrâneos, salão de seis povos anões e fechamento de portas. Não lembra nome do salão nem associação direta com Veyra."
+  local_rumors: "Velhos caçadores dizem que Veyra respira no inverno e que se ouvem ruídos profundos; Durnak atribui ao vento. Relatos não verificados."
+  disclosure: "Eron perguntou sobre tradições; nenhum segredo do complexo revelado a Durnak ainda. Juramento permanece pessoal, não mágico."
+  pending_dialogue: "Durnak pergunta por que Eron quer saber."
+  combat: false
+  dice_rolled: false
+  money: {gold: 153, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1357
+  transcription_commit: "3123d1ce971d956a4b4f4b5095cf995d654433d6"
