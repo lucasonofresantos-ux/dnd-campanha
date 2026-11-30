@@ -2945,3 +2945,20 @@ day51_ed_survey_contract:
   xp_provisional: 3950
   last_saved_turn: 1381
   transcription_commit: "753003fdf8aafeec5b30a025e34f847bc413273c"
+
+
+day51_ed_confidentiality_and_expenses:
+  time: "12h00"
+  scene: "Estalagem de Alda"
+  confidentiality: "Ed aceita sigilo sobre mapas, medições e documentos, estendido à equipe, ressalvada divulgação legalmente necessária ao registro. Não foi informado sobre o Salão."
+  expenses: "Eron oferece pagar hospedagem e alimentação da equipe; Ed propõe abater despesas documentadas do saldo contratual, evitando cobrança duplicada. Nenhuma despesa nova paga."
+  contract: {total_gp: 420, paid_gp: 126, balance_gp: 294}
+  payment_timing: "Ed aceita iniciar com adiantamento e aguardar alguns dias pelo restante, sem nova data fixa."
+  plan: "Após almoço, consultar Iria e posteriormente Intendência; diligências ainda não realizadas."
+  meal: "Conta pendente 3 PP e 4 PC."
+  combat: false
+  dice_rolled: false
+  money: {gold: 30, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1383
+  transcription_commit: "66a996fc79417c7eb197e0793cb0f1573f833a30"
