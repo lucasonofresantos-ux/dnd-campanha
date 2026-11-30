@@ -5986,3 +5986,37 @@ A sincronização atual está registrada, mas a recuperação integral das trans
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300/6.500 XP provisórios.
 
 Nenhuma rolagem nova. Mergulho ainda não iniciado.
+
+
+## [1140] JOGADOR
+
+- Vamos então me apresente as águas
+
+## [1141] MESTRE
+
+## Dia 40 — 14h35 | Águas de Barak-Zirak
+
+— Venha, meu amigo. Quero lhe mostrar como este lugar é diferente quando visto de baixo — diz Ssyraeth.
+
+Você entra lentamente no reservatório. A água fresca envolve seu corpo e, quando sua cabeça submerge completamente, o encantamento do capacete permite que respire normalmente. Ssyraeth nada ao seu lado, movimentando seu longo corpo serpentino com surpreendente delicadeza.
+
+A aproximadamente cinco metros de profundidade, pequenos cardumes atravessam os raios de luz que penetram pela superfície. Plantas aquáticas crescem entre antigos pilares de pedra, cobertos por musgos e algas. Mais adiante, você distingue uma sequência de terraços submersos, construídos pelos anões.
+
+Ssyraeth comunica-se com você através do encantamento de tradução do Sistema, transmitido pelo terminal próximo à margem.
+
+— Estas eram antigas áreas de cultivo aquático. Mais adiante ficam as nascentes que alimentam o reservatório. E naquela direção existe uma construção que nunca consegui acessar.
+
+A serpente indica uma estrutura parcialmente encoberta pela vegetação, a cerca de quinze metros de profundidade. Entre duas colunas ornamentadas, uma porta de pedra apresenta inscrições anãs.
+
+— Nunca vi essa porta aberta, Eron. Talvez você consiga compreender o que está escrito nela.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório de Barak-Zirak, Dia 40, 14h35, aproximadamente 5 metros de profundidade.
+- **NPCs Presentes e Relação:** Ssyraeth, amigo e guia; escolta na superfície.
+- **Linha de Missão Ativa:** Exploração subaquática do Vale; diagnóstico remoto de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Capacete testado com sucesso funcional; terraços submersos observados; estrutura fechada indicada por Ssyraeth.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Respiração subaquática | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária para natação ordinária com capacete sintonizado. Tradução pelo Sistema adjudicada como recurso narrativo local, não propriedade do capacete. Porta ainda não examinada ou aberta.
