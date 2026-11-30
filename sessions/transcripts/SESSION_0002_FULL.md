@@ -16574,3 +16574,53 @@ Dois auxiliares preparam o instrumento angular, enquanto os demais organizam as 
 - **Caixa territorial:** 170 PO e quatro barras de ouro.
 
 Teste pendente. Nenhuma medição definitiva ou rolagem realizada ainda.
+
+GitHub sincronizado. Transcrição, estado, cronologia e ficha atualizados, com quatro commits confirmados.
+
+## [1520] JOGADOR
+
+Plode rolar com vantagem e com orientação até ter sucesso e pode tocar até o final do expediente rolando oque precisar até ter sucesso e comendo de 3 em 3 horas a não ser que de algum problema
+
+## [1521] MESTRE
+
+### Dia 53 — 07h20–17h35 | Levantamento do Monte Veyra
+
+A primeira busca pelo segundo marco não produz resultado. Você e Ed ampliam a área de procura, seguindo a descrição da ravina em vez de confiar exclusivamente no mapa antigo. Trinta minutos adicionais depois, encontram a cruz gravada no afloramento, parcialmente encoberta por musgo.
+
+**Rolagens do expediente**
+
+| Etapa | Dados mantidos e descartados | Orientação | Total |
+|---|---|---:|---:|
+| Localização do marco — Investigação, tentativa 1 | 2d20kh1+6: [6, 2], mantém 6, descarta 2; 6+6 | 1d4 [1] | 13 — falha |
+| Localização do marco — Investigação, tentativa 2 | 2d20kh1+6: [6, 17], mantém 17, descarta 6; 17+6 | 1d4 [1] | 24 — sucesso |
+| Reconstituição das divisas — Investigação | 2d20kh1+6: [17, 19], mantém 19, descarta 17; 19+6 | 1d4 [4] | 29 — sucesso |
+| Conferência do fechamento — Investigação | 2d20kh1+6: [13, 8], mantém 13, descarta 8; 13+6 | 1d4 [1] | 20 — sucesso |
+| Reconhecimento da próxima frente — Sobrevivência | 2d20kh1+5: [18, 4], mantém 18, descarta 4; 18+5 | 1d4 [3] | 26 — sucesso |
+
+Ed estabelece a linha de base, registra as observações angulares e as distâncias, e conduz os auxiliares pelos limites da concessão. Os quatro vértices descritos nos registros são identificados por referências físicas compatíveis. A equipe repete observações para conferir o fechamento da poligonal, sem encontrar incompatibilidade material nesta etapa. Nenhum marco é deslocado.
+
+Vocês fazem as refeições às 08h30, 11h30, 14h30 e 17h30, mantendo a hidratação. À tarde, ainda conseguem reconhecer o trecho seguinte do perímetro das terras altas. Garrick acompanha o trabalho sem incidentes.
+
+### 17h35 | Estalagem de Alda
+
+Ed deposita as cadernetas sobre a mesa, satisfeito.
+
+— Primeiro dia produtivo. Temos as observações da concessão de ferro e uma boa base para continuar o levantamento. Vou calcular a área e conferir as distâncias e coordenadas antes de passar qualquer número para o memorial. Amanhã podemos avançar pelo perímetro externo.
+
+O levantamento da concessão está concluído em campo, mas os cálculos e a validação documental ainda estão pendentes. O perímetro geral da serra não está concluído.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 53, 17h35.
+- **NPCs Presentes e Relação:** Ed, quatro auxiliares, Garrick e Alda.
+- **Linha de Missão Ativa:** Levantamento territorial e aquisição do Veyra e da serra.
+- **Eventos Cruciais Ocorridos:** Quatro vértices da concessão de ferro identificados; poligonal medida e conferida em campo; próximo trecho reconhecido.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 27 PO e 4 PP.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+- **Escolta:** primeiro dos três dias antecipadamente pagos cumprido.
+
+Dez expressões efetivamente executadas em Python com o script do GitHub, hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido. A tentativa malsucedida custou trinta minutos adicionais. As quantidades de vértices, os horários e o andamento físico são adjudicações do Mestre; não há área ou coordenadas calculadas. Nenhum novo pagamento, XP ou gasto de espaço de magia. As despesas de alimentação da equipe permanecem sujeitas à prestação de contas de Alda. Ainda não há confirmação do recebimento do pedido pela outra jurisdição.
