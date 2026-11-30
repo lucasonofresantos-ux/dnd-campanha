@@ -2994,3 +2994,22 @@ day51_harlan_called_to_inn:
   xp_provisional: 3950
   last_saved_turn: 1387
   transcription_commit: "96c68ecb39c675033e0d2d053bf171abee8523ce"
+
+
+day51_harlan_transport_and_trade_offer:
+  time: "12h16"
+  scene: "Estalagem de Alda"
+  present: ["Harlan", "Ed Harren", "Alda"]
+  gift_delivery: "Harlan confirma despacho correto do presente para Gruner; entrega final ainda não confirmada."
+  family_transport: "Harlan oferece organizar viagem discreta de Valdreon com carroças cobertas, provisões e escolta, mantendo nomes reservados e evitando anúncio público; precisa de número de passageiros, crianças e bagagem para cotação. Segurança absoluta ou desconhecimento da partida por terceiros não garantidos."
+  trade_offer:
+    commission_percent: {common_refined_metals: 5, gold_silver_platinum: 7, gemstones: 8, rare_metals_mithral_adamantine: 10}
+    terms: "Negociação em nome de Harlan, sigilo da identidade do fornecedor, exigência de procedência legítima; avaliação, transporte e segurança extraordinária mediante aprovação e cobrança separada. Distribuição entre mercados proposta."
+  status: "Aguarda quantidades de passageiros e mercadorias; nenhuma contratação, mercadoria entregue ou despesa nova."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1389
+  transcription_commit: "169748c5d010795f19da67d0e52564b6555768df"
