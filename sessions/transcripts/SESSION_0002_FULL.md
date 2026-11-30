@@ -6829,3 +6829,44 @@ As canecas se encontram. O último brilho do sol desaparece atrás das montanhas
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem. Bebidas e preferências dos NPCs definidas narrativamente; uma jarra de cerveja e uma garrafa de vinho disponibilizadas, consumo e estoque remanescente ainda não quantificados. Nenhuma condição de embriaguez aplicada.
+
+
+## [1176] JOGADOR
+
+- E que assim seja!
+- E vou lembrar de novo vocês poder ir e vir nos caminhos, só vamos manter os acessos externos fechados por precaução no momento, não imaginei que fosse fazer amizades com vocês, nem sabia na verdade que vocês existiam kkkkkkkkk
+
+## [1177] MESTRE
+
+Gharum solta uma gargalhada que ecoa pela margem do reservatório.
+
+— E nós não imaginávamos que um humano apareceria nas profundezas da montanha, assumiria o posto de Guardião e começaria a colocar tudo em funcionamento novamente!
+
+— Muito menos que viria jantar conosco — acrescenta Lethárien, rindo.
+
+Tharandor movimenta lentamente seus galhos.
+
+— Respeitaremos sua decisão sobre os acessos externos. Podemos conhecer uns aos outros sem necessariamente revelar nossa existência ao mundo exterior. Ainda desconhecemos o que levou os antigos habitantes a selar este lugar.
+
+Ssyraeth mergulha parte da cabeça na água antes de responder:
+
+— Quando nos conhecemos, eu queria apenas saber quem estava interferindo nas minhas águas. Agora tenho amigos que vivem dentro de montanhas, entre árvores e até mesmo um humano que consegue respirar debaixo d'água! Definitivamente, minha vida ficou mais interessante.
+
+O Sistema Central confirma sua determinação:
+
+— Livre circulação dos aliados pelos Caminhos recuperados. Acessos exteriores mantidos selados e camuflados. Protocolos de vigilância preservados.
+
+Gharum ergue novamente sua caneca vazia.
+
+— Aos encontros inesperados, Eron!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 18h00.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Livre circulação interna reafirmada; manutenção do isolamento exterior por precaução.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem. A autorização de circulação não implica abertura dos dois Caminhos ainda selados nem resolve as limitações de deslocamento de Ssyraeth.
