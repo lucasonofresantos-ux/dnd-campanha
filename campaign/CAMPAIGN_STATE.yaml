@@ -2524,3 +2524,28 @@ day51_return_three_fountains:
   xp_provisional: 3925
   last_saved_turn: 1329
   transcription_commit: "dacb7af9f762d7e3e72f0c99e50132d749b23b76"
+
+
+day51_hunt_sales:
+  time: "08h45"
+  scene: "Praça do mercado do Pouso das Três Fontes"
+  transactions:
+    - {buyer: "Alda Tress", roe_deer_meat_kg: 12, hare_meat_kg: 3.6, received_sp: 33}
+    - {buyer: "Durnak Mão de Ferro", roe_deer_meat_kg: 4, received_sp: 8}
+    - {buyer: "Bram Cutelo", roe_deer_meat_kg: 24, received_sp: 48}
+    - {buyer: "Outros moradores", roe_deer_meat_kg: 6, received_sp: 12}
+    - {buyer: "Belda Cortiça", roe_deer_hides: 5, received_sp: 35}
+    - {buyer: "Belda Cortiça", hare_hides: 3, received_sp: 6}
+    - {buyer: "Belda Cortiça", products: "Ossos e tendões selecionados", received_sp: 8}
+    - {buyer: "Nessa", products: "Partes menores aproveitáveis", received_sp: 3}
+  revenue_sp: 153
+  money_before: {gold: 136, silver: 4, copper: 2}
+  money_after: {gold: 151, silver: 7, copper: 2}
+  cargo_remaining: {roe_deer_meat_kg: 2, hare_meat_kg: 0, hides: 0, other_parts: "Partes secundárias não vendidas; peso e quantidades não aferidos"}
+  npc_conversations: "Alda e Durnak desejam conversar posteriormente; assunto específico não revelado. Sem recado formal entregue."
+  adjudication: "Preços baseados nos precedentes comerciais; demanda, lotes secundários e horários definidos pelo Mestre. Sem teste ou XP por comércio habitual."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1331
+  transcription_commit: "df06455bf49818cf734b95c8732e453ad418785a"
