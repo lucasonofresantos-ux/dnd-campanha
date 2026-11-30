@@ -4888,3 +4888,16 @@ Após alguns instantes, a voz responde:
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Respostas dos sistemas, horário e condições preliminares adjudicados pelo Mestre. Diagnóstico integral não realizado.
+
+
+## [1091] JOGADOR
+
+- Faça isso enquanto termino meu café da manhã aliás está muito bom
+
+## [1092] JOGADOR
+
+Continue
+
+## [1093] MESTRE — REGISTRO ESTRUTURADO, TRANSCRIÇÃO INTEGRAL PENDENTE
+
+Dia35 06h35. Diagnóstico remoto de Dun-Khazâr apresentado durante café da manhã. Caminho selado, autoridade reconhecida. Infraestrutura: energia71, estrutura88, fortificações86, portões79, defesa43, quartéis82, arsenais76, oficinas65, enfermarias58, transporte61, comunicação46, arquivos91. Média 70,5%. Inventário 768 originais: 112 ativos, 304 repouso, 208 avariados, 144 incomunicáveis. Especialidades ativos/originais: sentinelas40/240, apoio pesado8/96, manutenção24/128, engenharia8/48, logística16/112, armamentos8/64, apoio médico4/32, serviço4/48. Atividades desconhecidas: arsenal inferior (energia intermitente), fortificação norte (movimentação), galerias profundas (vibrações e sensores incomunicáveis). Sem ameaça detectada na recepção, sem confirmação de anões. Arquivos militares indexados, conteúdo integral não consultado. Recomendada recuperação da identificação de aliados e segurança antes da abertura, energia, defesas, construtos e investigação. Nenhuma rolagem. Registro estruturado, não transcrição literal da resposta. Decisões narrativas homebrew do Mestre.
