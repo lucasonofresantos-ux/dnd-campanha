@@ -15527,3 +15527,51 @@ Alda volta a cortar os legumes, ainda sorrindo.
 - 14h00 — Reunião do Conselho.
 
 *Nota de registro: horário de chegada e tarefas de Alda definidos pelo Mestre; nenhuma rolagem ou despesa; nenhuma decisão do Conselho.*
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados para a transcrição, estado da campanha, cronologia e índice da sessão.
+
+Nenhuma rolagem necessária. Horário de chegada e tarefas disponíveis definidos pelo Mestre.
+
+## [1474] JOGADOR
+
+- Não prometo nada mas vou começar pela lenha e depois as batatas até o meio dia deve ser o suficiente e a tarde vejo estas prateleiras
+
+## [1475] MESTRE
+
+### Dia 52 — 12h00 | Estalagem de Alda
+
+— É justamente esse "não prometo nada" que me preocupa! — responde Alda, rindo.
+
+Você passa a primeira parte da manhã no pátio, cortando e empilhando lenha junto à parede coberta. Depois, retorna à cozinha, descasca as batatas e ajuda a organizar os ingredientes do almoço.
+
+Pouco antes do meio-dia, Alda observa o trabalho e coloca uma caneca de cerveja sobre a mesa.
+
+— Pelo menos hoje não precisei pagar ninguém para cortar lenha. A cerveja e o almoço são por minha conta.
+
+Às doze horas, Ed entra na estalagem carregando uma pasta de couro com suas anotações. Ao vê-lo de avental, ergue uma sobrancelha.
+
+— Eron, por acaso desistiu de comprar a serra e decidiu comprar a estalagem?
+
+Alda responde antes mesmo que ele termine de se acomodar.
+
+— Nem dê ideias a esse homem, Ed!
+
+O cartógrafo ri, senta-se e coloca a pasta sobre a mesa.
+
+— Estive organizando os preparativos para amanhã. Podemos conversar enquanto almoçamos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 12h00.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo contratado.
+- **Linha de Missão Ativa:** Aquisição e regularização da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Lenha cortada, batatas preparadas e almoço oferecido por Alda. Prateleiras ainda por consertar.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 206 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+
+**Reunião do Conselho:** daqui a duas horas.
