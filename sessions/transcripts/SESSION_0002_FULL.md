@@ -16624,3 +16624,57 @@ O levantamento da concessão está concluído em campo, mas os cálculos e a val
 - **Escolta:** primeiro dos três dias antecipadamente pagos cumprido.
 
 Dez expressões efetivamente executadas em Python com o script do GitHub, hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido. A tentativa malsucedida custou trinta minutos adicionais. As quantidades de vértices, os horários e o andamento físico são adjudicações do Mestre; não há área ou coordenadas calculadas. Nenhum novo pagamento, XP ou gasto de espaço de magia. As despesas de alimentação da equipe permanecem sujeitas à prestação de contas de Alda. Ainda não há confirmação do recebimento do pedido pela outra jurisdição.
+
+GitHub sincronizado. Transcrição, estado, cronologia, ficha e registro de dados atualizados, com cinco commits confirmados.
+
+## [1522] JOGADOR
+
+- Ótimo agora vamos voltar ajustar tudo ver se temos retorno da outra jurisdição e deixo você trabalhar, amanhã começamos de novo as 6, e seguimos como hoje
+
+## [1523] MESTRE
+
+### Dia 53 — 17h50 | Intendência das Três Fontes
+
+Maela confirma que o expediente foi despachado pela manhã, acompanhado da solicitação dos registros minerais.
+
+— Ainda não recebemos resposta da outra jurisdição. Assim que chegar, mando avisar na estalagem.
+
+De volta à estalagem, Ed organiza as cadernetas, confere os cálculos preliminares da concessão de ferro e prepara a próxima frente de trabalho. Alda serve a refeição da noite. Você descansa das 20h30 às 05h00, sem interrupções.
+
+### Dia 54 — 06h00–17h40 | Monte Veyra
+
+Após o café, vocês partem novamente. O levantamento avança pelas encostas e cristas do setor sob competência do Conselho das Três Fontes. Ed trabalha com os auxiliares, estabelecendo estações de apoio, registrando ângulos e distâncias e identificando caminhos tradicionais que devem permanecer livres. Garrick acompanha a equipe.
+
+**Rolagens do segundo dia**
+
+| Teste | Dados com vantagem | Orientação | Total |
+|---|---|---|---:|
+| Sobrevivência — reconhecimento do terreno | 2d20kh1+5: [1, 19], mantém 19, descarta 1 | 1d4 [3] | 27 — sucesso |
+| Investigação — identificação de divisas | 2d20kh1+6: [7, 19], mantém 19, descarta 7 | 1d4 [3] | 28 — sucesso |
+| Investigação — conferência das observações | 2d20kh1+6: [6, 14], mantém 14, descarta 6 | 1d4 [2] | 22 — sucesso |
+
+Refeições às 05h30, 08h30, 11h30, 14h30 e 17h30. Nenhum incidente exige interromper o trabalho.
+
+### 17h40 | Estalagem de Alda
+
+— Mais um bom dia — comenta Ed, estendendo o esboço sobre a mesa. — Fechamos as observações deste setor e registramos as passagens que precisam ser preservadas. Ainda falta medir os demais trechos. Não vou extrapolar o perímetro nem avançar sobre a outra jurisdição sem autorização.
+
+Alda informa que não chegou recado da Intendência durante o dia. A equipe guarda os equipamentos para a próxima jornada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 54, 17h40.
+- **NPCs Presentes e Relação:** Ed, quatro auxiliares, Garrick e Alda.
+- **Linha de Missão Ativa:** Levantamento territorial e aquisição do Veyra e da serra.
+- **Eventos Cruciais Ocorridos:** Segundo dia de campo concluído; setor externo medido e conferido, perímetro geral ainda incompleto; despacho externo confirmado, sem resposta.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 27 PO e 4 PP; conta pessoal de quarto e refeições acrescida de 1 PO e 5 PP, a pagar.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+- **Escolta:** 2 de 3 dias antecipadamente pagos cumpridos.
+
+Seis expressões realmente executadas em Python com o script do GitHub e hash conferido. Os horários e o andamento físico são adjudicações narrativas; não foi calculada área total ou percentual do perímetro. Despesas de campo ainda a conciliar. Nenhum pagamento novo ou alteração de XP.
+
+**Correção de auditoria:** as dez expressões do turno 1521 foram indevidamente apresentadas como executadas; não há execução comprovada naquele turno. Os acontecimentos permanecem no histórico, sem rerrolagem retroativa. As seis expressões deste turno 1523 foram efetivamente executadas.
