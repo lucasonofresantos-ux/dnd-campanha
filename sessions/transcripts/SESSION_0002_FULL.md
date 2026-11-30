@@ -3949,3 +3949,42 @@ Ssyraeth acrescenta:
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Capacidades declaradas e cavidades adjudicadas pelo Mestre; segurança e equipamentos não confirmados. Estado YAML, log de dados e auditoria de XP pendentes.
+
+## [1061] JOGADOR
+
+- Agradeço a tentativa, vou tentar achar algo para examinar essa instalação subaquática e prazer em conhecer você tem algo mais além que você tenha visto ou ouvido? Algo que possa me preocupar?
+
+## [1062] MESTRE
+
+— O prazer também foi meu, Eron River.
+
+Ssyraeth permanece alguns instantes com a cabeça voltada para o centro do reservatório.
+
+— Há algo que talvez deva saber. Antes de as águas voltarem a correr, ouvia, ocasionalmente, um som metálico vindo das profundezas. Como pedras sendo arrastadas ou grandes peças de metal se movimentando. Não sei se vinha da construção dos anões.
+
+— Desde que seus servos despertaram, ouvi esse som novamente, mas não investiguei sua origem.
+
+O Sistema Administrativo intervém:
+
+— Guardião, é possível que seja consequência da reativação dos mecanismos hidráulicos. Entretanto, não posso confirmar essa hipótese sem uma inspeção.
+
+Ssyraeth continua:
+
+— Quanto aos habitantes das águas, existem peixes grandes, tartarugas e outras criaturas menores. Nenhuma que eu conheça representa uma ameaça significativa para quem permanece nas margens.
+
+— Se encontrar algo estranho nas profundezas, avisarei você pelo terminal. Também posso procurar a origem daquele som, se desejar.
+
+Lethárien sorri ao seu lado.
+
+— Parece que agora temos olhos na floresta, nos pomares e nas profundezas do Vale.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h38.
+- **NPCs Presentes e Relação:** Ssyraeth e Lethárien (aliadas); vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Recuperação do Vale e investigação da instalação submersa.
+- **Eventos Cruciais Ocorridos:** Relato de ruídos metálicos nas profundezas; Ssyraeth oferece investigar sua origem.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Horário e testemunho adjudicados pelo Mestre; origem dos ruídos e existência de ameaça não confirmadas. Terminal ainda pendente de instalação. Estado YAML, log de dados e auditoria de XP pendentes.
