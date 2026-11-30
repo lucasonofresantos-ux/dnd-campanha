@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1270] JOGADOR — hospitalidade e oferta de auxílio."
-  last_saved_dm_turn: "[1271] MESTRE — entendimento territorial e celebração."
+  last_saved_player_turn: "[1272] JOGADOR — ordem de servir e convite condicional de residência."
+  last_saved_dm_turn: "[1273] MESTRE — convivência ecológica e refeição servida."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2055,3 +2055,20 @@ day50_vaeltharion_hospitality:
   xp_provisional: 3925
   last_saved_turn: 1271
   transcription_commit: "8d4532110aa3cff1ef250a5a21f5dae8b35cf472"
+
+
+day50_vaeltharion_celebration:
+  time: "13h50"
+  scene: "Margem do reservatório de Barak-Zirak"
+  dragon: {name: "Vaeltharion", sex: "Macho, conforme autodeclaração", residence: "Mantém morada atual", visits: "Solicita liberdade de visitar o Vale"}
+  valley_administrators_position: {Tharandor: "Respeito aos territórios e equilíbrio da floresta", Letharien: "Caça sem comprometer rebanhos", Ssyraeth: "Respeito à reprodução dos peixes"}
+  residence_invitation: "Condicionada à concordância dos administradores; dragão não pretende mudar-se agora."
+  served_from_valley_stocks: {fish_kg: 4, cooked_meat_kg: 3, beer_l: 5, fresh_water: "Volume não aferido"}
+  consumption: "Dragão experimentou cerveja; restante consumo não confirmado. Retirada contabilizada; saldos líquidos pendentes de conciliação."
+  equipment: "Armas e aljava de Eron ainda na relva."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  next_meal: "15h00"
+  last_saved_turn: 1273
+  transcription_commit: "ba145a306a0efee67fa4331444ac8d727a94498e"
