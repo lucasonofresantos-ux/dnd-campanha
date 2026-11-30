@@ -1020,3 +1020,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 10h35–12h00:** Eron corta e empilha lenha, descasca batatas e ajuda a preparar almoço na estalagem. Alda oferece cerveja e almoço; consumo ainda não confirmado. Prateleiras previstas para a tarde. Ed chega às 12h com pasta de anotações e propõe conversar sobre preparativos para amanhã. Conselho às 14h, decisão pendente. Sem gasto, XP ou rolagem. Turnos 1474–1475.
+
+
+- **Dia 52, 12h10:** Almoço oferecido por Alda servido e iniciado. Ed reuniu quatro auxiliares (equipe total cinco), conferiu instrumentos e apresenta plano de levantamento, começando pela concessão de ferro nas encostas inferiores. Início amanhã condicionado à autorização. Pergunta se Eron acompanhará ou prefere relatórios. Conselho às 14h; sem gasto, XP ou rolagem. Turnos 1476–1477.
