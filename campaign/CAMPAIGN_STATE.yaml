@@ -553,3 +553,12 @@ day40_breakfast_census:
   cloak_plan: not_found
   historic_serial_reconciliation_pending: true
   valley_nonoperational_reconciliation_pending: true
+
+day40_mine_visit:
+  time: "10h20"
+  scene: "Karak-Mith, proximidades da passagem elemental"
+  present_allies: ["Gharum", "Thar'Gorun"]
+  escort: {fortress_guardians: 8, runic_bastions: 4, runic_artillery: 4, sentinels: 4}
+  civil_autonomy_reaffirmed: true
+  crystal_formation: "Gharum relata cristais crescendo sobre formação de mithral nas galerias profundas; não examinados pelo jogador."
+  baraz_khaz: {path: sealed, energy_signal: detected, communication: partial, guardian_authenticated: true, internal_security: unverified, preservation_core: reported_active, archives: reported_protected, opening_authorized: false}
