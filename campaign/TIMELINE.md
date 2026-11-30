@@ -813,3 +813,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 18h38 — Barak-Zirak:** Eron anuncia intenção de retornar às Três Fontes no Dia51 por alguns dias, solicita preparativos para cinco corços e três lebres e discute gestão temporária. Sistema propõe continuidade operacional, sem novas nomeações, e pede definição de limites extraordinários e método da caça. Nenhum abate ou partida. Turnos 1320–1321.
+
+
+- **Dia 50, 18h41 — Barak-Zirak:** Eron delega caça de cinco corços e três lebres e autoriza administração e defesa durante ausência. Acessos exteriores selados, autenticação externa exclusiva de Eron, vigilância e registros mantidos. Nenhum abate ou partida ainda. Turnos 1322–1323.
