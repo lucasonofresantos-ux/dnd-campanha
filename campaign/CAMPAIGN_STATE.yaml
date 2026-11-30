@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1272] JOGADOR — ordem de servir e convite condicional de residência."
-  last_saved_dm_turn: "[1273] MESTRE — convivência ecológica e refeição servida."
+  last_saved_player_turn: "[1274] JOGADOR — visitas autorizadas e pedido para recolher armas."
+  last_saved_dm_turn: "[1275] MESTRE — convivência e pergunta sobre repovoamento."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2072,3 +2072,20 @@ day50_vaeltharion_celebration:
   next_meal: "15h00"
   last_saved_turn: 1273
   transcription_commit: "ba145a306a0efee67fa4331444ac8d727a94498e"
+
+
+day50_vaeltharion_visits:
+  time: "13h52"
+  scene: "Margem do reservatório de Barak-Zirak"
+  visits: "Autorizadas por Eron, respeitadas as condições ecológicas acordadas com os administradores do Vale."
+  dragon_attitude: "Cordial; agradece gesto não hostil, concorda com recolhimento das armas e aprecia cerveja."
+  escort: "Mantida recuada, em campo aberto e sem autorização de ataque, conforme ordem vigente."
+  equipment: "Armas e aljava permanecem na relva; recolhimento permitido, ainda não declarado."
+  population_question: "Vaeltharion pergunta se Eron pretende trazer anões ou acolher outros povos; nenhuma política populacional definida nesta interação."
+  additional_stock_withdrawals: false
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  next_meal: "15h00"
+  last_saved_turn: 1275
+  transcription_commit: "aab13d7d5b0c25116298d670dd6506fab6dc2f64"
