@@ -13018,3 +13018,42 @@ Durnak olha na direção da porta fechada.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1362] JOGADOR
+
+Continue
+
+## [1363] MESTRE
+
+### Dia 51 — 09h58 | Sala reservada da ferraria
+
+Durnak baixa os olhos para as próprias mãos, marcadas por décadas de trabalho junto à forja.
+
+— Sabe, Eron, meu avô costumava dizer que nós, ferreiros, não estávamos inventando coisas novas. Estávamos tentando reaprender aquilo que nossos ancestrais haviam esquecido.
+
+Ele permanece pensativo por alguns instantes.
+
+— Se o que encontrou é realmente tão grandioso, não conte isso ao Conselho. Pelo menos não antes de assegurar seus direitos sobre aquelas terras. Uma descoberta dessas atrairia mercadores, nobres, aventureiros e até reis.
+
+Durnak aproxima o banco.
+
+— Posso ajudá-lo discretamente. Conheço comerciantes, proprietários de terras e gente que trabalha com o Conselho. Posso descobrir como funciona a aquisição sem mencionar seu nome ou despertar interesse pela montanha.
+
+Ele esboça um sorriso.
+
+— E, quando considerar seguro, gostaria muito de conhecer esse lugar. Não quero ouro, mithral ou tesouros. Quero ver com meus próprios olhos o que nossos antepassados foram capazes de construir.
+
+— Mas antes me diga, meu amigo: descobriu alguma coisa sobre o motivo pelo qual fecharam os portões?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada da ferraria, Dia 51, 09h58.
+- **NPCs Presentes e Relação:** Durnak — amigo, sob juramento de confidencialidade.
+- **Linha de Missão Ativa:** Proteção territorial do Veyra e investigação de Marek.
+- **Eventos Cruciais Ocorridos:** Durnak ofereceu auxílio discreto na investigação fundiária e manifestou interesse em conhecer o Salão.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
