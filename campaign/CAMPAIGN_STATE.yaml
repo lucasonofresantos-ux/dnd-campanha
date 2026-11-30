@@ -3912,3 +3912,24 @@ day52_guard_escort_intention:
   audit: "Turno 1487: execução Python não comprovada, resultado narrativo preservado, rolagem não verificada."
   last_saved_turn: 1489
   transcription_commit: "6e9727b2127370095c7386666073d3ede3061abf"
+
+
+day52_tavern_banter:
+  time: "15h02"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Alda Tress", "Ed Harren"]
+  activity: "Eron confirma intenção de solicitar acompanhamento da Vigília posteriormente; conversa bem-humorada com Ed e Alda. Nenhuma saída ainda."
+  council_status: "Posse provisória, reserva e levantamento deferidos; aquisição definitiva pendente."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 176
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1491
+  transcription_commit: "7f89741a40a8735a43564a42a1018b5012f01bb4"
