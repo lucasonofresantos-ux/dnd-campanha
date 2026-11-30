@@ -6020,3 +6020,37 @@ A serpente indica uma estrutura parcialmente encoberta pela vegetação, a cerca
 - **Condições do Jogador:** 39/39 PV | CA 16 | Respiração subaquática | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária para natação ordinária com capacete sintonizado. Tradução pelo Sistema adjudicada como recurso narrativo local, não propriedade do capacete. Porta ainda não examinada ou aberta.
+
+
+## [1142] JOGADOR
+
+- Realmente é lindo aqui, e vamos lá deixa eu dar olhada no que é isso e eu não fazia ideia que tinha cultivo subaquático
+
+## [1143] MESTRE
+
+— Os anões cultivavam plantas que cresciam inteiramente sob a água — explica Ssyraeth. — Algumas serviam de alimento, outras eram utilizadas na preparação de remédios. Desde que eles desapareceram, esses jardins cresceram livremente.
+
+Vocês descem até aproximadamente quinze metros de profundidade. A luminosidade diminui, mas o encantamento do capacete permite distinguir os detalhes da construção. A fachada é formada por blocos de granito cuidadosamente encaixados, com relevos representando raízes, ondas e sementes.
+
+## Dia 40 — 14h42 | Estrutura submersa
+
+Você afasta algumas algas que cobrem as inscrições da entrada. Seu conhecimento do idioma anão permite traduzir parte do texto:
+
+*“Estação de cultivo profundo e preservação de espécies. Acesso reservado aos responsáveis pela conservação das águas de Barak-Zirak.”*
+
+A porta possui três discos rúnicos concêntricos e, à direita, um pequeno terminal semelhante aos encontrados nas demais instalações de Thûn-Khazad. Entretanto, nenhuma runa apresenta luminosidade.
+
+— Então também cultivavam coisas aqui dentro? — pergunta Ssyraeth, aproximando-se da fachada. — Sempre me perguntei por que construíram uma porta tão abaixo da superfície.
+
+Para determinar se o mecanismo ainda funciona e se é seguro abrir a passagem, faça um teste de **Inteligência (Arcanismo) +6**. Você pode utilizar Orientação (+1d4).
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estação de cultivo profundo, reservatório de Barak-Zirak, Dia 40, 14h42, aproximadamente 15 metros de profundidade.
+- **NPCs Presentes e Relação:** Ssyraeth, amigo e guia.
+- **Linha de Missão Ativa:** Exploração subaquática e diagnóstico remoto de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Inscrição traduzida; terminal e discos rúnicos identificados; porta permanece fechada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
+
+Nenhuma rolagem realizada. Teste de Arcanismo pendente. Estrutura e inscrições são elementos próprios do cenário.
