@@ -803,3 +803,9 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,day30_transporte1_guidance,1,1d4,"3","Python container secrets.randbelow; combinado 14",3,true
 2026-11-29,ERON-RIVER-ASTERION-001,day30_transporte2,1,2d20kh1+7,"8,15","Python container secrets.randbelow; adaptacao local; mantido indice 1",22,true
 2026-11-29,ERON-RIVER-ASTERION-001,day30_transporte2_guidance,1,1d4,"1","Python container secrets.randbelow; combinado 23",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,day31_extracao,1,2d20kh1+7,"11,4","container.exec confirmado; adaptacao local secrets.randbelow; mantido indice 0",18,true
+2026-11-29,ERON-RIVER-ASTERION-001,day31_extracao_guidance,1,1d4,"4","container.exec confirmado; combinado 22",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,day31_unidades,1,2d20kh1+7,"15,16","container.exec confirmado; adaptacao local secrets.randbelow; mantido indice 1",23,true
+2026-11-29,ERON-RIVER-ASTERION-001,day31_unidades_guidance,1,1d4,"1","container.exec confirmado; combinado 24",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,day31_arquivos,1,2d20kh1+6,"18,3","container.exec confirmado; adaptacao local secrets.randbelow; mantido indice 0",24,true
+2026-11-29,ERON-RIVER-ASTERION-001,day31_arquivos_guidance,1,1d4,"4","container.exec confirmado; combinado 28",4,true
