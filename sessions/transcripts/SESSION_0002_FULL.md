@@ -3152,3 +3152,40 @@ Ela olha para os canais recentemente restaurados.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Identificações baseadas no testemunho das dríades, ainda não verificadas presencialmente. Ecologia e relações locais adjudicadas pelo Mestre. YAML e auditoria anterior pendentes.
+
+## [1025] JOGADOR
+
+- Bom então, já temos um acordo, não pretendo desmatar agora sou só eu no momento e acho que tem comida de mais para mim e se for necessário um dia irei falar com vocês primeiro e com o entes, e não pretendo avançar além dos que os anões tinham ido, na verdade menos, o equilíbrio é necessário e ninguém deve conhecer este lugar melhor que vocês... Uma coisa a serpente do lago tem asas?
+
+## [1026] MESTRE
+
+Lethárien sorri abertamente, e as outras quatro dríades finalmente saem de seus esconderijos.
+
+— Então temos um acordo, Eron River. Respeitaremos sua autoridade como Guardião e ajudaremos na recuperação do Vale. Quando houver necessidade de ampliar os cultivos, conversaremos juntos. Há terras suficientes para alimentar muitos habitantes sem sacrificar nossas florestas.
+
+— Vou informar minhas irmãs sobre nosso entendimento. Acredito que os entes também ficarão satisfeitos com suas palavras.
+
+Quando você pergunta sobre a serpente, Lethárien olha para as demais.
+
+— Asas? Não. Pelo menos nunca a vimos com asas. Possui um corpo comprido, escamas azul-esverdeadas, uma crista que percorre parte do dorso e uma cabeça alongada. Já a vimos quase inteiramente fora da água, descansando sobre as pedras.
+
+Uma das dríades pergunta, curiosa:
+
+— Por acaso está procurando um dragão?
+
+Lethárien ri suavemente.
+
+— Se estiver, espero que não encontre. Já temos criaturas grandes o suficiente neste Vale.
+
+— Gostaria de conhecer os entes agora? Posso acompanhá-lo até a floresta e fazer as apresentações.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Limite do pomar oriental, Barak-Zirak, Dia 34, 11h25.
+- **NPCs Presentes e Relação:** Lethárien e quatro dríades, aliadas voluntárias; escolta ao longe.
+- **Linha de Missão Ativa:** Recuperação sustentável do Vale e contato com os entes.
+- **Eventos Cruciais Ocorridos:** Acordo de convivência com as cinco dríades; proteção das árvores vinculadas; consulta prévia para expansão agrícola; serpente descrita sem asas observadas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Acordo limitado às dríades presentes; demais habitantes ainda não consultados. Descrição da serpente é testemunho, não identificação conclusiva. YAML e auditoria anterior pendentes.
