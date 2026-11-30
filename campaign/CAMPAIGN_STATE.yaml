@@ -4202,3 +4202,29 @@ day52_external_mineral_records_request:
   dice_rolled: false
   last_saved_turn: 1515
   transcription_commit: "f0406386403cea8e16fc500e235b30b9f6593262"
+
+day53_survey_departure_ready:
+  time: "06h00"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Ed Harren", "quatro auxiliares", "Garrick — guarda", "Alda Tress"]
+  activity: "Eron autoriza revisão de equipamentos, jantar, sono e café antes das 06h. Preparativos conferidos, descanso longo Dia52 20h30–Dia53 05h00 sem interrupção, desjejum concluído pela equipe e Garrick. Ed aguarda partida para marcos da concessão de ferro. Quarto, jantar e café pessoais lançados na conta por 1 PO e 5 PP, sem pagamento; despesas da equipe aguardam discriminação."
+  council_status: "Posse provisória local, reserva e levantamento deferidos; pedido complementar e consulta mineral aguardam remessa oficial nesta manhã, recepção e decisão externas."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 162
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  alda_team_credit_reconciliation_pending: true
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  ed_contract_balance_gp: 0
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  last_long_rest_end: "Dia53 05h00"
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1517
+  transcription_commit: "c26c64caa85ea784d3a1242d4214f66f984001de"
