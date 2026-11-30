@@ -6993,3 +6993,49 @@ Gharum ergue sua caneca vazia mais uma vez.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem. As possibilidades discutidas são hipóteses dos personagens, não fatos históricos confirmados. Nenhum novo indício material encontrado.
+
+
+## [1184] JOGADOR
+
+- Isso é mais do que qualquer rei poderia querer meus amigos, muito mais que qualquer rei poderia querer ou sonhar, e eu vou precisar de cavalos e será que consigo montar uma daquelas cabras acho que sou meio grande para isso kkkkkkkkkkkkk
+
+## [1185] MESTRE
+
+Lethárien ri.
+
+— Imagino você chegando a uma cidade montado num carneiro, usando uma armadura de mithral. Certamente chamaria alguma atenção!
+
+Tharandor responde com mais seriedade:
+
+— Aqueles carneiros das montanhas são maiores e mais resistentes que os animais comuns. Os anões os utilizavam para atravessar terrenos rochosos, onde os cavalos tinham dificuldades. Alguns talvez consigam suportar seu peso.
+
+O Sistema Central intervém:
+
+— Guardião, conforme o levantamento anterior, foram identificados os seguintes animais com potencial para montaria.
+
+| Animal | Exemplares observados | Aptidão |
+|---|---:|---|
+| Cavalos | 38 | Viagens e transporte |
+| Pôneis | 24 | Cargas leves e trilhas |
+| Carneiros de montaria | 17 | Terrenos montanhosos e escarpados |
+
+— Nenhum desses animais está atualmente domesticado. Recomenda-se estabelecer um programa de aproximação, treinamento e reprodução controlada.
+
+Gharum observa você de cima a baixo.
+
+— Se os carneiros suportavam anões usando armaduras completas, acredito que seu peso não seja o maior problema. Agora, convencer um deles a deixar você subir em suas costas é outra história!
+
+Ssyraeth agita a cauda na água.
+
+— Quero assistir a isso!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 18h20.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos; investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron manifesta interesse em cavalos e carneiros de montaria; censo anterior recuperado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem. Capacidade individual dos carneiros ainda precisa ser verificada, inclusive tamanho, peso suportado e treinamento. Nenhuma domesticação ou captura autorizada nesta interação.
