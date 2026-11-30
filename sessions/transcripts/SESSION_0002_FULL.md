@@ -11014,3 +11014,42 @@ O dragão solta um riso profundo e volta-se para você.
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária. Armas disponíveis para recolhimento; a ação ainda não foi declarada. Nenhuma retirada adicional dos estoques.
+
+
+## [1276] JOGADOR
+
+- ah primeiro quero trazer minha familia e depois quem sabe, ainda tenho receio de trazer gente para ca, é um lugar lindo, os caminhos são magnificos, mas tambem são poderosos em mãos erradas seria um grande problema, e este lugar ja caiu por dentro uma vez pelo que tudo indica
+
+## [1277] MESTRE
+
+## Dia 50 — 13h53 | Barak-Zirak
+
+Vaeltharion repousa o focinho próximo ao barril.
+
+— Compreendo. Um caminho que permite transportar uma família também permite transportar um exército. Mas não deixe que o receio de uma traição antiga o impeça de construir novas amizades. Afinal, foi assim que conheceu todos os que estão aqui.
+
+Tharandor observa o dragão e acrescenta:
+
+— Começar pela família me parece sensato. Não precisamos povoar estas terras de uma só vez.
+
+Vaeltharion volta-se para você.
+
+— E, se descobrir que alguém está procurando este lugar com intenções hostis, posso avisá-lo. Conheço razoavelmente bem as montanhas ao redor do Vale.
+
+Ele toma mais um pouco da cerveja.
+
+— Mas existe algo que gostaria de entender, Eron. Se alguém tomar o Salão dos Seis Caminhos, conseguirá controlar todos os outros territórios? Ou cada um deles pode fechar sua própria passagem?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h53.
+- **NPCs Presentes e Relação:** Cinco amigos e administradores aliados, Sistema Central, escolta recuada e Vaeltharion, vizinho cordial.
+- **Linha de Missão Ativa:** Reunião futura da família, relações diplomáticas e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron reafirma a prioridade de trazer a família antes de considerar novos habitantes; Vaeltharion oferece avisar sobre possíveis ameaças externas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária. Armas e aljava continuam na relva. Nenhuma nova autorização de acesso ou retirada de estoque.
