@@ -12721,3 +12721,50 @@ Ele empurra a caixa na sua direção.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1348] JOGADOR
+
+- Deixa primeiro eu ver que metal é esse
+
+Pode rolar com orientação até ter sucesso afinal no salário dos 6 e na mina vi todo tipo de metal
+
+## [1349] MESTRE
+
+### Dia 51 — 09h36–09h48 | Ferraria de Durnak
+
+Você conjura Orientação e aproxima o fragmento da luz. Examina sua superfície, densidade, dureza e resistência, utilizando as ferramentas da ferraria. Sua experiência com os metais de Karak-Mith facilita consideravelmente a identificação.
+
+Inteligência (Investigação) + Ferramentas de Ferreiro
+Vantagem · Orientação · CD 15
+16 (Mantido)
+16 (Descartado)
+2 (Orientação)
+16 + 6 + 2
+24
+Sucesso
+Rolagem executada em Python. Sucesso na primeira tentativa.
+
+[Imagem ilustrativa de minério de mithral; não constitui evidência adicional.]
+
+**Mithral em estado bruto**
+
+O fragmento contém uma concentração significativa de mithral misturado à rocha matriz. Você reconhece as características do mesmo metal encontrado nas reservas da Mina.
+
+Os demais fragmentos são principalmente minério de ferro e quartzo. Não há indícios suficientes para associar essas amostras a Karak-Mith.
+
+Durnak observa atentamente seu exame.
+
+— E então? É alguma coisa que vale a pena comprar? O mercador disse que poderia conseguir mais, mas queria saber com o que estava lidando antes de negociar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Ferraria de Durnak, Dia 51, 09h48.
+- **NPCs Presentes e Relação:** Durnak — amigo e parceiro profissional.
+- **Linha de Missão Ativa:** Investigação de Marek, delegada a Iria.
+- **Eventos Cruciais Ocorridos:** Identificação de mithral proveniente de uma suposta escavação ao norte.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
