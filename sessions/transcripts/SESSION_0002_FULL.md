@@ -2842,3 +2842,54 @@ Inteligência (Arcanismo), +6, com vantagem pelo auxílio dos engenheiros e Orie
 - **Condições do Jogador:** Ladino 2 / Artífice 2 | 39/39 PV | CA 16 | 3.150/6.500 XP provisórios.
 
 Nenhuma rolagem realizada neste turno. Teste pendente. Estado YAML atualizado na interação anterior, posição atual ainda pendente de sincronização; auditoria anterior permanece necessária.
+
+## [1009–1010] PENDÊNCIA
+Turno anterior Dia33 não transcrito integralmente. Execução Python alegada naquele turno não comprovada; preservar resultados narrativos provisórios.
+
+## [1011] JOGADOR
+
+- Nessas regiões não enchemos ainda vou agora para o transporte interno
+
+## [1012] MESTRE
+
+## Dia 34 — 06h25 | Salão dos Seis Caminhos
+
+Após o descanso longo e o café da manhã, o Sistema registra sua determinação.
+
+— Entendido, Guardião. Nenhuma intervenção na floresta setentrional, no pomar oriental ou no reservatório central. Manteremos apenas o monitoramento passivo dessas regiões.
+
+## 07h00 | Barak-Zirak — Transporte interno
+
+Você chega acompanhado de sua escolta à estação de distribuição de cargas. A rede de transporte possui trilhos, plataformas de carregamento e mecanismos rúnicos destinados à movimentação de alimentos, equipamentos e materiais.
+
+— Guardião, restam avarias nos mecanismos de distribuição e sincronização das plataformas. Podemos concluir esses reparos sem interferir nas regiões protegidas.
+
+### Teste de reparação
+
+Inteligência (Arcanismo), com vantagem e Orientação, conforme sua autorização anterior para a rotina de trabalho.
+
+**2d20kh1 + 6 + 1d4** → [~~4~~, 13] + 6 + 4 = **23**
+
+Resultado: sucesso.
+
+Às 10h15, a sincronização das plataformas é restabelecida. Os construtos realizam testes de transporte com cargas de pedra e equipamentos, sem identificar novas falhas nos circuitos inspecionados.
+
+<card gap={2}>
+  <caption>Transporte interno</caption>
+  <title size="2xl" color="success">92% → 100%</title>
+  <box height={10} radius="full" background="#368568"/>
+  <caption>Rede conhecida restaurada. Trechos nas três regiões reservadas não foram inspecionados presencialmente.</caption>
+</card>
+
+— Guardião, podemos prosseguir com as instalações de processamento de alimentos e as instalações pecuárias situadas fora das regiões reservadas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estação de transporte de Barak-Zirak, Dia 34, 10h15.
+- NPCs Presentes e Relação: Escolta, engenheiros e Sistema Administrativo, cooperativos.
+- Linha de Missão Ativa: Recuperação do Vale.
+- Eventos Cruciais Ocorridos: Transporte interno restaurado; três regiões preservadas de intervenções.
+- Condições do Jogador: 39/39 PV, CA 16, 3.300 XP provisórios, descanso longo concluído.
+
+Rolagem efetivamente executada em Python com secrets.randbelow diretamente, sem execução do arquivo original. Duração e reparação adjudicadas pelo Mestre. Balanço noturno ainda não apresentado; auditoria e YAML pendentes.
