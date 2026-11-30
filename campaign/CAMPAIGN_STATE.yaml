@@ -775,3 +775,13 @@ day40_ssyraeth_home:
   passive_perception_used: 17
   helmet_attuned: true
   escort_location: shore
+
+day40_deep_gallery_inscription:
+  time: "15h23"
+  scene: "Morada de Ssyraeth, Barak-Zirak"
+  check: {skill: Investigation, expression: "1d20+6", face: 11, total: 17, dc: 12, success: true, executor: Python, script_blob: d35af70119bf684ea055619bb10678a1c4b03bbb}
+  inscription: "Galeria de inspeção das águas profundas — acesso técnico. Não obstruir o fluxo natural."
+  secondary_inscription: "Posto de observação IV — 180 passos."
+  passage_entered: false
+  observation_post_verified: false
+  guide: Ssyraeth
