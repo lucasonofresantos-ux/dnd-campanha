@@ -1031,3 +1031,23 @@ day40_mount_discussion:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+day40_mount_program:
+  time: "18h25"
+  scene: "Margem do reservatório de Barak-Zirak"
+  domestication_authorized: true
+  priority_order: [horses, ponies_and_riding_rams]
+  supervisors: "Administradores civis do Vale; Lethárien oferece auxílio direto com cavalos."
+  observed_prior_census: {horses: 38, ponies: 24, riding_rams: 17, mules: 0}
+  domesticated: {horses: 0, ponies: 0, riding_rams: 0}
+  policy: "Aproximação gradual, treinamento, reprodução controlada, diversidade genética e preservação de populações selvagens."
+  infrastructure_planned: ["Estábulos", "Piquetes", "Bebedouros", "Áreas de treinamento"]
+  staffing_quantities: pending
+  personal_mount_acquired: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
