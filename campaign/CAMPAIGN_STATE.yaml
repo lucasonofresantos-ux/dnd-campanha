@@ -3766,3 +3766,23 @@ day52_alda_help_and_ed_lunch:
   dice_rolled: false
   last_saved_turn: 1475
   transcription_commit: "e09aa801d8a773423672784e568235d1dcdef049"
+
+
+day52_ed_field_planning_lunch:
+  time: "12h10"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Alda Tress", "Ed Harren"]
+  activity: "Almoço servido e iniciado; oferecido por Alda, sem cobrança. Prateleiras pendentes."
+  ed: "Reuniu quatro auxiliares (dois medidores, guia local, anotador/transportador), equipe total cinco. Instrumentos conferidos. Planeja linha de base, marcos e confrontações, perímetro, cálculo de área/memoriais e depois detalhes internos. Pretende iniciar nas encostas inferiores pela concessão de ferro, condicionado à autorização. Pergunta se Eron acompanhará ou prefere relatórios."
+  council_status: "Pendente; reunião às 14h."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 206
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1477
+  transcription_commit: "20ff3e59e6afaf18a536f44c664ed94d5f2ea10e"
