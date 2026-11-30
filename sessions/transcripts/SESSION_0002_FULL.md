@@ -14774,3 +14774,64 @@ O Sistema encerra o registro, e os construtos retornam às suas funções.
 - **Compromissos do Dia 52:** Harlan às 6h e Intendência às 8h.
 
 Nenhuma rolagem necessária. O horário e a preparação do lote foram definidos pelo Mestre. O peso exato dos demais pertences na bolsa permanece sem registro numérico; sua capacidade foi conferida na cena.
+
+
+## [1440] JOGADOR
+
+- Vou comer e dormir tenho que levantar as 4 e tomar um café e assim que eu estiver tomando café me dá um relatório das coisas
+
+## [1441] MESTRE
+
+### Dia 51 — 22h00 | Aposentos do Guardião
+
+— Certamente, Guardião. Despertarei o senhor às quatro horas e prepararei o relatório consolidado.
+
+Você termina o jantar e recolhe-se aos seus aposentos. Durante a noite, os construtos continuam trabalhando, e o Sistema mantém a vigilância dos acessos.
+
+### Dia 52 — 04h10 | Refeitório do Salão dos Seis Caminhos
+
+— Bom dia, Guardião.
+
+Sobre a mesa estão café quente, pão recém-assado, ovos, queijo e frutas. Enquanto você toma seu café, o Sistema apresenta os relatórios recebidos dos territórios.
+
+**Relatório administrativo de Thûn-Khazad**
+
+| Território | Situação atual |
+|---|---|
+| Salão dos Seis | Energia e distribuição estáveis. Nenhuma intrusão detectada durante a noite. |
+| Karak-Mith — Mina | Beneficiamento do ouro iniciado. Análise do rendimento em andamento. Prospecção de platina continua; jazida explorável ainda não confirmada. |
+| Khaz-Vardun — Oficina | Fabricação e manutenção prosseguem. Meia-armadura de mithral ainda em produção. |
+| Barak-Zirak — Vale | Administradores mantêm agricultura, pecuária e equilíbrio ambiental. Aproximação gradual dos cavalos selvagens, sem novas montarias confirmadas. |
+| Dun-Khazâr — Lança | Sentinelas e unidades militares mantêm os protocolos defensivos. |
+| Baraz-Khaz — Saber | Pesquisa documental, produção de poções e análise das antigas configurações rúnicas continuam. Causa do Selamento ainda indeterminada. |
+| Thoradin — Balança | Inventário portuário e conservação naval em andamento. |
+
+— Quanto às saídas para Vaeltharion, os construtores continuam examinando as passagens de emergência. Ainda não certificaram uma rota que comporte suas dimensões sem intervenções estruturais. Nenhum acesso exterior foi aberto.
+
+**Relatório financeiro**
+
+| Recurso | Quantidade |
+|---|---:|
+| Ouro beneficiado na reserva | 44,85 kg |
+| Ouro em sua bolsa | 64 barras |
+| Valor bruto das barras | 16.000 PO |
+| Moedas de ouro territoriais — último balanço | 12.000 PO |
+| Moedas de prata territoriais — último balanço | 24.000 PP |
+| Ouro novo liberado pelo beneficiamento | Nenhum lote certificado ainda |
+
+— Seus compromissos de hoje são com Harlan às seis horas e com a Intendência a partir das oito. Devo alertá-lo: considerando a duração de sua última descida, partir depois do café poderá fazê-lo chegar perto das sete horas. Recomendo que considere isso ao planejar o percurso.
+
+— Fora essas observações, não há nenhuma ocorrência urgente que exija sua presença, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 52, 04h10.
+- **NPCs Presentes e Relação:** Sistema Central — subordinado ao Guardião; unidades de serviço.
+- **Linha de Missão Ativa:** Regularização do Veyra, financiamento e restauração de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Jantar consumido; sono das 22h às 4h sem interrupções; café servido e relatório apresentado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC; 64 barras de ouro territorial sob sua custódia.
+
+As seis horas de sono não completam um descanso longo. Nenhum benefício adicional foi aplicado. Os horários das refeições e o relatório operacional noturno foram adjudicados pelo Mestre; os inventários sem nova conferência conservam os últimos valores registrados. Nenhuma rolagem necessária.
