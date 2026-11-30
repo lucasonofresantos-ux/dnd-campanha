@@ -7169,3 +7169,50 @@ Gharum volta a gargalhar.
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Eron compartilha lembranças de sua infância e de sua criação entre diferentes povos.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica indisponível.
+
+
+## [1192] JOGADOR
+
+- Ah eles me criaram depois que meus pais foram mortos, eu tinha uns 8 anos, depois conto está história mas primeiro da façanha, foi uma única ideia, eu peguei o martelo da forja do Gruner, umas panelas da minha mãe roubei uma adaga da guarda fui para a floresta fiz uma fogueira tentei fazer das panelas uma armadura e quis caçar um urso coruja, acabei com o martelo do Gruner minha mãe nikka ficou sem uma panela meu pai Brakka ficou irritado por que me viram pegar a adaga e falou que tinha outros jeitos sem criar problema e quase botei fogo na floresta tentando fazer a armadura quando sai da fogueira esqueci de apagar e fui para a trilha do urso coruja (o nome do elfo que me criou) me pegou no meio do caminho e me deu a primeira surra e me fez apagar o fogo, Gruner me deu a segunda pelo martelo, minha mãe pela panela e Brakka pela adaga kkkkkkkkkkkk
+
+## [1193] MESTRE
+
+— Uma armadura de panelas para caçar um urso-coruja?! — Gharum bate a mão contra a própria perna, soltando uma gargalhada profunda. — Pelas barbas dos antigos! Gostaria de ter visto a cara de Gruner quando encontrou o martelo!
+
+Lethárien já está com lágrimas nos olhos de tanto rir.
+
+— E seu pai Brakka ficou mais irritado por terem visto você roubando a adaga do que pelo roubo em si?
+
+— Esse goblin parece um sujeito interessante! — comenta Thar'Gorun.
+
+Ssyraeth mergulha a cabeça na água por alguns instantes, retornando à superfície ainda rindo.
+
+— Oito anos e já pretendia enfrentar um urso-coruja sozinho! E pensar que hoje estamos deixando você administrar seis territórios!
+
+Tharandor balança lentamente a cabeça.
+
+— Thaelion fez bem em obrigá-lo a apagar aquela fogueira. A floresta certamente agradeceu.
+
+Gharum olha para os demais, ainda divertido.
+
+— Recapitulando: destruiu um martelo, perdeu uma panela, roubou uma adaga, quase incendiou uma floresta e saiu para enfrentar um urso-coruja. Tudo isso antes do jantar! E nem sequer conseguiu a armadura!
+
+Lethárien sorri, mas seu semblante se torna um pouco mais afetuoso.
+
+— Apesar das travessuras, parece que encontrou uma família depois de perder seus pais. Gostaria de conhecê-los algum dia.
+
+Ssyraeth inclina a cabeça.
+
+— E o que aconteceu quando você perdeu seus pais, Eron? Como Gruner, Nikka, Brakka e Thaelion acabaram acolhendo você?
+
+Os demais se aquietam, deixando o som das águas e das folhas preencher o silêncio.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 40, aproximadamente 18h45.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien — amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Relato da infância de Eron, da perda dos pais biológicos e das travessuras com sua família adotiva.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.

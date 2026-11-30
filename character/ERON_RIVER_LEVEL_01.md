@@ -635,3 +635,9 @@ Dia12 19h05: três cervejas na hospedagem de Alda por 12 PC (4 PC cada, preço a
 
 ## Atualização Dia33 — nível total 4
 Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; proficiência +2; PV 39/39 (30 + 5 fixo +2 CON +2 Vigoroso), 4d8 Dados de Vida. XP 3150 provisório, próximo limiar 6500. Valores históricos anteriores não substituem esta atualização. Método fixo adotado para PV, sujeito à confirmação do jogador.
+
+
+## História pessoal — relato do Dia40 [1192–1193]
+- Pais biológicos mortos quando Eron tinha aproximadamente oito anos; circunstâncias ainda não relatadas nesta cena.
+- Família que o criou: Gruner Barba de Cobre, Nikka (mãe adotiva), Brakka (pai adotivo, goblin) e Thaelion (elfo noturno; nome recuperado de SESSION_0001_FULL.md).
+- Travessura relatada: levou martelo da forja de Gruner, panelas da mãe e uma adaga da guarda; tentou fabricar armadura na floresta para caçar um urso-coruja, danificou o martelo, perdeu uma panela e deixou fogueira acesa. Thaelion o interceptou e o obrigou a apagá-la; recebeu quatro surras em momentos diferentes do mesmo dia. Idade exata na ocasião não informada. Sem efeitos mecânicos.

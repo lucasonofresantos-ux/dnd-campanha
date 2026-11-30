@@ -1083,3 +1083,21 @@ day40_childhood_stories:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day40_childhood_owlbear_story:
+  time: "18h45 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  player_account: "Pais biológicos mortos quando Eron tinha aproximadamente oito anos. Família adotiva: Gruner, Nikka, Brakka e Thaelion (nome recuperado da transcrição 0001). Travessura infantil: martelo de Gruner, panelas de Nikka, adaga da guarda, tentativa de fabricar armadura na floresta e caçar urso-coruja; fogueira esquecida, apagada por ordem de Thaelion; quatro surras relatadas."
+  exact_age_at_travessura: unknown
+  biological_parents_death_details: unknown
+  ssyraeth_asks_about_adoption: true
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed

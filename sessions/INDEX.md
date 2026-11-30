@@ -270,3 +270,5 @@
 - [542] Dia12 17h17. Eron confirma que não perguntou sobre a origem/data da dívida e oferece verificar. Iria pede ouvir Tavin sem antecipar registro anterior, colher data, motivo, palavras e eventuais testemunhas. Sugere depósito de Neral e Lessa; paradeiro não confirmado. Eron permanece no posto.
 
 - [1190–1191] Dia40 18h40 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Conversa informal com aliados à margem do reservatório de Barak-Zirak; relato da infância de Eron e pergunta de Ssyraeth. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1192–1193] Dia40 18h45 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Eron relata perda dos pais biológicos e travessura envolvendo família adotiva; aliados reagem e perguntam sobre acolhimento. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
