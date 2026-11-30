@@ -13660,3 +13660,63 @@ Ele observa você com interesse.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
+
+
+## [1390] JOGADOR
+
+- Ah da umas 7 pessoas não vou pedir que tragam muita coisa o resto pego aqui mas o Gruner vai querer trazer as ferramentas todas oque tiver a mais pode me falar e a marcadoria seria algo entre 1000 PO e 10000 PO
+
+## [1391] MESTRE
+
+### Dia 51 — 12h18 | Estalagem de Alda
+
+Harlan interrompe suas anotações ao ouvir o valor das mercadorias.
+
+— Dez mil peças de ouro? Pelos deuses, Eron, você realmente andou ocupado!
+
+Ele pega outro pergaminho e começa a calcular os custos da viagem.
+
+— Sete pessoas e as ferramentas de um mestre ferreiro. Eu organizaria duas carroças cobertas, uma para os passageiros e outra para a bagagem, com quatro cavalos, dois condutores e quatro guardas experientes.
+
+| Transporte | Estimativa |
+|---|---:|
+| Carroças, animais e condutores | 80 PO |
+| Escolta | 100 PO |
+| Alimentação e hospedagem | 50 PO |
+| Organização e reserva para imprevistos | 20 PO |
+| **Total preliminar** | **250 PO** |
+
+— Preciso confirmar os custos da rota e o peso das ferramentas de Gruner antes de fechar o preço. Também precisarei da autorização das pessoas que serão transportadas.
+
+Harlan volta ao assunto das mercadorias.
+
+— Para esse volume de negócios, posso oferecer uma comissão única de **6%**, independentemente da composição do lote. Desde que eu possa avaliar as mercadorias antes de assumir o compromisso definitivo.
+
+| Valor comercializado | Comissão | Valor líquido* |
+|---|---:|---:|
+| 1.000 PO | 60 PO | 940 PO |
+| 2.500 PO | 150 PO | 2.350 PO |
+| 5.000 PO | 300 PO | 4.700 PO |
+| 10.000 PO | 600 PO | 9.400 PO |
+
+*Antes de eventuais despesas extraordinárias previamente autorizadas.
+
+— Posso manter registros privados de cada negociação e prestar contas de tudo. Não precisaremos vender todas as mercadorias de uma vez.
+
+Ele estende a mão.
+
+— Se os negócios correrem bem, podemos estabelecer uma parceria comercial permanente. O que acha?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 12h18.
+- **NPCs Presentes e Relação:** Harlan — potencial parceiro comercial; Ed Harren — cartógrafo contratado; Alda — amiga.
+- **Missões Ativas:** Regularização territorial do Veyra, transporte da família e financiamento das operações.
+- **Eventos Cruciais Ocorridos:** Proposta preliminar de transporte para sete pessoas e comissão comercial negociada de 6%.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Transporte familiar estimado:** 250 PO, ainda não contratado.
