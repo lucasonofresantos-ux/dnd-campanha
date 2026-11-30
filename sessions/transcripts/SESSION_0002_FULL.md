@@ -2417,3 +2417,57 @@ Gharum acrescenta:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente.
 
 Nenhuma rolagem necessária. Efetivo de 110 sentinelas corresponde a 44 na Oficina, 56 originais da Mina e 10 destacadas, sujeito à auditoria de classificação. Diagnóstico do Vale preliminar; estado YAML e auditorias anteriores pendentes.
+
+## [995] JOGADOR
+
+- Sim descansado eu estava precisando descansar mesmo meus amigos e como você estão&#x20;
+- Referente a isso não me oponho a nada, fazemos o seguinte vocês administram Karak-Mith eu não entendo muito de mineração e vocês podem cuidar das coisas, qualquer coisa avisem e gostei de vocês são diretos e isso é bom, e só os deuses sabem que preciso de pessoal
+
+## [996] MESTRE
+
+Gharum solta uma risada grave.
+
+— Estamos muito bem, meu amigo. E Thar'Gorun está consideravelmente menos mal-humorado desde que aquela dor desapareceu.
+
+— Gharum... — resmunga o enorme elemental, antes de voltar sua atenção para você.
+
+— Confia-nos a administração de Karak-Mith? Essa é uma responsabilidade considerável, Eron River. Aceito. Conhecemos a montanha, seus minerais e suas fragilidades. Trabalharemos em conjunto com seus construtos.
+
+Thar'Gorun estende a mão.
+
+— Você terá em nós aliados, não apenas trabalhadores. Cuidaremos deste lugar como cuidamos de nossa própria terra.
+
+## Dia 32 — 15h15 | Administração de Karak-Mith
+
+O Sistema Administrativo registra a delegação de autoridade.
+
+| Responsabilidade | Administração |
+|---|---|
+| Administração local da Mina | Thar'Gorun e Gharum |
+| Planejamento da extração | Elementais e engenheiros |
+| Manutenção da infraestrutura | Construtos especializados |
+| Preservação dos veios minerais | Elementais |
+| Estabilização planar | Engenheiros elementais e elementais voluntários |
+| Abastecimento de Khaz-Vardun | Sistema Administrativo |
+| Autoridade máxima | Guardião dos Seis Caminhos |
+
+— Guardião, manterei os relatórios de produção, estoques, segurança e manutenção. Os administradores locais poderão coordenar os construtos de Karak-Mith, respeitando suas ordens permanentes. Os acessos exteriores permanecerão selados e camuflados.
+
+Gharum acrescenta:
+
+— E, se encontrar outros seres durante a recuperação dos seus territórios, lembre-se de que nem toda criatura desconhecida precisa ser enfrentada com uma arma.
+
+Thar'Gorun concorda.
+
+— Vá cuidar dos outros Caminhos, meu amigo. A Mina está em boas mãos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, estação de mineração, Dia 32, 15h15.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, amigos, aliados e administradores locais; dois outros elementais cooperativos.
+- **Linha de Missão Ativa:** Avaliação de Barak-Zirak, Caminho do Vale.
+- **Eventos Cruciais Ocorridos:** Três princípios de convivência aceitos; administração de Karak-Mith delegada aos elementais; colaboração voluntária preservada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente.
+
+Nenhuma rolagem necessária. Delegação interpretada como autoridade administrativa local, subordinada às ordens permanentes do Guardião, sem transferência da autoridade máxima ou propriedade. Estado YAML e auditorias anteriores pendentes.
