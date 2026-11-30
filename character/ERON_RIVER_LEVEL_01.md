@@ -723,3 +723,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia51 09h28: investigação do caderno de Berric bem-sucedida, 1d20+6 [9]=15 e Orientação 1d4 [4], combinado19; execução Python comprovada pelo hash Git d35af70119bf684ea055619bb10678a1c4b03bbb. +25 XP, total provisório3950/6500. PV39/39 CA16, slots2/2, Inspiração Heroica disponível; saldo153PO7PP2PC. Nenhum item adquirido ou gasto. Turno1343.
+
+
+- **Dia 51, 12h14 — Atualização financeira (turnos 1386–1387):** saldo anterior 30 PO, 7 PP e 2 PC; almoço 3 PP e 4 PC, recado a Harlan 1 PO. Saldo pessoal atualizado: **29 PO, 3 PP e 8 PC**. Contrato de Ed: 126 PO já pagos, 294 PO a pagar; sem novo compromisso de transporte. PV 39/39, CA 16, XP provisórios 3950/6500.
