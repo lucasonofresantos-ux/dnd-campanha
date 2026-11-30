@@ -1424,3 +1424,45 @@ day41_baraz_khaz_opened:
   heroic_inspiration_available: true
   xp_provisional: 3300
   adjudication: "Equipe temporária dimensionada pelo Mestre; nenhuma fabricação adicional ou duplicação por transferência. Incorporação dos 88 originais ao censo após abertura. Verificação rotineira pelos sistemas e sentinelas, sem rolagem. Ilustração esquemática, não mapa canônico. Sem acesso a arquivos profundos."
+
+
+day42_saber_recovery_checkpoint:
+  time: "10h00"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  player_crossed_saber_day41: true
+  escort_crossed: true
+  routine_authorized: true
+  player_rolls_authorized: true
+  checks:
+    core: {expression: "2d20kh1+6", faces: [16, 10], kept_index: 0, guidance: 1, total: 23, dc: 17, success: true}
+    distribution: {expression: "2d20kh1+6", faces: [12, 17], kept_index: 1, guidance: 3, total: 26, dc: 16, success: true}
+    security: {expression: "2d20kh1+6", faces: [8, 16], kept_index: 1, guidance: 3, total: 25, dc: 17, success: true}
+  roll_execution: "container.exec Python, six actual expressions, git hash verified d35af70119bf684ea055619bb10678a1c4b03bbb"
+  advantage_source: "Auxílio efetivo dos engenheiros especializados"
+  infrastructure_percent: {energy: 100, energy_distribution: 91, communication: 100, structure: 94, monitoring: 90, security: 94, archive_preservation: 97, laboratories: 42, enchanting_workshops: 36}
+  saber_original: {operational: 248, inactive_responding: 116, unresponsive: 68, total: 432}
+  saber_restored_since_opening: 160
+  temporary_workshop_team: 36
+  new_fabrication: {hall: 6, workshop: 6, mine: 6, valley: 6, total: 24}
+  operational_allocated: {hall: 105, workshop: 384, mine: 414, valley: 524, lance: 752, saber: 284, escort: 20, total: 2483}
+  anomalies: {restricted_archive: "Bloqueio administrativo local", lower_arcane_lab: "Oscilações de energia", artifact_vault: "Segurança incomunicável"}
+  anomalies_isolated: true
+  archive_contents_examined: false
+  inventory_audit_and_platinum_search: pending
+  meals: "Rotina autorizada, jantar e café; quantidades não aferidas."
+  previous_long_rest_finished: "Dia41 10h00"
+  long_rest_finished: "Dia42 10h00"
+  long_rest_eligible_interval: "Dia42 02h00–10h00"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  hit_dice_available: "4d8"
+  tinkers_magic_available: 4
+  heroic_inspiration_available: true
+  conditions: []
+  exhaustion: 0
+  xp_award: 75
+  xp_provisional: 3375
+  baraz_khaz_path: open
+  thoradin_path: sealed
+  adjudication: "Avanços autônomos, fabricação, percentuais, duração, CDs e XP definidos pelo Mestre; consumo de materiais e registros individuais pendentes. Parada diante de anomalias relevantes, não recuperação integral automática. Ilustrações não canônicas."

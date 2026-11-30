@@ -677,3 +677,7 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 ## Checkpoint Dia41 10h00 [1212–1213]
 - Ladino2/Artífice2, PV39/39, CA16, XP3300/6500 provisório, espaços nível1 2/2, Dados de Vida 4d8, Tinker's Magic 4/4, Inspiração Heroica disponível, nenhuma condição ou exaustão. Descanso longo elegível Dia41 02h00–10h00, após último fim Dia40 10h00. Nenhuma mudança de equipamento, preparação de magias ou plano de item declarada. Três canecas de cerveja consumidas no Dia40; pão e queijo adicionais sem quantidade aferida; consumo do estoque territorial a conciliar. Desjejum Dia41 ainda não consumido.
+
+
+## Checkpoint Dia42 10h00 [1222–1223]
+- Ladino2/Artífice2, PV39/39, CA16, XP3375/6500 provisórios (+75 recuperação núcleo, distribuição e segurança conectada do Saber). Espaços 2/2, Dados de Vida4d8, Tinker's Magic4/4, Inspiração Heroica disponível, nenhuma condição/exaustão. Descanso longo elegível Dia42 02h00–10h00. Orientação usada em três testes, nenhum espaço consumido. Nenhuma mudança de equipamento. Auditorias históricas pendentes.

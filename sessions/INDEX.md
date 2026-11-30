@@ -300,3 +300,5 @@
 - [1218–1219] Dia41 10h45. Sessão 0002, ERON-RIVER-ASTERION-001. Sincronização administrativa e relatório remoto de Baraz-Khaz, 432 unidades registradas, trânsito bloqueado. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1220–1221] Dia41 11h15. Sessão 0002, ERON-RIVER-ASTERION-001. Abertura do Saber, equipe temporária 36 da Oficina, 88 originais incorporados ao censo2299; recomendações de recuperação; Eron ainda no lado do Salão. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1222–1223] Dia41 11h20–Dia42 10h00. Sessão 0002, ERON-RIVER-ASTERION-001. Rotina de recuperação do Saber, três testes bem-sucedidos, 160 originais recuperados, 24 novas unidades, total2483, três setores anômalos isolados, descanso longo e +75 XP. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

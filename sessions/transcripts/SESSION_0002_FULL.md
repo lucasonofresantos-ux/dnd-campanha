@@ -8251,3 +8251,191 @@ A passagem está aberta. Sua escolta aguarda suas ordens para acompanhá-lo.
 - **Linha de Missão Ativa:** Recuperação do Caminho do Saber.
 - **Eventos Cruciais Ocorridos:** Quinto Caminho aberto; 36 construtos mobilizados; efetivo geral ampliado para 2.299 unidades.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível.
+
+
+## [1222] JOGADOR
+
+- Ok aceito a recomendação vamos voltar a rotina
+
+Aqui volto a rotina que nem os outros dias, trabalho, como e durmo e pode rolar e usar oque precisar
+
+## [1223] MESTRE
+
+## Dia 41 — 11h20 | Baraz-Khaz, o Caminho do Saber
+
+Você atravessa o corredor de cinquenta metros acompanhado de sua escolta. Ao chegar, encontra uma ampla câmara de recepção revestida de mármore escuro, com inscrições prateadas e cristais azulados. Nas paredes, relevos representam estudiosos anões observando estrelas, manipulando elementos e ensinando seus aprendizes.
+
+Os construtos locais reconhecem sua autoridade e inclinam a cabeça.
+
+— Bem-vindo a Baraz-Khaz, Guardião dos Seis Caminhos.
+
+As equipes de Khaz-Vardun começam a organizar ferramentas e materiais. Você segue até o terminal administrativo para coordenar os trabalhos.
+
+## Recuperação — Dia 41
+
+A rotina será mantida com almoço, jantar e descanso, enquanto as equipes de construtos trabalharão em rodízio.
+
+Os testes recebem vantagem pelo auxílio dos engenheiros especializados e Orientação nos momentos decisivos.
+
+<box gap={3}>
+  <row align="start">
+    <AsyncImage query="fantasy ancient dwarven magical energy chamber enormous glowing blue crystal arcane machinery" aspectRatio="4:3" maxWidth="112px"/>
+    <box flex={1} gap={1}>
+      **11h30–14h30 | Núcleo energético**
+
+      <caption>Arcanismo — CD 17</caption>
+      2d20kh1: [16, ~~10~~] + 6 + Orientação [1]
+
+      <title size="lg" color="success">23 — Sucesso</title>
+      Os engenheiros identificam os circuitos deteriorados e restabelecem a alimentação principal dos setores acessíveis.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy dwarven ancient arcane machinery crystalline conduits silver glowing runic energy distribution underground" aspectRatio="4:3" maxWidth="112px"/>
+    <box flex={1} gap={1}>
+      **14h30–17h30 | Distribuição energética**
+
+      <caption>Arcanismo — CD 16</caption>
+      2d20kh1: [~~12~~, 17] + 6 + Orientação [3]
+
+      <title size="lg" color="success">26 — Sucesso</title>
+      As linhas principais são sincronizadas. Diversos construtos adormecidos começam a responder aos comandos administrativos.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy dwarven arcane control room glowing magical runes security constructs ancient underground research facility" aspectRatio="4:3" maxWidth="112px"/>
+    <box flex={1} gap={1}>
+      **17h30–20h00 | Segurança e monitoramento**
+
+      <caption>Arcanismo — CD 17</caption>
+      2d20kh1: [~~8~~, 16] + 6 + Orientação [3]
+
+      <title size="lg" color="success">25 — Sucesso</title>
+      Os dispositivos de segurança conectados reconhecem a autoridade do Guardião. Setores ainda não examinados permanecem isolados.
+    </box>
+  </row>
+</box>
+
+## Dia 42 — 10h00 | Salão dos Seis Caminhos
+
+Após jantar e dormir em seus aposentos, você retorna ao refeitório para tomar seu café.
+
+— Bom dia, Guardião. Os trabalhos noturnos apresentaram resultados satisfatórios — informa o Sistema Central.
+
+### Progresso da infraestrutura de Baraz-Khaz
+
+<card gap={3}>
+  <row justify="end" gap={3}>
+    <row gap={1}><box size="9px" background="#929AA4" radius="sm"/><caption>Inicial</caption></row>
+    <row gap={1}><box size="9px" background="#37946B" radius="sm"/><caption>Atual</caption></row>
+  </row>
+  {#each [{n:"Energia",a:38,b:100},{n:"Distribuição energética",a:42,b:91},{n:"Comunicação",a:100,b:100},{n:"Integridade estrutural",a:92,b:94},{n:"Monitoramento",a:64,b:90},{n:"Segurança",a:72,b:94},{n:"Preservação dos arquivos",a:96,b:97},{n:"Laboratórios",a:28,b:42},{n:"Oficinas de encantamento",a:24,b:36}] as s}
+    <box gap={1}>
+      <row>
+        <text size="sm">{s.n}</text>
+        <spacer/>
+        <text size="sm" tabularNums={true}>{s.a}% → **{s.b}%**</text>
+      </row>
+      <box height={2} radius="full" background="surface-tertiary" clip={true}>
+        <box height="100%" width={`${s.a}%`} background="#929AA4"/>
+      </box>
+      <box height={2} radius="full" background="surface-tertiary" clip={true}>
+        <box height="100%" width={`${s.b}%`} background="#37946B"/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+### Recuperação dos construtos originais
+
+<card gap={3}>
+  <caption>Baraz-Khaz</caption>
+  <title size="2xl">248 / 432 operacionais</title>
+  <text color="success" size="sm">+160 unidades recuperadas</text>
+  <box direction="row" height={4} radius="full" clip={true} gap={0}>
+    <box background="#37946B" width="57.41%"/>
+    <box background="#C49A43" width="26.85%"/>
+    <box background="#858585" width="15.74%"/>
+  </box>
+  {#each [{n:"Operacionais",v:248,c:"#37946B"},{n:"Inativos com resposta",v:116,c:"#C49A43"},{n:"Incomunicáveis",v:68,c:"#858585"}] as s}
+    <row>
+      <box size="10px" background={s.c} radius="sm"/>
+      {s.n}
+      <spacer/>
+      **{s.v}**
+    </row>
+  {/each}
+  <divider/>
+  <caption>Equipe temporária de Khaz-Vardun</caption>
+  **36 unidades adicionais**
+</card>
+
+## Relatório dos demais territórios
+
+Durante o mesmo período, Khaz-Vardun fabricou outras 24 unidades, distribuídas conforme as prioridades civis estabelecidas.
+
+| Território | Anterior | Atual |
+|---|---:|---:|
+| Salão | 99 | 105 |
+| Oficina | 378 | 384 |
+| Mina | 408 | 414 |
+| Vale | 518 | 524 |
+| Lança | 752 | 752 |
+| Saber | 124 | 284 |
+| Escolta | 20 | 20 |
+| **Total** | **2.299** | **2.483** |
+
+## Ocorrência que exige sua atenção
+
+— Guardião, durante a recuperação do monitoramento, identificamos três setores que não respondem adequadamente ao Sistema Administrativo.
+
+| Setor | Ocorrência |
+|---|---|
+| Arquivo histórico restrito | Bloqueio administrativo local |
+| Laboratório arcano inferior | Oscilações de energia |
+| Cofre de artefatos | Dispositivos de segurança sem comunicação |
+
+— Recomendo manter esses setores isolados até que possamos examiná-los pessoalmente. As demais equipes continuarão os trabalhos normalmente.
+
+A busca por platina e a conciliação dos estoques continuam em andamento, sem resultado conclusivo comunicado.
+
+<card gap={2}>
+  <title size="md">Eron River — Estado atual</title>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Pontos de vida</caption>
+      <title size="xl">39/39</title>
+    </grid-item>
+    <grid-item>
+      <caption>Classe de armadura</caption>
+      <title size="xl">16</title>
+    </grid-item>
+    <grid-item>
+      <caption>Espaços de magia</caption>
+      <title size="lg">2/2</title>
+    </grid-item>
+    <grid-item>
+      <caption>Inspiração Heroica</caption>
+      <text color="success">Disponível</text>
+    </grid-item>
+  </grid>
+  <divider/>
+  <caption>Experiência pela recuperação do núcleo e dos sistemas conectados</caption>
+  <text color="success">+75 XP</text>
+  **3.375 / 6.500 XP** (saldo provisório)
+  <box height={2} radius="full" background="surface-tertiary" clip={true}>
+    <box width="51.92%" height="100%" background="#C39A43"/>
+  </box>
+</card>
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 42, 10h00.
+- **NPCs Presentes e Relação:** Sistema Central, UM-019 e escolta.
+- **Linha de Missão Ativa:** Recuperação integral de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Núcleo energético recuperado, 160 construtos originais restaurados, 24 novos construtos fabricados e três setores anômalos identificados.
+- **Condições do Jogador:** Descanso longo concluído, recursos completos e nenhuma condição negativa.
