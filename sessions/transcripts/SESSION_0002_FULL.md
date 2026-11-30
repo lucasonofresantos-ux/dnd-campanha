@@ -5477,3 +5477,77 @@ Vou comer dormir e quando acordar vou para o café da manhã
 ## [1115] MESTRE — REGISTRO ESTRUTURADO, ÍNTEGRA PENDENTE
 
 Dia40 01h30 refeição e repouso no Salão; 10h00 descanso longo concluído e café. Censo operacional atual por território: Salão93, Oficina408, Mina402, Vale508, Lança752, escolta20, total2183; meta3362, diferença1179. Retorno36 técnicos e transferência16 especialistas da Lança à escolta concluídos; 16 sentinelas anteriores ao Salão. Funções na ordem Salão/Oficina/Mina/Vale/Lança: administração21/0/0/0/48; limpeza9/12/6/12/0; manutenção12/118/72/114/128; engenharia6/24/12/12/48; industrial0/156/0/0/0; extração0/0/160/0/0; transporte0/48/80/64/112; agricultura0/0/0/128/0; pecuária0/0/0/52/0; irrigação0/0/0/32/0; processamento0/0/0/24/0; monitoramento0/0/16/20/0; armamentos0/0/0/0/64; médico0/0/0/0/32; sentinelas45/50/56/50/240; pesado0/0/0/0/80. Escolta8 guardiões,4 bastiões,4 artilheiros,4 sentinelas. Total militar corrigido541 =445 sentinelas+16 guardiões+32 bastiões+24 artilheiros+24 colossos. Minério bruto kg ferro214000,cobre46000,estanho21000,carvão248000,prata7200,aurífero3600,mithral960,adamantina184,cristais1480. Metais beneficiados disponíveis kg ferro24800,aço18600,cobre6400,bronze4800,estanho1800,prata420,ouro186,mithral312,adamantina64; inclui lingotes militares, não inclui reserva armadura. Gemas quantidade/valor unitário PO: ágata320/10,jaspe180/50,quartzo240/50,ônix96/50,ametista84/100,granada62/100,água-marinha24/500,topázio18/500,esmeralda12/1000,safira8/1000,rubi6/5000,diamante4/5000; total1144,134600PO estimados, inclui40 gemas militares. Alimentos kg trigo3840,cevada2460,aveia1920,centeio1280,feijão840,ervilha620,lentilha460,hortaliças2140,frutas1680,frutas secas320,carne186,peixe124,queijo48,mel96; soma correta16014. Rebanhos manejo/selvagens observados bovinos32/186,ovinos84/312,caprinos46/164,suínos18/92,aves126/380; totais306/1134. Produção diária leite84L,ovos72,queijo6kg,manteiga2kg,hortaliças120kg,frutas95kg,peixes12kg,mel2kg. Área manejada agricultura96ha,pasto74ha,pomar48ha,218ha. Seis engenheiros destinados à contenção e seis unidades leves destinadas às mudas (incluídas no censo, não acréscimos); cercamentos em andamento, limpeza mobilizada, armadura em fabricação, manto sem projeto. Nenhum alerta urgente. Caminhos Saber e Porto selados. Inventários atuais adjudicados pelo Mestre como censo narrativo novo, não prova de fabricação individual histórica; saldo de avariados/incomunicáveis do Vale e origem de cada incremento ainda precisam conciliação. Sem rolagem, 39/39PV CA16 XP3300 provisórios, descanso longo. Registro estruturado não substitui íntegra.
+
+
+## [1116] JOGADOR
+
+- Obrigado pelo café estava ótimo
+- Concordo com os administradores eles tem autonomia e agradeço a eles, hoje quero que dê um pulso e tente a comunicação com o caminho do saber, eu vou para a mina ver meus amigos agora
+
+## [1117] MESTRE
+
+— Fico satisfeito que tenha apreciado a refeição, Guardião — responde UM-019, recolhendo os pratos.
+
+O Sistema Central transmite seus agradecimentos aos administradores e reafirma a autonomia concedida a cada território.
+
+— Iniciarei o pulso de diagnóstico em Baraz-Khaz. Manterei o Caminho selado e tentarei estabelecer comunicação antes de qualquer procedimento de abertura.
+
+## Dia 40 — 10h20 | Karak-Mith, Caminho da Mina
+
+Você atravessa o Caminho acompanhado de sua nova escolta. Ao chegar à Mina, encontra os construtos transportando minério pelas galerias e realizando inspeções periódicas nos mecanismos de extração.
+
+A atividade é organizada, sem a intensidade excessiva das primeiras jornadas de recuperação. Nas proximidades da passagem elemental, Gharum percebe sua chegada.
+
+— Eron! Finalmente! Pensei que aquelas máquinas de ferro tivessem roubado todo o seu tempo!
+
+Uma risada profunda reverbera pelas paredes. Thar'Gorun aproxima-se logo depois.
+
+— É bom vê-lo, meu amigo. Venha, queremos lhe mostrar algo que encontramos nas galerias profundas.
+
+<row align="start">
+  <AsyncImage query="fantasy earth elemental massive ancient stone humanoid friendly glowing amber crystals underground dwarven mine" aspectRatio="3:4" maxWidth="120px"/>
+  <box flex={1} gap={1}>
+    **Thar'Gorun**
+
+    — Os novos engenheiros estão aprendendo rapidamente. Já compreenderam que os veios possuem ritmos próprios de regeneração. Trabalhar com eles será mais fácil do que imaginávamos.
+  </box>
+</row>
+
+Gharum aponta para uma galeria que desce em direção aos setores profundos.
+
+— Encontramos cristais crescendo diretamente sobre uma formação de mithral. Nunca vi uma combinação exatamente assim. Venha conhecer, quando quiser.
+
+Nesse momento, o comunicador do Sistema Central emite um sinal breve.
+
+## Comunicação de Baraz-Khaz
+
+— Guardião, recebemos resposta ao pulso.
+
+| Diagnóstico preliminar | Resultado |
+|---|---|
+| Caminho | Selado |
+| Núcleo energético | Sinal detectado |
+| Comunicação administrativa | Parcial |
+| Autenticação do Guardião | Reconhecida |
+| Segurança interna | Não confirmada |
+
+Uma transmissão fragmentada chega do Caminho do Saber:
+
+— ... autoridade do Guardião reconhecida... núcleo de preservação ativo... arquivos protegidos... solicitando restabelecimento da comunicação...
+
+— Manterei o diagnóstico remoto enquanto estiver visitando seus aliados. Nenhuma abertura será realizada sem sua autorização.
+
+Gharum inclina a cabeça.
+
+— Mais um dos antigos Caminhos despertando? Parece que você ainda terá muito trabalho, meu amigo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, proximidades da passagem elemental, Dia 40, 10h20.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, amigos e aliados; escolta especializada; Sistema Central em comunicação remota.
+- **Linha de Missão Ativa:** Visita aos elementais e diagnóstico de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Autonomia administrativa reafirmada; formação cristalina sobre mithral relatada; primeira resposta parcial do Caminho do Saber.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Resposta remota e descoberta mineral adjudicadas pelo Mestre; propriedades dos cristais desconhecidas. Caminho do Saber continua selado.
