@@ -337,3 +337,5 @@
 - [1484–1485] Dia52 12h25–14h50. Sessão 0002, ERON-RIVER-ASTERION-001. Prateleiras reparadas; Conselho defere posse provisória e reserva sobre terras públicas disponíveis do Veyra, e levantamento; aquisição definitiva pendente. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1486–1487] Dia52 14h55. Sessão 0002, ERON-RIVER-ASTERION-001. Rodada de cervejas e Percepção 12 no salão; conta pendente. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1488–1489] Dia52 15h00. Sessão 0002, ERON-RIVER-ASTERION-001. Intenção de solicitar guarda à Iria; auditoria da rolagem anterior. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
