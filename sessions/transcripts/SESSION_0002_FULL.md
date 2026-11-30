@@ -15627,3 +15627,47 @@ Ele toma um gole de cerveja.
 - **Crédito na Intendência:** 470 PO.
 
 **Horário da reunião do Conselho:** 14h00.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+A composição da equipe e o planejamento preliminar foram definidos pelo Mestre. Nenhuma rolagem, despesa adicional ou alteração de XP. A autorização do Conselho permanece pendente.
+
+## [1478] JOGADOR
+
+- Para mim oque achar melhor mas seria bom acompanhar para saber onde passa as divisas e conhecer melhor a área, só por favor não me faz um daqueles mapas que vimos na intendência ou o que comprei como relíquia, deveria ser crime fazer uma merda daquela
+
+## [1479] MESTRE
+
+### Dia 52 — 12h15 | Estalagem de Alda
+
+Ed começa a rir, quase se engasgando com a cerveja.
+
+— Se eu entregar um mapa daqueles, autorizo você a quebrar meus instrumentos na minha cabeça! Aquele sujeito da Intendência conseguiu desenhar um rio atravessando um divisor de águas. Ainda estou tentando entender como.
+
+Ele abre uma folha de pergaminho e aponta para suas anotações.
+
+— Faremos algo decente, meu amigo. Norte geográfico, escala, coordenadas locais, curvas de nível, distâncias, ângulos, identificação dos marcos e descrição das confrontações. Também registraremos as medições originais e verificaremos o fechamento do perímetro. Não quero depender apenas do desenho para reconstruir os limites daqui a cinquenta anos.
+
+Ed termina de comer.
+
+— Sua presença será especialmente útil durante a identificação das divisas. Sugiro sairmos amanhã às seis da manhã, caso recebamos a autorização. Podemos acompanhar juntos os primeiros trabalhos e depois você decide quando sua presença é necessária.
+
+Alda, recolhendo uma tigela da mesa ao lado, comenta:
+
+— Dois homens discutindo como desenhar uma montanha. Pelo menos um deles já cortou minha lenha hoje.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 12h15.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — amigo e cartógrafo contratado.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Padrão técnico do levantamento discutido; interesse de Eron em acompanhar os trabalhos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 206 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Reunião do Conselho:** 14h00.
+- **Tarefa pendente:** Consertar as duas prateleiras de Alda.
