@@ -594,3 +594,11 @@ day40_valley_meeting:
   escort: 20
   new_agreements: []
   baraz_khaz_path: sealed
+
+day40_allied_visits:
+  time: "11h15"
+  scene: "Margem do reservatório de Barak-Zirak"
+  reciprocal_visits_authorized: true
+  knowledge_exchange: ["Fertilidade do solo", "Águas subterrâneas"]
+  lunch_invitation: pending
+  baraz_khaz_path: sealed
