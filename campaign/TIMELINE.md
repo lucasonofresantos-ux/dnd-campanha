@@ -822,3 +822,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 04h10 — Salão:** Eron acondiciona caça na Bolsa Porta-Tudo (78 kg adicionais estimados), toma café e consulta sensores exteriores; nenhuma ameaça detectada na cobertura. Saída aguarda Furtividade. Auditoria: execução da rolagem de caça do turno 1325 não comprovada; narrativa preservada. Turnos 1326–1327.
+
+
+- **Dia 51, 04h12–06h50:** Eron pede ao Sistema que avise os aliados quando disponíveis. Sai de Veyra discretamente e chega ao Pouso das Três Fontes, 27 dias após sua partida anterior. Dados naturais do jogador: Furtividade19+9=28, Sobrevivência20+5=25, Percepção18+7=25. Sem vigias ou seguidores identificados, entrada selada e camuflada, nenhuma trilha identificável até ela. Carga intacta. Turnos 1328–1329.
