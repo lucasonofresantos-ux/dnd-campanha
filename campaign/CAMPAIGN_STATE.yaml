@@ -1360,3 +1360,35 @@ day41_baraz_khaz_energized:
   spell_slots_level_1: 2
   heroic_inspiration_available: true
   xp_provisional: 3300
+
+
+day41_baraz_khaz_remote_report:
+  time: "10h45"
+  scene: "Entrada de Baraz-Khaz, Salão dos Seis Caminhos"
+  synchronization_authorized: true
+  administrative_communication: complete
+  guardian_authenticated: true
+  infrastructure_percent: {archive_preservation: 96, structure: 92, energy: 38, communication: 100, energy_distribution: 42, monitoring: 64, security: 72, laboratories: 28, enchanting_workshops: 24}
+  registered_facilities: {great_library: 1, specialized_archives: 8, arcane_labs: 12, alchemical_labs: 8, enchanting_workshops: 6, runic_workshops: 6, teaching_centers: 4, elemental_research_centers: 3, observatories: 2, healing_centers: 2, artifact_vaults: 4, medicinal_gardens: 3}
+  constructs_original: 432
+  constructs_status: {operational: 88, inactive_responding: 276, unresponsive: 68}
+  original_specializations: {archivists: 72, arcane_research: 48, alchemy: 36, enchanting: 36, runes: 36, engineering: 24, medical: 24, maintenance: 60, logistics: 24, cleaning: 24, sentinels: 48}
+  archive_index: ["Crônicas", "Engenharia rúnica e elemental", "Projetos de construtos e encantamentos", "Grimórios e pesquisas arcanas", "Alquimia, medicina e botânica", "Conselho dos Seis", "Documentação técnica dos Caminhos", "Verificações rúnicas anteriores ao Grande Selamento"]
+  pre_sealing_report_content: not_accessed
+  missing_dun_khazar_report_identified: false
+  hostilities_reported: none
+  internal_security_verified: false
+  passage_integrity_verified: false
+  reception_activation_authorized: false
+  transit_authorized: false
+  recovered_territory_census: 2211
+  baraz_khaz_constructs_in_recovered_census: false
+  inventory_audit_and_platinum_search: pending
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: true
+  xp_provisional: 3300
+  adjudication: "Relatório remoto narrativo novo, homebrew do cenário, não inspeção física; sem rolagem ou novos benefícios mecânicos."

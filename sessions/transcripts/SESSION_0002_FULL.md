@@ -7971,3 +7971,136 @@ A grande porta permanece fechada diante de você.
 - **Linha de Missão Ativa:** Recuperação do Caminho do Saber.
 - **Eventos Cruciais Ocorridos:** Auditoria de inventários e fabricação solicitada; busca por platina ordenada; circuitos de diagnóstico e comunicação de Baraz-Khaz energizados.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível.
+
+
+## [1218] JOGADOR
+
+- Pode fazer e peça o relatório de lá
+
+## [1219] MESTRE
+
+## Dia 41 — 10h45 | Entrada de Baraz-Khaz
+
+— Autorização recebida, Guardião. Iniciando sincronização administrativa. Bloqueio de trânsito mantido.
+
+As runas da porta pulsam sucessivamente. Durante quinze minutos, sequências de informações atravessam o terminal até que a voz do outro lado se torna perfeitamente compreensível.
+
+— Salão dos Seis Caminhos, aqui é o Sistema Administrativo de Baraz-Khaz. Autoridade do Guardião reconhecida. Comunicação restabelecida. Aguardamos instruções.
+
+O Sistema Central solicita um relatório completo das instalações.
+
+## 1. Diagnóstico da infraestrutura
+
+<card gap={3}>
+  {#each [{n:"Preservação dos arquivos",v:96},{n:"Integridade estrutural",v:92},{n:"Energia",v:38},{n:"Comunicação administrativa",v:100},{n:"Distribuição energética interna",v:42},{n:"Monitoramento interno",v:64},{n:"Sistemas de segurança",v:72},{n:"Laboratórios",v:28},{n:"Oficinas de encantamento",v:24}] as a}
+    <box gap={1}>
+      <row>
+        <text size="sm">{a.n}</text>
+        <spacer/>
+        **{a.v}%**
+      </row>
+      <box height={2} radius="full" background="surface-tertiary" clip={true}>
+        <box height="100%" width={`${a.v}%`} background={a.v>=90?"#36966C":a.v>=50?"#BC994F":"#B96146"} radius="full"/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <row>
+    **Trânsito pelo Caminho**
+    <spacer/>
+    <icon name="lock" color="warning"/> Bloqueado
+  </row>
+</card>
+
+## 2. Instalações identificadas
+
+O terminal transmite os registros cadastrais do território.
+
+| Instalação | Quantidade registrada |
+|---|---:|
+| Grande Biblioteca | 1 |
+| Arquivos especializados | 8 |
+| Laboratórios arcanos | 12 |
+| Laboratórios alquímicos | 8 |
+| Oficinas de encantamento | 6 |
+| Oficinas de inscrição rúnica | 6 |
+| Centros de ensino | 4 |
+| Centros de pesquisa elemental | 3 |
+| Observatórios | 2 |
+| Centros de cura | 2 |
+| Cofres de artefatos | 4 |
+| Jardins de plantas medicinais | 3 |
+
+— O conteúdo das instalações ainda não foi inventariado. Os sistemas de preservação permaneceram funcionando em regime reduzido durante o isolamento.
+
+## 3. Construtos de Baraz-Khaz
+
+<card gap={3}>
+  <caption>Efetivo original registrado</caption>
+  <title size="2xl">432 unidades</title>
+  <row gap={1}>
+    <box background="#35956B" height={3} width="20.37%" radius="sm"/>
+    <box background="#C29A4E" height={3} width="63.89%" radius="sm"/>
+    <box background="#A45F52" height={3} width="15.74%" radius="sm"/>
+  </row>
+  {#each [{n:"Operacionais",v:88,c:"#35956B"},{n:"Inativos com resposta",v:276,c:"#C29A4E"},{n:"Sem comunicação",v:68,c:"#A45F52"}] as a}
+    <row>
+      <box size="10px" radius="sm" background={a.c}/>
+      {a.n}
+      <spacer/>
+      **{a.v}**
+    </row>
+  {/each}
+</card>
+
+| Especialização | Efetivo original |
+|---|---:|
+| Bibliotecários e arquivistas | 72 |
+| Pesquisadores arcanos | 48 |
+| Alquimistas | 36 |
+| Encantadores | 36 |
+| Especialistas em runas | 36 |
+| Engenheiros especializados | 24 |
+| Unidades médicas | 24 |
+| Manutenção | 60 |
+| Logística | 24 |
+| Limpeza | 24 |
+| Sentinelas | 48 |
+| **Total** | **432** |
+
+Essas unidades ainda não foram incorporadas ao efetivo geral dos territórios recuperados.
+
+## 4. Arquivos históricos
+
+— Guardião, localizamos no índice remoto as seguintes categorias documentais:
+
+- Crônicas históricas de Thûn-Khazad.
+- Tratados de engenharia rúnica e elemental.
+- Projetos de construtos e encantamentos.
+- Grimórios e pesquisas arcanas.
+- Tratados de alquimia, medicina e botânica.
+- Registros administrativos do Conselho dos Seis.
+- Documentação técnica dos Caminhos.
+- Registros relativos às últimas verificações rúnicas anteriores ao Grande Selamento.
+
+O Sistema Central interrompe brevemente a apresentação.
+
+— Guardião, esta última categoria pode conter o relatório mencionado nos documentos de Dun-Khazâr. Entretanto, o índice não permite consultar seu conteúdo integral remotamente.
+
+## 5. Condições de acesso
+
+— Nenhuma hostilidade foi comunicada pelas unidades operacionais de Baraz-Khaz. Contudo, existem setores sem monitoramento, e não podemos garantir a segurança de todas as instalações.
+
+— Recomendo solicitar o diagnóstico da integridade da passagem, ativar a recepção interna e confirmar a segurança do ponto de chegada. Podemos realizar esses procedimentos mantendo o trânsito bloqueado.
+
+A porta permanece fechada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Entrada de Baraz-Khaz, Salão dos Seis Caminhos, Dia 41, 10h45.
+- **NPCs Presentes e Relação:** Sistema Central, Sistema Administrativo de Baraz-Khaz e escolta de vinte construtos.
+- **Linha de Missão Ativa:** Recuperação do Caminho do Saber.
+- **Eventos Cruciais Ocorridos:** Comunicação administrativa restabelecida; relatório preliminar recebido; 432 construtos registrados; localização de referências documentais sobre verificações anteriores ao Grande Selamento.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível | XP 3.300/6.500 provisórios.
