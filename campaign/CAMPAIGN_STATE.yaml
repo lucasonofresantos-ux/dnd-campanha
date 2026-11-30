@@ -3333,3 +3333,11 @@ day51_evening_ale_with_ed:
   xp_provisional: 3950
   last_saved_turn: 1427
   transcription_commit: "dc5eb76f5f447a0078d1685733539e42dbc68926"
+
+
+day51_evening_scene_resumed:
+  time: "18h10"
+  scene: "Estalagem de Alda"
+  status: "Retomada sem avanço temporal; cervejas ainda não pagas; Alda aguarda resposta. Nenhuma rolagem nova."
+  last_saved_turn: 1429
+  transcription_commit: "ba44ea3774d3d11292ada54501d5978204978528"
