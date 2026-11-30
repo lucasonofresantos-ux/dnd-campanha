@@ -401,3 +401,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [1481] Dia52 12h20. Ed concorda com medição angular, trigonometria e controle de fechamento. Almoço encerrado; Alda convida Eron a examinar prateleiras. Conselho pendente; sem gasto ou rolagem.
 
 - [1483] Dia52 12h25. Eron adianta 30 PO territoriais a Alda para alimentação/hospedagem da equipe (crédito integral disponível, caixa territorial 176 PO); Ed sai. Duas prateleiras danificadas mostradas, reparo pendente. Conselho às 14h. Sem XP ou rolagem.
+
+- [1485] Dia52 12h25–14h50. Prateleiras reparadas com Consertar e ferramentas. Conselho defere posse provisória das terras públicas disponíveis do Monte Veyra, reserva e levantamento, prazo inicial 120 dias prorrogável, preservados direitos anteriores; extensão à serra condicionada, domínio definitivo e direitos de exploração pendentes. Ed prevê partida Dia53 06h. Sem nova despesa, XP ou rolagem.
