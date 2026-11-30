@@ -796,3 +796,33 @@ day40_observation_post_iv:
   platform_entered: false
   other_posts_confirmed: false
   prior_inscription_roll_audit: "Não verificada; tradução canônica preservada"
+
+day40_observation_post_iv_explored:
+  time: "15h55"
+  scene: "Posto de Observação IV, plataforma seca"
+  guide_location: "Morada de Ssyraeth"
+  checks:
+    investigation: {face: 9, modifier: 6, guidance: 1, total: 16, dc: 14, success: true}
+    arcana: {face: 20, modifier: 6, guidance: 4, total: 30, dc: 15, success: true}
+  roll_script_blob: d35af70119bf684ea055619bb10678a1c4b03bbb
+  roll_execution: "container.exec, Python, hash conferido"
+  prior_perception_audit: "Não verificada; chegada ao posto preservada"
+  terminal_auxiliary_power: restored
+  central_connection: unavailable
+  inventory:
+    pressure_sensors: {total: 12, functional: 8}
+    temperature_sensors: {total: 8, functional: 6}
+    mineral_analyzers: {total: 4, functional: 2}
+    flow_meters: {total: 6, functional: 4}
+    analysis_benches: 2
+    sample_containers: {total: 36, intact: 30}
+    tool_sets: 3
+    recording_crystals: {total: 8, readable: 6}
+    administrative_terminals: 1
+  historical_posts: {I: "Rio principal", II: "Áreas agrícolas", III: "Margem oposta do reservatório", IV: "Nascentes profundas, visitado", V: "Galerias inferiores, localização exata desconhecida"}
+  historical_anomalies: "Variações incomuns de temperatura e pressão; relação com Selamento não demonstrada."
+  other_posts_current_status: unknown
+  samples_or_items_removed: false
+  hp: 39
+  spell_slots_level_1: 2
+  baraz_khaz_path: sealed
