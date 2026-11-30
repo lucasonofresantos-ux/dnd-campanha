@@ -391,3 +391,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [542] Dia12 17h17. Eron confirma que não perguntou sobre a origem/data da dívida e oferece verificar. Iria pede ouvir Tavin sem antecipar registro anterior, colher data, motivo, palavras e eventuais testemunhas. Sugere depósito de Neral e Lessa; paradeiro não confirmado. Eron permanece no posto.
 
 - [1473] Dia52 10h35. Eron chega à estalagem de Alda e oferece ajuda. Alda indica lenha, batatas e duas prateleiras. Tarefa não escolhida; sem gasto ou rolagem. Conselho pendente.
+
+- [1475] Dia52 10h35–12h00. Eron corta lenha e descasca batatas; Alda oferece cerveja e almoço sem cobrança, consumo não confirmado. Ed chega às 12h e propõe conversar sobre preparativos. Prateleiras por consertar. Nenhuma rolagem, despesa ou XP.
