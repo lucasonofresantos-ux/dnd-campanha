@@ -925,3 +925,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 51, 12h20:** Harlan e Eron acertam encontro no armazém no Dia 52 às 7h, para avaliação do primeiro lote. Ed calcula cenário hipotético de 8.856 PO líquidos para aquisição, taxas e licenças após venda de 10.000 PO, comissão, saldo contratual e transporte estimado. Titularidade e custos reais pendentes; nenhuma venda ou contratação de transporte realizada. Turnos 1394–1395.
 
 - **Dia 51, 12h21–12h30:** Eron antecipa encontro com Harlan para Dia 52 às 6h, levando ouro para avaliação. Ed ressalva possíveis direitos preexistentes de acesso associados a concessões minerais, ainda não verificados. Eron termina almoço e segue com Ed ao posto da guarda; Iria os recebe. Turnos 1396–1397.
+
+- **Dia 51, 12h34:** Eron apresenta a Iria o objetivo de adquirir toda a serra e Monte Veyra; Ed esclarece escopo documental. Iria indica Intendência e oferece carta de apresentação e auxílio na consulta de ocorrências, ainda não realizados. Pergunta a motivação de Eron. Turnos 1398–1399.
