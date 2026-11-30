@@ -8439,3 +8439,179 @@ A busca por platina e a conciliação dos estoques continuam em andamento, sem r
 - **Linha de Missão Ativa:** Recuperação integral de Baraz-Khaz.
 - **Eventos Cruciais Ocorridos:** Núcleo energético recuperado, 160 construtos originais restaurados, 24 novos construtos fabricados e três setores anômalos identificados.
 - **Condições do Jogador:** Descanso longo concluído, recursos completos e nenhuma condição negativa.
+
+
+## [1224] JOGADOR
+
+- Vamos voltar a rotina
+
+Aqui repito como ontem role e use oque precisar
+
+## [1225] MESTRE
+
+## Dia 42 — 10h20 | Baraz-Khaz
+
+Você retorna ao Caminho do Saber e reúne os engenheiros junto ao terminal administrativo. As equipes de manutenção continuam restaurando os construtos originais, enquanto você se dedica aos três setores que permanecem isolados.
+
+— Guardião, manteremos os procedimentos de segurança adotados nos demais territórios.
+
+## 1. Arquivo histórico restrito — 10h30–12h00
+
+**Investigação — CD 16**
+
+<card gap={1}>
+  <caption>Vantagem pelo auxílio dos especialistas e Orientação</caption>
+  <row align="center">
+    <box border radius="md" padding={3}>
+      <caption>d20</caption>
+      <title size="xl">14</title>
+    </box>
+    <box border radius="md" padding={3}>
+      <caption>Descartado</caption>
+      <title size="xl" color="secondary">9</title>
+    </box>
+    <title size="lg">+ 6 + 4 =</title>
+    <box flex={1} align="center">
+      <title size="2xl" color="success">24</title>
+      <text color="success" weight="medium">Sucesso</text>
+    </box>
+  </row>
+</card>
+
+Você identifica uma restrição administrativa que permaneceu ativa desde o isolamento. Com a autenticação de sua autoridade, o acesso ao arquivo é restabelecido.
+
+Entre os documentos catalogados, encontra referências às verificações rúnicas anteriores ao Grande Selamento. A leitura integral desses documentos ainda está pendente.
+
+## 2. Laboratório arcano inferior — 13h00–16h30
+
+**Arcanismo — CD 17**
+
+- 2d20kh1 [4, ~~2~~] + 6 + Orientação [4] = **14 — Falha.**
+- Inspiração Heroica utilizada: dado 4 substituído por 3.
+- Novo resultado: 3 + 6 + 4 = **13 — Falha.**
+
+Um dos circuitos apresenta instabilidade mesmo após a substituição de componentes. Você e os engenheiros conseguem manter a alimentação isolada, evitando que a oscilação se propague aos demais setores.
+
+Será necessário desmontar e examinar o distribuidor rúnico antes de tentar novamente.
+
+## 3. Cofre de artefatos — 16h30–19h40
+
+**Arcanismo — CD 16**
+
+2d20kh1 [~~4~~, 5] + 6 + Orientação [4] = **15 — Falha.**
+
+O mecanismo de segurança não aceita a autenticação remota. Os engenheiros identificam a necessidade de acessar um terminal secundário de controle.
+
+O cofre permanece fechado, sem danos.
+
+---
+
+## Dia 43 — 10h00 | Café da manhã
+
+Após jantar, repousar e completar seu descanso longo, você recebe os novos relatórios do Sistema Central.
+
+### Infraestrutura de Baraz-Khaz
+
+<card gap={3}>
+  {#each [{n:"Energia",a:100,b:100},{n:"Distribuição energética",a:91,b:95},{n:"Comunicação",a:100,b:100},{n:"Integridade estrutural",a:94,b:97},{n:"Monitoramento",a:90,b:96},{n:"Segurança",a:94,b:96},{n:"Preservação dos arquivos",a:97,b:99},{n:"Laboratórios",a:42,b:58},{n:"Oficinas de encantamento",a:36,b:54}] as s}
+    <box gap={1}>
+      <row>
+        <text size="sm">{s.n}</text>
+        <spacer/>
+        <text tabularNums={true} size="sm">{s.a}% → **{s.b}%**</text>
+      </row>
+      <box height={2} radius="full" background="surface-tertiary" clip={true}>
+        <box height="100%" width={`${s.b}%`} background="#37946B"/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+### Construtos originais do Saber
+
+<card gap={3}>
+  <caption>Recuperação do efetivo original</caption>
+  <title size="2xl">324 / 432</title>
+  <text color="success" size="sm">+76 unidades restauradas</text>
+  <box direction="row" height={4} radius="full" clip={true} gap={0}>
+    <box width="75%" background="#37946B"/>
+    <box width="9.26%" background="#C49A43"/>
+    <box width="15.74%" background="#858585"/>
+  </box>
+  {#each [{n:"Operacionais",v:324,c:"#37946B"},{n:"Inativos com resposta",v:40,c:"#C49A43"},{n:"Incomunicáveis",v:68,c:"#858585"}] as s}
+    <row>
+      <box size="10px" radius="sm" background={s.c}/>
+      {s.n}
+      <spacer/>
+      **{s.v}**
+    </row>
+  {/each}
+  <divider/>
+  <caption>Reforços temporários da Oficina</caption>
+  **36 unidades**
+</card>
+
+### Efetivo geral de Thûn-Khazad
+
+| Território | Dia 42 | Dia 43 |
+|---|---:|---:|
+| Salão | 105 | 111 |
+| Oficina | 384 | 390 |
+| Mina | 414 | 420 |
+| Vale | 524 | 530 |
+| Lança | 752 | 752 |
+| Saber | 284 | 360 |
+| Escolta | 20 | 20 |
+| **Total** | **2.483** | **2.583** |
+
+Foram fabricados outros 24 construtos e restaurados 76 originais do Saber. A expansão civil permanece prioritária.
+
+### Pesquisa de platina
+
+— Guardião, Karak-Mith informa que não encontrou platina beneficiada nos estoques catalogados. Existem amostras minerais que necessitam de análise especializada. Recomenda-se utilizar os laboratórios de Baraz-Khaz assim que estiverem disponíveis.
+
+A presença de jazidas de platina ainda não foi confirmada.
+
+## Estado de Eron River
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Pontos de vida</caption>
+      <title size="xl">39/39</title>
+    </grid-item>
+    <grid-item>
+      <caption>Classe de armadura</caption>
+      <title size="xl">16</title>
+    </grid-item>
+    <grid-item>
+      <caption>Espaços de magia</caption>
+      <title size="lg">2/2</title>
+    </grid-item>
+    <grid-item>
+      <caption>Inspiração Heroica</caption>
+      <text color="success">Recuperada</text>
+    </grid-item>
+  </grid>
+  <divider/>
+  <caption>Experiência — Ladino 2 / Artífice 2</caption>
+  <title size="lg">3.400 / 6.500 XP</title>
+  <box height={3} radius="full" background="surface-tertiary" clip={true}>
+    <box height="100%" width="52.31%" background="#C39A43"/>
+  </box>
+  <text color="success" size="sm">+25 XP pela recuperação do arquivo restrito.</text>
+</card>
+
+— Guardião, podemos prosseguir com os reparos. O arquivo histórico já está disponível para consulta, mas o laboratório inferior e o cofre de artefatos ainda necessitam de intervenção.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 43, 10h00.
+- **NPCs Presentes e Relação:** Sistema Central, UM-019 e escolta.
+- **Linha de Missão Ativa:** Recuperação integral de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Arquivo restrito liberado, 76 construtos restaurados, 24 fabricados e pesquisa preliminar de platina realizada.
+- **Condições do Jogador:** Descanso longo concluído, recursos completos, nenhuma condição negativa.
+
+**Auditoria:** Correção de auditoria: as seis expressões do Dia41 [1223] foram registradas como executadas, mas não houve chamada ao executor naquela interação. Certificação anterior inválida. Preservados os acontecimentos narrados e valores históricos, marcados não verificados; não rerrolar retroativamente. Dia42: sete expressões realmente executadas com script copiado do GitHub e hash Git conferido.

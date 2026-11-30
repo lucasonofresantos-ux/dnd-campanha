@@ -50,3 +50,5 @@ ERON-S0002-SHEEP-001,ERON-RIVER-ASTERION-001,SESSION_0002,12,11:00,Eron River,no
 ERON-S0002-ROAD-001,ERON-RIVER-ASTERION-001,SESSION_0002,23,18:25,Eron River,noncombat_engineering,"Execução e entrega da recuperação da estrada",100,1,100,1650,3,"Base narrativa anterior 1550; diferença de 100 XP em relação ao último CSV ainda requer reconciliação; sem duplicação da obra"
 
 ERON-S0002-SABER-CORE-001,ERON-RIVER-ASTERION-001,SESSION_0002,41,20:00,Eron River,noncombat_environmental_repair,"Recuperação núcleo energético distribuição e segurança conectada de Baraz-Khaz",75,1,75,3375,4,"Três testes bem-sucedidos; Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; base narrativa3300 provisória, auditoria anterior pendente; não premiar novamente os mesmos reparos"
+
+ERON-S0002-SABER-ARCHIVE-001,ERON-RIVER-ASTERION-001,SESSION_0002,42,12:00,Eron River,noncombat_investigation,"Restabelecimento do acesso ao arquivo histórico restrito",25,1,25,3400,4,"Investigação24 CD16; Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; base narrativa3375 provisória, certificação anterior corrigida; não duplicar prêmio pelo acesso"

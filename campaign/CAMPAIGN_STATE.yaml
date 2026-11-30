@@ -1466,3 +1466,41 @@ day42_saber_recovery_checkpoint:
   baraz_khaz_path: open
   thoradin_path: sealed
   adjudication: "Avanços autônomos, fabricação, percentuais, duração, CDs e XP definidos pelo Mestre; consumo de materiais e registros individuais pendentes. Parada diante de anomalias relevantes, não recuperação integral automática. Ilustrações não canônicas."
+
+
+day43_saber_recovery_checkpoint:
+  time: "10h00"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  checks:
+    archive: {skill: Investigation, expression: "2d20kh1+6", faces: [14, 9], kept_index: 0, guidance: 4, total: 24, dc: 16, success: true}
+    lab: {skill: Arcana, expression: "2d20kh1+6", faces: [4, 2], kept_index: 0, guidance: 4, total: 14, dc: 17, success: false}
+    lab_heroic_inspiration: {expression: "1d20", face: 3, replaced: 4, retained_other_face: 2, guidance_retained: 4, total: 13, dc: 17, success: false}
+    vault: {skill: Arcana, expression: "2d20kh1+6", faces: [4, 5], kept_index: 1, guidance: 4, total: 15, dc: 16, success: false}
+  execution: "Sete expressões Python container.exec reais; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido."
+  previous_roll_audit: "Dia41 [1223] seis expressões não executadas; certificação inválida; narrativa preservada e correções anexadas ao CSV."
+  infrastructure_percent: {energy: 100, energy_distribution: 95, communication: 100, structure: 97, monitoring: 96, security: 96, archive_preservation: 99, laboratories: 58, enchanting_workshops: 54}
+  saber_original: {operational: 324, inactive_responding: 40, unresponsive: 68, total: 432}
+  restored_since_previous: 76
+  temporary_workshop_team: 36
+  new_fabrication: {hall: 6, workshop: 6, mine: 6, valley: 6, total: 24}
+  operational_allocated: {hall: 111, workshop: 390, mine: 420, valley: 530, lance: 752, saber: 360, escort: 20, total: 2583}
+  restricted_archive: "Acesso restaurado, referências pré-Selamento catalogadas, conteúdo integral ainda não lido."
+  lower_arcane_lab: "Isolado, desmontar e examinar distribuidor antes de nova tentativa."
+  artifact_vault: "Fechado, terminal secundário necessário."
+  platinum_search: "Nenhuma platina beneficiada nos estoques catalogados; amostras para análise, jazidas não confirmadas."
+  inventory_reconciliation: pending
+  long_rest_finished: "Dia43 10h00"
+  long_rest_eligible_interval: "Dia43 02h00–10h00"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  hit_dice_available: "4d8"
+  tinkers_magic_available: 4
+  heroic_inspiration_available: true
+  conditions: []
+  exhaustion: 0
+  xp_award: 25
+  xp_provisional: 3400
+  baraz_khaz_path: open
+  thoradin_path: sealed
+  adjudication: "CDs, avanços autônomos, produção e XP definidos pelo Mestre; nenhuma conclusão de reparos que falharam; estoques e matrículas pendentes."
