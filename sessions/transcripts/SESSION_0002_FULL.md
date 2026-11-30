@@ -939,3 +939,143 @@ Além das unidades locais, você dispõe das dez sentinelas trazidas de Khaz-Var
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Indicadores mantidos do relatório anterior; prioridades propostas pelo Mestre. Estado YAML e lacunas anteriores pendentes.
+
+## [943–944] PENDÊNCIA DE TRANSCRIÇÃO
+
+Interação do Dia 29, restauração de Karak-Mith. Texto literal não sincronizado neste registro. Auditoria necessária: o turno anterior apresentou resultados de dados como executados em Python, mas não há confirmação de execução disponível no histórico de ferramentas; o commit 61734cf registra alegações de execução, não constitui prova de execução. Resultados e XP narrativos ficam provisórios até resolução.
+
+## [945] JOGADOR
+
+- Ótimo continue todos os trabalhos em kraz vardun e em Karak-Mith e no salão enquanto durmo, vou comer e dormir e amanhã quando acordar vou para o refeitório e me dá o relatório e se as unidades especializadas ficaram prontas e quantos construtors de industrialização ficaram prontos
+
+## [946] MESTRE
+
+— Ordem recebida, Guardião. Os trabalhos continuarão ininterruptamente nos três complexos. As equipes de Karak-Mith permanecerão nos setores autorizados, sem violar as barreiras de contenção.
+
+Você retorna ao Salão dos Seis Caminhos, recebe uma refeição quente, toma banho e segue para seus aposentos.
+
+## Dia 30 — 06h25 | Refeitório do Guardião
+
+Após completar seu descanso longo, você encontra UM-019 preparando seu café da manhã. UM-021 aproxima-se para apresentar os resultados consolidados da noite.
+
+— Bom dia, Guardião. Temos avanços nos três complexos. As primeiras unidades especializadas também foram concluídas.
+
+## 1. Khaz-Vardun — Caminho da Oficina
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Novos construtos industriais</caption>
+      <title size="2xl" color="success">+18</title>
+    </grid-item>
+    <grid-item>
+      <caption>Efetivo industrial atual</caption>
+      <title size="2xl">62</title>
+    </grid-item>
+    <grid-item>
+      <caption>Novos especialistas</caption>
+      <title size="2xl" color="success">8</title>
+    </grid-item>
+    <grid-item>
+      <caption>Novas sentinelas</caption>
+      <title size="2xl" color="success">6</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  **Unidades especializadas fabricadas**
+
+  | Especialidade | Quantidade | Situação |
+  |---|---:|---|
+  | Engenharia rúnica | 2 | Operacionais |
+  | Engenharia estrutural | 2 | Operacionais |
+  | Engenharia industrial | 2 | Operacionais |
+  | Engenharia elemental | 2 | Validação em campo pendente |
+</card>
+
+— As unidades industriais já estão integradas à produção. O efetivo industrial praticamente dobrou desde que o senhor determinou sua expansão. Entretanto, precisamos repor os estoques de matéria-prima para sustentar esse ritmo.
+
+## 2. Karak-Mith — Caminho da Mina
+
+Durante a noite, as equipes continuaram a reativação de construtos em repouso e os reparos que não exigiam sua intervenção direta.
+
+<card gap={3}>
+  {#each [{n:"Distribuição energética",a:100,b:100},{n:"Segurança",a:100,b:100},{n:"Contenção elemental",a:100,b:100},{n:"Integridade estrutural",a:92,b:96},{n:"Drenagem e hidráulica",a:57,b:71},{n:"Ventilação",a:64,b:78},{n:"Equipamentos de extração",a:39,b:39},{n:"Transporte de minério",a:46,b:54},{n:"Arquivos técnicos",a:84,b:87}] as r}
+    <box gap={1}>
+      <row>
+        <text size="sm">{r.n}</text>
+        <spacer/>
+        <text size="sm" color={r.b>r.a?"success":"default"}>{r.a!==r.b?`${r.a}% → ${r.b}%`:`${r.b}%`}</text>
+      </row>
+      <box height={8} radius="full" background="surface-tertiary">
+        <box height={8} radius="full" background={r.b===100?"#368568":"#8794a5"} width={`${r.b}%`}/>
+      </box>
+    </box>
+  {/each}
+  <caption>Indicadores relativos aos setores e mecanismos monitorados.</caption>
+</card>
+
+### Situação dos construtos da Mina
+
+| Condição | Ontem | Hoje |
+|---|---:|---:|
+| Operacionais | 133 | 187 |
+| Em repouso | 91 | 43 |
+| Avariados | 112 | 106 |
+| Sem comunicação | 48 | 48 |
+| **Total** | **384** | **384** |
+
+Foram reativadas 48 unidades e reparadas outras seis. As 30 unidades de reforço de Khaz-Vardun permanecem na Mina.
+
+— Nenhuma extração foi iniciada. Os setores profundos continuam interditados.
+
+## 3. Salão dos Seis Caminhos
+
+| Sistema | Situação |
+|---|---|
+| Infraestrutura monitorada | 100% |
+| Construtos permanentes | 8/8 |
+| Sensores exteriores | Ativos |
+| Acessos exteriores | Bloqueados e camuflados |
+| Presença suspeita detectada | Nenhuma |
+| Caminhos abertos | 2 de 6 |
+
+## 4. Balanço geral de construtos
+
+<card gap={3}>
+  <title size="2xl">455 unidades operacionais</title>
+  {#each [{n:"Khaz-Vardun",v:230,c:"#ad854c"},{n:"Karak-Mith (inclui reforços)",v:217,c:"#648caa"},{n:"Salão dos Seis Caminhos",v:8,c:"#368568"}] as r}
+    <box gap={1}>
+      <row>
+        {r.n}
+        <spacer/>
+        **{r.v}**
+      </row>
+      <box height={14} radius="sm" background="surface-tertiary">
+        <box height={14} radius="sm" background={r.c} width={`${r.v/455*100}%`}/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  <caption>Total de construtos operacionais sob sua autoridade</caption>
+  <title size="xl" color="success">455</title>
+  <caption>Mais 197 unidades locais da Mina ainda não operacionais.</caption>
+</card>
+
+O Sistema Central acrescenta:
+
+— Guardião, recomendo encaminhar as novas unidades de engenharia estrutural, rúnica e elemental para Karak-Mith. Isso permitirá avaliar sua capacidade de executar intervenções complexas sem depender continuamente de sua presença.
+
+— Também podemos iniciar o inventário dos depósitos de minério previamente extraído, sem acessar as galerias interditadas.
+
+— Aguardo suas determinações.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 30, 06h25.
+- **NPCs Presentes e Relação:** UM-019, UM-021 e Sistema Central, cooperativos.
+- **Linha de Missão Ativa:** Recuperação de Karak-Mith e expansão industrial.
+- **Eventos Cruciais Ocorridos:** 18 unidades industriais, oito especialistas e seis sentinelas fabricados; 54 unidades locais da Mina recuperadas.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.400/2.700 XP provisórios | 136 PO, 4 PP e 2 PC.
+
+Produção e reparações noturnas adjudicados pelo Mestre, sem novas rolagens. Duas unidades elementais ainda em validação; 453 unidades plenamente operacionais e duas em validação. Estado YAML e auditoria anterior pendentes. Não há confirmação verificável da execução Python das rolagens do turno anterior; a afirmação anterior de execução não está sustentada e precisa ser auditada.
