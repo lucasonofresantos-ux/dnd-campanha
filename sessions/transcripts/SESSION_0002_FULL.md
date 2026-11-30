@@ -2076,3 +2076,57 @@ Thar'Gorun emite uma risada profunda.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente; aproximadamente 23 horas acordado.
 
 Nenhuma rolagem necessária. Não foi presumida adesão dos demais elementais nem autorização de trânsito irrestrito. Estado YAML e auditoria anterior pendentes.
+
+## [989] JOGADOR
+
+- Quem falou em servos, falo em amizade e aliança, e não dormi ainda por que não queria resolver isso, se estava causando dor era o mínimo que podia fazer
+- Sistema abra a parte profunda por completo agora vou comer e dormir
+- Boa noite ou bom dia não sei direito em que parte estou mas se cuidem e qualquer coisa estou no salão dos 6 só mandar chamar meus amigos
+
+## [990] MESTRE
+
+Thar'Gorun inclina a cabeça.
+
+— Amizade e aliança, então. Que assim seja, Eron River. Cuidaremos destas galerias enquanto estiver ausente.
+
+Gharum emite sua característica risada rochosa.
+
+— Bom descanso, meu amigo. Quando despertar, talvez tenhamos boas notícias sobre os demais.
+
+O Sistema Administrativo responde em anão:
+
+— Autorização recebida, Guardião. Iniciando a abertura integral dos acessos internos às galerias profundas. Os mecanismos de estabilização e contenção planar permanecerão ativos, assim como os bloqueios exteriores.
+
+— As equipes iniciarão a recuperação das galerias e dos construtos localizados. Áreas com risco de desmoronamento permanecerão sinalizadas.
+
+## Dia 32 — 06h00 | Salão dos Seis Caminhos
+
+Ao retornar ao Salão, você encontra UM-019 preparando o café da manhã.
+
+— Bom dia, Guardião. Segundo os registros, o senhor não dormiu durante a última noite. Preparei uma refeição reforçada.
+
+Após comer, você segue para seus aposentos e finalmente se recolhe.
+
+## Dia 32 — 14h30 | Aposentos do Guardião
+
+Você desperta após oito horas de descanso longo.
+
+O Sistema Central manifesta-se em anão:
+
+— Boa tarde, Guardião. Os trabalhos prosseguiram durante seu descanso. A comunicação com Karak-Mith permanece estável. Thar'Gorun e Gharum estão colaborando com nossas equipes.
+
+— Nenhum alerta crítico foi registrado durante sua ausência. Os relatórios atualizados estão sendo consolidados.
+
+— UM-019 está disponível para preparar sua refeição.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Aposentos do Guardião, Salão dos Seis Caminhos, Dia 32, 14h30.
+- **NPCs Presentes e Relação:** Sistema Central e UM-019, cooperativos; Gharum e Thar'Gorun, amigos e aliados em Karak-Mith.
+- **Linha de Missão Ativa:** Recuperação das galerias profundas e consolidação da aliança elemental.
+- **Eventos Cruciais Ocorridos:** Acessos internos profundos liberados; recuperação das galerias iniciada; descanso longo concluído.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios | 2/2 espaços de magia | 4/4 usos de Magia de Funileiro | Inspiração Heroica disponível.
+- **Evolução:** Nível 4 disponível, ainda não aplicado.
+
+Nenhuma rolagem necessária. Abertura interpretada como liberação dos acessos internos, preservando a contenção planar e os bloqueios exteriores. Produção e recuperação durante o descanso ainda não quantificadas. Estado YAML e auditoria anterior pendentes.
