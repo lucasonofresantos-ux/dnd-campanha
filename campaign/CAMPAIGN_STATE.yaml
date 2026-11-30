@@ -2389,3 +2389,20 @@ day50_dragon_armor_joke:
   xp_provisional: 3925
   last_saved_turn: 1313
   transcription_commit: "7544d65680d39a39db8f80915f7b122b80ebed2a"
+
+
+day50_vaeltharion_family_jokes:
+  time: "18h30"
+  scene: "Margem do reservatório de Barak-Zirak"
+  family: "Eron brinca sobre Gruner, irmãos filhos de Nikka e Brakka, e Thaelion Vento-Cinzento."
+  dragon_offer: "Guardar escamas naturalmente desprendidas para Gruner; oferecer voo aos irmãos com consentimento dos pais; trocar experiências de caça com Thaelion."
+  dragon_question: "Como é Nikka?"
+  armor_project: "Adiado até chegada de Gruner; não autorizado."
+  inspection: "Acessos de Veyra em levantamento; resultado pendente."
+  meal_18h: "Servida; consumo não declarado."
+  equipment: "Armas e aljava junto à mesa."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1315
+  transcription_commit: "3eb50eca249ca890c7c0395c32fa136fcc1ca915"
