@@ -2727,3 +2727,18 @@ day51_veyra_land_registration_inquiry:
   xp_provisional: 3950
   last_saved_turn: 1353
   transcription_commit: "efaa98a44c4f95e72dfea0e77a0138dc26d0ce60"
+
+
+day51_durnak_confidentiality_oath:
+  time: "09h54"
+  scene: "Sala reservada da ferraria de Durnak, Pouso das Três Fontes"
+  territorial_objective: "Toda a serra do Veyra; propriedade e limites ainda não verificados."
+  oath: "Eron jura pelas fornalhas dos anões e pede confidencialidade; Durnak fecha a ferraria, conduz Eron à sala dos fundos e jura não divulgar o que ouvir sem permissão."
+  oath_nature: "Compromisso pessoal e cultural, sem efeito mágico estabelecido."
+  disclosure: "Nenhum segredo revelado ainda; Durnak aguarda relato de Eron."
+  combat: false
+  dice_rolled: false
+  money: {gold: 153, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1355
+  transcription_commit: "eaa9d706162e99051f811cd39eb2d78a978e06da"
