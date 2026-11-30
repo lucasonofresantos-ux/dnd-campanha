@@ -2892,3 +2892,21 @@ day51_ed_cartography_proposal:
   xp_provisional: 3950
   last_saved_turn: 1375
   transcription_commit: "3059ac119845ef0445f2416eb4b7a57b6be62464"
+
+
+day51_ed_survey_estimates:
+  time: "11h55"
+  scene: "Estalagem de Alda"
+  estimates:
+    general_cartography: {cost_gp: 60, duration_days: "15–20"}
+    territorial_survey: {cost_gp: 150, duration_days: "30–45"}
+    detailed_demarcation: {cost_gp: 320, duration_days: "60–90"}
+  scope: "Estimativas preliminares incluem honorários, ajudantes, instrumentos, alimentação e deslocamento; extensão exata desconhecida. Ed recomenda levantamento territorial com limites naturais e consulta prévia aos registros."
+  offer_status: "Nenhum contrato aceito, adiantamento ou levantamento encomendado; Ed pergunta se Eron pretende adquirir as terras."
+  meal: "Conta pendente 3 PP e 4 PC."
+  combat: false
+  dice_rolled: false
+  money: {gold: 156, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1377
+  transcription_commit: "3a39661c6996c8d97cc11e12c334eaf3b51ad0a7"
