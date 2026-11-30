@@ -6228,3 +6228,52 @@ Ssyraeth aproxima-se dos canteiros.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária para consulta e sincronização administrativa. Percentuais e requisitos botânicos adjudicados pelo Mestre como elementos homebrew; receitas mágicas completas não confirmadas. Reparações e produção ainda não iniciadas. Ssyraeth oferece supervisão, aguardando resposta.
+
+
+## [1150] JOGADOR
+
+- Sim você supervisiona mas vou pedir construtora e engenheiros próprios para cá para deixar aqui também a 100%
+- Sistema já sabe oque fazer
+
+## [1151] MESTRE
+
+— Ordem recebida, Guardião. Aplicaremos à estação subaquática a mesma política de autonomia, manutenção preventiva e rodízio estabelecida para os demais territórios.
+
+Ssyraeth movimenta-se lentamente entre os canteiros.
+
+— Agradeço sua confiança, Eron. Cuidarei deste lugar como cuido do reservatório. Talvez, algum dia, possamos recuperar espécies que desapareceram das águas exteriores.
+
+## Dia 40 — 15h00 | Organização da estação de cultivo profundo
+
+O Sistema estabelece o dimensionamento preliminar das equipes especializadas.
+
+| Especialidade | Em operação | Reserva | Total previsto |
+|---|---:|---:|---:|
+| Manutenção subaquática | 8 | 4 | 12 |
+| Cultivo e conservação botânica | 12 | 6 | 18 |
+| Engenharia hidráulica | 2 | 1 | 3 |
+| Engenharia rúnica | 2 | 1 | 3 |
+| Engenharia ambiental | 2 | 1 | 3 |
+| Pesquisa alquímica | 2 | 1 | 3 |
+| Limpeza subaquática | 4 | 2 | 6 |
+| Monitoramento e segurança | 4 | 2 | 6 |
+| **Total** | **36** | **18** | **54** |
+
+— Priorizaremos a recuperação dos doze construtos originais antes de encomendar novas unidades. Os modelos destinados à estação deverão ser adaptados à operação subaquática.
+
+Os sistemas de preservação permanecerão ativos durante as intervenções. Nenhuma espécie será introduzida no reservatório sem a aprovação de Ssyraeth.
+
+— A supervisão civil ficará sob sua responsabilidade, Ssyraeth — confirma o Sistema.
+
+— Perfeito — responde ela, voltando-se para você. — Ainda temos bastante água para explorar, meu amigo. Quer conhecer as nascentes que alimentam o lago?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estação de cultivo profundo, Barak-Zirak, Dia 40, 15h00.
+- **NPCs Presentes e Relação:** Ssyraeth, amiga e supervisora da estação; Sistema Central e terminal local.
+- **Linha de Missão Ativa:** Exploração do reservatório e recuperação da estação botânica.
+- **Eventos Cruciais Ocorridos:** Recuperação integral autorizada; supervisão civil delegada a Ssyraeth; meta preliminar de 54 construtos especializados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Dimensionamento adjudicado pelo Mestre; 54 é meta, não efetivo disponível nem acréscimo automático à meta geral. Reparações autorizadas, ainda não concluídas.
