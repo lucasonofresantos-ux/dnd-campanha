@@ -13326,3 +13326,49 @@ Ed toma um gole de cerveja.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 156 PO, 7 PP e 2 PC.
 - **Conta pendente:** 3 PP e 4 PC.
+
+
+## [1376] JOGADOR
+
+- Francamente estou bem corrido mas me diga qual seria o custo para fazer o levantamento de toda serra de Veyra?
+
+## [1377] MESTRE
+
+### Dia 51 — 11h55 | Estalagem de Alda
+
+Ed Harren ergue as sobrancelhas.
+
+— Toda a serra? Não apenas o monte?
+
+Ele aproxima o mapa, examina os limites preliminares e começa a fazer algumas contas num pedaço de pergaminho.
+
+— Depende da precisão que você deseja. Posso oferecer três tipos de levantamento.
+
+| Levantamento | Prazo estimado | Valor |
+|---|---:|---:|
+| Cartografia geral da serra, relevo e hidrografia | 15–20 dias | 60 PO |
+| Levantamento territorial, limites e cálculo de área | 30–45 dias | 150 PO |
+| Levantamento detalhado, com demarcação física, benfeitorias e acessos | 60–90 dias | 320 PO |
+
+— Esses valores incluem meus honorários, ajudantes, instrumentos, alimentação e deslocamento. São estimativas, pois ainda desconheço a extensão exata da serra.
+
+Ele aponta para as linhas de cumeada.
+
+— Para estabelecer limites territoriais, eu recomendaria o segundo. Posso utilizar os divisores de águas, rios e acidentes naturais como referências de demarcação. Ficaria mais econômico do que estabelecer marcos por toda a extensão.
+
+Ed olha para você com curiosidade.
+
+— Está pensando em adquirir aquelas terras, Eron? Porque, se for esse o caso, precisamos consultar os registros existentes antes de definir os limites do levantamento.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 11h55.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo conhecido.
+- **Missões Ativas:** Regularização territorial do Veyra, investigação de Marek e transporte da família.
+- **Eventos Cruciais Ocorridos:** Recebidas estimativas preliminares para levantamento cartográfico e territorial da serra.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 156 PO, 7 PP e 2 PC.
+- **Conta pendente:** 3 PP e 4 PC.
