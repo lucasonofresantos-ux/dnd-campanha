@@ -733,3 +733,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 50, 13h15 — [1252–1253], correção:** Histórico recuperado confirma saída da estalagem às 04h10 do Dia24 e chegada ao Salão na mesma manhã, após deixar mapa e adiantamento com Alda na noite23. Decorridos 26 dias desde retorno (hora exata de chegada desconhecida). Despacho e recebimento do mapa não confirmados. Eron cogita convidar família adotiva para quatro Caminhos sem administradores autônomos; nenhum convite ou nomeação efetivado. Sem rolagens ou mudança de XP.
 
 - **Dia 50, 13h20 — [1254–1255]:** Eron relata a antiga barraca de Brakka e imagina sua reação ao porto, de Gruner à Oficina e de Nikka e Thaelion ao Vale. Aliados acolhem a possibilidade; nenhuma nomeação ou convite realizado. Segunda caneca servida e um gole consumido, sem condições negativas ou rolagens.
+
+- **Dia 50, 13h22 — [1256–1257]:** Durante a celebração, Eron aponta silhueta aérea distante; Lethárien confirma avistamento. Entidade não identificada. Solicitado teste de Percepção 1d20+7, aguardando jogador. Sem combate, dados ou XP novos.
