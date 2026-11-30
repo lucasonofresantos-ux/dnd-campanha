@@ -16170,3 +16170,50 @@ Iria ri e fecha o livro.
 | Conta pessoal na estalagem | 12 PC pendentes |
 
 **Amanhã, às 06h00:** encontro com Ed, seus quatro auxiliares e Garrick na estalagem de Alda.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados na transcrição, ficha, estado da campanha e cronologia.
+
+As 6 PO foram descontadas do caixa territorial por constituírem despesas do levantamento. Nenhuma rolagem ou alteração de XP.
+
+## [1500] JOGADOR
+
+- Não dá de medir por fora também, mas se for preciso para tirar um marco não prometo nada kkkkkkk
+
+Vou até a ferraria
+
+- (Falo em anão) Boa tarde como está o movimento?
+
+## [1501] MESTRE
+
+### Dia 52 — 15h32 | Ferraria de Durnak
+
+— Pelos deuses, Eron... — Iria balança a cabeça, rindo. — Traga meu guarda inteiro de volta!
+
+Ao chegar à ferraria, você encontra Durnak Mão de Ferro trabalhando sobre a bigorna. O calor da forja contrasta com o vento fresco do final do outono.
+
+Ao ouvir sua saudação em anão, ele mergulha a peça de ferro num recipiente de água e responde no mesmo idioma:
+
+— Boa tarde, rapaz! Movimento razoável. Ferraduras, ferramentas agrícolas e algumas encomendas de lenhadores. Com o inverno chegando, todo mundo resolve consertar aquilo que deveria ter consertado meses atrás.
+
+Durnak limpa as mãos no avental de couro.
+
+— E você? Soube que anda passando bastante tempo na Intendência. Está comprando terras ou aprendendo a profissão daqueles desgraçados que passam o dia escrevendo em pergaminhos?
+
+Ele sorri por baixo da barba.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Ferraria de Durnak, Pouso das Três Fontes, Dia 52, 15h32.
+- **NPCs Presentes e Relação:** Durnak Mão de Ferro — amigo e artesão.
+- **Linha de Missão Ativa:** Aquisição definitiva da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Escolta quitada; visita à ferraria.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Crédito com Alda:** 30 PO.
+- **Conta pendente na estalagem:** 12 PC.
