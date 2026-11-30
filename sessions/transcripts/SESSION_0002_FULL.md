@@ -14589,3 +14589,41 @@ Ed toma um gole e sorri.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
 - **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
+
+
+## [1432] JOGADOR
+
+- Ah eu tomo cuidado nem se estressa Alda e tenho que está aqui cedo amanhã&#x20;
+- Primeiro o perímetro e documentação depois o resto e aí sim eu mesmo te apresento a serra, mas vamos fazer algo decente que aqueles mapas deu vontade de arrancar meus olhos, porra custa fazer bem feito
+
+## [1433] MESTRE
+
+### Dia 51 — 18h20 | Estalagem de Alda
+
+— Está bem, está bem! Amanhã quero ver você inteiro por aqui — responde Alda, rindo.
+
+Ed quase engasga com a cerveja.
+
+— Finalmente alguém que entende meu sofrimento! Passei a tarde tentando descobrir se uma linha representava uma crista de montanha ou um rio. E ainda tiveram a audácia de desenhar uma rosa dos ventos sem indicar o norte!
+
+Ele coloca a caneca sobre a mesa.
+
+— Primeiro o perímetro. Estabeleceremos uma linha de base, faremos triangulações, conferiremos as distâncias e fecharemos o levantamento antes de preparar os memoriais. Cada marco terá uma identificação e uma descrição. Os direitos de passagem e as propriedades confrontantes ficarão registrados separadamente.
+
+— Depois, com a situação territorial encaminhada, fazemos a cartografia detalhada do interior da serra. Escala, orientação, hidrografia e relevo. Nada de desenhar montanhas aleatórias para preencher espaços vazios.
+
+Ed ergue novamente a caneca.
+
+— Se for para colocar meu nome naquele mapa, quero que daqui a cem anos outro cartógrafo consiga utilizá-lo sem amaldiçoar minha família inteira!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 18h20.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo contratado.
+- **Linha de Missão Ativa:** Regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Definida prioridade do levantamento perimetral e da documentação, antes da cartografia interna detalhada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
+- **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
