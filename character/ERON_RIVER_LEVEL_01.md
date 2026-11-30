@@ -720,3 +720,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia51 08h50: presenteados a Alda os 2 kg de carne de corço e todas as partes secundárias restantes da caça delegada; lote Dia51 totalmente descarregado. Alda restitui 2 PO do adiantamento de 10 PO para transporte anônimo do mapa, custo informado 8 PO, entrega a Gruner não confirmada. Saldo pessoal 153PO7PP2PC. PV39/39 CA16, magias2/2, Inspiração Heroica disponível, XP provisório3925. Turno1333.
+
+
+- Dia51 09h28: investigação do caderno de Berric bem-sucedida, 1d20+6 [9]=15 e Orientação 1d4 [4], combinado19; execução Python comprovada pelo hash Git d35af70119bf684ea055619bb10678a1c4b03bbb. +25 XP, total provisório3950/6500. PV39/39 CA16, slots2/2, Inspiração Heroica disponível; saldo153PO7PP2PC. Nenhum item adquirido ou gasto. Turno1343.
