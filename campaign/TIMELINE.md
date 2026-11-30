@@ -783,3 +783,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 15h10 — Barak-Zirak:** Sistema confirma compatibilidade de Vaeltharion com os Caminhos, Salão e entrada da Lança. Dimensões transversais estabelecidas nesta sessão, preservando comprimento de 50 m. Eron oferece auxílio defensivo e eventual alimento; nenhuma travessia iniciada. Turnos 1300–1301.
+
+
+- **Dia 50, 15h15–17h45 — Seis Caminhos:** Eron apresenta Salão, Mina, Oficina, Saber, Lança e Balança a Vaeltharion e aos aliados terrestres; retornam ao Vale, onde Ssyraeth aguardou. Visita limitada às áreas recomendadas. Vaeltharion oferece reconhecimento geográfico; distâncias não determinadas. Turnos 1302–1303.
