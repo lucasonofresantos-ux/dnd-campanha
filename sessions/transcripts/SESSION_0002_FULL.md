@@ -14835,3 +14835,59 @@ Sobre a mesa estão café quente, pão recém-assado, ovos, queijo e frutas. Enq
 - **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC; 64 barras de ouro territorial sob sua custódia.
 
 As seis horas de sono não completam um descanso longo. Nenhum benefício adicional foi aplicado. Os horários das refeições e o relatório operacional noturno foram adjudicados pelo Mestre; os inventários sem nova conferência conservam os últimos valores registrados. Nenhuma rolagem necessária.
+
+
+## [1442] JOGADOR
+
+- otimo agradeça aos administradores por mim, e já vou indo
+
+Furtividade 20&#x20;
+
+Percepção 18
+
+Sobrevivência 19
+
+Para voltar sem ser visto e sem deixar rastros e rápido assim chego lá até ao Harlan as 6
+
+## [1443] MESTRE
+
+### Dia 52 — 04h12 | Monte Veyra
+
+— Transmitirei seus agradecimentos aos administradores, Guardião. Boa viagem.
+
+Você confere as imediações antes de atravessar a saída. A passagem se fecha atrás de você, voltando a se confundir com a rocha.
+
+| Teste | Dado natural | Modificador | Total |
+|---|---:|---:|---:|
+| Furtividade | 20 | +9 | **29** |
+| Percepção | 18 | +7 | **25** |
+| Sobrevivência | 19 | +5 | **24** |
+
+Desta vez, conhecendo melhor o percurso, você mantém um ritmo mais intenso, aproveitando os trechos de pedra firme e evitando os solos úmidos. Não identifica ninguém vigiando a saída ou acompanhando seu deslocamento, nem deixa uma trilha contínua que permita localizar a entrada.
+
+### Dia 52 — 06h00 | Armazém de Harlan
+
+Você chega pontualmente. As primeiras luzes da manhã começam a surgir sobre o povoado, e Harlan já está no armazém, conferindo seu livro de registros.
+
+Ao vê-lo, o comerciante abre um sorriso.
+
+— Pontual como sempre, meu amigo! Preparei uma sala reservada, uma balança e os instrumentos para avaliar o ouro.
+
+Ele indica uma porta nos fundos do armazém.
+
+— Podemos conversar lá, longe dos ouvidos curiosos. Conseguiu trazer as mercadorias?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Armazém de Harlan, Pouso das Três Fontes, Dia 52, 06h00.
+- **NPCs Presentes e Relação:** Harlan — parceiro comercial.
+- **Linha de Missão Ativa:** Comercialização do ouro, reunião familiar e aquisição da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Descida discreta concluída; acesso secreto preservado; chegada pontual ao compromisso.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
+- **Carga territorial:** 64 barras de ouro, equivalentes a 16.000 PO, ainda na Bolsa Porta-Tudo.
+- **Próximo compromisso:** Intendência, às 08h00.
+
+Dados naturais fornecidos pelo jogador. O Mestre adjudicou a redução do tempo de descida pelo ritmo mais intenso, familiaridade com o percurso e resultados dos testes, sem conceder deslocamento extraordinário permanente. Nenhuma rolagem automática, entrega de ouro ou negociação concluída.
