@@ -785,3 +785,21 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,day29_estrutura,1,2d20kh1+7,"15,5","container.exec efetivo; copia local 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 0",22,true
 2026-11-29,ERON-RIVER-ASTERION-001,day29_estrutura_guidance,1,1d4,"3","container.exec efetivo; combinado 25",3,true
 2026-11-29,ERON-RIVER-ASTERION-001,day29_activation,1,2d6+72,"3,2","container.exec efetivo; ambos mantidos; reativacao homebrew",77,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_estrutura1,1,2d20kh1+7,"4,2","Python container secrets.randbelow; adaptacao local; mantido indice 0",11,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_estrutura1_guidance,1,1d4,"2","Python container secrets.randbelow; combinado 13",2,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_estrutura2,1,2d20kh1+7,"10,18","Python container secrets.randbelow; adaptacao local; mantido indice 1",25,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_estrutura2_guidance,1,1d4,"3","Python container secrets.randbelow; combinado 28",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_drenagem,1,2d20kh1+7,"20,16","Python container secrets.randbelow; adaptacao local; mantido indice 0",27,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_drenagem_guidance,1,1d4,"4","Python container secrets.randbelow; combinado 31",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_ventilacao,1,2d20kh1+6,"10,5","Python container secrets.randbelow; adaptacao local; mantido indice 0",16,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_ventilacao_guidance,1,1d4,"2","Python container secrets.randbelow; combinado 18",2,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_extracao1,1,2d20kh1+7,"6,1","Python container secrets.randbelow; adaptacao local; mantido indice 0",13,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_extracao1_guidance,1,1d4,"2","Python container secrets.randbelow; combinado 15",2,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_extracao2,1,2d20kh1+7,"3,5","Python container secrets.randbelow; adaptacao local; mantido indice 1",12,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_extracao2_guidance,1,1d4,"2","Python container secrets.randbelow; combinado 14",2,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_extracao3,1,2d20kh1+7,"4,1","Python container secrets.randbelow; adaptacao local; mantido indice 0",11,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_extracao3_guidance,1,1d4,"2","Python container secrets.randbelow; combinado 13",2,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_transporte1,1,2d20kh1+7,"1,4","Python container secrets.randbelow; adaptacao local; mantido indice 1",11,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_transporte1_guidance,1,1d4,"3","Python container secrets.randbelow; combinado 14",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_transporte2,1,2d20kh1+7,"8,15","Python container secrets.randbelow; adaptacao local; mantido indice 1",22,true
+2026-11-29,ERON-RIVER-ASTERION-001,day30_transporte2_guidance,1,1d4,"1","Python container secrets.randbelow; combinado 23",1,true
