@@ -2471,3 +2471,89 @@ Thar'Gorun concorda.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente.
 
 Nenhuma rolagem necessária. Delegação interpretada como autoridade administrativa local, subordinada às ordens permanentes do Guardião, sem transferência da autoridade máxima ou propriedade. Estado YAML e auditorias anteriores pendentes.
+
+## [997] JOGADOR
+
+- Eu sei disso, meu amigo, uma prova disso é vocês, foi uma boa surpresa e desculpa a minha cara mas ainda estou me adaptando a vocês, nem nos livros ou pergaminhos ouvi falar dos seus, eu gosto e muito de vocês, sempre vou optar pela paz sempre que possível mas a vida me ensinou que nem todos tem este desejo e para estes também temos que estar preparados
+- Vou ver o Barak-Zirak mas antes oque podem me contar dos 6 caminhos antes de ser selados e tem alguma noção do que aconteceu? Dizem que chegou a 30 mil habitantes os 6 caminhos e o salão juntos, e amigos eu estou cada vez mais maravilhado com isso, e como foi o primeiro contato de vocês com os anões?
+
+## [998] MESTRE
+
+Thar'Gorun acomoda seu enorme corpo sobre uma formação rochosa, enquanto Gharum permanece ao seu lado.
+
+— Não há motivo para se desculpar, Eron. Imagine nossa surpresa quando encontramos os primeiros anões. Criaturas de carne, pequenas, barulhentas e extraordinariamente obstinadas. Demoramos a compreender por que trabalhavam tanto para retirar da montanha aquilo que, para nós, era parte de nossa própria existência.
+
+Gharum ri.
+
+— E quanto à paz, concordamos. Nem mesmo entre os nossos todos compartilham dos mesmos desejos. Uma aliança não exige que abandonemos nossa prudência.
+
+## As memórias de Thûn-Khazad
+
+Thar'Gorun começa a recordar os tempos anteriores ao Grande Selamento.
+
+— Trinta mil habitantes? Não me surpreenderia. Nunca contei os habitantes dos seus territórios, mas recordo uma época em que os Caminhos eram atravessados continuamente. Alimentos, metais, ferramentas, estudiosos, comerciantes e guerreiros circulavam entre eles.
+
+— Aquilo que hoje você chama de recuperação era, antigamente, a rotina de um povo inteiro.
+
+| Território | Memórias dos elementais |
+|---|---|
+| Salão dos Seis Caminhos | Sede dos Guardiões e centro das grandes decisões. |
+| Karak-Mith — Mina | Fonte dos minerais que sustentavam a riqueza e a indústria. |
+| Khaz-Vardun — Oficina | Lugar onde os anões davam forma à pedra e ao metal. |
+| Barak-Zirak — Vale | Terras férteis, plantações, criação de animais e grandes reservas alimentares. |
+| Dun-Khazâr — Lança | Território dos guerreiros e das legiões que protegiam os Caminhos. |
+| Baraz-Khaz — Saber | Lar dos estudiosos, curandeiros e mestres das runas. |
+| Thoradin — Balança | Porto comercial por onde chegavam mercadorias de povos distantes. |
+
+— Não conheci todos esses lugares pessoalmente — esclarece Thar'Gorun. — Muito do que sei veio dos mineiros, engenheiros e Guardiões que conversavam conosco.
+
+## O primeiro contato com os anões
+
+Gharum assume a palavra:
+
+— A primeira vez que encontrei um anão, ele estava tentando extrair um cristal que crescia sobre meu ombro.
+
+— Quando me movi, ele caiu sentado. Depois ficou me observando e começou a fazer perguntas. Nenhum de nós compreendia o outro.
+
+— Voltou no dia seguinte. E no seguinte. Trouxe pedras, ferramentas e inscrições. Com o tempo, aprendemos algumas palavras de seus idiomas.
+
+Thar'Gorun complementa:
+
+— Os primeiros contatos nem sempre foram pacíficos. Houve conflitos porque os anões desconheciam nossa natureza e porque alguns dos nossos consideravam qualquer extração uma agressão.
+
+— Os acordos surgiram quando compreenderam que os veios ligados ao nosso plano se renovavam, desde que respeitassem determinados limites. Nós os ensinamos a reconhecer esses limites. Eles construíram mecanismos que tornaram a passagem entre os planos mais estável.
+
+— Foi uma relação construída ao longo de gerações, não de uma única conversa.
+
+## O Grande Selamento
+
+Ao chegar nesse assunto, Thar'Gorun torna-se mais sério.
+
+— Recordo três acontecimentos.
+
+— Primeiro, os Guardiões começaram a restringir a circulação de pessoas entre os territórios. Os mineiros comentavam sobre ordens extraordinárias vindas do Salão.
+
+— Depois, alguns engenheiros foram convocados para trabalhar fora de Karak-Mith. Muitos não retornaram.
+
+— Por fim, aconteceu a Ruptura. A energia que alimentava nossos mecanismos sofreu uma alteração violenta. A passagem planar perdeu a estabilidade e as ordens de isolamento foram executadas pelos construtos.
+
+Gharum acrescenta:
+
+— Recordo um dos últimos engenheiros anões dizendo que os Caminhos precisavam ser preservados, mas que ninguém poderia utilizá-los. Na época, não compreendi por quê.
+
+— Não sabemos se a Ruptura provocou o Selamento ou se o Selamento provocou a Ruptura — esclarece Thar'Gorun. — E seria injusto afirmar que os anões nos abandonaram deliberadamente. Talvez estivessem enfrentando algo que desconhecíamos.
+
+Ele olha diretamente para você.
+
+— Se deseja descobrir a verdade, procure os registros dos mestres de Baraz-Khaz. E os registros militares de Dun-Khazâr. Se existia uma ameaça aos Caminhos, provavelmente aqueles dois territórios sabiam mais do que nós.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, estação de mineração, Dia 32, 15h35.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, amigos, aliados e administradores locais.
+- **Linha de Missão Ativa:** Avaliar Barak-Zirak e investigar as causas do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Relatos sobre os antigos territórios, origem da convivência elemental e acontecimentos anteriores ao Selamento; novas pistas em Baraz-Khaz e Dun-Khazâr.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente.
+
+Nenhuma rolagem necessária. Relatos são testemunhos limitados dos NPCs, com informações indiretas e não corroboradas; detalhes narrativos homebrew. Estado YAML e auditorias anteriores pendentes.
