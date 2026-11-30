@@ -16532,3 +16532,45 @@ Alda anota 1 PO e 5 PP pelo seu quarto, jantar e café na conta pessoal, ainda n
 - **Conta pessoal pendente:** 1 PO, 6 PP e 2 PC, incluindo as cervejas anteriores.
 
 O pedido externo continua aguardando remessa oficial nesta manhã. O crédito de 30 PO com Alda ainda aguarda conciliação das despesas da equipe. Nenhuma rolagem ou pagamento efetuado.
+
+GitHub sincronizado. Transcrição, estado, cronologia e ficha atualizados, com quatro commits confirmados.
+
+## [1518] JOGADOR
+
+- Alda aqui o pagamento e das cervejas de ontem
+- Vamos começar então
+
+## [1519] MESTRE
+
+### Dia 53 — 06h00 | Estalagem de Alda
+
+Alda recebe as moedas e entrega o troco, quitando os 1 PO, 6 PP e 2 PC da sua conta.
+
+— Bom trabalho para vocês! E cuidado lá em cima. Quero todos de volta inteiros.
+
+Ed distribui os equipamentos entre os auxiliares, enquanto Garrick ajusta a espada ao cinturão. Vocês deixam o povoado.
+
+### 07h20 | Encostas inferiores do Monte Veyra
+
+O orvalho ainda cobre a vegetação quando chegam ao setor da concessão de ferro. Ed abre o mapa antigo sobre uma superfície plana. Junto a uma curva do caminho, encontra uma pedra lavrada com uma cruz gravada no topo, compatível com a descrição de um dos marcos da concessão.
+
+— Aqui temos um ponto para começar. Mas precisamos confirmar a posição do próximo marco antes de aceitar esta divisa. A descrição antiga menciona um afloramento rochoso junto a uma pequena ravina.
+
+Dois auxiliares preparam o instrumento angular, enquanto os demais organizam as balizas. Garrick observa os arredores.
+
+**Teste de Investigação com vantagem — 2d20kh1+6**, pelo auxílio de Ed, para confrontar a descrição documental com os vestígios do terreno e localizar o próximo marco.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Encostas inferiores do Monte Veyra, Dia 53, 07h20.
+- **NPCs Presentes e Relação:** Ed, quatro auxiliares e Garrick — equipe de levantamento e escolta.
+- **Linha de Missão Ativa:** Levantamento perimetral e delimitação dos direitos minerais existentes.
+- **Eventos Cruciais Ocorridos:** Conta pessoal quitada; levantamento iniciado; primeiro marco candidato localizado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 27 PO e 4 PP.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+
+Teste pendente. Nenhuma medição definitiva ou rolagem realizada ainda.
