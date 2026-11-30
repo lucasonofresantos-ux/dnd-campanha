@@ -918,3 +918,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 12h18 — Estalagem:** Eron informa a Harlan que pretende transportar cerca de sete pessoas, pouca bagagem salvo ferramentas de Gruner, e vender mercadorias de valor entre 1.000 e 10.000 PO. Harlan estima transporte em 250 PO (duas carroças, quatro cavalos, dois condutores, quatro guardas), sujeito a confirmação, e propõe comissão única de 6% condicionada à avaliação, despesas extraordinárias à parte e parceria permanente. Nenhuma contratação ou despesa. Turnos 1390–1391.
+
+
+- **Dia 51, 12h19 — Estalagem:** Eron aceita parceria comercial com Harlan, comissão de 6% condicionada à avaliação dos lotes. Harlan pode receber mercadorias no Dia52 e estima primeiras vendas em 3–5 dias, raridades em semanas; promete prestação de contas e propõe destinar receita ao transporte familiar mediante autorização. Nenhuma entrega ou despesa nova. Turnos 1392–1393.
