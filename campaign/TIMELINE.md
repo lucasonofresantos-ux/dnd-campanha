@@ -1005,3 +1005,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 08h25:** Eron entrega 500 PO do caixa territorial como adiantamento administrativo; 30 PO quitam certidões iniciais, crédito restante 470 PO, restituível se não utilizado. Recibo autenticado e parecer de avaliação dos quatro lingotes entregues. Caixa territorial 206 PO e quatro barras; patrimônio pessoal inalterado. Ed solicita documentos de limites e concessão de ferro vigente. Posse provisória pendente. Turnos 1464–1465.
+
+
+- **Dia 52, 08h25–10h20:** Ed e Maela conferem documentação territorial e mineral; competência local sobre Veyra e adjacências, prospecção expirada, pesquisa revogada, concessão de ferro inferior vigente com marcos a identificar. Nenhum título particular do monte localizado nos registros locais examinados. Conselho reúne-se às 14h00, intendente concorda apresentar pedido; Maela oferece solicitar palavra a Eron e incluir pedido independente de levantamento. Nenhuma autorização concedida, gasto ou rolagem. Turnos 1466–1467.
