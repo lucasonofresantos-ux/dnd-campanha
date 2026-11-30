@@ -731,3 +731,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia51 21h50: Bolsa Porta-Tudo contém adicionalmente 64 barras de ouro de 5 lb cada (320 lb/~145,15 kg, 16.000 PO de referência) em custódia territorial, quatro para Intendência e sessenta para Harlan; sem venda ou entrega ainda. Capacidade conferida em cena, peso exato dos outros pertences não registrado. Patrimônio pessoal 29 PO, 2 PP, 2 PC; 39/39 PV, CA16, espaços2/2, Inspiração Heroica disponível, XP provisório3950. Turno1439.
+
+
+- Dia52 04h10: jantar consumido, sono 22h–04h sem interrupções, seis horas não completam descanso longo. Café servido; PV39/39 CA16 espaços2/2 Inspiração Heroica disponível, XP provisório3950. Saldo pessoal 29PO2PP2PC, 64 barras em custódia territorial na Bolsa Porta-Tudo. Sem deslocamento ou gasto adicional. Turno1441.
