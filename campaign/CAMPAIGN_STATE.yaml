@@ -602,3 +602,13 @@ day40_allied_visits:
   knowledge_exchange: ["Fertilidade do solo", "Águas subterrâneas"]
   lunch_invitation: pending
   baraz_khaz_path: sealed
+
+day40_valley_lunch:
+  time: "12h00"
+  scene: "Margem do reservatório de Barak-Zirak"
+  lunch_served: true
+  mounts_observed: {horses: 38, ponies: 24, mules: 0, riding_rams: 17}
+  mounts_domesticated: 0
+  domestication_authorized: false
+  baraz_khaz_path: sealed
+  diagnostic_continues: true
