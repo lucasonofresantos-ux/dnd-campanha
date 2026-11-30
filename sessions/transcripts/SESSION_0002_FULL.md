@@ -15768,3 +15768,73 @@ Na despensa, Alda mostra duas prateleiras de madeira. A primeira está inclinada
 - **Crédito na Intendência:** 470 PO.
 - **Crédito com Alda:** 30 PO, destinado à equipe.
 - **Reunião do Conselho:** 14h00.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+As 30 PO foram retiradas do caixa territorial, por se tratar de uma despesa do levantamento. Os materiais para os reparos pertencem a Alda. Nenhuma rolagem realizada e nenhum XP concedido.
+
+## [1484] JOGADOR
+
+- deixa comigo
+
+Concerto as tábuas e espero a decisão do conselho
+
+## [1485] MESTRE
+
+### Dia 52 — 12h25 às 14h45 | Estalagem de Alda
+
+Você retira os mantimentos das prateleiras, reaperta os suportes e utiliza o truque **Consertar** para restaurar a madeira rachada. Com as ferramentas disponíveis, reforça as fixações e deixa ambas niveladas e firmes.
+
+Alda verifica o resultado.
+
+— Ficaram melhores do que quando eram novas. Qualquer dia vou começar a cobrar dos outros artesãos por terem feito tudo errado!
+
+Com os reparos concluídos, você permanece na estalagem. Às 14h45, um mensageiro da Intendência chega trazendo um envelope lacrado. Ed retorna poucos minutos depois.
+
+— Chegou a decisão? — pergunta o cartógrafo, aproximando-se da mesa.
+
+O documento traz o selo do Conselho das Três Fontes.
+
+## Deliberação do Conselho
+
+| Requerimento | Decisão |
+|---|---|
+| Posse provisória das terras públicas disponíveis do Monte Veyra | Deferida |
+| Reserva administrativa das terras abrangidas | Deferida |
+| Autorização para levantamento territorial | Deferida |
+| Extensão da posse ao restante da serra | Condicionada à identificação dos limites e direitos existentes |
+| Aquisição definitiva | Em tramitação |
+| Direitos minerais, florestais e hídricos | Pendentes |
+
+O Conselho estabelece as seguintes condições:
+
+- Preservação das propriedades, concessões e servidões anteriormente constituídas.
+- Proibição de novas concessões incompatíveis sobre as terras abrangidas pela reserva administrativa enquanto esta estiver vigente.
+- Autorização para levantamento, demarcação preliminar e ocupação provisória das terras públicas abrangidas.
+- Apresentação dos mapas e memoriais para instrução da aquisição definitiva.
+- Validade inicial de 120 dias, prorrogável mediante comprovação do andamento dos trabalhos.
+
+Ed termina de ler o documento e abre um sorriso.
+
+— Conseguimos, meu amigo! Amanhã podemos começar legalmente. Agora temos trabalho de verdade pela frente.
+
+Alda coloca três canecas sobre a mesa.
+
+— Então temos motivo para comemorar!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 14h50.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — amigo e cartógrafo contratado; mensageiro da Intendência.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Prateleiras reparadas; posse provisória, reserva administrativa e levantamento autorizados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 176 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Crédito com Alda:** 30 PO.
+
+**Início previsto do levantamento:** Dia 53, às 06h00.
