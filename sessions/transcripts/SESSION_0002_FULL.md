@@ -2317,3 +2317,103 @@ O Sistema Central conclui:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; descanso longo concluído; nível 4 pendente.
 
 Nenhuma rolagem necessária. Produção, reparações e decisões dos elementais adjudicadas pelo Mestre. Consumo de matéria-prima, composição por especialidade e estado YAML pendentes de auditoria e sincronização.
+
+## [993] JOGADOR
+
+- Por favor avalie Barak-Zirak eu vou ver oque os elementais querem e me diga quantos construtors temos no total
+- Obrigado pela refeição você sempre cozinha muito bem
+
+## [994] MESTRE
+
+— Agradeço, Guardião. É uma satisfação servi-lo — responde UM-019.
+
+O Sistema Central confirma suas instruções.
+
+— Iniciarei a avaliação remota de Barak-Zirak, mantendo o Caminho selado até sua autorização. Encaminharei os resultados assim que concluir a comunicação.
+
+## Dia 32 — 14h50 | Efetivo geral de Thûn-Khazad
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Total de construtos existentes</caption>
+      <title size="2xl">774</title>
+    </grid-item>
+    <grid-item>
+      <caption>Construtos operacionais</caption>
+      <title size="2xl" color="success">771</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  {#each [{n:"Khaz-Vardun — Oficina",v:346},{n:"Karak-Mith — Mina",v:417},{n:"Salão dos Seis Caminhos",v:8}] as r}
+    <box gap={1}>
+      <row>
+        {r.n}
+        <spacer/>
+        **{r.v}**
+      </row>
+      <box height={16} radius="sm" background="surface-tertiary">
+        <box height={16} radius="sm" background="#368568" width={`${r.v/771*100}%`}/>
+      </box>
+    </box>
+  {/each}
+  <divider/>
+  | Indicador | Quantidade |
+  |---|---:|
+  | Construtos operacionais | 771 |
+  | Construtos em reparação | 3 |
+  | Unidades de fabricação industrial | 128 |
+  | Sentinelas operacionais | 110 |
+  | Elementais aliados voluntários | 6 |
+</card>
+
+— Os seis elementais não estão incluídos no efetivo de construtos, Guardião.
+
+## Avaliação preliminar de Barak-Zirak
+
+O Sistema energiza o circuito de comunicação do Caminho do Vale e transmite um pulso.
+
+— Retorno energético detectado. Terminal administrativo respondeu à identificação do Salão. A intensidade do sinal apresenta oscilações moderadas.
+
+| Indicador | Resultado |
+|---|---|
+| Retorno energético | Confirmado |
+| Terminal administrativo | Identificado |
+| Comunicação integral | Em estabelecimento |
+| Caminho | Selado |
+| Autorização de travessia | Não concedida |
+
+— Prosseguirei com o diagnóstico enquanto estiver em Karak-Mith.
+
+## 15h05 | Karak-Mith
+
+Ao atravessar o Caminho da Mina, você percebe uma mudança significativa. Os transportadores movimentam minério continuamente, e o som dos equipamentos de extração ecoa pelas galerias.
+
+Você encontra Gharum e Thar'Gorun próximos a uma antiga estação de mineração. Dois outros elementais auxiliam os construtos na identificação de fraturas na rocha.
+
+— Eron! Descansou finalmente? — pergunta Gharum.
+
+Thar'Gorun aproxima-se.
+
+— Meu amigo, gostaria de propor um entendimento mais duradouro. Antigamente, nossos povos mantinham três princípios de convivência.
+
+— Primeiro, que pudéssemos retornar livremente ao nosso plano. Segundo, que determinadas regiões próximas à fenda fossem preservadas para nossa existência. Terceiro, que a extração mineral respeitasse os limites naturais da montanha.
+
+— Em contrapartida, podemos auxiliar na localização de novos veios, na recuperação das galerias e na identificação de instabilidades antes que ocorram desmoronamentos.
+
+Gharum acrescenta:
+
+— Não precisamos de ouro nem de prata como os povos deste mundo. Precisamos de um lugar onde possamos existir em paz.
+
+— O que acha, Eron?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, estação de mineração, Dia 32, 15h05.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun e dois outros elementais, pacíficos e cooperativos.
+- **Linha de Missão Ativa:** Formalizar a aliança elemental e avaliar Barak-Zirak.
+- **Eventos Cruciais Ocorridos:** Balanço de 774 construtos; primeiro retorno energético do Vale; proposta de convivência apresentada, ainda não aceita.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 3.050 XP provisórios; nível 4 pendente.
+
+Nenhuma rolagem necessária. Efetivo de 110 sentinelas corresponde a 44 na Oficina, 56 originais da Mina e 10 destacadas, sujeito à auditoria de classificação. Diagnóstico do Vale preliminar; estado YAML e auditorias anteriores pendentes.
