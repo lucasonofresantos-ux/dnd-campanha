@@ -801,3 +801,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 18h27 — Barak-Zirak:** Eron brinca sobre Gruner fabricar uma armadura para Vaeltharion; Sistema pede esclarecimento. Nenhum projeto autorizado. Turnos 1312–1313.
+
+
+- **Dia 50, 18h30 — Barak-Zirak:** Conversa sobre a família de Eron. Vaeltharion oferece guardar escamas naturalmente desprendidas e trocar experiências de caça com Thaelion; voo dos irmãos condicionado à autorização dos pais. Nenhuma entrega ou fabricação. Turnos 1314–1315.
