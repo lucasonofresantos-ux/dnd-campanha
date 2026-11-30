@@ -13720,3 +13720,40 @@ Ele estende a mão.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
 - **Transporte familiar estimado:** 250 PO, ainda não contratado.
+
+
+## [1392] JOGADOR
+
+- Podemos sim e para quando precisa das mercadorias?
+
+## [1393] MESTRE
+
+### Dia 51 — 12h19 | Estalagem de Alda
+
+Harlan aperta sua mão.
+
+— Temos um acordo, meu amigo! Posso receber o primeiro lote amanhã mesmo, se estiver disponível. Preciso avaliar a qualidade, o peso e o valor das mercadorias antes de procurar compradores.
+
+— Para pedras preciosas e metais de maior circulação, acredito que consiga realizar as primeiras vendas dentro de três a cinco dias. Para mercadorias mais raras ou de valor elevado, talvez precise de algumas semanas para conseguir compradores que paguem um preço justo.
+
+Ele guarda suas anotações.
+
+— Se desejar, podemos destinar parte do dinheiro diretamente ao transporte de sua família. Assim que tivermos recursos suficientes, organizarei a viagem, desde que eles concordem em vir.
+
+— E não se preocupe, manterei um livro separado para nossos negócios. Cada mercadoria recebida, cada venda, minha comissão e cada despesa ficarão registrados.
+
+— Pretende trazer o primeiro lote amanhã?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 12h19.
+- **NPCs Presentes e Relação:** Harlan — parceiro comercial; Ed Harren — cartógrafo contratado; Alda — amiga.
+- **Missões Ativas:** Regularização territorial do Veyra, transporte da família e comercialização de recursos.
+- **Eventos Cruciais Ocorridos:** Parceria comercial estabelecida, comissão de 6%, condicionada à avaliação das mercadorias.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Transporte familiar estimado:** 250 PO.
