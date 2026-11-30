@@ -10238,3 +10238,82 @@ Os administradores aguardam respeitosamente.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Próxima refeição: **15h00**.
+
+
+## [1244] JOGADOR
+
+Boa tarde meus amigos como estão? Agora os seus caminhos e o salão estão funcionando e abertos e como estão as coisas precisam de algo?
+
+## [1245] MESTRE
+
+## Dia 50 — 13h00 | Conselho em Barak-Zirak
+
+A brisa atravessa a cobertura de madeira, trazendo o cheiro das plantações e da água do reservatório. Gharum acomoda-se junto à mesa, enquanto Ssyraeth ergue a cabeça acima da superfície da água.
+
+— Estamos bem, Eron! — responde Gharum. — E, pela primeira vez em muito tempo, tenho a impressão de que estas montanhas estão despertando de verdade.
+
+Os administradores apresentam suas necessidades, um de cada vez.
+
+**Karak-Mith — Mina**
+
+— A produção prossegue normalmente, Guardião. Estamos procurando platina com o auxílio dos nossos amigos elementais. Não precisamos de mais trabalhadores imediatamente. Precisamos respeitar o ritmo das galerias e dos veios minerais.
+
+Thar'Gorun acrescenta:
+
+— E não confunda uma montanha saudável com uma montanha inesgotável.
+
+**Khaz-Vardun — Oficina**
+
+— Nossas instalações estão operacionais. Precisamos definir a ordem de fabricação dos novos construtos e equipamentos, agora que não estamos mais concentrando nossas equipes na recuperação dos Caminhos.
+
+**Barak-Zirak — Vale**
+
+— As plantações estão saudáveis. Continuamos trabalhando na recuperação dos rebanhos e das instalações agrícolas.
+
+Lethárien sorri.
+
+— Os cavalos estão começando a confiar em nós. Não precisam de pressa. E nós não precisamos de mais terras, Eron. Temos bastante para recuperar antes de pensar nisso.
+
+Tharandor inclina lentamente seus galhos.
+
+— Que continue assim.
+
+**Dun-Khazâr — Lança**
+
+— Nossas 752 unidades estão operacionais. Recomendamos estabelecer protocolos permanentes de defesa e emergência. Não solicitamos a abertura das passagens exteriores.
+
+**Baraz-Khaz — Saber**
+
+— Precisamos preservar nossa capacidade de pesquisa. As divergências nas matrizes continuam sendo nossa prioridade. Não recomendamos nenhuma alteração nos Caminhos ativos antes de concluirmos as verificações independentes.
+
+**Thoradin — Balança**
+
+— Os portos e estaleiros estão operacionais, mas precisamos concluir o inventário das duas tesourarias, dos 34 armazéns e das 48 embarcações históricas. Só então poderemos avaliar nossa capacidade comercial e naval real.
+
+Ssyraeth aproxima-se da margem.
+
+— Quanto a mim, continuo curiosa para conhecer o mar. Mas não quero que abram uma passagem perigosa apenas para satisfazer minha curiosidade.
+
+O Sistema Central manifesta-se:
+
+— Guardião, não foi apresentada nenhuma necessidade emergencial. Existem 3.399 construtos operacionais sob a administração de Thûn-Khazad. O próximo desafio é estabelecer como os territórios devem trabalhar em conjunto, inclusive quando o senhor estiver ausente.
+
+Gharum volta-se para você.
+
+— E você, Cavaleiro das Panelas? Passou tanto tempo cuidando de todos nós. Está precisando de alguma coisa?
+
+Os presentes aguardam sua resposta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h00.
+- **NPCs Presentes e Relação:** Seis administradores, Sistema Central, Gharum, Thar'Gorun, Tharandor, Lethárien, Ssyraeth e escolta; relações cooperativas.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Reunião iniciada; necessidades territoriais apresentadas; nenhuma nova ordem emitida.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária.
