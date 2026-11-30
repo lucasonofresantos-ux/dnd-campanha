@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1260] JOGADOR — 20 natural e ordem de não atacar."
-  last_saved_dm_turn: "[1261] MESTRE — dragão avistado, escolta em campo aberto."
+  last_saved_player_turn: "[1262] JOGADOR — depõe armas e saúda dragão."
+  last_saved_dm_turn: "[1263] MESTRE — primeiro contato diplomático."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -1978,3 +1978,18 @@ day50_dragon_approach:
   xp_provisional: 3925
   last_saved_turn: 1261
   transcription_commit: "f7060f79f88ba1fe77db2292bbaad2c1cda6e907"
+
+
+day50_dragon_first_contact:
+  time: "13h24"
+  scene: "Campo aberto junto ao reservatório de Barak-Zirak"
+  translator: "Sistema Central possui registro de dracônico; saudação traduzida; dragão responde em Comum."
+  deposited_equipment: ["Espada curta de Gruner", "Duas adagas", "Arco curto", "Aljava"]
+  equipment_location: "Relva próxima da mesa, visível; propriedade de Eron, fora de alcance imediato, não perdida."
+  dragon: {appearance: "Escamas de bronze", distance_m_approx: 20, posture: "Pousado, asas recolhidas", identity: "Desconhecida", intent: "Sem ataque imediato, pergunta identidade e autoridade de Eron"}
+  escort: "20 construtos recuados em campo aberto, proibidos de atacar"
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1263
+  transcription_commit: "ea933d0ca2ade3133c0e87428ae48a69c66bb0f3"
