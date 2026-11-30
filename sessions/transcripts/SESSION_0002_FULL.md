@@ -11338,3 +11338,42 @@ Ele aponta o focinho para uma das cristas montanhosas.
 Próxima refeição: **15h00**. Voo em andamento. Armas e aljava junto ao reservatório.
 
 O 19 informado foi considerado a face natural do dado. As áreas apresentadas são as categorias territoriais do levantamento anterior, não um novo levantamento de precisão.
+
+
+## [1290] JOGADOR
+
+- Um dia vou lá sem dúvidas e cara aqui do alto realmente é muito lindo mas vamos voltar antes que o sistema tenha um treco kkkkkkkkk
+
+## [1291] MESTRE
+
+## Dia 50 — 14h36 | Barak-Zirak
+
+— Hahahaha! Seria uma pena danificar uma máquina tão antiga logo depois de restaurá-la!
+
+Vaeltharion faz uma ampla curva sobre o reservatório e inicia a descida. À medida que vocês se aproximam do solo, os campos recuperam suas dimensões e os cinco amigos tornam-se novamente distinguíveis. O dragão pousa suavemente na relva, recolhe as asas e abaixa o corpo para permitir que você desça.
+
+— Guardião, retorno confirmado. Não foram detectadas ameaças durante sua ausência — anuncia o Sistema Central.
+
+Gharum começa a rir.
+
+— Sistema, pode voltar a respirar!
+
+— Não possuo sistema respiratório.
+
+Thar'Gorun e Lethárien caem na gargalhada. Vaeltharion olha para você, divertido.
+
+— Da próxima vez, Eron, podemos voar acima das nuvens. Mas acredito que, por hoje, ainda temos uma cerveja para terminar.
+
+Suas armas e sua aljava permanecem onde você as deixou, junto ao reservatório.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 50, 14h36.
+- **NPCs Presentes e Relação:** Vaeltharion, amigo; Gharum, Thar'Gorun, Tharandor, Lethárien, Ssyraeth, Sistema Central e escolta recuada.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad, convivência diplomática e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Primeiro passeio aéreo concluído com pouso seguro; convite para visitar a morada de Vaeltharion permanece válido.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**. Nenhuma rolagem necessária. Armas ainda não recolhidas.
