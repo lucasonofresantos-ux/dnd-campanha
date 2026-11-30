@@ -1046,3 +1046,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 52, 15h12:** Eron chega ao posto da Vigília e solicita escolta para levantamento. Iria pede autorização, duração, regiões e informação sobre ameaça concreta; disponibilidade pendente. Sem designação, gasto, XP ou rolagem. Turnos 1492–1493.
 
 - **Dia 52, 15h18:** Eron apresenta autorização e esclarece finalidade preventiva da escolta, sem conflito concreto conhecido. Iria designa Garrick para os três primeiros dias, sujeito à reavaliação; solicita horário e local de encontro. Ordem em preparação. Sem despesa, XP ou rolagem. Turnos 1494–1495.
+
+- **Dia 52, 15h20:** Eron define encontro de Garrick Dia53 às 06h na estalagem e oferece pagamento de diária à Vigília. Iria fixa 2 PO/dia, 6 PO previstos pelos três primeiros dias, pagamento ao término; emite ordem selada e entrega cópia. Nenhum pagamento, XP ou rolagem. Turnos 1496–1497.
