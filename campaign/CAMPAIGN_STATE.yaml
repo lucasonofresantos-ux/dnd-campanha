@@ -2962,3 +2962,19 @@ day51_ed_confidentiality_and_expenses:
   xp_provisional: 3950
   last_saved_turn: 1383
   transcription_commit: "66a996fc79417c7eb197e0793cb0f1573f833a30"
+
+
+day51_harlan_whereabouts:
+  time: "12h01"
+  scene: "Estalagem de Alda"
+  alda_report: "Harlan visto pela manhã perto dos armazéns conversando com carroceiros e organizando transportes, deve permanecer no povoado durante a tarde. Possíveis notícias da caravana com presente de Gruner, sem confirmação de entrega."
+  ed: "Oferece aguardar enquanto Eron resolve assunto com Harlan, organizando documentos."
+  pending_dialogue: "Alda pergunta se Eron pretende enviar outra encomenda a Valdreon."
+  meal: "Conta pendente 3 PP e 4 PC; consumo não declarado."
+  money: {gold: 30, silver: 7, copper: 2}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1385
+  transcription_commit: "856d2846aa74a7e69f70c268033af3e51137efc1"
