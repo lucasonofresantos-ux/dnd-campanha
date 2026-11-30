@@ -1011,3 +1011,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 10h25:** Eron dispensa presença na reunião do Conselho; Maela confirma caráter administrativo e apresentação pelo intendente às 14h. Processo preparado; posse e levantamento ainda não autorizados. Ed planeja reunir equipe e instrumentos, possível início Dia53 condicionado à autorização. Maela pergunta onde comunicar decisão. Sem despesa ou rolagem. Turnos 1468–1469.
+
+
+- **Dia 52, 10h27:** Eron confirma estalagem de Alda como local para receber notícia do Conselho. Maela enviará mensageiro após decisão; Ed sai para reunir equipe e pretende almoçar na estalagem às 12h. Eron ainda na Intendência; reunião das 14h pendente. Sem despesa ou rolagem. Turnos 1470–1471.
