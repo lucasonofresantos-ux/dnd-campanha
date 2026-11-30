@@ -786,3 +786,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 15h15–17h45 — Seis Caminhos:** Eron apresenta Salão, Mina, Oficina, Saber, Lança e Balança a Vaeltharion e aos aliados terrestres; retornam ao Vale, onde Ssyraeth aguardou. Visita limitada às áreas recomendadas. Vaeltharion oferece reconhecimento geográfico; distâncias não determinadas. Turnos 1302–1303.
+
+
+- **Dia 50, 17h48 — Barak-Zirak:** Vaeltharion comenta a Lança e o Saber, manifesta interesse na causa do Selamento e sugere examinar saídas externas do Salão. Nenhuma saída verificada. Turnos 1304–1305.
