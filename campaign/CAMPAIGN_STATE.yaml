@@ -2695,3 +2695,19 @@ day51_mithral_identification:
   adjudication: "Vantagem por perícia e ferramenta proficientes aplicáveis; identificação e CD definidas pelo Mestre; sem XP por exame profissional rotineiro."
   last_saved_turn: 1349
   transcription_commit: "df3af423a3b4124785f74d3c87cdf42c3a2f0e43"
+
+
+day51_garrick_mithral_lead:
+  time: "09h49"
+  scene: "Ferraria de Durnak, Pouso das Três Fontes"
+  merchant: "Garrick Voss, negociante de ferramentas e suprimentos de mineração, retorno esperado em alguns dias segundo Durnak."
+  alleged_origin: "Antiga pedreira abandonada perto de afluente do rio, cerca de dois dias de viagem ao norte; trabalhadores teriam encontrado fragmentos desobstruindo galeria. Relato indireto, sem verificação ou coordenadas."
+  durnak: "Surpreso pela identificação, especula sobre impacto econômico e pergunta se Eron conhece antigas minas anãs ao norte."
+  work_offer: "Ainda não aceito."
+  combat: false
+  dice_rolled: false
+  money: {gold: 153, silver: 7, copper: 2}
+  xp_provisional: 3950
+  audit_correction: "Turno 1349: afirmação de execução Python não corresponde a chamada efetiva do executor; números não verificáveis. Identificação narrativa preservada, sem rerrolagem retroativa; correção adicionada ao ROLL_LOG."
+  last_saved_turn: 1351
+  transcription_commit: "e24aaaf4bd19f90ca26b73f5d6b13b1eaf6d679f"
