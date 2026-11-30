@@ -4024,3 +4024,37 @@ Lethárien volta-se para você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Horário e planos dos NPCs adjudicados pelo Mestre; reunião, terminal e relatório produtivo ainda não concluídos. Estado YAML, log de dados e auditoria de XP pendentes.
+
+
+## [1065] JOGADOR
+
+- Nem quero, quero só reestabelecer este lugar e obrigado por me ouvirem avise o (o nome do ente) que agradeço a ele também e a você também Ssyraeth
+
+## [1066] MESTRE
+
+Lethárien inclina respeitosamente a cabeça.
+
+— Transmitirei seus agradecimentos a Tharandor. Tenho certeza de que ficará satisfeito com nossa conversa.
+
+Ssyraeth ergue a cabeça das pedras.
+
+— E quando desejar retornar às águas, meu amigo, será bem-vindo.
+
+O Sistema Administrativo informa:
+
+— Guardião, as equipes de recuperação continuam trabalhando. As orientações dos representantes locais serão incorporadas às atividades produtivas conforme os acordos estabelecidos.
+
+Lethárien olha para você.
+
+— Precisa de minha companhia para mais alguma coisa? Caso contrário, retornarei ao bosque para conversar com minhas irmãs.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h42.
+- **NPCs Presentes e Relação:** Lethárien e Ssyraeth (aliadas); vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Restauração do Vale e investigação da instalação submersa.
+- **Eventos Cruciais Ocorridos:** Agradecimentos aos três aliados; cooperação reafirmada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Horário adjudicado pelo Mestre. Formalização do conselho, terminal, atualização do YAML, log de dados e auditoria de XP pendentes.
