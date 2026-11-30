@@ -882,3 +882,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 10h01 — Ferraria:** Eron autoriza Durnak a ajudar com registros territoriais e esclarece preocupação com possíveis descobertas indevidas, não com o depósito em si. Durnak promete verificar titularidade, disponibilidade, autoridade e direitos minerais discretamente; propõe retomar o trabalho. Nenhum resultado fundiário, teste ou alteração de recursos. Turnos 1366–1367.
+
+
+- **Dia 51, 10h02 — Ferraria:** Eron aceita trabalho de 3 PO e pretende chegar à Alda ao meio-dia e organizar viagem da família de Valdreon. Durnak indica Harlan, prepara ferro e oferece auxílio. Teste de Destreza (Ferramentas de Ferreiro) com vantagem +7 pendente; Orientação opcional. Nenhum pagamento ou fabricação concluída. Turnos 1368–1369.
