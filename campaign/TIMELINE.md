@@ -975,3 +975,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 06h03:** Eron aceita conversar em sala reservada do armazém de Harlan. Comerciante reafirma comissão de 6%, recibos e autorização prévia de despesas extraordinárias; pergunta composição e urgência do lote. Nenhuma barra apresentada ou entregue; sem rolagens. Turnos 1444–1445.
+
+
+- **Dia 52, 06h10:** Eron apresenta 60 barras a Harlan, mantendo quatro na Bolsa Porta-Tudo para a Intendência. Uma amostra pesa 5 lb e tem avaliação preliminar favorável. Lote nominal 300 lb, estimativa bruta 15.000 PO, comissão 900 PO e líquido 14.100 PO. Harlan propõe vendas distribuídas e pergunta prioridade de recebimento e reserva para transporte familiar; conferência integral, recibo e transferência ainda pendentes. Turnos 1446–1447.
