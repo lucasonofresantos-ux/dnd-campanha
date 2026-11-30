@@ -417,3 +417,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [1497] Dia52 15h20. Ordem de escolta selada emitida, Garrick deverá comparecer à estalagem às 06h do Dia53. Contribuição 2 PO/dia, 6 PO previstos após três dias, sem pagamento efetuado. Sem XP ou rolagem.
 
 - [1499] Dia52 15h22. Eron paga 6 PO territoriais à Vigília, três diárias de Garrick quitadas; recibo entregue. Caixa territorial 170 PO. Sem XP ou rolagem.
+
+- [1501] Dia52 15h32. Eron visita Durnak e cumprimenta em anão; movimento sazonal na ferraria, Durnak pergunta sobre terras e Intendência. Sem compra, serviço, XP ou rolagem.
