@@ -772,3 +772,49 @@ O Sistema Central manifesta-se:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Especializações e tempo de deslocamento adjudicados pelo Mestre; projetos ainda não validados, nenhuma unidade nova contabilizada. Estado YAML e lacunas anteriores pendentes.
+
+## [939] JOGADOR
+
+- Se Karak-Mith tiver saídas externas que se mantenham bloqueadas, agora abra o caminho
+
+## [940] MESTRE
+
+— Ordem recebida, Guardião. Todos os acessos exteriores de Karak-Mith permanecerão bloqueados. Os protocolos de contenção dos setores profundos serão mantidos independentemente da abertura do Caminho.
+
+## Dia 29 — 07h08 | Caminho da Mina
+
+As inscrições rúnicas ao redor da porta se iluminam. O mecanismo de abertura produz um ruído grave, acompanhado pelo movimento das engrenagens sob o piso.
+
+A monumental porta de pedra se abre, revelando o corredor de cinquenta metros que conecta o Salão a Karak-Mith.
+
+Do outro lado, você avista uma ampla câmara administrativa sustentada por pilares maciços. Algumas luminárias estão apagadas. O ar que chega pelo corredor é frio e carrega um intenso cheiro de pedra úmida e minério.
+
+As dez sentinelas permanecem prontas para acompanhá-lo.
+
+O Sistema Administrativo de Karak-Mith anuncia:
+
+— Caminho estabilizado. Acessos exteriores conhecidos bloqueados. Nenhuma ameaça detectada na câmara de recepção. Os setores profundos permanecem interditados.
+
+| Sistema | Situação |
+|---|---|
+| Caminho da Mina | Aberto |
+| Acessos exteriores conhecidos | Bloqueados |
+| Contenção elemental | 73% — ativa |
+| Sentinelas sob seu comando imediato | 10 |
+| Sentinelas operacionais em Karak-Mith | 12 |
+| Setores profundos | Interditados |
+
+— Bem-vindo a Karak-Mith, Guardião.
+
+O caminho está livre à sua frente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Limiar do Caminho de Karak-Mith, Dia 29, 07h08.
+- **NPCs Presentes e Relação:** Dez sentinelas e sistemas administrativos, cooperativos.
+- **Linha de Missão Ativa:** Recuperação e exploração de Karak-Mith.
+- **Eventos Cruciais Ocorridos:** Caminho da Mina aberto; acessos exteriores conhecidos bloqueados; contenção mantida. Eron ainda não atravessou.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Tempo e descrição da recepção adjudicados pelo Mestre; ausência de ameaça detectada não garante segurança. Estado YAML e lacunas anteriores pendentes.
