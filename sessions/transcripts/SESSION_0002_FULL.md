@@ -12258,3 +12258,63 @@ A carga está dentro da capacidade conhecida da bolsa, considerando os pertences
 **Furtividade: `1d20+9`**, pendente para a saída.
 
 Nota de auditoria: a execução Python da rolagem de caça apresentada no turno anterior não foi efetivamente comprovada. Preservo o acontecimento narrado, mas corrigirei o registro de execução. O peso da carga é uma estimativa do Mestre.
+
+
+## [1328] JOGADOR
+
+- não ja esta bom e muito obrigado pelo café
+- sistema avise os admininstradores e o dragão que sai quando acordadem
+
+furtividade 19
+
+sobrevivencia 20
+
+percepção 18
+
+para ver se tem alguem vigiando a saida e sair sem ser visto e sem deixar rastros até as tres fontes
+
+## [1329] MESTRE
+
+### Dia 51 — 04h12 | Monte Veyra
+
+— Avisarei a todos assim que estiverem disponíveis, Guardião. Boa viagem. Thûn-Khazad estará aguardando seu retorno.
+
+Você segue até a entrada principal e prepara sua saída.
+
+Testes do jogador
+
+Furtividade: 19, 1d20+9 · Dado informado, 28
+Sobrevivência: 20, 1d20+5 · 20 natural, 25
+Percepção: 18, 1d20+7 · Dado informado, 25
+
+Os três testes são bem-sucedidos.
+
+Você examina cuidadosamente as imediações antes de sair. Não encontra vigias, pegadas humanas recentes ou indícios de observação da entrada. Após sua passagem, a porta volta a se confundir perfeitamente com a encosta rochosa.
+
+Utilizando o terreno pedregoso, a vegetação e os cursos d'água, você desce o Veyra sem deixar uma trilha identificável que conduza ao acesso de Thûn-Khazad.
+
+### Dia 51 — 06h50 | Pouso das Três Fontes
+
+27 dias desde sua última partida do povoado.
+
+O povoado começa a despertar. A fumaça das chaminés mistura-se à neblina matinal, o som dos primeiros martelos vem da direção da ferraria e alguns comerciantes começam a organizar suas bancas.
+
+A estrada que você ajudou a construir permanece em uso. Uma carroça carregada atravessa o trecho em direção ao povoado.
+
+Ao longe, a estalagem de Alda já está com as janelas iluminadas. Tudo parece relativamente tranquilo.
+
+Você está novamente nas Três Fontes, com toda a caça guardada na bolsa e sem ter identificado ninguém seguindo ou observando seu percurso.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Entrada do Pouso das Três Fontes, Dia 51, 06h50.
+- **NPCs Presentes e Relação:** Moradores e comerciantes locais; nenhum contato direto ainda.
+- **Linha de Missão Ativa:** Retorno ao povoado e assuntos pendentes.
+- **Eventos Cruciais Ocorridos:** Saída discreta de Veyra, entrada novamente selada e camuflada, chegada segura ao povoado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+A Bolsa Porta-Tudo contém os produtos dos cinco corços e das três lebres. Nenhuma perda, dano ou gasto durante o percurso.
+
+Os dados informados foram interpretados como faces naturais, aplicando os modificadores da ficha. O horário de chegada foi estimado pelo Mestre considerando a descida cautelosa.
