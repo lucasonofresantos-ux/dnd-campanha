@@ -10653,3 +10653,47 @@ Ssyraeth mantém a cabeça acima da água. Gharum e Thar'Gorun interrompem a con
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Nenhum combate iniciado. Teste pendente.
+
+
+## [1260] JOGADOR
+
+20 natural e se couber use orientação
+
+- ele esta longe de mais, para a gente ver o vulto a essa distancia... porra sabia que ia encontrar isso, ta ai por que eu perguntei de dragões, aposto que tem um ninho no limite do vale... ótimo esta vindo para ca
+- escolta saia de tras das arvores não quero que pense que é uma emboscada recuem bastante e fiquem em campo aberto e não ataquem por nada
+
+## [1261] MESTRE
+
+## Dia 50 — 13h23 | Barak-Zirak
+
+**Percepção — 1d20+7 → [20 natural] + 7 = 27.**
+
+Não apliquei Orientação porque o teste já foi rolado e o truque precisa ser conjurado previamente.
+
+Você distingue duas enormes asas membranosas, quatro membros, um pescoço alongado e uma cauda que acompanha os movimentos do voo. Quando a criatura inclina o corpo, a luz do sol revela um brilho metálico, semelhante ao bronze, sobre suas escamas.
+
+É um dragão. Pelo porte, certamente não é um filhote.
+
+— Ordem recebida. Recuando para terreno aberto. Nenhuma ação ofensiva autorizada — responde o Sistema Central.
+
+Os vinte construtos deixam a cobertura das árvores e se afastam pelo campo, mantendo suas armas abaixadas.
+
+Tharandor acompanha o voo da criatura.
+
+— Nunca o vi nestas terras, Eron.
+
+Lethárien observa em silêncio. Gharum e Thar'Gorun permanecem junto à mesa, enquanto Ssyraeth emerge um pouco mais da água.
+
+O dragão altera a inclinação das asas e começa a perder altitude sobre o reservatório. Sua trajetória aponta para a região onde vocês estão reunidos. Ainda não há sinal de ataque, nem é possível afirmar de onde veio ou se possui um ninho nas montanhas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 50, 13h23.
+- **NPCs Presentes e Relação:** Cinco amigos e aliados, Sistema Central, escolta recuada em campo aberto e dragão desconhecido aproximando-se.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad; contato com criatura desconhecida.
+- **Eventos Cruciais Ocorridos:** Dragão avistado; escamas aparentemente bronzeadas; escolta proibida de atacar.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Rolagem física informada pelo jogador. Nenhuma iniciativa iniciada.
