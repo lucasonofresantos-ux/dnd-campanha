@@ -876,3 +876,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h58 — Sala reservada da ferraria:** Durnak oferece investigar discretamente aquisição territorial, recomenda preservar sigilo e manifesta desejo de visitar o Salão; pergunta causa do selamento. Oferta e visita ainda não autorizadas. Eron não revelou novos detalhes. Turnos 1362–1363.
+
+
+- **Dia 51, 10h00 — Sala reservada da ferraria:** Eron descreve a Durnak a situação dos seis territórios, hipótese de sabotagem interna e intenção de levá-lo ao Salão futuramente; adia revelar a Alda e Iria. Durnak oferece apoio e investigação discreta da origem do mithral e dos registros territoriais. Nenhuma diligência iniciada, teste ou alteração de recursos. Turnos 1364–1365.
