@@ -14926,3 +14926,52 @@ Harlan aproxima a balança.
 - **Carga territorial:** 64 barras de ouro ainda na Bolsa Porta-Tudo.
 
 Nenhuma mercadoria apresentada ou entregue até o momento. Nenhuma rolagem necessária.
+
+
+## [1446] JOGADOR
+
+- Aqui meu amigo trouxe isso aqui para você
+
+E coloco a parte que trouxe para ele sobre a mesa barra a barra
+
+## [1447] MESTRE
+
+### Dia 52 — 06h10 | Armazém de Harlan
+
+A primeira barra de ouro repousa sobre a mesa com um baque surdo. Harlan aproxima a balança. Quando você coloca a décima barra, ele para de escrever. Na vigésima, recosta-se na cadeira. Quando a sexagésima é colocada sobre a mesa, o comerciante passa a mão pelo rosto.
+
+— Pelos deuses, Eron... Você disse que tinha ouro, não que tinha uma tesouraria inteira!
+
+Harlan pesa uma das barras e examina sua superfície com a pedra de toque.
+
+— Cinco libras. A qualidade aparente é excelente. Preciso conferir as demais, mas, se todas estiverem nesse padrão, estamos falando de quinze mil peças de ouro.
+
+| Lote apresentado | Quantidade |
+|---|---:|
+| Barras de ouro | 60 |
+| Peso nominal | 300 lb (136,08 kg) |
+| Valor bruto de referência | 15.000 PO |
+| Comissão acordada (6%) | 900 PO |
+| Receita líquida estimada | 14.100 PO |
+
+Harlan contempla novamente as barras.
+
+— Consigo trabalhar com esse volume, mas não vou inundar o mercado local. Distribuirei as vendas entre meus contatos, e as primeiras conversões poderão ocorrer dentro daqueles três a cinco dias que mencionei. Para liquidar tudo, precisarei de mais tempo.
+
+Ele aproxima o livro-caixa.
+
+— Duas coisas, meu amigo. Quanto precisa receber primeiro e posso reservar parte da receita para trazer sua família de Valdreon? Quero organizar isso direito, inclusive as ferramentas do seu pai.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada do armazém de Harlan, Dia 52, 06h10.
+- **NPCs Presentes e Relação:** Harlan — parceiro comercial, impressionado com o lote.
+- **Linha de Missão Ativa:** Financiamento da aquisição do Veyra e reunião familiar.
+- **Eventos Cruciais Ocorridos:** 60 barras apresentadas; avaliação preliminar favorável de uma amostra; conferência integral e recibo pendentes.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
+- **Ouro territorial:** 60 barras sobre a mesa, ainda sob controle de Eron; quatro barras na Bolsa Porta-Tudo, destinadas à Intendência.
+
+Nenhuma venda, pagamento ou transferência definitiva de custódia efetuada. O valor comercial permanece estimativo até a avaliação integral. Nenhuma rolagem necessária.
