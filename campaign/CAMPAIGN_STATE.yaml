@@ -2978,3 +2978,19 @@ day51_harlan_whereabouts:
   xp_provisional: 3950
   last_saved_turn: 1385
   transcription_commit: "856d2846aa74a7e69f70c268033af3e51137efc1"
+
+
+day51_harlan_called_to_inn:
+  time: "12h14"
+  scene: "Estalagem de Alda"
+  meal_payment: {silver: 3, copper: 4}
+  messenger_payment: {gold: 1}
+  money: {gold: 29, silver: 3, copper: 8}
+  meal: "Conta quitada; consumo não declarado."
+  harlan: "Alda envia rapaz aos armazéns às 12h02; Harlan chega às 12h14 e se senta junto a Eron e Ed. Aguarda pedido; nenhum transporte negociado."
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1387
+  transcription_commit: "96c68ecb39c675033e0d2d053bf171abee8523ce"
