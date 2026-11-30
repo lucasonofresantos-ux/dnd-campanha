@@ -2436,3 +2436,20 @@ day50_nikka_wooden_spoon_story:
   xp_provisional: 3925
   last_saved_turn: 1319
   transcription_commit: "2f4b4967bb14318c87130f338ac8b1ff0ddadfe1"
+
+
+day50_preparation_return_three_fountains:
+  time: "18h38"
+  scene: "Margem do reservatório de Barak-Zirak"
+  departure_intent: "Eron pretende retornar às Três Fontes no Dia51 e permanecer alguns dias fora; ainda não partiu."
+  hunt_request: {roe_deer_minimum: 5, hares: 3, status: "Pendente; avaliação de fauna proposta, nenhum animal abatido; aguarda decisão sobre caça pessoal ou delegada."}
+  interim_governance: "Proposta de manutenção da autonomia civil da Mina e Vale e coordenação operacional pelo Sistema nos demais territórios e Salão; sem nomeações novas. Atividades autorizadas continuam; limites de defesa e isolamento extraordinários aguardam decisão de Eron."
+  dragon_offer: "Permanecer na região, visitar ocasionalmente e ajudar caso haja problema; sem obrigação formal."
+  inspection: "Acessos de Veyra em levantamento; resultado pendente."
+  equipment: "Armas e aljava junto à mesa, sem recolhimento declarado."
+  meal_18h: "Servida; consumo não declarado."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1321
+  transcription_commit: "eb97cb0e510a5085ff6c7ed517ad9ed50618c07b"
