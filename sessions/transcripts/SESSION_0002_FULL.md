@@ -16454,3 +16454,40 @@ Maela informa que a remessa será despachada amanhã pela manhã. Eventuais taxa
 - **Crédito administrativo:** 470 PO.
 
 Nenhuma nova cobrança ou rolagem.
+
+GitHub sincronizado. Transcrição, estado e cronologia atualizados, com commits confirmados.
+
+## [1514] JOGADOR
+
+- Ótimo e já deve vir com oque tiver de requerimentos e lavras se tiver alguma
+
+## [1515] MESTRE
+
+### Dia 52 — 16h38 | Intendência das Três Fontes
+
+— Bem lembrado — responde Maela, recuperando o expediente antes de guardá-lo.
+
+Ela acrescenta uma solicitação de certidão dos registros minerais da outra jurisdição, abrangendo toda a extensão da serra indicada no mapa.
+
+— Pedirei os requerimentos pendentes, as autorizações de pesquisa e prospecção, as concessões de lavra vigentes e os registros extintos ou revogados. Se houver algum direito constituído, solicitarei também o nome do titular, o mineral autorizado, os prazos e os documentos de delimitação. Se nada constar, pedirei uma certidão negativa.
+
+Ed concorda.
+
+— Assim conseguimos lançar tudo no mapa e identificar eventuais sobreposições. Vamos separar os direitos efetivamente concedidos dos simples requerimentos. Não quero descobrir uma concessão depois de terminarmos o memorial.
+
+Maela incorpora a solicitação ao expediente que seguirá amanhã.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência das Três Fontes, Dia 52, 16h38.
+- **NPCs Presentes e Relação:** Ed Harren e Maela Voss — colaboradores.
+- **Linha de Missão Ativa:** Aquisição territorial e direitos minerais do Veyra e da serra.
+- **Eventos Cruciais Ocorridos:** Incluída solicitação de certidões e registros minerais da jurisdição vizinha.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+- **Crédito administrativo:** 470 PO.
+
+A existência de requerimentos ou lavras na outra jurisdição ainda não foi confirmada. Nenhuma nova cobrança ou rolagem.
