@@ -15721,3 +15721,50 @@ Ela recolhe as tigelas e aponta para a despensa.
 - **Recursos territoriais:** 206 PO e quatro barras de ouro.
 - **Crédito na Intendência:** 470 PO.
 - **Reunião do Conselho:** 14h00.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+Método de medição incorporado ao planejamento de Ed. Nenhuma rolagem, despesa ou alteração de XP.
+
+## [1482] JOGADOR
+
+- tá já vou la, e aqui Alda 30 moedas de ouro fiquei de pagar a comida e a hospedagem para ele isso já cobre alguma coisa e quando estiver para acabar me avisa antes
+- Ed eu vou lá se não a patroa me bate com a colher de pau vou ficar aqui até ter notícias do conselho e pelo menos tenho oque fazer até lá e você vai se planejando, vou lá
+
+## [1483] MESTRE
+
+### Dia 52 — 12h25 | Estalagem de Alda
+
+Alda confere as trinta moedas de ouro e abre seu livro de contas.
+
+— Vou deixar registrado como crédito para a alimentação e hospedagem do Ed e da equipe. Conforme forem utilizando, desconto daqui. Avisarei quando estiver acabando, pode deixar.
+
+Ed agradece e recolhe os pergaminhos.
+
+— Vou terminar o planejamento e orientar os auxiliares. Retorno assim que souber da decisão do Conselho.
+
+Alda ergue a colher de pau.
+
+— Eron, não dê ouvidos a ele. Nunca bati em ninguém com esta colher. Ainda!
+
+Ed sai da estalagem rindo.
+
+Na despensa, Alda mostra duas prateleiras de madeira. A primeira está inclinada, com um dos suportes frouxos. A segunda apresenta uma rachadura próxima à extremidade e começa a ceder sob o peso dos mantimentos.
+
+— Se conseguir deixar as duas firmes, já fico satisfeita. Tenho algumas tábuas, pregos e ferramentas no depósito dos fundos, caso precise.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Despensa da estalagem de Alda, Dia 52, 12h25.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed — saiu para organizar a equipe.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Adiantamento de 30 PO para alimentação e hospedagem da equipe de levantamento.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 176 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Crédito com Alda:** 30 PO, destinado à equipe.
+- **Reunião do Conselho:** 14h00.
