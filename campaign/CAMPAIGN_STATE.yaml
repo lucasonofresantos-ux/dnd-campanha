@@ -3727,3 +3727,22 @@ day52_council_notification_arrangement:
   dice_rolled: false
   last_saved_turn: 1471
   transcription_commit: "c361946ce919f55fe7f0faa4fa0a8066abf56c05"
+
+
+day52_alda_waiting_for_council:
+  time: "10h35"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Alda Tress"]
+  activity: "Eron oferece ajuda; Alda indica lenha, batatas e duas prateleiras para conserto. Tarefa ainda não escolhida."
+  council_status: "Pendente; reunião às 14h. Ed pretende almoçar às 12h."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 206
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1473
+  transcription_commit: "8ea4205d21d8529debc12431dc941be06fef648d"
