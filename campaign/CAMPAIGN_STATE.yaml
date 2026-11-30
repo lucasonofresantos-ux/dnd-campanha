@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1264] JOGADOR — apresentação de Eron e aliados."
-  last_saved_dm_turn: "[1265] MESTRE — apresentação de Vaeltharion."
+  last_saved_player_turn: "[1266] JOGADOR — herança, intenções e perguntas a Vaeltharion."
+  last_saved_dm_turn: "[1267] MESTRE — relato biográfico e vestígios exteriores."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2006,3 +2006,22 @@ day50_vaeltharion_introduction:
   xp_provisional: 3925
   last_saved_turn: 1265
   transcription_commit: "c12b9244e905a71b458ca3afeb1c0d5081b61645"
+
+
+day50_vaeltharion_biography:
+  time: "13h26"
+  scene: "Margem do reservatório de Barak-Zirak"
+  eron_disclosures: "Herança de Gruner Barba de Cobre; provável ascendência, não comprovada; seis Caminhos reativados; intenções de preservação, investigação e paz; autonomia administrativa da Mina e do Vale."
+  dragon_claims:
+    age_years: 243
+    residence: "Além das montanhas que cercam Barak-Zirak, há cerca de 40 anos; não reside no Vale propriamente."
+    knowledge: "Conheceu anões em viagens, não testemunhou o império anterior ao Selamento; desconhece Gruner."
+    exterior_clue: "Relata vestígios de construções anãs além das montanhas; origem e vínculo com Thûn-Khazad não verificados."
+    intentions: "Declara não desejar tomar as terras e admite convivência pacífica."
+  question: "Encontrou alguma explicação para o desaparecimento dos anões?"
+  equipment: "Armas e aljava ainda na relva."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1267
+  transcription_commit: "d4a57b79c3e13be8aa6d93487da2e1edad659b5a"
