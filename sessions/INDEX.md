@@ -325,3 +325,5 @@
 - [1472–1473] Dia52 10h35. Sessão 0002, ERON-RIVER-ASTERION-001. Eron oferece ajuda a Alda; tarefa a escolher. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1474–1475] Dia52 10h35–12h00. Sessão 0002, ERON-RIVER-ASTERION-001. Ajuda a Alda, refeição e cerveja oferecidas; Ed chega para almoço. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1476–1477] Dia52 12h10. Sessão 0002, ERON-RIVER-ASTERION-001. Almoço, equipe de Ed reunida e planejamento preliminar apresentado; decisão de acompanhamento pendente. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
