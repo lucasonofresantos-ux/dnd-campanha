@@ -7408,3 +7408,38 @@ Tharandor contempla a paisagem.
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Confraternização entre os aliados. Segunda caneca de cerveja consumida.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível | Leve calor provocado pela bebida, sem penalidades mecânicas.
+
+
+## [1204] JOGADOR
+
+- Nem fala, isso também é bom, e a trazer eles vou pensar em algo que não os coloque em risco talvez mande recado por um goblin, estes são mais leais do que parecem e não entregam um amigo nem pela própria vida, e o mapa é uma brincadeira, ele vai ficar feliz e orgulhoso de receber mas vai se irritar toda vez que ver as runas anãs mal feitas kkkkkkkkkkk
+
+## [1205] MESTRE
+
+— Então o mapa é uma maneira de dizer que sente saudades dele e, ao mesmo tempo, garantir que nunca passe um dia sem pensar em você! — Gharum gargalha. — Muito bem pensado!
+
+Lethárien sorri.
+
+— A lealdade não depende da espécie, mas dos laços que construímos. Pelo que contou sobre Brakka e Nikka, compreendo por que confia tanto neles.
+
+Tharandor concorda lentamente.
+
+— Um mensageiro de confiança pode ser uma boa solução. Não precisa conhecer a localização dos Caminhos para entregar um recado. Os detalhes da viagem poderão ser acertados posteriormente.
+
+Ssyraeth movimenta a cauda sob a água.
+
+— Agora imagine a expressão de Gruner quando descobrir que, enquanto ele reclamava das runas daquele mapa, seu filho estava recuperando as verdadeiras inscrições de um império anão!
+
+Gharum olha para você com um sorriso malicioso.
+
+— Só espero que ele não encontre nenhum erro nas runas que você restaurou por aqui. Afinal, não queremos uma quinta surra!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 19h30.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Conversa sobre estabelecer contato seguro com a família adotiva por intermédio de um mensageiro goblin de confiança.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível | Duas canecas consumidas, sem penalidades.
