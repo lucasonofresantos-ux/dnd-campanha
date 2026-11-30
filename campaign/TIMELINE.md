@@ -735,3 +735,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 50, 13h20 — [1254–1255]:** Eron relata a antiga barraca de Brakka e imagina sua reação ao porto, de Gruner à Oficina e de Nikka e Thaelion ao Vale. Aliados acolhem a possibilidade; nenhuma nomeação ou convite realizado. Segunda caneca servida e um gole consumido, sem condições negativas ou rolagens.
 
 - **Dia 50, 13h22 — [1256–1257]:** Durante a celebração, Eron aponta silhueta aérea distante; Lethárien confirma avistamento. Entidade não identificada. Solicitado teste de Percepção 1d20+7, aguardando jogador. Sem combate, dados ou XP novos.
+
+- **Dia 50, 13h22 — [1258–1259]:** Eron ordena recuo da escolta para evitar aparência hostil. Vinte construtos recuam para trás das árvores, sem erguer armas. Silhueta ainda não identificada; teste de Percepção pendente. Sem combate ou alteração de recursos.
