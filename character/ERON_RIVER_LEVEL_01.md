@@ -749,3 +749,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia52 08h25: 500 PO territoriais entregues à Intendência, 30 PO aplicados às certidões iniciais e 470 PO em crédito administrativo restituível se não utilizado. Recibo autenticado e parecer de avaliação comercial recebidos; quatro barras permanecem com Eron. Caixa territorial 206 PO; patrimônio pessoal 29PO0PP2PC. PV39/39, CA16, magias2/2, inspiração disponível. Turno1465.
+
+
+- **Dia 52, 12h25 — turno 1483:** 30 PO do caixa territorial entregues a Alda como crédito de hospedagem e alimentação de Ed e equipe, sem consumo ainda. Caixa territorial 176 PO e quatro barras de ouro; crédito na Intendência 470 PO; crédito com Alda 30 PO. Patrimônio pessoal preservado em 29 PO e 2 PC. Nenhum outro recurso alterado.
