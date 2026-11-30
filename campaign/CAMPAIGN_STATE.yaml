@@ -847,3 +847,22 @@ day40_post_iv_link_repaired:
   guide_location: "Morada de Ssyraeth"
   instrument_restoration_complete: false
   baraz_khaz_path: sealed
+
+day40_surface_return:
+  time: "17h05"
+  scene: "Margem do reservatório de Barak-Zirak"
+  immersion_ended: true
+  helmet_worn: false
+  helmet_attuned: true
+  helmet_custody: "Temporariamente com Eron"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  escort: {fortress_guardians: 8, runic_bastions: 4, runic_artillery: 4, sentinels: 4}
+  ssyraeth_post_search_delegated: [I, II, III, V]
+  post_search_results: pending
+  soil_mineral_application: "Proposta em discussão entre aliados; não executada"
+  evening_meal: preparing
+  hp: 39
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
