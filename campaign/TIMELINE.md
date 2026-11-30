@@ -1008,3 +1008,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 08h25–10h20:** Ed e Maela conferem documentação territorial e mineral; competência local sobre Veyra e adjacências, prospecção expirada, pesquisa revogada, concessão de ferro inferior vigente com marcos a identificar. Nenhum título particular do monte localizado nos registros locais examinados. Conselho reúne-se às 14h00, intendente concorda apresentar pedido; Maela oferece solicitar palavra a Eron e incluir pedido independente de levantamento. Nenhuma autorização concedida, gasto ou rolagem. Turnos 1466–1467.
+
+
+- **Dia 52, 10h25:** Eron dispensa presença na reunião do Conselho; Maela confirma caráter administrativo e apresentação pelo intendente às 14h. Processo preparado; posse e levantamento ainda não autorizados. Ed planeja reunir equipe e instrumentos, possível início Dia53 condicionado à autorização. Maela pergunta onde comunicar decisão. Sem despesa ou rolagem. Turnos 1468–1469.
