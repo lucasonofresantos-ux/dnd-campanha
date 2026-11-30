@@ -2276,3 +2276,19 @@ day50_vaeltharion_visit_request:
   xp_provisional: 3925
   last_saved_turn: 1299
   transcription_commit: "e73e4ccef048d06ee16ed84d5f805695163b379d"
+
+
+day50_vaeltharion_clearance:
+  time: "15h10"
+  scene: "Margem do reservatório de Barak-Zirak"
+  dimensions_m: {path_arch_width: 8, path_arch_height: 9, path_corridor_width: 8, path_corridor_height: 9, path_corridor_length: 50, hall_diameter: 40, hall_height: 15, dun_khazar_entry_width: 12, dun_khazar_entry_height: 10}
+  dimensions_origin: "Comprimento de 50 m preservado do lore original; outras dimensões estabelecidas pelo Mestre nesta interação após busca sem números anteriores."
+  clearance: "Vaeltharion pode atravessar os Caminhos com asas recolhidas; circulação recomendada apenas em galerias principais e espaços verificados."
+  access_status: "Eron aceita apresentar os locais caso caiba; compatibilidade confirmada; travessia ainda não iniciada."
+  mutual_aid: "Oferta de defesa e eventual alimento; dragão agradece e recomenda deixar rebanhos crescerem; sem obrigação formal ou retirada adicional."
+  equipment: "Armas e aljava junto à mesa."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1301
+  transcription_commit: "2f7a8284bf90c53c6dbe697d1d58bff1b44ebe48"
