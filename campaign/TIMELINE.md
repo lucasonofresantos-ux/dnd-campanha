@@ -990,3 +990,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 07h20:** Eron despede-se de Harlan e encontra Ed na estalagem de Alda. Café da manhã servido por 2 PP, pagamento e consumo pendentes. Ed organiza referências para pesquisa na Intendência e pergunta sobre Harlan. Saldo contratual de Ed 294 PO, nenhum pagamento efetuado. Turnos 1454–1455.
+
+
+- **Dia 52, 07h35:** Eron quita café da manhã por 2 PP pessoais, informa Ed de que acertou assuntos com Harlan e solicita conversa reservada. Após refeição, Ed conduz Eron a seu quarto na estalagem e aguarda assunto. Saldo pessoal 29 PO e 2 PC; recursos territoriais e saldo contratual de Ed inalterados. Sem rolagens. Turnos 1456–1457.
