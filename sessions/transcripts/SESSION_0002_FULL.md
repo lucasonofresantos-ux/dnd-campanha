@@ -13613,3 +13613,50 @@ Ele puxa uma cadeira e se senta ao lado de Ed.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
+
+
+## [1388] JOGADOR
+
+- Meu amigo preciso de algumas coisas primeira o que mandei chegou? Segundo voce consegue organizar o transporte de algumas pessoas de Valdreon para cá em segurança e sem que saibam que saiu e terceiro quanto de comissão você cobra para vender alguns metais e pedras preciosas sem falar que veio de mim
+
+## [1389] MESTRE
+
+### Dia 51 — 12h16 | Estalagem de Alda
+
+Harlan acomoda sua bolsa sobre a mesa e responde em voz baixa.
+
+— Vamos por partes, meu amigo.
+
+— Sobre o presente, tenho confirmação de que foi despachado corretamente. Ainda não recebi a confirmação da entrega ao seu pai. Quando o transportador retornar, saberei mais.
+
+— Quanto às pessoas, consigo organizar uma viagem discreta de Valdreon até aqui, com carroças cobertas, provisões e escolta. Posso evitar anunciar publicamente a partida e manter reservados os nomes dos passageiros. Mas preciso saber quantas pessoas são, se existem crianças e quanto de bagagem pretendem trazer.
+
+Harlan se inclina sobre a mesa ao ouvir a terceira proposta.
+
+— Metais e pedras preciosas? Trabalho com alguns comerciantes e ourives de confiança, inclusive fora de Avenhar. Posso negociar em meu próprio nome, preservando a identidade do fornecedor, desde que as mercadorias tenham procedência legítima.
+
+| Mercadoria | Comissão |
+|---|---:|
+| Metais comuns e refinados | 5% |
+| Ouro, prata e platina | 7% |
+| Pedras preciosas | 8% |
+| Mithral, adamantina e outros metais raros | 10% |
+
+— Avaliação, transporte e segurança extraordinária seriam cobrados separadamente, mediante sua aprovação. Posso distribuir as vendas entre diferentes mercados para evitar desvalorizar as mercadorias.
+
+Ele observa você com interesse.
+
+— Agora me diga, de quantas pessoas estamos falando? E qual seria aproximadamente o volume de mercadorias que pretende negociar comigo?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 12h16.
+- **NPCs Presentes e Relação:** Harlan — contato comercial; Ed Harren — cartógrafo contratado; Alda — amiga.
+- **Missões Ativas:** Regularização territorial do Veyra, transporte da família e obtenção de recursos financeiros.
+- **Eventos Cruciais Ocorridos:** Harlan apresentou condições preliminares de transporte e comercialização confidencial.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
