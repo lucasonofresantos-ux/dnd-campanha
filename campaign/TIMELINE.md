@@ -816,3 +816,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 18h41 — Barak-Zirak:** Eron delega caça de cinco corços e três lebres e autoriza administração e defesa durante ausência. Acessos exteriores selados, autenticação externa exclusiva de Eron, vigilância e registros mantidos. Nenhum abate ou partida ainda. Turnos 1322–1323.
+
+
+- **Dia 50, 18h45–Dia 51, 04h00:** Eron recolhe armas, termina cerveja e dorme 19h15–04h00. Caça delegada bem-sucedida: cinco corços, três lebres, 51,6 kg de carne, oito peles e partes adicionais. Despertar no Salão; Furtividade solicitada para saída discreta, ainda não realizada. Turnos 1324–1325.
