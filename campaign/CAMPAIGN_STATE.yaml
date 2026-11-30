@@ -2862,3 +2862,18 @@ day51_durnak_work_completed:
   adjudication: "CD15 e duração de 100 minutos definidos pelo Mestre; deslocamento à Alda conforme plano expresso. Sem XP por trabalho rotineiro."
   last_saved_turn: 1371
   transcription_commit: "cb614f7b8da7c9c4afb9e63bb49776076c696a09"
+
+
+day51_ed_harren_lunch_reunion:
+  time: "11h52"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  ed: "Recebe Eron cordialmente, relata mapear cursos de água, trilhas e caminhos comerciais e conversar com lenhador ao norte pela manhã. Pergunta sobre exploração da serra do Veyra; nenhum mapa examinado ou informação do Salão revelada."
+  meal: "Ensopado de corço, pão e cerveja servidos; consumo não declarado. Conta pendente 3 PP e 4 PC, conforme preços anteriores."
+  money: {gold: 156, silver: 7, copper: 2}
+  resources: "PV39/39 CA16 slots2/2 inspiração disponível."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  audit_correction: "Turno 1371: não houve chamada efetiva ao executor Python apesar da declaração; dados 19,3 não verificáveis. Resultado narrativo do serviço e pagamento mantidos, sem rerrolagem retroativa. Correção adicionada ao ROLL_LOG."
+  last_saved_turn: 1373
+  transcription_commit: "7736a71d7a54c5184bc963ce11a9692cfb918450"
