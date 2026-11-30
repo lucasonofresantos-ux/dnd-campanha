@@ -292,3 +292,5 @@
 - [1210–1211] Dia40 19h50 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Relato das lendas de Gruner por referência; conteúdo específico não recuperado. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1212–1213] Dia40 noite–Dia41 10h00. Sessão 0002, ERON-RIVER-ASTERION-001. Confraternização encerrada, retorno ao Salão, descanso longo completo e intenção de recuperar Baraz-Khaz. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1214–1215] Dia41 10h15. Sessão 0002, ERON-RIVER-ASTERION-001. Café e relatório territorial, censo2211/3362; 24 novas fabricações, quatro aquáticos restaurados; inventários de referência Dia40. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

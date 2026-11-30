@@ -1303,3 +1303,31 @@ day41_guardian_long_rest:
   overnight_reports_presented: false
   overnight_production_census: pending
   stock_reconciliation_pending: true
+
+
+day41_breakfast_report:
+  time: "10h15 aproximado"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  breakfast: "Café, pão, ovos, queijo, manteiga, mel e frutas servidos; quantidades não aferidas."
+  operational: {hall: 99, workshop: 414, mine: 408, valley: 518, lance: 752, escort: 20, total: 2211}
+  target: 3362
+  gap: 1151
+  newly_manufactured: {hall_cleaning: 6, workshop_industrial: 6, mine_maintenance: 6, valley_light: 6, total: 24}
+  restored_existing: {valley_aquatic: 4, total: 4}
+  industrial: 162
+  aquatic_station: {operational: 4, unresponsive: 8, original: 12, staffing_target: 54}
+  military_total: 541
+  stocks_reference: "Último censo Dia40; matéria-prima 542424 kg, metais beneficiados 57382 kg, gemas 1054 valor 134600 PO, alimentos 16014 kg. Não saldos atualizados; fluxos pendentes."
+  mount_program: "Preparação; zero montarias domesticadas."
+  mithral_half_plate: in_progress
+  cloak_plan: not_found
+  new_urgent_alerts: none_reported
+  census_adjudication: "Novos quantitativos narrativos do Mestre, sem rolagem; materiais consumidos, matrículas e origem individual pendentes de auditoria. Ilustrações não são mapas canônicos."
+  overnight_reports_presented: true
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: true
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed

@@ -7633,3 +7633,264 @@ UM-019 aguarda para servir seu desjejum.
 - **Linha de Missão Ativa:** Recuperação de Baraz-Khaz — O Caminho do Saber.
 - **Eventos Cruciais Ocorridos:** Confraternização encerrada, retorno ao Salão e descanso longo concluído.
 - **Condições do Jogador:** Plenamente descansado, recursos recuperados e Inspiração Heroica disponível.
+
+
+## [1214] JOGADOR
+
+- Bom dia vou tomar um café e me dá os relatórios
+
+## [1215] MESTRE
+
+## Dia 41 — 10h15 | Refeitório do Salão dos Seis Caminhos
+
+— Bom dia, Guardião. Espero que tenha descansado bem — responde UM-019.
+
+O construto serve café quente, pão fresco, ovos, queijo, manteiga, mel e frutas de Barak-Zirak. Enquanto você toma seu café da manhã, o Sistema Central começa a apresentar os relatórios consolidados.
+
+— Os trabalhos prosseguiram conforme suas determinações, priorizando as necessidades dos aliados, a recuperação civil e a manutenção das instalações.
+
+## 1. Efetivo geral de construtos
+
+<card gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Construtos operacionais</caption>
+      <title size="2xl" tabularNums={true}>2.211</title>
+      <text color="success" size="sm">+28 desde o último censo</text>
+    </grid-item>
+    <grid-item>
+      <caption>Meta de efetivo</caption>
+      <title size="2xl" tabularNums={true}>3.362</title>
+      <caption>Faltam 1.151 unidades</caption>
+    </grid-item>
+  </grid>
+  <row>
+    <caption>Progresso geral</caption>
+    <spacer/>
+    **65,8%**
+  </row>
+  <box height={3} radius="full" background="surface-tertiary" clip={true}>
+    <box height="100%" width="65.76%" background="#349469" radius="full"/>
+  </box>
+  <divider/>
+  {#each [{n:"Salão dos Seis Caminhos",v:99,m:150,d:6},{n:"Khaz-Vardun — Oficina",v:414,m:561,d:6},{n:"Karak-Mith — Mina",v:408,m:609,d:6},{n:"Barak-Zirak — Vale",v:518,m:822,d:10},{n:"Dun-Khazâr — Lança",v:752,m:1200,d:0},{n:"Escolta do Guardião",v:20,m:20,d:0}] as a}
+    <box gap={1}>
+      <row>
+        **{a.n}**
+        <spacer/>
+        <text tabularNums={true}>{a.v}/{a.m}</text>
+      </row>
+      <box height={2} background="surface-tertiary" radius="full" clip={true}>
+        <box height="100%" width={`${a.v/a.m*100}%`} background={a.v===a.m?"#349469":"#B89A5B"} radius="full"/>
+      </box>
+      <row>
+        <caption>{(a.v/a.m*100).toFixed(1).replace(".",",")}%</caption>
+        <spacer/>
+        <text size="xs" color={a.d>0?"success":"secondary"}>{a.d>0?`+${a.d} unidades`:"Sem alteração"}</text>
+      </row>
+    </box>
+  {/each}
+</card>
+
+### Produção e recuperação desde o último balanço
+
+| Tipo de construto | Quantidade |
+|---|---:|
+| Limpeza do Salão | 6 |
+| Industriais da Oficina | 6 |
+| Manutenção da Mina | 6 |
+| Unidades leves para o Vale | 6 |
+| Aquáticos antigos recuperados | 4 |
+| **Total incorporado** | **28** |
+
+Foram fabricadas 24 unidades novas e recuperadas quatro unidades antigas. Nenhuma transferência interna foi contabilizada como fabricação.
+
+## 2. Situação dos Seis Caminhos
+
+<box gap={3}>
+  <row align="start">
+    <AsyncImage query="fantasy ancient dwarven underground throne council hall golden glowing runes stone pillars" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Salão dos Seis Caminhos**
+
+      <caption>Centro administrativo</caption>
+      Limpeza, manutenção e vigilância em funcionamento. Acessos exteriores permanecem fechados e camuflados.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy dwarven underground industrial forge lava machinery mechanical automatons" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Khaz-Vardun — Oficina**
+
+      <caption>162 construtos industriais</caption>
+      Produção em andamento. Sua meia armadura de mithral continua em fabricação. O projeto do Manto Élfico ainda não foi localizado.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy dwarven deep underground mithril mine glowing blue crystals mineral cavern" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Karak-Mith — Mina**
+
+      Extração e beneficiamento continuam. Os engenheiros mantêm os estudos de contenção elemental e das formações cristalinas apresentados por Gharum e Thar'Gorun.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy hidden green mountain agricultural valley peaceful lake medieval dwarven farmland forest" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Barak-Zirak — Vale**
+
+      Recuperação agrícola, hidráulica e pecuária em andamento. Quatro construtos aquáticos originais foram restaurados. O programa de montarias está em fase de preparação.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy dwarven underground military fortress massive stone bastion armored rune guardians" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Dun-Khazâr — Lança**
+
+      Infraestrutura conhecida operacional. Vigilância e manutenção mantidas. Expansão militar em prioridade secundária.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy sealed ancient dwarven library entrance massive carved runic stone door magical blue light" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Baraz-Khaz — Saber**
+
+      <text color="warning" weight="medium" size="sm">Caminho selado</text>
+      A resposta parcial anteriormente detectada permanece como referência para a próxima tentativa de abertura.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="fantasy ancient dwarven coastal mountain harbor fortress sea cliffs massive stone gates" aspectRatio="4:3" maxWidth="104px"/>
+    <box flex={1} gap={1}>
+      **Thoradin — Porto**
+
+      <text color="warning" weight="medium" size="sm">Caminho selado</text>
+      Nenhuma exploração autorizada ou realizada.
+    </box>
+  </row>
+</box>
+
+## 3. Reservas minerais e metais
+
+Último inventário físico consolidado, realizado no Dia 40. Os movimentos posteriores de produção e extração ainda estão sendo conciliados.
+
+| Material | Bruto | Beneficiado |
+|---|---:|---:|
+| Ferro | 214.000 kg | 24.800 kg |
+| Aço | — | 18.600 kg |
+| Cobre | 46.000 kg | 6.400 kg |
+| Bronze | — | 4.800 kg |
+| Estanho | 21.000 kg | 1.800 kg |
+| Carvão | 248.000 kg | — |
+| Prata | 7.200 kg | 420 kg |
+| Ouro | 3.600 kg | 186 kg |
+| Mithral | 960 kg | 312 kg |
+| Adamantina | 184 kg | 64 kg |
+| Cristais rúnicos | 1.480 kg | — |
+| **Total** | **542.424 kg** | **57.382 kg** |
+
+<grid columns={2}>
+  <grid-item>
+    <card gap={1}>
+      <caption>Gemas catalogadas</caption>
+      <title size="xl">1.054</title>
+    </card>
+  </grid-item>
+  <grid-item>
+    <card gap={1}>
+      <caption>Valor estimado das gemas</caption>
+      <title size="xl">134.600 PO</title>
+    </card>
+  </grid-item>
+</grid>
+
+## 4. Abastecimento de Barak-Zirak
+
+<card gap={2}>
+  <caption>Última reserva alimentar consolidada</caption>
+  <title size="2xl">16.014 kg</title>
+  <divider/>
+  <caption>Distribuição dos alimentos</caption>
+  {#each [{n:"Cereais",v:9500},{n:"Leguminosas",v:1920},{n:"Hortaliças",v:2140},{n:"Frutas frescas e secas",v:2000},{n:"Carnes e peixes conservados",v:310},{n:"Queijo e mel",v:144}] as a}
+    <box gap={1}>
+      <row>
+        <text size="sm">{a.n}</text>
+        <spacer/>
+        <text size="sm" tabularNums={true}>{a.v.toLocaleString("pt-BR")} kg</text>
+      </row>
+      <box height={2} background="surface-tertiary" radius="full" clip={true}>
+        <box height="100%" width={`${a.v/16014*100}%`} background="#789451" radius="full"/>
+      </box>
+    </box>
+  {/each}
+</card>
+
+### Rebanhos e montarias
+
+| Animal | Sob manejo | Selvagens observados |
+|---|---:|---:|
+| Bovinos | 32 | 186 |
+| Ovinos | 84 | 312 |
+| Caprinos | 46 | 164 |
+| Suínos | 18 | 92 |
+| Aves | 126 | 380 |
+| Cavalos | 0 | 38 |
+| Pôneis | 0 | 24 |
+| Carneiros de montaria | 0 | 17 |
+
+— Lethárien auxiliará na aproximação dos cavalos. Nenhum animal de montaria foi capturado até o momento, conforme sua determinação de proceder gradualmente.
+
+## 5. Solicitações dos aliados
+
+| Projeto | Situação |
+|---|---|
+| Contenção elemental | Em andamento |
+| Cercamentos e abrigos | Em andamento |
+| Produção de mudas | Unidades mobilizadas |
+| Estação de cultivo profundo | Em recuperação |
+| Postos de observação das águas | Busca e restauração em andamento |
+| Melhoramento da fertilidade | Experimentos autorizados |
+| Domesticação de cavalos | Preparação inicial |
+
+A estação de cultivo profundo possui agora quatro dos doze construtos aquáticos originais operacionais. A meta de 54 unidades especializadas ainda precisa ser conciliada com o efetivo previsto para o Vale.
+
+## 6. Segurança e defesa
+
+<card gap={2}>
+  <caption>Efetivo militar total, incluindo escolta</caption>
+  <title size="2xl">541</title>
+  <divider/>
+  {#each [{n:"Sentinelas convencionais",v:445},{n:"Guardiões de fortaleza",v:16},{n:"Bastiões rúnicos",v:32},{n:"Artilheiros rúnicos",v:24},{n:"Colossos",v:24}] as a}
+    <row>
+      {a.n}
+      <spacer/>
+      **{a.v}**
+    </row>
+  {/each}
+</card>
+
+Sua escolta pessoal permanece composta por oito guardiões de fortaleza, quatro bastiões rúnicos, quatro artilheiros rúnicos e quatro sentinelas convencionais.
+
+— Nenhum alerta urgente foi comunicado pelos territórios conectados, Guardião.
+
+UM-019 completa sua xícara de café.
+
+O Sistema Central prossegue:
+
+— Conforme sua intenção manifestada ontem, **Baraz-Khaz é o próximo território a recuperar.** Aguardo sua presença diante do Caminho do Saber para prosseguirmos com a tentativa de abertura.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 41, aproximadamente 10h15.
+- **NPCs Presentes e Relação:** UM-019, Sistema Central e escolta pessoal.
+- **Linha de Missão Ativa:** Recuperação de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Relatórios apresentados, 28 construtos incorporados ao efetivo e café da manhã servido.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível | XP 3.300/6.500 provisórios.
