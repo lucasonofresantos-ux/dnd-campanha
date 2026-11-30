@@ -1590,3 +1590,46 @@ Gharum volta a falar:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
 
 Nenhuma rolagem necessária. Declarações de Gharum ainda não verificadas independentemente; contenção permanece ativa. Estado YAML e auditoria anterior pendentes.
+
+## [965] JOGADOR
+
+- Olha eu não aprisionei, confundi ou impedir o retorno de ninguém, mas pode me esclarecer a qual você se refere? E oque impede vocês de retornar ao lar e onde é o lar de vocês, mas sim tambygostaria de retirar pedras da montanha, mas se puder me esclarecer agradeço
+
+## [966] MESTRE
+
+O Sistema traduz suas palavras. Gharum responde lentamente, fazendo pequenas pausas entre as frases, como se procurasse explicar algo que considera evidente.
+
+— Nosso lar fica além da passagem de pedra viva. Onde a terra não possui fim, onde as montanhas crescem umas dentro das outras. Os antigos anões conheciam esse lugar.
+
+O Sistema esclarece em anão:
+
+— Ele está descrevendo o Plano Elemental da Terra, Guardião.
+
+Gharum prossegue:
+
+— Antigamente, atravessávamos a passagem. Alguns de nós auxiliavam os filhos da pedra, outros apenas buscavam os minerais deste mundo. Havia um entendimento entre nossos povos.
+
+— Então aconteceu a Grande Ruptura. A passagem tornou-se instável, os pequenos seres de metal começaram a fechar as galerias e os anões desapareceram. Desde então, não conseguimos retornar. A passagem rejeita aqueles que tentam atravessá-la.
+
+— Alguns dos nossos perderam a paciência. Outros perderam a razão. Aquele que permanece junto à passagem tornou-se... diferente.
+
+O Sistema interrompe brevemente a tradução:
+
+— Guardião, o termo utilizado por Gharum pode significar corrompido, deformado ou alterado. Não consigo estabelecer o significado exato.
+
+Gharum continua:
+
+— Não me oponho à retirada das pedras. Os antigos também as retiravam. Mas preciso saber se você pretende restaurar a passagem ou nos manter aqui até que a própria montanha nos devore.
+
+— Se realmente é o novo Guardião, talvez possamos restabelecer o antigo entendimento.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, barreira profunda, Dia 31, 21h25.
+- **NPCs Presentes e Relação:** Dez sentinelas, dois engenheiros elementais, Sistema Administrativo e Gharum, receptivo ao diálogo.
+- **Linha de Missão Ativa:** Investigar a Grande Ruptura e o antigo entendimento com os elementais.
+- **Eventos Cruciais Ocorridos:** Gharum relatou uma passagem instável, um antigo acordo com os anões e uma entidade alterada junto à fenda.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
+
+Nenhuma rolagem necessária. Relato de Gharum não corroborado; detalhes narrativos homebrew adjudicados pelo Mestre. Estado YAML e auditoria anterior pendentes.
