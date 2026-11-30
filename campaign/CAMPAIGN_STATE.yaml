@@ -669,3 +669,13 @@ day40_first_dive:
   submerged_door_examined: false
   submerged_door_opened: false
   baraz_khaz_path: sealed
+
+day40_deep_cultivation_station:
+  time: "14h42"
+  scene: "Reservatório de Barak-Zirak, cerca de 15 metros de profundidade"
+  guide: Ssyraeth
+  inscription: "Estação de cultivo profundo e preservação de espécies. Acesso reservado aos responsáveis pela conservação das águas de Barak-Zirak."
+  observed_mechanism: "Três discos rúnicos concêntricos e terminal sem luminosidade"
+  door_opened: false
+  pending_check: "Inteligência (Arcanismo) +6; Orientação opcional; aguardar jogador"
+  helmet_attuned: true
