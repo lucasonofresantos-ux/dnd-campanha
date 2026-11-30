@@ -15889,3 +15889,52 @@ O mensageiro da Intendência está recolhendo seus pertences para partir. As con
 - **Crédito na Intendência:** 470 PO.
 - **Crédito com Alda:** 30 PO para a equipe.
 - **Conta da rodada:** 1 PP e 2 PC, ainda não paga.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados, incluindo o registro da rolagem em `dice/ROLL_LOG.csv`.
+
+Rolagem executada efetivamente em Python, utilizando o código consultado do rolador, com `secrets.randbelow()`. Hash do script não conferido. Nenhum XP concedido ou pagamento efetuado.
+
+## [1488] JOGADOR
+
+- então ja temos por onde começar, tendo o mapa e memorial do perimetro e das preservações que eles conolocaram na próxima ja é a definitiva e a partir dai a detalhada, e agora com a permissão para levantamento ninguem tem motivos para impedir o levantamento e posse provisória é 60 % para a aquisição definitiva, e para garantir que os confrontantes não vão incomodar vou solicitar alguem da guarda para nos acompanhar, assim com a ordem ninguem vai impedir o trabalho
+
+## [1489] MESTRE
+
+### Dia 52 — 15h00 | Estalagem de Alda
+
+Ed concorda, apoiando a caneca sobre a mesa.
+
+— Exatamente. Primeiro o perímetro, as confrontações e a delimitação das áreas sujeitas aos direitos existentes. Com a planta e o memorial, teremos os documentos técnicos necessários para instruir a aquisição definitiva. Depois podemos trabalhar nos detalhes internos da serra.
+
+Ele aponta para a autorização do Conselho.
+
+— A presença da Vigília é uma excelente ideia. Evita discussões desnecessárias e nos dá uma testemunha oficial caso alguém tente impedir os trabalhos. Naturalmente, ainda teremos de respeitar as propriedades particulares e a concessão de ferro. A autorização não elimina os direitos dos confrontantes.
+
+Ed toma outro gole de cerveja.
+
+— Podemos solicitar à Iria um guarda para acompanhar as primeiras etapas, principalmente onde houver limites controversos. Não precisamos mobilizar uma patrulha inteira para medir montanhas.
+
+Alda sorri.
+
+— E amanhã, antes de saírem, quero todos aqui tomando um bom café da manhã. Não vou mandar cinco homens e um maluco para a serra de estômago vazio.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 15h00.
+- **NPCs Presentes e Relação:** Alda e Ed — amigos.
+- **Linha de Missão Ativa:** Aquisição definitiva da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Estratégia de levantamento definida; intenção de solicitar acompanhamento da Vigília.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 176 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Crédito com Alda:** 30 PO.
+- **Conta da cerveja:** 12 PC pendentes.
+
+**Pendências:** solicitar o guarda à Iria. A aquisição definitiva ainda depende da análise documental, avaliação e aprovação do Conselho; os 60% representam uma estimativa de Eron, não uma garantia administrativa.
+
+**Auditoria:** a execução em Python do teste de Percepção anterior não está comprovada. O resultado narrativo será preservado, mas a rolagem não será considerada verificada. Nenhuma nova rolagem nesta interação.
