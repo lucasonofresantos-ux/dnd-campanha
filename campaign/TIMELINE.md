@@ -810,3 +810,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 18h35 — Barak-Zirak:** Eron relata episódio de Nikka e os guardas à beira do rio; aliados brincam sobre colher de mithral e adamantina. Nenhum projeto autorizado. Turnos 1318–1319.
+
+
+- **Dia 50, 18h38 — Barak-Zirak:** Eron anuncia intenção de retornar às Três Fontes no Dia51 por alguns dias, solicita preparativos para cinco corços e três lebres e discute gestão temporária. Sistema propõe continuidade operacional, sem novas nomeações, e pede definição de limites extraordinários e método da caça. Nenhum abate ou partida. Turnos 1320–1321.
