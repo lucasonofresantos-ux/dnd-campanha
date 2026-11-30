@@ -3627,3 +3627,23 @@ day52_intendencia_assay_arrival:
   dice_rolled: false
   last_saved_turn: 1461
   transcription_commit: "0402a906faa85c0692beb22074cc6f0b9b7e2188"
+
+
+day52_intendencia_gold_appraisal_and_initial_fee:
+  time: "08h15"
+  scene: "Gabinete da Intendência"
+  present: ["Ed Harren", "Maela Voss", "Intendente", "Mestre Othmar"]
+  appraisal: "Quatro barras apresentadas, pesadas e examinadas com pedra de toque; 5 lb cada, pureza aparente excelente, valor comercial 1000 PO. Parecer em redação; composição exata não certificada. Barras devolvidas à disposição de Eron, nenhuma custódia transferida."
+  fee_schedule_gp: {initial_certificates: 30, initial_due_day: 58, notices: [30,60], registration_and_licenses: [180,410], total_estimated: [240,500]}
+  fee_status: "Intendente oferece antecipar 30 PO em moeda e recomenda conservar lingotes; aguarda decisão. Nenhuma taxa paga. Terras e direitos de exploração excluídos da estimativa."
+  council: "Requerimento de posse provisória encaminhado nesta manhã, segundo Maela; deliberação pendente. Nenhum direito concedido."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 706
+  bars_with_eron: 4
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1463
+  transcription_commit: "73991b22c7856a1bd0969b7589bc997198a62b9e"
