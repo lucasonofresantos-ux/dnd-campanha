@@ -1052,3 +1052,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 52, 15h22:** Eron antecipa 6 PO à Vigília pelas três diárias de Garrick, recebe recibo assinado e selado. Caixa territorial 170 PO; patrimônio pessoal inalterado. Encontro Dia53 às 06h na estalagem. Sem XP ou rolagem. Turnos 1498–1499.
 
 - **Dia 52, 15h32:** Eron sai da Vigília, visita a ferraria e cumprimenta Durnak em anão. Durnak relata encomendas sazonais e pergunta sobre as visitas à Intendência. Nenhum serviço, gasto, XP ou rolagem. Turnos 1500–1501.
+
+- **Dia 52, 15h35:** Eron comunica posse provisória a Durnak e pergunta sobre mithral. Em sala reservada, anão relata mercador Garrick Voss ainda ausente, fornecedor de ferramentas informa reabertura de galerias há semanas, pedreira histórica de pedra comum sem registro conhecido de mithral. Hipótese de depósito não comprovada. Durnak pretende averiguar financiamento e outros achados. Guarda Garrick e mercador Garrick Voss são referências distintas, sem relação estabelecida. Sem XP ou rolagem. Turnos 1502–1503.
