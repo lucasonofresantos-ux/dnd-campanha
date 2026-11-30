@@ -13057,3 +13057,47 @@ Ele esboça um sorriso.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1364] JOGADOR
+
+- O vale está sendo recuperado, a mina está operando e extraindo, a oficina trabalha, a lança tem seus sentinelas, o porto está pronto para abrir e o saber ainda guarda o conhecimento, pelo que tudo indica caiu por sabotagem interna e decretaram o fechamento, assim que possível te levo lá, preciso de pessoas de confiança lá, queria contar para a Alda e a iria mas acho que ainda não é a hora
+
+## [1365] MESTRE
+
+### Dia 51 — 10h00 | Sala reservada da ferraria
+
+— Pelos deuses, Eron... Você não encontrou simplesmente ruínas. Está trazendo de volta uma civilização!
+
+Durnak esfrega o rosto com as mãos, visivelmente impressionado.
+
+— Uma mina operando, oficinas produzindo, sentinelas protegendo os salões e bibliotecas preservadas durante três milênios... Quantos conhecimentos de nossos ancestrais julgávamos perdidos para sempre?
+
+A expressão do anão se torna mais grave.
+
+— Quanto à sabotagem, se estiver certo, a maior ameaça que enfrentaram veio de dentro. Isso é algo que precisa considerar quando começar a levar pessoas para lá. Não basta encontrar bons artesãos ou guerreiros. Precisa encontrar pessoas de caráter.
+
+Ele apoia uma mão em seu ombro.
+
+— Conheço Alda há muitos anos. É uma mulher de coração generoso e sabe guardar segredos. Iria também é uma boa pessoa, mas possui responsabilidades perante o povoado. Concordo que ainda não seja a hora.
+
+— E quanto a mim, quando precisar de um ferreiro, de um conselheiro ou simplesmente de um amigo, sabe onde me encontrar. Não precisa me oferecer riquezas por isso.
+
+Durnak permanece pensativo por um instante.
+
+— Mas existe uma coisa que me preocupa. Se aquele mithral realmente veio de um antigo depósito anão, talvez tenham encontrado outra construção de seus ancestrais. Precisamos descobrir isso antes que comecem a vender o que existe lá dentro.
+
+— Posso conversar com Garrick quando retornar, sem mencionar nada sobre você ou o Salão. Posso também ajudá-lo com os registros territoriais. Basta pedir.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada da ferraria de Durnak, Dia 51, 10h00.
+- **NPCs Presentes e Relação:** Durnak — amigo e potencial colaborador de confiança, sob juramento.
+- **Linha de Missão Ativa:** Proteção territorial do Veyra, investigação da origem do mithral e investigação de Marek.
+- **Eventos Cruciais Ocorridos:** Durnak informado sobre a recuperação dos seis territórios e a hipótese de sabotagem interna.
+- **Sigilo:** Alda e Iria ainda desconhecem a existência do Salão.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
