@@ -14114,3 +14114,53 @@ Maela registra a autorização para encaminhamento da consulta. Nenhum pagamento
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
 - **Taxas oficiais:** Nenhuma paga.
+
+
+## [1410] JOGADOR
+
+- Então pode chegar a 30 mil ouro... Tá ok, e um pedido de posse provisório até finalizar a medição e documentação principalmente do monte Veyra e se extendedendo a serra e para quando o primeiro pagamento e quanto
+
+## [1411] MESTRE
+
+### Dia 51 — 13h53 | Intendência
+
+— Trinta mil seria uma reserva bastante confortável, embora ainda não tenhamos elementos para estabelecer um teto — responde o intendente.
+
+Ele considera seu pedido de posse provisória e chama Maela.
+
+— Podemos requerer uma autorização provisória de ocupação e levantamento, acompanhada de uma reserva administrativa sobre as terras públicas disponíveis. Daremos prioridade ao Monte Veyra e solicitaremos a extensão da autorização aos demais setores da serra conforme forem identificados.
+
+— Se aprovada pelo Conselho, a reserva poderá impedir novas concessões incompatíveis sobre as áreas abrangidas enquanto o processo estiver em andamento. Entretanto, não poderá anular direitos anteriores, impedir usos comuns legítimos ou substituir a escritura definitiva.
+
+Maela acrescenta o requerimento à consulta já autorizada.
+
+— Quanto aos pagamentos, podemos estabelecer a seguinte previsão:
+
+| Pagamento | Prazo | Valor |
+|---|---|---:|
+| Primeiras certidões e cópias | Dia 56, daqui a cinco dias | 30 PO |
+| Publicações e notificações | Após identificação preliminar dos limites | 30–60 PO |
+| Registro e licenças | Conforme aprovação de cada etapa | 180–410 PO |
+| Aquisição das terras e direitos | Após avaliação e aprovação | A definir |
+
+Ed aponta para o primeiro valor.
+
+— Essas 30 peças fazem parte da estimativa anterior, não são uma cobrança adicional. Quanto aos meus 294 PO restantes, mantenho nosso acordo de aguardar alguns dias.
+
+O intendente fecha o livro de registros.
+
+— Vou encaminhar o pedido de posse provisória junto à consulta territorial. Ainda dependerá da decisão do Conselho, mas já teremos uma pretensão formalizada em seu nome. Por enquanto, não precisa desembolsar nada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência, Dia 51, 13h53.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã; intendente — colaborativo.
+- **Linha de Missão Ativa:** Aquisição e regularização de toda a serra do Veyra, com prioridade ao monte.
+- **Eventos Cruciais Ocorridos:** Pedido de autorização provisória e reserva administrativa registrado para encaminhamento ao Conselho; primeira cobrança prevista para o Dia 56.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Primeiro pagamento à Intendência:** 30 PO previstos para o Dia 56.
+- **Posse provisória:** Requerida, ainda não concedida.
