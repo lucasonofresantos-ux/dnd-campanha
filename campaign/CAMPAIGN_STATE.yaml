@@ -2406,3 +2406,17 @@ day50_vaeltharion_family_jokes:
   xp_provisional: 3925
   last_saved_turn: 1315
   transcription_commit: "3eb50eca249ca890c7c0395c32fa136fcc1ca915"
+
+
+day50_nikka_brakka_jokes:
+  time: "18h32"
+  scene: "Margem do reservatório de Barak-Zirak"
+  conversation: "Eron brinca sobre Nikka alimentar e disciplinar Vaeltharion, e Brakka vender voos. Dragão recusa disponibilidade para serviços comerciais e mantém interesse em conhecer a família."
+  inspection: "Acessos de Veyra em levantamento; resultado pendente."
+  meal_18h: "Servida; consumo não declarado."
+  equipment: "Armas e aljava junto à mesa."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1317
+  transcription_commit: "e59bf39d32903b43bd1febd8c3f5159022013c1d"
