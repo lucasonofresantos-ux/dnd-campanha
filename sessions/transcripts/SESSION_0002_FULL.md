@@ -13928,3 +13928,55 @@ Iria sorri novamente.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
+
+
+## [1402] JOGADOR
+
+- Quem tem uso comum não me preocupa minha amiga, e até depois vamos a intendência agora, Ed é contigo eu te acompanho
+
+## [1403] MESTRE
+
+### Dia 51 — 13h15 | Intendência do Pouso das Três Fontes
+
+— Até depois, Eron! — responde Iria.
+
+A Intendência ocupa uma construção de pedra próxima aos armazéns. No interior, estantes carregadas de livros, mapas e pergaminhos cercam o balcão de atendimento. Ed apresenta a carta de Iria e explica detalhadamente o serviço contratado, esclarecendo que os direitos de uso comum deverão ser respeitados.
+
+A escrivã, uma humana de cabelos grisalhos chamada Maela Voss, consulta o índice territorial e retira dois livros de uma estante.
+
+— A serra do Veyra não está registrada como uma propriedade única. Temos registros de ocupações nas encostas inferiores, mas a maior parte das terras altas aparece nos mapas antigos como território comum sem demarcação individual. Isso não significa que esteja automaticamente disponível para venda.
+
+Ed aproxima sua cadeira.
+
+— Precisamos pesquisar toda a cadeia montanhosa, inclusive os direitos do subsolo.
+
+Maela começa a enumerar os arquivos necessários.
+
+| Registro | Finalidade |
+|---|---|
+| Territorial | Identificar proprietários, posses e terras disponíveis. |
+| Mineral | Localizar concessões, lavras e direitos de acesso. |
+| Florestal e hídrico | Verificar licenças, nascentes e usos existentes. |
+| Limites administrativos | Identificar as autoridades competentes em cada trecho. |
+| Ocorrências e disputas | Verificar conflitos e reivindicações anteriores. |
+
+— Posso permitir que consultem os livros aqui. A emissão de cópias autenticadas e certidões terá taxas próprias, conforme os documentos encontrados. A alienação de terras comuns, por sua vez, dependerá de autorização da autoridade competente.
+
+Ed olha para você.
+
+— Podemos começar pelos registros territoriais e cruzar os resultados com os minerais. Assim saberemos exatamente o que investigar no campo.
+
+Maela coloca os primeiros volumes sobre uma mesa de consulta. Ed começa a trabalhar, separando os registros por região e data. Ainda não há uma avaliação confiável do preço da serra.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência do Pouso das Três Fontes, Dia 51, 13h15.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã da Intendência.
+- **Linha de Missão Ativa:** Aquisição e regularização de toda a serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Carta apresentada; acesso inicial aos registros concedido; Ed iniciou pesquisa documental.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Taxas oficiais:** Nenhuma paga até o momento.
