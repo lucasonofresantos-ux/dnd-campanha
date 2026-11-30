@@ -15321,3 +15321,47 @@ Othmar devolve as quatro barras à sua disposição e começa a redigir o parece
 - **Recursos territoriais:** 706 PO em moedas e quatro barras de ouro.
 
 A avaliação comercial não certifica a composição exata do metal. Nenhuma taxa paga, barra depositada ou posse provisória concedida ainda. Os demais valores continuam estimativos. Nenhuma rolagem necessária.
+
+
+## [1464] JOGADOR
+
+- Já vou deixar 500 pagas, se sobrar depois me dá o troco
+
+## [1465] MESTRE
+
+### Dia 52 — 08h25 | Intendência das Três Fontes
+
+O intendente sorri e faz um sinal para Maela.
+
+— Muito bem. Registre quinhentas peças de ouro como adiantamento das despesas administrativas do processo do senhor Eron River. Ao encerrarmos a prestação de contas, devolveremos qualquer saldo não utilizado.
+
+Maela confere as moedas, registra o recebimento e entrega a você um recibo autenticado com o selo da Intendência.
+
+| Controle do adiantamento | Valor |
+|---|---:|
+| Valor entregue | 500 PO |
+| Certidões iniciais quitadas | 30 PO |
+| Crédito para despesas futuras | 470 PO |
+
+Othmar entrega também o parecer de avaliação comercial das quatro barras de ouro. Nenhuma delas fica retida.
+
+Ed guarda suas anotações e se volta para Maela.
+
+— Agora podemos nos concentrar na documentação. Gostaria de começar pelos limites administrativos da serra e pelo perímetro daquela concessão de ferro ainda vigente.
+
+— Certamente — responde a escrivã. — Separei os documentos no arquivo. Podemos começar imediatamente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência das Três Fontes, Dia 52, 08h25.
+- **NPCs Presentes e Relação:** Ed Harren, Maela Voss, intendente e mestre Othmar.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Adiantamento administrativo de 500 PO registrado; recibo e parecer de avaliação recebidos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais em mãos:** 206 PO em moedas e quatro barras de ouro avaliadas em 1.000 PO.
+- **Crédito na Intendência:** 470 PO.
+
+O adiantamento cobre as despesas administrativas previstas, não o preço de aquisição das terras ou dos direitos de exploração. Eventual saldo será restituído após prestação de contas. A posse provisória continua pendente de deliberação. Nenhuma rolagem necessária.
