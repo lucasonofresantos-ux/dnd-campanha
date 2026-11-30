@@ -7,10 +7,10 @@ homebrew:
 advancement:
   method: experience_points
   milestones_do_not_grant_levels: true
-  current_total_xp: 1650
-  next_level_xp: 2700
+  current_total_xp: 3150
+  next_level_xp: 6500
   level_up_pending: false
-  level_up_note: "Nível total3 confirmado: Ladino1/Artífice2. Três planos e uma magia de 1º círculo pendentes; Bolsa Porta-Tudo criada."
+  level_up_note: "Dia33: Ladino2/Artífice2 escolhido; XP narrativo provisório, auditoria pendente."
   rule: "Conceder XP por combate e ameaças resolvidas, investigação, exploração e desafios sociais substantivos; usar equivalências 2024, sem duplicação; registrar no XP_LOG.csv."
 character:
   id: ERON-RIVER
@@ -18,13 +18,13 @@ character:
   name: Eron River
   species: Humano
   class_levels:
-    Ladino: 1
+    Ladino: 2
     Artífice: 2
-  character_level: 3
-  xp_total: 1650
-  xp_next_level: 2700
-  hp_current: 30
-  hp_max: 30
+  character_level: 4
+  xp_total: 3150
+  xp_next_level: 6500
+  hp_current: 39
+  hp_max: 39
   ac: 16
   initiative: 7
   passive_perception: 17
@@ -33,7 +33,7 @@ character:
   conditions: []
   exhaustion: 0
   heroic_inspiration: true
-  hit_dice_available: "3d8"
+  hit_dice_available: "4d8"
   artificer:
     source: "Eberron: Forge of the Artificer (2025)"
     spell_save_dc: 14
@@ -234,8 +234,8 @@ character:
   animal_handling_last: "Dia5 ~10h05: dado natural 14+3=17; loba e filhotes aceitam carinho."
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
-  day: 24
-  time_of_day: "Dia 24, 04h00"
+  day: 33
+  time_of_day: "Dia 33, 06h25"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -243,8 +243,8 @@ location:
   polity: "Terras Livres de Avenhar (homebrew), fora de Valdren"
   area: "entroncamento da Estrada do Cascalho, próximo ao Pouso das Três Fontes"
   nearby: "encostas arborizadas da serra cujo monte mais alto é chamado Veyra"
-  exact_position: "Quarto 3 da Estalagem de Alda no Pouso das Três Fontes."
-  travel_status: "Deslocamento à estalagem concluído; nenhuma partida para caça."
+  exact_position: "Refeitório do Salão dos Seis Caminhos"
+  travel_status: "Descanso concluído; relatório matinal."
 scene:
   id: OPENING-001
   status: "road_completed_day23"
@@ -386,3 +386,20 @@ road_contract_latest:
 map_ed_acquired: "Dia23 19h23; pergaminho cartográfico antigo e estojo de couro em posse de Eron, 2 PO pagos; Ed retém anotações; localização exata e idade desconhecidas."
 
 map_delivery_pending: "Dia23 19h26: mapa e estojo em custódia de Alda, com adiantamento de 10 PO; consultar Harlan Dia24 sobre transportador confiável para ferraria de Gruner em Valdreon, endereço informado pelo personagem sem rua/número registrados; sem remetente nem origem declarada; devolver troco a Eron. Envio não realizado."
+
+# Atualização de continuidade Dia33; campos históricos anteriores não auditados.
+recovery_day33:
+  active_constructs: 1097
+  industrial: 132
+  hall_service: 27
+  hall_sentinels: 26
+  escort_sentinels: 20
+  mine_original_active: 384
+  valley_original_active: 252
+  valley_dormant: 60
+  valley_damaged: 136
+  valley_unreachable: 64
+  valley_reinforcements: 56
+  elemental_allies: 6
+  xp_audit_pending: true
+  current_scene: "Café da manhã; irrigação, drenagem e monitoramento ambiental recomendados."
