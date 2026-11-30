@@ -3806,3 +3806,23 @@ day52_ed_survey_quality_and_accompaniment:
   dice_rolled: false
   last_saved_turn: 1479
   transcription_commit: "5970b0c05cee8c5cb55e243719e1bbc80002a72c"
+
+
+day52_ed_angular_method_and_alda:
+  time: "12h20"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Alda Tress", "Ed Harren"]
+  activity: "Almoço concluído; Alda convida Eron a examinar as duas prateleiras na despensa, ainda não reparadas."
+  ed: "Aceita acompanhamento de Eron e método angular sugerido: círculo graduado com alidade sobre tripé nivelado, referência direcional, cálculo trigonométrico e fechamento angular e linear. Partida Dia53 06h aceita pelo jogador, condicionada à autorização."
+  council_status: "Pendente; reunião às 14h."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 206
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1481
+  transcription_commit: "a9d55532412cfb771ad67064d58a63357a631af6"
