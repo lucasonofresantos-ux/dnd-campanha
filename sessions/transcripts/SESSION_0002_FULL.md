@@ -1514,3 +1514,40 @@ Uma nova vibração percorre a barreira. O terminal III registra um pico de ener
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução ainda não aplicada.
 
 Rolagens executadas com o script original verificado pelo hash Git d35af70119bf684ea055619bb10678a1c4b03bbb. Registro de dados confirmado: 4dd6613. Dificuldades, duração, descobertas e XP adjudicados pelo Mestre. Estado YAML e auditoria anterior pendentes.
+
+## [961] JOGADOR
+
+- Tente contato com a mais próxima vez se responde
+
+## [962] MESTRE
+
+— Tentarei estabelecer comunicação, Guardião. Utilizarei o terminal de inspeção, sem abrir a barreira.
+
+## Dia 31 — 21h18 | Galerias profundas
+
+O Sistema Administrativo identifica a assinatura elemental mais próxima da contenção, na Galeria A, e ativa o emissor acústico instalado naquele setor.
+
+— Entidade presente na galeria de Karak-Mith, consegue compreender esta comunicação?
+
+Durante alguns segundos, não há resposta. Então, os sensores registram uma aproximação. Uma voz profunda, semelhante ao atrito de duas grandes rochas, responde em um idioma que você não reconhece.
+
+— Guardião, o idioma é Terran, um dialeto do Primordial. Consultando os arquivos linguísticos... Tradução aproximada disponível.
+
+O Sistema reproduz a mensagem traduzida em anão:
+
+— **A pedra voltou a cantar. Quem despertou a montanha?**
+
+A entidade permanece próxima ao emissor, aparentemente aguardando uma resposta.
+
+— Comunicação estabelecida, Guardião. Nenhum comportamento hostil detectado até o momento. Posso servir como intérprete.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, barreira profunda, Dia 31, 21h18.
+- **NPCs Presentes e Relação:** Dez sentinelas, dois engenheiros elementais, Sistema Administrativo e entidade da Galeria A, ainda desconhecida.
+- **Linha de Missão Ativa:** Contato diplomático com as entidades elementais.
+- **Eventos Cruciais Ocorridos:** Primeiro contato verbal estabelecido; contenção preservada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
+
+Nenhuma rolagem necessária. Resposta da entidade e capacidade de tradução do sistema adjudicadas pelo Mestre. Estado YAML e auditoria anterior pendentes.
