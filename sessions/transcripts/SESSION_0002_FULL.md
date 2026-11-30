@@ -6709,3 +6709,42 @@ O jantar prossegue tranquilamente, acompanhado pelo som das águas e pelas conve
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
 
 Nenhuma rolagem. Cardápio e relato das ruínas definidos pelo Mestre; ruínas não inspecionadas. Consumo alimentar ainda não quantificado no balanço territorial.
+
+
+## [1170] JOGADOR
+
+- Acho que não deixei explico quando nos conhecemos mas podem transitar tranquilamente, é bom conversar, só acho que ssyraeth não vai pode ir sem água infelizmente.
+- Ssyraeth eu vou explorar sim mas outro dia ainda tenho dois caminhos para recuperar e tentar descobrir oque causou o selamento
+
+## [1171] MESTRE
+
+— Então está combinado — responde Gharum. — Visitaremos nossos amigos sempre que nossas responsabilidades permitirem. E todos serão bem-vindos em Karak-Mith.
+
+Lethárien olha para Ssyraeth.
+
+— Talvez os engenheiros encontrem alguma maneira de permitir que nossa amiga também viaje entre os territórios.
+
+— Não tenham pressa por minha causa — responde a serpente. — Tenho um reservatório inteiro para cuidar. Mas, se algum dia encontrarem um caminho pelo qual a água possa me levar até a Mina, gostaria de conhecê-la.
+
+Tharandor volta-se para você, tornando-se mais sério.
+
+— Quanto ao Selamento, Eron, compartilho de sua preocupação. Um povo capaz de construir tudo isso não abandonaria suas terras sem uma razão importante. Descobrir o que aconteceu talvez seja tão necessário quanto recuperar suas construções.
+
+Gharum concorda.
+
+— Você ainda tem o Saber e o Porto. Talvez os registros daqueles territórios guardem informações que não encontramos na Mina. Enquanto estiver ausente, continuaremos cuidando do que já recuperamos.
+
+Ssyraeth repousa a cabeça sobre uma rocha junto à margem.
+
+— As ruínas podem esperar, meu amigo. Quando quiser descansar novamente, minhas águas estarão à sua disposição.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 17h35.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien, aliados; escolta de 20 construtos.
+- **Linha de Missão Ativa:** Recuperação de Baraz-Khaz (Saber) e Thoradin (Porto); investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Livre circulação dos aliados reafirmada; exploração das demais ruínas aquáticas adiada por decisão de Eron.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | Inspiração Heroica indisponível.
+
+Nenhuma rolagem. Possível transporte aquático de Ssyraeth é apenas sugestão, não projeto autorizado ou viabilidade confirmada. Ambos os Caminhos restantes continuam selados.
