@@ -943,3 +943,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 51, 13h56:** Intendente concede início da tramitação sem adiantamento em razão da reputação de Eron e prorroga pagamento de 30 PO para Dia 58. Aceita ouro em barras ou lingotes condicionado a avaliação e procedência; pedras preciosas dependem de avaliação independente e autorização da tesouraria. Nenhum pagamento ou direito adquirido. Turnos 1412–1413.
 
 - **Dia 51, 13h58:** Eron afirma propriedade, legitimidade e alta pureza do ouro, sem revelar localização da origem, e declara que não foi extraído no Veyra. Intendente admite avaliação e declaração assinada para despesas iniciais; pagamentos maiores sujeitos à tesouraria. Solicita amostra no retorno. Nenhuma verificação ou pagamento realizado. Turnos 1414–1415.
+
+- **Dia 51, 14h00:** Eron anuncia que trará ouro de valor estimado de 1.000 PO. Intendente combina avaliação no Dia 52 a partir das 8h, sem obrigação de entrega definitiva; adiantamento sujeito à autorização do Conselho. Ed continuará pesquisa documental. Encontro com Harlan permanece às 6h. Nenhuma avaliação ou pagamento realizado. Turnos 1416–1417.
