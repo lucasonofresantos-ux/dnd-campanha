@@ -448,3 +448,30 @@ dun_khazar_day35:
   escort: 20
   local_reception_sentinels: 8
   routine: "Almoço 12h, jantar 20h, repouso 22h, salvo imprevistos."
+
+dun_khazar_day39:
+  time: "21h30"
+  active_original: 768
+  dormant: 0
+  damaged: 0
+  unreachable: 0
+  known_infrastructure_percent: 100
+  exterior: sealed_camouflaged
+  technical_reinforcements_pending_return: 36
+  escort: 20
+  arsenal:
+    weapons_shields: 5820
+    armor: 1680
+    preserved: 6138
+    repair_pending: 1362
+    bolts: 38400
+    arrows: 18600
+    maintenance_kits: 96
+    healer_kits: 42
+    ballistae: 24
+    catapults: 8
+    sealed_coffers: 6
+    potentially_magical: 37
+  discovered_documents: ["Prontidão extraordinária", "Correspondência Baraz-Khaz sobre verificações rúnicas; anexo ausente", "Ordem autenticada de isolamento", "Registros legionários incompletos"]
+  sealing_cause: unknown
+  next_scene: "Dun-Khazâr, inventário preliminar concluído; aguarda ordens."
