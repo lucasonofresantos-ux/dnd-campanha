@@ -15938,3 +15938,45 @@ Alda sorri.
 **Pendências:** solicitar o guarda à Iria. A aquisição definitiva ainda depende da análise documental, avaliação e aprovação do Conselho; os 60% representam uma estimativa de Eron, não uma garantia administrativa.
 
 **Auditoria:** a execução em Python do teste de Percepção anterior não está comprovada. O resultado narrativo será preservado, mas a rolagem não será considerada verificada. Nenhuma nova rolagem nesta interação.
+
+
+**Sincronização:** transcrição da interação registrada no GitHub, com commit `6e9727b`. Atualização do estado estruturado e correção do registro de dados ainda pendentes.
+
+## [1490] JOGADOR
+
+- concordo depois vou a iria solicitar, e ela te chamou de maluco esta vendo
+
+## [1491] MESTRE
+
+### Dia 52 — 15h02 | Estalagem de Alda
+
+Ed aponta para si mesmo, fingindo indignação.
+
+— Eu?! Sou apenas um humilde cartógrafo contratado por um sujeito que resolveu comprar uma serra inteira!
+
+Alda cruza os braços.
+
+— Ed, você é o maluco por aceitar o trabalho. Mas esse aí é o maluco que está pagando por ele!
+
+Ed começa a gargalhar.
+
+— Nesse caso, Alda, somos dois malucos com um contrato devidamente assinado.
+
+Ela balança a cabeça e volta para o balcão.
+
+— Que os deuses tenham piedade dessa montanha...
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 15h02.
+- **NPCs Presentes e Relação:** Alda e Ed — amigos.
+- **Linha de Missão Ativa:** Aquisição definitiva da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Celebração da autorização territorial.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 176 PO e quatro barras de ouro.
+- **Conta pendente:** 12 PC.
+
+**Próxima diligência:** solicitar acompanhamento da Vigília à Iria.
