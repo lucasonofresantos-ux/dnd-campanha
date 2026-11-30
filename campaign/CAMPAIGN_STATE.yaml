@@ -1139,3 +1139,23 @@ day40_full_backstory_disclosed:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day40_sergeant_confession_disclosed:
+  time: "19h15 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  player_account: "Após exílio, encontrou Ralf e sargento no pulgueiro. Relata ter torturado o sargento por dias diante de Ralf; sargento pronunciou Gra e pegou fogo inexplicavelmente, sem terminar o nome. Eron afirma que o mesmo responsável pela incriminação também matou seus pais biológicos. Prioriza família e injustiça contra comandante, não títulos."
+  clue_fragment: "Gra"
+  combustion_cause: unknown
+  connection_between_crimes: "Afirmada por Eron; não comprovada nesta cena."
+  allies_reaction: "Preocupação, discordância de Lethárien quanto à tortura, hipóteses não comprovadas de Thar'Gorun sobre combustão."
+  ssyraeth_asks_about_family_contact: true
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed

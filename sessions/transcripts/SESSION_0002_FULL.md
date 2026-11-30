@@ -7295,3 +7295,36 @@ Ssyraeth aproxima-se um pouco mais da margem.
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Eron revela aos cinco aliados sua história pessoal, sua passagem pela Guarda Real e as circunstâncias de seu exílio.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
+
+
+## [1198] JOGADOR
+
+- francamente não sei depois de exilado encontrei meu amigo de infância e o corno do sargento no pulgueiro, a raiva me subiu e torturei o sargento por dias na frente do Ralf para ele abrir a boca e me contar oque aconteceu, ele falou "Gra" e simplesmente pegou fogo do nada sem terminar o nome... Não me julguem por isso mas o mesmo merda que me incriminou por matar meu comandante também matou meus pais biológicos, não ligo para títulos, não me importo de ter perdido, oque me incomoda é não pode ver minha família e ser acusado de matar um homem bom que eu tinha como pai e me tratava como filho, isso me irrita
+
+## [1199] MESTRE
+
+O silêncio que se segue é diferente do anterior. Gharum abaixa a caneca. Lethárien perde o sorriso, enquanto Tharandor permanece imóvel.
+
+— Compreendo sua raiva, Eron — diz Lethárien. — Mas compreender sua dor não significa concordar com tudo o que fez. Não gostaria de vê-lo se tornar semelhante ao homem que procura.
+
+Thar'Gorun parece particularmente intrigado.
+
+— Ele pegou fogo sem que ninguém o tocasse? Justamente quando estava prestes a revelar um nome? Pode ter sido algum encantamento, uma maldição ou outra coisa que desconhecemos. Mas dificilmente eu ignoraria essa coincidência.
+
+Gharum inclina-se para a frente, apoiando os braços sobre os joelhos.
+
+— Você perdeu seus pais duas vezes, de certa maneira. Primeiro Aldren e Mirella, depois o comandante que considerava um pai. E ainda foi afastado daqueles que restaram. Agora compreendo por que a ganância e a injustiça tanto o incomodam.
+
+Ssyraeth observa você por alguns instantes.
+
+— Mas me diga, Eron... Sua família sabe que você está vivo? Brakka, Nikka, Gruner e Thaelion sabem onde encontrá-lo? Porque descobrir a verdade sobre aquele homem e reencontrar sua família não precisam ser a mesma batalha.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 19h15.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien — amigos e aliados, preocupados com o relato.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron revela o interrogatório do sargento, sua morte por combustão inexplicada, a pista incompleta "Gra" e sua motivação pessoal.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
