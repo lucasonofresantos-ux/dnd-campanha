@@ -864,3 +864,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h52–09h54 — Ferraria:** Eron esclarece intenção de registrar toda a serra do Veyra e pede juramento de confidencialidade. Durnak fecha o estabelecimento, conduz Eron à sala reservada e jura sigilo. Nenhum segredo revelado ainda, nenhum teste ou alteração de recursos. Turnos 1354–1355.
+
+
+- **Dia 51, 09h55 — Sala reservada da ferraria:** Durnak relata tradições orais do avô sobre forja sem carvão, seis caminhos e salão antigo; menciona rumores de caçadores sobre o Veyra, sem associação comprovada entre as lendas e a montanha. Eron ainda não revelou segredos. Turnos 1356–1357.
