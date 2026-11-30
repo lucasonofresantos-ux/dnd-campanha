@@ -751,3 +751,14 @@ day40_botanical_recovery_order:
   new_constructs_confirmed: 0
   spring_visit_offered: true
   repairs_completed: false
+
+day40_spring_visit:
+  time: "15h15"
+  scene: "Nascentes subaquáticas de Barak-Zirak"
+  guide: Ssyraeth
+  observed_springs: 3
+  observed_cave: "Abrigo natural de Ssyraeth, cristais esverdeados visíveis na entrada"
+  narrow_passage: "Relatada por Ssyraeth no fundo do abrigo; não examinada"
+  cave_entered: false
+  helmet_attuned: true
+  escort_location: shore
