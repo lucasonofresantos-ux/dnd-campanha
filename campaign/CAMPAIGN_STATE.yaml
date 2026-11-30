@@ -2757,3 +2757,18 @@ day51_durnak_dwarven_folklore:
   xp_provisional: 3950
   last_saved_turn: 1357
   transcription_commit: "3123d1ce971d956a4b4f4b5095cf995d654433d6"
+
+
+day51_durnak_initial_disclosure:
+  time: "09h56"
+  scene: "Sala reservada da ferraria de Durnak"
+  disclosure: "Eron afirma ter encontrado o lugar das antigas lendas anãs e que suas maravilhas superam os contos. Não revelou localização exata, acesso, infraestrutura, funcionamento, aliados ou autoridade do Guardião."
+  durnak: "Surpreso e emocionado; associa a ausência de 27 dias à descoberta, pergunta sobre Salão, seis caminhos, registros, ferramentas e sobreviventes anões. Pede relato desde o começo; adia conversa sobre dobradiças."
+  confidentiality: "Juramento pessoal permanece vigente; nenhum efeito mágico."
+  territorial_objective: "Toda a serra do Veyra; limites e direitos ainda não verificados."
+  combat: false
+  dice_rolled: false
+  money: {gold: 153, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1359
+  transcription_commit: "72b699c34ed9b5189273e3bd9ed0093954ead77d"
