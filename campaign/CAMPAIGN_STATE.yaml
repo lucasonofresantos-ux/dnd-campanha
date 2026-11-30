@@ -4045,3 +4045,27 @@ day52_durnak_afternoon_visit:
   dice_rolled: false
   last_saved_turn: 1501
   transcription_commit: "07635ac72162ac46648648fed353ff21f52bf6e7"
+
+
+day52_durnak_mithral_update:
+  time: "15h35"
+  scene: "Sala reservada da ferraria de Durnak"
+  present: ["Durnak Mão de Ferro"]
+  activity: "Eron informa posse provisória e levantamento amanhã, pergunta sobre mithral em anão. Durnak leva conversa à sala reservada; mercador Garrick Voss ainda não retornou. Fornecedor de ferramentas relata desobstrução de galerias há algumas semanas, pedreira a dois dias ao norte junto a afluente. Durnak encontrou informação sobre extração histórica de pedra comum, nenhuma referência a mineração de mithral; hipótese de depósito antigo não confirmada. Pretende perguntar ao mercador sobre financiamento e achados; nenhuma ligação com Thûn-Khazad revelada. Pergunta a Eron sobre direitos de subsolo."
+  identity_note: "Garrick Voss, mercador, não deve ser confundido com Garrick, guarda designado à escolta; nenhuma relação estabelecida."
+  council_status: "Posse provisória, reserva e levantamento deferidos; extensão à serra e aquisição definitiva condicionadas; direitos minerais pendentes."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1503
+  transcription_commit: "7656e591e773bc0aea7781633c2501b77c07a0bf"
