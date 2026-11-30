@@ -10832,3 +10832,38 @@ O dragão inclina a cabeça para o ente, antes de voltar a falar com você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava permanecem na relva.
 
 Nenhuma rolagem necessária. Os dados biográficos do dragão são elementos originais do cenário apresentados por meio de seu relato.
+
+
+## [1268] JOGADOR
+
+- só indicios, sabotagem interna, parece que caiu por dentro mas ainda não tenho provas, e fico feliz se pudermos manter uma boa convinvencia
+
+## [1269] MESTRE
+
+## Dia 50 — 13h27 | Barak-Zirak
+
+— Sabotagem interna... — murmura Vaeltharion. — Uma fortaleza pode resistir a incontáveis inimigos e ainda assim ser destruída por aqueles que possuem suas chaves. Faz bem em não confundir suspeitas com provas.
+
+O dragão relaxa a postura e repousa a cauda sobre a relva.
+
+— Quanto à nossa convivência, proponho que respeitemos os territórios uns dos outros. Não tenho interesse em interferir na administração do Vale, e não divulgarei o que vi aqui. Peço apenas que minha morada também seja respeitada. Se desejar, em outra ocasião posso conduzi-lo às antigas ruínas que mencionei.
+
+Gharum aponta para a mesa.
+
+— Estávamos comemorando a recuperação dos Caminhos. Veio em um dia particularmente agradável.
+
+Vaeltharion observa a jarra de cerveja e as frutas.
+
+— Então interrompi uma celebração? Espero não ter estragado a tarde de vocês.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h27.
+- **NPCs Presentes e Relação:** Cinco amigos e aliados, Sistema Central, escolta recuada e Vaeltharion, dragão de bronze cordial.
+- **Linha de Missão Ativa:** Relações diplomáticas e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Vaeltharion propõe respeito mútuo aos territórios, compromete-se verbalmente com o sigilo e oferece condução futura às ruínas. Acordo ainda não formalizado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava ainda na relva.
+
+Nenhuma rolagem necessária.
