@@ -10168,3 +10168,73 @@ Os valores históricos das tesourarias ainda não foram incorporados ao patrimô
 Próxima refeição: **15h00**.
 
 **Auditoria:** Seis expressões atuais executadas em container.exec; hash Git conferido d35af70119bf684ea055619bb10678a1c4b03bbb. Todos os três testes passaram na primeira tentativa; vantagem pelo auxílio especializado e Orientação; sem consumo de slots. Certificação das 16 expressões anteriores [1239] não comprovada no histórico disponível; novas entradas false sem alterar narrativa ou XP provisório. Divergência de [1233] pendente. Novas pistas e XP adjudicados pelo Mestre; causa e destino permanecem desconhecidos.
+
+
+## [1242] JOGADOR
+
+- façam a análise e cópia e se for visto que dá para voltar para as originais sem comprometer que seja feito mas quero cópias guardadas, agora vamos para a reunião, peça para que me encontrem no vale, e sistema oque acha da minha administração?
+
+## [1243] MESTRE
+
+## Dia 50 — 12h35 | Caminho do Vale
+
+— Ordens registradas, Guardião. Os especialistas produzirão cópias das matrizes originais e das configurações atuais, preservando também os registros das alterações. Qualquer restauração será precedida de testes em matrizes independentes, sem comprometer os Caminhos em funcionamento.
+
+— Os seis administradores foram convocados para a reunião em Barak-Zirak.
+
+Enquanto você atravessa o Salão, o Sistema Central responde à sua última pergunta.
+
+— Minha avaliação de sua administração é favorável, Guardião. Contudo, existem aspectos que merecem atenção.
+
+### Avaliação administrativa
+
+| Área | Avaliação |
+|---|---|
+| Recuperação territorial | Excelente |
+| Aproveitamento de recursos | Muito bom |
+| Segurança e preservação do sigilo | Muito bom |
+| Relações com os habitantes naturais | Excelente |
+| Distribuição do trabalho | Muito boa |
+| Planejamento produtivo | Muito bom |
+| Controle patrimonial | Necessita aprimoramento |
+| Delegação de autoridade | Em desenvolvimento |
+
+— O senhor recuperou os seis territórios, restabeleceu 3.399 construtos e priorizou a capacidade produtiva antes da expansão militar. Também estabeleceu relações de cooperação com os habitantes naturais, evitando conflitos desnecessários.
+
+— Entretanto, grande parte das decisões ainda depende diretamente do senhor. Recomendo estabelecer competências administrativas permanentes, protocolos de emergência e limites de autonomia para cada território. Caso precise ausentar-se por um período prolongado, Thûn-Khazad deverá continuar funcionando sem sua intervenção constante.
+
+O Sistema faz uma breve pausa.
+
+— A maior realização de sua administração, até o momento, não foi a recuperação das riquezas, mas a recuperação da capacidade de sustentar o próprio império.
+
+## 13h00 — Barak-Zirak
+
+<AsyncImage query="fantasy peaceful dwarven hidden agricultural valley lakeside stone pavilion wooden council table lush mountains medieval fantasy landscape" aspectRatio="16:9"/>
+
+À margem do reservatório, os construtos de serviço prepararam uma grande mesa sob uma cobertura de madeira, com água fresca, chá e frutas.
+
+Os seis administradores territoriais chegam acompanhados de seus respectivos auxiliares. Gharum e Thar'Gorun também comparecem, assim como Lethárien, Tharandor e Ssyraeth, que permanece junto à margem.
+
+Gharum acena para você.
+
+— Finalmente terminou de consertar aquelas montanhas, Cavaleiro das Panelas?
+
+Lethárien ri.
+
+— E ainda não caiu de nenhum cavalo!
+
+Os administradores aguardam respeitosamente.
+
+— Guardião, todos os representantes estão presentes. Podemos iniciar a reunião — anuncia o Sistema Central.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 50, 13h00.
+- **NPCs Presentes e Relação:** Seis administradores territoriais, Sistema Central, Gharum, Thar'Gorun, Tharandor, Lethárien, Ssyraeth e escolta.
+- **Linha de Missão Ativa:** Administração dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Análise e preservação das matrizes autorizadas; restauração condicionada à segurança; reunião administrativa convocada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.

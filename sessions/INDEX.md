@@ -319,3 +319,5 @@
 - [1238–1239] Dia46–50 06h30. Sessão 0002, ERON-RIVER-ASTERION-001. Thoradin restaurado, seis Caminhos internos abertos, 540 originais, censo3399, 54 poções comuns, +200XP; 16 expressões verificadas. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1240–1241] Dia50 06h50–12h20. Sessão 0002, ERON-RIVER-ASTERION-001. Pesquisa documental aprofundada, resposta de Thoradin recuperada, inventário iniciado, +75XP, seis expressões verificadas. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1242–1243] Dia50 13h00. Sessão 0002, ERON-RIVER-ASTERION-001. Ordens de preservação rúnica, avaliação administrativa e reunião no Vale. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

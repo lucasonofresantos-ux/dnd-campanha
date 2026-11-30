@@ -1791,3 +1791,28 @@ day50_sealing_document_crosscheck:
   xp_award: 75
   xp_provisional: 3925
   adjudication: "Seis expressões atuais executadas em container.exec; hash Git conferido d35af70119bf684ea055619bb10678a1c4b03bbb. Todos os três testes passaram na primeira tentativa; vantagem pelo auxílio especializado e Orientação; sem consumo de slots. Certificação das 16 expressões anteriores [1239] não comprovada no histórico disponível; novas entradas false sem alterar narrativa ou XP provisório. Divergência de [1233] pendente. Novas pistas e XP adjudicados pelo Mestre; causa e destino permanecem desconhecidos."
+
+
+day50_valley_administrators_meeting:
+  time: "13h00"
+  scene: "Margem do reservatório de Barak-Zirak"
+  current_matrices_physical_comparison: authorized_pending
+  copies_ordered: ["Projetos originais", "Configurações atuais", "Registros de alterações"]
+  restoration_authorized: conditional_on_independent_testing_and_no_compromise
+  live_experimental_modifications_authorized: false
+  matrix_restoration_completed: false
+  administration_evaluation: "Favorável; ressalvas sobre conciliação patrimonial, dependência do Guardião e delegação. Recomenda competências permanentes, protocolos de emergência e limites de autonomia."
+  last_confirmed_operational_census: 3399
+  meeting: {location: "Margem do reservatório", status: assembled_not_started, administrators_present: 6, allies_present: ["Gharum", "Thar'Gorun", "Tharandor", "Lethárien", "Ssyraeth"], escort: 20}
+  governance_changes_approved: false
+  thoradin_inventory: in_progress
+  all_six_paths_open: true
+  exterior_transit_authorized: false
+  next_meal: "15h00"
+  bedtime: "22h00"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: true
+  xp_provisional: 3925
+  adjudication: "Nenhuma rolagem nova. Os 3.399 são o último censo operacional (inclui fabricação, não somente restauração). Avaliação é parecer administrativo qualitativo do Sistema, não confirmação de segurança absoluta. Comparecimento dos aliados e horário adjudicados pelo Mestre. Divergência literal de [1233] permanece pendente."
