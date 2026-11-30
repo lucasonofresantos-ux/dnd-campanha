@@ -272,3 +272,5 @@
 - [1190–1191] Dia40 18h40 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Conversa informal com aliados à margem do reservatório de Barak-Zirak; relato da infância de Eron e pergunta de Ssyraeth. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1192–1193] Dia40 18h45 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Eron relata perda dos pais biológicos e travessura envolvendo família adotiva; aliados reagem e perguntam sobre acolhimento. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1194–1195] Dia40 18h50 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Esclarecimentos da infância, ensinamentos da família adotiva, caráter do pai biológico e menção ao exílio; aliados perguntam o motivo. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

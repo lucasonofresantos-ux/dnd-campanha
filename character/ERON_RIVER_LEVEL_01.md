@@ -641,3 +641,9 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 - Pais biológicos mortos quando Eron tinha aproximadamente oito anos; circunstâncias ainda não relatadas nesta cena.
 - Família que o criou: Gruner Barba de Cobre, Nikka (mãe adotiva), Brakka (pai adotivo, goblin) e Thaelion (elfo noturno; nome recuperado de SESSION_0001_FULL.md).
 - Travessura relatada: levou martelo da forja de Gruner, panelas da mãe e uma adaga da guarda; tentou fabricar armadura na floresta para caçar um urso-coruja, danificou o martelo, perdeu uma panela e deixou fogueira acesa. Thaelion o interceptou e o obrigou a apagá-la; recebeu quatro surras em momentos diferentes do mesmo dia. Idade exata na ocasião não informada. Sem efeitos mecânicos.
+
+
+## Complemento da história pessoal — Dia40 [1194–1195]
+- Correção: Eron tinha nove anos na travessura do urso-coruja; queria figurar nas canções. Brakka desaprovava o roubo, e o fato de Eron ter sido visto pegando a adaga causou problemas; comandante que conhecia o pai falecido aliviou a situação.
+- Pai biológico era guarda e tratava igualmente pessoas independentemente de raça, espécie, título ou dinheiro. Brakka e Nikka o acolheram após a morte do pai; Brakka ensinou como se virar nas ruas baixas, com honestidade e malandragem; Gruner ensinou artesanato na forja; Thaelion ensinou caça e sobrevivência na floresta.
+- Eron considera que teve boa infância até o exílio; circunstâncias do exílio ainda não narradas aos aliados nesta cena. Sem alterações mecânicas.

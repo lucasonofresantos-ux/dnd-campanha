@@ -7216,3 +7216,41 @@ Os demais se aquietam, deixando o som das águas e das folhas preencher o silên
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Relato da infância de Eron, da perda dos pais biológicos e das travessuras com sua família adotiva.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
+
+
+## [1194] JOGADOR
+
+- Ah eu tinha 9 anos, e queria ficar nas canções kkkkkkkkkk, ele não gostava que eu rouba se mas terem visto pegando a adaga fez ter dor de cabeça sorte que o comandante conhecia meu falecido pai e deu uma aliviada, Brakka me ensinou a me virar nas ruas baixas, honesto sim, mas é preciso um pouco de malandragem
+- Eles me acolheram por que meu pai era um guarda que tratava todos iguais, não jogava ninguém por raça espécie título ou dinheiro, tratava o rei e o mendigo do mesmo jeito e quando ele faleceu Brakka e Nikka me acolheram, Gruner me adotou na forja e me ensinou a ser um artesão e (o nome do elfo) me ensinou a caçar e sobreviver na floresta... Foi uma boa infância, até que fui exilado
+
+## [1195] MESTRE
+
+— Ah, então eram as canções que você queria! — exclama Gharum, divertido. — *Eron, o Cavaleiro das Panelas, terror dos ursos-coruja e destruidor dos martelos!*
+
+Thar'Gorun gargalha, enquanto Lethárien sorri.
+
+— Seu pai biológico devia ser um homem admirável. A maneira como essas pessoas acolheram você diz muito sobre o homem que ele foi.
+
+Tharandor contempla as águas do reservatório.
+
+— Um anão lhe ensinou a transformar a matéria. Dois goblins lhe ensinaram a viver entre as pessoas, e Thaelion lhe ensinou a sobreviver na natureza. Conhecimentos bastante diferentes, mas igualmente valiosos.
+
+Ssyraeth, entretanto, ergue a cabeça ao ouvir sua última palavra.
+
+— Exilado?
+
+Gharum para de rir. Lethárien olha para você, surpresa.
+
+— Mas por quê, Eron? O que aconteceu?
+
+O vento fresco do entardecer percorre a margem do reservatório. Seus amigos permanecem atentos, aguardando sua história.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 18h50.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron esclarece sua infância, os ensinamentos da família adotiva, o caráter de seu pai biológico e menciona seu exílio. A travessura do urso-coruja aconteceu aos nove anos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.

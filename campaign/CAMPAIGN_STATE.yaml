@@ -1101,3 +1101,21 @@ day40_childhood_owlbear_story:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day40_childhood_and_exile:
+  time: "18h50 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  player_account: "Travessura do urso-coruja aos nove anos, motivada por desejar figurar nas canções. Brakka desaprovava o roubo; ter sido visto causou problemas, atenuados pelo comandante que conhecia o pai falecido. Pai biológico guarda que tratava todos igualmente; Brakka e Nikka acolheram Eron; Gruner ensinou artesanato; Thaelion ensinou caça e sobrevivência; Brakka ensinou a se virar nas ruas baixas com honestidade e malandragem. Eron menciona exílio."
+  exact_age_at_owlbear_incident: 9
+  allies_ask_about_exile: true
+  exile_circumstances_disclosed_to_allies_in_this_scene: false
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
