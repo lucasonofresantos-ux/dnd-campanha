@@ -14244,3 +14244,43 @@ O intendente concorda.
 - **Saldo contratual de Ed:** 294 PO.
 - **Primeiro pagamento à Intendência:** 30 PO, Dia 58.
 - **Posse provisória:** Requerida, ainda não concedida.
+
+
+## [1416] JOGADOR
+
+- Trago uma amostra amanhã e já vai ser o suficiente para 1000 PO
+
+## [1417] MESTRE
+
+### Dia 51 — 14h00 | Intendência
+
+O intendente ergue as sobrancelhas.
+
+— Mil peças de ouro como amostra? Está bem, Eron. Peça a Maela que o encaminhe diretamente à tesouraria quando chegar amanhã. Providenciarei uma balança aferida e alguém habilitado para verificar a pureza do metal.
+
+Ele faz uma anotação.
+
+— Podemos avaliar o lote sem que você precise entregá-lo definitivamente. Se desejar depositar o ouro como adiantamento das despesas futuras, primeiro verificaremos se o Conselho permite essa modalidade de pagamento. Tudo será registrado e você receberá um comprovante.
+
+Ed recolhe seus pergaminhos.
+
+— Por minha parte, já tenho bastante trabalho para os próximos dias. Vou continuar pesquisando os registros e lhe avisarei assim que encontrar algo relevante sobre a serra.
+
+O intendente se levanta.
+
+— Estarei aqui amanhã a partir das oito. Foi um prazer recebê-lo novamente, Eron.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência, Dia 51, 14h00.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã; intendente — colaborativo.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Avaliação de ouro prevista para amanhã, a partir das 8h, na Intendência; valor pretendido de 1.000 PO, ainda não confirmado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Compromissos de amanhã:** Harlan às 6h; Intendência a partir das 8h.
+- **Primeiro pagamento à Intendência:** 30 PO, Dia 58.
+- **Posse provisória:** Requerida, ainda não concedida.
