@@ -3045,3 +3045,36 @@ Ela observa suas sentinelas ao longe e depois volta os olhos para você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Dado 20 interpretado como face natural informada pelo jogador, sem nova rolagem. Distância da escolta e tempo de deslocamento adjudicados pelo Mestre. YAML e auditoria anterior pendentes.
+
+## [1019] JOGADOR
+
+- Ah com você eu posso conversar em tradutor, sou Eron River atualmente o guardião do salão dos 6, sim fui eu estou tentando reativar este lugar mas sinceramente não faço ideia do que aconteceu e pelo jeito faz muito tempo que está fechado e vocês quem são?
+
+## [1020] MESTRE
+
+A figura ergue ligeiramente as sobrancelhas ao ouvir o título de Guardião. As demais trocam olhares e cochicham em élfico.
+
+— Guardião dos Seis Caminhos? Há muitas estações que esse título não é pronunciado diante de nós.
+
+Ela se aproxima alguns passos.
+
+— Meu nome é Lethárien. Somos dríades, espíritos ligados às árvores. Este bosque é nosso lar. Antes, dividíamos estas terras com os anões. Eles cultivavam os frutos, cuidavam dos canais e respeitavam nossas árvores ancestrais.
+
+— Quando os Caminhos foram fechados, os anões desapareceram. As máquinas adormeceram, os canais secaram parcialmente e a floresta cresceu sobre os antigos campos. Aprendemos a viver sem eles.
+
+Lethárien observa novamente suas sentinelas.
+
+— Não nos opomos ao retorno da agricultura, Eron River. Mas gostaríamos de saber quais são suas intenções com as árvores e os seres que agora habitam o Vale.
+
+— E diga-me... você é o primeiro Guardião que retorna ou existem outros anões acompanhando você?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Limite do pomar oriental, Barak-Zirak, Dia 34, 11h10.
+- **NPCs Presentes e Relação:** Lethárien e quatro outras figuras identificadas por ela como dríades, cautelosas e abertas ao diálogo; escolta ao longe.
+- **Linha de Missão Ativa:** Estabelecer relações com os habitantes do Vale.
+- **Eventos Cruciais Ocorridos:** Apresentação do Guardião; identificação declarada das dríades; relato de antiga convivência com os anões.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Lethárien e a história local são criações narrativas homebrew; nenhum bloco de estatísticas foi aplicado. YAML e auditoria anterior pendentes.
