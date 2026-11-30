@@ -5257,3 +5257,14 @@ Não há confirmação documental de que as legiões tenham sido exterminadas, e
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma nova rolagem; consulta administrativa e contagem de rotina. Quantidades, tempo e documentos adjudicados pelo Mestre. Causa definitiva e destino dos anões desconhecidos. Nenhum item transferido ao inventário pessoal. Auditoria de rolagens anteriores pendente; não há comprovação de execução Python nas chamadas visíveis dos turnos anteriores.
+
+
+## [1102] JOGADOR
+
+- Bom já sabemos de algo, e faça as manutenções necessárias e tem algum outro tipo de sentinela ou guardião estrutura de guerra lá? E me leve para este cofre e itens mágicos quero ver
+
+Role a identificação até ter sucesso e o inventário de tudo
+
+## [1103] MESTRE — REGISTRO ESTRUTURADO (ÍNTEGRA PENDENTE)
+
+Dia39 21h40–Dia40 00h10. Manutenção de 1362 peças iniciada pelas 64 unidades de armamentos. As 96 unidades de apoio pesado já contadas subdividem-se em Bastiões Rúnicos32, Artilheiros Rúnicos24, Colossos de Engenharia24, Guardiões da Fortaleza16 (homebrew; funções de apoio, fichas não definidas). 240 sentinelas convencionais, 24 balistas e 8 catapultas já contadas. Quatro guardiões liberam acesso aos seis cofres. Rolagens reais com script hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido: segurança CD17 [5,10]+6+3=19; catálogo CD16 [14,20]+6+1=27; runas CD18 [5,9]+6+2=17 falha; [5,5]+6+4=15 falha; [12,12]+6+4=22 sucesso. Cofres: I 12000PO 24000PP; II 24 lingotes mithral 12 adamantina (massa não estabelecida); III 40 gemas 50PO cada; IV 24 poções cura 8 cura maior; V 12 volumes engenharia militar e 6 manuais manutenção construtos; VI 6 insígnias legionárias, estandarte histórico, 4 chaves rúnicas de instalações. 37 itens já incluídos nas 7500 peças: 6 machados batalha+1,4 martelos guerra+1,6 lanças+1,4 espadas longas+1,2 adagas+1,3 bestas leves+1,6 escudos+1,2 placas+1,2 cotas mithral,2 placas adamantina. Referência regras oficiais 2024 https://www.dndbeyond.com/sources/dnd/br-2024/magic-items-a-z consultada. Identificação documental cruzada, não detecção automática de maldição. Nenhum item pessoal transferido, nenhuma sintonização. PV39/39 CA16 XP3300 provisórios. Dez expressões verificadas nesta interação; anteriores permanecem sob auditoria. Registro estruturado não substitui transcrição integral.
