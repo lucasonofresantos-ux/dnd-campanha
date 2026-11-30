@@ -14975,3 +14975,52 @@ Ele aproxima o livro-caixa.
 - **Ouro territorial:** 60 barras sobre a mesa, ainda sob controle de Eron; quatro barras na Bolsa Porta-Tudo, destinadas à Intendência.
 
 Nenhuma venda, pagamento ou transferência definitiva de custódia efetuada. O valor comercial permanece estimativo até a avaliação integral. Nenhuma rolagem necessária.
+
+
+## [1448] JOGADOR
+
+(sobrou as 4 da intendência)
+
+- Pode conferir a pureza duvido que ache mais puro, precisaria de umas 1000 rápido mas em quanto tempo consegue me converter isso em moedas, e antes que pergunte é legítimo e é meu
+
+## [1449] MESTRE
+
+### Dia 52 — 06h45 | Armazém de Harlan
+
+— Não duvido da sua palavra, Eron. Mas, quando eu vender essas barras, será minha reputação que garantirá a qualidade delas aos compradores.
+
+Harlan começa a pesar os lingotes individualmente, examinando suas superfícies e comparando os traços deixados na pedra de toque com suas referências de pureza. Depois de conferir a última barra, ele balança a cabeça, admirado.
+
+— Impressionante. Todas apresentam o mesmo peso e uma pureza excepcional. Raramente recebo ouro tão bem beneficiado. Para certificar a composição exata, seria necessário um ensaio mais aprofundado, mas não encontrei sinais de adulteração nos testes que fiz.
+
+Ele consulta seu livro-caixa.
+
+— Mil peças com urgência? Posso adiantar essa quantia do meu próprio capital ainda hoje, antes do meio-dia, descontando-a posteriormente das vendas. Não cobrarei juros nem comissão adicional pelo adiantamento.
+
+| Previsão | Valor líquido acumulado |
+|---|---:|
+| Hoje — adiantamento | 1.000 PO |
+| Entre os dias 55 e 57 | 3.000 a 5.000 PO |
+| Entre os dias 62 e 67 | 8.000 a 10.000 PO |
+| Entre os dias 72 e 82 | Até 14.100 PO |
+
+— Essas são estimativas, meu amigo. Dependerei dos compradores e do transporte das mercadorias. Prefiro demorar algumas semanas a vender seu ouro abaixo do valor justo.
+
+Harlan vira o livro na sua direção.
+
+— Posso registrar as sessenta barras em consignação, mantendo os seis por cento acordados. Se concordar, preparo o recibo agora e separo suas mil moedas para hoje. E mantenho sua identidade reservada perante os compradores.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Armazém de Harlan, Dia 52, 06h45.
+- **NPCs Presentes e Relação:** Harlan — parceiro comercial.
+- **Linha de Missão Ativa:** Financiamento da aquisição da serra do Veyra e reunião familiar.
+- **Eventos Cruciais Ocorridos:** Conferência comercial das 60 barras concluída; proposta de adiantamento de 1.000 PO sem juros.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
+- **Ouro territorial:** 60 barras sobre a mesa; quatro barras na Bolsa Porta-Tudo para a Intendência.
+- **Receita líquida estimada:** 14.100 PO, incluindo o eventual adiantamento.
+
+Os prazos e a disponibilidade de capital de Harlan foram definidos pelo Mestre como condições comerciais do cenário. O exame de pureza é preliminar, sem certificação laboratorial. Nenhuma moeda recebida, consignação formalizada ou despesa familiar autorizada ainda. Nenhuma rolagem necessária.
