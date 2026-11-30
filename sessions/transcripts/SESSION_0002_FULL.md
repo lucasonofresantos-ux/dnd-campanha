@@ -12498,3 +12498,42 @@ Alda observa seu rosto por um instante.
 - **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
 
 Nenhuma rolagem necessária. O relato está limitado ao conhecimento de Alda.
+
+
+## [1338] JOGADOR
+
+- Não mas cuidado nunca é de mais minha amiga eu agora vou ver oque a iria querer
+
+Vou até a iria
+
+- Bom dia como você está?
+
+## [1339] MESTRE
+
+### Dia 51 — 09h05 | Posto da Vigília
+
+Você se despede de Alda e segue até o posto da guarda. Iria está sentada atrás de sua mesa, examinando alguns relatórios. Ao reconhecer você, deixa a pena sobre o tinteiro.
+
+— Eron! Finalmente resolveu voltar à civilização! Estou bem, obrigada. As últimas semanas foram relativamente tranquilas, o que, considerando meu trabalho, é uma excelente notícia.
+
+Ela aponta para a cadeira diante da mesa.
+
+— Sente-se. Queria conversar com você sobre os desdobramentos daquela investigação envolvendo Berric e Marek. Tivemos tempo para trabalhar nas informações que você nos forneceu.
+
+Iria reúne alguns documentos sobre a mesa.
+
+— Mas antes, como você está? Alda disse que havia saído para caçar. Não esperava que demorasse quase um mês para retornar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Posto da Vigília, Três Fontes, Dia 51, 09h05.
+- **NPCs Presentes e Relação:** Iria — relação profissional amistosa e de confiança.
+- **Linha de Missão Ativa:** Desdobramentos da investigação de Berric e Marek.
+- **Eventos Cruciais Ocorridos:** Reencontro com Iria após 27 dias de ausência.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.925/6.500 XP provisórios.
+- **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
+
+Nenhuma rolagem necessária.
