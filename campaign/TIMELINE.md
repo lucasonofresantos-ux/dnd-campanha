@@ -792,3 +792,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 17h52 — Barak-Zirak:** Eron expõe hipótese de sabotagem interna, convida Lethárien a colaborar com o Saber e propõe mapas e observações estelares. Vaeltharion oferece auxílio. Sistema recomenda inspeção das saídas de Veyra, ainda sem rota confirmada. Turnos 1306–1307.
+
+
+- **Dia 50, 17h55 — Barak-Zirak:** Eron autoriza inspeção dos acessos exteriores de Veyra, sem abrir ou modificar selamentos. Vaeltharion comenta seu apreço por conhecimento e pergunta sobre a infância de Eron. Turnos 1308–1309.
