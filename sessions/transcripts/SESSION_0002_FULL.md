@@ -3230,3 +3230,43 @@ Sua voz profunda lembra o ranger de uma árvore durante uma tempestade.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Tharandor e deslocamento definidos pelo Mestre. Atualização do YAML e auditoria anteriores pendentes.
+
+## [1029] JOGADOR
+
+- Eu literalmente encontrei Thun-khazad por acidente e nem sabia mas era o herdeiro do guardião, eu pretendo reestabelecer os caminhos e preservar e busco uma convivência pacífica, não quero conflito, com elas já cheguei em um acordo e com os elementais também, aliás reestabeleci o caminho para eles irem e voltarem para casa, e oque precisa para termos uma convivência pacífica?
+
+## [1030] MESTRE
+
+Tharandor permanece imóvel por alguns instantes. Ao ouvir que você restabeleceu o Caminho dos elementais, seus olhos se voltam para Lethárien.
+
+— Karak-Mith está novamente conectado? Uma boa notícia, depois de tantas estações de silêncio.
+
+O ente aproxima-se, fazendo o solo estremecer suavemente sob seus passos.
+
+— Não desejamos governar as terras dos anões, tampouco impedir seu retorno. A floresta cresceu enquanto eles estiveram ausentes. Onde antes havia campos abandonados, agora existem ninhos, tocas e árvores jovens. Não podemos simplesmente ignorar essas vidas.
+
+— Para convivermos em paz, pedimos quatro compromissos:
+
+- Que as árvores ancestrais sejam preservadas.
+- Que qualquer expansão agrícola sobre a floresta seja discutida conosco.
+- Que os rios e nascentes permaneçam livres de contaminação.
+- Que suas sentinelas não ataquem os habitantes da floresta sem provocação.
+
+Um dos outros entes intervém:
+
+— Em contrapartida, podemos ajudá-lo a conhecer o Vale, recuperar terras degradadas e identificar plantas úteis. Também podemos alertá-lo sobre perigos que suas máquinas não compreendem.
+
+Tharandor volta a falar:
+
+— Se realmente pretende restaurar os Caminhos, talvez possamos recuperar a amizade que existia entre nossos povos. Mas tenho uma pergunta, Guardião: quando encontrou o Salão, encontrou também algum registro sobre o desaparecimento dos anões?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Floresta setentrional de Barak-Zirak, Dia 34, aproximadamente 12h10.
+- **NPCs Presentes e Relação:** Lethárien (aliada), Tharandor e dois entes (receptivos à negociação), vinte sentinelas.
+- **Linha de Missão Ativa:** Recuperação sustentável do Vale e acordo com os entes.
+- **Eventos Cruciais Ocorridos:** Quatro condições de convivência apresentadas; oferta de cooperação; acordo ainda não firmado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Condições propostas pelos NPCs e horário adjudicados pelo Mestre. Atualização do YAML e auditorias anteriores pendentes.
