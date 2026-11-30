@@ -891,3 +891,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 11h52 — Estalagem:** Eron pede ensopado e cerveja e senta com Ed Harren. Ed relata levantamentos de cursos de água, trilhas e estradas e entrevista matinal com lenhador ao norte; pergunta sobre Veyra. Refeição servida, conta pendente 3PP4PC, sem consumo declarado. Auditoria: execução Python declarada no turno 1371 não ocorreu; dados não verificáveis, serviço e pagamento preservados sem rerrolagem. Turnos 1372–1373.
+
+
+- **Dia 51, 11h54 — Estalagem:** Eron pergunta a Ed sobre a escala do mapa antigo. Ed relata ausência de escala confiável e hipótese de representação de ligações; apresenta progresso preliminar de levantamento regional e propõe colaboração para detalhar a serra. Nenhuma proposta aceita, segredo revelado, rolagem ou pagamento. Turnos 1374–1375.
