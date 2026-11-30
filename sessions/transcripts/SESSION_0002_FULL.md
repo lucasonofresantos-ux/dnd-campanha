@@ -12030,3 +12030,58 @@ O Sistema Central acrescenta:
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Inspeção dos acessos de Veyra em andamento. Nenhuma fabricação autorizada ou rolagem necessária.
+
+
+## [1320] JOGADOR
+
+- Vão gostar deles são ótimas pessoas, ah e estava esquecendo amanhã vou voltar para três fontes preciso de umas 5 corcas pelo menos e umas 3 lebres e tenho que ver como vai ser gerido aqui enquanto eu estiver fora devo ficar uns dias fora
+
+## [1321] MESTRE
+
+### Dia 50 — 18h38 | Barak-Zirak
+
+Lethárien responde primeiro:
+
+— Cinco corços e três lebres? Podemos verificar a população selvagem e identificar animais que possam ser abatidos sem prejudicar a reprodução. Amanhã, antes de sua partida, poderemos ajudá-lo com isso.
+
+Tharandor concorda.
+
+— Quanto ao Vale, pode partir tranquilo. Continuaremos cuidando dele.
+
+Gharum também se manifesta:
+
+— E nós manteremos a Mina funcionando conforme nosso acordo.
+
+O Sistema Central apresenta uma proposta administrativa para o período de sua ausência.
+
+| Território | Responsável durante a ausência | Atividades |
+|---|---|---|
+| Karak-Mith — Mina | Gharum e Thar'Gorun | Extração sustentável e processamento mineral. |
+| Barak-Zirak — Vale | Tharandor, Lethárien e Ssyraeth | Agricultura, pecuária e equilíbrio ambiental. |
+| Khaz-Vardun — Oficina | Sistema Central | Fabricação, manutenção e desenvolvimento autorizado. |
+| Dun-Khazâr — Lança | Sistema Central | Defesa, vigilância e conservação militar. |
+| Baraz-Khaz — Saber | Sistema Central | Pesquisas, restauração e catalogação. |
+| Thoradin — Balança | Sistema Central | Inventários, manutenção portuária e conservação naval. |
+| Salão dos Seis | Sistema Central | Energia, segurança, logística e coordenação geral. |
+
+— Sugiro manter as atividades já autorizadas, preservar o sigilo das instalações e registrar todas as decisões tomadas durante sua ausência. Precisarei, entretanto, que estabeleça meus limites de atuação em situações extraordinárias, especialmente quanto à defesa e ao isolamento dos Caminhos.
+
+Vaeltharion acrescenta:
+
+— Permanecerei na região, meu amigo. Posso visitar o Vale ocasionalmente e ajudar caso surja algum problema.
+
+O Sistema prossegue:
+
+— Guardião, deseja que os construtos e os administradores do Vale providenciem a caça ou pretende realizá-la pessoalmente amanhã?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, Dia 50, 18h38.
+- **NPCs Presentes e Relação:** Vaeltharion, Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Preparação para o retorno às Três Fontes e administração temporária de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Anunciada a partida para o Dia 51. Proposta de administração durante a ausência.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+**Preparativos pendentes:** cinco corços, três lebres, protocolos de emergência e relatório dos acessos exteriores de Veyra. Nenhum animal abatido nesta interação. A proposta administrativa mantém as autoridades existentes, sem novas nomeações. Nenhuma rolagem necessária.
