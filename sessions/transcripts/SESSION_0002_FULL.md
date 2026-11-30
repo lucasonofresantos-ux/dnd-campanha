@@ -3711,3 +3711,44 @@ A serpente observa você por alguns instantes.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Nome, diálogo e horário adjudicados pelo Mestre; espécie não confirmada e tradução ainda imprecisa. YAML, log de dados e auditoria de XP pendentes.
+
+## [1051] JOGADOR
+
+- a conhecia os anões? Eu sou o atual guardião os anões até agora nenhum, francamente estou descobrindo oque aconteceu e tentando recuperar e restaurar mas quero uma convivência pacífica, está é (o nome dela) e é uma (a espécie) e tem o (o nome do ente) ele é um ente podemos chegar a uma aliança, acordo ou amizade?
+
+## [1052] MESTRE
+
+O Sistema traduz suas palavras, apresentando Lethárien como uma dríade e Tharandor como um ente, explicando que ambos estabeleceram uma aliança com você.
+
+Ssyraeth responde lentamente, enquanto mantém a cabeça acima das águas.
+
+— Conheci os anões. Alguns vinham até a margem e lançavam peixes para mim. Outros cuidavam das pedras por onde a água passava. Naquela época, eu era muito menor.
+
+— Quando desapareceram, esperei que voltassem. Muitas estações passaram. As águas ficaram silenciosas.
+
+A serpente volta sua atenção para Lethárien.
+
+— Conheço aquela que caminha entre as árvores. Conheço também os grandes seres de madeira. Nunca me fizeram mal.
+
+Lethárien sorri e inclina respeitosamente a cabeça.
+
+Ssyraeth então responde à sua proposta:
+
+— Não desejo lutar com você, Eron. Podemos ser amigos. Peço que preserve as águas profundas, que não retire todos os peixes e que suas criaturas de metal não entrem em meu refúgio sem me avisar.
+
+— Em troca, posso observar as águas para você. Conheço passagens submersas, correntes e lugares que aqueles que caminham sobre a terra não conseguem alcançar.
+
+Após uma breve pausa, ela acrescenta:
+
+— Existe uma antiga construção de pedra no fundo do lago. Os anões costumavam visitá-la. Desde o grande silêncio, ninguém mais entrou ali. Você também pretende restaurá-la, Guardião?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h22.
+- **NPCs Presentes e Relação:** Lethárien (aliada), Ssyraeth (amistosa), vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Aliança com Ssyraeth e recuperação do Vale.
+- **Eventos Cruciais Ocorridos:** Proposta de cooperação aquática; condições de convivência apresentadas; relato de construção submersa ainda não inspecionada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Testemunho, construção submersa e horário definidos pelo Mestre; tradução aproximada. Acordo aguarda aceitação. YAML, log de dados e auditoria de XP pendentes.
