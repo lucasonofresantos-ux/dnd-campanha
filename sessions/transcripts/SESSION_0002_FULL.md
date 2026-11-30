@@ -3667,3 +3667,47 @@ A serpente permanece observando você, aguardando. Pela primeira vez, existe um 
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Vocalizações e capacidade de tradução parcial adjudicadas pelo Mestre como elementos narrativos homebrew; espécie e tradução definitiva ainda desconhecidas. YAML, log de dados e auditoria de XP pendentes.
+
+## [1049] JOGADOR
+
+- Avise que a tradução não é precisa
+- Sou Eron River, sim acredito que mudou por minha culpa, reestabeleci a hidráulica e drenagem, até pada as árvores e os pomares lamento se te incomodou, e você pode me dizer o seu nome ou oque é? Eu sou um humano
+
+## [1050] MESTRE
+
+O Sistema transmite suas palavras em aquan, esclarecendo que a tradução pode apresentar erros e pedindo que a criatura fale lentamente.
+
+A serpente aproxima a cabeça da margem. Emite uma sequência de sons graves, intercalados por silvos. O Sistema demora alguns instantes para interpretar a resposta.
+
+— Guardião, a tradução está melhorando. Ainda existem termos sem correspondência exata.
+
+**Serpente — tradução aproximada:**
+
+— Eron... humano. Eu sou Ssyraeth. Nasci nas águas profundas. Os pequenos seres de pedra e metal cuidavam da água antes do grande silêncio.
+
+A criatura movimenta a cauda, produzindo pequenas ondas.
+
+— A água mudou. Corre novamente. Antes, estava ficando ruim nas partes profundas. Agora está melhor. Você não me incomodou.
+
+Lethárien arregala os olhos ao ouvir a tradução.
+
+— Por todas as raízes ancestrais... Ela realmente consegue conversar!
+
+Ssyraeth continua:
+
+— O que sou? Sou filha das águas. Não conheço o nome que os humanos dão à minha espécie. Nunca vi outro como eu nestas águas.
+
+A serpente observa você por alguns instantes.
+
+— Você trouxe de volta os servos de metal. Os anões também retornarão? Você vai ficar aqui?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h18.
+- **NPCs Presentes e Relação:** Lethárien (aliada), Ssyraeth (receptiva ao diálogo), vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Estabelecer convivência pacífica com Ssyraeth.
+- **Eventos Cruciais Ocorridos:** Nome da serpente revelado; comunicação em aquan estabelecida parcialmente; relato de melhora da água após restauração hidráulica.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Nome, diálogo e horário adjudicados pelo Mestre; espécie não confirmada e tradução ainda imprecisa. YAML, log de dados e auditoria de XP pendentes.
