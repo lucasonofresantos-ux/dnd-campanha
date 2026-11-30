@@ -12143,3 +12143,62 @@ Tharandor estende uma das mãos na sua direção.
 - Administração temporária — definida.
 
 Nenhuma rolagem necessária nesta interação. O isolamento preventivo foi interpretado como parte da autorização defensiva, sem transferência da autoridade do Guardião.
+
+
+## [1324] JOGADOR
+
+- Isso não tenho dúvidas vou terminar está cerveja e vou dormir quero levantar amanhã às 4 pegar as coisas e descer sem que ninguém veja por onde passei
+
+## [1325] MESTRE
+
+### Dia 50 — 18h45 | Barak-Zirak
+
+— Boa viagem amanhã, meu amigo — diz Vaeltharion. — Quando retornar, espero que tenha boas histórias para nos contar.
+
+Os demais se despedem. Você termina sua cerveja, recolhe suas armas e retorna aos aposentos do Guardião, onde se deita por volta das 19h15.
+
+Durante a noite, os responsáveis pelo Vale organizam a caça solicitada.
+
+Rolagem dos NPCs — Sobrevivência, com vantagem pela cooperação
+
+8 | 7 (descartado) | + 5 = 13 | Sucesso
+
+2d20kh1+5 — execução Python confirmada.
+
+## Dia 51 — 04h00 | Salão dos Seis Caminhos
+
+— Bom dia, Guardião. São quatro horas da manhã. Seus preparativos estão concluídos.
+
+Os construtos apresentam a caça devidamente limpa, separada e acondicionada para transporte.
+
+| Produtos | Quantidade |
+|---|---:|
+| Corços abatidos | 5 |
+| Lebres abatidas | 3 |
+| Carne de corço | 48 kg |
+| Carne de lebre | 3,6 kg |
+| Peles de corço | 5 |
+| Peles de lebre | 3 |
+| Ossos, tendões e demais partes aproveitáveis | Acondicionados separadamente |
+
+— A caça foi realizada respeitando os limites estabelecidos pelos administradores do Vale. Nenhum animal dos rebanhos foi abatido.
+
+O Sistema disponibiliza café da manhã e informa que os acessos exteriores continuam selados e camuflados.
+
+Você se prepara para deixar Veyra. Lá fora, ainda é noite.
+
+**Faça um teste de Destreza (Furtividade): `1d20+9`**, para sair da montanha sem revelar a localização da entrada e iniciar a descida discretamente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Salão dos Seis Caminhos, Dia 51, 04h00.
+- **NPCs Presentes e Relação:** Sistema Central e construtos de serviço.
+- **Linha de Missão Ativa:** Retorno ao Pouso das Três Fontes.
+- **Eventos Cruciais Ocorridos:** Caça concluída, preparativos realizados e administração delegada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Você dormiu por 8h45, mas ainda não cumpriu o intervalo regulamentar para receber novos benefícios de descanso longo. Seus recursos já estavam completos.
+
+Os rendimentos da caça foram estimados pelo Mestre. O peso total dos produtos e o espaço restante na Bolsa Porta-Tudo ainda precisam ser conciliados. A inspeção das saídas alternativas de Veyra permanece pendente.
