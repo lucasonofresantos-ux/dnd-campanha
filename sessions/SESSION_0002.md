@@ -393,3 +393,5 @@ Auditoria [270]: no histórico não consta execução efetiva Python para Percep
 - [1473] Dia52 10h35. Eron chega à estalagem de Alda e oferece ajuda. Alda indica lenha, batatas e duas prateleiras. Tarefa não escolhida; sem gasto ou rolagem. Conselho pendente.
 
 - [1475] Dia52 10h35–12h00. Eron corta lenha e descasca batatas; Alda oferece cerveja e almoço sem cobrança, consumo não confirmado. Ed chega às 12h e propõe conversar sobre preparativos. Prateleiras por consertar. Nenhuma rolagem, despesa ou XP.
+
+- [1477] Dia52 12h10. Almoço na Alda; Ed apresenta equipe total cinco e plano de campo, prioridade concessão de ferro, perímetro e memoriais antes do interior. Pergunta se Eron acompanha ou recebe relatórios. Conselho pendente. Sem gasto ou rolagem.
