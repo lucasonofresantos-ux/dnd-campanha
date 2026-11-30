@@ -3586,3 +3586,23 @@ day52_private_conversation_ed:
   dice_rolled: false
   last_saved_turn: 1457
   transcription_commit: "440fb27557edfaf030de7115f36ef68d88d8dc3f"
+
+
+day52_ed_contract_paid:
+  time: "07h40"
+  scene: "Quarto de Ed, estalagem de Alda"
+  present: ["Ed Harren"]
+  contract: {total_gp: 420, prior_paid_gp: 126, current_paid_gp: 294, balance_gp: 0, receipt_issued: true}
+  payment_source: "Adiantamento territorial de Harlan, conforme finalidade previamente declarada por Eron."
+  ed: "Confirma prioridade de perímetro, confrontações e documentação; despesas de hospedagem e alimentação da equipe permanecem separadas. Aguarda conversa adicional."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 706
+  bars_with_eron: 4
+  bars_with_harlan: 60
+  next_appointment: "Intendência 08h00"
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1459
+  transcription_commit: "aab09ee49f17734c96d1343172144e2d8a5618e4"
