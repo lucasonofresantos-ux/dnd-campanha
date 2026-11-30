@@ -1058,3 +1058,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - **Dia 52, 15h38:** Eron reafirma prioridade de medição e aquisição definitiva, inclusive direitos minerais. Durnak recomenda verificar localização da pedreira em relação à reserva e preservar discrição. Nenhuma paralisação ordenada nem direito mineral novo concedido. Sem gasto, XP ou rolagem. Turnos 1504–1505.
 
 - **Dia 52, 15h39:** Eron anuncia a Durnak intenção de encaminhar hoje pedido relativo à parte do Veyra fora da competência local. Durnak recomenda confirmar com Maela a extensão da preferência e eventual acordo entre jurisdições; pedido externo ainda não protocolado, efeito extrajurisdicional não verificado. Investigação discreta do mithral mantida. Sem gasto, XP ou rolagem. Turnos 1506–1507.
+
+- **Dia 52, 15h48:** Eron despede-se de Durnak e encontra Ed na estalagem de Alda, conferindo preparativos para o levantamento de amanhã às 06h. Eron informa que precisam fazer algo hoje; Ed aguarda detalhes e lembra fechamento dos arquivos às 18h. Sem despesa, XP ou rolagem. Turnos 1508–1509.
