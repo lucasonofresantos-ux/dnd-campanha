@@ -6098,3 +6098,63 @@ O terminal emite uma nova mensagem:
 - **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
 
 O 16 informado foi interpretado como face natural do d20; sem Orientação. Nenhuma rolagem automática. Espécies e propriedades ainda não identificadas; nenhuma amostra recolhida.
+
+
+## [1146] JOGADOR
+
+- Se você não viu quem dirá eu
+- Inventário por favor e utilidade de cada uma
+
+## [1147] MESTRE
+
+Ssyraeth observa as plantas através da divisória transparente.
+
+— Então temos algo novo para aprender juntos, Eron.
+
+O terminal responde à sua solicitação. As inscrições rúnicas começam a apresentar os registros botânicos da instalação, incluindo a finalidade de cada espécie e suas condições de conservação.
+
+## Dia 40 — 14h50 | Inventário da estação de cultivo profundo
+
+| Espécie | Exemplares vivos | Utilidade registrada |
+|---|---:|---|
+| Alga-prateada | 240 | Alimentação, farinha e suplementos minerais |
+| Lírio-abissal | 36 | Ingredientes para preparados medicinais |
+| Musgo-de-safira | 84 colônias | Filtragem da água e absorção de impurezas |
+| Raiz-de-pérola | 48 | Alimentação e produção de amido |
+| Flor-da-corrente | 32 | Ingredientes alquímicos para preparados de respiração aquática |
+| Erva-do-silêncio | 64 | Extratos calmantes e anestésicos |
+| Coral-rúnico vegetal | 18 colônias | Armazenamento de pequenas quantidades de energia mágica |
+| Lótus-lunar | 12 | Ingredientes raros utilizados em pesquisas de encantamento |
+| Alga-luminosa | 120 colônias | Iluminação natural subaquática |
+
+— A instalação também possui uma reserva de sementes, esporos e material reprodutivo — informa o terminal.
+
+### Infraestrutura da estação
+
+| Instalação | Quantidade |
+|---|---:|
+| Câmaras de cultivo isoladas | 4 |
+| Canteiros subaquáticos | 24 |
+| Reservatórios de nutrientes | 8 |
+| Bancadas de pesquisa botânica | 3 |
+| Recipientes de preservação | 48 |
+| Construtos de manutenção aquática registrados | 12 |
+
+Dos doze construtos, quatro respondem ao terminal em estado de repouso. Os outros oito ainda não respondem.
+
+— Advertência: algumas espécies são sensíveis à temperatura, à pressão e à composição mineral da água. Não é recomendável transferi-las diretamente para o reservatório.
+
+Ssyraeth acompanha atentamente a tradução.
+
+— Eron, gostaria de participar da recuperação deste lugar. Se essas plantas puderem ajudar a conservar minhas águas, vale a pena conhecer melhor cada uma delas. Mas devemos ter cuidado antes de introduzi-las no lago.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estação de cultivo profundo, Barak-Zirak, Dia 40, 14h50.
+- **NPCs Presentes e Relação:** Ssyraeth, amiga e guia; terminal da estação.
+- **Linha de Missão Ativa:** Exploração subaquática e recuperação da reserva botânica.
+- **Eventos Cruciais Ocorridos:** Nove espécies catalogadas; doze construtos aquáticos registrados; Ssyraeth oferece colaboração.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Espécies e aplicações homebrew; efeitos mecânicos e receitas ainda não definidos. Inventário fornecido pelo terminal, sujeito à inspeção física. Os doze construtos não foram somados ao efetivo operacional nem ao total histórico do Vale, pois sua vinculação ao inventário anterior precisa ser conferida. Nenhuma amostra retirada.
