@@ -1138,3 +1138,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-30,ERON-RIVER-ASTERION-001,day52_descent_stealth,1,1d20+9,20,"Natural informado pelo jogador; sucesso",29,true
 2026-11-30,ERON-RIVER-ASTERION-001,day52_descent_perception,1,1d20+7,18,"Natural informado pelo jogador; sucesso",25,true
 2026-11-30,ERON-RIVER-ASTERION-001,day52_descent_survival,1,1d20+5,19,"Natural informado pelo jogador; sucesso",24,true
+
+2026-11-30,ERON-RIVER-ASTERION-001,day52_tavern_perception,1,1d20+7,5,"Python efetivamente executado a partir de reprodução do script consultado; índice mantido 0; hash não conferido",12,true
