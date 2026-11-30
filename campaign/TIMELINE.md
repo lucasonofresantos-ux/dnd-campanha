@@ -999,3 +999,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 08h00:** Eron e Ed retornam ao salão da estalagem e chegam pontualmente à Intendência; sem nova cobrança de café. Maela separa registros minerais; intendente apresenta mestre Othmar, avaliador da tesouraria, com balança e instrumentos. Nenhum ouro apresentado, taxa paga ou posse provisória concedida. Turnos 1460–1461.
+
+
+- **Dia 52, 08h15:** Othmar avalia quatro barras apresentadas por Eron, valor comercial 1.000 PO, pureza aparente excelente; parecer em redação, nenhuma custódia transferida. Intendente confirma taxa inicial 30 PO (vencimento Dia58, pagamento antecipado possível); demais taxas estimadas 210–470 PO, total administrativo 240–500 PO, excluindo aquisição e exploração. Maela informa encaminhamento do pedido de posse provisória ao Conselho nesta manhã, resposta pendente. Nenhum pagamento ou direito concedido. Turnos 1462–1463.
