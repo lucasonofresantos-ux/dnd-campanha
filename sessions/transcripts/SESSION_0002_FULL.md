@@ -15671,3 +15671,53 @@ Alda, recolhendo uma tigela da mesa ao lado, comenta:
 - **Crédito na Intendência:** 470 PO.
 - **Reunião do Conselho:** 14h00.
 - **Tarefa pendente:** Consertar as duas prateleiras de Alda.
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+O padrão técnico e o horário de partida foram propostos por Ed. Nenhuma rolagem necessária, nenhum gasto adicional e nenhuma alteração de XP. A autorização permanece pendente.
+
+## [1480] JOGADOR
+
+- Sem problema e podemos usar um contador angular para os ângulos e assim calculamos as direções por trigonometria, facilita no desenho e não dá para errar
+- Alda é que você não viu os mapas que vimos deu vontade de arrancar meus olhos
+
+## [1481] MESTRE
+
+### Dia 52 — 12h20 | Estalagem de Alda
+
+Ed concorda imediatamente.
+
+— Um círculo graduado com alidade, montado sobre um tripé nivelado. Estabelecemos uma direção de referência, medimos os ângulos horizontais e calculamos as coordenadas por trigonometria. Podemos conferir os resultados pelo fechamento angular e linear. Erros de medição ainda podem ocorrer, mas teremos como identificá-los.
+
+Ele acrescenta algumas anotações ao planejamento.
+
+— Pelo visto, contratar você como auxiliar seria mais barato do que contratar meus quatro homens!
+
+Alda coloca as mãos na cintura.
+
+— Pelos deuses, Eron! Nunca vi alguém ficar tão indignado com um pedaço de pergaminho. Seu pai deve ter sofrido muito ensinando você.
+
+Ed balança a cabeça, rindo.
+
+— Alda, havia mapas em que as montanhas pareciam batatas.
+
+— Então tragam esses mapas para cá. Pelo menos servem para acender o fogão!
+
+Ela recolhe as tigelas e aponta para a despensa.
+
+— Agora, mestre cartógrafo, venha ver aquelas prateleiras antes que eu tenha de desenhar um mapa para encontrá-las.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 52, 12h20.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — amigo e cartógrafo contratado.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Método de levantamento angular e cálculo trigonométrico discutido. Almoço concluído.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 206 PO e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+- **Reunião do Conselho:** 14h00.
