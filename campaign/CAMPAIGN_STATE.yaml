@@ -3059,3 +3059,20 @@ day51_harlan_delivery_appointment_and_ed_budget:
   xp_provisional: 3950
   last_saved_turn: 1395
   transcription_commit: "ccd4e11212ed69dd22b5f0d009c23bf2f087383e"
+
+
+day51_iria_territorial_consultation_arrival:
+  time: "12h30"
+  scene: "Posto da Guarda, Pouso das Três Fontes"
+  present: ["Iria", "Ed Harren"]
+  appointment: "Dia52 06h00 no armazém de Harlan, antecipado de 07h00 por pedido de Eron; ouro para avaliação privada, quantidade indefinida, nada entregue."
+  meal: "Almoço concluído, previamente quitado."
+  territorial_discussion: "Ed ressalva que concessões minerais antigas podem conter direitos de passagem ou ocupação da superfície; nenhuma cláusula ou titularidade local confirmada."
+  pending: "Iria recebe Eron e Ed e pergunta em que pode ajudar. Nenhum pedido exposto ainda; Intendência não visitada."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1397
+  transcription_commit: "aec42bc2ce70f45644abec8591cee23f0fab60b6"
