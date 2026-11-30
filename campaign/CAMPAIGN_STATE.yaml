@@ -4228,3 +4228,30 @@ day53_survey_departure_ready:
   dice_rolled: false
   last_saved_turn: 1517
   transcription_commit: "c26c64caa85ea784d3a1242d4214f66f984001de"
+
+day53_survey_first_marker:
+  time: "07h20"
+  scene: "Encostas inferiores do Monte Veyra"
+  present: ["Ed Harren", "quatro auxiliares", "Garrick — guarda"]
+  activity: "Eron quita conta pessoal de Alda de 162 PC incluindo cervejas; recebe troco e inicia levantamento com equipe. Chegada 07h20 ao setor da concessão de ferro, primeiro marco candidato de pedra com cruz localizado por Ed; segundo marco ainda não localizado, descrição menciona afloramento junto a ravina. Investigação com vantagem 2d20kh1+6 solicitada ao jogador com auxílio de Ed; aguarda resultado."
+  council_status: "Posse provisória local, reserva e levantamento deferidos; pedido complementar e consulta mineral aguardam confirmação de remessa, recepção e decisão externas. Concessão anterior de ferro preservada."
+  personal_money: {gold: 27, silver: 4, copper: 0}
+  personal_pending_bill_cp: 0
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  alda_team_credit_reconciliation_pending: true
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  ed_contract_balance_gp: 0
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  last_long_rest_end: "Dia53 05h00"
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  pending_check: "Investigação 2d20kh1+6"
+  last_saved_turn: 1519
+  transcription_commit: "c850f1fea3c93ab461d778d0d75fa3f6bfc7bf97"
