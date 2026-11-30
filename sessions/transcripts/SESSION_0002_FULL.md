@@ -6277,3 +6277,35 @@ Os sistemas de preservação permanecerão ativos durante as intervenções. Nen
 - **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Dimensionamento adjudicado pelo Mestre; 54 é meta, não efetivo disponível nem acréscimo automático à meta geral. Reparações autorizadas, ainda não concluídas.
+
+
+## [1152] JOGADOR
+
+- Sim quero sim vamos lá
+
+## [1153] MESTRE
+
+## Dia 40 — 15h15 | Nascentes de Barak-Zirak
+
+— Siga-me, Eron. As correntes ficam um pouco mais fortes adiante — avisa Ssyraeth.
+
+Vocês deixam a estação de cultivo e seguem pelo fundo do reservatório. À medida que se afastam das construções anãs, a paisagem torna-se mais selvagem. Grandes formações rochosas abrigam cardumes, crustáceos e plantas aquáticas que ondulam acompanhando as correntes.
+
+Ssyraeth conduz você até uma formação de pedra clara, onde três grandes nascentes jorram água cristalina de dentro da montanha.
+
+— É aqui que nasce boa parte das águas do Vale. Os anões construíram canais para aproveitar o fluxo, mas nunca bloquearam completamente as nascentes. É por isso que este lugar permaneceu vivo mesmo depois que desapareceram.
+
+Mais adiante, entre duas formações rochosas, você percebe a entrada de uma caverna natural. Pequenos cristais esverdeados iluminam seu interior.
+
+— Ali é onde costumo repousar — explica Ssyraeth. — Mas existe outra passagem, mais estreita, no fundo da caverna. Nunca consegui atravessá-la por causa do meu tamanho. Você provavelmente conseguiria.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Nascentes subaquáticas de Barak-Zirak, Dia 40, 15h15.
+- **NPCs Presentes e Relação:** Ssyraeth, amiga e guia.
+- **Linha de Missão Ativa:** Exploração do reservatório e recuperação da estação botânica.
+- **Eventos Cruciais Ocorridos:** Três nascentes naturais observadas; abrigo de Ssyraeth localizado; passagem estreita indicada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária para o deslocamento guiado. Caverna e passagem ainda não exploradas; características das nascentes e do abrigo adjudicadas pelo Mestre como elementos do cenário.
