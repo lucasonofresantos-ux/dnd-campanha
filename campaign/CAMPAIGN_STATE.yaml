@@ -4092,3 +4092,25 @@ day52_durnak_mineral_rights_caution:
   dice_rolled: false
   last_saved_turn: 1505
   transcription_commit: "23237a0b91bd7736ef31245951bba6624102e7c7"
+
+day52_external_jurisdiction_intention:
+  time: "15h39"
+  scene: "Sala reservada da ferraria de Durnak"
+  present: ["Durnak Mão de Ferro"]
+  activity: "Eron declara intenção de encaminhar ainda hoje pedido sobre parte do Veyra fora da competência do Conselho local; afirma que posse provisória local garante o outro lado. Durnak recomenda confirmar com Maela eventual acordo e extensão da preferência; continua investigação discreta sobre mithral."
+  council_status: "Posse provisória local, reserva e levantamento deferidos; extensão à serra, aquisição definitiva e direitos minerais pendentes. Pedido externo ainda não protocolado; efeito extrajurisdicional não verificado."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1507
+  transcription_commit: "f1d2d25eb87f4138176afedd4a7f7c8042dc16ae"
