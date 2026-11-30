@@ -11722,3 +11722,66 @@ Vaeltharion volta os olhos para você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Próxima refeição: **18h00**. Nenhuma rolagem necessária. A compatibilidade das saídas externas ainda não foi verificada.
+
+
+## [1306] JOGADOR
+
+- essa é a pergunta que quero sanar, mas a princípio seria sabotagem interna, afinal eles não dominaram o mundo por que não quiseram, imagine que um caminho desse pode colocar um exército em qualquer lugar, numa capital, nas costas de um reino, com recursos, alimentos e reforços avontade, acredito que alguém cresceu os olhos e o guardião não aceitou, mas é uma suposição.
+- Letharien se tem interesse no saber fique a vontade, você deve ter conhecimentos que eu nem imagino seria uma lástima que algo assim se perdesse
+- Thar'Gorun a oficina é incrível mesmo, e se precisarem de algo de lá é só pedir pelo sistema
+- Novidade que você ia achar a mina incrível, mas eu também acho.
+- Tahrando realmente nada melhor que a casa, ainda mais para você que precisa de sol
+- Vou tentar pegar mapas e anotar a posição das estrelas talvez seja possível calcular a distância real entre os caminhos, mas não despreze sua capacidade de voar, isso é impressionante mesmo e muito rápido
+- Sistema tem alguma rota que nosso amigo alado possa sair do Veyra?
+
+## [1307] MESTRE
+
+### Dia 50 — 17h52 | Barak-Zirak
+
+Vaeltharion assume uma expressão mais séria.
+
+— Sua hipótese é plausível, Eron. Conheci governantes que sacrificariam o próprio povo pela oportunidade de ampliar seus domínios. O poder dos Caminhos exigiria governantes extremamente responsáveis. Contudo, uma coisa é possuir os meios para conquistar, outra é descobrir quem realmente desejava fazê-lo.
+
+Lethárien sorri diante do seu convite.
+
+— Agradeço, Eron. Gostaria de compartilhar meus conhecimentos sobre plantas, ervas medicinais e recuperação de florestas com o Saber. Talvez também encontre técnicas antigas que possam beneficiar o Vale.
+
+— E eu certamente visitarei novamente a Oficina! — responde Thar'Gorun.
+
+— Desde que não comece a transformar toda a nossa Mina numa oficina — provoca Gharum.
+
+Tharandor solta uma risada grave.
+
+— Conhecer outros lugares é agradável, mas sentir a terra sob minhas raízes e o sol sobre minhas folhas é insubstituível.
+
+Vaeltharion volta a falar:
+
+— Quanto às estrelas, posso ajudá-lo. Já as utilizei muitas vezes para me orientar durante viagens noturnas. Se reunirmos observações celestes, mapas e referências geográficas, poderemos começar a situar os territórios.
+
+### Sistema Central — Análise dos acessos de Veyra
+
+— Guardião, existem três possibilidades de circulação exterior registradas na estrutura do Salão.
+
+| Acesso | Avaliação preliminar |
+|---|---|
+| Entrada principal | Acessível a humanoides. Compatibilidade com Vaeltharion não confirmada. |
+| Saídas de emergência | Necessitam de levantamento dimensional e inspeção estrutural. |
+| Acessos técnicos | Destinados à manutenção e ventilação. Inadequados para uma travessia sem inspeção. |
+
+— Recomendo enviar construtos para verificar as dimensões livres, os obstáculos e as condições externas, mantendo todos os mecanismos de selamento intactos. Não identifico, neste momento, uma rota integralmente confirmada para nosso visitante.
+
+Vaeltharion concorda.
+
+— Não tenho pressa, meu amigo. E não precisa modificar uma montanha inteira apenas para acomodar minhas asas!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, Dia 50, 17h52.
+- **NPCs Presentes e Relação:** Vaeltharion, Lethárien, Tharandor, Gharum, Thar'Gorun e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad, investigação do Selamento e identificação geográfica dos territórios.
+- **Eventos Cruciais Ocorridos:** Lethárien manifesta interesse em colaborar com o Saber; Vaeltharion oferece auxílio na orientação astronômica; avaliação preliminar das saídas de Veyra.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Nenhuma rolagem necessária. Nenhuma saída externa foi aberta. A análise dimensional completa permanece pendente. A hipótese de sabotagem interna continua sem comprovação.
