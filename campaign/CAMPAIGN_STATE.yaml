@@ -2453,3 +2453,21 @@ day50_preparation_return_three_fountains:
   xp_provisional: 3925
   last_saved_turn: 1321
   transcription_commit: "eb97cb0e510a5085ff6c7ed517ad9ed50618c07b"
+
+
+day50_absence_protocol_and_delegated_hunt:
+  time: "18h41"
+  scene: "Margem do reservatório de Barak-Zirak"
+  hunt_order: {roe_deer: 5, hares: 3, responsible: "Administradores do Vale e construtos", status: "Autorizada e delegada; nenhum abate confirmado", constraints: "Respeitar população selvagem; preparar e conservar carnes e peles"}
+  temporary_governance: "Autonomia dos responsáveis dentro das atribuições existentes; Sistema coordena demais setores, produção e registros; autoridade do Guardião permanece com Eron."
+  external_access: "Selado e camuflado; autenticação exterior exclusiva de Eron, chave sozinha insuficiente, conforme ordem."
+  defence: "Autorizada em caso de ameaça ou agressão; isolamento preventivo de setores ameaçados interpretado como parte da defesa; vigilância mantida."
+  dragon_offer: "Observar montanhas em suas viagens e comunicar anomalias; sem obrigação militar formal."
+  inspection: "Acessos de Veyra em levantamento; resultado pendente."
+  departure: "Prevista Dia51; ainda não realizada."
+  equipment: "Armas e aljava junto à mesa, sem recolhimento declarado."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1323
+  transcription_commit: "3039b91e439f9419cb114290fb0fd4f9a1fb7a2d"
