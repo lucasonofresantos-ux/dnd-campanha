@@ -3633,3 +3633,37 @@ A serpente desliza sobre as pedras, reduzindo a distância entre vocês para apr
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma nova rolagem. A execução do d4 de Orientação do turno anterior não foi comprovada; resultado 23 preservado como registro narrativo, sem nova rolagem. Distância e reação adjudicadas pelo Mestre. YAML, log de dados e auditoria de XP pendentes.
+
+## [1047] JOGADOR
+
+- Sistema Tente draconico ou idiomas de espécies que se apareçam com ela
+- Eu lamento mas não compreendo seu idioma poderia falar mais para ver se o sistema identifica
+
+## [1048] MESTRE
+
+— Iniciando comparação com dracônico, aquan e demais idiomas registrados de criaturas serpentinas e aquáticas, Guardião.
+
+O Sistema reproduz uma breve saudação em dracônico. A serpente inclina a cabeça, mas não responde. Quando a saudação é repetida em aquan, sua reação muda: ela ergue a cabeça e emite uma sequência mais longa de silvos entrecortados por sons guturais.
+
+Lethárien observa a criatura com evidente surpresa.
+
+— Nunca a ouvi fazer esses sons antes.
+
+Após alguns instantes, o Sistema responde:
+
+— Guardião, detectei correspondência parcial com o aquan, dialeto do primordial associado ao Plano Elemental da Água. A pronúncia apresenta variações consideráveis. Tradução preliminar, com baixa confiabilidade:
+
+— *Você... água... mudou... por quê?*
+
+A serpente permanece observando você, aguardando. Pela primeira vez, existe um indício concreto de que a criatura possui uma linguagem.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h15.
+- **NPCs Presentes e Relação:** Lethárien (aliada), serpente (receptiva ao contato), vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Comunicação pacífica com a serpente.
+- **Eventos Cruciais Ocorridos:** Correspondência parcial com aquan; primeira tradução provisória; criatura a aproximadamente dez metros.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Vocalizações e capacidade de tradução parcial adjudicadas pelo Mestre como elementos narrativos homebrew; espécie e tradução definitiva ainda desconhecidas. YAML, log de dados e auditoria de XP pendentes.
