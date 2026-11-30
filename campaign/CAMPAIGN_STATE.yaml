@@ -3786,3 +3786,23 @@ day52_ed_field_planning_lunch:
   dice_rolled: false
   last_saved_turn: 1477
   transcription_commit: "20ff3e59e6afaf18a536f44c664ed94d5f2ea10e"
+
+
+day52_ed_survey_quality_and_accompaniment:
+  time: "12h15"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Alda Tress", "Ed Harren"]
+  activity: "Eron manifesta interesse em acompanhar identificação de divisas e conhecer área, delegando organização a Ed. Prateleiras pendentes."
+  ed: "Compromete-se com norte geográfico, escala, coordenadas locais, curvas de nível, distâncias, ângulos, marcos, confrontações, registros originais e verificação de fechamento. Sugere saída amanhã 06h00, condicionada à autorização; Eron pode decidir presença conforme andamento. Horário ainda não aceito expressamente."
+  council_status: "Pendente; reunião às 14h."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 206
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1479
+  transcription_commit: "5970b0c05cee8c5cb55e243719e1bbc80002a72c"
