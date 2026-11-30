@@ -5766,3 +5766,66 @@ Lethárien volta-se para você:
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Visitas futuras ainda não realizadas; deslocamentos sujeitos às condições físicas e de segurança dos Caminhos. Almoço ainda não aceito.
+
+
+## [1128] JOGADOR
+
+- Posso almoçar com vocês sim, mas vou querer carne ou peixe por favor, entendo que vocês não comem carne nem nada disso, mas eu como kkkkkkk, vou aproveitar um pouco hoje estou aqui a não sei quantos dias, hoje quero descansar um pouco, todos os caminhos são maravilhosos, lugares incríveis e encantadores com suas peculiaridades, mas o vale tem uma bela vista, eles não tinham cavalos ou montarias?
+
+## [1129] MESTRE — resposta interrompida
+
+Lethárien ri.
+
+— Não se preocupe, Eron. Sabemos que os humanos possuem necessidades diferentes das nossas. Não esperamos que sobreviva apenas de
+
+## [1130] JOGADOR
+
+Continue
+
+## [1131] MESTRE
+
+frutas e raízes. Pedirei aos construtos que preparem um peixe assado para você.
+
+Ssyraeth ergue a cabeça acima da água.
+
+— A pesca moderada não me incomoda, Eron. Os peixes fazem parte do equilíbrio deste lugar, assim como aqueles que se alimentam deles.
+
+Tharandor responde à sua pergunta sobre as montarias:
+
+— Os anões mantinham cavalos, pôneis, mulas e grandes carneiros utilizados como montarias nas regiões montanhosas. Alguns desses animais sobreviveram ao abandono das instalações, reproduzindo-se livremente pelo Vale.
+
+— Avistamos cavalos nas pradarias mais afastadas, mas ainda não os incluímos no programa de domesticação.
+
+### Montarias observadas em Barak-Zirak
+
+| Animal | Exemplares avistados | Domesticados atualmente |
+|---|---:|---:|
+| Cavalos | 38 | 0 |
+| Pôneis | 24 | 0 |
+| Mulas | 0 | 0 |
+| Carneiros de montaria | 17 | 0 |
+
+— Se desejar uma montaria, podemos iniciar a aproximação gradual desses animais — oferece Tharandor. — Alguns dos cavalos parecem particularmente saudáveis.
+
+## Dia 40 — 12h00 | Almoço à margem do reservatório
+
+Os construtos servem peixe assado com ervas, batatas, pão fresco, queijo e frutas. Gharum e Thar'Gorun permanecem conversando com os demais, curiosos sobre a vegetação e os animais do Vale.
+
+A temperatura está agradável, e o movimento tranquilo das águas acompanha a conversa dos seus amigos.
+
+Gharum olha para você.
+
+— Hoje deixe aquelas máquinas resolverem seus problemas, Eron. Até as montanhas precisam de sossego.
+
+O Sistema mantém o diagnóstico de Baraz-Khaz em andamento, sem interromper seu almoço com relatórios de rotina.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, 12h00.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth, amigos e aliados.
+- **Linha de Missão Ativa:** Descanso no Vale; diagnóstico remoto do Caminho do Saber.
+- **Eventos Cruciais Ocorridos:** Almoço servido; presença de cavalos, pôneis e carneiros de montaria relatada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Censo de montarias é observacional e definido pelo Mestre; nenhuma domesticação autorizada ou montaria adquirida.
