@@ -14522,3 +14522,36 @@ Alda se apoia na mesa.
 - **Compromissos de amanhã:** Harlan às 6h; Intendência a partir das 8h.
 
 **Auditoria:** Os dois d4 de Orientação do turno anterior também não têm execução Python comprovada. Os resultados naturais de 16 e 19, somados ao modificador +6, sustentam os sucessos da investigação. A narrativa permanece, sem rerrolagem retroativa.
+
+
+## [1428] JOGADOR
+
+Continue
+
+## [1429] MESTRE
+
+### Dia 51 — 18h10 | Estalagem de Alda
+
+Ed ergue a caneca de cerveja.
+
+— Aos bons mapas e aos documentos que não se perderam! Amanhã continuo a pesquisa, meu amigo.
+
+Alda, apoiada na mesa, olha para você.
+
+— Vai dormir aqui hoje ou vai desaparecer naquela montanha novamente?
+
+As duas cervejas custam 8 PC ao todo. A saída ainda não aconteceu.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 18h10.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo contratado.
+- **Linha de Missão Ativa:** Regularização territorial do Veyra.
+- **Eventos Cruciais Ocorridos:** Pesquisa encerrada por hoje; cervejas servidas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC; cervejas ainda não pagas.
+- **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
+
+Retomada da cena já registrada, sem avançar o relógio. Nenhuma rolagem nova.
