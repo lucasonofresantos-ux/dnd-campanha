@@ -3752,3 +3752,37 @@ Após uma breve pausa, ela acrescenta:
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Testemunho, construção submersa e horário definidos pelo Mestre; tradução aproximada. Acordo aguarda aceitação. YAML, log de dados e auditoria de XP pendentes.
+
+## [1053] JOGADOR
+
+- Perdão na água?
+- Sistema sabe do que é?
+
+## [1054] MESTRE
+
+— Sim, debaixo da água — responde Ssyraeth. — É uma construção de pedra, com pilares e uma grande abertura. Fica onde o lago é mais profundo.
+
+O Sistema Administrativo consulta os registros de Barak-Zirak.
+
+— Guardião, os registros hidráulicos disponíveis identificam estruturas de captação e controle das águas do reservatório. Entretanto, não possuímos informações suficientes para confirmar que a construção mencionada corresponda a essas instalações.
+
+— Os sensores restaurados monitoram o nível e o fluxo da água, mas não permitem uma inspeção detalhada do fundo do lago.
+
+Ssyraeth continua:
+
+— Os anões não nadavam até lá. Entravam por algum lugar que desconheço. Eu os via através de pequenas aberturas na construção. Havia luz lá dentro.
+
+**Sistema Administrativo:**
+
+— Isso sugere a existência de uma instalação submersa com acesso terrestre, Guardião. Podemos consultar as plantas antigas e procurar galerias de acesso.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h24.
+- **NPCs Presentes e Relação:** Lethárien (aliada), Ssyraeth (amistosa), vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Aliança com Ssyraeth e investigação da construção submersa.
+- **Eventos Cruciais Ocorridos:** Possível acesso terrestre à estrutura submersa; finalidade desconhecida.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Testemunho e diagnóstico narrativo adjudicados pelo Mestre; acesso terrestre ainda não confirmado. YAML, log de dados e auditoria de XP pendentes.
