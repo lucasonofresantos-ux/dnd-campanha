@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1266] JOGADOR — herança, intenções e perguntas a Vaeltharion."
-  last_saved_dm_turn: "[1267] MESTRE — relato biográfico e vestígios exteriores."
+  last_saved_player_turn: "[1268] JOGADOR — indícios de sabotagem e intenção de boa convivência."
+  last_saved_dm_turn: "[1269] MESTRE — proposta de convivência de Vaeltharion."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2025,3 +2025,18 @@ day50_vaeltharion_biography:
   xp_provisional: 3925
   last_saved_turn: 1267
   transcription_commit: "d4a57b79c3e13be8aa6d93487da2e1edad659b5a"
+
+
+day50_vaeltharion_peace_proposal:
+  time: "13h27"
+  scene: "Margem do reservatório de Barak-Zirak"
+  eron_disclosures: "Indícios de possível sabotagem interna; sem provas; desejo de boa convivência."
+  proposal: ["Respeito mútuo aos territórios e à morada do dragão", "Não interferência na administração do Vale", "Compromisso verbal de Vaeltharion de não divulgar o que viu"]
+  ruins_visit_offered: true
+  agreement_status: "Proposto; aguardando resposta de Eron"
+  equipment: "Armas e aljava ainda na relva."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1269
+  transcription_commit: "e5178e1d52a06ea08dca33b3851192fd16050bf8"
