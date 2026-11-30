@@ -2374,3 +2374,18 @@ day50_eron_story_vaeltharion:
   xp_provisional: 3925
   last_saved_turn: 1311
   transcription_commit: "af29a6207322cb21b785c7ccbacc7abcfef97e81"
+
+
+day50_dragon_armor_joke:
+  time: "18h27"
+  scene: "Margem do reservatório de Barak-Zirak"
+  conversation: "Eron brinca que Gruner tiraria medidas de Vaeltharion para uma armadura; elementais demonstram entusiasmo; Sistema pergunta se deve tratar como proposta experimental ou humor."
+  armor_project: "Não autorizado; nenhuma fabricação, pesquisa ou retirada de recursos iniciada."
+  inspection: "Acessos de Veyra em levantamento, sem resultado informado."
+  meal_18h: "Servida, consumo não declarado."
+  equipment: "Armas e aljava junto à mesa."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1313
+  transcription_commit: "7544d65680d39a39db8f80915f7b122b80ebed2a"
