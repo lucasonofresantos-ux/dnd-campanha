@@ -13282,3 +13282,47 @@ Alda traz uma tigela generosa de ensopado de corço, pão fresco e uma caneca de
 - **Conta do almoço:** 3 PP e 4 PC, pendente de pagamento.
 
 **Nota de auditoria:** A execução Python declarada no turno 1371 não ocorreu. O serviço concluído e seu pagamento permanecem canônicos, sem rerrolagem retroativa. O resultado dos dados anteriormente apresentado não é verificável. Nenhuma rolagem nova neste turno.
+
+
+## [1374] JOGADOR
+
+- Gosto daquele lugar me sinto em paz lá, mas me conte oque descobriu, conseguiu colocar aquele mapa em escala?
+
+## [1375] MESTRE
+
+### Dia 51 — 11h54 | Estalagem de Alda
+
+— A serra realmente é um lugar bonito, embora bastante difícil de percorrer — responde Ed, afastando sua caneca e desenrolando um dos pergaminhos.
+
+— Quanto àquele mapa antigo, não consegui estabelecer uma escala confiável. As distâncias entre os pontos representados não são proporcionais. Começo a acreditar que nunca foi um mapa geográfico convencional, mas uma representação das ligações entre determinados lugares.
+
+Ele abre outro pergaminho, consideravelmente mais recente.
+
+— Entretanto, consegui avançar bastante no levantamento atual da região.
+
+O cartógrafo aponta para diferentes elementos do desenho:
+
+- **Monte Veyra:** identifiquei os principais contrafortes e linhas de cumeada.
+- **Serra do Veyra:** delimitação preliminar da extensão montanhosa.
+- **Hidrografia:** principais riachos, nascentes e seus sentidos de escoamento.
+- **Caminhos:** estradas comerciais, trilhas de caçadores e antigas rotas de lenhadores.
+- **Construções antigas:** alguns relatos de fundações de pedra e caminhos abandonados, ainda não verificados.
+
+— Estou utilizando distâncias percorridas, medições angulares e triangulação entre pontos elevados. Ainda preciso estabelecer uma linha de base mais precisa para reduzir os erros acumulados.
+
+Ed toma um gole de cerveja.
+
+— A propósito, você conhece aquelas montanhas melhor do que qualquer pessoa com quem conversei até agora. Estaria interessado em me auxiliar num levantamento mais detalhado da serra?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 11h54.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo conhecido.
+- **Missões Ativas:** Registro territorial do Veyra, investigação de Marek e transporte da família.
+- **Eventos Cruciais Ocorridos:** Ed apresentou os avanços de seu levantamento cartográfico e propôs colaboração.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 156 PO, 7 PP e 2 PC.
+- **Conta pendente:** 3 PP e 4 PC.
