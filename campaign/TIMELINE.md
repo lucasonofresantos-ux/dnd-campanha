@@ -1014,3 +1014,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 10h27:** Eron confirma estalagem de Alda como local para receber notícia do Conselho. Maela enviará mensageiro após decisão; Ed sai para reunir equipe e pretende almoçar na estalagem às 12h. Eron ainda na Intendência; reunião das 14h pendente. Sem despesa ou rolagem. Turnos 1470–1471.
+
+
+- **Dia 52, 10h35:** Eron chega à estalagem e oferece ajuda a Alda enquanto espera. Lenha, batatas e duas prateleiras disponíveis; tarefa ainda não escolhida. Ed previsto às 12h, Conselho às 14h. Sem despesa ou rolagem. Turnos 1472–1473.
