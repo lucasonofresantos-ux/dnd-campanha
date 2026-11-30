@@ -11685,3 +11685,40 @@ O dragão faz uma breve pausa.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Próxima refeição: **18h00**. Nenhuma rolagem necessária. Ssyraeth permaneceu no Vale. Suas armas e aljava continuam junto à mesa. As distâncias geográficas reais ainda não foram determinadas; a duração da visita foi estabelecida pelo Mestre.
+
+
+## [1304] JOGADOR
+
+- Eu acredito que pelo salão dos 6 mas precisaria ver se tem algum lugar que você consiga sair, afinal você tem o tamanho de uma casa, e que bom que gostaram de tudo, eu mesmo fico maravilhado todo dia com isso, é incrível, e você gostou muito da lança e do saber pelo jeito
+
+## [1305] MESTRE
+
+### Dia 50 — 17h48 | Barak-Zirak
+
+— Do tamanho de uma casa? Espero que pelo menos esteja se referindo a uma casa respeitável! — responde Vaeltharion, gargalhando.
+
+O dragão recolhe as asas e prossegue:
+
+— Podemos pedir ao Sistema que examine as saídas externas do Salão. Não gostaria de ficar entalado numa montanha e entrar para a história como o primeiro dragão derrotado por uma porta anã.
+
+Thar'Gorun bate as mãos de pedra, divertindo-se com a ideia.
+
+— Quanto à Lança e ao Saber, você tem razão, Eron. Ambos me impressionaram por motivos diferentes. A Lança demonstra o que os mortais conseguem realizar quando lutam unidos. O Saber demonstra o que conseguem preservar quando pensam além da própria existência.
+
+Vaeltharion volta os olhos para você.
+
+— Mas há algo que me intriga ainda mais. Um império tão poderoso, capaz de produzir suas próprias riquezas, alimentar seu povo, defender suas fronteiras e atravessar distâncias inimagináveis... O que poderia ter levado seus governantes a abandonar tudo isso?
+
+— Quando descobrir a resposta, gostaria muito de ouvi-la.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 17h48.
+- **NPCs Presentes e Relação:** Vaeltharion, Tharandor, Lethárien, Ssyraeth, Gharum e Thar'Gorun — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e investigação do Selamento.
+- **Eventos Cruciais Ocorridos:** Vaeltharion manifesta interesse na história do império e sugere verificar as saídas externas do Salão.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **18h00**. Nenhuma rolagem necessária. A compatibilidade das saídas externas ainda não foi verificada.
