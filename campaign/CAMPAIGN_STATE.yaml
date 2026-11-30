@@ -3264,3 +3264,18 @@ day51_territorial_index_review:
   xp_provisional: 3950
   last_saved_turn: 1419
   transcription_commit: "6a4faf27d1fd0a8593a00d7c6701813f09fe4b0f"
+
+
+day51_administrative_boundaries_investigation:
+  time: "15h45"
+  scene: "Arquivo da Intendência do Pouso das Três Fontes"
+  present: ["Ed Harren", "Maela Voss"]
+  check: {expression: "1d20+6", natural: 18, source: "jogador", subtotal: 24, guidance_expression: "1d4", guidance_roll: 2, guidance_source: "container.exec Python, script Git hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido", total: 26, success: true}
+  findings: "Mapas divergentes produzidos antes e depois de alteração administrativa; registro mais recente indica Monte Veyra e encostas imediatas sob Conselho das Três Fontes; jurisdições da extremidade da serra pendentes. Maela identifica referência ao ato original, ainda a requisitar."
+  status: "Ed pretende examinar livros antigos de concessões minerais; posse provisória ainda pendente. Tempo e conteúdo documental adjudicados pelo Mestre. Nenhum direito, pagamento ou XP novo nesta etapa; Orientação consumida sem slot."
+  money: {gold: 29, silver: 3, copper: 8}
+  combat: false
+  dice_rolled: true
+  xp_provisional: 3950
+  last_saved_turn: 1421
+  transcription_commit: "57fcd841147086a56ef207c37585ab3cc6c46c70"
