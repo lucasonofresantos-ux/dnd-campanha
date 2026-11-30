@@ -3341,3 +3341,16 @@ day51_evening_scene_resumed:
   status: "Retomada sem avanço temporal; cervejas ainda não pagas; Alda aguarda resposta. Nenhuma rolagem nova."
   last_saved_turn: 1429
   transcription_commit: "ba44ea3774d3d11292ada54501d5978204978528"
+
+
+day51_evening_ale_payment:
+  time: "18h15"
+  scene: "Estalagem de Alda"
+  present: ["Alda", "Ed Harren"]
+  payment: "Quatro cervejas a 4 PC cada, total 16 PC; quitadas por Eron. Duas novas canecas servidas. Nenhum quarto contratado; saída ainda pendente."
+  money: {gold: 29, silver: 2, copper: 2}
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1431
+  transcription_commit: "3bde8f2ca6df09c765dbc916552ea8b3a71c7d11"
