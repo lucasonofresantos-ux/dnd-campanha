@@ -3398,3 +3398,22 @@ day51_gold_funding_inventory:
   xp_provisional: 3950
   last_saved_turn: 1437
   transcription_commit: "53ab4ef05153b6bb8d547f0ac108544056169735"
+
+
+day51_gold_transfer_and_replenishment:
+  time: "21h50"
+  scene: "Salão dos Seis Caminhos"
+  gold_transfer: {bars: 64, weight_lb: 320, weight_kg_approx: 145.15, gross_gp: 16000, intendencia_bars: 4, harlan_bars: 60}
+  refined_gold_kg_before: 190
+  refined_gold_kg_after_approx: 44.85
+  raw_gold_ore_kg_before_processing: 3700
+  replenishment: {target_kg_approx: 145.15, status: started, yield: unknown, eta: unknown}
+  custody: "Bolsa Porta-Tudo de Eron, conferida capacidade em cena; ouro territorial, não patrimônio pessoal; peso dos demais pertences não registrado numericamente."
+  meal: "Servido anteriormente; consumo não declarado."
+  money: {gold: 29, silver: 2, copper: 2}
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1439
+  transcription_commit: "a7a5d97d98fbddad5ce2342e0c8b9bf7a4a163b3"
