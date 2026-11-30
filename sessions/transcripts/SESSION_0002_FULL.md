@@ -10526,3 +10526,56 @@ Lethárien olha para você.
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária. Datas recuperadas do histórico de conversa e confrontadas com os registros do GitHub; ainda existem lacunas na transcrição antiga.
+
+
+## [1254] JOGADOR
+
+- isso sem duvidas, primeiro eles conhecem e depois veem oque querem fazer, mas o brakka vai ficar louco quando souber do porto, ele tinha uma barraca e vivia brigando com os guardas para manter ela e gerenciar, administrar um porto vai ser o auge para ele kkkkkkkkkkk, e acredite ele consegue encontrar, por isso me tornei tão detalhista, e a nikka vai ter muitas histórias para contar, vai adorar o vale ela e (o nome do elfo), gruner tenho certeza que vai amar a oficina, ele ja gosta de forja ao ver aquilo vai estar no paraiso.
+
+bebo mais um gole da cerveja
+
+## [1255] MESTRE
+
+*(O elfo é Thaelion Vento-Cinzento, seu mentor na caça e na sobrevivência.)*
+
+## Dia 50 — 13h20 | Barak-Zirak
+
+Lethárien torna a encher sua caneca, e você bebe mais um gole.
+
+— De uma barraca para um porto inteiro? — Gharum gargalha. — Quero estar presente quando esse Brakka descobrir que existem dois portos, trinta e quatro armazéns e quarenta e oito embarcações para conferir!
+
+Thar'Gorun cruza os braços.
+
+— E quanto a Gruner, quero acompanhá-lo na primeira visita à Oficina. Um ferreiro anão diante daquelas forjas... Isso vai ser interessante. Principalmente se começar a procurar defeitos.
+
+Lethárien olha para as plantações.
+
+— Nikka e Thaelion serão bem-vindos aqui. Gostaria de conversar com alguém que lhe ensinou a conhecer as florestas. Talvez Thaelion também queira conhecer nossos animais.
+
+Ssyraeth aproxima-se ainda mais da margem.
+
+— Quanto a Nikka, faço questão de ouvir a versão dela sobre aquela armadura de panelas. Tenho a impressão de que você nos contou a versão mais favorável ao cavaleiro.
+
+Gharum cai na gargalhada, acompanhado de Lethárien.
+
+Tharandor observa as árvores junto ao reservatório.
+
+— Seria agradável voltar a ter famílias vivendo nestas terras. Não apenas trabalhadores e guardiões, mas pessoas que encontrem aqui um lar.
+
+Após uma breve pausa, Gharum pergunta:
+
+— E Gruner? Como acha que ele vai reagir quando descobrir para que servia aquela velha chave que lhe entregou?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h20.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien, Ssyraeth, Sistema Central e escolta.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad, investigação do Grande Selamento e reunião futura da família adotiva.
+- **Eventos Cruciais Ocorridos:** Amigos conversam sobre a possível chegada de Brakka, Nikka, Gruner e Thaelion. Nenhum cargo atribuído ou convite enviado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária. Uma caneca consumida anteriormente e um gole da segunda; nenhuma condição negativa aplicada.
