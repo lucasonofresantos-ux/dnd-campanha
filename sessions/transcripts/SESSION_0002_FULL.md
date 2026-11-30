@@ -12427,3 +12427,37 @@ Alda toma um gole de chá.
 - **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
 
 Os produtos restantes desta caça foram presenteados a Alda. O custo do transporte e os acontecimentos ocorridos durante a ausência foram definidos pelo Mestre. Nenhuma rolagem necessária.
+
+
+## [1334] JOGADOR
+
+- passei no veyra, cacei, comi boa parte do que cacei e dando um tempo para cabeça e dos problemas, e o cartógrafo esta por aqui ainda?
+
+## [1335] MESTRE
+
+### Dia 51 — 08h53 | Estalagem de Alda
+
+— Às vezes faz bem ficar longe de tudo. Só não sei como consegue passar tanto tempo sozinho naquela montanha — responde Alda, tomando outro gole de chá.
+
+— O Ed? Ainda está por aqui, sim. Está hospedado no quarto cinco. Durante essas semanas, fez algumas viagens pelos arredores, conversou com moradores antigos, lenhadores e caçadores. Vive rabiscando aqueles mapas.
+
+Ela aponta para a escada.
+
+— Saiu hoje por volta das sete, levando seus instrumentos. Comentou que iria conversar com um velho lenhador na parte norte do povoado. Deve voltar para almoçar.
+
+Alda franze ligeiramente a testa.
+
+— Parece bastante determinado a encontrar alguma coisa no Veyra. Embora, pelo estado das botas dele quando volta, eu diria que encontrou mais lama do que respostas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 08h53.
+- **NPCs Presentes e Relação:** Alda Tress — amiga.
+- **Linha de Missão Ativa:** Assuntos pendentes nas Três Fontes.
+- **Eventos Cruciais Ocorridos:** Confirmada a permanência de Ed Harren no povoado, segundo Alda.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP.
+- **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
+
+Nenhuma rolagem necessária. As informações sobre os deslocamentos do cartógrafo são relatos de Alda, ainda não verificados pessoalmente.
