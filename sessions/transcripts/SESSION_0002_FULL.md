@@ -3502,3 +3502,49 @@ O ente solta uma gargalhada profunda.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Horário e recomendações dos NPCs adjudicados pelo Mestre; segurança não garantida. Estado YAML e auditoria de XP pendentes.
+
+## [1041] JOGADOR
+
+- Obrigado meus amigos e qualquer coisa que precisarem peçam a mim ou ao sistema, e o sistema tem mais chance de saber como funciona eu ainda estou aprendendo o funcionamento
+- Sistema mantenha as sentinelas afastadas uns 100 metros
+- Vamos lá? Vou tentar contato com a serpente do lago
+
+## [1042] MESTRE
+
+— Ordem recebida, Guardião. A escolta permanecerá a cem metros da margem, mantendo contato visual sempre que o terreno permitir — responde o Sistema.
+
+Tharandor despede-se com um gesto de cabeça.
+
+— Boa sorte, meu amigo. Estaremos por aqui.
+
+## Dia 34 — 13h10 | Reservatório central de Barak-Zirak
+
+Lethárien conduz você por uma trilha que desce suavemente até o reservatório. A água é surpreendentemente límpida, permitindo observar cardumes de peixes próximos à margem. Antigas estruturas anãs de pedra delimitam parte do lago, enquanto juncos e plantas aquáticas ocupam as áreas mais rasas.
+
+As sentinelas permanecem à distância determinada. Lethárien aponta discretamente para uma formação rochosa junto à água.
+
+— É ali que costuma descansar.
+
+<box border radius="lg" padding={3} gap={2}>
+  **Teste de Sabedoria (Percepção)**
+
+  <row align="center">
+    <icon name="dice-5" size="3xl"/>
+    <col gap=0>
+      <title size="xl">1d20 + 7</title>
+      <caption>Percepção passiva: 17</caption>
+    </col>
+  </row>
+  Objetivo: localizar a serpente, observar seus movimentos e identificar características físicas antes de iniciar o contato.
+</box>
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório central, Barak-Zirak, Dia 34, 13h10.
+- **NPCs Presentes e Relação:** Lethárien (aliada), vinte sentinelas a cem metros; serpente ainda não localizada.
+- **Linha de Missão Ativa:** Primeiro contato com a criatura aquática.
+- **Eventos Cruciais Ocorridos:** Chegada ao reservatório; escolta afastada conforme ordem do Guardião.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Teste solicitado, aguardando rolagem do jogador. Horário e deslocamento adjudicados pelo Mestre. Estado YAML e auditoria de XP pendentes.
