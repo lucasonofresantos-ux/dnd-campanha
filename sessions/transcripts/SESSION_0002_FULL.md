@@ -7254,3 +7254,44 @@ O vento fresco do entardecer percorre a margem do reservatório. Seus amigos per
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Eron esclarece sua infância, os ensinamentos da família adotiva, o caráter de seu pai biológico e menciona seu exílio. A travessura do urso-coruja aconteceu aos nove anos.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
+
+
+## [1196] JOGADOR
+
+- É melhor contar a história toda do começo ou não vão entender...(Aqui conto tudo da minha infância do meu pai e mãe biológico até meu exílio conforme está na minha história)
+
+## [1197] MESTRE
+
+À medida que você conta sua história, as risadas desaparecem. Seus amigos escutam atentamente o relato sobre Aldren e Mirella River, a destruição de Riacho de Pedra, o sacrifício de seus pais e os anos vividos nas Ruas Baixas de Vhaléria.
+
+Você conta sobre sua família adotiva, sua formação como artesão e caçador, seu ingresso na Guarda Real aos dezoito anos e, finalmente, os acontecimentos em Pedra Branca: a morte do comandante Edric Valmont, o sangue em suas roupas, a adaga em sua mão e a ausência de lembranças do ocorrido. A condenação à morte, comutada em exílio pelo rei Aurelian IV.
+
+Por alguns instantes, ninguém fala.
+
+— Então tiraram de você o direito de voltar para casa — murmura Lethárien.
+
+Gharum cruza os braços.
+
+— Uma coisa me incomoda nessa história. Encontraram você com a arma e o sangue, mas isso não explica o que aconteceu antes.
+
+Thar'Gorun volta-se para você.
+
+— E perder a memória justamente naquele momento... Estranho. Muito estranho.
+
+Tharandor permanece contemplando o reservatório.
+
+— Seu pai lhe ensinou que o valor de uma pessoa não está em seu título. Talvez seja importante lembrar disso quando pensar no título que lhe foi tirado.
+
+Ssyraeth aproxima-se um pouco mais da margem.
+
+— Eron, você ainda pretende descobrir o que realmente aconteceu em Pedra Branca? Ou deixou aquela vida para trás?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 19h10.
+- **NPCs Presentes e Relação:** Ssyraeth, Gharum, Thar'Gorun, Tharandor e Lethárien — amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron revela aos cinco aliados sua história pessoal, sua passagem pela Guarda Real e as circunstâncias de seu exílio.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.

@@ -274,3 +274,5 @@
 - [1192–1193] Dia40 18h45 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Eron relata perda dos pais biológicos e travessura envolvendo família adotiva; aliados reagem e perguntam sobre acolhimento. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1194–1195] Dia40 18h50 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Esclarecimentos da infância, ensinamentos da família adotiva, caráter do pai biológico e menção ao exílio; aliados perguntam o motivo. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1196–1197] Dia40 19h10 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. História pessoal até exílio revelada aos aliados; Ssyraeth pergunta sobre futura investigação de Pedra Branca. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

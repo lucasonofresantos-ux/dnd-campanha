@@ -1119,3 +1119,23 @@ day40_childhood_and_exile:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day40_full_backstory_disclosed:
+  time: "19h10 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  backstory_disclosed_to_allies: true
+  player_action: "Conta toda sua história da infância ao exílio, por referência à história aprovada."
+  known_details: ["Aldren e Mirella River; destruição de Riacho de Pedra", "Acolhimento por Brakka e Nikka; formação com Gruner e Thaelion", "Guarda Real aos 18 anos", "Pedra Branca aos 21 anos; morte de Edric Valmont, sangue nas roupas, adaga na mão e amnésia", "Pena de morte comutada em exílio por Aurelian IV"]
+  ssyraeth_asks_about_investigating_pedra_branca: true
+  new_evidence_about_exile: false
+  chronology_note: "Idade de aproximadamente 8 anos na perda dos pais, conforme relato mais recente, prevalece sobre os 11 anos indicados na versão anterior recuperada."
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
