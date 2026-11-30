@@ -15229,3 +15229,47 @@ Ed guarda as moedas em seu baú.
 - **Próximo compromisso:** Intendência, às 08h00.
 
 Pagamento efetuado com o adiantamento recebido de Harlan, conforme a finalidade declarada anteriormente. Despesas adicionais de hospedagem e alimentação da equipe permanecem separadas. Nenhuma rolagem necessária.
+
+
+## [1460] JOGADOR
+
+- podia arranjar a equipe com tranquilidade desde que falei que ia pagar, melhor pedir uns dias e levar umas horas que plledir horas e levar duas kkkkkkk, era somente isso aqui não queria te pagar na frente de gente estranha lá em baixo, e 8 horas temos que estar no intendente vamos comer e vamos lá
+
+## [1461] MESTRE
+
+### Dia 52 — 07h40 | Estalagem de Alda
+
+Ed cai na gargalhada.
+
+— Nisso você tem razão! Já conheci contratantes que prometiam pagar no dia seguinte e desapareciam por meses. E agradeço a discrição. Não é prudente anunciar para uma estalagem inteira que estou carregando quase trezentas peças de ouro.
+
+Vocês retornam ao salão, onde Ed termina seu café. Com o desjejum já quitado, recolhem os documentos e seguem para a Intendência.
+
+### 08h00 | Intendência das Três Fontes
+
+Maela Voss já está organizando os livros quando vocês chegam.
+
+— Bom dia, senhores. O intendente está aguardando. Separei também os registros das concessões minerais que identificamos ontem.
+
+Ela os conduz ao gabinete. Ao lado do intendente está um homem de cabelos grisalhos, com uma balança de precisão, pesos aferidos e instrumentos de avaliação sobre a mesa.
+
+— Bom dia, Eron — cumprimenta o intendente. — Este é mestre Othmar, avaliador da tesouraria. Conforme combinamos ontem, ele poderá examinar o ouro. Enquanto isso, podemos tratar dos documentos e do andamento de seu requerimento.
+
+O avaliador prepara a balança.
+
+— Trouxe os lingotes, senhor River?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Gabinete da Intendência, Pouso das Três Fontes, Dia 52, 08h00.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã; intendente — autoridade administrativa; mestre Othmar — avaliador da tesouraria.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Chegada pontual à Intendência; avaliador disponível; registros minerais separados para consulta.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 706 PO em moedas e quatro barras de ouro.
+- **Honorários de Ed:** integralmente quitados.
+
+O café da manhã de Eron já havia sido consumido e pago, portanto não foi cobrado novamente. O avaliador Othmar foi introduzido pelo Mestre como NPC do cenário. Nenhuma barra apresentada, taxa paga ou autorização provisória concedida nesta interação. Nenhuma rolagem necessária.
