@@ -867,3 +867,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h55 — Sala reservada da ferraria:** Durnak relata tradições orais do avô sobre forja sem carvão, seis caminhos e salão antigo; menciona rumores de caçadores sobre o Veyra, sem associação comprovada entre as lendas e a montanha. Eron ainda não revelou segredos. Turnos 1356–1357.
+
+
+- **Dia 51, 09h56 — Sala reservada da ferraria:** Eron confirma a Durnak que encontrou o lugar das lendas anãs. Durnak manifesta surpresa e emoção, pergunta sobre o Salão e seus habitantes e pede relato desde o começo. Demais segredos não revelados; nenhum teste ou alteração de recursos. Turnos 1358–1359.
