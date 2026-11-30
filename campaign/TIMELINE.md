@@ -906,3 +906,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 12h00 — Estalagem:** Eron solicita sigilo, oferece custear alimentação e hospedagem da equipe e pede alguns dias para reunir o saldo. Ed aceita confidencialidade ressalvada divulgação legal necessária, propõe abater despesas comprovadas do saldo de 294 PO e iniciar com o adiantamento recebido. Nenhuma nova despesa, visita ou rolagem. Turnos 1382–1383.
+
+
+- **Dia 51, 12h01 — Estalagem:** Eron pergunta por Harlan. Alda relata tê-lo visto pela manhã perto dos armazéns e espera que fique no povoado à tarde. Sugere possíveis notícias da caravana com presente de Gruner; Ed oferece aguardar. Nenhuma localização atual ou entrega confirmada, nenhuma despesa ou rolagem. Turnos 1384–1385.
