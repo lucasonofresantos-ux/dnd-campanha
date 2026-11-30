@@ -3868,3 +3868,25 @@ day52_council_provisional_possession_granted:
   dice_rolled: false
   last_saved_turn: 1485
   transcription_commit: "9c471f63e5905d5b40baa7e614d46c973afb271f"
+
+
+day52_celebration_and_tavern_perception:
+  time: "14h55"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Alda Tress", "Ed Harren", "Mensageiro da Intendência — preparando saída", "Dois trabalhadores", "Casal de viajantes", "Três homens jogando dados"]
+  activity: "Eron encomenda rodada; Alda serve três cervejas a 4 PC cada. Conta pessoal pendente 12 PC; consumo não confirmado. Brinde verbal de Ed e Alda."
+  perception: "1d20+7; face 5, índice mantido 0, total 12; script Python executado por reprodução do código consultado, sem hash conferido. Eron percebe frequentadores e atividades comuns, não nota atenção especial à mesa, não distingue conversas baixas. Não exclui observação discreta."
+  council_status: "Posse provisória, reserva e levantamento autorizados; condições anteriores permanecem."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 176
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: true
+  last_saved_turn: 1487
+  transcription_commit: "dcaac4459a3696bb71d922acf2ea9e95610720a1"
