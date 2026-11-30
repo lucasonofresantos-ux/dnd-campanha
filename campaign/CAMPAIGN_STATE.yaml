@@ -3746,3 +3746,23 @@ day52_alda_waiting_for_council:
   dice_rolled: false
   last_saved_turn: 1473
   transcription_commit: "8ea4205d21d8529debc12431dc941be06fef648d"
+
+
+day52_alda_help_and_ed_lunch:
+  time: "12h00"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Alda Tress", "Ed Harren"]
+  activity: "Eron cortou e empilhou lenha, descascou batatas e auxiliou na preparação do almoço. Pretende ver prateleiras à tarde. Alda oferece cerveja e almoço sem cobrança, consumo ainda não confirmado."
+  ed: "Chegou ao meio-dia com pasta de anotações; propõe conversar durante almoço sobre preparativos para amanhã; detalhes ainda não comunicados."
+  council_status: "Pendente; reunião às 14h."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 206
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1475
+  transcription_commit: "e09aa801d8a773423672784e568235d1dcdef049"
