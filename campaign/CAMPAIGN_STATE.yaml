@@ -679,3 +679,18 @@ day40_deep_cultivation_station:
   door_opened: false
   pending_check: "Inteligência (Arcanismo) +6; Orientação opcional; aguardar jogador"
   helmet_attuned: true
+
+day40_deep_cultivation_open:
+  time: "14h47"
+  scene: "Entrada da estação de cultivo profundo, Barak-Zirak"
+  depth_m_approx: 15
+  guide: Ssyraeth
+  check: {skill: Arcana, player_d20: 16, modifier: 6, total: 22, dc: 17, success: true}
+  door_opened: true
+  terminal_authenticated: true
+  preservation_auxiliary: active
+  main_circulation: disabled
+  observed: ["Galeria inundada", "Canais de cultivo", "Recipientes de cristal", "Câmara separada com plantas azuladas e prateadas"]
+  biological_inventory_consulted: false
+  samples_taken: false
+  pending_check: null
