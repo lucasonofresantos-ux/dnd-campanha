@@ -3076,3 +3076,19 @@ day51_iria_territorial_consultation_arrival:
   xp_provisional: 3950
   last_saved_turn: 1397
   transcription_commit: "aec42bc2ce70f45644abec8591cee23f0fab60b6"
+
+
+day51_iria_territorial_request:
+  time: "12h34"
+  scene: "Posto da Guarda, Pouso das Três Fontes"
+  present: ["Iria", "Ed Harren"]
+  request: "Eron deseja documentar toda a serra e Monte Veyra em seu nome; delega explicação técnica a Ed, que expõe escopo de levantamento, aquisição, direitos e licenças."
+  iria: "Indica Intendência como primeiro órgão para registros de propriedade; oferece carta de apresentação e consulta de ocorrências e disputas territoriais, sem preferência na aquisição. Pergunta motivação de Eron."
+  status: "Carta e consulta ainda não realizadas; nenhum título, licença ou concessão verificado. Segredo do Salão não revelado."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1399
+  transcription_commit: "8857d295078c4a84e92aeb617051d4ad08bc82a1"
