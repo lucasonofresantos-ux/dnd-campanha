@@ -4283,3 +4283,32 @@ day53_survey_first_workday:
   dice_rolled: true
   last_saved_turn: 1521
   transcription_commit: "648a2c479ab3eeba9b88c0fc7b7d37fc2e8712b7"
+
+day54_survey_second_workday:
+  time: "17h40"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Ed Harren", "quatro auxiliares", "Garrick — guarda", "Alda Tress"]
+  activity: "Maela confirma despacho do pedido externo na manhã do Dia53; sem resposta até fim do Dia54. Ed confere cálculos preliminares da concessão de ferro sem área numérica reportada. Eron descansa Dia53 20h30–Dia54 05h00 e trabalha no setor externo autorizado. Sobrevivência 27, Investigação 28 e 22 com vantagem e Orientação, seis expressões Python verificadas. Observações do setor concluídas e passagens tradicionais registradas; perímetro geral incompleto. Refeições 05h30, 08h30, 11h30, 14h30 e 17h30. Retorno sem incidentes."
+  council_status: "Posse provisória local, reserva e levantamento deferidos. Pedido externo despachado Dia53; recebimento, preferência, decisão e registros minerais ainda não confirmados."
+  personal_money: {gold: 27, silver: 4, copper: 0}
+  personal_pending_bill_cp: 150
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  alda_team_credit_reconciliation_pending: true
+  escort_daily_gp: 2
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  escort_days_used: 2
+  ed_contract_balance_gp: 0
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  last_long_rest_end: "Dia54 05h00"
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: true
+  audit_correction: "Turno1521: dez expressões sem execução comprovada; narrativa preservada sem rerrolagem. Turno1523: seis expressões efetivamente executadas com hash Git verificado."
+  last_saved_turn: 1523
+  transcription_commit: "04f857a8d0d39ca1d613f3e05597c4335c4efb91"
