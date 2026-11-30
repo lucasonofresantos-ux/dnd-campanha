@@ -5551,3 +5551,53 @@ Gharum inclina a cabeça.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 2/2 espaços de magia | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Resposta remota e descoberta mineral adjudicadas pelo Mestre; propriedades dos cristais desconhecidas. Caminho do Saber continua selado.
+
+
+## [1118] JOGADOR
+
+- sim vou ter meu amigo, e muito mesmo, achei um elemental da água em Barak-Zirak e também driades e entes, eles estão me ajudando lá e vocês estão de parabéns pelo bom trabalho
+- Thar'Gorun me mostre por favor, mas vai ter que me explicar por que entendo muito pouco disso
+- E estão bem?
+
+## [1119] MESTRE
+
+Gharum solta uma gargalhada que reverbera pela galeria.
+
+— Entes e dríades? Então encontrou guardiões das raízes! Fico feliz que não esteja tentando administrar tudo sozinho, Eron.
+
+Thar'Gorun inclina a cabeça em agradecimento.
+
+— Estamos bem, meu amigo. Os seis que decidiram permanecer aqui estão satisfeitos. A ligação com nosso plano está estável, e os construtos aprenderam a respeitar os limites da extração. Não nos falta nada.
+
+## Dia 40 — 10h35 | Galerias profundas de Karak-Mith
+
+Os dois elementais conduzem você até uma câmara natural. Nas paredes de rocha escura, veios prateados de mithral entrelaçam-se com cristais azulados. Uma pulsação luminosa percorre lentamente a formação.
+
+<AsyncImage query="fantasy underground cavern luminous silver mithril mineral veins intertwined with translucent blue magical crystals ancient rock formation" aspectRatio="16:9"/>
+
+Thar'Gorun aproxima sua enorme mão da parede.
+
+— Veja, Eron. Normalmente, os cristais e os metais crescem separadamente. Aqui, porém, parecem compartilhar a mesma corrente de energia elemental.
+
+— O mithral conduz essa energia, enquanto os cristais parecem acumulá-la e liberá-la lentamente. Ainda não sabemos quanto podem armazenar, nem como se comportariam se fossem retirados da formação.
+
+Gharum aponta para uma pequena ramificação cristalina.
+
+— Encontramos isso há dois dias. Não retiramos nada. Queríamos que você visse primeiro.
+
+Thar'Gorun acrescenta:
+
+— Talvez seus engenheiros consigam estudar essa formação. Pode ter aplicações nos mecanismos rúnicos dos construtos, mas ainda é cedo para afirmar. Gostaríamos de preservar o veio principal e estudar apenas pequenas amostras.
+
+— E esse amigo da água que encontrou no Vale, Eron... como ele se chama? Talvez tenhamos muito a conversar com ele.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Galerias profundas de Karak-Mith, Dia 40, 10h35.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, amigos e aliados; escolta especializada.
+- **Linha de Missão Ativa:** Visita aos elementais e diagnóstico remoto de Baraz-Khaz.
+- **Eventos Cruciais Ocorridos:** Bem-estar dos seis elementais confirmado; formação de mithral e cristais apresentada; estudo de pequenas amostras sugerido.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Formação mineral homebrew, propriedades ainda hipotéticas. Nenhuma amostra retirada. Natureza elemental de Ssyraeth não confirmada.
