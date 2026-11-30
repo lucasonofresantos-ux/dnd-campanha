@@ -3687,3 +3687,23 @@ day52_territorial_documents_and_council_meeting:
   dice_rolled: false
   last_saved_turn: 1467
   transcription_commit: "2a90d7a15b7600cd9b97e58a1f363fb4a78f636e"
+
+
+day52_council_application_without_eron:
+  time: "10h25"
+  scene: "Intendência das Três Fontes"
+  present: ["Ed Harren", "Maela Voss"]
+  council: "Eron dispensa presença pessoal. Maela confirma comparecimento facultativo; intendente apresentará documentos e fundamentos às 14h. Direitos anteriores precisam ser respeitados; condições podem ser impostas. Processo preparado, nenhuma decisão ainda."
+  ed: "Pretende reunir equipe e conferir instrumentos e planejamento; possível início Dia53 condicionado à autorização e disponibilidade. Nenhuma mobilização concluída ainda."
+  pending: "Maela pergunta se pode encontrar Eron na estalagem para comunicar decisão."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 206
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1469
+  transcription_commit: "f4ce138b0223f1516bd1186559f1baa052c5a26e"
