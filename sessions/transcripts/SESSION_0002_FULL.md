@@ -12584,3 +12584,64 @@ Ela empurra o caderno na sua direção.
 - **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
 
 Os desdobramentos da investigação durante os 27 dias de ausência foram definidos pelo Mestre, preservando as descobertas anteriores. Nenhuma rolagem necessária até o momento.
+
+
+## [1342] JOGADOR
+
+- Deixa eu dar um olhada
+
+Plode rolar com orientação até ter sucesso e descobrir algo
+
+## [1343] MESTRE
+
+### Dia 51 — 09h08–09h28 | Posto da Vigília
+
+Você conjura Orientação e começa a examinar o caderno, cruzando datas, valores, mercadorias e registros de transporte disponibilizados por Iria.
+
+Inteligência (Investigação) + Orientação
+
+9 (d20) + 6 + 4 (d4) = 19 — Sucesso
+
+Rolagem efetivamente executada em Python. Sucesso na primeira tentativa.
+
+Você percebe um padrão que passou despercebido na análise inicial da Vigília.
+
+### Descobertas no caderno
+
+| Registro | Observação |
+|---|---|
+| Empréstimos | Alguns foram concedidos pouco antes da chegada de cargas valiosas. |
+| Pagamentos a Marek | Três pagamentos de exatamente 5 PO. |
+| Datas dos pagamentos | Anteriores aos respectivos roubos, não posteriores. |
+| Local recorrente | Uma referência abreviada: "P. Velha". |
+| Mercadorias | Anotações sobre cargas e horários, inclusive de carregamentos que nunca foram roubados. |
+
+Os pagamentos antecipados são particularmente interessantes. Eles podem representar adiantamentos de compradores, remuneração por informações ou contratação de serviços. Não parecem simples registros de divisão posterior do dinheiro obtido com os roubos.
+
+Você também identifica duas cargas que foram monitoradas, mas aparentemente nunca atacadas.
+
+Iria se inclina sobre a mesa ao perceber a correspondência entre as datas.
+
+— Maldição... Eu estava procurando pagamentos posteriores aos roubos, não anteriores.
+
+Ela examina a abreviatura.
+
+— P. Velha... Temos uma antiga ponte de pedra na Estrada do Cascalho, a algumas horas daqui. Os moradores costumam chamá-la de Ponte Velha. Mas não posso afirmar que seja isso.
+
+Ela ergue os olhos.
+
+— Talvez devêssemos conversar novamente com Berric. Ele continua nas celas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Posto da Vigília, Dia 51, 09h28.
+- **NPCs Presentes e Relação:** Iria — aliada profissional.
+- **Linha de Missão Ativa:** Investigação da rede de roubos e localização de Marek.
+- **Eventos Cruciais Ocorridos:** Identificados pagamentos antecipados, monitoramento de cargas e possível referência à Ponte Velha.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios (+25 XP pela descoberta investigativa).
+- **Patrimônio pessoal:** 153 PO, 7 PP e 2 PC.
+
+Orientação utilizada sem consumo de espaço de magia. As novas pistas foram estabelecidas pelo Mestre; a identidade dos pagadores e o significado da abreviatura ainda não foram confirmados.
