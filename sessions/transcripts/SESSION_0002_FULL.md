@@ -16121,3 +16121,52 @@ Ela guarda uma cópia da ordem e entrega a outra a você.
 | Diária | 2 PO |
 | Total previsto | 6 PO |
 | Pagamento | Ao término do serviço |
+
+
+**Sincronização:** GitHub atualizado, com commits confirmados.
+
+A diária de 2 PO foi estabelecida por Iria. Nenhum pagamento antecipado, nenhuma rolagem e nenhuma alteração de XP.
+
+## [1498] JOGADOR
+
+- Já deixo pago as 6 e não prometo nada, levo cartografia muito a sério
+
+## [1499] MESTRE
+
+### Dia 52 — 15h22 | Posto da Vigília
+
+Iria recebe as seis moedas de ouro e registra o pagamento antecipado no livro da tesouraria. Em seguida, entrega um recibo assinado e selado.
+
+— Três diárias quitadas. Caso seja necessário prolongar o acompanhamento, conversamos novamente.
+
+Ela olha para você com uma expressão de resignação.
+
+— Quanto à cartografia, Eron, eu conheço sua dedicação. Só espero não receber um relatório dizendo que Garrick precisou ser resgatado de um precipício porque faltavam dois graus para fechar uma medição.
+
+Iria ri e fecha o livro.
+
+— Boa sorte amanhã, meu amigo. E parabéns pela conquista.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Posto da Vigília, Dia 52, 15h22.
+- **NPCs Presentes e Relação:** Iria — amistosa e colaborativa.
+- **Linha de Missão Ativa:** Aquisição definitiva da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Escolta oficial contratada e três diárias integralmente quitadas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+
+**Controle financeiro**
+
+| Recurso | Saldo |
+|---|---:|
+| Patrimônio pessoal | 29 PO e 2 PC |
+| Caixa territorial | 170 PO |
+| Barras de ouro | 4 |
+| Crédito na Intendência | 470 PO |
+| Crédito com Alda | 30 PO |
+| Escolta paga | 6 PO |
+| Conta pessoal na estalagem | 12 PC pendentes |
+
+**Amanhã, às 06h00:** encontro com Ed, seus quatro auxiliares e Garrick na estalagem de Alda.
