@@ -10742,3 +10742,46 @@ O dragão permanece onde pousou. Não demonstra intenção imediata de atacar, m
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava no chão, ainda não recuperadas.
 
 Nenhuma rolagem necessária. Nenhum combate iniciado.
+
+
+## [1264] JOGADOR
+
+- sou eron river guardião, acabei herdando sem saber e achei o salão por acidente, aqueles ali são (os apresento e as espécies), e fico feliz que fale comum, francamente não entendo nada de draconico, e voce como se chama e que tipo de dragão és?
+
+## [1265] MESTRE
+
+## Dia 50 — 13h25 | Barak-Zirak
+
+Você apresenta Gharum e Thar'Gorun, os elementais da terra; Tharandor, o ente; Lethárien, a dríade; e Ssyraeth, a elemental da água de forma serpentina.
+
+O dragão inclina a cabeça em reconhecimento aos cinco e volta seus olhos para você.
+
+— Chamo-me Vaeltharion. Sou um dragão de bronze.
+
+Ele aproxima ligeiramente o pescoço, sem sair do lugar.
+
+— Um humano que herdou o título de Guardião dos anões por acidente... Confesso que não esperava ouvir semelhante história quando decidi vir até aqui.
+
+Vaeltharion olha novamente para as armas sobre a relva.
+
+— Aprecio seu gesto. Não vim procurar combate. Pode recuperar seus pertences, se desejar.
+
+Gharum permanece atento, enquanto Lethárien observa o visitante com evidente curiosidade.
+
+— Há cerca de duas semanas percebi mudanças neste vale. Desde então, venho observando os arredores. Queria saber quem havia despertado as antigas instalações e quais eram suas intenções.
+
+O dragão faz uma breve pausa.
+
+— Diga-me, Eron River, de quem herdou essa autoridade? Ainda existem descendentes dos antigos Guardiões?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Campo aberto junto ao reservatório de Barak-Zirak, Dia 50, 13h25.
+- **NPCs Presentes e Relação:** Cinco amigos e aliados; Sistema Central; escolta recuada; Vaeltharion, dragão de bronze, cordial e cauteloso.
+- **Linha de Missão Ativa:** Contato diplomático com Vaeltharion e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Apresentações realizadas; dragão identificado pelo próprio nome e espécie; afirma ter vindo investigar a reativação do Vale.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios. Armas e aljava ainda sobre a relva.
+
+Nenhuma rolagem necessária. Vaeltharion é um NPC original da campanha; suas declarações representam seu próprio relato.
