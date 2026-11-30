@@ -6349,3 +6349,49 @@ Sua **Percepção passiva de 17** permite notar três detalhes:
 - **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
 
 Utilizada Percepção passiva, sem rolagem. Passagem ainda não atravessada; runa não traduzida e objetos da coleção não examinados.
+
+
+## [1156] JOGADOR
+
+Role para ler a inscrição até conseguir ler
+
+- Este vale esconde caminhos e mistérios ainda, bom, muito bom
+
+## [1157] MESTRE
+
+## Dia 40 — 15h23 | Morada de Ssyraeth
+
+**Inteligência (Investigação)**
+
+17 — Sucesso
+
+1d20 [11] + 6 = 17 | CD 12
+
+Rolagem executada em Python com o script original do repositório.
+
+Você remove cuidadosamente os depósitos minerais que recobrem a inscrição. As runas são antigas, mas suficientemente preservadas para permitir a leitura.
+
+**“Galeria de inspeção das águas profundas — acesso técnico. Não obstruir o fluxo natural.”**
+
+Logo abaixo, encontra uma segunda inscrição, menor:
+
+**“Posto de observação IV — 180 passos.”**
+
+Ssyraeth ergue a cabeça, interessada.
+
+— Então os anões também estiveram dentro da minha casa! Curioso... Nunca encontrei nenhuma máquina por aqui.
+
+Observando a passagem, você percebe que os primeiros metros foram alargados artificialmente. Depois disso, ela faz uma curva, impedindo que enxergue seu destino. A corrente fria vem justamente daquela direção.
+
+— Este vale ainda guarda muitos segredos, Eron. Mesmo depois de tanto tempo vivendo aqui, continuo descobrindo coisas novas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Morada de Ssyraeth, Barak-Zirak, Dia 40, 15h23.
+- **NPCs Presentes e Relação:** Ssyraeth, amiga e guia.
+- **Linha de Missão Ativa:** Exploração das águas profundas.
+- **Eventos Cruciais Ocorridos:** Inscrição traduzida; referência ao Posto de Observação IV descoberta.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Capacete sintonizado | 3.300 XP provisórios.
+
+Teste bem-sucedido na primeira tentativa. Passagem ainda não atravessada. Inscrições e CD definidos pelo Mestre; nenhuma Orientação utilizada.
