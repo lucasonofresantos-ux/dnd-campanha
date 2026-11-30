@@ -772,3 +772,16 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-29,ERON-RIVER-ASTERION-001,day28_guidance_7,1,1d4,"4","container.exec Python secrets.randbelow direto; combinado 29",4,true
 2026-11-29,ERON-RIVER-ASTERION-001,day28_repair_8,1,2d20kh1+6,"15,6","container.exec Python secrets.randbelow direto; script original não executado; mantido índice 0",21,true
 2026-11-29,ERON-RIVER-ASTERION-001,day28_guidance_8,1,1d4,"3","container.exec Python secrets.randbelow direto; combinado 24",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_energia,1,2d20kh1+6,"15,19","container.exec efetivo; copia local 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 1",25,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_energia_guidance,1,1d4,"1","container.exec efetivo; combinado 26",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_seguranca1,1,2d20kh1+6,"7,7","container.exec efetivo; copia local 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 0",13,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_seguranca1_guidance,1,1d4,"3","container.exec efetivo; combinado 16",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_seguranca2,1,2d20kh1+6,"1,9","container.exec efetivo; copia local 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 1",15,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_seguranca2_guidance,1,1d4,"1","container.exec efetivo; combinado 16",1,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_seguranca3,1,2d20kh1+6,"12,16","container.exec efetivo; copia local 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 1",22,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_seguranca3_guidance,1,1d4,"4","container.exec efetivo; combinado 26",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_contencao,1,2d20kh1+6,"15,1","container.exec efetivo; copia local 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 0",21,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_contencao_guidance,1,1d4,"4","container.exec efetivo; combinado 25",4,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_estrutura,1,2d20kh1+7,"15,5","container.exec efetivo; copia local 904653df03a2a496ab40c8816ca3177a5808f0ac; mantido indice 0",22,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_estrutura_guidance,1,1d4,"3","container.exec efetivo; combinado 25",3,true
+2026-11-29,ERON-RIVER-ASTERION-001,day29_activation,1,2d6+72,"3,2","container.exec efetivo; ambos mantidos; reativacao homebrew",77,true
