@@ -894,3 +894,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 11h54 — Estalagem:** Eron pergunta a Ed sobre a escala do mapa antigo. Ed relata ausência de escala confiável e hipótese de representação de ligações; apresenta progresso preliminar de levantamento regional e propõe colaboração para detalhar a serra. Nenhuma proposta aceita, segredo revelado, rolagem ou pagamento. Turnos 1374–1375.
+
+
+- **Dia 51, 11h55 — Estalagem:** Eron consulta custo de levantamento de toda a serra do Veyra. Ed estima cartografia geral 60 PO/15–20 dias, levantamento territorial 150 PO/30–45 dias e detalhado 320 PO/60–90 dias; recomenda o territorial e consulta prévia aos registros. Extensão desconhecida, nenhuma contratação ou despesa. Turnos 1376–1377.
