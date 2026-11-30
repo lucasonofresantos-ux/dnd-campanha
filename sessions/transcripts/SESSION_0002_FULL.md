@@ -1858,3 +1858,62 @@ Os sensores registram a grande assinatura de Thar'Gorun afastando-se da fenda e 
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
 
 Nenhuma rolagem necessária nesta negociação. Cooperação adjudicada pelo Mestre com base nos interesses dos NPCs; segurança não garantida. Estado YAML e auditoria anterior pendentes.
+
+## [977] JOGADOR
+
+- Afaste as sentinelas e chame os conatrutors e mande os construtors engenheiros ferramentas e oque puder ser necessário e claro vou precisar que me apresente os projetos lá dentro
+- Gharun e Thar'Gorun vou ser sincero pode ser que eu faça cagada pode ser que eu acerte, pode ser que cause dor ou não, francamente não sabia da existência de vocês até agora, posso prometer que vou fazer de tudo para acertar e abrir a passagem, mas se alguém tentar me matar me defendam por favor e se me atacarem vou me defender, quero uma convivência em paz com vocês tudo bem?
+
+## [978] MESTRE
+
+— Ordens recebidas, Guardião. As sentinelas serão recuadas para o setor intermediário. Os engenheiros receberão ferramentas, componentes de reposição, cristais rúnicos e os projetos originais da instalação planar.
+
+Gharum responde à sua proposta:
+
+— Não exigimos perfeição, Eron River. Exigimos que nossas vidas sejam consideradas. Se algum dos meus semelhantes tentar atacá-lo, procurarei impedi-lo.
+
+## Dia 31 — 21h52 | Encontro com Thar'Gorun
+
+Passos pesados fazem vibrar o chão da galeria. Uma criatura de quase cinco metros de altura emerge da escuridão. Seu corpo é constituído por rochas negras, placas minerais e cristais atravessados por fissuras luminosas. Algumas dessas fissuras pulsam irregularmente.
+
+Thar'Gorun observa a entrada, agora desocupada pelas sentinelas, e depois dirige seus olhos a você.
+
+— Cumpriu sua palavra. Isso tem valor.
+
+Ele se inclina ligeiramente.
+
+— Se cometer um erro, diga-nos. Se sentir que os mecanismos estão além de sua compreensão, interrompa o trabalho. Prefiro esperar mais algum tempo a sofrer novamente o que aconteceu naquela passagem.
+
+— Quanto à sua segurança, enquanto estiver comigo e respeitar nosso entendimento, defenderei sua vida. E reconheço seu direito de defender-se.
+
+Thar'Gorun estende uma enorme mão rochosa, com a palma voltada para cima.
+
+— Aceito a paz, Eron River.
+
+## Equipe técnica reunida
+
+| Integrante | Quantidade |
+|---|---:|
+| Engenheiros elementais | 2 |
+| Engenheiros rúnicos | 2 |
+| Engenheiros estruturais | 2 |
+| Construtos de manutenção | 4 |
+| Construtos de transporte de ferramentas | 2 |
+| Escolta elemental | Gharum e Thar'Gorun |
+
+— Guardião, os projetos estão disponíveis e serão apresentados durante a inspeção — informa o Sistema.
+
+— Entretanto, são quase vinte e duas horas. Considerando suas instruções habituais de trabalho, recomendo limitar nossa atividade de hoje ao reconhecimento da instalação, deixando intervenções complexas para amanhã.
+
+Thar'Gorun aguarda diante de você, mantendo a mão estendida.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Galeria A, Karak-Mith, Dia 31, 21h52.
+- **NPCs Presentes e Relação:** Gharum e Thar'Gorun, aliados condicionais; doze construtos técnicos; dez sentinelas recuadas.
+- **Linha de Missão Ativa:** Inspecionar e restaurar a passagem planar pacificamente.
+- **Eventos Cruciais Ocorridos:** Acordo verbal de paz e proteção; equipe técnica reunida; projetos disponíveis; selos planares ativos.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
+
+Nenhuma rolagem necessária. Composição da equipe e aparência de Thar'Gorun adjudicadas pelo Mestre. Segurança condicionada ao acordo, não garantida. Estado YAML e auditoria anterior pendentes.
