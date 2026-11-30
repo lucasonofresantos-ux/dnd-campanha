@@ -10962,3 +10962,55 @@ Gharum ri.
 Próxima refeição: **15h00**.
 
 Nenhuma rolagem necessária. Foram retirados dos estoques do Vale 4 kg de peixe, 3 kg de carne e 5 litros de cerveja para servir ao convidado; saldo consolidado pendente de conciliação. Nenhuma mudança de residência autorizada ou realizada.
+
+
+## [1274] JOGADOR
+
+- aqui o unico que bebe cerveja sou eu a driade bebe vinho e acredito que tem muita cerveja ainda e cevada a rodo, é bom mais alguem que beba uma cerveja e a daqui é muito boa particularmente falando
+- pode vir quando quiser, somos em poucos aqui e só os deuses sabem que precisamos de mais pessoal, e realmente entreguei a adiminstração desses lugares para eles, duvido que alguem possa fazer melhor trabalho que eles aqui e respeitar os limites e o equilibro, e acho que eles gostaram tambem, e se importa se eu pegar de volta minhas armas? e não ligue para a escolta o sistema não gostou muito que pedi para se afastarem, mas não quis que se sentisse ameaçado ou que eramos hostis
+
+## [1275] MESTRE
+
+## Dia 50 — 13h52 | Barak-Zirak
+
+— Ora, recupere suas armas, Eron. Seria uma estranha amizade se exigisse que permanecesse desarmado em suas próprias terras.
+
+Vaeltharion volta os olhos para a escolta distante.
+
+— Compreendo a necessidade de proteção. Já encontrei governantes que enviaram soldados contra mim antes mesmo de perguntarem meu nome. Você fez exatamente o contrário. Agradeço a consideração.
+
+Lethárien ergue sua taça de vinho.
+
+— E quanto à administração, gostamos sim. Fazia muito tempo que não víamos os campos tão bem cuidados.
+
+Tharandor concorda com um lento movimento de cabeça.
+
+O Sistema Central responde:
+
+— Guardião, minha recomendação de segurança permanece, mas reconheço que sua decisão permitiu estabelecer contato pacífico. Manterei a escolta recuada conforme suas ordens.
+
+Vaeltharion experimenta mais um pouco da cerveja.
+
+— Quanto à bebida, receio que já não seja o único apreciador destas terras.
+
+Gharum gargalha.
+
+— Pronto! Agora temos um dragão cervejeiro!
+
+O dragão solta um riso profundo e volta-se para você.
+
+— Disse que precisam de mais pessoas. Pretende trazer os anões de volta a estas terras ou acolher também outros povos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 13h52.
+- **NPCs Presentes e Relação:** Cinco amigos e administradores aliados, Sistema Central, escolta recuada e Vaeltharion, vizinho cordial.
+- **Linha de Missão Ativa:** Relações diplomáticas, recuperação populacional e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Visitas de Vaeltharion autorizadas, respeitados os limites ecológicos acordados; dragão concorda com a recuperação das armas de Eron.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Próxima refeição: **15h00**.
+
+Nenhuma rolagem necessária. Armas disponíveis para recolhimento; a ação ainda não foi declarada. Nenhuma retirada adicional dos estoques.
