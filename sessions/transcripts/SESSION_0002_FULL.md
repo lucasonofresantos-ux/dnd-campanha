@@ -13437,3 +13437,61 @@ Ed dobra o pergaminho e entrega a você.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 156 PO, 7 PP e 2 PC.
 - **Conta pendente:** 3 PP e 4 PC.
+
+
+## [1380] JOGADOR
+
+- Aqui as 126 peças de ouro em alguns dias consigo o restante mas hoje você já começa bem comigo a ária e depois a intendência para levantar documentos e registros e quero de bônus algum mapa das cadeias montanhosas de Valdreon e das estrelas de lá e daqui
+
+## [1381] MESTRE
+
+### Dia 51 — 11h59 | Estalagem de Alda
+
+Ed observa as 126 moedas de ouro sobre a mesa e imediatamente assume uma postura mais profissional.
+
+— Temos um acordo, Eron.
+
+Ele conta as moedas, prepara um recibo em duas vias e registra o objeto da contratação.
+
+**Contrato — Serra do Veyra**
+
+| Serviço | Valor |
+|---|---:|
+| Levantamento territorial detalhado | 320 PO |
+| Consultoria documental | 100 PO |
+| Valor contratado | **420 PO** |
+| Adiantamento recebido | 126 PO |
+| Saldo contratual | **294 PO** |
+
+30% pago
+
+**Bonificações sem custo adicional**
+- Mapa das cadeias montanhosas da região de Valdreon.
+- Carta celeste de Valdreon.
+- Carta celeste da região do Veyra.
+
+Cartas e mapas baseados nos registros disponíveis, complementados por observações quando necessário.
+
+— Quanto aos mapas adicionais, aceito. Tenho algumas referências das montanhas de Valdreon e registros astronômicos das minhas viagens. Posso preparar cópias para você.
+
+Ed guarda seu recibo e começa a organizar os instrumentos.
+
+— Podemos começar pela Iria e depois seguir para a Intendência. Quero consultar os registros de propriedade, concessões minerais, limites administrativos e direitos de passagem. Antes de colocar uma única estaca no terreno, precisamos saber exatamente quais direitos já existem.
+
+Ele olha para sua tigela de ensopado.
+
+— Mas termine seu almoço primeiro. Não vamos conquistar uma montanha de estômago vazio!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 11h59.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo contratado.
+- **Missão Ativa:** Regularização territorial e aquisição dos direitos sobre a serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Contratação formal de Ed e pagamento do adiantamento. Consulta à Vigília e à Intendência planejada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 30 PO, 7 PP e 2 PC.
+- **Saldo contratual:** 294 PO.
+- **Conta do almoço:** 3 PP e 4 PC, pendente.
