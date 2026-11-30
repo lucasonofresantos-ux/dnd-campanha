@@ -1410,3 +1410,107 @@ Pode rolar 2d20kh1+6 e 1d4, ou autorizar minha rolagem.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.650/2.700 XP provisórios.
 
 Teste pendente, nenhuma rolagem realizada. Força relativa das sentinelas não confirmada numericamente. Estado YAML e auditoria anterior pendentes.
+
+## [959] JOGADOR
+
+- Tá vou seguir isso
+
+Pode rolar até às 3 estarem funcionando e primeiro a inspeção com orientação até ter sucesso e depois a manutenção e use concertar onde puder claro e rolê até ter sucesso
+
+## [960] MESTRE
+
+— Iniciando o procedimento, Guardião. Manteremos a barreira de contenção ativa durante todas as intervenções.
+
+## Dia 31 — 18h45 | Recuperação dos terminais
+
+As duas unidades de engenharia elemental auxiliam você na inspeção e na manutenção dos circuitos. Você utiliza a magia **Consertar** nas pequenas fraturas dos componentes físicos e Orientação nos testes técnicos.
+
+### Rolagens
+
+Todos os testes são realizados com vantagem pelo auxílio dos especialistas.
+
+| Terminal e serviço | 2d20kh1 | Bônus | 1d4 | Total | CD |
+|---|---|---:|---:|---:|---:|
+| III — Inspeção | 10, ~~4~~ | +6 | 2 | **18** | 18 |
+| III — Manutenção | ~~7~~, 14 | +7 | 1 | **22** | 18 |
+| I — Inspeção | ~~4~~, 8 | +6 | 1 | **15** | 17 |
+| I — Nova tentativa | ~~12~~, 20 | +6 | 1 | **27** | 17 |
+| I — Manutenção | 13, ~~10~~ | +7 | 3 | **23** | 17 |
+| II — Inspeção | 17, ~~2~~ | +6 | 2 | **25** | 18 |
+| II — Manutenção | 11, ~~7~~ | +7 | 3 | **21** | 18 |
+
+**Seis sucessos, uma falha superada e um 20 natural.**
+
+## Dia 31 — 21h15 | Diagnóstico completo
+
+<card gap={3}>
+  {#each ["Terminal III — Atividade elemental","Terminal I — Sensores de movimentação","Terminal II — Comunicação com construtos"] as n}
+    <box gap={1}>
+      <row>
+        <text weight="medium" size="sm">{n}</text>
+        <spacer/>
+        <text color="success">100%</text>
+      </row>
+      <box height={8} radius="full" background="#368568"/>
+    </box>
+  {/each}
+  <caption>Terminais recuperados. A cobertura dos sensores remotos ainda apresenta limitações.</caption>
+</card>
+
+O Sistema Administrativo começa a receber informações que estavam indisponíveis havia muito tempo.
+
+— Guardião, detectamos movimentações nas três galerias. A assinatura energética é predominantemente elemental.
+
+### Entidades detectadas
+
+| Galeria | Assinaturas móveis detectadas |
+|---|---:|
+| A | 4 |
+| B | 7 |
+| C | 2 |
+| Proximidades da fenda | 1 de intensidade excepcional |
+| **Total detectado** | **14** |
+
+— Não podemos determinar com precisão a natureza ou o poder dessas entidades. Algumas atravessam as paredes das galerias, desaparecendo temporariamente do alcance dos sensores.
+
+### Situação dos 48 construtos desaparecidos
+
+<card gap={3}>
+  <box direction="row" height={24} radius="md" clip={true} gap={0}>
+    <box width="50%" background="#368568"/>
+    <box width="29.1667%" background="#bd9341"/>
+    <box width="20.8333%" background="#858585"/>
+  </box>
+  | Diagnóstico | Unidades |
+  |---|---:|
+  | Em repouso, respondendo ao sistema | 24 |
+  | Avariados, respondendo parcialmente | 14 |
+  | Ainda incomunicáveis | 10 |
+  | **Total** | **48** |
+</card>
+
+— As 38 unidades localizadas não serão reativadas sem sua autorização. Algumas estão muito próximas das assinaturas elementais.
+
+Uma nova vibração percorre a barreira. O terminal III registra um pico de energia, mas as runas de contenção permanecem estáveis.
+
+— Guardião, a assinatura próxima à fenda é consideravelmente mais intensa que as demais. Recomendo identificar essa entidade antes de ingressarmos nas galerias.
+
+**Experiência adquirida: +100 XP.**
+
+<card gap={1}>
+  <title size="xl" color="success">Limiar do nível 4 atingido</title>
+  <title size="2xl">2.750 / 2.700 XP</title>
+  <box height={9} radius="full" background="#368568"/>
+  <caption>50 XP excedentes. Evolução disponível considerando o saldo narrativo provisório anterior.</caption>
+</card>
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, diante da barreira profunda, Dia 31, 21h15.
+- **NPCs Presentes e Relação:** Dez sentinelas, dois engenheiros elementais e Sistema Administrativo, cooperativos.
+- **Linha de Missão Ativa:** Identificar entidades elementais e recuperar construtos desaparecidos.
+- **Eventos Cruciais Ocorridos:** Três terminais restaurados; 14 assinaturas detectadas; 38 unidades localizadas; contenção mantida.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução ainda não aplicada.
+
+Rolagens executadas com o script original verificado pelo hash Git d35af70119bf684ea055619bb10678a1c4b03bbb. Registro de dados confirmado: 4dd6613. Dificuldades, duração, descobertas e XP adjudicados pelo Mestre. Estado YAML e auditoria anterior pendentes.
