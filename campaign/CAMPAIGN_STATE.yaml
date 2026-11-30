@@ -2581,3 +2581,17 @@ day51_alda_ed_whereabouts:
   xp_provisional: 3925
   last_saved_turn: 1335
   transcription_commit: "665f6c4f8f11c22d96782b150e622eabfe914630"
+
+
+day51_alda_inquiries:
+  time: "08h55"
+  scene: "Estalagem de Alda"
+  lunch: "Eron anuncia intenção de voltar para almoçar; Alda reservará ensopado. Nenhum pagamento ou consumo ainda."
+  alda_report: "Além de Iria e Ed, moradores locais perguntaram quando Eron retornaria, sobretudo trabalhadores da estrada. Nenhum estranho procurou pessoa com sua descrição na estalagem, segundo seu conhecimento; não exclui consultas noutros locais."
+  pending_dialogue: "Alda pergunta se Eron espera que alguém venha atrás dele."
+  money: {gold: 153, silver: 7, copper: 2}
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1337
+  transcription_commit: "b5ef53183d0947bdf2fe40e86bc84b40751cf2f9"
