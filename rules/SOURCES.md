@@ -56,3 +56,7 @@ Por escolha do jogador em [279], aplicar Artífice da publicação oficial *Eber
 - Consulta efetiva [362]: https://www.dndbeyond.com/posts/2106-whats-new-with-the-artificer-in-eberron-forge-of e https://dnd2024.wikidot.com/artificer:main ; Artífice2 versão 2025, quatro planos, máximo2 itens replicados, três magias preparadas, dois truques eletivos e dois espaços de nível1; multiclasse arredonda nível de Artífice para cima ao calcular metade.
 
 - Consulta efetiva [370]: https://dnd2024.wikidot.com/artificer:main (Replicate Magic Item versão 2025: criação ao final de descanso longo com ferramentas de funileiro; plano Bag of Holding) e https://www.dndbeyond.com/magic-items/9228356-bag-of-holding (DMG2024: 500lb, 64 pés cúbicos, 5lb de peso, Utilize para retirada). Adjudicação pontual de finalização do descanso imediatamente anterior, não criação a qualquer momento.
+
+
+## Item legado autorizado — Dia40
+Helm of Underwater Action, Ghosts of Saltmarsh (2019), p.229. Item incomum, sintonização, respiração subaquática, visão no escuro 60 pés, deslocamento de natação fixo 30 pés. Autorização do jogador para sintonizar interpretada como adoção deste item específico, não da edição 2014 integral. Consultados https://dnd5e.wikidot.com/wondrous-items:helm-of-underwater-action e https://www.dndgrove.com/equipment/magic-items/uncommon/helm-of-underwater-action .
