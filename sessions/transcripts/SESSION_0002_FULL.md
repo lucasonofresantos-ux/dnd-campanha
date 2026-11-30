@@ -12768,3 +12768,44 @@ Durnak observa atentamente seu exame.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1350] JOGADOR
+
+- Ao norte aonde exatamente? E isso é mithral em estado bruto, raro de mais, isso vale mais que platina e ouro, onde eles iam conseguir isso...
+
+## [1351] MESTRE
+
+### Dia 51 — 09h49 | Ferraria de Durnak
+
+Durnak interrompe o que estava fazendo e olha novamente para o fragmento.
+
+— Mithral?! Pelas barbas de Moradin... O desgraçado provavelmente nem sabe o que encontrou!
+
+Ele pega um pedaço de carvão e desenha um esboço sobre a bancada.
+
+— Pelo que me contou, são cerca de dois dias de viagem ao norte. Há uma antiga pedreira abandonada naquela região, próxima de um afluente do rio. Disse que alguns trabalhadores encontraram os fragmentos enquanto desobstruíam uma galeria antiga.
+
+Durnak coça a barba, pensativo.
+
+— O mercador se chama Garrick Voss. Negocia ferramentas e suprimentos para mineradores. Deve retornar ao povoado dentro de alguns dias.
+
+Ele volta a olhar para a amostra.
+
+— Eron, se realmente encontraram um veio de mithral, isso pode mudar a economia de toda esta região. Mas por que estariam desobstruindo uma galeria numa pedreira abandonada?
+
+— Conhece algum lugar ao norte onde os antigos anões costumavam minerar?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Ferraria de Durnak, Dia 51, 09h49.
+- **NPCs Presentes e Relação:** Durnak — amigo; Garrick Voss — mercador mencionado, ainda desconhecido pessoalmente.
+- **Linha de Missão Ativa:** Investigação de Marek, delegada a Iria.
+- **Nova pista:** Suposta descoberta de mithral numa galeria ao norte, a dois dias de viagem.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+**Nota de auditoria:** A execução Python declarada no turno 1349 não foi efetivamente realizada. O resultado narrativo da identificação permanece canônico, sem rerrolagem retroativa; os dados anteriores não são verificáveis como sorteios. Nenhuma rolagem nova neste turno.
