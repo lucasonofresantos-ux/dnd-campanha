@@ -780,3 +780,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 50, 15h06 — Barak-Zirak:** Vaeltharion solicita visitar o Salão e Dun-Khazâr; Sistema propõe verificar dimensões. Nenhuma travessia iniciada. Turnos 1298–1299.
+
+
+- **Dia 50, 15h10 — Barak-Zirak:** Sistema confirma compatibilidade de Vaeltharion com os Caminhos, Salão e entrada da Lança. Dimensões transversais estabelecidas nesta sessão, preservando comprimento de 50 m. Eron oferece auxílio defensivo e eventual alimento; nenhuma travessia iniciada. Turnos 1300–1301.
