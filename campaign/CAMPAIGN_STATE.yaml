@@ -1216,3 +1216,21 @@ day40_family_messenger_discussion:
   xp_provisional: 3300
   baraz_khaz_path: sealed
   thoradin_path: sealed
+
+
+day40_runic_childhood_training:
+  time: "19h35 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  player_account: "Desde os doze anos afirma não errar uma runa anã; Gruner exigia horas de prática e mil repetições de runas erradas."
+  gharum_asks_about_family_history: true
+  mechanical_changes: none
+  beer_mugs_consumed_by_eron: 2
+  rest_completed: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed

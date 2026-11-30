@@ -284,3 +284,5 @@
 - [1202–1203] Dia40 19h25 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Confraternização na margem do reservatório, segunda caneca de cerveja, água e alimento oferecidos e anoitecer; nenhuma penalidade mecânica. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1204–1205] Dia40 19h30 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Discussão sobre eventual mensageiro de confiança para contato familiar seguro; confraternização prossegue. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1206–1207] Dia40 19h35 aproximado. Sessão 0002, ERON-RIVER-ASTERION-001. Relato do aprendizado rúnico com Gruner; Gharum pergunta sobre história familiar. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.

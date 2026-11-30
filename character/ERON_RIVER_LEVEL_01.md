@@ -665,3 +665,7 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 ## Família adotiva — intenção futura [1200–1201]
 - Eron relata ter evitado contato com sua família para não colocá-la em perigo. Antes de vir aos Seis Caminhos, afirma ter enviado a Gruner cópia antiga de mapa com runas mal copiadas; recebimento não confirmado nesta cena.
 - Pretende convidar Gruner, Nikka, Brakka e Thaelion após recuperação do local. Aliados presentes favoráveis. Nenhum convite, viagem ou mudança de inventário executados nesta cena.
+
+
+## Formação rúnica — relato do Dia40 [1206–1207]
+- Eron afirma não cometer erros na escrita de runas anãs desde os doze anos. Gruner exigia horas de repetição e mil cópias de runas erradas. Informação biográfica sobre a escrita aprendida, não garantia de decifração de runas arcanas ou desconhecidas nem bônus mecânico novo. Os cinco aliados presentes ouviram o relato.

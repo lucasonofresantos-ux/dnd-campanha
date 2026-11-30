@@ -7443,3 +7443,40 @@ Gharum olha para você com um sorriso malicioso.
 - **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
 - **Eventos Cruciais Ocorridos:** Conversa sobre estabelecer contato seguro com a família adotiva por intermédio de um mensageiro goblin de confiança.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível | Duas canecas consumidas, sem penalidades.
+
+
+## [1206] JOGADOR
+
+- Desde os meus 12 anos eu não erro uma runa anã, ele pegava muito no meu pé sobre isso, me fazia repetir runas por horas a fio, e se errasse uma ne fazia reescrever ela mil vezes, isso nunca mais esqueci
+
+## [1207] MESTRE
+
+Gharum ergue as sobrancelhas.
+
+— Mil vezes?! Esse Gruner não estava criando um aprendiz, estava formando um escriba real!
+
+Thar'Gorun solta uma risada.
+
+— Agora entendo por que você fica tão indignado quando encontra inscrições malfeitas.
+
+Tharandor observa você com interesse.
+
+— Curioso pensar que aquelas horas de sua infância, provavelmente intermináveis para uma criança, acabaram sendo tão úteis na recuperação dos Caminhos. Seu pai certamente não imaginava onde aqueles ensinamentos o levariam.
+
+Lethárien sorri.
+
+— Quando Gruner vier para cá, não mostre imediatamente o Salão. Leve-o primeiro à oficina de Khaz-Vardun. Quero ver a reação dele ao encontrar as antigas forjas funcionando novamente.
+
+Gharum concorda entusiasmado.
+
+— Quero passar um dia inteiro conversando com esse anão! E tenho uma pergunta, Eron: ele sabe alguma coisa sobre a história dos antepassados da própria família? Alguma vez mencionou os antigos Guardiões ou os Seis Caminhos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Margem do reservatório de Barak-Zirak, Dia 40, aproximadamente 19h35.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Reconstrução dos Seis Caminhos e investigação do Grande Selamento.
+- **Eventos Cruciais Ocorridos:** Eron revela o rigor de seu aprendizado da escrita rúnica anã com Gruner e seu domínio desde os doze anos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica indisponível.
