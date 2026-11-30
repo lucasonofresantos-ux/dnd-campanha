@@ -16491,3 +16491,44 @@ Maela incorpora a solicitação ao expediente que seguirá amanhã.
 - **Crédito administrativo:** 470 PO.
 
 A existência de requerimentos ou lavras na outra jurisdição ainda não foi confirmada. Nenhuma nova cobrança ou rolagem.
+
+GitHub sincronizado. Transcrição, estado e cronologia atualizados, com commits confirmados.
+
+## [1516] JOGADOR
+
+- Ótimo, agora vamos revisar oque precisa comer e dormir e nos preparar para amanhã às 6 da manhã temos que estar de café tomado
+
+## [1517] MESTRE
+
+### Dia 52 — 16h50 | Estalagem de Alda
+
+Ed reúne os quatro auxiliares e revisa com você os preparativos: instrumentos angulares, cordas graduadas, balizas, prumos, estacas, martelos, cadernetas de campo, mapas, autorizações, provisões e cantis. A primeira etapa será localizar os marcos da concessão de ferro e estabelecer a linha de base do levantamento.
+
+— Amanhã ninguém vai sair daqui de barriga vazia — garante Alda. — Às cinco e meia o café estará na mesa.
+
+Após a revisão, vocês jantam. Você se recolhe às 20h30, passando a noite sem interrupções.
+
+### Dia 53 — 06h00 | Estalagem de Alda
+
+Você desperta às 05h00, após completar um descanso longo. O cheiro de pão quente, ovos e café toma o salão. Ed, seus quatro auxiliares e Garrick estão reunidos; o guarda chegou um pouco antes do horário combinado. Todos terminam o desjejum antes das seis.
+
+Do lado de fora, o céu começa a clarear. Ed confere a última amarração dos instrumentos e se volta para você.
+
+— Tudo pronto. Vamos começar pelos marcos da concessão de ferro, como combinamos?
+
+Alda anota 1 PO e 5 PP pelo seu quarto, jantar e café na conta pessoal, ainda não paga. As despesas da equipe serão discriminadas no crédito de hospedagem e alimentação já entregue a ela.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 53, 06h00.
+- **NPCs Presentes e Relação:** Ed, quatro auxiliares, Garrick e Alda.
+- **Linha de Missão Ativa:** Levantamento territorial do Veyra e da serra.
+- **Eventos Cruciais Ocorridos:** Equipamentos revisados; equipe alimentada e pronta para partir.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | Descanso longo concluído.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+- **Conta pessoal pendente:** 1 PO, 6 PP e 2 PC, incluindo as cervejas anteriores.
+
+O pedido externo continua aguardando remessa oficial nesta manhã. O crédito de 30 PO com Alda ainda aguarda conciliação das despesas da equipe. Nenhuma rolagem ou pagamento efetuado.
