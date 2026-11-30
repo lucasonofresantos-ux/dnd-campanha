@@ -15365,3 +15365,49 @@ Ed guarda suas anotações e se volta para Maela.
 - **Crédito na Intendência:** 470 PO.
 
 O adiantamento cobre as despesas administrativas previstas, não o preço de aquisição das terras ou dos direitos de exploração. Eventual saldo será restituído após prestação de contas. A posse provisória continua pendente de deliberação. Nenhuma rolagem necessária.
+
+
+## [1466] JOGADOR
+
+- Vamos lá então quem sabe a gente consegue o pedido provisório de posse e a autorização para o levantamento do perímetro ainda hoje
+
+## [1467] MESTRE
+
+### Dia 52 — 10h20 | Arquivo da Intendência
+
+— Se conseguirmos instruir o requerimento antes da reunião do Conselho, existe essa possibilidade — responde Ed.
+
+Durante as duas horas seguintes, Ed e Maela conferem os registros originais, as descrições dos limites e os documentos das antigas concessões minerais. Sobre uma mesa comprida, o cartógrafo organiza as referências que poderão servir de base ao levantamento.
+
+| Documento | Resultado da conferência |
+|---|---|
+| Limites administrativos | Monte Veyra e terras altas adjacentes sob competência do Conselho das Três Fontes. |
+| Prospecção na encosta ocidental | Prazo expirado; nenhuma renovação localizada. |
+| Pesquisa mineral nas terras altas | Revogada por abandono. |
+| Concessão de ferro | Vigente nas encostas inferiores; limites descritos por marcos antigos, que precisam ser identificados em campo. |
+| Titularidade do Monte Veyra | Nenhum título particular localizado nos registros locais consultados. |
+
+Maela retorna com uma notícia.
+
+— O Conselho se reunirá às duas horas da tarde. O intendente concordou em apresentar seu requerimento nessa reunião. Podemos incluir a autorização de levantamento como pedido independente, caso os conselheiros ainda não estejam dispostos a conceder a posse provisória.
+
+Ed aponta para os registros.
+
+— Temos argumentos para solicitar os dois. Se autorizarem pelo menos o levantamento, já posso mobilizar a equipe e começar a delimitar as terras públicas, sem interferir nas propriedades particulares ou nos direitos existentes.
+
+— Quer comparecer pessoalmente à reunião do Conselho, Eron? — pergunta Maela. — Posso solicitar que lhe concedam a palavra.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Arquivo da Intendência, Dia 52, 10h20.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Conferência documental concluída nesta etapa; requerimento incluído para apresentação na reunião do Conselho às 14h00.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO e 2 PC.
+- **Recursos territoriais:** 206 PO em moedas e quatro barras de ouro.
+- **Crédito na Intendência:** 470 PO.
+
+A reunião do Conselho e seu horário foram definidos pelo Mestre. A ausência de títulos encontrados não comprova inexistência de outros direitos. Posse provisória e autorização de levantamento ainda não concedidas. A conferência ordinária dos documentos não exigiu rolagem.
