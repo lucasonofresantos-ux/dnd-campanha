@@ -2292,3 +2292,24 @@ day50_vaeltharion_clearance:
   xp_provisional: 3925
   last_saved_turn: 1301
   transcription_commit: "2f7a8284bf90c53c6dbe697d1d58bff1b44ebe48"
+
+
+day50_guided_tour_of_paths:
+  time: "17h45"
+  scene: "Margem do reservatório de Barak-Zirak, após retorno"
+  visitors: ["Eron", "Vaeltharion", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  ssyraeth: "Permaneceu no Vale; aceita futura visita quando houver transporte seguro."
+  itinerary: ["15h25 Salão das Seis Portas", "15h45 Karak-Mith", "16h05 Khaz-Vardun", "16h30 Baraz-Khaz", "16h55 Dun-Khazâr", "17h20 Thoradin", "17h45 Barak-Zirak"]
+  access: "Visita acompanhada, somente espaços recomendados e compatíveis; nenhuma autorização independente concedida."
+  impressions: {Gharum: "Mina", Thar_Gorun: "Oficina", Letharien: "Saber", Tharandor: "Vale e maior compreensão da rede"}
+  vaeltharion_offer: "Auxiliar identificação geográfica das regiões a partir das saídas externas e características naturais; hipótese de saída mais próxima de Valdreon, não comprovada."
+  thoradin_inventory: "Continua em andamento; novos totais não informados."
+  equipment: "Armas e aljava ainda junto à mesa no Vale."
+  meal_15h: "Consumo não declarado."
+  next_meal: "18h00"
+  adjudication: "Roteiro e duração estabelecidos pelo Mestre; visita sem teste por ausência de risco incerto relevante. Imagens ilustrativas, não mapas canônicos."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1303
+  transcription_commit: "1cd982e30c884869b0625b46a75e3415740b9379"
