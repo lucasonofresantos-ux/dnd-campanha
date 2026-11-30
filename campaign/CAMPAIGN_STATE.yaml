@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1268] JOGADOR — indícios de sabotagem e intenção de boa convivência."
-  last_saved_dm_turn: "[1269] MESTRE — proposta de convivência de Vaeltharion."
+  last_saved_player_turn: "[1270] JOGADOR — hospitalidade e oferta de auxílio."
+  last_saved_dm_turn: "[1271] MESTRE — entendimento territorial e celebração."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -2040,3 +2040,18 @@ day50_vaeltharion_peace_proposal:
   xp_provisional: 3925
   last_saved_turn: 1269
   transcription_commit: "e5178e1d52a06ea08dca33b3851192fd16050bf8"
+
+
+day50_vaeltharion_hospitality:
+  time: "13h28"
+  scene: "Margem do reservatório de Barak-Zirak"
+  territorial_understanding: "Entendimento verbal de respeito mútuo; Eron declara não pretender interferir na morada do dragão; promessa anterior de sigilo de Vaeltharion permanece."
+  dragon_claims: "Vive sozinho, sem crias; não necessita de auxílio imediato; prefere peixe, carne assada e água fresca; interessado em experimentar cerveja."
+  celebration: "Vaeltharion aceita convite; Sistema aguarda instruções para servir."
+  supplies_consumed: false
+  equipment: "Armas e aljava ainda na relva."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1271
+  transcription_commit: "8d4532110aa3cff1ef250a5a21f5dae8b35cf472"
