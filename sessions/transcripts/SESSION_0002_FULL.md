@@ -14284,3 +14284,50 @@ O intendente se levanta.
 - **Compromissos de amanhã:** Harlan às 6h; Intendência a partir das 8h.
 - **Primeiro pagamento à Intendência:** 30 PO, Dia 58.
 - **Posse provisória:** Requerida, ainda não concedida.
+
+
+## [1418] JOGADOR
+
+- Obrigado meu amigo e até amanhã então vou continuar aqui com o Ed dando um olhada nas documentações
+
+## [1419] MESTRE
+
+### Dia 51 — 15h10 | Arquivo da Intendência
+
+— Até amanhã, Eron — responde o intendente, retornando aos seus afazeres.
+
+Durante pouco mais de uma hora, você acompanha Ed na consulta aos livros territoriais. O cartógrafo sobrepõe mapas de épocas diferentes e compara as descrições dos limites, enquanto Maela auxilia na localização dos volumes.
+
+— Veja isto, Eron. As propriedades das encostas inferiores costumam ser descritas pelos cursos de água, caminhos e divisores naturais. Já o Monte Veyra aparece como referência territorial, sem um título individualizado neste índice.
+
+Ed apresenta os primeiros resultados:
+
+| Assunto | Situação preliminar |
+|---|---|
+| Monte Veyra | Nenhum título particular localizado até agora. |
+| Terras altas da serra | Predominantemente registradas como terras comuns. |
+| Encostas inferiores | Existem registros de ocupações particulares a conferir. |
+| Direitos minerais | Nenhuma concessão específica do monte localizada nesta primeira consulta. |
+| Passagens e usos comuns | Existem referências a caminhos de caça e coleta, ainda sem delimitação precisa. |
+
+— Isso é promissor, mas precisamos consultar os livros antigos de concessões e verificar se existem títulos arquivados em outras localidades. A ausência de um registro neste índice não significa que ele não exista.
+
+Ed aponta para um mapa antigo, no qual os limites administrativos aparecem de maneira bastante imprecisa.
+
+— Aqui está nosso próximo problema. Precisamos determinar a extensão da competência de cada autoridade. Quer me ajudar a comparar esses mapas e reconstruir os limites descritos nos documentos?
+
+**Teste de Investigação (Inteligência): 1d20+6.** Você pode utilizar Orientação. A pesquisa ordinária de Ed continuará mesmo sem o teste.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Arquivo da Intendência, Dia 51, 15h10.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã.
+- **Linha de Missão Ativa:** Aquisição e regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Primeira consulta aos índices territoriais concluída; pesquisa de títulos, concessões e limites administrativos em andamento.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
+- **Posse provisória:** Requerida, ainda não concedida.
