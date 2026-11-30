@@ -984,3 +984,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 07h05:** Eron aceita consignar 60 barras a Harlan, recebe recibo e adiantamento de 1.000 PO sem juros, dedutível das vendas. Comissão 6%, saldo projetado 13.100 PO antes de transporte. Autoriza despesas necessárias à reunião familiar; estimativa 250 PO, saldo projetado após transporte 12.850 PO, nenhum transporte contratado ou despesa paga. Quatro barras e 1.000 PO territoriais com Eron; patrimônio pessoal inalterado. Sem rolagens. Turnos 1450–1451.
+
+
+- **Dia 52, 07h10:** Eron escreve carta pessoal a Gruner (íntegra no turno1452), usando referências familiares para autenticação, pedindo reunir a família e trazer apenas o necessário. Dobra em seis e entrega a Harlan, que não lê, lacra em envelope e guarda em gaveta trancada; promete entrega direta e coordenação da viagem após confirmação. Despacho, entrega, consentimento e custos pendentes; nenhum gasto ou rolagem. Turnos 1452–1453.
