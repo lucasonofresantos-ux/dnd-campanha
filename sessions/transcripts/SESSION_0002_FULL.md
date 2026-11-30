@@ -11785,3 +11785,42 @@ Vaeltharion concorda.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Nenhuma rolagem necessária. Nenhuma saída externa foi aberta. A análise dimensional completa permanece pendente. A hipótese de sabotagem interna continua sem comprovação.
+
+
+## [1308] JOGADOR
+
+- Por favor verifique sistema
+- No final, ainda fiz amigos que nunca imaginei, e isso já vale uma vida
+- E um dragão que gosta de conhecimento, francamente achei que ia se interessar mais pela mina pelas histórias de ganância dos dragões, mas conhecimento, não ia adivinhar isso nunca
+
+## [1309] MESTRE
+
+### Dia 50 — 17h55 | Barak-Zirak
+
+— Ordem recebida, Guardião. Enviarei uma equipe de construtores para inspecionar os acessos exteriores de Veyra. Nenhuma passagem será aberta ou modificada durante o levantamento — responde o Sistema.
+
+Vaeltharion solta uma risada grave.
+
+— Não se engane, Eron. Também aprecio ouro, prata e pedras preciosas. Tenho meus próprios tesouros. Mas, depois de duzentos e quarenta e três anos, posso dizer que uma boa história, um conhecimento esquecido ou uma experiência inédita podem ser tão valiosos quanto uma montanha de ouro. As riquezas da sua Mina despertaram minha admiração, não minha cobiça.
+
+Lethárien sorri.
+
+— E pensar que, algumas semanas atrás, nenhum de nós conhecia Eron.
+
+O dragão aproxima a cabeça de você.
+
+— Agora fiquei curioso, meu amigo. Como um humano acabou sendo criado por um anão? E, pelo que me contou sobre sua família, parece que cresceu entre povos bastante diferentes. Gostaria de conhecer essa história.
+
+Os construtos começam a preparar a refeição das dezoito horas, enquanto o sol se aproxima das montanhas que cercam o Vale.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 17h55.
+- **NPCs Presentes e Relação:** Vaeltharion, Lethárien, Tharandor, Ssyraeth, Gharum e Thar'Gorun — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e reconhecimento geográfico.
+- **Eventos Cruciais Ocorridos:** Inspeção dos acessos exteriores de Veyra autorizada; Vaeltharion demonstra interesse pela história pessoal de Eron.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Nenhuma rolagem necessária. Levantamento dos acessos pendente de conclusão, sem abertura dos selamentos.
