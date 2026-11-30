@@ -619,3 +619,32 @@ A voz do sistema torna-se mais grave.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Efetivo, percentuais e detalhes do relatório adjudicados pelo Mestre no cenário homebrew. Reservas físicas não quantificadas e ameaças profundas não identificadas. Estado YAML e lacunas anteriores pendentes.
+
+## [933] JOGADOR
+
+- carvão também tem?
+
+## [934] MESTRE
+
+— Afirmativo, Guardião. Karak-Mith possui extensas jazidas de carvão mineral.
+
+| Recurso | Disponibilidade |
+|---|---|
+| Carvão mineral | Muito abundante |
+| Hulha | Abundante |
+| Antracito | Reservas significativas |
+
+— Historicamente, esses recursos abasteciam as forjas de Khaz-Vardun, especialmente os processos de fundição e metalurgia. Existem também depósitos de carvão previamente extraído.
+
+— Parte das jazidas encontra-se nos setores superiores e intermediários. Portanto, não será necessário acessar a fenda elemental para iniciar a exploração de carvão.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, Dia 29, 06h40.
+- **NPCs Presentes e Relação:** Sistemas administrativos do Salão e de Karak-Mith, cooperativos.
+- **Linha de Missão Ativa:** Avaliação de Karak-Mith.
+- **Eventos Cruciais Ocorridos:** Reservas de carvão identificadas; Mina permanece selada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Jazidas e distribuição adjudicadas pelo Mestre; quantidades e segurança dos acessos ainda não verificadas.
