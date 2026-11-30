@@ -897,3 +897,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 11h55 — Estalagem:** Eron consulta custo de levantamento de toda a serra do Veyra. Ed estima cartografia geral 60 PO/15–20 dias, levantamento territorial 150 PO/30–45 dias e detalhado 320 PO/60–90 dias; recomenda o territorial e consulta prévia aos registros. Extensão desconhecida, nenhuma contratação ou despesa. Turnos 1376–1377.
+
+
+- **Dia 51, 11h57 — Estalagem:** Eron manifesta intenção de levantamento detalhado e aquisição de todos os direitos disponíveis sobre Veyra, mas ainda reúne fundos. Ed propõe levantamento 320 PO, consultoria documental 100 PO, total 420 PO, adiantamento opcional de 126 PO (30%); exclui aquisição, taxas e indenizações. Nenhuma contratação, despesa ou rolagem. Turnos 1378–1379.
