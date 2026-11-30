@@ -4069,3 +4069,26 @@ day52_durnak_mithral_update:
   dice_rolled: false
   last_saved_turn: 1503
   transcription_commit: "7656e591e773bc0aea7781633c2501b77c07a0bf"
+
+
+day52_durnak_mineral_rights_caution:
+  time: "15h38"
+  scene: "Sala reservada da ferraria de Durnak"
+  present: ["Durnak Mão de Ferro"]
+  activity: "Eron reafirma intenção de adquirir definitivamente serra e Veyra e obter direitos minerais. Durnak observa que localização da pedreira em relação à reserva ainda é desconhecida e direitos anteriores devem ser respeitados; promete continuar investigação discreta. Nenhuma ordem de paralisação expedida, nenhum direito mineral concedido nesta cena."
+  council_status: "Posse provisória, reserva e levantamento deferidos; extensão à serra e aquisição definitiva condicionadas; direitos minerais pendentes, concessão anterior de ferro preservada."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  personal_pending_bill_cp: 12
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1505
+  transcription_commit: "23237a0b91bd7736ef31245951bba6624102e7c7"
