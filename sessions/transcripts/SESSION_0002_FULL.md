@@ -3341,3 +3341,42 @@ Ele volta os olhos para você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Relato dos rebanhos asselvajados e horário definidos pelo Mestre; disponibilidade de caça ainda não aferida. Estado YAML e auditoria de XP pendentes.
+
+## [1035] JOGADOR
+
+- Não os de metal é que literalmente não sabia oque podia encontrar no caminho e acredito que o sistema depois de tanto tempo sem guardião não me deixaria vir sem uma escolta, e perdão se pareceu intimidação não era minha intenção. Eu não consigo administrar e gerenciar tudo que tal vocês me ajudarem? Um de cada povo pode ficar como representante e administrar, assim garantimos que não tem como eu por descuido quebrar o acordo e desrespeitar vocês, e mantemos tudo dentro do controle e do equilíbrio e vocês sabem que serpente é aquela no lago se compreende oque falamos ou se fala alguma língua? E sabe se tem chance de encontrar algum dragão por aqui?
+
+## [1036] MESTRE
+
+Tharandor solta uma risada grave.
+
+— Não precisa se desculpar, Guardião. A prudência não é uma ofensa. Nós também protegemos aqueles que consideramos importantes.
+
+Lethárien demonstra interesse imediato em sua proposta.
+
+— Participar da administração do Vale? Isso seria mais proveitoso do que simplesmente estabelecer limites. Aceito representar as dríades, desde que minhas irmãs concordem. Poderíamos orientar seus construtos no manejo dos pomares, na recuperação dos cultivos e na preservação das águas.
+
+Tharandor consulta brevemente os outros dois entes, que assentem.
+
+— Eu representarei os entes. Não precisamos de autoridade sobre suas máquinas de guerra, mas gostaríamos de participar das decisões que afetem as florestas, os animais e as nascentes. Também não precisamos permanecer constantemente nas instalações dos anões. Podemos nos reunir quando necessário.
+
+Ao ouvir suas perguntas sobre a serpente e os dragões, Tharandor torna-se mais sério.
+
+— A serpente vive no reservatório há muito tempo. Já falei com ela em comum, élfico e silvestre. Ela voltou a cabeça em minha direção, mas jamais respondeu. Não sei dizer se compreende nossas palavras ou apenas reage ao som. Nunca a vi atacar deliberadamente alguém em terra firme.
+
+— Quanto aos dragões, nunca vimos um sobrevoar este Vale desde o fechamento dos Caminhos. Mas não posso garantir que não existam nas regiões mais remotas, muito menos nos outros territórios de Thûn-Khazad.
+
+Lethárien sorri.
+
+— Você parece bastante preocupado com dragões, Eron. Existe alguma razão particular para isso?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Floresta setentrional de Barak-Zirak, Dia 34, aproximadamente 12h30.
+- **NPCs Presentes e Relação:** Lethárien e três entes, aliados; vinte sentinelas.
+- **Linha de Missão Ativa:** Administração compartilhada e recuperação sustentável do Vale.
+- **Eventos Cruciais Ocorridos:** Tharandor aceita representar os entes; Lethárien aceita sob condição de aprovação das demais dríades. Competências administrativas ainda por formalizar. Serpente não identificada; linguagem desconhecida; nenhum dragão avistado pelos entes desde o fechamento.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Reações e testemunhos dos NPCs adjudicados pelo Mestre; não constituem confirmação da espécie da serpente ou ausência de dragões. Estado YAML e auditoria de XP pendentes.
