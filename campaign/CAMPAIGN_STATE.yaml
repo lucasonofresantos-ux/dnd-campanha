@@ -929,3 +929,19 @@ day40_sunset:
   spell_slots_level_1: 2
   heroic_inspiration_available: false
   xp_provisional: 3300
+
+day40_friendship_toast:
+  time: "17h55"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  escort: 20
+  toast: "À amizade e à reconstrução dos Seis Caminhos"
+  beverages_served: {barley_beer_pitchers: 1, fruit_wine_bottles: 1}
+  stock_reconciliation_pending: true
+  intoxication_condition: false
+  hp: 39
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
