@@ -2549,3 +2549,21 @@ day51_hunt_sales:
   xp_provisional: 3925
   last_saved_turn: 1331
   transcription_commit: "df06455bf49818cf734b95c8732e453ad418785a"
+
+
+day51_alda_gift_and_news:
+  time: "08h50"
+  scene: "Estalagem de Alda Tress, Pouso das Três Fontes"
+  gift: "2 kg de carne de corço e todas as partes secundárias remanescentes da caça do Dia51 entregues a Alda; sem pagamento; nenhuma carga desta caça restante."
+  map_delivery: "Segundo Alda, Harlan conseguiu transportador de confiança, mapa despachado anonimamente para ferraria de Gruner em Valdreon; entrega ao destinatário ainda não confirmada."
+  transport_spending: {advance_gp: 10, cost_gp: 8, refund_gp: 2}
+  money_after: {gold: 153, silver: 7, copper: 2}
+  messages: ["Iria procurou Eron duas vezes, deseja conversar pessoalmente, sem urgência declarada", "Ed Harren perguntou se Eron havia retornado; Alda não divulgou destino"]
+  village_news: "Segundo Alda, estrada em uso, comerciantes satisfeitos, movimento da estalagem aumentou; povoado relativamente tranquilo."
+  pending_dialogue: "Alda pergunta se Eron passou os 27 dias caçando."
+  adjudication: "Custo do transporte e eventos durante a ausência definidos pelo Mestre; relato de NPC não equivale à verificação da entrega."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1333
+  transcription_commit: "858bcb730940e47fa16912cedfd7e03028419cb4"
