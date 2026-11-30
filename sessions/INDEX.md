@@ -353,3 +353,5 @@
 - [1500–1501] Dia52 15h32. Sessão 0002, ERON-RIVER-ASTERION-001. Visita a Durnak, conversa em anão. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1502–1503] Dia52 15h35. Sessão 0002, ERON-RIVER-ASTERION-001. Durnak relata pistas preliminares sobre pedreira de origem do mithral, em conversa reservada. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1504–1505] Dia52 15h38. Sessão 0002, ERON-RIVER-ASTERION-001. Conversa reservada com Durnak sobre aquisição, limites da reserva e pedreira. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
