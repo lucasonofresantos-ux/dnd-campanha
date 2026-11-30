@@ -3548,3 +3548,58 @@ As sentinelas permanecem à distância determinada. Lethárien aponta discretame
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Teste solicitado, aguardando rolagem do jogador. Horário e deslocamento adjudicados pelo Mestre. Estado YAML e auditoria de XP pendentes.
+
+## [1043] JOGADOR
+
+19 natural e 18 para tentar identificar a criatura e se couber orientação pode usar
+
+## [1044] MESTRE
+
+<card gap={2}>
+  <row align="center">
+    <col flex={1} gap=0>
+      **Percepção**
+      <caption>19 natural + 7</caption>
+    </col>
+    <title size="2xl" color="success" tabularNums={true}>26</title>
+  </row>
+</card>
+
+Você percebe uma ondulação na água, próxima à formação rochosa indicada por Lethárien. Uma enorme silhueta desloca-se lentamente sob a superfície, perseguindo um cardume.
+
+Quando emerge, consegue observar sua cabeça alongada, as escamas azul-esverdeadas e a crista dorsal. Seu corpo serpentino mede aproximadamente oito metros. Não apresenta asas nem membros visíveis.
+
+Lethárien sussurra:
+
+— É ela, Eron.
+
+<card gap={2}>
+  <row align="center">
+    <col flex={1} gap=0>
+      **Inteligência (Natureza)**
+      <caption>18 natural + 4 Inteligência + 1 Orientação</caption>
+    </col>
+    <title size="2xl" color="success" tabularNums={true}>23</title>
+  </row>
+  <divider/>
+  <caption>Orientação: 1d4 → [1]</caption>
+</card>
+
+Pelas características anatômicas, você identifica uma **serpente aquática gigante**, de uma variedade que não reconhece precisamente. Sua anatomia não corresponde à dos dragões verdadeiros que conhece. Entretanto, não consegue determinar se possui capacidades mágicas ou inteligência superior à de um animal comum.
+
+A criatura sobe parcialmente sobre as pedras, expondo boa parte do corpo. Você percebe que ela parou de caçar e está observando vocês. Sua língua bifurcada surge brevemente entre as mandíbulas.
+
+A aproximadamente quinze metros de distância, ela permanece imóvel, com a cabeça erguida.
+
+— Ela já percebeu nossa presença — sussurra Lethárien. — Pode tentar falar com ela.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Margem do reservatório central, Barak-Zirak, Dia 34, 13h12.
+- **NPCs Presentes e Relação:** Lethárien (aliada), serpente aquática gigante (atenta, intenção desconhecida), vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Contato com a criatura do reservatório.
+- **Eventos Cruciais Ocorridos:** Criatura localizada e identificação anatômica preliminar; nenhum ataque.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+D20 fornecidos pelo jogador; d4 executado em Python diretamente com secrets.randbelow, sem execução do arquivo original. Natureza escolhida pelo Mestre para identificação anatômica. Espécie precisa ainda desconhecida. YAML, log de dados e auditoria de XP pendentes.
