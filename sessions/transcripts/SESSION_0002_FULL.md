@@ -13143,3 +13143,48 @@ Um sorriso retorna ao rosto do anão.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1368] JOGADOR
+
+- Sim vamos lá e meio dia tenho que estar na Alda e descobrir como trazer minha família de Valdreon
+
+## [1369] MESTRE
+
+### Dia 51 — 10h02 | Ferraria de Durnak
+
+— Então vamos aproveitar essas duas horas!
+
+Durnak abre novamente a ferraria, alimenta as brasas e separa as ferramentas necessárias.
+
+— Quanto à sua família, converse com Harlan. Ele conhece os transportadores que fazem viagens comerciais até Valdreon. Talvez consiga organizar a viagem de todos eles numa caravana.
+
+O anão coloca as braçadeiras sobre a bancada.
+
+— E quando Gruner chegar, quero conhecer esse velho ferreiro. Temos muito sobre o que conversar!
+
+Durnak ficará responsável pela preparação do ferro, enquanto você poderá trabalhar na recuperação das braçadeiras e na fabricação das dobradiças.
+
+**Teste de fabricação**
+
+Destreza (Ferramentas de Ferreiro) +7
+
+Com auxílio de Durnak — Vantagem
+
+2d20kh1+7
+
+Orientação poderá acrescentar 1d4.
+
+Pode rolar os dados ou autorizar que eu execute a rolagem.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Ferraria de Durnak, Dia 51, 10h02.
+- **NPCs Presentes e Relação:** Durnak — amigo e colaborador.
+- **Linha de Missão Ativa:** Registro territorial do Veyra, investigação de Marek e planejamento da viagem da família.
+- **Eventos Cruciais Ocorridos:** Trabalho de 3 PO aceito; Harlan indicado como contato para transporte desde Valdreon. Fabricação aguarda teste.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
