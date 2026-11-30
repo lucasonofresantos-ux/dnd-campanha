@@ -1392,3 +1392,35 @@ day41_baraz_khaz_remote_report:
   heroic_inspiration_available: true
   xp_provisional: 3300
   adjudication: "Relatório remoto narrativo novo, homebrew do cenário, não inspeção física; sem rolagem ou novos benefícios mecânicos."
+
+
+day41_baraz_khaz_opened:
+  time: "11h15"
+  scene: "Entrada do Caminho de Baraz-Khaz, lado do Salão"
+  opening_authorized: true
+  passage_integrity_verified: true
+  reception_activated: true
+  reception_security: "Sentinelas locais confirmam segurança da recepção; não de todo o território."
+  guardian_authenticated: true
+  internal_transit_authorized: true
+  exterior_transit_authorized: false
+  baraz_khaz_path: open
+  thoradin_path: sealed
+  player_crossed: false
+  escort_crossed: false
+  temporary_recovery_team: {origin: Khaz-Vardun, maintenance: 24, runic_engineering: 2, structural_engineering: 2, mechanical_engineering: 2, logistics: 6, total: 36, status: "Travessia iniciada; equipe alocada ao Saber no balanço."}
+  workshop_industrial_retained: 162
+  workshop_remaining: {maintenance: 94, engineering: 18, logistics: 42}
+  operational_allocated: {hall: 99, workshop: 378, mine: 408, valley: 518, lance: 752, saber: 124, escort: 20, total: 2299}
+  saber_original_operational: 88
+  saber_original_pending: {inactive_responding: 276, unresponsive: 68, total: 344}
+  target_saber: pending
+  recovery_recommended: ["Terminal administrativo", "Núcleo energético e distribuição", "Segurança e monitoramento", "Construtos originais", "Biblioteca e arquivos", "Laboratórios e oficinas"]
+  recovery_tasks_completed: none_beyond_passage_and_reception
+  inventory_audit_and_platinum_search: pending
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: true
+  xp_provisional: 3300
+  adjudication: "Equipe temporária dimensionada pelo Mestre; nenhuma fabricação adicional ou duplicação por transferência. Incorporação dos 88 originais ao censo após abertura. Verificação rotineira pelos sistemas e sentinelas, sem rolagem. Ilustração esquemática, não mapa canônico. Sem acesso a arquivos profundos."

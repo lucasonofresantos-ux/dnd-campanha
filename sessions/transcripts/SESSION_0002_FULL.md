@@ -8104,3 +8104,150 @@ A porta permanece fechada.
 - **Linha de Missão Ativa:** Recuperação do Caminho do Saber.
 - **Eventos Cruciais Ocorridos:** Comunicação administrativa restabelecida; relatório preliminar recebido; 432 construtos registrados; localização de referências documentais sobre verificações anteriores ao Grande Selamento.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível | XP 3.300/6.500 provisórios.
+
+
+## [1220] JOGADOR
+
+- sistema abra o caminho e traga construtors de Khaz-Vardun junto com engenheiros para colocar o caminho do saber em ordem, como lá está a 100% da de tirar construtors de lá e por onde devo começar no saber?
+
+## [1221] MESTRE
+
+## Dia 41 — 11h15 | Caminho do Saber
+
+— Autorização recebida, Guardião. Iniciarei a abertura após a verificação da passagem e da câmara de recepção.
+
+— Khaz-Vardun possui infraestrutura operacional, embora ainda não tenha atingido a meta de efetivo. Podemos deslocar temporariamente uma equipe de recuperação sem interromper a fabricação de novos construtos.
+
+### 1. Mobilização de Khaz-Vardun
+
+| Especialização | Enviados |
+|---|---:|
+| Manutenção | 24 |
+| Engenharia rúnica | 2 |
+| Engenharia estrutural | 2 |
+| Engenharia mecânica | 2 |
+| Transporte e logística | 6 |
+| **Total** | **36** |
+
+Os 162 construtos industriais permanecerão na Oficina, mantendo a produção.
+
+### 2. Abertura de Baraz-Khaz
+
+<card gap={3}>
+  <svg viewBox="0 0 340 145" width="100%">
+    <defs>
+      <linearGradient id="portal" x1="0" x2="1"><stop offset="0" stopColor="#153C58"/><stop offset=".5" stopColor="#70CFE6"/><stop offset="1" stopColor="#153C58"/></linearGradient>
+    </defs>
+    <rect x="12" y="28" width="316" height="105" rx="5" fill="#666966" opacity=".18"/>
+    <path d="M65 127 V54 L95 15 H245 L275 54 V127 Z" fill="#777D80" stroke="#9A9E9D" strokeWidth="3"/>
+    <path d="M92 127 V59 L113 38 H227 L248 59 V127 Z" fill="url(#portal)" stroke="#83B6C5" strokeWidth="2"/>
+    <path d="M117 127 V63 L132 48 H208 L223 63 V127" fill="#102332" stroke="#B2E5EF" strokeWidth="1.5"/>
+    {#each [0,1,2,3,4] as i}
+      <path d={`M${75+i*0} ${62+i*12} l7 -4 l6 4 l-6 4 z M258 ${62+i*12} l-7 -4 l-6 4 l6 4 z`} fill="#7EE6F2"/>
+    {/each}
+    <path d="M132 48 L170 91 L208 48 M117 63 L170 91 L223 63 M117 127 L170 91 L223 127" stroke="#77B9CF" strokeWidth=".7" opacity=".55"/>
+    <path d="M25 133 H315 M80 127 H260" stroke="#A0A09A" strokeWidth="2"/>
+  </svg>
+  {#each ["Autenticação do Guardião","Integridade da passagem","Ativação da recepção interna","Identificação das equipes","Estabilização do Caminho"] as item}
+    <row>
+      <icon name="check-circle" color="success" size="sm"/>
+      {item}
+      <spacer/>
+      <caption>Confirmada</caption>
+    </row>
+  {/each}
+  <divider/>
+  <row>
+    **Trânsito interno autorizado**
+    <spacer/>
+    <icon name="unlock" color="success"/>
+  </row>
+</card>
+
+As inscrições da porta brilham intensamente. Os enormes blocos de pedra deslizam para os lados, revelando o corredor rúnico de cinquenta metros.
+
+Do outro lado, você consegue distinguir uma câmara iluminada por cristais azulados, pilares gravados com fórmulas arcanas e estátuas de estudiosos anões segurando livros e instrumentos.
+
+As sentinelas locais confirmam a segurança da recepção. A equipe de Khaz-Vardun inicia a travessia.
+
+## 3. Novo efetivo territorial
+
+| Território | Operacionais | Meta anterior |
+|---|---:|---:|
+| Salão | 99 | 150 |
+| Oficina | 378 | 561 |
+| Mina | 408 | 609 |
+| Vale | 518 | 822 |
+| Lança | 752 | 1.200 |
+| Saber | 124 | A definir |
+| Escolta | 20 | 20 |
+| **Total** | **2.299** | — |
+
+Dos 124 construtos disponíveis no Saber, 88 são originais do território e 36 pertencem à equipe temporária de recuperação.
+
+Ainda existem 344 unidades originais a recuperar ou localizar.
+
+## 4. Por onde começar?
+
+— Guardião, recomendo que a recuperação seja conduzida na seguinte ordem:
+
+<box gap={3}>
+  <row align="start">
+    <icon name="zap" size="xl" color="#C49A43"/>
+    <box flex={1} gap={1}>
+      **1. Núcleo energético e distribuição**
+
+      Energia atualmente em 38%. Restabelecer a alimentação de maneira gradual, preservando os arquivos e evitando sobrecarregar circuitos danificados.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <icon name="shield" size="xl" color="secondary"/>
+    <box flex={1} gap={1}>
+      **2. Segurança e monitoramento**
+
+      Identificar setores isolados, verificar acessos exteriores e recuperar a vigilância interna.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <icon name="cog" size="xl" color="secondary"/>
+    <box flex={1} gap={1}>
+      **3. Recuperação dos construtos originais**
+
+      Priorizar manutenção, engenharia e logística para acelerar a restauração do próprio território.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <icon name="library-big" size="xl" color="secondary"/>
+    <box flex={1} gap={1}>
+      **4. Grande Biblioteca e arquivos**
+
+      Consultar os registros do Grande Selamento, os projetos de itens mágicos e os conhecimentos perdidos de Thûn-Khazad.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <icon name="flask-conical" size="xl" color="secondary"/>
+    <box flex={1} gap={1}>
+      **5. Laboratórios e oficinas**
+
+      Restabelecer a pesquisa arcana, alquimia, encantamentos, medicina e engenharia rúnica.
+    </box>
+  </row>
+</box>
+
+— Pessoalmente, recomendo que comece pelo terminal administrativo do Saber. De lá, poderemos coordenar as equipes e identificar quais setores exigem sua intervenção direta.
+
+A passagem está aberta. Sua escolta aguarda suas ordens para acompanhá-lo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Entrada do Caminho de Baraz-Khaz, lado do Salão, Dia 41, 11h15.
+- **NPCs Presentes e Relação:** Sistema Central, Sistema Administrativo de Baraz-Khaz e escolta.
+- **Linha de Missão Ativa:** Recuperação do Caminho do Saber.
+- **Eventos Cruciais Ocorridos:** Quinto Caminho aberto; 36 construtos mobilizados; efetivo geral ampliado para 2.299 unidades.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Espaços de magia 2/2 | Inspiração Heroica disponível.
