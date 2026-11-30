@@ -1023,3 +1023,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 52, 12h10:** Almoço oferecido por Alda servido e iniciado. Ed reuniu quatro auxiliares (equipe total cinco), conferiu instrumentos e apresenta plano de levantamento, começando pela concessão de ferro nas encostas inferiores. Início amanhã condicionado à autorização. Pergunta se Eron acompanhará ou prefere relatórios. Conselho às 14h; sem gasto, XP ou rolagem. Turnos 1476–1477.
+
+
+- **Dia 52, 12h15:** Eron manifesta interesse em acompanhar divisas e exige qualidade cartográfica. Ed detalha padrões técnicos, registros brutos e fechamento, sugere partida Dia53 às 06h condicionada à autorização. Conselho pendente. Sem gasto, XP ou rolagem. Turnos 1478–1479.
