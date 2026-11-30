@@ -1014,3 +1014,20 @@ day40_sealing_hypotheses_discussion:
   spell_slots_level_1: 2
   heroic_inspiration_available: false
   xp_provisional: 3300
+
+day40_mount_discussion:
+  time: "18h20 aproximado"
+  scene: "Margem do reservatório de Barak-Zirak"
+  allies_present: ["Ssyraeth", "Gharum", "Thar'Gorun", "Tharandor", "Lethárien"]
+  mounts_observed_prior_census: {horses: 38, ponies: 24, riding_rams: 17, mules: 0}
+  mounts_domesticated: 0
+  player_interest: ["Cavalos", "Possibilidade de montar carneiro de montaria"]
+  ram_mount_eligibility: "Pendente de verificar tamanho, capacidade de carga e treinamento do animal individual."
+  domestication_authorized: false
+  hp: 39
+  ac: 16
+  spell_slots_level_1: 2
+  heroic_inspiration_available: false
+  xp_provisional: 3300
+  baraz_khaz_path: sealed
+  thoradin_path: sealed
