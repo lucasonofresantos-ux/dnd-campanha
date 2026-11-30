@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1258] JOGADOR — ordem de recuo da escolta."
-  last_saved_dm_turn: "[1259] MESTRE — escolta recuada; Percepção pendente."
+  last_saved_player_turn: "[1260] JOGADOR — 20 natural e ordem de não atacar."
+  last_saved_dm_turn: "[1261] MESTRE — dragão avistado, escolta em campo aberto."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -1966,3 +1966,15 @@ day50_aerial_sighting_escort_withdrawal:
   xp_provisional: 3925
   last_saved_turn: 1259
   transcription_commit: "6c844be81356855c3f665b33586ae372aa8eeb50"
+
+
+day50_dragon_approach:
+  time: "13h23"
+  scene: "Margem do reservatório de Barak-Zirak"
+  perception: {expression: "1d20+7", face: 20, modifier: 7, total: 27, source: "Jogador", guidance: false, status: resolved}
+  visible_creature: "Dragão de escamas aparentemente bronzeadas, não filhote, aproximando-se em descida; identidade, idade exata, origem e intenção desconhecidas."
+  escort: {total: 20, posture: "Recuada em campo aberto, armas abaixadas", offensive_action_authorized: false}
+  combat: false
+  xp_provisional: 3925
+  last_saved_turn: 1261
+  transcription_commit: "f7060f79f88ba1fe77db2292bbaad2c1cda6e907"
