@@ -14018,3 +14018,54 @@ O intendente observa atentamente o mapa.
 - **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
 - **Saldo contratual de Ed:** 294 PO.
 - **Taxas oficiais:** Nenhuma paga.
+
+
+## [1406] JOGADOR
+
+- Fico feliz que a estrada não tem dado problema e está fazendo a manutenção periódica? Toda semana alguém tem que averiguar se as valas não estão entupidas nem os drenos e ver o estado da estrada, assim sai mais barato manter ela
+- Conforme for melhor e mais rápido se der de uma vez só ótimo se tiver que ir em lotes e depois unificar, fazemos assim, o que der menos dor de cabeça e for mais rápido e tem uma estimativa do custo?
+
+## [1407] MESTRE
+
+### Dia 51 — 13h43 | Intendência
+
+O intendente assente.
+
+— Depois das primeiras chuvas, mandamos limpar duas valas que acumularam folhas. Temos feito inspeções, mas não estabelecemos uma frequência semanal. Vou incluir essa orientação na rotina de manutenção. Concordo com você: é mais barato conservar a estrada do que reconstruí-la.
+
+Ele puxa uma cadeira e se senta ao lado de Ed.
+
+— Quanto à serra, podemos abrir um único processo para toda a extensão pretendida e tratar separadamente os setores que apresentarem proprietários ou situações jurídicas diferentes. Não precisamos esperar a resolução de todos os conflitos para regularizar as áreas livres, desde que as autoridades competentes concordem.
+
+Maela consulta uma tabela de emolumentos, enquanto Ed faz algumas anotações. O intendente apresenta uma estimativa preliminar de despesas administrativas:
+
+| Despesa | Estimativa |
+|---|---:|
+| Certidões e cópias autenticadas | 20–40 PO |
+| Publicação de pretensão e notificações | 30–60 PO |
+| Análise administrativa e registro territorial | 80–160 PO |
+| Análise e emissão de licenças e concessões | 100–250 PO |
+| **Subtotal administrativo estimado** | **230–510 PO** |
+
+— Esses valores não incluem o preço das terras, os pagamentos por direitos minerais, eventuais indenizações ou taxas de outras jurisdições. Sem conhecer a extensão e os títulos existentes, seria irresponsável fixar um preço de aquisição. Mas as despesas administrativas iniciais são perfeitamente administráveis.
+
+Ed intervém:
+
+— Com meu saldo de 294 peças de ouro, teríamos uma previsão de 524 a 804 peças para os serviços restantes e essas despesas administrativas. Proponho começar pelo Monte Veyra e pelas terras altas contíguas, sem abandonar a pretensão sobre toda a serra.
+
+O intendente aproxima o mapa.
+
+— Posso encaminhar a consulta ao Conselho e solicitar a identificação das terras públicas disponíveis. Não será ainda um pedido de compra nem criará uma obrigação de pagamento. Autoriza que iniciemos essa consulta em seu nome?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência, Dia 51, 13h43.
+- **NPCs Presentes e Relação:** Ed Harren — cartógrafo contratado; Maela Voss — escrivã; intendente — receptivo.
+- **Linha de Missão Ativa:** Aquisição e regularização de toda a serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Intendente acolheu recomendação de inspeções semanais da estrada; apresentou estratégia de aquisição por setores e estimativa administrativa preliminar.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 3 PP e 8 PC.
+- **Saldo contratual de Ed:** 294 PO.
+- **Taxas oficiais:** Nenhuma paga.
