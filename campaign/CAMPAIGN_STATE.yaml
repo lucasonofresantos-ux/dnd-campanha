@@ -3567,3 +3567,22 @@ day52_alda_breakfast_with_ed:
   dice_rolled: false
   last_saved_turn: 1455
   transcription_commit: "196f43464e90dbec0d2d2ef6afce2938ed3c4eb1"
+
+
+day52_private_conversation_ed:
+  time: "07h35"
+  scene: "Quarto de Ed, estalagem de Alda"
+  present: ["Ed Harren"]
+  meal: "Café da manhã consumido e pago a Alda, 2 PP pessoais."
+  ed: "Atende pedido de conversa reservada, conduz Eron ao quarto, fecha porta e pergunta assunto; nenhuma informação financeira revelada ou pagamento de contrato realizado."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 1000
+  bars_with_eron: 4
+  ed_contract_balance_gp: 294
+  next_appointment: "Intendência 08h00"
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1457
+  transcription_commit: "440fb27557edfaf030de7115f36ef68d88d8dc3f"
