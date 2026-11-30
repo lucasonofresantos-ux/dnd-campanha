@@ -14891,3 +14891,38 @@ Ele indica uma porta nos fundos do armazém.
 - **Próximo compromisso:** Intendência, às 08h00.
 
 Dados naturais fornecidos pelo jogador. O Mestre adjudicou a redução do tempo de descida pelo ritmo mais intenso, familiaridade com o percurso e resultados dos testes, sem conceder deslocamento extraordinário permanente. Nenhuma rolagem automática, entrega de ouro ou negociação concluída.
+
+
+## [1444] JOGADOR
+
+- Consegui sim vamos lá conversar
+
+## [1445] MESTRE
+
+### Dia 52 — 06h03 | Armazém de Harlan
+
+Harlan conduz você até uma sala reservada e fecha a porta. Sobre uma robusta mesa de carvalho há uma balança de precisão, pesos de referência, uma pedra de toque e um livro-caixa novo.
+
+— Aqui podemos falar tranquilamente, meu amigo. Ninguém nos interromperá.
+
+Ele se senta e abre o livro.
+
+— Conforme combinamos, minha comissão será de seis por cento sobre as vendas efetivamente realizadas. Você receberá um comprovante de tudo o que deixar comigo, e não aceitarei despesas extraordinárias sem consultá-lo.
+
+Harlan aproxima a balança.
+
+— Então, o que temos hoje? Ouro, pedras preciosas ou os dois? E quanto desse lote você pretende converter em moedas com urgência?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada do armazém de Harlan, Dia 52, 06h03.
+- **NPCs Presentes e Relação:** Harlan — parceiro comercial.
+- **Linha de Missão Ativa:** Comercialização de recursos, transporte da família e aquisição da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Reunião privada iniciada; condições comerciais reafirmadas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
+- **Carga territorial:** 64 barras de ouro ainda na Bolsa Porta-Tudo.
+
+Nenhuma mercadoria apresentada ou entregue até o momento. Nenhuma rolagem necessária.
