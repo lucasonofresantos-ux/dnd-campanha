@@ -11983,3 +11983,50 @@ O dragão balança a cabeça, divertido.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Inspeção dos acessos de Veyra em andamento. Nenhuma rolagem necessária.
+
+
+## [1318] JOGADOR
+
+- Teve uma vez que minha mãe estava lavando panelas na beira do rio, a guarda da cidade veio dizer que não podia, ela bateu neles com uma colher de pau, e eles correram de uma goblin só para você ter ideia KKKKKKKKK, mas ela é um amor mas vai te achar magro explica que é está a sua forma saudável e que um dragão gordo não voa
+
+## [1319] MESTRE
+
+### Dia 50 — 18h35 | Barak-Zirak
+
+Vaeltharion começa a gargalhar tão intensamente que suas asas estremecem.
+
+— Uma goblin armada com uma colher de pau colocou a guarda da cidade em retirada?! Pelos deuses, preciso conhecer essa mulher!
+
+Gharum olha para Thar'Gorun.
+
+— Precisamos fabricar uma colher de mithral para ela.
+
+— Com reforço de adamantina no cabo — complementa Thar'Gorun.
+
+Lethárien mal consegue conter o riso.
+
+— Vocês pretendem armar a mulher mais perigosa de Valdreon?
+
+Vaeltharion endireita a postura e fala solenemente, como se estivesse ensaiando:
+
+— Senhora Nikka, asseguro-lhe que minha constituição física é perfeitamente adequada às necessidades aerodinâmicas da minha espécie.
+
+Ele permanece sério por dois segundos antes de voltar a gargalhar.
+
+— Eron, se essa explicação não funcionar, aceitarei outra porção. Afinal, sou um dragão, não um suicida!
+
+O Sistema Central acrescenta:
+
+— Registrado. Colheres de pau: armamento de eficácia demonstrada contra a guarda de Valdreon, segundo relato do Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 18h35.
+- **NPCs Presentes e Relação:** Vaeltharion, Lethárien, Tharandor, Ssyraeth, Gharum e Thar'Gorun — amigos e aliados.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e reunião familiar.
+- **Eventos Cruciais Ocorridos:** Eron compartilha outra história sobre sua mãe adotiva, Nikka.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Inspeção dos acessos de Veyra em andamento. Nenhuma fabricação autorizada ou rolagem necessária.
