@@ -3846,3 +3846,25 @@ day52_alda_team_credit_and_shelves:
   dice_rolled: false
   last_saved_turn: 1483
   transcription_commit: "84b1b2c382bd929784a4188e01e831524bcdfbc8"
+
+
+day52_council_provisional_possession_granted:
+  time: "14h50"
+  scene: "Estalagem de Alda, Pouso das Três Fontes"
+  present: ["Alda Tress", "Ed Harren", "Mensageiro da Intendência"]
+  activity: "Duas prateleiras reparadas com ferramentas e materiais de Alda e truque Consertar; sem gasto de espaços de magia. Eron aguardou decisão. Três canecas colocadas à mesa, consumo não confirmado."
+  council_status: "Deliberação entregue 14h45, lida por Ed após retorno. Posse provisória de terras públicas disponíveis do Monte Veyra, reserva administrativa e levantamento territorial deferidos. Extensão à serra condicionada a limites, competência e direitos existentes. Aquisição definitiva e direitos minerais, florestais e hídricos pendentes."
+  provisional_terms: "Prazo inicial 120 dias prorrogável mediante demonstração de andamento. Preserva direitos anteriores e usos legítimos, impede novas concessões incompatíveis nas terras abrangidas pela reserva, permite levantamento, demarcação preliminar e ocupação provisória, exige mapas e memoriais. Não equivale a domínio definitivo nem altera concessão de ferro."
+  ed: "Partida prevista Dia53 06h00; autorização recebida."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 176
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1485
+  transcription_commit: "9c471f63e5905d5b40baa7e614d46c973afb271f"
