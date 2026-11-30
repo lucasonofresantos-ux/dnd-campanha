@@ -2963,3 +2963,40 @@ Rolagem efetivamente executada em Python com secrets.randbelow diretamente, sem 
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem neste turno. Mapa esquemático ilustrativo, não levantamento preciso. Estado YAML e auditorias anteriores pendentes, incluindo comprovação das rolagens anteriores.
+
+## [1015] JOGADOR
+
+- Me diz que a da floresta e a do lago não são dragões por favor as dimensões não batem neh?
+
+## [1016] MESTRE
+
+O Sistema Administrativo permanece em silêncio por alguns instantes, comparando os registros ambientais.
+
+— Guardião, gostaria de poder descartar essa possibilidade, mas os dados disponíveis são insuficientes.
+
+| Característica | Floresta setentrional | Reservatório central |
+|---|---|---|
+| Comprimento estimado | 3 a 5 metros | 7 a 9 metros |
+| Quantidade detectada | Pelo menos 3 | 1 |
+| Locomoção observada | Terrestre | Aquática |
+| Atividade aérea | Não detectada | Não detectada |
+| Espécie | Desconhecida | Desconhecida |
+
+— As dimensões são compatíveis com diversas espécies. Inclusive dragões jovens, embora não exista evidência suficiente para sustentar essa classificação.
+
+— Até o momento, não identificamos manifestações de sopro elemental, atividade aérea ou comportamento característico de dragões.
+
+Após uma breve pausa, o Sistema acrescenta:
+
+— Considerando os registros históricos do ataque de um dragão a Thoradin, compreendo sua preocupação, Guardião. Recomendo uma aproximação discreta para identificação visual, mantendo as sentinelas a uma distância segura.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estação de transporte de Barak-Zirak, Dia 34, 10h25.
+- **NPCs Presentes e Relação:** Sistema Administrativo, engenheiros e escolta, cooperativos.
+- **Linha de Missão Ativa:** Recuperação do Vale e identificação das criaturas.
+- **Eventos Cruciais Ocorridos:** Estimativas de tamanho e quantidade apresentadas; nenhuma identificação conclusiva.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Dimensões estimadas adjudicadas pelo Mestre como leituras parciais dos sensores; não constituem identificação de espécie. YAML e auditorias anteriores pendentes.
