@@ -7,7 +7,7 @@ homebrew:
 advancement:
   method: experience_points
   milestones_do_not_grant_levels: true
-  current_total_xp: 3150
+  current_total_xp: 3300
   next_level_xp: 6500
   level_up_pending: false
   level_up_note: "Dia33: Ladino2/Artífice2 escolhido; XP narrativo provisório, auditoria pendente."
@@ -21,7 +21,7 @@ character:
     Ladino: 2
     Artífice: 2
   character_level: 4
-  xp_total: 3150
+  xp_total: 3300
   xp_next_level: 6500
   hp_current: 39
   hp_max: 39
@@ -72,7 +72,7 @@ character:
     bright_light_ft: 30
     additional_dim_light_ft: 30
   underground_sleep:
-    last_long_rest_finished: "Dia24 04h00 — hospedagem de Alda"
+    last_long_rest_finished: "Dia35 06h00 — Salão dos Seis Caminhos"
     sleep_started: "Dia23 após 19h29"
     sleep_finished: "Dia24 04h00"
     new_long_rest_benefits: true
@@ -234,8 +234,8 @@ character:
   animal_handling_last: "Dia5 ~10h05: dado natural 14+3=17; loba e filhotes aceitam carinho."
 campaign_time:
   calendar_system: "Asterion, dias relativos; nenhuma era/ano formal estabelecido"
-  day: 33
-  time_of_day: "Dia 33, 06h25"
+  day: 35
+  time_of_day: "Dia 35, 06h05"
   season: "final do outono"
   elapsed_game_time: "Dias 15–23, execução da estrada"
 location:
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[875] JOGADOR — despede-se e vai dormir."
-  last_saved_dm_turn: "[876] MESTRE — descanso longo concluído Dia24 04h00."
+  last_saved_player_turn: "[1085] JOGADOR — jantar e dormir."
+  last_saved_dm_turn: "[1086] MESTRE — descanso longo concluído Dia35 06h00."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -403,3 +403,28 @@ recovery_day33:
   elemental_allies: 6
   xp_audit_pending: true
   current_scene: "Café da manhã; irrigação, drenagem e monitoramento ambiental recomendados."
+
+# Balanço narrativo Dia35; não substitui auditoria de inventário.
+recovery_day35:
+  time: "06h05"
+  active_previous: 1097
+  active_projected: 1209
+  active_reconciliation_pending: true
+  valley_original_active: 364
+  valley_dormant: 0
+  valley_damaged: 96
+  valley_unreachable: 52
+  valley_reinforcements: 56
+  valley_active_total: 420
+  valley_infrastructure_percent: [100,98,100,100,76,91,94,96,100,100,100,96]
+  lower_hydraulic_station: "Sistemas inspecionados operacionais; dois capacetes não recolhidos; terminal de Ssyraeth instalado."
+  valley_council: "Tharandor, Lethárien (cinco dríades; consulta às demais pendente), Ssyraeth; autonomia civil e solicitação de defesa, sem comando militar."
+  mine_administration: "Gharum e Thar'Gorun aceitam autonomia civil; seis elementais aliados, passagem planar operacional."
+  mine_original_active: 384
+  mine_sentinels: 56
+  industrial_last_confirmed: 132
+  hall_service_last_confirmed: 27
+  hall_sentinels_last_confirmed: 26
+  escort_sentinels: 20
+  sealed_paths: ["Baraz-Khaz", "Dun-Khazâr", "Thoradin"]
+  xp_provisional: 3300
