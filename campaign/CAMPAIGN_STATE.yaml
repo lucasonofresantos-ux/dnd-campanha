@@ -3179,3 +3179,21 @@ day51_territorial_consultation_authorized:
   xp_provisional: 3950
   last_saved_turn: 1409
   transcription_commit: "5263eaf590c218e417eb9466405d6d79fe8f9983"
+
+
+day51_provisional_possession_request:
+  time: "13h53"
+  scene: "Intendência do Pouso das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "Intendente"]
+  request: "Eron pede posse provisória até finalização da medição e documentação, prioritariamente Monte Veyra e extensão à serra. Maela registra requerimento de autorização provisória de ocupação e levantamento e reserva administrativa de terras públicas disponíveis, para encaminhamento ao Conselho."
+  legal_scope: "Mecanismo homebrew definido pelo Mestre; depende de aprovação, competência e disponibilidade; eventual reserva pode impedir novas concessões incompatíveis, sem anular direitos anteriores ou usos comuns legítimos e sem substituir escritura definitiva. Não concedida; encaminhamento e resposta pendentes."
+  payment_schedule_gp: {first_certificates: 30, first_expected_day: 56, notices: [30,60], registration_and_licenses: [180,410], purchase: "a definir"}
+  payment_note: "30 PO integram estimativa anterior; nenhum desembolso agora. Saldo Ed de 294 PO permanece sem data fixa. Estimativa administrativa anterior permanece preliminar; valores exatos sujeitos a documentos e competência."
+  funding: "Eron cogita 30000 PO; intendente considera reserva confortável sem garantir teto, preço ou disponibilidade."
+  money: {gold: 29, silver: 3, copper: 8}
+  contract_balance_gp: 294
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3950
+  last_saved_turn: 1411
+  transcription_commit: "b0e9a358e9e5f5c38fe130082e457383cbc41620"
