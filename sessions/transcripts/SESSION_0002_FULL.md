@@ -13243,3 +13243,42 @@ Ed Harren está sentado numa mesa próxima à janela, examinando seus mapas e to
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 156 PO, 7 PP e 2 PC.
+
+
+## [1372] JOGADOR
+
+- um ensopado e uma cerveja vou sentar com o cartografo
+- Bom dia como você está?
+
+## [1373] MESTRE
+
+### Dia 51 — 11h52 | Estalagem de Alda
+
+— Um ensopado e uma cerveja, saindo! — responde Alda.
+
+Ed Harren ergue os olhos dos mapas e abre um sorriso ao reconhecê-lo.
+
+— Eron! Finalmente voltou! Estou muito bem, obrigado. Estas últimas semanas foram bastante produtivas. Consegui mapear alguns cursos de água, trilhas antigas e boa parte dos caminhos comerciais da região.
+
+Ele recolhe alguns pergaminhos para liberar espaço na mesa.
+
+— Estive conversando com um velho lenhador esta manhã. Ele conhece muito bem as matas ao norte, embora tenha uma maneira bastante peculiar de calcular distâncias.
+
+Alda traz uma tigela generosa de ensopado de corço, pão fresco e uma caneca de cerveja. A refeição custa 3 PP e a cerveja, 4 PC.
+
+— E você, Eron? Onde esteve durante todo esse tempo? Andou explorando a serra do Veyra?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 11h52.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo conhecido.
+- **Missões Ativas:** Registro territorial do Veyra, investigação de Marek e transporte da família.
+- **Eventos Cruciais Ocorridos:** Reencontro com Ed Harren.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 156 PO, 7 PP e 2 PC.
+- **Conta do almoço:** 3 PP e 4 PC, pendente de pagamento.
+
+**Nota de auditoria:** A execução Python declarada no turno 1371 não ocorreu. O serviço concluído e seu pagamento permanecem canônicos, sem rerrolagem retroativa. O resultado dos dados anteriormente apresentado não é verificável. Nenhuma rolagem nova neste turno.
