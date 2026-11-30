@@ -858,3 +858,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 09h49 — Ferraria:** Durnak atribui a amostra a Garrick Voss, mercador esperado em alguns dias. Relata antiga pedreira perto de afluente, cerca de dois dias ao norte, onde trabalhadores desobstruíram galeria; origem não confirmada. Pergunta a Eron sobre minas anãs. Auditoria: alegação de Python do turno 1349 não comprovada por execução efetiva; resultado narrativo preservado, sem rerrolagem. Turnos 1350–1351.
+
+
+- **Dia 51, 09h51 — Ferraria:** Eron suspeita de depósito antigo de mithral e pergunta como documentar Veyra e arredores sem dono. Durnak indica Conselho local, autoridade territorial de Avenhar, Iria e cartógrafo; descreve procedimento provável e distingue direitos de mineração e superfície. Pergunta extensão pretendida. Nenhum domínio confirmado, pedido, taxa ou título. Turnos 1352–1353.
