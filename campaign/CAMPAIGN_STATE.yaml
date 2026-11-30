@@ -2247,3 +2247,17 @@ day50_vaeltharion_travel_offer:
   xp_provisional: 3925
   last_saved_turn: 1295
   transcription_commit: "336e40b1238ac76506e74e98d511e9700461b5b7"
+
+
+day50_vaeltharion_paths_question:
+  time: "15h04"
+  scene: "Margem do reservatório de Barak-Zirak"
+  eron_disclosure: "Valdreon fica muito distante; agradece oferta de voo."
+  dragon_claim: "Nunca atravessou os Caminhos; acessa o Vale pelas montanhas; pergunta se as passagens comportam seu tamanho."
+  travel_status: "Nenhuma viagem ou acesso autorizado; dimensões e compatibilidade ainda não verificadas."
+  equipment: "Armas e aljava na relva."
+  combat: false
+  dice_rolled: false
+  xp_provisional: 3925
+  last_saved_turn: 1297
+  transcription_commit: "253f6b5c01c206b4976a5e0cacca8db798b03d23"
