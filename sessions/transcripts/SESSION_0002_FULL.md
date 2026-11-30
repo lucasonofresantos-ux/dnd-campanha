@@ -700,3 +700,75 @@ A voz faz uma pequena pausa.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
 
 Nenhuma rolagem necessária. Avaliação representa o juízo do Sistema Central com base nas informações disponíveis, não uma garantia de sucesso. Estado YAML e lacunas anteriores pendentes.
+
+## [937] JOGADOR
+
+- Sim mas para as reservas precisamos da mina e do vale, mas antes precisava de sentinelas e da capacidade de criar construtors para tocar o lugar, e gostei da ideia faça essas unidades especializadas e mande 10 sentinelas para a porta da mina me esperar lá
+
+Vou para frente do caminho da mina
+
+## [938] MESTRE
+
+— Sua justificativa é coerente, Guardião. Khaz-Vardun fornece capacidade industrial, Karak-Mith fornece matérias-primas e Barak-Zirak, o Caminho do Vale, historicamente garantia o abastecimento alimentar.
+
+— Encaminharei a ordem de desenvolvimento das unidades especializadas à Oficina.
+
+## Novas unidades especializadas
+
+| Especialidade | Função |
+|---|---|
+| Engenharia rúnica | Diagnosticar e reparar circuitos e mecanismos encantados. |
+| Engenharia estrutural | Avaliar estruturas, realizar reparações complexas e reforçar galerias. |
+| Engenharia industrial | Calibrar máquinas e recuperar linhas de fabricação. |
+| Engenharia elemental | Monitorar e manter mecanismos de contenção elemental. |
+
+— Os projetos existentes serão avaliados e adaptados. A capacidade dessas unidades deverá ser validada antes de sua utilização em serviços críticos.
+
+## Dia 29 — 07h00 | Caminho de Karak-Mith
+
+Ao chegar diante da porta da Mina, você encontra dez sentinelas provenientes de Khaz-Vardun, organizadas em duas fileiras de cinco.
+
+Seus corpos de metal possuem inscrições rúnicas e placas articuladas de proteção. A unidade à frente inclina a cabeça.
+
+— Destacamento de segurança apresentado, Guardião. Dez unidades operacionais. Aguardamos suas instruções.
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 170" width="100%">
+    <rect x="100" y="5" width="140" height="35" rx="4" fill="#87745a" stroke="#b8a17b"/>
+    <text x="170" y="27" textAnchor="middle" fill="#fff" fontSize="12">KARAK-MITH</text>
+    {#each [0,1] as side}
+      {#each [0,1,2,3,4] as i}
+        <g transform={`translate(${side===0?65:275},${45+i*24})`}>
+          <path d="M-9,-9 L9,-9 L9,2 Q0,15 -9,2 Z" fill="#82765f" stroke="#c5ad78" strokeWidth="1.5"/>
+          <text y="2" textAnchor="middle" fontSize="8" fill="#fff">{side*5+i+1}</text>
+        </g>
+      {/each}
+    {/each}
+    <circle cx="170" cy="143" r="10" fill="#368568"/>
+    <text x="170" y="123" textAnchor="middle" fontSize="11" fill="currentColor">Eron</text>
+  </svg>
+  <caption>Posicionamento atual do destacamento diante da porta selada.</caption>
+  <divider/>
+  | Destacamento | Sentinelas |
+  |---|---:|
+  | Khaz-Vardun | 38 |
+  | Salão — destacamento da Mina | 10 |
+  | Karak-Mith — efetivo local operacional | 12 |
+</box>
+
+O Sistema Central manifesta-se:
+
+— Comunicação administrativa com Karak-Mith estável. Os protocolos de contenção permanecem ativos. Nenhuma travessia foi autorizada.
+
+— Estamos preparados, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos, diante de Karak-Mith, Dia 29, 07h00.
+- **NPCs Presentes e Relação:** Sistema Central e dez sentinelas, subordinados ao Guardião.
+- **Linha de Missão Ativa:** Avaliação de Karak-Mith e desenvolvimento de construtos especializados.
+- **Eventos Cruciais Ocorridos:** Dez sentinelas transferidas de Khaz-Vardun ao Salão; quatro especializações encomendadas; Mina permanece selada.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.250/2.700 XP | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Especializações e tempo de deslocamento adjudicados pelo Mestre; projetos ainda não validados, nenhuma unidade nova contabilizada. Estado YAML e lacunas anteriores pendentes.
