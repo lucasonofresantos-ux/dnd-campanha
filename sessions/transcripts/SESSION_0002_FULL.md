@@ -1681,3 +1681,53 @@ Gharum volta a dirigir-se a você:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
 
 Nenhuma rolagem necessária. A autorização foi interpretada como abertura da porta de acesso, não desativação da contenção da fenda. Relato sobre Thar'Gorun ainda não corroborado. Estado YAML e auditoria anterior pendentes.
+
+## [969] JOGADOR
+
+- Não vou mentir, não faço ideia do que está falando mas talvez o sistema saiba como restaurar a passagem e conheça dos mecanismo que os antigos construíram ao redor, e fico feliz que não queira me atacar e muito feliz, tudo que quero é evitar o conflito
+- \- sistema sabe do que ele está falando?
+
+## [970] MESTRE
+
+Gharum inclina ligeiramente a cabeça.
+
+— Prefiro sua ignorância sincera às promessas vazias daqueles que afirmam conhecer tudo, Eron River. Se deseja evitar o conflito, temos um objetivo em comum.
+
+O Sistema Administrativo responde em anão:
+
+— Afirmativo, Guardião. Localizei os projetos originais da instalação de estabilização planar. Os antigos anões não criaram a fenda elemental. Construíram mecanismos ao seu redor para controlar as oscilações e permitir travessias seguras entre os planos.
+
+## Instalação de estabilização planar
+
+| Componente | Função | Estado conhecido |
+|---|---|---|
+| Quatro pilares rúnicos | Estabilizar a passagem planar | Inspeção necessária |
+| Núcleo de ressonância | Sincronizar as energias dos dois planos | Sem comunicação |
+| Reguladores energéticos | Controlar o fluxo de energia | Diagnóstico incompleto |
+| Anel de travessia | Permitir a passagem entre os planos | Inoperante |
+| Barreira de contenção | Impedir a expansão descontrolada da fenda | Operacional |
+
+— Possuímos os projetos técnicos necessários para tentar restaurar a instalação. Entretanto, precisamos inspecionar fisicamente seus componentes antes de determinar a viabilidade dos reparos.
+
+— Existe ainda um registro interessante, Guardião. Os antigos procedimentos de estabilização previam a participação de um elemental voluntário, capaz de auxiliar na sincronização das energias do Plano da Terra.
+
+Ao ouvir a tradução, Gharum ergue a cabeça.
+
+— Eu me lembro disso. Auxiliei os anões algumas vezes. Se os mecanismos ainda existem, posso ajudá-lo novamente.
+
+— Mas Thar'Gorun permanece junto à passagem. Teremos de encontrar uma maneira de fazê-lo compreender nossas intenções.
+
+O Sistema acrescenta:
+
+— A restauração poderá beneficiar tanto Karak-Mith quanto os elementais. Considero a solução diplomática tecnicamente viável, embora ainda não possamos garantir seu sucesso.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Limiar da Galeria A, Karak-Mith, Dia 31, 21h30.
+- **NPCs Presentes e Relação:** Gharum, disposto a colaborar; dez sentinelas, dois engenheiros elementais e Sistema Administrativo, cooperativos.
+- **Linha de Missão Ativa:** Restaurar a passagem planar e evitar o conflito com os elementais.
+- **Eventos Cruciais Ocorridos:** Projetos de estabilização identificados; Gharum ofereceu auxílio voluntário; inspeção física ainda necessária.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.750 XP provisórios; evolução pendente.
+
+Nenhuma rolagem necessária. Mecanismos planares são elementos homebrew adjudicados pelo Mestre. Estado YAML e auditoria anterior pendentes.
