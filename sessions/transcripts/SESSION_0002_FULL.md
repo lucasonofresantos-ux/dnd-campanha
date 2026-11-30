@@ -14555,3 +14555,37 @@ As duas cervejas custam 8 PC ao todo. A saída ainda não aconteceu.
 - **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
 
 Retomada da cena já registrada, sem avançar o relógio. Nenhuma rolagem nova.
+
+
+## [1430] JOGADOR
+
+- A isso e que de tudo certo
+- Alda não vou pegar um quarto hoje tenho que dá uma saída mas aqui o pagamento das duas cervejas e mais duas
+
+## [1431] MESTRE
+
+### Dia 51 — 18h15 | Estalagem de Alda
+
+— Que dê tudo certo! — responde Ed, brindando.
+
+Alda recolhe as moedas e retorna com duas canecas cheias de cerveja.
+
+— Está bem, Eron. Mas tome cuidado andando por aí depois de escurecer. Amanhã teremos pão fresco e café desde cedo, caso apareça.
+
+Ed toma um gole e sorri.
+
+— Quando terminarmos esse levantamento, quero conhecer toda aquela serra. Será um dos maiores trabalhos cartográficos que já fiz.
+
+**Pagamento:** quatro cervejas, 16 PC (1 PP e 6 PC).
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 51, 18h15.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed Harren — cartógrafo contratado.
+- **Linha de Missão Ativa:** Regularização territorial da serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Quatro cervejas pagas; nenhuma hospedagem contratada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Patrimônio pessoal:** 29 PO, 2 PP e 2 PC.
+- **Compromissos do Dia 52:** Harlan às 6h; Intendência a partir das 8h.
