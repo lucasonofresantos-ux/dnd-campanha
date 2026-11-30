@@ -11418,3 +11418,42 @@ A celebração prossegue à margem do reservatório.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Retirados dos estoques para a celebração: 5 L de cerveja, 1 L de vinho, 2 kg de peixe, 2 kg de carne, 1 kg de pão, 500 g de queijo e 1 kg de frutas. Saldo consolidado pendente de conciliação. Refeição das 15h00 servida, consumo ainda não confirmado. Armas e aljava continuam na relva. Nenhuma rolagem necessária.
+
+
+## [1294] JOGADOR
+
+- E digo o mesmo se precisar de algo não exite em nos procurar, e é bem vindo sempre que quiser. E obrigado pelas demonstrações, foi incrível ver um sopro e voar, e o pior que nem contar eu posso se não vão me chamar de mentiroso kkkkkkkkkkkk
+
+## [1295] MESTRE
+
+### Dia 50 — 15h02 | Barak-Zirak
+
+Vaeltharion solta uma gargalhada grave, fazendo vibrar o ar ao redor da mesa.
+
+— Ora, Eron, imagine se contasse também que bebeu cerveja com um dragão, dois elementais da terra, um ente, uma dríade e uma serpente gigantesca! Provavelmente perguntariam quanto você bebeu antes de inventar essa história!
+
+Lethárien cai na gargalhada, enquanto Tharandor balança lentamente a cabeça, divertido.
+
+— Poderia contar ao seu pai — sugere Gharum.
+
+O Sistema Central intervém:
+
+— Guardião, posso emitir um relatório oficial certificando o voo e a demonstração do sopro elemental. Entretanto, considerando a necessidade de preservar o sigilo de Thûn-Khazad, sua utilidade seria bastante limitada.
+
+Vaeltharion acomoda-se novamente na relva.
+
+— Mas diga-me, meu amigo, quando pretende sair daqui para procurar sua família? Pelo que me contou, deve ter muita coisa para conversar com eles. E, caso precise percorrer uma grande distância, agora conhece alguém que não depende de estradas.
+
+O dragão inclina a cabeça, exibindo um sorriso entre suas enormes presas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 15h02.
+- **NPCs Presentes e Relação:** Vaeltharion, Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e aliados. Sistema Central e escolta recuada.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad, fortalecimento das alianças e futura reunião familiar.
+- **Eventos Cruciais Ocorridos:** Reafirmação da amizade e do auxílio mútuo; Vaeltharion sugere a possibilidade de transporte aéreo.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Nenhuma rolagem necessária. Armas e aljava permanecem na relva. Refeição das 15h00 servida, consumo ainda não confirmado.
