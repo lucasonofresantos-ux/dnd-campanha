@@ -2816,3 +2816,17 @@ day51_durnak_six_territories_disclosure:
   xp_provisional: 3950
   last_saved_turn: 1365
   transcription_commit: "6efbcc579669fd2d1e143e82769d40f3460f2b48"
+
+
+day51_durnak_land_records_authorized:
+  time: "10h01"
+  scene: "Ferraria de Durnak"
+  objective: "Proteger toda a serra do Veyra contra descobertas e exploração indevidas; Eron esclarece que o depósito em si não o preocupa."
+  durnak: "Autorizado a investigar discretamente registros territoriais, proprietários, terras disponíveis, autoridade competente e direitos minerais de terceiros. Compromete-se a preservar o sigilo do Salão e da ligação de Eron com a montanha."
+  status: "Diligência autorizada, resultados ainda inexistentes; nenhuma aquisição, taxa ou concessão. Durnak propõe retomar trabalho na ferraria; oferta de 3 PO ainda não aceita."
+  combat: false
+  dice_rolled: false
+  money: {gold: 153, silver: 7, copper: 2}
+  xp_provisional: 3950
+  last_saved_turn: 1367
+  transcription_commit: "0ae800c111cfc9e6cea91034e36c429c0822433a"
