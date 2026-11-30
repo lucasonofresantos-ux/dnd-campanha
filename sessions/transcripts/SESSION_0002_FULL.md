@@ -3270,3 +3270,40 @@ Tharandor volta a falar:
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Condições propostas pelos NPCs e horário adjudicados pelo Mestre. Atualização do YAML e auditorias anteriores pendentes.
+
+## [1031] JOGADOR
+
+- Então temos um acordo já pretendia fazer isso mesmo, só uma coisa as vezes vou precisar caçar, afinal ninguém sabe desse lugar e minha desculpa é que estou caçando, tenho medo que descubram e tentem fazer algo, afinal este lugar é magnífico, preciso de corço, lebre ou lobo que são comuns no Veyra se vocês aceitarem. Oque descobri é (aqui conto oque sei sobre o desaparecimento e do funcionamento e do que era antes), se disser que sei mais do que isso é mentira
+
+## [1032] MESTRE
+
+Tharandor ouve atentamente seu relato, sem interrompê-lo. Os outros dois entes aproximam-se quando você menciona os acontecimentos de Karak-Mith e o testemunho dos elementais sobre a Grande Ruptura.
+
+— Quanto à caça, não temos objeções. Os lobos caçam os corços, as raposas caçam as lebres. Você também precisa se alimentar. Não exigimos que deixe de caçar para viver entre nós. Pedimos apenas que não extermine populações nem mate por desperdício. Tenha especial cuidado com os lobos, pois ajudam a controlar a população de herbívoros.
+
+Lethárien acrescenta:
+
+— Podemos inclusive indicar boas regiões de caça, longe das árvores vinculadas às minhas irmãs.
+
+Tharandor permanece pensativo por alguns instantes.
+
+— Quanto ao desaparecimento dos anões, seu relato esclarece algumas coisas, mas também levanta outras questões. Naquela época, lembro-me de que os trabalhadores abandonaram os campos e retornaram às instalações de pedra. A princípio, pensei que fosse uma medida temporária. Mas nunca retornaram.
+
+O ente olha na direção das antigas áreas agrícolas.
+
+— Não sabemos o que aconteceu nos outros Caminhos. Ficamos isolados aqui, assim como os elementais ficaram isolados em Karak-Mith.
+
+Ele estende uma de suas enormes mãos de madeira em sua direção.
+
+— Temos um acordo, Eron River, Guardião dos Seis Caminhos. Enquanto respeitar a vida deste Vale, encontrará amigos entre nós. E quanto ao seu receio de que outros descubram este lugar, não temos interesse em revelar sua existência a estranhos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Floresta setentrional de Barak-Zirak, Dia 34, aproximadamente 12h20.
+- **NPCs Presentes e Relação:** Lethárien e os três entes, aliados voluntários; vinte sentinelas.
+- **Linha de Missão Ativa:** Recuperação sustentável de Barak-Zirak e investigação do desaparecimento dos anões.
+- **Eventos Cruciais Ocorridos:** Acordo com os entes firmado; caça responsável aceita; testemunho sobre o abandono dos campos; compromisso de discrição.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Presença e abundância das espécies de caça ainda não verificadas. Testemunho de Tharandor e horário adjudicados pelo Mestre. Auditoria de XP pendente.
