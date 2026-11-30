@@ -4355,3 +4355,113 @@ Enquanto observa a entrada, você ouve um ruído metálico abafado vindo do inte
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Aguardando rolagens. Deslocamento, características locais e auxílio técnico adjudicados pelo Mestre. Estado YAML, log de dados e auditoria de XP pendentes.
+
+
+## [1077] JOGADOR
+
+Pode rolar oque precisar e usar oque precisar até ter sucesso
+
+## [1078] MESTRE
+
+## Dia 34 — 17h00 às 17h20 | Estação Inferior
+
+<card gap={2}>
+  <row align="center">
+    <box flex={1} gap=0>
+      **Percepção + Orientação**
+      <caption>1d20 [11] + 7 + 1d4 [1]</caption>
+    </box>
+    <title size="2xl" color="success">19</title>
+  </row>
+  <divider/>
+  <row align="center">
+    <box flex={1} gap=0>
+      **Investigação com vantagem + Orientação**
+      <caption>2d20 [4, 15] → 15 + 6 + 1d4 [1]</caption>
+    </box>
+    <title size="2xl" color="success">22</title>
+  </row>
+</card>
+
+Você identifica que as vibrações se repetem em intervalos regulares. Não parecem passos ou movimentos de uma criatura, mas o funcionamento de algum mecanismo pesado.
+
+Ao examinar a caixa de manutenção, encontra três circuitos independentes:
+
+- Alimentação energética da estação.
+- Controle de acesso.
+- Monitoramento da pressão hidráulica.
+
+O circuito de acesso está interrompido, mas o de monitoramento ainda apresenta sinais intermitentes de atividade.
+
+— Guardião, existe atividade mecânica residual no interior. Recomendo restabelecer primeiro o monitoramento, antes de energizar os demais sistemas.
+
+## Restabelecimento do monitoramento
+
+<card gap={2}>
+  <row align="center">
+    <box flex={1} gap=0>
+      **Inteligência (Ferramentas de Funileiro)**
+      <caption>2d20 [1, 8] → 8 + 6 + 1d4 [2]</caption>
+    </box>
+    <title size="2xl" color="success">16</title>
+  </row>
+  <caption>CD 16 — Sucesso.</caption>
+</card>
+
+Após limpar os contatos e restabelecer a continuidade dos condutores, o terminal começa a emitir uma tênue luz azul.
+
+— Monitoramento recuperado, Guardião. Recebendo informações.
+
+| Sistema | Situação |
+|---|---|
+| Pressão hidráulica | Estável |
+| Galeria de acesso | Não inundada |
+| Câmara inferior | Pressurizada |
+| Controle das comportas | Parcialmente funcional |
+| Comunicação interna | Interrompida |
+| Alimentação principal | Inativa |
+
+— Identifiquei um mecanismo de compensação de pressão ainda em funcionamento. É uma provável origem das vibrações.
+
+## Recuperação do acesso
+
+A primeira tentativa de restaurar o circuito da porta não funciona. Um componente interno apresenta sinais de deterioração mais profunda.
+
+<card gap={2}>
+  <row align="center">
+    <box flex={1} gap=0>
+      **Primeira tentativa — Funileiro**
+      <caption>2d20 [1, 3] → 3 + 6 + 1d4 [1]</caption>
+    </box>
+    <title color="danger" size="xl">10</title>
+  </row>
+  <caption>CD 16 — Falha.</caption>
+  <divider/>
+  <row align="center">
+    <box flex={1} gap=0>
+      **Segunda tentativa — Funileiro**
+      <caption>2d20 [6, 9] → 9 + 6 + 1d4 [4]</caption>
+    </box>
+    <title color="success" size="xl">19</title>
+  </row>
+  <caption>CD 16 — Sucesso, após isolar o componente deteriorado e utilizar o circuito auxiliar.</caption>
+</card>
+
+## Dia 34 — 18h05
+
+A porta finalmente se abre, revelando uma galeria descendente. O ar é frio e úmido. Após a abertura, a iluminação de emergência acende parcialmente, revelando degraus de pedra e tubulações de bronze que acompanham as paredes.
+
+Mais abaixo, você consegue distinguir uma segunda porta estanque e uma antiga sala de manutenção, acessível pela galeria.
+
+— Guardião, o acesso está recuperado. Podemos prosseguir sem mergulhar. Contudo, ainda não recomendo abrir a segunda porta antes de verificar a diferença de pressão entre as câmaras.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada da Estação Inferior de Regulação Hidráulica, Dia 34, 18h05.
+- **NPCs Presentes e Relação:** Sistema Administrativo e vinte sentinelas, cooperativos.
+- **Linha de Missão Ativa:** Exploração e recuperação da estação submersa.
+- **Eventos Cruciais Ocorridos:** Monitoramento recuperado; acesso terrestre aberto; segunda porta estanque permanece fechada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios. Nenhum espaço de magia consumido.
+
+Dez expressões executadas em Python com secrets.randbelow. Cópia local do código consultado executada, mas hash diferente do original no GitHub; não houve verificação de identidade exata. CDs, duração, auxílio técnico e consequências definidos pelo Mestre. Log de dados atualizado; estado YAML e auditoria de XP pendentes.
