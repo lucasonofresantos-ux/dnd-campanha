@@ -11377,3 +11377,44 @@ Suas armas e sua aljava permanecem onde você as deixou, junto ao reservatório.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
 
 Próxima refeição: **15h00**. Nenhuma rolagem necessária. Armas ainda não recolhidas.
+
+
+## [1292] JOGADOR
+
+- Um brinde a isso e sistema pode trazer mais cerveja vinho e comida vamos comemorar mais uma amizade e um aliado!
+
+## [1293] MESTRE
+
+## Dia 50 — 15h00 | Barak-Zirak
+
+— Providenciarei, Guardião. Aproveitarei para servir sua refeição das quinze horas.
+
+Os construtos retornam com outro pequeno barril de cerveja, uma jarra de vinho, peixe, carne assada, pão, queijo e frutas. O aroma da comida mistura-se à brisa fresca do reservatório.
+
+Lethárien ergue sua taça.
+
+— À amizade entre povos tão diferentes!
+
+— E à paciência do Sistema! — acrescenta Gharum, provocando outra rodada de gargalhadas.
+
+Vaeltharion aproxima o focinho do barril.
+
+— Aos Seis Caminhos e àqueles que escolheram a amizade em vez da guerra. Eron, considere-me um amigo destas terras. Se algum dia precisarem de minha ajuda, venham procurar-me.
+
+Tharandor bate suavemente uma das mãos contra o chão, em aprovação, enquanto Ssyraeth agita a ponta da cauda na água.
+
+— Saúde, meus amigos! — exclama Thar'Gorun.
+
+A celebração prossegue à margem do reservatório.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório, Dia 50, 15h00.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien, Ssyraeth e Vaeltharion, amigos e aliados; Sistema Central e escolta recuada.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad e fortalecimento das alianças.
+- **Eventos Cruciais Ocorridos:** Celebração da amizade com Vaeltharion; compromisso verbal de auxílio mútuo, sem obrigação militar formal.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.925 XP provisórios.
+
+Retirados dos estoques para a celebração: 5 L de cerveja, 1 L de vinho, 2 kg de peixe, 2 kg de carne, 1 kg de pão, 500 g de queijo e 1 kg de frutas. Saldo consolidado pendente de conciliação. Refeição das 15h00 servida, consumo ainda não confirmado. Armas e aljava continuam na relva. Nenhuma rolagem necessária.
