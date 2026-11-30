@@ -12936,3 +12936,44 @@ O anão estreita os olhos.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 - **Experiência:** 3.950/6.500 XP provisórios.
 - **Patrimônio:** 153 PO, 7 PP e 2 PC.
+
+
+## [1358] JOGADOR
+
+- não são histórias meu amigo eu achei e te garanto as histórias não chegam nem aos pés do lugar e das maravilhas
+
+## [1359] MESTRE
+
+### Dia 51 — 09h56 | Sala reservada da ferraria
+
+Durnak permanece imóvel. Seus olhos percorrem seu rosto, procurando algum sinal de brincadeira. O silêncio se prolonga até que o anão finalmente murmura:
+
+— Pelas fornalhas eternas...
+
+Ele se levanta, dá dois passos pela sala e passa as mãos pela barba.
+
+— Vinte e sete dias... Você não estava simplesmente caçando, estava?
+
+Volta a se sentar, aproximando o banco do seu.
+
+— Eron, meu avô morreu acreditando que aquelas histórias eram apenas uma lembrança distorcida da grandeza do nosso povo. Passei a infância imaginando como seria aquela forja.
+
+Sua voz fica mais baixa.
+
+— Você encontrou o salão? Os seis caminhos? Ainda existem registros? Ferramentas? Algum dos nossos?
+
+Durnak respira profundamente, tentando conter a enxurrada de perguntas.
+
+— Desculpe, meu amigo. Conte desde o começo. Temos tempo. Que se danem as dobradiças por enquanto.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada da ferraria de Durnak, Dia 51, 09h56.
+- **NPCs Presentes e Relação:** Durnak — amigo, sob juramento de confidencialidade.
+- **Linha de Missão Ativa:** Aquisição territorial da serra do Veyra e investigação de Marek.
+- **Eventos Cruciais Ocorridos:** Eron revelou a Durnak que encontrou o lugar das antigas lendas anãs. Detalhes da infraestrutura e da autoridade do Guardião ainda não revelados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio:** 153 PO, 7 PP e 2 PC.
