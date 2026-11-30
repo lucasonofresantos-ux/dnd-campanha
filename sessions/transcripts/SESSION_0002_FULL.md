@@ -2893,3 +2893,73 @@ Resultado: sucesso.
 - Condições do Jogador: 39/39 PV, CA 16, 3.300 XP provisórios, descanso longo concluído.
 
 Rolagem efetivamente executada em Python com secrets.randbelow diretamente, sem execução do arquivo original. Duração e reparação adjudicadas pelo Mestre. Balanço noturno ainda não apresentado; auditoria e YAML pendentes.
+
+## [1013] JOGADOR
+
+- Vocês podem fazer estes sem mim? Qualquer coisa traga mais construtora de Khaz-Vardun e onde tinha achado os lugares pomar, criaturas grandes e aquática grande, pode me relembrar?
+
+## [1014] MESTRE
+
+— Sim, Guardião. A recuperação das instalações pecuárias e de processamento de alimentos pode ser conduzida autonomamente pelos engenheiros. Solicitarei reforços de Khaz-Vardun caso sejam necessários, sem comprometer as linhas de fabricação prioritárias.
+
+— Quanto às três regiões, apresentarei novamente os registros ambientais.
+
+## Barak-Zirak — Regiões de interesse
+
+<card gap={3}>
+  <svg viewBox="0 0 340 310" width="100%">
+    <rect width="340" height="310" rx="10" fill="#e5e9d7"/>
+    <path d="M10 85 L38 20 L65 62 L103 8 L144 65 L179 12 L215 63 L255 15 L287 60 L330 20 L340 0 H0Z" fill="#899184"/>
+    <path d="M0 82 L35 118 L12 163 L39 210 L0 280Z M340 65 L309 105 L332 161 L306 220 L340 290Z" fill="#9da697"/>
+    {#each Array.from({length:24},(_,i)=>({x:65+(i%8)*27,y:54+Math.floor(i/8)*17})) as t}
+      <path d={`M${t.x} ${t.y-10} l-8 17 h16Z`} fill="#456b4b"/>
+    {/each}
+    <path d="M163 92 Q110 124 153 152 Q190 178 149 220 T156 310" stroke="#74a9c4" strokeWidth="11" fill="none"/>
+    <ellipse cx="158" cy="154" rx="54" ry="32" fill="#78afc6" stroke="#548ba6"/>
+    {#each Array.from({length:12},(_,i)=>({x:242+i%4*16,y:122+Math.floor(i/4)*20})) as t}
+      <circle cx={t.x} cy={t.y} r="7" fill="#78954c"/>
+    {/each}
+    <path d="M55 195 H112 V240 H55Z M205 214 H284 V252 H205Z" fill="#c9b987" stroke="#a99a6c"/>
+    {#each [201,210,219,228,237] as y}
+      <path d={`M58 ${y} H109`} stroke="#a99a6c"/>
+    {/each}
+    <rect x="131" y="262" width="55" height="26" rx="3" fill="#747b79"/>
+    <path d="M158 262 V205 M158 205 L110 195 M158 205 L205 214" stroke="#a59b86" strokeWidth="4" strokeDasharray="5 4" fill="none"/>
+    {#each [{x:166,y:67,n:"1"},{x:270,y:158,n:"2"},{x:158,y:154,n:"3"}] as p}
+      <circle cx={p.x} cy={p.y} r="12" fill="#925b32" stroke="#fff" strokeWidth="2"/>
+      <text x={p.x} y={p.y+4} fontSize="12" fontWeight="bold" fill="white" textAnchor="middle">{p.n}</text>
+    {/each}
+    <text x="170" y="105" textAnchor="middle" fontSize="10" fill="#344c36">Floresta setentrional</text>
+    <text x="270" y="110" textAnchor="middle" fontSize="10" fill="#344c36">Pomar oriental</text>
+    <text x="158" y="196" textAnchor="middle" fontSize="10" fill="#34566e">Reservatório</text>
+    <text x="158" y="301" textAnchor="middle" fontSize="10" fill="#444">Estação administrativa</text>
+    <path d="M23 38 V13 L18 23 M23 13 L28 23" stroke="#36463b" strokeWidth="1.8" fill="none"/>
+    <text x="23" y="10" textAnchor="middle" fontSize="10" fill="#36463b">N</text>
+  </svg>
+  <caption>Esquema territorial preliminar, sem escala.</caption>
+  <divider/>
+  **1. Floresta setentrional**
+
+  Criaturas terrestres de grande porte. Espécie, quantidade e comportamento ainda desconhecidos.
+  <divider/>
+  **2. Antigo pomar oriental**
+
+  Criaturas aparentemente humanoides movimentando-se entre as árvores. Não sabemos se possuem inteligência, organização social ou linguagem.
+  <divider/>
+  **3. Reservatório central**
+
+  Uma criatura aquática de dimensões superiores às registradas nos antigos arquivos. Espécie e comportamento desconhecidos.
+</card>
+
+— Nenhuma dessas criaturas foi confirmada como hostil. Continuamos apenas observando, conforme suas ordens.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estação de transporte de Barak-Zirak, Dia 34, 10h20.
+- **NPCs Presentes e Relação:** Sistema Administrativo, engenheiros e escolta, cooperativos.
+- **Linha de Missão Ativa:** Recuperação do Vale e investigação das três regiões.
+- **Eventos Cruciais Ocorridos:** Reparos pecuários e alimentares delegados; reforços adicionais autorizados se necessários; regiões preservadas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem neste turno. Mapa esquemático ilustrativo, não levantamento preciso. Estado YAML e auditorias anteriores pendentes, incluindo comprovação das rolagens anteriores.
