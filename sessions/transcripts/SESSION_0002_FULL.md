@@ -1297,3 +1297,71 @@ O Sistema Central inicia a apresentação dos relatórios enquanto você come.
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.500/2.700 XP provisórios | 136 PO, 4 PP e 2 PC. Descanso longo concluído.
 
 Nenhuma rolagem nova. Produção, estoques e recuperação adjudicados pelo Mestre como desenvolvimento do cenário homebrew; consumo industrial ainda não quantificado. A execução Python alegada no Dia 30 não tem confirmação verificável. Transcrição anterior e estado YAML pendentes.
+
+## [953–954] PENDÊNCIA
+
+Transcrição literal do turno de recuperação Dia 31 pendente. Resultados alegados no commit 9a1acd0 não possuem execução Python confirmada no histórico disponível. XP permanece provisório.
+
+## [955] JOGADOR
+
+- pode iniciar a extração e oque tem nas galerias profundas identificaram alguma coisa lá?
+
+## [956] MESTRE
+
+— Autorização recebida, Guardião. Iniciaremos a extração mineral nos setores certificados, mantendo o abastecimento contínuo de Khaz-Vardun. As galerias profundas permanecerão interditadas.
+
+## Dia 31 — 18h25 | Karak-Mith
+
+— Quanto às galerias profundas, a recuperação dos arquivos técnicos permitiu identificar parte das ocorrências registradas durante o isolamento.
+
+O Sistema Administrativo apresenta os últimos registros disponíveis.
+
+| Ocorrência | Informação recuperada |
+|---|---|
+| Atividade elemental | Oscilações provenientes da fenda do Plano Elemental da Terra. |
+| Entidades | Silhuetas móveis de composição aparentemente mineral. |
+| Danos estruturais | Desmoronamentos localizados em três galerias. |
+| Construtos desaparecidos | 48 unidades perderam comunicação nos setores profundos. |
+| Contenção | Barreiras restauradas e atualmente operacionais. |
+| Presença biológica | Não confirmada. |
+
+— Alguns registros descrevem entidades capazes de atravessar rocha sólida. Outros indicam movimentações de grandes massas minerais sem intervenção dos equipamentos de extração.
+
+— Essas características são compatíveis com elementais da terra, mas não possuímos confirmação da espécie, quantidade ou comportamento atual dessas criaturas.
+
+## Últimas posições dos construtos
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 280" width="100%">
+    <rect x="85" y="8" width="170" height="37" rx="5" fill="#368568" fillOpacity=".2" stroke="#368568"/>
+    <text x="170" y="30" textAnchor="middle" fill="currentColor" fontSize="12">Setor intermediário</text>
+    <path d="M170 45 V65" stroke="currentColor" strokeWidth="3"/>
+    <rect x="55" y="65" width="230" height="28" rx="4" fill="#ad854c"/>
+    <text x="170" y="83" textAnchor="middle" fill="#fff" fontSize="11">BARREIRA DE CONTENÇÃO</text>
+    <path d="M170 93 V118 M55 118 H285 M55 118 V140 M170 118 V140 M285 118 V140" stroke="currentColor" strokeWidth="2" fill="none"/>
+    {#each [{x:5,n:"Galeria A",v:"18 unidades"},{x:120,n:"Galeria B",v:"22 unidades"},{x:235,n:"Galeria C",v:"8 unidades"}] as r}
+      <rect x={r.x} y="140" width="100" height="58" rx="5" fill="#bd9341" fillOpacity=".12" stroke="#bd9341"/>
+      <text x={r.x+50} y="161" textAnchor="middle" fontSize="12" fill="currentColor">{r.n}</text>
+      <text x={r.x+50} y="181" textAnchor="middle" fontSize="11" fill="currentColor">{r.v}</text>
+    {/each}
+    <path d="M55 198 V215 H285 V198 M170 198 V232" stroke="#b85a48" strokeDasharray="5 4" strokeWidth="2" fill="none"/>
+    <rect x="75" y="232" width="190" height="37" rx="5" fill="#b85a48" fillOpacity=".18" stroke="#b85a48"/>
+    <text x="170" y="254" textAnchor="middle" fill="currentColor" fontSize="12">Fenda elemental</text>
+  </svg>
+  <caption>Esquema baseado nos últimos registros disponíveis. Não representa posições atuais confirmadas.</caption>
+</box>
+
+— Guardião, existe uma possibilidade de restabelecer o monitoramento utilizando os terminais de inspeção próximos à barreira. Isso nos permitiria investigar as galerias sem necessariamente abrir a contenção.
+
+— Recomendo levar as duas unidades de engenharia elemental e seu destacamento de dez sentinelas para essa avaliação.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, setor de manutenção, Dia 31, 18h25.
+- **NPCs Presentes e Relação:** Sistema Administrativo, especialistas e sentinelas, cooperativos.
+- **Linha de Missão Ativa:** Investigação das galerias profundas e localização dos 48 construtos.
+- **Eventos Cruciais Ocorridos:** Extração autorizada nos setores certificados; registros de possíveis elementais recuperados; contenção mantida.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.650/2.700 XP provisórios | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem nova. Registros e esquema adjudicados pelo Mestre; identificação das entidades não confirmada. Estado YAML e auditoria de rolagens anteriores pendentes.
