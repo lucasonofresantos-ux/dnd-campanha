@@ -3875,3 +3875,44 @@ Ssyraeth aproxima sua cabeça um pouco mais.
 - **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
 
 Nenhuma rolagem necessária. Terminal ainda não instalado; organização do conselho apresentada como proposta operacional, aguardando formalização. Tradução ainda aproximada. YAML, log de dados e auditoria de XP pendentes.
+
+
+## [1057] JOGADOR
+
+- Sistema aceito se eles aceitarem
+- É o mínimo vocês mantiveram este lugar e duvido que alguém cuide melhor que vocês e oque precisar o sistema te explica vai instalar um terminal próximo a água. E você pode me permitir respirar em baixo da água ou algo assim?
+
+## [1058] MESTRE
+
+— Ordem recebida, Guardião. Consultarei Tharandor e as demais dríades sobre a composição do conselho. Também encaminharei uma equipe de construtos para instalar o terminal de comunicação, em localização escolhida por Ssyraeth.
+
+A serpente abaixa a cabeça até ficar quase na altura dos seus olhos.
+
+— Agradeço sua confiança, Eron. Cuidarei destas águas.
+
+Ao ouvir sua pergunta sobre respirar debaixo da água, Ssyraeth permanece pensativa.
+
+— Não sei conceder a você aquilo que meu corpo faz naturalmente. Posso nadar durante muito tempo nas profundezas, mas nunca concedi essa capacidade a outra criatura.
+
+Lethárien intervém:
+
+— Existem magias que permitem aos habitantes da superfície respirar debaixo da água. Talvez os antigos anões possuíssem algum recurso semelhante.
+
+**Sistema Administrativo:**
+
+— Guardião, recomendo consultar os registros de equipamentos e artefatos destinados à manutenção subaquática. Também procurarei referências a um acesso terrestre à instalação mencionada por Ssyraeth.
+
+A serpente movimenta suavemente a cauda.
+
+— Posso examinar a construção por fora e procurar outras entradas para você. Não gostaria que meu novo amigo morresse afogado no primeiro dia de nossa amizade.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Reservatório central de Barak-Zirak, Dia 34, 13h35.
+- **NPCs Presentes e Relação:** Ssyraeth e Lethárien (aliadas); vinte sentinelas a cem metros.
+- **Linha de Missão Ativa:** Formalização do conselho e investigação da instalação submersa.
+- **Eventos Cruciais Ocorridos:** Instalação do terminal autorizada; conselho condicionado à concordância dos representantes; Ssyraeth oferece reconhecimento subaquático.
+- **Condições do Jogador:** 39/39 PV | CA 16 | 3.300 XP provisórios.
+
+Nenhuma rolagem necessária. Ssyraeth não conhece meios de conceder respiração aquática; nenhum efeito mágico aplicado. Disponibilidade de equipamentos e acesso terrestre ainda desconhecida. Horário e reação adjudicados pelo Mestre. Estado YAML, log de dados e auditoria de XP pendentes.
