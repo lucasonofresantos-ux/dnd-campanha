@@ -743,3 +743,6 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 
 - Dia52 07h35: café da manhã consumido e quitado a Alda por 2 PP pessoais. Saldo pessoal 29PO0PP2PC. Recursos territoriais 1.000 PO e quatro barras inalterados. Saldo contratual de Ed 294 PO. PV39/39, CA16, slots2/2, inspiração disponível. Turno1457.
+
+
+- Dia52 07h40: quitados honorários de Ed, 294 PO do adiantamento territorial. Total pago 420 PO; saldo contratual zero; recibo emitido. Caixa territorial 706 PO e quatro barras; saldo pessoal 29PO0PP2PC. PV39/39, CA16, slots2/2 e inspiração disponível. Turno1459.
