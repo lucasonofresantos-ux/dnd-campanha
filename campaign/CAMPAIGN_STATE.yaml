@@ -3606,3 +3606,24 @@ day52_ed_contract_paid:
   dice_rolled: false
   last_saved_turn: 1459
   transcription_commit: "aab09ee49f17734c96d1343172144e2d8a5618e4"
+
+
+day52_intendencia_assay_arrival:
+  time: "08h00"
+  scene: "Gabinete da Intendência, Pouso das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "Intendente", "Mestre Othmar — avaliador da tesouraria"]
+  breakfast: "Desjejum de Eron já consumido e quitado; Ed termina café; nenhum novo gasto."
+  ed: "Agradece discrição do pagamento; acompanha Eron à Intendência."
+  documents: "Maela separou registros das concessões minerais identificadas ontem; consulta e cópias ainda pendentes."
+  appraisal: "Avaliador disponível com balança e instrumentos; pergunta se trouxe lingotes. Nenhuma barra apresentada, avaliada ou entregue à Intendência."
+  territorial_status: "Posse provisória e resposta do Conselho ainda não comunicadas; nenhuma taxa paga. Primeiro pagamento previsto 30 PO no Dia58, salvo alteração autorizada."
+  personal_money: {gold: 29, silver: 0, copper: 2}
+  territorial_cash_gp: 706
+  bars_with_eron: 4
+  ed_contract_balance_gp: 0
+  hp: 39
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1461
+  transcription_commit: "0402a906faa85c0692beb22074cc6f0b9b7e2188"
