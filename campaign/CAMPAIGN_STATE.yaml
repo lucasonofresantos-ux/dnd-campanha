@@ -2678,3 +2678,20 @@ day51_durnak_work_and_metal:
   adjudication: "Novas ofertas e relato de NPC estabelecidos pelo Mestre; nenhuma rolagem necessária."
   last_saved_turn: 1347
   transcription_commit: "122360633c1f2193f9b4a9e4bab862417e03d732"
+
+
+day51_mithral_identification:
+  time: "09h48"
+  scene: "Ferraria de Durnak, Pouso das Três Fontes"
+  check: {expression: "2d20kh1+6", rolls: [16, 16], kept_index: 0, guidance: 2, total: 24, dc: 15, success: true, attempts: 1, source: "container.exec Python secrets.randbelow; Git hash d35af70119bf684ea055619bb10678a1c4b03bbb conferido"}
+  findings: "Fragmento de minério de mithral com rocha matriz; outros principalmente ferro e quartzo. Origem setentrional alegada pelo mercador, não confirmada; nenhuma evidência suficiente de ligação com Karak-Mith."
+  durnak: "Pergunta se vale comprar; mercador disse poder conseguir mais."
+  work_offer: "Ainda não aceito."
+  resources: "PV39/39, CA16, slots2/2, inspiração disponível; Orientação sem slots consumidos; concentração encerrada."
+  money: {gold: 153, silver: 7, copper: 2}
+  combat: false
+  dice_rolled: true
+  xp_provisional: 3950
+  adjudication: "Vantagem por perícia e ferramenta proficientes aplicáveis; identificação e CD definidas pelo Mestre; sem XP por exame profissional rotineiro."
+  last_saved_turn: 1349
+  transcription_commit: "df3af423a3b4124785f74d3c87cdf42c3a2f0e43"
