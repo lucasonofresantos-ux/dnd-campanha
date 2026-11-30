@@ -1079,3 +1079,51 @@ O Sistema Central acrescenta:
 - **Condições do Jogador:** 30/30 PV | CA 16 | 2.400/2.700 XP provisórios | 136 PO, 4 PP e 2 PC.
 
 Produção e reparações noturnas adjudicados pelo Mestre, sem novas rolagens. Duas unidades elementais ainda em validação; 453 unidades plenamente operacionais e duas em validação. Estado YAML e auditoria anterior pendentes. Não há confirmação verificável da execução Python das rolagens do turno anterior; a afirmação anterior de execução não está sustentada e precisa ser auditada.
+
+## [947] JOGADOR
+
+- Pode fazer os dois e oque tem para minha pessoa fazer em Karak-Mith?
+
+## [948] MESTRE
+
+— Autorização recebida, Guardião. As seis unidades especializadas em engenharia rúnica, estrutural e elemental serão encaminhadas para Karak-Mith. As duas unidades de engenharia industrial permanecerão em Khaz-Vardun, aperfeiçoando a capacidade produtiva.
+
+— Também iniciarei o inventário dos depósitos minerais e verificarei as condições de armazenamento.
+
+## Dia 30 — 06h30 | Plano de trabalho
+
+— Quanto à sua participação pessoal, identifiquei cinco intervenções que ainda necessitam de conhecimentos técnicos superiores aos das unidades atualmente disponíveis.
+
+| Serviço | Estado atual | Sua participação |
+|---|---:|---|
+| Integridade estrutural | 96% | Concluir a recuperação das estruturas complexas. |
+| Drenagem e hidráulica | 71% | Reparar os mecanismos centrais de bombeamento. |
+| Ventilação | 78% | Recuperar os controladores rúnicos de circulação de ar. |
+| Extração mineral | 39% | Reparar e calibrar os equipamentos de mineração. |
+| Transporte mineral | 54% | Recuperar os sistemas automatizados de transporte. |
+
+— Recomendo que as novas unidades especializadas acompanhem suas intervenções, registrando os procedimentos e incorporando-os às suas rotinas de manutenção. Dessa forma, futuramente poderão realizar reparações semelhantes com maior autonomia.
+
+### Trabalhos simultâneos dos construtos
+
+- Reativação das 43 unidades em repouso.
+- Reparação das 106 unidades avariadas.
+- Localização das 48 unidades incomunicáveis, respeitando as interdições.
+- Inventário dos depósitos de minério e carvão.
+- Recuperação dos arquivos técnicos.
+- Validação das duas unidades de engenharia elemental, sem desativar a contenção.
+
+— Guardião, se recuperarmos os equipamentos de extração e transporte dos setores seguros, poderemos abastecer Khaz-Vardun mesmo antes de resolvermos a situação das galerias profundas.
+
+— As dez sentinelas continuarão disponíveis para sua proteção durante os trabalhos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, Dia 30, 06h30.
+- **NPCs Presentes e Relação:** UM-019, UM-021 e Sistema Central, cooperativos.
+- **Linha de Missão Ativa:** Recuperação de Karak-Mith e abastecimento de Khaz-Vardun.
+- **Eventos Cruciais Ocorridos:** Transferência de seis especialistas autorizada; inventário mineral ordenado; cinco intervenções técnicas identificadas.
+- **Condições do Jogador:** 30/30 PV | CA 16 | 2.400/2.700 XP provisórios | 136 PO, 4 PP e 2 PC.
+
+Nenhuma rolagem necessária. Transferência ordenada, ainda não concluída. Plano técnico adjudicado pelo Mestre; estado YAML e auditoria anterior pendentes.
