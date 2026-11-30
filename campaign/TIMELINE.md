@@ -828,3 +828,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 
 - **Dia 51, 07h00–08h45 — Três Fontes:** Eron vende primeiro a Alda (33PP), depois Durnak (8PP), Bram (48PP), moradores (12PP), Belda (49PP) e Nessa (3PP). Receita 153PP, saldo pessoal 136PO4PP2PC → 151PO7PP2PC. Vendidos 46 kg de corço, 3,6 kg de lebre, oito peles e lotes secundários; restam 2 kg de corço e partes não vendidas. Alda e Durnak pedem conversa posterior. Nenhuma rolagem, dano ou XP. Turnos 1330–1331.
+
+
+- **Dia 51, 08h50 — Estalagem:** Eron presenteia Alda com 2 kg de corço e partes secundárias restantes da caça. Ela informa despacho anônimo do mapa para Gruner, sem confirmação da entrega; custo 8 PO dos 10 PO adiantados, restituição 2 PO. Saldo 153PO7PP2PC. Iria procurou Eron duas vezes e Ed Harren perguntou por ele; Alda preservou sigilo do destino. Estrada e movimento comercial melhoraram segundo Alda. Turnos 1332–1333.
