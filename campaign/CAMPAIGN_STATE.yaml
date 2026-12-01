@@ -4724,3 +4724,21 @@ day64_local_decision_certificate_dispatched:
   dice_rolled: false
   last_saved_turn: 1559
   transcription_commit: "757ece990f9c243841918fcfea262df082bba62b"
+
+day64_celebration_at_alda:
+  time: "16h00"
+  scene: "Estalagem de Alda"
+  present: ["Alda Tress", "Ed Harren", "Maela Voss"]
+  activity: "Eron pede cerveja especial; Alda serve jarra e petiscos por 4 PP lançadas à conta pessoal. Celebração até 16h, sem novas notícias administrativas ou rolagens. Avaliação local e confirmação externa permanecem pendentes."
+  personal_money: {gold: 25, silver: 9, copper: 0}
+  personal_pending_bill_cp: 1702
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1561
+  transcription_commit: "e14091d3326fa9dd9c7cb587e19773185a8a8512"
