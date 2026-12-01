@@ -1728,3 +1728,39 @@ Gruner ergue a armadura da bancada.
 
 *Armadura disponível na bancada, ainda não equipada nem incorporada ao inventário. Acabamento adjudicado pelo Mestre; propriedades mecânicas conforme regras oficiais de 2024. Sem rolagens ou despesas.*
 
+
+## [1776] JOGADOR
+
+- mas claro que vou experimentar quero ver como fico
+
+## [1777] MESTRE
+
+### Dia 78 — 06h42 | Khaz-Vardun, a Oficina
+
+Gruner ajuda você a retirar a armadura de couro e vestir a nova meia-armadura. Ajusta as correias, confere a posição das ombreiras e dá uma leve batida no peitoral.
+
+— Pronto! Veja só como ficou.
+
+Ele aproxima um espelho polido de corpo inteiro. As placas prateadas de mithral acompanham o contorno do seu corpo, contrastando com o couro escuro das articulações. Os delicados relevos anões conferem à armadura uma aparência sóbria, elegante e marcial, sem a ostentação de uma armadura cerimonial. Seus braços e pernas conservam liberdade de movimento, e as placas não produzem o ruído característico de uma armadura convencional.
+
+Gruner cruza os braços, orgulhoso.
+
+— Agora, sim! Um Barba de Cobre de verdade. Só continua alto demais!
+
+**Equipamento atualizado**
+- Meia-armadura de mithral: equipada.
+- Classe de Armadura: 16 → 17.
+- Furtividade: +9, sem desvantagem.
+- Armadura de couro anterior: retirada, permanece em sua posse.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Khaz-Vardun, a Oficina.
+- **NPCs Presentes e Relação:** Gruner — pai adotivo; construtos — aliados.
+- **Linha de Missão Ativa:** Aprimoramento dos equipamentos.
+- **Eventos Cruciais Ocorridos:** Meia-armadura de mithral recebida, ajustada e equipada.
+- **Condições do Jogador:** 39/39 PV | CA 17 | Magias 2/2.
+
+*Acabamento e ajuste adjudicados pelo Mestre. Nenhum bônus mágico adicional à CA ou à Furtividade. Sem rolagens ou despesas.*
+
