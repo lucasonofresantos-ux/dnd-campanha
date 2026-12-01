@@ -1105,3 +1105,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia65, 09h07: Eron manifesta intenção de pagar a avaliação local; recebido pelo intendente e tesoureiro, que prepara recebimento de 2700 PO. Entrega e título pendentes. Turnos 1580–1581.
 
 - Dia65, 09h08–09h35: Eron paga 2700 PO e recebe termo de quitação integral da parcela local de 2300 ha e direitos minerais disponíveis. Caixa territorial 4655 PO; crédito administrativo 345 PO. Intendente determina registro definitivo ainda não expedido. Maela propõe remessa da quitação à jurisdição vizinha, pendente de autorização. Sem rolagem. Turnos 1582–1583.
+
+- Dia65, 09h38: Eron autoriza envio da quitação e reitera preferência e avaliação mínima. Maela autentica termo e protocola complemento para remessa hoje. Intendente esclarece necessidade de reconhecimento externo, incluindo sobreposição de 60 ha. Título local ainda em preparação; nenhuma despesa ou rolagem. Turnos 1584–1585.
