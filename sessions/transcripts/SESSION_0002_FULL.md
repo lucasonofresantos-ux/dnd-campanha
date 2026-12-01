@@ -1689,3 +1689,42 @@ Gruner olha para você.
 
 *Verificação operacional adjudicada pelo Mestre. Pendência de confirmação encerrada, sem abertura da porta, rolagem ou despesa.*
 
+
+## [1774] JOGADOR
+
+- então agora é a meia armadura, vamos la pai ve como ficou?
+
+## [1775] MESTRE
+
+### Dia 78 — 06h35 | Khaz-Vardun, a Oficina
+
+— Vamos, rapaz! — responde Gruner, levantando-se da mesa.
+
+Após atravessarem o Caminho, um construto conduz vocês até uma bancada onde repousa sua nova armadura. As placas de mithral possuem um brilho prateado, com discretos relevos geométricos anões nas bordas. As articulações são ajustadas sobre uma base de couro flexível.
+
+Gruner examina as junções, passa os dedos pelas bordas e movimenta as ombreiras.
+
+— Pelas barbas dos meus ancestrais... Olhe só esse acabamento! As placas se sobrepõem sem travar os movimentos. E veja como são leves. Fizeram um belo trabalho, filho.
+
+**Meia-armadura de mithral**
+- Tipo: armadura média, item mágico incomum.
+- CA ao equipar: 17 (15 + 2 de Destreza).
+- Furtividade: sem desvantagem; seu modificador permanece +9.
+- Sintonização: não necessária.
+- Tempo para vestir: 5 minutos.
+
+Gruner ergue a armadura da bancada.
+
+— Vamos experimentar? Quero conferir se precisa de algum ajuste para você.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Khaz-Vardun, a Oficina.
+- **NPCs Presentes e Relação:** Gruner — pai adotivo; construtos — aliados.
+- **Linha de Missão Ativa:** Aprimoramento dos equipamentos.
+- **Eventos Cruciais Ocorridos:** Meia-armadura de mithral apresentada e examinada por Gruner.
+- **Condições do Jogador:** 39/39 PV | CA atual 16 | Magias 2/2.
+
+*Armadura disponível na bancada, ainda não equipada nem incorporada ao inventário. Acabamento adjudicado pelo Mestre; propriedades mecânicas conforme regras oficiais de 2024. Sem rolagens ou despesas.*
+
