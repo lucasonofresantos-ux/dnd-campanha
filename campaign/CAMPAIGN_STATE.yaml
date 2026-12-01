@@ -5604,3 +5604,21 @@ day69_ribeira_alta_title_definitive:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1649
+
+
+day72_return_to_tres_fontes:
+  time: "Dia72 18h10"
+  scene: "Estalagem de Alda, Três Fontes"
+  present: ["Alda", "Breu"]
+  activity: "Eron agradece e promete avisar Alaric após altimetria e traçado. Guarda títulos, parte Dia69 15h35 e retorna à Alda Dia72 18h10, três noites em hospedarias, custo territorial 5PO; Breu cansado sem lesão aparente. Alda cumprimenta e pergunta resultado da aquisição. Previsão familiar Dias76–80 se partida Dia66; sete passageiros, duas carroças, quatro guardas. Partida efetiva e chegada não confirmadas a Eron. Nenhuma consulta a Harlan ou Ed ainda, nenhuma hospedagem nova contratada."
+  territorial_cash_gp: 1732.5
+  travel_cost_gp: 5
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  definitive_area_total_ha: 4500
+  family_transport: {passengers: 7, carts: 2, guards: 4, expected_departure: "Dia66", expected_arrival: "Dias76–80", actual_departure: null, arrival: null}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1651
