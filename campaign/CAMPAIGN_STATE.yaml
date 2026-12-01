@@ -6271,3 +6271,13 @@ day77_brakka_trade_strategy:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1737
+
+
+day77_family_self_sufficiency_discussion:
+  time: "Dia77 16h17"
+  scene: "Thoradin, Porto"
+  activity: "Eron ressalta excedentes de ferro, carvão e produção do Vale, e a liberdade de não comercializar. Brakka reconhece independência comercial; Thaelion e Nikka valorizam sustentabilidade e segurança alimentar. Sistema ressalva que autossuficiência absoluta, insumos específicos e capacidade para população maior não foram certificados. Brakka pergunta sobre os planos pessoais de Eron. Reações adjudicadas; nenhuma nova ordem, despesa, venda ou rolagem."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1739
