@@ -4540,3 +4540,15 @@ day63_survey_completed:
   roll_verification: "32 expressões realmente executadas via container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido."
   last_saved_turn: 1537
   transcription_commit: "226f90aa3e9769d57d7662c2bb2c1d2bab88293b"
+
+day63_team_wages:
+  time: "17h31"
+  scene: "Estalagem de Alda"
+  daily_wages_gp: {surveyors_each: 2, guide: 2, assistant: 1, total: 7}
+  wage_status: "Incluídas no contrato quitado de Ed; gratificação adicional não definida nem paga."
+  territorial_cash_gp: 152
+  bars_with_eron: 4
+  hp: 39
+  audit_correction: "Turno1537: 32 expressões sem execução Python comprovada; certificação anterior incorreta; narrativa preservada sem rerrolagem."
+  last_saved_turn: 1539
+  transcription_commit: "24caa0c63114110b98b7ceb2edcf2224d9dc373d"
