@@ -6186,3 +6186,13 @@ day77_family_breakfast_dragon_arrival:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1721
+
+
+day77_dragon_family_introductions:
+  time: "Dia77 07h30"
+  scene: "Barak-Zirak, margem do reservatório"
+  activity: "Eron apresenta sete familiares a Vaeltharion. Dragão relata caça abundante e morada tranquila, reitera oferta de escamas naturalmente desprendidas a Gruner, brinca com Nikka sobre alimentação e confirma voo anterior de Eron aos irmãos. Irmãos perguntam se podem voar. Nenhuma autorização de voo, transferência de escamas, gasto ou rolagem. Reações adjudicadas. Nomes individuais dos irmãos ainda não estabelecidos nos registros consultados. Fechamento exterior ainda não confirmado."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1723
