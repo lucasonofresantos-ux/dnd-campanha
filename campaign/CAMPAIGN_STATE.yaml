@@ -5899,3 +5899,23 @@ day73_thun_khazad_full_balance:
   adjudication: "Novos quantitativos adjudicados pelo Mestre para evolução delegada dos 22 dias; balanço físico narrativo não substitui conciliação integral de entradas/saídas, matrículas e consumo. Sem XP, retirada patrimonial, nova ordem ou rolagem."
   dice_rolled: false
   last_saved_turn: 1679
+
+
+day73_gold_gems_fleet_orders_and_reunion:
+  time: "Dia73 13h35–13h50"
+  scene: "Barak-Zirak, margem do reservatório"
+  present: ["Gharum", "Thar'Gorun", "Tharandor", "Lethárien", "Ssyraeth", "Sistema Central", "Breu"]
+  activity: "Eron ordena reposição das 64 barras às reservas de origem em Karak-Mith, retorno ao beneficiamento normal após reposição, catalogação das 73 novas gemas, reparação naval e convite aos administradores da Mina. Sistema registra ordens e transmite convite; Gharum e Thar'Gorun chegam às 13h50, cumprimentam Eron e perguntam sobre suas aventuras. Nenhuma conclusão instantânea de trabalhos, nova retirada ou gasto pessoal."
+  gold_replenishment: {origin: "Karak-Mith", withdrawn_bars: 64, bar_weight_lb: 5, withdrawn_kg_approx: 145.15, recovered_kg: 82, remaining_kg_approx: 63.15, current_refined_kg_approx: 126.85, target_refined_kg: 190, progress_pct_approx: 56.49, bars_recast_certified: false, normal_beneficiation_after_replenishment: true}
+  gems: {unclassified: 73, catalogue_and_appraisal_ordered: true, completed: false}
+  fleet: {repair_authorized: 18, extensive_rebuild_authorized: 12, static_pass: 12, unlocated: 6, new_repairs_completed: 0, exterior_gates_closed: true}
+  environmental_agreements_preserved: true
+  mount_location: "Barak-Zirak, com Eron"
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1681

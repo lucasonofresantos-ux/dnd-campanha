@@ -20506,3 +20506,66 @@ Lethárien ri.
 *Os novos quantitativos são adjudicações do Mestre para a evolução dos 22 dias de ausência, fundamentadas nos balanços anteriores. O arsenal mantém a contagem de referência; a conciliação integral de materiais consumidos, matrículas e mercadorias ainda está pendente. Nenhuma nova rolagem, XP ou retirada patrimonial nesta interação.*
 
 [Nota de registro: os componentes gráficos e cartões visíveis foram representados por texto e tabelas com seus rótulos e valores; não são cópia literal da estrutura visual.]
+
+## [1680] JOGADOR
+
+- ah esta indo tudo tão bem
+- Sistema reponha as barras que retirei de onde tirei e pode voltar a beneficiar normalmente e catalogue as novas pedras retiradas pode reparar os navios e barcos e eu posso ficar mais tranquilo agora e se puder chamar os administradores da mina para cá agradeço
+
+## [1681] MESTRE
+
+### Dia 73 — 13h35 | Barak-Zirak
+
+— Ordens recebidas, Guardião. A reposição será efetuada diretamente nas reservas de Karak-Mith, de onde retiramos as 64 barras.
+
+O Sistema Central registra suas determinações.
+
+| Serviço autorizado | Diretriz |
+|---|---|
+| Reposição das barras de ouro | Recompor os 145,15 kg retirados |
+| Beneficiamento mineral | Retomar o ritmo normal após a reposição |
+| Catalogação de gemas | Classificar e avaliar as 73 novas pedras |
+| Recuperação naval | Reparar 18 embarcações e recuperar as 12 que necessitam de reconstrução extensa |
+| Preservação ambiental | Manter os acordos com os administradores |
+
+### Reposição do ouro
+
+Ouro recuperado: 82 kg
+
+Restante para reposição: 63,15 kg
+
+56,49% da reserva retirada já recomposta em ouro beneficiado. Meta final: restabelecer os 190 kg originais, incluindo as 64 barras.
+
+— Também transmiti seu convite aos administradores da Mina. Ambos confirmaram que virão.
+
+### Dia 73 — 13h50 | Margem do reservatório
+
+Gharum e Thar'Gorun chegam pelo Caminho do Vale.
+
+— **CAVALEIRO DAS PANELAS!** — exclama Gharum, abrindo os braços.
+
+Thar'Gorun solta uma gargalhada.
+
+— Vinte e dois dias longe daqui! Já estava pensando que teríamos de construir outra montanha para você recuperar!
+
+Gharum observa Breu e depois volta sua atenção para você.
+
+— Então, meu amigo, como foram suas aventuras lá fora?
+
+Os cinco administradores estão novamente reunidos diante de você.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório.
+- **NPCs Presentes e Relação:** Gharum, Thar'Gorun, Tharandor, Lethárien e Ssyraeth — amigos e administradores; Sistema Central.
+- **Linha de Missão Ativa:** Desenvolvimento de Thûn-Khazad e chegada da família.
+- **Eventos Cruciais Ocorridos:** Autorizada a recuperação naval, reposição integral do ouro e catalogação das gemas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Dia atual:** 73.
+- **Chegada da família:** Dias 76–80.
+
+*Ordens registradas, com execução ainda em andamento. Nenhuma embarcação reparada ou gema catalogada instantaneamente. Nenhuma nova rolagem.*
+
+[Nota de registro: cartão gráfico de reposição representado pelos seus rótulos e valores em texto.]
