@@ -2496,3 +2496,29 @@ Brakka, que até ali escutava com o queixo apoiado na mão, ergue os olhos. — 
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1826] JOGADOR
+
+- o sargento me infernizou para parar aquela vez... mas bem no momento não temos muito oque fazer, só aguardar se acontece alguma coisa
+
+### MESTRE — atualização
+
+Brakka larga o carvão ao lado da folha. — Foi o Darian, então. Entendi, filho. Me passa o pão?
+
+## [1827] MESTRE
+
+Nikka alcança o cesto e deixa o último pão entre ti e Brakka. Thaelion dobra a folha com os nomes para que ninguém derrame caldo em cima. — Se eu souber de alguma coisa, te conto — diz ele. A conversa sobre Darian fica por ali.
+
+Um dos teus irmãos aproveita o silêncio. — Pai, é verdade que vocês fizeram um martelo com outro martelo? — Gruner confirma com a cabeça, de boca cheia. O pequeno franze a testa. — Tá, mas quem fez o primeiro?
+
+Gruner para de mastigar. Do outro lado da mesa, Brakka já começa a rir. — Setenta e tantas perguntas sobre a fortaleza — resmunga o anão — e fui sentar justo do lado do que faz as difíceis. — Puxa duas pedrinhas do bolso, bate uma na outra com um *toc* e as põe diante do menino. — Meu palpite é que começou assim. Agora come, que tua mãe tá de olho nesse prato desde antes da história do martelo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Refeitório do Salão dos Seis Caminhos, jantar do dia 78.
+- **NPCs Presentes e Relação** — Gruner, Brakka, Nikka, Thaelion e teus três irmãos, à mesa em família.
+- **Linha de Missão Ativa** — A investigação fica em espera por decisão de Eron. A Oficina e o Saber seguem com as encomendas.
+- **Eventos Cruciais Ocorridos** — Eron identificou o sargento Darian Voss como quem o pressionou a abandonar a investigação de Pedra Branca. A identidade de quem deu as ordens continua em aberto.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

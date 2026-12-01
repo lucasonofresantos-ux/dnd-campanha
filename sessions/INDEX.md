@@ -404,3 +404,5 @@
 - [1822–1823] Eron pergunta se os dois incêndios, sua incriminação e o encontro no Pulgueiro indicam atuação fora do reino e por que tudo se aquietou. Família pondera hipóteses. Thaelion pergunta qual era a última pista antes da morte de Edric. Nenhuma ligação confirmada. SESSION_0002_FULL.md.
 
 - [1824–1825] Eron considera rituais os ataques aos povoados; investigação apontava para a corte sem identificação individual. Falou com Edric e sofreu pressão para parar. Eron duvida do envolvimento de Aurelian IV em razão da comutação da pena e recorda descontentamento. Brakka pergunta como a pressão chegou a Eron. SESSION_0002_FULL.md.
+
+- [1826–1827] Segundo Eron, foi o sargento Darian Voss que o pressionou para parar. Eron decide aguardar acontecimentos. Família retoma o jantar. SESSION_0002_FULL.md.

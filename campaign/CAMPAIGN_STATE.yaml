@@ -6644,3 +6644,7 @@ day78_frontier_question:
 day78_royal_court_testimony:
   activity: "Eron considera rituais os ataques aos povoados; investigação apontava para a corte sem identificação individual. Falou com Edric e sofreu pressão para parar. Eron duvida do envolvimento de Aurelian IV em razão da comutação da pena e recorda descontentamento. Brakka pergunta como a pressão chegou a Eron."
   last_saved_turn: 1825
+
+day78_darian_pressure:
+  activity: "Segundo Eron, foi o sargento Darian Voss que o pressionou para parar. Eron decide aguardar acontecimentos. Família retoma o jantar."
+  last_saved_turn: 1827
