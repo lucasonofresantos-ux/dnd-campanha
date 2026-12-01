@@ -5454,3 +5454,19 @@ day68_ribeira_alta_favorable_opinion:
   dice_rolled: true
   dice_source: "jogador; sem execução Python"
   last_saved_turn: 1635
+
+
+day68_ribeira_alta_inn_recommendation:
+  time: "10h28"
+  scene: "Gabinete da Intendência de Ribeira Alta"
+  present: ["Alaric Dorn", "Helena Voss"]
+  activity: "Eron esclarece que multa seria por inadimplemento após deferimento e alega diferença máxima de 20% entre condados. Alaric solicita comparação das tabelas unitárias pela Fazenda; multa e limite ainda não confirmados. Recomenda Estalagem da Ponte de Pedra, de Marta Vale, duas ruas da Intendência, perto da praça do mercado, quartos privativos, banhos, cozinha e estábulo coberto. Promete aviso lá se avaliação antecipada; Eron não saiu nem contratou hospedagem. Breu diante da Intendência."
+  council_hearing_planned: "Dia69 14h00"
+  territorial_cash_gp: 4510
+  personal_money: {gold: 1, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1637
