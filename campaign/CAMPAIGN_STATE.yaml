@@ -5743,3 +5743,21 @@ day73_alda_breakfast:
   family_expected_arrival: "Dias76–80, partida ainda não confirmada"
   dice_rolled: false
   last_saved_turn: 1665
+
+
+day73_ed_survey_report:
+  time: "Dia73 08h20"
+  scene: "Sala reservada da estalagem de Alda"
+  present: ["Ed Harren"]
+  activity: "Eron quita 428PC da conta pessoal usando caixa territorial por insuficiência de saldo pessoal; café já incluído, despesas da equipe separadas e não conciliadas. Ed apresenta três mapas em sala reservada, preservando sigilo. Relata rede de referência baseada nos marcos perimetrais, 310ha detalhados dos 2300ha locais em sete dias, restando 1990ha locais e 2200ha externos. Duas alternativas preliminares para estrada: vale aparentemente suave com travessias e encosta potencialmente mais curta com declividades/cortes/aterros. Altimetria insuficiente para decisão. Ed pergunta se deve continuar detalhe integral ou priorizar corredores. Progresso e alternativas adjudicados nesta cena, sem rolagem, XP ou novo gasto além da quitação."
+  survey: {local_area_ha: 2300, local_detailed_ha: 310, local_remaining_ha: 1990, external_remaining_ha: 2200, local_progress_percent_approx: 13.5, route_feasibility_confirmed: false}
+  definitive_area_total_ha: 4500
+  territorial_cash_gp: 1728.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 0
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1667

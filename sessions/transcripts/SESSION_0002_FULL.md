@@ -19848,3 +19848,63 @@ Alda deixa a conta da noite anterior sobre a mesa.
 
 *Consumo adicional e hospedagem arbitrados pelo Mestre. Nenhum pagamento efetuado e nenhuma nova rolagem.*
 
+
+## [1666] JOGADOR
+
+- Aqui o pagamento e do nosso café
+- Ed oque queres me mostrar?
+
+## [1667] MESTRE
+
+### Dia 73 — 08h20 | Estalagem de Alda
+
+Alda recebe o pagamento, confere as moedas e sorri.
+
+— Tudo acertado, Eron. E obrigada pela noite de ontem!
+
+Ed termina o café e recolhe seus documentos.
+
+— Venha comigo, meu amigo. Prefiro mostrar os mapas em um lugar reservado, como combinamos.
+
+Ele conduz você até uma sala desocupada da estalagem, fecha a porta e estende três mapas sobre a mesa.
+
+— Trabalhamos durante os sete dias da sua ausência. Aproveitamos os marcos do levantamento perimetral para estabelecer nossa rede de referência e começar o detalhamento interno.
+
+#### Relatório de levantamento — Ed Harren
+
+| Serviço | Situação |
+|---|---|
+| Área total da propriedade | 4.500 ha |
+| Área sob levantamento local | 2.300 ha |
+| Área levantada em detalhe | 310 ha |
+| Progresso do levantamento local | 13,5% |
+| Área restante do lado local | 1.990 ha |
+| Área de Ribeira Alta a detalhar | 2.200 ha |
+
+Ed aponta duas regiões no mapa.
+
+— Identificamos duas possibilidades preliminares para a estrada.
+
+- **Traçado pelo vale:** aparentemente mais suave, mas exigirá travessias de cursos d'água.
+- **Traçado pela encosta:** potencialmente mais curto, porém com declividades maiores e necessidade de cortes e aterros.
+
+— Ainda não temos altimetria suficiente para escolher entre eles. Agora que temos os direitos do outro lado, podemos integrar os levantamentos.
+
+Ele abre o terceiro mapa.
+
+— Quero saber se continuamos detalhando toda a propriedade ou se você prefere que priorizemos os corredores da futura estrada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala reservada da estalagem de Alda.
+- **NPCs Presentes e Relação:** Ed Harren — amigo e cartógrafo contratado.
+- **Linha de Missão Ativa:** Levantamento planialtimétrico do Veyra.
+- **Eventos Cruciais Ocorridos:** Apresentação dos trabalhos executados durante a ausência de Eron.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Conta pessoal na estalagem:** Quitada.
+- **Caixa territorial:** 1.728 PO, 2 PP e 2 PC.
+
+*Pagamento de 4 PO, 2 PP e 8 PC retirado do caixa territorial, pois o saldo pessoal era insuficiente. Café já incluído na conta; despesas da equipe permanecem separadas. Avanço de campo e alternativas preliminares adjudicados pelo Mestre, sem novas rolagens.*
+
