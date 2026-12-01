@@ -415,3 +415,60 @@ Os três irmãos imediatamente voltam os olhos para você.
 
 *Reações adjudicadas pelo Mestre. Nenhum voo autorizado, escama entregue, gasto ou rolagem. Nomes individuais dos três irmãos ainda não estabelecidos nos registros consultados.*
 
+
+## [1724] JOGADOR
+
+- Ah vocês estão se entendendo que bom, e sistema traz carne para ele
+- Se vão voar o pai e a mãe tem que permitir e ele tem que aceitar divirtam se minha família e amigos e por favor não contém só as cagadas que fiz mas as coisas boas também kkkkkkkk
+
+## [1725] MESTRE
+
+### Dia 77 — 07h40 | Barak-Zirak
+
+— Providenciarei uma porção de carne para Vaeltharion, Guardião — responde o Sistema Central.
+
+Nikka e Brakka trocam olhares diante dos três filhos, que aguardam ansiosamente uma resposta.
+
+— Uma volta curta, sem acrobacias e somente se for seguro — decide Nikka.
+
+— E nada de ficar puxando os chifres dele! — acrescenta Brakka.
+
+Vaeltharion solta uma risada profunda.
+
+— Aceito. Depois do café, levarei um de cada vez, se estiverem confortáveis. Não há necessidade de transformar o primeiro voo numa prova de coragem.
+
+Enquanto os construtos trazem a carne, Tharandor dirige-se aos seus pais.
+
+— Quanto às coisas boas, devem saber que Eron poderia ter tomado estas terras e expulsado seus habitantes. Em vez disso, procurou nossa amizade e confiou a nós a administração do Vale.
+
+Thar'Gorun acrescenta:
+
+— Na Mina, respeitou nossos ciclos naturais e concordou em preservar os veios. Não nos obrigou a extrair mais do que a terra podia oferecer.
+
+Gruner escuta atentamente, visivelmente orgulhoso.
+
+— Então aprendeu alguma coisa com este velho anão.
+
+Gharum bate uma mão rochosa contra a outra.
+
+— Aprendeu, sim! E ainda consertou a Grande Forja!
+
+Gruner quase derruba a caneca.
+
+— COMO É QUE É?! A GRANDE FORJA ESTÁ FUNCIONANDO?!
+
+Lethárien começa a rir, e Nikka aponta para o prato de Gruner.
+
+— Primeiro termine de comer, seu velho teimoso!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Barak-Zirak, margem do reservatório.
+- **NPCs Presentes e Relação:** Família, cinco administradores e Vaeltharion — aliados.
+- **Linha de Missão Ativa:** Integração da família em Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Pais e dragão concordam com voos individuais curtos; família ouve relatos da restauração e dos acordos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Consentimentos e reações adjudicados pelo Mestre. Voos ainda não realizados; carne servida das reservas, quantidade e consumo a conciliar. Nenhuma rolagem ou despesa em moedas.*
+
