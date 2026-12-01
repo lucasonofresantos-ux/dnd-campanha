@@ -5419,3 +5419,20 @@ day68_ribeira_alta_title_and_road_argument:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1631
+
+
+day68_ribeira_alta_competing_applicant:
+  time: "10h10"
+  scene: "Gabinete da Intendência de Ribeira Alta"
+  present: ["Alaric Dorn", "Helena Voss"]
+  activity: "Eron esclarece estrada como bônus condicionado à altimetria e pede informações sobre requerimentos. Helena apresenta registro de Baldren Ferraz, comerciante de minérios local, prospecção de ferro Dia47, sobreposição 60ha, pendente, sem posse provisória, reserva territorial, levantamento territorial ou concessão de lavra na área. Eron único entre os dois com posse provisória e levantamento autorizados. Consulta e cópia autenticada oferecidas, ainda não emitida. Prioridade pendente."
+  competing_applicant: {name: "Baldren Ferraz", profession: "comerciante de minérios", residence: "Ribeira Alta", request_day: 47, mineral: "ferro", overlap_ha: 60, status: "pendente", territorial_possession_requested: false, territorial_survey_requested: false, mining_concession_granted: false}
+  council_hearing_planned: "Dia69 14h00"
+  territorial_cash_gp: 4510
+  personal_money: {gold: 1, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1633

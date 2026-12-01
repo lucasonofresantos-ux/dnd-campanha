@@ -18961,3 +18961,44 @@ Alaric retorna à mesa.
 - **Caixa territorial:** 4.510 PO.
 
 A reunião foi definida nesta cena pelo Mestre. A preferência definitiva, a avaliação mínima e a resolução da sobreposição de 60 hectares continuam pendentes. Nenhuma despesa ou rolagem.
+
+
+## [1632] JOGADOR
+
+- A estrada é só um bônus e será avaliada após a altimetria do Veyra, cabe a mim o direito de saber se quem fez o requerimento da posse provisória e permissão para o levantamento, então por favor pode me esclarecer?
+
+## [1633] MESTRE
+
+### Dia 68 — 10h10 | Gabinete da Intendência de Ribeira Alta
+
+— Compreendo. A estrada é uma possibilidade futura, não uma condição da aquisição — responde Alaric.
+
+Ele pede a Helena o registro do requerimento concorrente. A escrivã consulta o documento e o coloca sobre a mesa.
+
+— O requerente é **Baldren Ferraz**, comerciante de minérios estabelecido em Ribeira Alta. Entretanto, há uma distinção importante: ele solicitou apenas autorização para prospecção de ferro. Não solicitou posse provisória da superfície nem autorização para demarcação territorial.
+
+| Situação administrativa | Eron River | Baldren Ferraz |
+|---|---|---|
+| Posse provisória | Deferida | Não requerida |
+| Reserva territorial | Deferida | Não requerida |
+| Levantamento territorial | Autorizado | Não requerido |
+| Prospecção de ferro | Incluída no pedido de aquisição mineral | Pedido pendente desde o Dia 47 |
+| Concessão de lavra na área disputada | Pendente | Não concedida |
+
+Alaric aponta para o documento.
+
+— Portanto, senhor River, o outro interessado possui um requerimento anterior, mas não um direito mineral já constituído. O senhor é o único dos dois com posse provisória e levantamento territorial autorizados. Como interessado direto no processo, pode consultar esse requerimento e solicitar uma cópia autenticada.
+
+— Deseja examiná-lo?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Gabinete da Intendência de Ribeira Alta, Dia 68, 10h10.
+- **NPCs Presentes e Relação:** Alaric Dorn — intendente; Helena Voss — escrivã.
+- **Linha de Missão Ativa:** Aquisição territorial e mineral dos 2.200 hectares.
+- **Eventos Cruciais Ocorridos:** Identificação do requerente concorrente; confirmação de que não possui posse provisória ou concessão de lavra na área disputada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.510 PO.
+
+Baldren Ferraz é um NPC original nomeado nesta cena. A prioridade entre os requerimentos permanece pendente de decisão. Nenhuma despesa ou rolagem.
