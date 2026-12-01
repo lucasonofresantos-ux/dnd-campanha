@@ -1290,3 +1290,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78, 06h18: Eron pergunta sobre os planos de Thaelion, que pretende explorar Barak-Zirak com Tharandor para conhecer fauna, trilhas e equilíbrio ecológico; cogita passeio educativo com os pequenos, condicionado à concordância de Tharandor. Sem passeio iniciado, caça, intervenção ambiental, rolagem ou despesa. Turnos1768–1769.
 
 - Dia78, 06h20: Eron consulta pendências. Sistema informa ausência de emergência comunicada e recomenda verificar o selamento da entrada original do Veyra; apresenta demais assuntos administrativos, equipamentos, estrada, conciliação comercial, patrimônio e investigação histórica. Nenhuma nova ordem executada, rolagem ou despesa. Turnos1770–1771.
+
+- Dia78, 06h21: Sistema confirma por sensores fechamento, selamento rúnico e camuflagem da entrada original do Veyra; nenhuma presença humanoide detectada na cobertura. Pendência administrativa de confirmação encerrada. Sem abertura, deslocamento, rolagem ou despesa. Turnos1772–1773.
