@@ -6216,3 +6216,13 @@ day77_family_flights_and_port_proposal:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1727
+
+
+day77_family_sustainable_trade_intentions:
+  time: "Dia77 08h15"
+  scene: "Barak-Zirak, margem do reservatório"
+  activity: "Eron enumera seis Caminhos, anuncia visita familiar, prioridade à preservação e funcionamento, intenção de reabrir porto e construir estrada passando pela entrada dos Seis Caminhos para escoamento de excedentes com respeito à regeneração. Brakka demonstra interesse e solicita conhecer instalações e custos; administradores apoiam condicionando ao abastecimento interno e equilíbrio; Vaeltharion recomenda preservar sigilo. Gruner pergunta por onde começar. Nenhuma obra, abertura comercial, nomeação, gasto ou rolagem. Fechamento exterior ainda não confirmado."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1729
