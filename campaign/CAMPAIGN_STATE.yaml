@@ -6131,3 +6131,14 @@ day77_family_at_secret_entrance:
   heroic_inspiration: true
   dice_rolled: true
   last_saved_turn: 1709
+
+
+day77_gruner_examines_entrance:
+  time: "Dia77 06h41"
+  scene: "Entrada secreta de Thûn-Khazad"
+  activity: "Eron indica que estão diante da porta. Gruner examina a superfície e não distingue abertura; pergunta se existe entrada escondida. Familiares curiosos; porta fechada e camuflada, nenhuma ativação. Reações narrativas adjudicadas. Sem nova rolagem."
+  audit_correction: "Sete rolagens NPC do turno1709 não foram executadas em Python; resultados e certificação invalidados por entrada adicional no ROLL_LOG. Chegada narrada preservada como adjudicação, não como sucesso coletivo comprovado. Três faces de Eron permanecem válidas."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1711
