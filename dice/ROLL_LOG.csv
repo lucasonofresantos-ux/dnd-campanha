@@ -1167,3 +1167,9 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-30,ERON-RIVER-ASTERION-001,day55_double_check_investigation,1,2d20kh1+6,"1;8","container.exec Python executado; índice 1; combinado 18 sucesso",14,true
 2026-11-30,ERON-RIVER-ASTERION-001,day55_double_check_guidance,1,1d4,4,"container.exec Python executado; combinado 18 sucesso",4,true
 2026-11-30,ERON-RIVER-ASTERION-001,audit_correction_turn1527_all_six_expressions,1,2d20kh1+6,,"Seis expressões de Sobrevivência Investigação e Orientação do turno 1527 sem execução Python comprovada; certificações anteriores inválidas; narrativa preservada sem rerrolagem",,false
+2026-11-30,ERON-RIVER-ASTERION-001,day56_route_survival,1,2d20kh1+5,"17;10","container.exec Python executado; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 0; combinado 23 sucesso",22,true
+2026-11-30,ERON-RIVER-ASTERION-001,day56_route_guidance,1,1d4,1,"container.exec Python executado; combinado 23 sucesso",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day56_boundary_investigation,1,2d20kh1+6,"19;4","container.exec Python executado; índice 0; combinado 27 sucesso",25,true
+2026-11-30,ERON-RIVER-ASTERION-001,day56_boundary_guidance,1,1d4,2,"container.exec Python executado; combinado 27 sucesso",2,true
+2026-11-30,ERON-RIVER-ASTERION-001,day56_closure_investigation,1,2d20kh1+6,"11;6","container.exec Python executado; índice 0; combinado 20 sucesso",17,true
+2026-11-30,ERON-RIVER-ASTERION-001,day56_closure_guidance,1,1d4,3,"container.exec Python executado; combinado 20 sucesso",3,true
