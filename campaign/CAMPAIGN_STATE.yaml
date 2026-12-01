@@ -4574,3 +4574,15 @@ day63_team_bonus_and_legal_instruction:
   dice_rolled: false
   last_saved_turn: 1541
   transcription_commit: "0622cd3032cfb471350a310fad7b4d43a87d6b85"
+
+day63_preference_legal_strategy:
+  time: "17h38"
+  scene: "Estalagem de Alda"
+  activity: "Eron esclarece estratégia de aquisição integral da superfície e direitos minerais, com pagamento integral e preferência baseada na reserva administrativa. Ed reconhece cláusula contra novas concessões incompatíveis e consultará Maela sobre alcance espacial da reserva externa, eventual prioridade do protocolo anterior do Dia47 e avaliação oficial integral. Indenização somente se houver direito indenizável comprovado. Nenhuma preferência automática confirmada, protocolo novo ou pagamento."
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  hp: 39
+  dice_rolled: false
+  last_saved_turn: 1543
+  transcription_commit: "93d903683fc7c81749a1faec565a8085b14b9cd1"
