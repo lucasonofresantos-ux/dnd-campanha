@@ -1244,3 +1244,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 07h30: Eron apresenta sete familiares a Vaeltharion; dragão relata bem-estar, reitera oferta de escamas naturais, confirma voo anterior de Eron. Irmãos perguntam se podem voar. Sem autorização, entrega, gasto ou rolagem. Turnos1722–1723.
 
 - Dia77, 07h40: Eron oferece carne a Vaeltharion; Nikka, Brakka e dragão consentem com voos individuais curtos após café, sem realização ainda. Administradores relatam feitos de Eron, Gruner descobre Grande Forja operacional. Carne das reservas, quantidade/consumo a conciliar; sem gasto em moedas ou rolagem. Turnos1724–1725.
+
+- Dia77, 08h10: Família termina café; Vaeltharion recusa voos comerciais e realiza três voltas individuais tranquilas com irmãos, todos retornam ilesos. Brakka informado de intenção de gerir porto, ainda sem nomeação ou aceite. Gruner pergunta planos. Sem rolagem ou gasto em moedas. Turnos1726–1727.
