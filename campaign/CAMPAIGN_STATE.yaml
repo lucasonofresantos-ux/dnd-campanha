@@ -5641,3 +5641,19 @@ day72_alda_ed_reunion:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1653
+
+
+day72_alda_ed_sad_announcement:
+  time: "Dia72 18h13"
+  scene: "Salão da estalagem de Alda"
+  present: ["Alda", "Ed Harren", "equipe de Ed"]
+  activity: "Eron pede cerveja para Ed e anuncia notícias com voz triste. Alda serve segunda caneca, Ed demonstra preocupação e pergunta se negaram o requerimento; Alda pergunta se Eron está bem. Ambos aguardam resposta; não sabem do resultado da aquisição por Eron. Conta pessoal 8PC, sem pagamento ou consumo integral confirmado. Nenhuma rolagem ou XP."
+  territorial_cash_gp: 1732.5
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 8
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1655
