@@ -1219,3 +1219,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia76, 12h00: Eron mantém surpresa e oferece Bolsa Porta-Tudo; Gruner transfere cerca de 70kg de ferramentas compactas em custódia, mantendo propriedade. Capacidade estimada compatível, carga total não aferida; caixas e demais bagagens permanecem. Brakka estima chegada hoje se estrada permitir; Nikka pergunta alojamento. Sem despesa ou rolagem. Turnos1696–1697.
 
 - Dia76, 12h05–19h50: Eron acompanha comitiva até Três Fontes; Gruner confirma recebimento e posse do mapa de runas defeituosas, Thaelion relata caça, Brakka relata situação da banca e mercadoria deixada com conhecido. Parada de alimentação e descanso; chegada às19h50 sem incidente relevante. Nenhuma hospedagem, quitação, revelação ou rolagem. Horário e relatos adjudicados. Turnos1698–1699.
+
+- Dia76, 20h10: Eron informa família da propriedade da Serra do Veyra, apresenta Alda, Ed e Harlan. Gruner questiona mapa, Ed nega autoria da cópia; Harlan aguarda registros da viagem, Alda oferece jantar. Sem contratação, gasto, XP, rolagem ou revelação de Thûn-Khazad. Presenças e reações adjudicadas. Turnos1700–1701.
