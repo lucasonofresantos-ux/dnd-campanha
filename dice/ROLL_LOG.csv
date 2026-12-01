@@ -1244,3 +1244,6 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-01,ERON-RIVER-ASTERION-001,day73_return_breu_stealth,1,1d20+9,20,"Face natural informada pelo jogador; sem Python; sucesso",29,false
 2026-12-01,ERON-RIVER-ASTERION-001,day73_return_breu_survival,1,1d20+5,18,"Face informada pelo jogador; sem Python; sucesso",23,false
 2026-12-01,ERON-RIVER-ASTERION-001,day73_return_breu_perception,1,1d20+7,19,"Face informada pelo jogador; sem Python; sucesso",26,false
+
+2026-12-01,ERON-RIVER-ASTERION-001,day76_family_search_perception,1,1d20+7,20,"Face natural informada pelo jogador; sem Python; sucesso",27,false
+2026-12-01,ERON-RIVER-ASTERION-001,day76_family_search_survival,1,1d20+5,19,"Face informada pelo jogador; sem Python; sucesso",24,false
