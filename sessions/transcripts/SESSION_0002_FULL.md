@@ -17656,3 +17656,35 @@ Maela coloca a notificação sobre a mesa.
 - Valor local a pagar: 2.700 PO até Dia80.
 
 A divisão territorial de 2.300 e 2.200 hectares, os preços oficiais e as despesas finais de 1 PO e 4 PP foram definidos pelo Mestre nesta cena. As despesas incluem quarto, café e rodada adicional, sem repetir a cobrança do jantar. O crédito de 470 PO cobre despesas administrativas, não o preço das terras; foram apropriadas 125 PO. A aquisição ainda depende do pagamento; nenhuma nova rolagem.
+
+## [1568] JOGADOR — 2026-11-30
+
+- Ótimo prometo não perder o prazo
+- Ed o lado de cá já está garantido
+
+## [1569] MESTRE — 2026-11-30
+
+### Dia 65 — 08h22 | Estalagem de Alda
+
+— Não tenho dúvidas de que cumprirá o prazo — responde Maela, guardando sua cópia da notificação.
+
+Ed sorri e bate com o indicador sobre o mapa.
+
+— Dois mil e trezentos hectares, meu amigo! E com os direitos minerais disponíveis incluídos. Do nosso lado, falta apenas quitar o valor e registrar o título.
+
+— Enquanto aguardamos o outro Conselho, posso preparar o planejamento do levantamento detalhado. Assim não perdemos tempo quando a aquisição estiver concluída.
+
+Alda, atrás do balcão, comenta:
+
+— Pelo menos hoje vocês começaram a manhã com café, e não com cerveja!
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 65, 08h22.
+- NPCs Presentes e Relação: Alda, Ed e Maela — aliados.
+- Linha de Missão Ativa: Quitar a aquisição local até o Dia 80 e acompanhar a jurisdição vizinha.
+- Eventos Cruciais Ocorridos: Eron reafirma compromisso com o prazo; Ed oferece preparar a próxima etapa cartográfica.
+- Condições do Jogador: 39/39 PV | CA 16 | Magias 2/2.
+- Valor local a pagar: 2.700 PO.
+- Caixa territorial: 145 PO e quatro barras de ouro avaliadas em 1.000 PO.
+
+Nenhum pagamento, rolagem ou nova decisão administrativa. O deferimento local permanece condicionado à quitação.
