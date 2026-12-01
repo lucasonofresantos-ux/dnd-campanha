@@ -16805,3 +16805,35 @@ Garrick continua aguardando sua decisão sobre a prorrogação da escolta.
 As distâncias são valores narrativos preliminares estabelecidos nesta interação; não representam cálculos a partir de uma caderneta real. Nenhuma rolagem, despesa ou alteração de XP. A área e a extensão total continuam pendentes.
 
 **Auditoria:** as seis expressões do turno 1527 também não tiveram execução Python comprovada, apesar da afirmação anterior. Registro a correção sem alterar os acontecimentos já narrados.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [1530] JOGADOR
+
+- E oque podemos fazer amanhã?
+
+## [1531] MESTRE
+
+### Dia 55 — 17h40 | Estalagem de Alda
+
+Ed aponta para o trecho ainda não levantado.
+
+— Amanhã podemos concentrar a equipe no perímetro externo. Com a rede de apoio já estabelecida, acredito que conseguiremos medir entre 3.000 e 4.000 metros novos, dependendo do relevo e da vegetação.
+
+— Vamos partir às seis, retomar a última estação, seguir pelas divisas e identificar os caminhos públicos, ocupações e restrições. No final do expediente, fazemos uma amarração independente à rede de apoio para conferir o trabalho. Se a autorização da outra jurisdição chegar, podemos reorganizar a frente seguinte.
+
+Garrick intervém:
+
+— Se quiser que eu continue acompanhando vocês, posso procurar a Iria ainda hoje. A diária continua sendo de duas peças de ouro, caso ela autorize a prorrogação.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 55, 17h40.
+- **NPCs Presentes e Relação:** Ed, Garrick, Alda e auxiliares.
+- **Linha de Missão Ativa:** Levantamento territorial da serra.
+- **Eventos Cruciais Ocorridos:** Planejamento preliminar do quarto dia de campo, com meta de 3.000 a 4.000 m de perímetro novo.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+
+A meta é uma estimativa do cartógrafo, não um resultado garantido. A prorrogação da escolta ainda não foi solicitada nem paga. Nenhuma rolagem ou despesa.
