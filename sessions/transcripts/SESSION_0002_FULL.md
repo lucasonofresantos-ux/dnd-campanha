@@ -18584,3 +18584,42 @@ O preço permanece em **95 PO pelo cavalo e pela sela militar completa**.
 A volta curta não exigiu teste de dados. A resistência em viagens longas e a reação a pontes ainda não foram verificadas.
 
 **Correção de auditoria:** a rolagem do exame anterior (19) não teve execução Python comprovada, apesar da afirmação feita. Preservo o resultado narrativo, sem rerrolagem retroativa, e corrijo o registro de dados.
+
+
+## [1610] JOGADOR
+
+- É um bom animal, um bom animal mesmo aqui o pagamento vai ser um bom reprodutor
+
+## [1611] MESTRE
+
+### Dia 65 — 11h15 | Estábulo de Osric
+
+Osric recebe as 95 peças de ouro, confere as moedas e aperta sua mão.
+
+— Que faça boas viagens, meu amigo. Quanto à reprodução, nunca o utilizei para cobrir minhas éguas, mas tem uma boa constituição. Cuide bem dele.
+
+O comerciante entrega as rédeas definitivamente e fornece um recibo da venda. Breu permanece encilhado, movimentando as orelhas ao ouvir os ruídos da rua.
+
+Ed aproxima-se.
+
+— Bela aquisição, Eron. Vamos até a Alda? Temos aquela conversa antes de você partir.
+
+**Aquisição concluída**
+
+| Item | Valor |
+|---|---:|
+| Breu — garanhão negro, 6 anos | 75 PO |
+| Sela militar, arreios e rédeas | 20 PO |
+| Total pago | 95 PO |
+| Saldo do caixa territorial | 4.560 PO |
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estábulo de Osric, Dia 65, 11h15.
+- **NPCs Presentes e Relação:** Ed — amigo; Osric — comerciante; Breu — sua montaria.
+- **Linha de Missão Ativa:** Viagem à jurisdição vizinha para concluir a aquisição territorial.
+- **Eventos Cruciais Ocorridos:** Compra de Breu e dos acessórios concluída. Visita à Alda e conversa com Ed pendentes.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+O pagamento saiu do caixa territorial, por ser a reserva disponível para a viagem. Patrimônio pessoal preservado: 6 PO, 2 PP e 8 PC. Nenhuma rolagem necessária. A fertilidade de Breu permanece não comprovada.
