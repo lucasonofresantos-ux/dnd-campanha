@@ -1258,3 +1258,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-01,ERON-RIVER-ASTERION-001,day77_group_stealth_sibling1,1,1d20+2,6,"container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice mantido 0",8,true
 2026-12-01,ERON-RIVER-ASTERION-001,day77_group_stealth_sibling2,1,1d20+2,12,"container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice mantido 0",14,true
 2026-12-01,ERON-RIVER-ASTERION-001,day77_group_stealth_sibling3,1,1d20+2,11,"container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice mantido 0",13,true
+
+2026-12-01,ERON-RIVER-ASTERION-001,audit_correction_turn1709_group_stealth,1,7x1d20,,"Sete resultados NPC anteriormente certificados não foram executados em Python; invalidar todas as sete entradas day77_group_stealth; chegada preservada como adjudicação narrativa; testes do jogador válidos",,false
