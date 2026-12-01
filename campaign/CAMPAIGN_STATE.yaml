@@ -4341,3 +4341,33 @@ day54_survey_local_contour_strategy:
   audit_correction: "Turno1523: seis expressões também sem execução Python comprovada; certificação anterior inválida. Narrativa preservada sem rerrolagem."
   last_saved_turn: 1525
   transcription_commit: "2b11d2341432e779a8c959e70a4d3a664a216dc"
+
+day55_survey_third_workday:
+  time: "17h35"
+  scene: "Estalagem de Alda"
+  present: ["Ed Harren", "quatro auxiliares", "Garrick — guarda", "Alda Tress"]
+  activity: "Eron solicita dupla conferência e continuidade. Descanso Dia54 20h30–Dia55 05h00; partida 06h. Contorno autorizado, amarração de estações e dupla conferência bem-sucedidos; circuito de apoio fechado, perímetro geral e cálculos ainda pendentes. Refeições 05h30, 08h30, 11h30, 14h30, 17h30. Retorno sem incidentes. Garrick termina designação inicial e oferece solicitar prorrogação à Iria."
+  council_status: "Posse provisória local, reserva e levantamento deferidos. Pedido externo despachado Dia53; recebimento, preferência, decisão e registros minerais pendentes."
+  personal_money: {gold: 27, silver: 4, copper: 0}
+  personal_pending_bill_cp: 300
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  alda_team_credit_reconciliation_pending: true
+  escort_daily_gp: 2
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  escort_days_used: 3
+  escort_extension_pending: true
+  ed_contract_balance_gp: 0
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  last_long_rest_end: "Dia55 05h00"
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: true
+  roll_verification: "Seis expressões efetivamente executadas via container.exec Python; git hash-object d35af70119bf684ea055619bb10678a1c4b03bbb conferido. Totais 27, 22, 18."
+  last_saved_turn: 1527
+  transcription_commit: "d454572c2c6938424f9db8b5793dfe3332543fd9"
