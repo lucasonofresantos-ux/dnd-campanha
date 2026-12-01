@@ -6378,3 +6378,13 @@ day78_eron_long_rest:
   exhaustion: 0
   conditions: []
   last_saved_turn: 1757
+
+
+day78_family_breakfast:
+  time: "Dia78 06h05"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  activity: "Eron cumprimenta e vai comer; encontra os sete familiares reunidos. Café servido e iniciado, consumo exato não aferido. Nikka pergunta sobre o sono; Gruner elogia banho quente e manifesta entusiasmo pela Oficina; Brakka confirma ter tomado banho e pergunta sobre visita a Três Fontes. Reações e horário adjudicados; sem rolagens, despesas ou deslocamento externo."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1759
