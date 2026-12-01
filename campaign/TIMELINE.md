@@ -1238,3 +1238,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 06h56–07h10: Eron convoca administradores e chama Vaeltharion; Sistema transmite convites. Gruner ouve tratamento Guardião. Tharandor, Lethárien e Ssyraeth chegam e saúdam família; administradores da Mina a caminho, dragão ainda não confirmou. Sem despesa ou rolagem. Turnos1716–1717.
 
 - Dia77, 07h15: Eron apresenta três administradores do Vale e explica autonomia do Vale e Mina; Sistema disponibiliza tradução. Thaelion e Nikka demonstram interesse; Gharum e Thar'Gorun chegam. Vaeltharion ainda ausente. Sem despesa ou rolagem. Turnos1718–1719.
+
+- Dia77, 07h25: Eron solicita café da manhã; construtos servem alimentos do Vale, consumo exato a conciliar. Vaeltharion chega e se apresenta à família, pousando longe das montarias. Sem gasto em moedas ou rolagem. Turnos1720–1721.
