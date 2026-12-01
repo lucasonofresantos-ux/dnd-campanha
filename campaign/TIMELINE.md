@@ -1101,3 +1101,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia65, 08h50: Harlan estima viagem de 10–14 dias, chegada Dias76–80 se partida Dia66; promete avisar de notícias. Eron acondiciona 7210 PO na Bolsa Porta-Tudo, incluindo reserva separada de 2700 PO. Sem despesa ou rolagem; chegada não garantida. Turnos 1576–1577.
 
 - Dia65, 08h52–09h05: Eron autoriza Harlan a descontar despesas adicionais da viagem familiar nas vendas futuras, encontra Ed e vai à Intendência. Maela informa que intendente está no gabinete com tesoureiro. Sem pagamento, despesa nova ou rolagem. Turnos 1578–1579.
+
+- Dia65, 09h07: Eron manifesta intenção de pagar a avaliação local; recebido pelo intendente e tesoureiro, que prepara recebimento de 2700 PO. Entrega e título pendentes. Turnos 1580–1581.
