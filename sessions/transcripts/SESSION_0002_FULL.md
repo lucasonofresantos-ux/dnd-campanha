@@ -17512,3 +17512,39 @@ Ed ergue a caneca.
 - Patrimônio pessoal: 25 PO e 9 PP; conta pendente com Alda: 16 PO, 6 PP e 2 PC.
 
 A rodada de três cervejas acrescentou 12 PC à conta. Os 90% são sua estimativa de progresso, não uma probabilidade oficial. O recebimento e o protocolo na autoridade externa ainda aguardam confirmação. A decisão local fortalece a impugnação dos 60 hectares na jurisdição vizinha, mas não decide diretamente aquele processo. Nenhuma nova rolagem ou pagamento.
+
+## [1560] JOGADOR — 2026-11-30
+
+- Vamos beber e aproveitar que hoje a gente merece Alda manda da boa para a gente
+
+## [1561] MESTRE — 2026-11-30
+
+### Dia 64 — 15h00 | Estalagem de Alda
+
+— Ah, então hoje vocês querem a boa? Esperem aí!
+
+Alda desaparece atrás do balcão e retorna com uma jarra de cerveja âmbar, de espuma cremosa e aroma de malte tostado. Traz também queijo curado, pão fresco e carne defumada.
+
+Ed prova a cerveja e abre um sorriso.
+
+— E pensar que há onze dias estávamos discutindo o preço de um levantamento! Foi um prazer trabalhar contigo, Eron. Fazia tempo que não encontrava alguém tão exigente com cartografia quanto eu.
+
+Maela ergue sua caneca.
+
+— Às boas amizades, aos mapas bem feitos e aos documentos que não voltam com exigências!
+
+Alda puxa uma cadeira para junto da mesa.
+
+— E a uma tarde em que ninguém me pede para mandar recados à Intendência!
+
+A tarde segue tranquila, entre conversas, risadas e cerveja. Às 16h00, vocês continuam reunidos. Nenhum novo recado chegou.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 64, 16h00.
+- NPCs Presentes e Relação: Alda, Ed e Maela — amigos e colaboradores.
+- Linha de Missão Ativa: Aguardar avaliação local e resposta da jurisdição vizinha.
+- Eventos Cruciais Ocorridos: Celebração na estalagem, sem novas notícias administrativas.
+- Condições do Jogador: 39/39 PV | CA 16 | Magias 2/2 | Caixa territorial: 145 PO e quatro barras de ouro.
+- Patrimônio pessoal: 25 PO e 9 PP; conta pendente com Alda: 17 PO e 2 PC.
+
+A jarra especial e os petiscos custaram 4 PP, lançadas à conta; preço definido pelo Mestre. Nenhuma rolagem ou condição mecânica nova.
