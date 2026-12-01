@@ -17227,3 +17227,26 @@ O valor não é uma avaliação oficial do subsolo integral. A aplicação do cr
 - Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro | Crédito administrativo: 470 PO.
 
 Nenhum pagamento adicional ou novo protocolo efetuado.
+
+## [1546] JOGADOR — 2026-11-30
+
+- Beleza só não relaxa no mapa por pressa
+
+## [1547] MESTRE — 2026-11-30
+
+### Dia 63 — 17h42 | Estalagem de Alda
+
+Ed ri, apertando a pasta de couro debaixo do braço.
+
+— Depois de dez dias andando por aquela serra? Nem pensar! Vou conferir novamente o fechamento, a escala, os marcos, as confrontações e as áreas excluídas. O mapa e o memorial precisam coincidir perfeitamente. Se encontrar alguma divergência, prefiro corrigi-la antes de protocolar.
+
+— Amanhã, às seis, meu amigo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 63, 17h42.
+- NPCs Presentes e Relação: Ed, Alda, Garrick e quatro auxiliares — aliados.
+- Linha de Missão Ativa: Aquisição definitiva da Serra do Veyra e dos direitos minerais.
+- Eventos Cruciais Ocorridos: Ed recebeu instrução de priorizar a precisão cartográfica sobre a pressa.
+- Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro.
+
+Nenhum avanço de dia, pagamento ou rolagem.
