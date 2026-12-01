@@ -21016,3 +21016,49 @@ Alda olha para o grupo e aponta para as mesas.
 
 *Presença de Ed e chegada de Harlan adjudicadas pelo Mestre. Nenhuma refeição, hospedagem ou quitação contratada nesta cena; Thûn-Khazad permanece em segredo.*
 
+
+## [1702] JOGADOR
+
+- Ah por favor prepare vamos para o Veyra de madrugada e preciso de cavalos ou mulas para transportar tudo veja quem tem pode mandar trazer e pago aqui com incilia e oque precisar e por favor a melhor bebida e comida para todos
+
+## [1703] MESTRE
+
+### Dia 76 — 20h25 | Estalagem de Alda
+
+— Deixe comigo! Hoje ninguém vai sair desta mesa com fome! — responde Alda, encaminhando-se para a cozinha.
+
+Harlan chama um de seus ajudantes e manda consultar Osric sobre animais de carga. Pouco depois, o rapaz retorna com a confirmação de que há três mulas disponíveis, com selas de carga e arreios, que podem ser entregues antes da madrugada.
+
+— Para subir o Veyra, eu escolheria as mulas — comenta Thaelion. — São mais adequadas às trilhas estreitas. Podemos distribuir as bagagens entre elas.
+
+Alda começa a servir carne assada, pão fresco, queijo, legumes, cerveja envelhecida e vinho. Gruner ergue sua caneca.
+
+— À família reunida! E à montanha desse desgraçado que cresceu demais!
+
+Harlan apresenta os valores combinados com Osric:
+
+| Despesa | Valor |
+|---|---:|
+| 3 mulas | 24 PO |
+| 3 selas de carga com arreios | 15 PO |
+| Jantar e bebidas para os onze à mesa | 7 PO |
+| Total | 46 PO |
+
+— Posso mandar trazer os animais e acertar a entrega aqui. Só precisamos conferir o volume das bagagens antes de carregá-los. Quanto ao transporte de Valdreon, vou conferir separadamente a prestação de contas.
+
+Nikka olha para você, sorrindo.
+
+— De madrugada? Agora estou ainda mais curiosa. O que tem naquela montanha, meu filho?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Três Fontes.
+- **NPCs Presentes e Relação:** Família, Alda, Harlan e Ed.
+- **Linha de Missão Ativa:** Preparativos para subir o Veyra de madrugada.
+- **Eventos Cruciais Ocorridos:** Jantar servido; três mulas reservadas para entrega antes da partida.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Despesas a acertar:** 46 PO, sem incluir eventual hospedagem ou saldo do transporte anterior.
+
+*Disponibilidade dos animais e preço do jantar adjudicados pelo Mestre. Nenhum débito efetuado ainda; aquisição, entrega e capacidade efetiva de carga pendentes de conferência. Sem rolagens.*
+
