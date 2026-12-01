@@ -400,3 +400,5 @@
 - [1818–1819] Eron relata à família que viu Ralf e Darian no Pulgueiro, fora de Valéria, evitando reconhecimento a caminho de conversar com um bruxo. Segundo Eron, Ralf confessou tê-lo drogado por ordem de alguém cujo nome começa com Gra. Identidade do mandante e ligação com o bruxo por esclarecer. SESSION_0002_FULL.md.
 
 - [1820–1821] Confissão de Eron à família. SESSION_0002_FULL.md.
+
+- [1822–1823] Eron pergunta se os dois incêndios, sua incriminação e o encontro no Pulgueiro indicam atuação fora do reino e por que tudo se aquietou. Família pondera hipóteses. Thaelion pergunta qual era a última pista antes da morte de Edric. Nenhuma ligação confirmada. SESSION_0002_FULL.md.

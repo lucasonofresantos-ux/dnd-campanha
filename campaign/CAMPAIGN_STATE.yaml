@@ -6636,3 +6636,7 @@ day78_pulgueiro_testimony:
 day78_confession:
   activity: "Eron conta que torturou Darian diante de Ralf para quebrar Ralf. Relata o fragmento Gra seguido de combustão inexplicada, raiva à época e pesar atual. O pronome do depoimento não esclarece inequivocamente quem pegou fogo; registros históricos divergem. Família ouve, sem teste."
   last_saved_turn: 1821
+
+day78_frontier_question:
+  activity: "Eron pergunta se os dois incêndios, sua incriminação e o encontro no Pulgueiro indicam atuação fora do reino e por que tudo se aquietou. Família pondera hipóteses. Thaelion pergunta qual era a última pista antes da morte de Edric. Nenhuma ligação confirmada."
+  last_saved_turn: 1823

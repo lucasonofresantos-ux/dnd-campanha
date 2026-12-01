@@ -2444,3 +2444,29 @@ Thaelion fala por último, mais baixo. — Agora entendo por que aquele começo 
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1822] JOGADOR
+
+- acho que isso não acabou, só quero saber exatamente oque é, os dois povoados queimados daquela forma, e quando estava cegando a gente poderosa fui incriminado pela morte do meu comandante... e eles fora do reino da Valherion, por que? sera que isso se estende alem de valdreon? e por que derrepente tudo ficou calmo
+
+### MESTRE — atualização
+
+Thaelion abre espaço na mesa para que Gruner possa desenhar sem riscar o caderno do armeiro.
+
+## [1823] MESTRE
+
+Gruner pega um pedaço de carvão e escreve três nomes no verso da folha do jantar: *Riacho de Pedra. Pedra Branca. Pulgueiro.* Demora um pouco mais no primeiro. — Foi ali que tu perdeu o Aldren e a Mirella. Dez anos depois, tu tava investigando Pedra Branca, o Edric apareceu morto e botaram a culpa em ti. Eu entendo por que tu quer olhar pros dois incêndios de novo, filho.
+
+Brakka puxa a folha pra perto. — Uma parte da tua pergunta tu mesmo já respondeu. Ralf e Darian atravessaram a fronteira e foram encontrar aquele bruxo. **Esse encontro aconteceu fora do reino.** Agora, por que escolheram o Pulgueiro? Podia ser o lugar onde encontrariam o sujeito, ou um lugar onde ninguém da Guarda fosse reconhecer os dois. Da minha banca, eu sempre via os fregueses chegarem. Pra saber de onde tinham vindo, eu precisava perguntar. — Ele passa a folha adiante. — E sobre essa calmaria… pelo menos uma coisa eles conseguiram com teu exílio. Tu perdeu o posto e o acesso que ele te dava. Talvez isso tenha bastado pra quem te tirou de lá. Também pode ser que tenham perdido teu rastro. Eu não sei te dizer qual das duas, filho.
+
+Thaelion acompanha com o dedo o nome de Pedra Branca. — Tem um pedaço dessa história que só tu pode nos contar. Tu disse que tava chegando a gente poderosa. **Qual foi a última pista concreta que tu e o Edric tinham em mãos antes de ele morrer?** Se alguém precisava interromper aquela investigação, eu queria entender o que vocês estavam prestes a descobrir.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Refeitório do Salão dos Seis Caminhos, jantar do dia 78.
+- **NPCs Presentes e Relação** — Gruner, Brakka, Nikka, Thaelion e teus três irmãos, em família.
+- **Linha de Missão Ativa** — Reconstituir a investigação de Pedra Branca nos dias anteriores à morte de Edric Valmont.
+- **Eventos Cruciais Ocorridos** — Eron levantou a possibilidade de atuação além de Valdreon. O encontro no Pulgueiro é o indício concreto fora do reino. O vínculo entre os incêndios, o mandante e a calmaria continua por esclarecer.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.
