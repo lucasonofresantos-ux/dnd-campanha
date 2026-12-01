@@ -18787,3 +18787,40 @@ Alda aponta para o livro.
 - **Caixa territorial:** 4.560 PO.
 
 O total de 39 PO foi definido nesta cena pelo Mestre como cobrança coletiva de hospedagem e alimentação da equipe, pois não havia discriminação anterior dessas despesas. Nenhuma nova moeda foi entregue e nenhuma rolagem realizada.
+
+
+## [1622] JOGADOR
+
+- Aqui mais 50 PO e se passar me avisa que eu pago Alda e eu agora vou viajar
+
+## [1623] MESTRE
+
+### Dia 65 — 11h45 | Estalagem de Alda
+
+Alda recebe as cinquenta moedas, separa nove para quitar a dívida e registra as restantes como crédito.
+
+— Pronto, meu querido. Quarenta e uma moedas para as próximas despesas. Pode viajar tranquilo que cuido deles. Mas vê se não volta machucado!
+
+Ed aperta sua mão.
+
+— Boa viagem, meu amigo. Amanhã, às seis, estaremos na serra. Quando retornar, terá meus relatórios esperando por você.
+
+Do lado de fora, Breu ergue a cabeça quando você se aproxima. Você solta as rédeas, monta e segue pela estrada que conduz à jurisdição vizinha. O céu está parcialmente nublado, e uma brisa fresca percorre os campos de final de outono. Aos poucos, as construções das Três Fontes ficam para trás.
+
+**Acerto financeiro**
+
+| Descrição | Valor |
+|---|---:|
+| Pagamento entregue | 50 PO |
+| Dívida quitada | 9 PO |
+| Crédito restante com Alda | 41 PO |
+| Caixa territorial disponível | 4.510 PO |
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estrada para a jurisdição vizinha, Dia 65, aproximadamente 12h00.
+- **NPCs Presentes e Relação:** Breu — montaria; Alda e Ed permaneceram nas Três Fontes.
+- **Linha de Missão Ativa:** Concluir a aquisição dos 2.200 hectares da parcela externa da serra.
+- **Eventos Cruciais Ocorridos:** Contas quitadas, crédito de 41 PO para a equipe e início da viagem.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+A chegada está estimada entre os dias 67 e 68, sem garantia. Os 50 PO foram retirados do caixa territorial. Nenhuma despesa de viagem ou rolagem adicional até este momento.
