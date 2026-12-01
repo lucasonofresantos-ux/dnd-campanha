@@ -5350,3 +5350,22 @@ day65_departure_external_jurisdiction:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1623
+
+
+day68_external_intendencia_arrival:
+  time: "Dia68 09h30"
+  scene: "Intendência do condado vizinho"
+  present: ["escrivã local desconhecida"]
+  activity: "Eron viaja com Breu em ritmo moderado, três noites em hospedarias, atravessa ponte de madeira Dia66 sem incidente relevante; custo pessoal 5PO, chegada Dia68 09h30. Breu amarrado diante do edifício, escrivã cumprimenta Eron. Carta, título local e cópias autenticadas em posse. Pedido externo ainda não consultado."
+  travel_status: "chegada concluída"
+  travel_cost_personal_gp: 5
+  territorial_cash_gp: 4510
+  personal_money: {gold: 1, silver: 2, copper: 8}
+  alda_team_credit_last_known_gp: 41
+  alda_credit_as_of: "Dia65; saldo atual não consultado"
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1625

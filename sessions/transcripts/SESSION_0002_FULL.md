@@ -18824,3 +18824,37 @@ Do lado de fora, Breu ergue a cabeça quando você se aproxima. Você solta as r
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
 
 A chegada está estimada entre os dias 67 e 68, sem garantia. Os 50 PO foram retirados do caixa territorial. Nenhuma despesa de viagem ou rolagem adicional até este momento.
+
+
+## [1624] JOGADOR
+
+- Vamos lá meu amigo, vamos a intendência do outro condado
+
+## [1625] MESTRE
+
+### Dias 65 a 68 — Viagem contornando a serra do Veyra
+
+Breu mantém um bom ritmo pela estrada. Você alterna o passo com o trote, reservando o galope para trechos curtos e fazendo paradas para que ele beba água e descanse. Na manhã do segundo dia, vocês atravessam uma ponte de madeira sobre um rio. O garanhão hesita por um instante diante do ruído das tábuas, mas segue adiante sem recuar.
+
+A viagem transcorre sem incidentes relevantes. Vocês passam três noites em hospedarias de estrada, com alimentação e abrigo para ambos.
+
+### Dia 68 — 09h30 | Intendência do condado vizinho
+
+A sede do condado é maior que as Três Fontes. Carroças atravessam uma praça pavimentada, cercada de estabelecimentos comerciais e edifícios administrativos. A intendência ocupa uma construção de pedra de dois pavimentos, com o brasão local acima da entrada.
+
+Você desmonta e prende Breu ao poste diante do edifício. Ao entrar, encontra três escrivães trabalhando entre pilhas de pergaminhos. Uma mulher de cabelos grisalhos ergue os olhos do livro de protocolos.
+
+— Bom dia, senhor. Em que podemos ajudá-lo?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência do condado vizinho, Dia 68, 09h30.
+- **NPCs Presentes e Relação:** Escrivã local — desconhecida; Breu — aguardando do lado de fora.
+- **Linha de Missão Ativa:** Aquisição da parcela externa de 2.200 hectares e dos direitos minerais disponíveis.
+- **Eventos Cruciais Ocorridos:** Viagem concluída; carta oficial, título local e documentos autenticados em posse de Eron.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Breu sem lesões aparentes.
+- **Caixa territorial:** 4.510 PO.
+- **Patrimônio pessoal:** 1 PO, 2 PP e 8 PC.
+
+Adotei viagem em ritmo moderado, com três descansos noturnos e despesas ordinárias de 5 PO pessoais, incluindo hospedagem, alimentação e trato de Breu. Nenhum teste foi necessário no percurso. A situação do pedido externo ainda não foi consultada.
