@@ -4403,3 +4403,34 @@ day55_survey_length_report:
   audit_correction: "Turno1527: seis expressões sem execução Python comprovada; certificação anterior inválida; narrativa preservada."
   last_saved_turn: 1529
   transcription_commit: "2928802e10f3efb3dff27eae64727ec8d7cc6eb9"
+
+day55_survey_fourth_day_plan:
+  time: "17h40"
+  scene: "Estalagem de Alda"
+  present: ["Ed Harren", "Garrick — guarda", "Alda Tress", "quatro auxiliares"]
+  activity: "Ed propõe Dia56 partida 06h, retomada da última estação, medição de perímetro externo autorizado e identificação de caminhos públicos, ocupações e restrições, com amarração independente ao fim do dia. Meta preliminar 3000–4000 m novos condicionada ao terreno. Garrick oferece procurar Iria hoje para prorrogação a 2 PO/dia, sujeita à aprovação. Nenhuma partida ou prorrogação autorizada nesta cena."
+  day55_new_perimeter_m_preliminary: 2400
+  day55_support_lines_m_preliminary: 1800
+  council_status: "Posse provisória local e levantamento deferidos; pedido externo despachado Dia53, recebimento e decisão pendentes."
+  personal_money: {gold: 27, silver: 4, copper: 0}
+  personal_pending_bill_cp: 300
+  territorial_cash_gp: 170
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  alda_team_credit_reconciliation_pending: true
+  escort_daily_gp: 2
+  escort_prepaid_gp: 6
+  escort_paid_days: 3
+  escort_days_used: 3
+  escort_extension_pending: true
+  ed_contract_balance_gp: 0
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  last_long_rest_end: "Dia55 05h00"
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: false
+  last_saved_turn: 1531
+  transcription_commit: "bd41684d28f64bff40aacd21f099a02f0a2eb738"
