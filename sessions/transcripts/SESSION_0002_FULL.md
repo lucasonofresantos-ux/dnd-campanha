@@ -17605,3 +17605,54 @@ Ao cair da tarde, Alda serve carne assada, batatas com ervas, pão e queijo. Ed 
 - Patrimônio pessoal: 25 PO e 9 PP; conta pendente com Alda: 18 PO, 2 PP e 2 PC.
 
 As bebidas e os alimentos adicionais custaram 1 PO e 2 PP, preço adjudicado pelo Mestre e lançado à conta. Nenhum pagamento, descanso longo ou rolagem efetuado.
+
+## [1566] JOGADOR — 2026-11-30
+
+- Pode guardar meu amigo sem problema depois de ter os direitos fique a vontade mas hoje vamos beber comer e dormir e amanhã café da manhã e esperar o valor
+
+## [1567] MESTRE — 2026-11-30
+
+### Dia 64 — 19h10 | Estalagem de Alda
+
+— Obrigado, meu amigo. Guardarei a cópia somente depois de concluirmos a aquisição — responde Ed, erguendo a caneca.
+
+A noite prossegue tranquilamente. Depois de mais uma rodada, vocês encerram a comemoração. Você se recolhe às 20h30 e descansa sem interrupções.
+
+### Dia 65 — 08h20 | Estalagem de Alda
+
+Você desperta às cinco, toma o café da manhã e quita a conta de Alda, no valor de 19 PO, 6 PP e 2 PC.
+
+Pouco depois das oito, Maela chega com um documento selado pela Fazenda.
+
+— Eron, chegou a avaliação oficial da nossa jurisdição. Aplicaram a faixa mínima, conforme a decisão do Conselho.
+
+**Avaliação oficial — jurisdição das Três Fontes**
+
+| Item | Valor |
+|---|---:|
+| Aquisição da superfície — 2.300 ha líquidos | 2.050 PO |
+| Direitos minerais integrais disponíveis | 650 PO |
+| Taxas e registros | 125 PO |
+| Total | 2.825 PO |
+| Taxas cobertas pelo adiantamento administrativo | −125 PO |
+| **Valor a pagar** | **2.700 PO** |
+
+— Você tem até o Dia 80 para quitar o valor. Podemos receber em moedas ou ouro avaliado. Após a quitação, será expedido o título definitivo da parcela local.
+
+— Os outros 2.200 hectares líquidos dependem da decisão da jurisdição vizinha. Ainda não recebemos a confirmação do protocolo externo nem sua avaliação.
+
+Maela coloca a notificação sobre a mesa.
+
+— Agora já temos o primeiro valor oficial, meu amigo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 65, 08h20.
+- NPCs Presentes e Relação: Alda, Ed e Maela — aliados.
+- Linha de Missão Ativa: Quitar aquisição local até Dia80; acompanhar jurisdição vizinha.
+- Eventos Cruciais Ocorridos: Ed autorizado a guardar cópia após aquisição; avaliação oficial local recebida; conta de Alda quitada; descanso longo concluído.
+- Condições do Jogador: 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- Patrimônio pessoal: 6 PO, 2 PP e 8 PC; conta de Alda quitada.
+- Caixa territorial: 145 PO e quatro barras de ouro avaliadas em 1.000 PO; adiantamento administrativo remanescente: 345 PO.
+- Valor local a pagar: 2.700 PO até Dia80.
+
+A divisão territorial de 2.300 e 2.200 hectares, os preços oficiais e as despesas finais de 1 PO e 4 PP foram definidos pelo Mestre nesta cena. As despesas incluem quarto, café e rodada adicional, sem repetir a cobrança do jantar. O crédito de 470 PO cobre despesas administrativas, não o preço das terras; foram apropriadas 125 PO. A aquisição ainda depende do pagamento; nenhuma nova rolagem.
