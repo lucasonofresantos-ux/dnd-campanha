@@ -5487,3 +5487,23 @@ day68_ponte_de_pedra_arrival:
   xp_provisional: 3950
   dice_rolled: true
   last_saved_turn: 1639
+
+
+day68_ponte_de_pedra_paid:
+  time: "10h42"
+  scene: "Salão da Estalagem da Ponte de Pedra, Ribeira Alta"
+  present: ["Marta Vale", "demais clientes"]
+  activity: "Eron paga 2PO5PP, identifica-se e autoriza Marta a chamá-lo se procurado. Marta registra hóspede, entrega chave do quarto 4, promete encaminhar recados e solicitar ao tratador cuidados de Breu; almoço ao meio-dia, oferece hidromel ainda não aceito. Hospedagem, três refeições, três doses, banho e estábulo quitados; consumo pendente. Pagamento debitado do caixa territorial por viagem administrativa e saldo pessoal insuficiente."
+  lodging_paid: true
+  room_key: 4
+  lodging_cost_gp: 2.5
+  territorial_cash_gp: 4507.5
+  personal_money: {gold: 1, silver: 2, copper: 8}
+  council_hearing_planned: "Dia69 14h00"
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  audit_previous: "Turno1639: Percepção 1d20+7 [5]+7=12 não teve execução Python efetiva. Resultado numérico inválido, descrição geral preservada; correção acrescentada ao ROLL_LOG, sem rerrolagem."
+  last_saved_turn: 1641
