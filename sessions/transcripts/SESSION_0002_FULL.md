@@ -16906,3 +16906,80 @@ Ed sorri.
 - **Escolta:** 4/6 diárias cumpridas, duas já pagas restantes.
 
 As distâncias são estimativas narrativas de campo, ainda sujeitas aos cálculos de fechamento. Os 6.000 m correspondem somente aos dias 55 e 56, não ao perímetro acumulado integral. Despesas da equipe a conciliar. Nenhum XP novo.
+
+GitHub sincronizado. Transcrição, estado, cronologia, ficha e rolagens atualizados, com cinco commits confirmados.
+
+## [1534] JOGADOR
+
+- Então vamos continuar nesse ritmo até ter retorno deles, bora
+
+## [1535] MESTRE
+
+### Dias 57 e 58 | Levantamento do Monte Veyra
+
+A equipe mantém a rotina: despertar às 05h00, café às 05h30, partida às 06h00, refeições a cada três horas e descanso às 20h30.
+
+No quinto dia, o terreno se torna mais difícil. A vegetação fecha algumas visadas e a descrição de uma divisa exige verificações adicionais. Quatro tentativas malsucedidas consomem duas horas, mas vocês conseguem resolver os problemas sem abandonar o trecho.
+
+No sexto dia, o terreno permite trabalhar com maior rapidez. Ed amarra as novas estações à rede de apoio e realiza a conferência independente.
+
+**Rolagens dos dois dias**
+
+| Dia e teste | Vantagem, modificador e Orientação | Total |
+|---|---|---:|
+| 57 — Sobrevivência, 1ª | [4, 3], mantém 4 +5 +1d4 [4] | 13 — falha |
+| 57 — Sobrevivência, 2ª | [5, 5], mantém o primeiro 5 +5 +1d4 [1] | 11 — falha |
+| 57 — Sobrevivência, 3ª | [9, 19], mantém 19 +5 +1d4 [2] | 26 — sucesso |
+| 57 — Investigação da divisa, 1ª | [7, 5], mantém 7 +6 +1d4 [1] | 14 — falha |
+| 57 — Investigação da divisa, 2ª | [1, 3], mantém 3 +6 +1d4 [1] | 10 — falha |
+| 57 — Investigação da divisa, 3ª | [2, 20], mantém 20 +6 +1d4 [1] | 27 — sucesso |
+| 57 — Conferência | [15, 1], mantém 15 +6 +1d4 [4] | 25 — sucesso |
+| 58 — Sobrevivência | [20, 13], mantém 20 +5 +1d4 [1] | 26 — sucesso |
+| 58 — Investigação da divisa | [18, 6], mantém 18 +6 +1d4 [3] | 27 — sucesso |
+| 58 — Conferência | [9, 8], mantém 9 +6 +1d4 [4] | 19 — sucesso |
+
+Em cada teste, o outro d20 foi descartado. As vinte expressões (2d20kh1+5 ou 2d20kh1+6 e 1d4) foram realmente executadas em Python; o hash Git do script conferiu com o repositório.
+
+**Produção preliminar de perímetro externo**
+
+| Dia | Perímetro novo |
+|---|---:|
+| 55 | 2.400 m |
+| 56 | 3.600 m |
+| 57 | 2.200 m |
+| 58 | 3.900 m |
+| **Total desses quatro dias** | **12.100 m** |
+
+### Dia 58 — 17h40 | Estalagem de Alda
+
+Ao retornarem, Alda entrega um envelope selado.
+
+— Chegou da Intendência, Eron. Maela disse que é a resposta que você estava esperando.
+
+O documento comunica o deferimento da posse provisória sobre as terras públicas disponíveis da serra na outra jurisdição, pelo prazo de 120 dias, acompanhado de reserva administrativa e autorização de levantamento. A continuidade territorial foi acolhida como fundamento do pedido. Direitos anteriores permanecem ressalvados.
+
+A consulta mineral indica nenhuma concessão de lavra vigente identificada na área preliminar consultada e um requerimento anterior de prospecção de ferro, ainda não deferido, protocolado no Dia 47. A delimitação desse requerimento precisa ser confrontada com o levantamento. Não há autorização nova de lavra decorrente dele.
+
+Ed abre um sorriso.
+
+— Agora podemos trabalhar dos dois lados e fechar a serra inteira. Vamos conferir os documentos originais antes de incorporar a área requerida ao memorial.
+
+Garrick lembra que completou as seis diárias contratadas. Uma nova prorrogação dependerá da autorização de Iria.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 58, 17h40.
+- **NPCs Presentes e Relação:** Ed, quatro auxiliares, Garrick e Alda.
+- **Linha de Missão Ativa:** Levantamento integral da serra e aquisição definitiva.
+- **Eventos Cruciais Ocorridos:** Posse provisória e levantamento deferidos na outra jurisdição; consulta mineral recebida; 12.100 m novos nos dias 55–58.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 27 PO e 4 PP; conta pessoal pendente de 7 PO e 5 PP.
+- **Caixa territorial:** 164 PO e quatro barras de ouro.
+- **Escolta:** 6/6 diárias cumpridas; nova prorrogação pendente.
+
+A decisão externa, o requerimento de prospecção e as distâncias são fatos narrativos introduzidos pelo Mestre neste turno. O perímetro integral e a área ainda não foram calculados. Não há aquisição definitiva nem direito mineral novo concedido. Nenhum novo pagamento ou XP; despesas da equipe a conciliar.
+
+**Auditoria:** as seis expressões do turno 1533 não tiveram execução Python comprovada; a certificação anterior foi incorreta. Preservo o histórico sem rerrolar. Neste turno 1535, a execução das vinte expressões foi efetivamente confirmada pelo executor e pelo hash Git d35af70119bf684ea055619bb10678a1c4b03bbb.
