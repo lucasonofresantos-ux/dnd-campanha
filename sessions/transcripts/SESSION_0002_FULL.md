@@ -1002,3 +1002,41 @@ Brakka apoia os cotovelos na mesa.
 
 *O milhão de PO é uma projeção de Eron, não uma avaliação confirmada. Nenhuma venda, abertura comercial, nomeação ou nova extração autorizada nesta interação. Sem rolagens ou despesas em moedas.*
 
+
+## [1738] JOGADOR
+
+- sim e de ferro e carvão fora a produção do vale já temos de mais, e o pior é que não precisamos vender nada se não quisermos, francamente não precisamos comprar nada, comida tem de tudo, metal tem, armas tem, o caminho do saber tem todo conhecimento do mundo temos forjas e porto, a pior parte que nem vender não precisamos
+
+## [1739] MESTRE
+
+### Dia 77 — 16h17 | Thoradin, o Porto
+
+Brakka fica em silêncio por alguns instantes, olhando os cais. Então começa a rir.
+
+— Pelos deuses, filho! Passei a vida inteira negociando porque precisava sustentar nossa família. Agora você me oferece a oportunidade de negociar sem precisar vender absolutamente nada! Sabe o que isso significa? Se um comprador oferecer um preço ruim, posso simplesmente mandá-lo embora!
+
+Thaelion apoia a mão no ombro do goblin.
+
+— E não precisaremos destruir uma floresta ou esgotar uma mina para pagar nossas contas.
+
+— Precisamente — acrescenta o Sistema. — A capacidade de autossuficiência dos Seis Caminhos é elevada. Contudo, ainda precisamos verificar necessidades específicas, insumos raros e a capacidade de abastecimento de uma população maior.
+
+Nikka sorri, olhando para os filhos.
+
+— Para mim, saber que nenhum dos nossos pequenos precisará passar fome já vale mais do que todo aquele ouro.
+
+Brakka termina o chá e olha novamente para você.
+
+— Sabe, filho, pela primeira vez na vida posso pensar em construir um negócio sem medo de fracassar financeiramente a cada viagem. Mas me diga uma coisa: depois de recuperar tudo isso, o que você pretende fazer da sua própria vida?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados.
+- **Linha de Missão Ativa:** Integração familiar e planejamento comercial sustentável.
+- **Eventos Cruciais Ocorridos:** Família discute a autossuficiência dos Seis Caminhos e a liberdade de comercializar apenas quando conveniente.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Autossuficiência absoluta ainda não certificada para todos os insumos ou uma população maior. Reações adjudicadas; sem rolagens, despesas ou novas ordens.*
+
