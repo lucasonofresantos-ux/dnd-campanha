@@ -4434,3 +4434,38 @@ day55_survey_fourth_day_plan:
   dice_rolled: false
   last_saved_turn: 1531
   transcription_commit: "bd41684d28f64bff40aacd21f099a02f0a2eb738"
+
+day56_survey_fourth_workday:
+  time: "17h35"
+  scene: "Estalagem de Alda"
+  present: ["Ed Harren", "Garrick — guarda", "Alda Tress", "quatro auxiliares"]
+  activity: "Eron antecipa 6 PO territoriais para três diárias adicionais; Iria autoriza e emite recibo por meio de Garrick. Descanso Dia55 20h30–Dia56 05h00. Partida 06h, refeições 05h30, 08h30, 11h30, 14h30, 17h30. Testes Sobrevivência 23 e Investigação 27 e 20 com vantagem e Orientação, seis expressões efetivamente executadas via container.exec Python, hash conferido. Quarto dia sem incidentes. Maela comunica confirmação do recebimento do pedido externo, decisão e consulta mineral pendentes."
+  day55_new_perimeter_m_preliminary: 2400
+  day55_support_lines_m_preliminary: 1800
+  day56_new_perimeter_m_preliminary: 3600
+  day56_support_lines_m_preliminary: 800
+  day55_56_new_perimeter_m_preliminary: 6000
+  council_status: "Posse provisória local e levantamento deferidos; pedido externo despachado Dia53, recebimento confirmado Dia56, decisão e certidões pendentes."
+  personal_money: {gold: 27, silver: 4, copper: 0}
+  personal_pending_bill_cp: 450
+  territorial_cash_gp: 164
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  alda_team_credit_reconciliation_pending: true
+  escort_daily_gp: 2
+  escort_prepaid_gp: 12
+  escort_paid_days: 6
+  escort_days_used: 4
+  escort_extension_pending: false
+  ed_contract_balance_gp: 0
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  last_long_rest_end: "Dia56 05h00"
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: true
+  roll_verification: "Seis expressões executadas via container.exec Python; git hash-object d35af70119bf684ea055619bb10678a1c4b03bbb conferido; totais 23,27,20."
+  last_saved_turn: 1533
+  transcription_commit: "05d821ea2c8d4edda7114fe09c6964a4d86eb093"
