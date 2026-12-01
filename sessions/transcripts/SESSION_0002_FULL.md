@@ -1790,3 +1790,54 @@ Ele examina novamente as articulações da armadura.
 
 *Sem novos projetos autorizados, alterações mecânicas, rolagens ou despesas.*
 
+
+## [1780] JOGADOR
+
+- boa tambem, ou uma cimitarra, mas vamos da um olhada em como fabrica o manta elfico
+
+## [1781] MESTRE
+
+### Dia 78 — 07h00 | Baraz-Khaz, o Saber
+
+— Uma cimitarra também seria interessante — concorda Gruner, acompanhando você até a biblioteca.
+
+A pedido de vocês, um construto recupera o projeto do Manto Élfico. Sobre a mesa, o Sistema projeta os esquemas de uma trama de tecido entrelaçada com inscrições de camuflagem arcana.
+
+— A fabricação é perfeitamente compatível com nossas instalações, Guardião. Não exige o uso da Grande Forja, mas de uma estação de tecelagem e encantamento.
+
+**Projeto — Manto Élfico**
+
+| Requisito | Especificação |
+|---|---|
+| Raridade | Incomum |
+| Materiais | Equivalente a 200 PO |
+| Ferramentas | Tecelão ou Funileiro |
+| Conhecimento | Proficiência em Arcanismo e nas ferramentas escolhidas |
+| Um artesão | 10 dias de trabalho |
+| Dois artesãos qualificados | 5 dias de trabalho |
+| Magias preparadas | Nenhuma exigida |
+| Sintonização | Necessária |
+
+— O projeto descreve tecido fino, fios adequados à trama arcana, pigmentos e reagentes de encantamento. Precisamos conferir esses materiais nas reservas e designar os especialistas.
+
+**Efeitos quando equipado e sintonizado:**
+- Vantagem em seus testes de Furtividade: 2d20kh1+9.
+- Desvantagem nos testes de Percepção realizados para detectar você.
+
+Gruner observa os desenhos.
+
+— Combinado com essa sua armadura, será muito útil. E o melhor é que não precisamos sacrificar sua mobilidade.
+
+— Deseja que eu confira os estoques e encaminhe o projeto para fabricação? — pergunta o Sistema.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Biblioteca de Baraz-Khaz, o Saber.
+- **NPCs Presentes e Relação:** Gruner e Sistema Central — aliados.
+- **Linha de Missão Ativa:** Fabricação de equipamentos especiais.
+- **Eventos Cruciais Ocorridos:** Projeto do Manto Élfico consultado; requisitos técnicos identificados.
+- **Condições do Jogador:** 39/39 PV | CA 17 | Magias 2/2.
+
+*Regras de fabricação e propriedades: D&D 2024. Componentes narrativos do projeto são adjudicações do Mestre. Disponibilidade de materiais e especialistas ainda não confirmada. Nenhum material reservado ou consumido; fabricação não iniciada. Sem rolagens ou despesas.*
+
