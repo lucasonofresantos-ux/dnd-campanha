@@ -659,3 +659,33 @@ A visita aos seis territórios está concluída. A família permanece reunida em
 
 *Horários, almoço, assistência dos construtos e reações adjudicados pelo Mestre. Breu e três mulas permanecem no Vale sob cuidados dos construtos; bagagens não descarregadas por ordem do jogador. Consumo de alimentos não conciliado. Nenhuma nomeação, abertura exterior, nova rolagem ou despesa em moedas. Fechamento da entrada original após a chegada continua não confirmado.*
 
+
+## [1732] JOGADOR
+
+- Ah podem ficar a vontade, deu trabalho reativar tudo mas está funcionando, e bem pai Brakka você está bem e calmo? Sistema trás um chá calmante para ele toma por favor que ele pode ter um ataque na próxima parte
+
+## [1733] MESTRE
+
+### Dia 77 — 16h05 | Thoradin, o Porto
+
+Brakka interrompe a inspeção dos armazéns e vira-se para você, franzindo a testa.
+
+— Calmo? Filho, acabei de descobrir que temos acesso a uma mina, uma forja e um porto inteiro. Estou perfeitamente calmo!
+
+— Solicitação recebida, Guardião — responde o Sistema.
+
+Um construto aproxima-se trazendo uma xícara de chá de ervas. Brakka aceita, sopra a bebida e toma um gole. Nikka começa a rir, enquanto Gruner cruza os braços, igualmente curioso.
+
+— Se até agora não precisei de chá e agora você está me oferecendo um calmante... — Brakka puxa uma cadeira e se senta. — Pelos deuses, rapaz, o que mais você tem para me mostrar?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados.
+- **Linha de Missão Ativa:** Integração familiar e recuperação dos Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Brakka recebe o chá e aguarda a próxima revelação.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Sem rolagens, despesas em moedas ou alterações mecânicas. Fechamento da entrada original ainda não confirmado.*
+
