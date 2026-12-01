@@ -1181,3 +1181,45 @@ O Sistema conclui:
 
 *Propostas e manifestações de interesse, não nomeações. Autonomia civil da Mina e do Vale preservada; comando militar permanece com Eron. Conselho ainda não constituído. Sem rolagens ou despesas.*
 
+
+## [1746] JOGADOR
+
+- Por mim tudo bem, e tem o povo de três fontes, tem pessoas boas e de confiança lá, vale a pena ajudar nas claro não colocaria eles administrando nada ainda, mas são pessoas boas a Alda, o Ed, a iria e o halan, isso fora o ferreiro o intendente e a (o nome da outra que trabalha lá)
+
+## [1747] MESTRE
+
+### Dia 77 — 16h28 | Thoradin, o Porto
+
+*(A escrivã da Intendência de Três Fontes é Maela Voss. O ferreiro é Durnak Mão de Ferro e o comerciante é Harlan.)*
+
+Brakka concorda, apoiando as mãos sobre a mesa.
+
+— Então já temos pessoas com quem podemos estabelecer relações comerciais e de cooperação sem revelar os Seis Caminhos. Conhecer alguém de confiança não significa precisar contar todos os nossos segredos.
+
+Nikka sorri.
+
+— E podemos ajudar o povoado sem exigir nada em troca. Se temos excedentes de alimentos e medicamentos, seria bom que ninguém lá passasse necessidade.
+
+Gruner ergue uma sobrancelha ao ouvir o nome do ferreiro.
+
+— Durnak? Gostaria de conhecer esse colega quando visitarmos Três Fontes.
+
+Tharandor volta-se para Thaelion.
+
+— Quanto à sua colaboração conosco, será bem-vindo. Podemos percorrer as florestas juntos e conhecer melhor suas habilidades.
+
+Brakka então pergunta:
+
+— Filho, como é a situação das famílias mais pobres de Três Fontes? Você conhece o povoado melhor do que nós. Há alguma necessidade que poderíamos atender sem comprometer nosso sigilo?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados.
+- **Linha de Missão Ativa:** Organização dos Seis Caminhos e cooperação com Três Fontes.
+- **Eventos Cruciais Ocorridos:** Eron identifica contatos externos de confiança; família discute assistência e cooperação; Thaelion recebe convite para colaborar no Vale.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Nenhum contato externo informado sobre Thûn-Khazad, nenhuma nomeação formal, doação ou compromisso comercial novo. Reações adjudicadas; sem rolagens ou despesas.*
+
