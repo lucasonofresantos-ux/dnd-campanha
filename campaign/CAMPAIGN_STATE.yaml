@@ -4963,3 +4963,26 @@ day65_local_acquisition_paid:
   dice_rolled: false
   last_saved_turn: 1583
   transcription_commit: "faf309c6310ea0ca1af2e663e79016335cef7035"
+
+
+day65_external_quittance_supplement:
+  time: "09h38"
+  scene: "Intendência das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "Intendente", "Tesoureiro"]
+  activity: "Eron autoriza envio da quitação e reitera preferência sobre pedidos não deferidos antes da posse provisória e manutenção da faixa mínima. Intendente distingue reconhecimento local de decisão externa ainda pendente, inclusive prospecção de ferro sobre 60 ha. Maela autentica termo e protocola complemento para remessa ainda hoje; remessa e recebimento não confirmados. Título local em preparação; assinatura pendente."
+  area_net_ha: {local: 2300, external: 2200, total: 4500}
+  local_title_status: "Integralmente quitado; título em preparação"
+  external_status: "Complemento protocolado localmente para remessa; decisão, preferência e avaliação mínima externas não confirmadas"
+  territorial_cash_gp: 4655
+  bars_with_eron: 4
+  bars_consigned: 24
+  administrative_credit_gp: 345
+  valuation_local_due_gp: 0
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1585
+  transcription_commit: "b0e840b1cb08a38e308111bd687f7cd6347e8c97"
