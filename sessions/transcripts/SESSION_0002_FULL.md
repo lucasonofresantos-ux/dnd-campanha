@@ -16983,3 +16983,104 @@ Garrick lembra que completou as seis diárias contratadas. Uma nova prorrogaçã
 A decisão externa, o requerimento de prospecção e as distâncias são fatos narrativos introduzidos pelo Mestre neste turno. O perímetro integral e a área ainda não foram calculados. Não há aquisição definitiva nem direito mineral novo concedido. Nenhum novo pagamento ou XP; despesas da equipe a conciliar.
 
 **Auditoria:** as seis expressões do turno 1533 não tiveram execução Python comprovada; a certificação anterior foi incorreta. Preservo o histórico sem rerrolar. Neste turno 1535, a execução das vinte expressões foi efetivamente confirmada pelo executor e pelo hash Git d35af70119bf684ea055619bb10678a1c4b03bbb.
+
+## [1536] JOGADOR — 2026-11-30
+
+- Sim e temos que terminar antes da lavra deles ser liberada e assim entrar primeiro com a área adquirida e ter a preferência
+- Barril aqui para mais 6 dias mande para a iria e para a vigília
+- Vamos continuar nesse ritmo até terminar e se terminarmos mais cedo pago uma gratificação bora lá
+
+## [1537] MESTRE — 2026-11-30
+
+### Dia 58 — 17h45 | Estalagem de Alda
+
+Garrick recebe as 12 peças de ouro referentes às seis diárias adicionais.
+
+— Vou encaminhar à Iria e à Vigília ainda hoje.
+
+Ed recolhe os documentos das duas jurisdições e estende o mapa sobre a mesa.
+
+— Agora temos liberdade para fechar a poligonal. Quanto antes protocolarmos a aquisição definitiva, melhor. Só precisamos distinguir os direitos minerais já constituídos daqueles que ainda estão sendo requeridos.
+
+Ao ouvir sobre a gratificação, um dos auxiliares sorri.
+
+— Amanhã estaremos aqui antes das seis!
+
+### Dias 59 a 62 — Levantamento da serra
+
+Iria autoriza a prorrogação da escolta. Durante os quatro dias seguintes, vocês mantêm a rotina de trabalho, saindo às seis da manhã, alimentando-se a cada três horas e realizando conferências independentes das medições.
+
+No terceiro dia, um trecho de terreno acidentado e uma divergência na amarração atrasam o trabalho em uma hora. A equipe repete as medições e corrige a inconsistência.
+
+Na tarde do quarto dia, vocês finalmente alcançam a estação de referência que faltava para fechar o perímetro.
+
+Ed confere suas anotações, olha novamente pelo instrumento e anuncia:
+
+— Fechamos, Eron! Contornamos a maldita serra inteira!
+
+| Dia | Perímetro novo |
+|---|---:|
+| 59 | 3.500 m |
+| 60 | 3.300 m |
+| 61 | 3.100 m |
+| 62 | 2.100 m |
+| **Total** | **12.000 m** |
+
+### Dia 63 — 17h30 | Estalagem de Alda
+
+Depois de um dia de cálculos, desenho e dupla conferência, Ed traz o mapa e os memoriais separados por jurisdição, unidos pela mesma rede de referência.
+
+| Apuração | Resultado |
+|---|---:|
+| Perímetro externo dos dias 53–54, apurado das cadernetas | 5.200 m |
+| Perímetro externo dos dias 55–58 | 12.100 m |
+| Perímetro externo dos dias 59–62 | 12.000 m |
+| **Perímetro externo total** | **29.300 m** |
+| Área bruta | 4.630 ha |
+| Concessão de ferro vigente, excluída do pedido | 90 ha |
+| Faixas de circulação pública | 25 ha |
+| Demais áreas indisponíveis | 15 ha |
+| **Área líquida requerida** | **4.500 ha** |
+
+Ed aponta uma região hachurada.
+
+— O requerimento anterior de prospecção de ferro intercepta sessenta hectares da área líquida. Está destacado no mapa, mas não o descontei como direito constituído, porque ainda não foi deferido na última consulta. Maela precisa confirmar a situação atual antes do protocolo. A preferência também precisa ser reconhecida pela autoridade competente.
+
+Ele coloca os documentos sobre a mesa.
+
+— Minha parte está pronta. Amanhã podemos apresentar os dois memoriais à Intendência. Fizemos o campo em dez dias e o escritório em mais um. E ainda sobraram duas diárias da Vigília.
+
+### Rolagens — vantagem e Orientação
+
+| Dia e teste | d20 (mantido) | Bônus + d4 | Total |
+|---|---|---|---:|
+| 59 Sobrevivência | [14,1] (14) | +5 +1 | 20 |
+| 59 Investigação | [12,20] (20) | +6 +1 | 27 |
+| 59 Conferência | [4,11] (11) | +6 +2 | 19 |
+| 60 Sobrevivência | [15,18] (18) | +5 +1 | 24 |
+| 60 Investigação | [1,9] (9) | +6 +1 | 16 |
+| 60 Conferência | [6,10] (10) | +6 +4 | 20 |
+| 61 Sobrevivência | [7,7] (7) | +5 +1 | 13 — falha |
+| 61 Nova tentativa | [9,16] (16) | +5 +1 | 22 |
+| 61 Investigação | [14,14] (14) | +6 +4 | 24 |
+| 61 Conferência | [4,5] (5) | +6 +1 | 12 — falha |
+| 61 Nova conferência | [14,15] (15) | +6 +1 | 22 |
+| 62 Sobrevivência | [2,19] (19) | +5 +4 | 28 |
+| 62 Investigação | [13,13] (13) | +6 +1 | 20 |
+| 62 Conferência | [17,11] (17) | +6 +2 | 25 |
+| 63 Cálculos | [16,18] (18) | +6 +1 | 25 |
+| 63 Dupla conferência | [10,19] (19) | +6 +4 | 29 |
+
+Expressões: 2d20kh1+5 (Sobrevivência), 2d20kh1+6 (Investigação e conferências), 1d4 (Orientação). O outro d20 é descartado. Em empates, mantém-se o primeiro. As 32 expressões foram executadas em Python com o script cujo hash Git confere com o repositório.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 63, 17h30.
+- NPCs Presentes e Relação: Ed, quatro auxiliares, Garrick e Alda — aliados e colaboradores.
+- Linha de Missão Ativa: Aquisição definitiva da serra e posterior requerimento mineral.
+- Eventos Cruciais Ocorridos: Levantamento e memoriais concluídos; 4.500 ha líquidos requeríveis, sem aquisição definitiva.
+- Condições do Jogador: 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível | 3.950/6.500 XP provisórios.
+- Caixa territorial: 152 PO e quatro barras de ouro.
+- Patrimônio pessoal: 27 PO e 4 PP; conta pendente de 15 PO.
+- Escolta: 10 de 12 diárias utilizadas; duas restantes.
+
+As dimensões, áreas e sobreposição são adjudicações cartográficas do cenário fictício, não cálculos a partir de coordenadas reais disponibilizadas. Interpretei “Barril” como Garrick e o pagamento como 12 PO do caixa territorial. Nenhuma gratificação foi debitada, pois você ainda não definiu o valor. O trabalho está concluído, mas não protocolei a aquisição definitiva nem presumi a preferência mineral.
