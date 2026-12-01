@@ -1308,3 +1308,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78, 07h30–09h00: Gharum e Thar’Gorun ensinam Eron e Gruner sobre extração sustentável e beneficiamento de mithral e adamantina. Gruner propõe ensaios para ferramentas especiais; Gharum oferece amostras refinadas ainda não entregues. Sem nova retirada, fabricação, rolagem ou despesa. Turnos1786–1787.
 
 - Dia78, 09h20: Eron aceita ensaios metalúrgicos com Gruner. Transferência interna de 1kg de mithral refinado e 1kg de adamantina refinada para Oficina. Preparadas amostras; teste de Inteligência/Ferreiro com vantagem (2d20kh1+6) solicitado, aguardando jogador. Sem resultado, bônus ou despesa. Turnos1788–1789.
+
+- Dia78, 10h40: Eron e Gruner obtêm sucesso no primeiro ensaio de união de mithral e adamantina (2d20kh1+6 [9,11], total17, CD17; Python executado e hash conferido). Junção resiste a ensaios iniciais, durabilidade prolongada pendente. Nenhuma ferramenta definitiva ou bônus concedido. Turnos1790–1791.
