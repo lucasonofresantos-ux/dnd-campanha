@@ -5820,3 +5820,20 @@ day73_return_to_hall_with_breu:
   dice_rolled: true
   dice_source: "jogador; sem Python"
   last_saved_turn: 1673
+
+
+day73_barak_zirak_reunion:
+  time: "Dia73 12h50"
+  scene: "Barak-Zirak, o Vale"
+  present: ["Tharandor", "Lethárien", "Ssyraeth", "Breu", "construto de serviço"]
+  activity: "Eron conduz Breu pelo Caminho até Barak-Zirak e reencontra os três administradores após 22 dias de ausência. Observa novos cercados, terrenos preparados, manutenção de canais e animais pastando. Lethárien relata Gharum e Thar’Gorun trabalhando em Karak-Mith e Vaeltharion em sua morada nas montanhas, com visitas ao Vale durante a ausência. Pergunta sobre assuntos externos e família. Construto traz água a Breu; ingestão e alojamento não confirmados. Evolução qualitativa e paradeiros adjudicados nesta cena, sem inventários, produção ou censo conferidos. Sem XP, dano, despesa ou rolagem."
+  mount_location: "Barak-Zirak, com Eron"
+  intended_return: "Dia76 06h00"
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1675

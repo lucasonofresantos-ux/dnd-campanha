@@ -20069,3 +20069,49 @@ Breu observa os enormes arcos rúnicos, movendo as orelhas atentamente.
 
 *Dados naturais fornecidos pelo jogador, sem rerrolagem. A passagem de Breu pelo acesso foi adjudicada pelo Mestre. Os rastros foram minimizados, sem garantia de que sejam absolutamente indetectáveis.*
 
+
+## [1674] JOGADOR
+
+- Eu levo ele a Barak-Zirak quero ver como estão todos
+
+## [1675] MESTRE
+
+### Dia 73 — 12h50 | Barak-Zirak, o Vale
+
+Você atravessa o Caminho conduzindo Breu. Ao sair do corredor rúnico, o garanhão ergue a cabeça diante da vegetação, dos campos e da imensidão do Vale.
+
+Desde sua partida, há 22 dias, percebe novos cercados, terrenos preparados para cultivo e construtos trabalhando na manutenção dos canais de irrigação. Alguns animais pastam tranquilamente.
+
+Lethárien reconhece você à distância e se aproxima, sorrindo.
+
+— Eron! Finalmente voltou! E vejo que trouxe companhia.
+
+Ela estende a mão para Breu, deixando que ele se acostume com sua presença.
+
+Tharandor aproxima-se logo depois.
+
+— Bem-vindo ao lar, meu amigo. O Vale está prosperando. Temos bastante coisa para lhe mostrar desde sua partida.
+
+Do reservatório, Ssyraeth ergue a cabeça acima da água.
+
+— Espero que tenha boas notícias do mundo exterior, Guardião!
+
+Lethárien explica que Gharum e Thar’Gorun continuam trabalhando em Karak-Mith e que Vaeltharion retornou à sua morada nas montanhas, embora tenha visitado o Vale durante sua ausência.
+
+— Mas e você, Eron? Conseguiu resolver seus assuntos? Tem notícias da sua família?
+
+Um construto aproxima-se trazendo água para Breu.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak.
+- **NPCs Presentes e Relação:** Tharandor, Lethárien e Ssyraeth — amigos e administradores do Vale.
+- **Linha de Missão Ativa:** Desenvolvimento dos Seis Caminhos e chegada da família.
+- **Eventos Cruciais Ocorridos:** Reencontro com os administradores após 22 dias de ausência.
+- **Montaria:** Breu, em Barak-Zirak.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Evolução qualitativa do Vale durante a ausência adjudicada pelo Mestre. Inventários, produção e efetivos ainda não conferidos. Nenhuma nova rolagem.*
+
