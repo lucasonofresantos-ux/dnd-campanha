@@ -1040,3 +1040,45 @@ Brakka termina o chá e olha novamente para você.
 
 *Autossuficiência absoluta ainda não certificada para todos os insumos ou uma população maior. Reações adjudicadas; sem rolagens, despesas ou novas ordens.*
 
+
+## [1740] JOGADOR
+
+- Olha eu quero preservar este lugar, meu medo agora é que alguém tente tomar por isso não abri, mas temos que decidir oque vamos fazer, para mim, e o Gruner metais que temos e a forja é o paraíso, para o Thaelion o vale é o paraíso assim como para a mãe fora o saber para nós, a lança a mina o porto, a capacidade de simplesmente dar poucos passos e atravessar enormes distância, e isso tudo é o perigo, somos um reino hoje e o reino mais poderoso desse mundo é assim que colocarmos para fora vai ter gente querendo isso
+
+## [1741] MESTRE
+
+### Dia 77 — 16h20 | Thoradin, o Porto
+
+O sorriso de Brakka desaparece. Ele observa o mar por alguns instantes antes de responder.
+
+— Esqueça o ouro. Se eu fosse um rei ambicioso e descobrisse que alguém consegue transportar um exército entre regiões distantes em poucos passos, seria essa passagem que eu desejaria controlar. E não precisaria conquistar todos os territórios se conseguisse controlar o homem que possui a autoridade sobre eles.
+
+Gruner coloca a mão pesada sobre seu ombro.
+
+— Filho, não quero passar os próximos anos fabricando armas para uma guerra. Quero trabalhar naquela forja porque amo meu ofício. Você recuperou algo extraordinário, mas não deveria carregar sozinho a responsabilidade de protegê-lo.
+
+Thaelion observa os administradores.
+
+— Temos terras, recursos e aliados. Mas não sabemos como nos comparamos às grandes potências do mundo. Eu manteria as passagens protegidas e permitiria que cada território prosperasse sem anunciar nossa existência.
+
+— E eu quero que meus filhos tenham uma casa, não uma prisão — acrescenta Nikka. — Precisamos poder viver aqui sem passar a vida inteira com medo de sair.
+
+O Sistema Central se manifesta:
+
+— Guardião, a capacidade estratégica dos Caminhos é excepcional. Entretanto, nossa superioridade militar perante outros reinos não foi estabelecida. A aquisição legal da serra também não equivale ao reconhecimento externo da soberania de Thûn-Khazad.
+
+Brakka olha para os demais e volta-se para você.
+
+— Podemos comercializar sem revelar a existência dos Caminhos. Mas antes de qualquer abertura, precisamos decidir juntos que espécie de reino queremos construir. E quem poderá conhecer nosso segredo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados.
+- **Linha de Missão Ativa:** Preservação de Thûn-Khazad, segurança e definição de sua organização futura.
+- **Eventos Cruciais Ocorridos:** Eron expõe preocupações estratégicas; família discute segurança, sigilo e responsabilidade compartilhada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Reações adjudicadas. Nenhuma abertura de acesso, alteração de governo, declaração de soberania externa ou nova ordem militar. Sem rolagens ou despesas.*
+
