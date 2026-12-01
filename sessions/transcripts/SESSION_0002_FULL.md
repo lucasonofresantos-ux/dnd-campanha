@@ -17291,3 +17291,50 @@ Ela aproxima o tinteiro e lhe entrega a pena.
 - Patrimônio pessoal: 27 PO e 4 PP; conta pendente com Alda: 16 PO e 5 PP.
 
 A diária de quarto, jantar e café foi lançada à conta pela tarifa anterior de 1 PO e 5 PP. O prazo de quinze dias foi estabelecido agora como regra administrativa do cenário fictício. A revisão documental foi trabalho ordinário de Ed e Maela, sem nova rolagem. Nenhum pedido novo protocolado, preço oficial fixado ou pagamento efetuado.
+
+## [1550] JOGADOR — 2026-11-30
+
+- Tá deixa eu avaliar o mapa o requerimento e a outra lavra quero ver se acho algo e se penso em algo para garantir que não tenham como negar
+
+Inteligencia 20 para isso
+
+## [1551] MESTRE — 2026-11-30
+
+### Dia 64 — 06h40 | Estalagem de Alda
+
+**Teste de Inteligência:** 1d20+4 → [20] +4 = 24. Sucesso. Dado informado pelo jogador, interpretado como face natural.
+
+Você passa os próximos quarenta minutos cruzando os mapas, memoriais, decisões dos Conselhos e a certidão mineral recebida no Dia 58.
+
+As áreas conferem: 4.630 hectares brutos, 130 excluídos e 4.500 requeridos. Entretanto, a análise jurídica revela pontos que podem fortalecer significativamente os pedidos.
+
+| Ponto identificado | Medida possível |
+|---|---|
+| Reserva administrativa vigente | Vincular expressamente o pedido definitivo às decisões dos Dias 52 e 58, exigindo a preservação da prioridade já obtida. |
+| Prospecção concorrente | A certidão descreve um pedido de pesquisa de ferro, não uma licença de lavra. Exigir comprovação de eventual direito de prioridade e de acesso à superfície. |
+| Sobreposição de 60 hectares | Anexar planta específica da interseção e cópia autenticada da reserva externa, demonstrando a incompatibilidade de eventual nova concessão. |
+| Integralidade do subsolo | Especificar que o pedido abrange todos os recursos minerais legalmente disponíveis, não somente os atualmente identificados. |
+| Risco de indeferimento formal | Requerer notificação para sanar eventuais pendências documentais antes de qualquer indeferimento. |
+| Pagamento | Solicitar expressamente avaliação integral, prazo de quinze dias e reconhecimento da possibilidade de pagamento em ouro avaliado. |
+
+O ponto mais importante é que o requerimento concorrente antecede sua reserva, mas a última certidão não demonstra nenhum direito mineral constituído. A cópia integral do processo concorrente ainda não está entre os documentos disponíveis; portanto, não é possível verificar todas as suas cláusulas ou eventuais irregularidades.
+
+Maela acompanha sua revisão.
+
+— Podemos juntar uma certidão atualizada e pedir decisão fundamentada sobre a preferência antes de qualquer concessão incompatível. Se houver uma exigência sanável, solicitaremos que nos intimem para corrigi-la, em vez de simplesmente rejeitarem o pedido.
+
+Ed aponta para a área hachurada.
+
+— Temos tempo para acrescentar esses anexos antes das oito.
+
+Os dois aguardam suas instruções. Nenhum requerimento foi assinado ou protocolado ainda.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 64, 06h40.
+- NPCs Presentes e Relação: Ed, Maela e Alda — colaboradores.
+- Linha de Missão Ativa: Aquisição definitiva e direitos integrais sobre o subsolo.
+- Eventos Cruciais Ocorridos: Revisão documental bem-sucedida; identificadas medidas para fortalecer a preferência e reduzir riscos de indeferimento.
+- Condições do Jogador: 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- Caixa territorial: 145 PO e quatro barras de ouro.
+
+A rolagem foi informada pelo jogador, sem execução Python. O teste não garante deferimento administrativo. As medidas são possibilidades identificadas, não alterações já autorizadas; a cópia integral e a situação atual do requerimento concorrente permanecem pendentes.
