@@ -6301,3 +6301,13 @@ day77_family_justice_and_council:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1743
+
+
+day77_path_administration_and_candidates:
+  time: "Dia77 16h25"
+  scene: "Thoradin, Porto"
+  activity: "Eron manifesta intenção de preservar autonomia da Mina e do Vale e pergunta quem administra outros Caminhos. Sistema esclarece: Barak-Zirak — Tharandor, Lethárien e Ssyraeth; Karak-Mith — Gharum e Thar\u0027Gorun; Oficina, Lança, Saber e Porto — Eron e Sistema Central, com construtos especializados. Salão sob Guardião, não é sétimo Caminho. Gruner manifesta disposição para assumir responsabilidades na Oficina e aprender matrizes; Brakka disposto a estudar Porto; Nikka oferece colaboração em saúde no Saber; Thaelion deseja colaborar com Vale sem substituir administradores. Sem candidatos definidos para administração integral do Saber e da Lança. Sistema sugere representantes escolhidos pelos administradores da Mina e Vale. Conselho não constituído, nenhuma nomeação, autonomia civil preservada, comando militar permanece com Eron. Reações adjudicadas; sem rolagens ou despesas."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1745
