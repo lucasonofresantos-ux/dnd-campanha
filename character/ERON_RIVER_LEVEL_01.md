@@ -772,3 +772,5 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 - **Dia 68, 10h42 — turno 1641:** Eron em Ribeira Alta, Estalagem da Ponte de Pedra, quarto 4 pago com refeições, três doses, banho e estábulo de Breu. Chave 4 entregue. Caixa territorial 4507 PO 5 PP; pessoal 1 PO 2 PP 8 PC. PV39/39, CA16, espaços2/2, Inspiração Heroica disponível, XP3950 provisórios. Sem consumo ou nova rolagem.
 
 - **Dia 69, 10h20 — turno 1643:** Descanso longo concluído, refeições e banho da hospedagem consumidos sem cobrança adicional. Breu alimentado e escovado. Recebida avaliação preliminar de Ribeira Alta 2770 PO; sem aprovação ou pagamento. PV39/39, CA16, espaços2/2, inspiração disponível, XP3950 provisórios; caixa territorial 4507 PO 5 PP, pessoal 1 PO 2 PP 8 PC. Conselho Dia69 14h.
+
+- **Dia 69, 14h00 — turno 1645:** Almoço adicional 3PP pago do saldo pessoal; pessoal 9PP8PC, caixa territorial 4507PO5PP. Hospedagem quitada e chave 4 devolvida; Breu recolhido. Eron na reunião do Conselho de Ribeira Alta, avaliação 2770PO pendente de decisão. PV39/39, CA16, espaços2/2, inspiração disponível, XP3950 provisórios. Sem rolagem.
