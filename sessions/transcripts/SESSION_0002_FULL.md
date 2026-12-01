@@ -16712,3 +16712,62 @@ Garrick lembra que amanhã será o último dos três dias de escolta já pagos.
 A proporção de aproximadamente metade da serra é uma estimativa, ainda sem área aferida. Nenhuma rolagem ou despesa nesta interação.
 
 **Nota de auditoria:** também não há execução Python comprovada para as seis expressões do turno 1523. A certificação anterior foi incorreta; preservo os acontecimentos narrados e não rerrolo retroativamente.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [1526] JOGADOR
+
+- Sim e tem que fechar assim temos uma dupla conferência e agora vamos comer dormir e continuar amanhã igual hoje e ontem vamos lá
+
+## [1527] MESTRE
+
+### Dia 54 — 18h00 | Estalagem de Alda
+
+— Exatamente, Eron. Fechamos a poligonal por caminhos diferentes e comparamos os resultados. Assim teremos uma conferência independente das medições — responde Ed.
+
+Após a refeição, os equipamentos são revisados e as cadernetas organizadas. Você se recolhe às 20h30 e desperta às 05h00, completando um descanso longo.
+
+### Dia 55 — 06h00–17h35 | Monte Veyra
+
+A equipe parte pontualmente após o café da manhã. Vocês contornam a serra pelo território autorizado, estabelecendo novas estações de apoio e conectando as observações aos pontos levantados nos dias anteriores.
+
+**Rolagens do terceiro dia**
+
+| Teste | Dados com vantagem | Orientação | Total |
+|---|---|---|---:|
+| Sobrevivência — contorno da serra | [20, 20], mantém o primeiro 20, descarta o segundo, +5 | 1d4 [2] | 27 |
+| Investigação — amarração das estações | [15, 5], mantém 15, descarta 5, +6 | 1d4 [1] | 22 |
+| Investigação — dupla conferência | [1, 8], mantém 8, descarta 1, +6 | 1d4 [4] | 18 |
+
+Todos os testes foram bem-sucedidos na primeira tentativa, incluindo um 20 natural em Sobrevivência. As seis expressões foram efetivamente executadas em Python, com o hash do script do GitHub conferido.
+
+Vocês mantêm as refeições às 05h30, 08h30, 11h30, 14h30 e 17h30. O trabalho transcorre sem incidentes, e a equipe consegue fechar um circuito de apoio que conecta as frentes de levantamento, permitindo conferir independentemente as observações.
+
+### 17h35 | Estalagem de Alda
+
+Ed abre as cadernetas sobre a mesa.
+
+— Estamos avançando bem. Agora temos uma rede de apoio fechada. Vou comparar os cálculos e verificar os erros de fechamento antes de compensar as observações. Ainda precisamos completar os trechos restantes do perímetro.
+
+Garrick aproxima-se.
+
+— Eron, hoje termina minha designação inicial. Se precisar de mim amanhã, podemos solicitar a prorrogação à Iria.
+
+Ainda não chegou resposta da outra jurisdição.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 55, 17h35.
+- **NPCs Presentes e Relação:** Ed, quatro auxiliares, Garrick e Alda.
+- **Linha de Missão Ativa:** Levantamento e aquisição do Veyra e da serra.
+- **Eventos Cruciais Ocorridos:** Circuito de apoio fechado; conferência de campo concluída; cálculos e perímetro geral pendentes.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 27 PO e 4 PP.
+- **Conta pessoal pendente:** 3 PO, incluindo as duas noites e refeições.
+- **Caixa territorial:** 170 PO e quatro barras de ouro.
+- **Escolta:** 3/3 dias pagos cumpridos; prorrogação pendente.
+
+Nenhum pagamento novo. Despesas da equipe a conciliar. O fechamento da rede de apoio não equivale ao fechamento integral do perímetro. Não foram calculados valores de área ou erro de fechamento. Horários e avanço de campo adjudicados pelo Mestre.
