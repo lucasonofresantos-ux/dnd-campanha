@@ -1256,3 +1256,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 16h10: Eron apresenta aptidões da família e solicita inventário patrimonial dos Seis Caminhos. Sistema consolida balanço físico Dia73 e efetivo Dia76, 3.975 construtos; avaliação parcial de referência 260.857,75 PO, incluindo 84.000 PO em moedas e 134.600 PO em gemas avaliadas; patrimônio restante sem avaliação, caixa externo excluído. Brakka surpreende-se e pede mais chá. Sem rolagem ou gasto. Turnos1734–1735.
 
 - Dia77, 16h15: Eron comenta aquisição quitada do Veyra, perspectiva de patrimônio de 1 milhão PO e risco de desvalorização dos metais; Brakka recebe mais chá, propõe diversificação de mercados, remessas graduais e produtos acabados, deseja estudar comércio antes de primeira carga. Platina explorável ainda não confirmada. Sem novas ordens comerciais, gasto ou rolagem. Turnos1736–1737.
+
+- Dia77, 16h17: Família discute autossuficiência dos Seis Caminhos e possibilidade de negociar sem necessidade de vender; Sistema ressalva limites não certificados. Brakka pergunta sobre planos pessoais de Eron. Sem nova ordem, despesa ou rolagem. Turnos1738–1739.
