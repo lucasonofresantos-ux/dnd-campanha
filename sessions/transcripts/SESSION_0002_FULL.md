@@ -18027,3 +18027,40 @@ Maela reúne os mapas, memoriais e o termo de quitação.
 - **Crédito administrativo:** 345 PO.
 
 A quitação não substitui o registro definitivo, ainda em preparação. O prazo de conferência foi definido pelo Mestre; nenhuma rolagem necessária. Direitos anteriores permanecem ressalvados.
+
+
+## [1584] JOGADOR
+
+- Sim envie e isso é só oque faltava para o outro lado, agora eu tenho prioridade e preferência sobre qualquer pedido não deferido antes de eu ter a posse provisória e vai manter o valor mínimo
+
+## [1585] MESTRE
+
+### Dia 65 — 09h38 | Intendência das Três Fontes
+
+Maela concorda e começa a preparar a documentação.
+
+— Sim, Eron. Agora temos um argumento consideravelmente mais forte: posse provisória concedida pelas duas jurisdições, levantamento concluído, preferência reconhecida pelo nosso Conselho e aquisição integralmente quitada.
+
+O intendente intervém:
+
+— Quanto aos requerimentos ainda não deferidos, nossa decisão reconhece sua preferência. Entretanto, o Conselho vizinho ainda precisa reconhecer formalmente essa prioridade, inclusive sobre aquele requerimento de prospecção de ferro que intercepta os sessenta hectares. Também solicitaremos expressamente a manutenção da faixa mínima de avaliação.
+
+Ed aponta para o mapa.
+
+— Temos continuidade territorial, documentação técnica e capacidade financeira comprovada. Fica muito mais difícil contestar nosso pedido agora.
+
+Maela autentica uma cópia do termo de quitação e protocola o expediente complementar para remessa ainda hoje.
+
+— Pronto, Eron. Agora vou preparar seu título definitivo. Se puderem permanecer aqui por mais alguns minutos, já encaminharemos a assinatura.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência das Três Fontes, Dia 65, 09h38.
+- **NPCs Presentes e Relação:** Ed, Maela, intendente e tesoureiro.
+- **Linha de Missão Ativa:** Registro definitivo local e aquisição da parcela externa.
+- **Eventos Cruciais Ocorridos:** Quitação autenticada e complemento protocolado para remessa; reafirmados pedidos de preferência e avaliação mínima.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
+
+Remessa prevista para hoje; recebimento, preferência e avaliação mínima externos ainda não confirmados. Nenhuma nova despesa ou rolagem.
