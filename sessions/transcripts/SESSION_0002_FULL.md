@@ -1479,3 +1479,37 @@ Nikka ri.
 
 *Projetos propostos pelos NPCs, sem início de fabricação, retirada de materiais ou nomeação administrativa. Sem rolagens ou despesas.*
 
+
+## [1762] JOGADOR
+
+- boa ideia, talvez faça para mim tambem, nem tinha pensado nisso, e acho que minha meia armadura de mithral deve ter ficado pronta ja, e tava pensando em um manto elfico
+
+## [1763] MESTRE
+
+### Dia 78 — 06h12 | Refeitório do Salão dos Seis Caminhos
+
+— Dois conjuntos de ferramentas, então? — Gruner sorri. — Um para o velho ferreiro e outro para o filho artífice. Podemos estudar quais metais são mais adequados para cada instrumento. Nem sempre o metal mais caro é o melhor.
+
+O Sistema Central intervém:
+
+— Guardião, confirmo que sua meia-armadura de mithral está concluída e disponível para retirada em Khaz-Vardun. Quanto ao Manto Élfico, o projeto de fabricação foi localizado nos arquivos de Baraz-Khaz, mas ainda não foi encaminhado à Oficina. Podemos consultar os requisitos de materiais e encantamento antes de iniciar sua fabricação.
+
+Thaelion olha para você com interesse.
+
+— Um manto élfico? Boa escolha para quem prefere atravessar uma floresta sem ser percebido.
+
+Gruner termina seu leite.
+
+— Vamos buscar essa armadura depois do café? Quero ver a qualidade do trabalho dos construtos. E podemos conversar sobre suas novas ferramentas enquanto estivermos lá.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos.
+- **NPCs Presentes e Relação:** Sete familiares e Sistema Central — aliados.
+- **Linha de Missão Ativa:** Integração familiar e aprimoramento do equipamento de Eron.
+- **Eventos Cruciais Ocorridos:** Meia-armadura de mithral confirmada pronta; projeto do Manto Élfico localizado; proposta de ferramentas especiais para Eron e Gruner.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Armadura ainda não retirada ou equipada. Fabricação do manto e das ferramentas ainda não iniciada. Nenhuma retirada de materiais, rolagem ou despesa.*
+
