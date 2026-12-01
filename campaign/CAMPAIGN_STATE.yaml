@@ -5691,3 +5691,19 @@ day72_alda_celebration_feast:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1659
+
+
+day72_alda_cartography_toast:
+  time: "Dia72 18h35"
+  scene: "Salão da estalagem de Alda"
+  present: ["Alda", "Ed Harren", "quatro auxiliares de Ed"]
+  activity: "Eron comemora e recorda mapas ruins; Ed faz piada sobre riacho desenhado subindo a montanha (fala humorística, não constatação cartográfica nova), auxiliares e Alda participam da conversa. Ed brinda à cartografia e ao Veyra. Celebração continua, sem nova rodada encomendada, pagamento, XP ou rolagem."
+  territorial_cash_gp: 1732.5
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 268
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1661
