@@ -17688,3 +17688,34 @@ Alda, atrás do balcão, comenta:
 - Caixa territorial: 145 PO e quatro barras de ouro avaliadas em 1.000 PO.
 
 Nenhum pagamento, rolagem ou nova decisão administrativa. O deferimento local permanece condicionado à quitação.
+
+## [1570] JOGADOR — 2026-11-30
+
+- Mas vamos terminar com cerveja eu já volto
+
+Vou até o depósito do Halan
+
+- Halan bom dia tudo bem?
+
+## [1571] MESTRE — 2026-11-30
+
+### Dia 65 — 08h35 | Armazém de Harlan
+
+Ao chegar ao depósito, você encontra Harlan conferindo algumas mercadorias com dois funcionários. Assim que o vê, ele fecha o livro-caixa e sorri.
+
+— Eron! Bom dia, meu amigo! Tudo muito bem. Fazia dias que esperava sua visita. Soube que esteve bastante ocupado lá na serra.
+
+Ele aponta para a sala reservada.
+
+— Venha comigo. Tenho boas notícias sobre o ouro. Já conseguimos vender 36 das suas 60 barras, e os compradores pagaram integralmente. Também tenho novidades sobre a viagem da sua família.
+
+Harlan fecha a porta da sala e coloca o livro de negociações sobre a mesa.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Sala reservada do armazém de Harlan, Dia 65, 08h35.
+- NPCs Presentes e Relação: Harlan — amigo e parceiro comercial.
+- Linha de Missão Ativa: Financiamento da aquisição do Veyra e reunião familiar.
+- Eventos Cruciais Ocorridos: Harlan informa venda de 36 barras; 24 permanecem consignadas.
+- Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro.
+
+O progresso comercial foi adjudicado pelo Mestre conforme o prazo previamente acordado. Ainda não houve entrega de valores, prestação de contas detalhada ou confirmação da situação da família. Nenhuma rolagem nova.
