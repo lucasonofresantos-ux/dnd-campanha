@@ -1173,3 +1173,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia69, 15h35–Dia72, 18h10: Eron promete avisar Alaric após altimetria e traçado, parte com Breu, três noites em hospedarias e retorna à Alda nas Três Fontes. Custo territorial 5PO (1737,5→1732,5PO), Breu cansado sem lesão aparente. Alda pergunta resultado. Previsão familiar recordada Dias76–80 condicionada à partida Dia66 ainda não confirmada ao personagem. Ed e Harlan não consultados. Sem XP ou rolagem. Turnos 1650–1651.
 
 - Dia72, 18h12: Eron entra na estalagem de Alda, pergunta por Ed e pede cerveja; caneca servida, 4PC à conta pessoal. Alda oferece estábulo ainda não aceito. Ed está com a equipe trabalhando em mapas após retorno do campo, relata avanço qualitativo e pergunta resultado da aquisição. Quantidades e despesas da equipe não conferidas. Sem pagamento, XP ou rolagem. Turnos 1652–1653.
+
+- Dia72, 18h13: Eron encomenda cerveja para Ed e anuncia notícias em tom triste. Ed e Alda manifestam preocupação, aguardam explicação; aquisição não revelada por Eron. Conta pessoal 8PC pelas duas cervejas, sem pagamento, XP ou rolagem. Turnos 1654–1655.
