@@ -17409,3 +17409,70 @@ Ed sorri.
 - Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro.
 
 Nenhum pagamento, rolagem ou decisão administrativa nova.
+
+## [1556] JOGADOR — 2026-11-30
+
+- Vamos eu pago a bebida e a comida vamos aproveitar hoje na alda, vamos beber até sair o resultado se não a gente endoida esperando e trabalhamos bem e rápido
+
+## [1557] MESTRE — 2026-11-30
+
+### Dia 64 — 08h30–14h25 | Estalagem de Alda
+
+— Hoje ninguém fala de mapas, memoriais ou burocracia! — brinca Ed, puxando uma cadeira.
+
+Maela também se junta à mesa. Alda prepara uma refeição caprichada, traz cerveja e deixa as canecas sempre abastecidas.
+
+— Vocês trabalharam bastante. E você, Eron, está com cara de quem precisa passar algumas horas sem olhar para um documento! — comenta Alda, rindo.
+
+Você paga a conta da mesa: 1 PO e 5 PP, referentes às refeições e às bebidas dos três.
+
+A manhã passa entre histórias da serra, conversas sobre os projetos e algumas brincadeiras de Ed sobre a quantidade de vezes que precisou conferir os mesmos marcos.
+
+Às 14h25, enquanto vocês ainda estão reunidos, a porta da estalagem se abre.
+
+Um funcionário da Intendência entra carregando um envelope lacrado.
+
+— Senhor Eron River? Trago a deliberação do Conselho sobre o Veyra.
+
+Ed imediatamente coloca a caneca na mesa.
+
+Maela se aproxima.
+
+O funcionário rompe o selo e lê:
+
+**Deliberação do Conselho das Três Fontes — Dia 64**
+
+1. **Preferência administrativa:** reconhecida a prioridade de tramitação e aquisição de Eron River, fundada na posse provisória deferida no Dia 52 e na reserva administrativa vigente. A regra local atribui à posse provisória o peso preferencial de 60% na classificação de pedidos concorrentes ainda não deferidos. O requerimento de prospecção de ferro que incide sobre 60 hectares não foi convertido em concessão ou lavra; sua análise fica subordinada à decisão sobre o pedido preferencial de Eron.
+
+2. **Superfície:** deferida a aquisição condicionada à quitação do preço e à expedição do título definitivo, para a parcela abrangida pela jurisdição das Três Fontes, conforme mapa e memorial protocolados.
+
+3. **Subsolo:** deferido o pedido de aquisição dos direitos minerais integrais disponíveis na mesma parcela, abrangendo os recursos minerais passíveis de concessão, ressalvada a concessão de ferro preexistente de 90 hectares e outros direitos que venham a ser comprovados como anteriormente constituídos.
+
+4. **Avaliação:** autorizada a aplicação da faixa mínima prevista na tabela territorial, considerando a ausência de ocupações particulares identificadas, o levantamento completo e a inexistência de danos ou conflitos de campo. A Fazenda deverá emitir a avaliação discriminada da superfície, dos direitos minerais e das taxas.
+
+5. **Pagamento:** o prazo de quinze dias começa somente com a notificação formal do valor. O título definitivo será expedido após a quitação integral.
+
+6. **Outra jurisdição:** uma certidão desta deliberação será anexada à remessa externa como prova da posse provisória, da preferência reconhecida e da prioridade local. A decisão deste Conselho não substitui a deliberação da autoridade vizinha.
+
+O funcionário entrega a cópia autenticada a Maela.
+
+— A Fazenda pretende emitir a avaliação até amanhã. A certidão de preferência também seguirá hoje para a outra jurisdição.
+
+Maela respira aliviada.
+
+— Conseguimos a decisão daqui, Eron. E não apenas a superfície: o subsolo disponível também foi deferido, condicionado ao pagamento. Quanto aos sessenta hectares, o pedido deles não foi tratado como lavra concedida. Agora temos uma decisão formal para sustentar a prioridade.
+
+Ed ergue a caneca.
+
+— Acho que essa rodada merece um brinde de verdade!
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 64, 14h25.
+- NPCs Presentes e Relação: Alda — amiga; Ed e Maela — colaboradores; funcionário da Intendência — portador da decisão.
+- Linha de Missão Ativa: Quitar a avaliação e obter o título definitivo local; acompanhar protocolo e decisão na jurisdição vizinha.
+- Eventos Cruciais Ocorridos: Conselho local reconheceu preferência administrativa de 60% decorrente da posse provisória; deferiu condicionalmente aquisição da superfície e dos direitos minerais disponíveis; pedido concorrente de prospecção de 60 ha subordinado; avaliação mínima autorizada; certidão seguirá à jurisdição vizinha.
+- Condições do Jogador: 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- Patrimônio pessoal: 25 PO e 9 PP; conta anterior com Alda permanece em 16 PO e 5 PP.
+- Caixa territorial: 145 PO e quatro barras de ouro; adiantamento administrativo de 470 PO permanece separado da aquisição.
+
+A conta da mesa foi paga com recursos pessoais: 1 PO e 5 PP. A decisão vale apenas para a parcela sob jurisdição das Três Fontes; não constitui ainda título definitivo, pois depende da quitação. A avaliação exata ainda não foi emitida. A certidão externa foi ordenada, mas o protocolo e a decisão da outra jurisdição continuam pendentes. Nenhuma rolagem nova.
