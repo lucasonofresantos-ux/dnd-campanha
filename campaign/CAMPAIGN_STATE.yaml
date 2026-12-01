@@ -4795,3 +4795,16 @@ day65_local_valuation_notice:
   dice_rolled: false
   last_saved_turn: 1567
   transcription_commit: "0f97dd3fc0e89eddef8eee71b00607e318107d26"
+
+day65_payment_commitment:
+  time: "08h22"
+  scene: "Estalagem de Alda"
+  activity: "Eron promete cumprir prazo de pagamento Dia80; Ed reconhece deferimento condicional local de 2300 ha e oferece preparar planejamento do levantamento interno detalhado. Nenhum pagamento, rolagem ou decisão nova."
+  valuation_local_due_gp: 2700
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 345
+  hp: 39
+  dice_rolled: false
+  last_saved_turn: 1569
+  transcription_commit: "91adcb30633fd21e47d5139e7747ecbe7056ddb5"
