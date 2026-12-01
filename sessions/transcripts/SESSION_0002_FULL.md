@@ -17250,3 +17250,44 @@ Ed ri, apertando a pasta de couro debaixo do braço.
 - Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro.
 
 Nenhum avanço de dia, pagamento ou rolagem.
+
+## [1548] JOGADOR — 2026-11-30
+
+- Ok vou comer e dormir e te encontro aqui amanhã de manhã
+
+## [1549] MESTRE — 2026-11-30
+
+### Dia 63 — 18h00 | Estalagem de Alda
+
+Alda serve um prato de carne assada, batatas e legumes, acompanhado de pão fresco. Depois do jantar, você se recolhe ao quarto às 20h30. A noite transcorre sem interrupções.
+
+### Dia 64 — 06h00
+
+Você desperta às 05h00, completa seu descanso longo e toma o café da manhã. Às seis, Ed chega acompanhado de Maela, trazendo dois tubos de couro e uma pasta volumosa.
+
+— Bom dia, Eron. Tudo pronto — diz Ed, desenrolando o mapa sobre a mesa. — Conferi as cadernetas novamente. Os limites, as exclusões e as áreas dos memoriais estão de acordo.
+
+Maela coloca os requerimentos ao lado do mapa.
+
+— Confirmei o procedimento. O prazo ordinário para quitar o preço é de quinze dias após a notificação formal da avaliação. Também incluímos o pedido de reconhecimento da preferência e de aplicação da faixa mínima de preço.
+
+**Documentação entregue**
+- Mapas e memoriais das duas jurisdições, abrangendo 4.500 hectares líquidos.
+- Requerimentos de aquisição definitiva da superfície e dos direitos integrais disponíveis sobre o subsolo.
+- Impugnação do pedido concorrente de prospecção, com a sobreposição de 60 hectares identificada.
+- Requerimento de avaliação, aplicação da preferência e preservação da reserva administrativa.
+
+— A Intendência abre às oito — continua Maela. — Podemos registrar os pedidos aqui e despachar imediatamente os destinados à outra jurisdição. Antes disso, consultaremos a situação atual do requerimento de ferro. Só preciso das suas assinaturas.
+
+Ela aproxima o tinteiro e lhe entrega a pena.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 64, 06h00.
+- NPCs Presentes e Relação: Alda, Ed e Maela — colaboradores.
+- Linha de Missão Ativa: Protocolar aquisição definitiva e direitos minerais nas duas jurisdições.
+- Eventos Cruciais Ocorridos: Descanso longo concluído; documentação entregue; prazo ordinário de pagamento confirmado.
+- Condições do Jogador: 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- Caixa territorial: 145 PO e quatro barras de ouro.
+- Patrimônio pessoal: 27 PO e 4 PP; conta pendente com Alda: 16 PO e 5 PP.
+
+A diária de quarto, jantar e café foi lançada à conta pela tarifa anterior de 1 PO e 5 PP. O prazo de quinze dias foi estabelecido agora como regra administrativa do cenário fictício. A revisão documental foi trabalho ordinário de Ed e Maela, sem nova rolagem. Nenhum pedido novo protocolado, preço oficial fixado ou pagamento efetuado.
