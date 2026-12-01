@@ -5507,3 +5507,27 @@ day68_ponte_de_pedra_paid:
   dice_rolled: false
   audit_previous: "Turno1639: Percepção 1d20+7 [5]+7=12 não teve execução Python efetiva. Resultado numérico inválido, descrição geral preservada; correção acrescentada ao ROLL_LOG, sem rerrolagem."
   last_saved_turn: 1641
+
+
+day69_ribeira_alta_preliminary_valuation:
+  time: "Dia69 10h20"
+  scene: "Estalagem da Ponte de Pedra"
+  present: ["Marta Vale", "mensageiro da Intendência"]
+  activity: "Eron autoriza lançamento de extras para pagamento na saída; consome hidromel, almoço, jantar com vinho e café da manhã, banho incluído, Breu alimentado e escovado. Recolhe-se Dia68 20h30, descanso longo concluído sem incidentes. Mensageiro entrega avaliação preliminar e mensagem de Alaric Dia69 10h20, interrompendo espera conforme autorização. Faixa mínima sem acréscimo por pedido concorrente, Conselho ainda pendente. Nenhum gasto novo, aprovação ou pagamento."
+  preliminary_valuation: {surface_ha: 2200, surface_gp: 2000, mineral_rights_gp: 650, fees_gp: 120, total_gp: 2770, status: "preliminar, pendente do Conselho"}
+  combined_title_area_projected_ha: 4500
+  combined_acquisition_cost_projected_gp: 5595
+  projected_territorial_cash_after_full_payment_gp: 1737.5
+  territorial_cash_gp: 4507.5
+  personal_money: {gold: 1, silver: 2, copper: 8}
+  council_hearing_planned: "Dia69 14h00"
+  inn_additional_balance_gp: 0
+  lodging_paid: true
+  room_key: 4
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  long_rest_completed: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1643
