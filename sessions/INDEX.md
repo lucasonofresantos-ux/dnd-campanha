@@ -368,3 +368,4 @@
 - [1556–1557] Dia64, 08h30–14h25. Celebração na estalagem e decisão favorável condicional do Conselho local: preferência de 60%, superfície e subsolo disponível deferidos sujeitos a pagamento; avaliação mínima a emitir Dia65; jurisdição vizinha pendente. Transcrição em SESSION_0002_FULL.md.
 - [1558–1559] Dia64 14h45. Brinde e protocolo complementar da certidão favorável, remessa externa prioritária; confirmação externa pendente. Transcrição em SESSION_0002_FULL.md.
 - [1564–1565] Dia64 19h00. Celebração e jantar na estalagem; conta a pagar no café do Dia65. Transcrição em SESSION_0002_FULL.md.
+- [1566–1567] Dia65 08h20. Avaliação local de 2.700 PO a pagar até Dia80, conta pessoal quitada e descanso longo. Transcrição em SESSION_0002_FULL.md.
