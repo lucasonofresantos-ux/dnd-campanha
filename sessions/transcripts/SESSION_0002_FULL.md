@@ -2210,3 +2210,29 @@ Gruner deixa o dedo sobre o desenho das luvas. — Agora, se tu quer que **a pr�
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Nenhum item encomendado ou recurso gasto.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1804] JOGADOR
+
+- Minha ideia da cemitarra é usar a cemitarra com uma mão e a adaga com a outra, então está já não serve tem algum encantamento aí que funcione para está meia armadura? Vamos escolher outro então
+
+### MESTRE — atualização
+
+Gruner fecha o caderno das luvas. — Cimitarra numa mão, adaga na outra. Entendi, filho. Vamos olhar a meia-armadura que tu já veste.
+
+## [1805] MESTRE
+
+— Dá, filho. Pra tua meia-armadura de mithral, eu escolheria uma **runa de desvio na placa do peito**. A ideia é fazer a flecha resvalar um palmo pro lado. Tu pode estar com a cimitarra e a adaga em punho que a placa faz o trabalho sozinha.
+
+Gruner pega uma folha de rascunho e desenha por cima do contorno do peitoral. **Como projeto próprio de Baraz-Khaz**, a proposta é conservar a leveza do mithral e tua Furtividade e dar **+2 à CA contra ataques à distância feitos com armas**, incluindo arcos e bestas. Contra esses disparos, tua **CA iria de 17 para 19**. A defesa seria contínua, inclusive contra várias flechas na mesma rodada, sem gastar reação nem exigir mão livre. Se um disparo ainda acertar, causa o dano normal.
+
+— Entre essa e o **reforço geral de +1**, eu escolheria pelo que mais te preocupa. Com o reforço, tua CA seria **18 tanto contra a flecha quanto contra o sujeito que chegar com um machado**. Com o desvio, seria **19 contra a flecha e 17 contra o machado**. Pelo que tu me contou, eu iria de desvio. — Ele vira o rascunho pra ti. — Quer que o Saber levante o material e o prazo pra fazer isso na tua peça?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Arquivo de Baraz-Khaz, tarde do dia 78.
+- **NPCs Presentes e Relação** — Gruner, pai adotivo e parceiro de forja. Sistema do Salão, aliado.
+- **Linha de Missão Ativa** — Escolher a proteção da meia-armadura para lutar com cimitarra e adaga.
+- **Eventos Cruciais Ocorridos** — Gruner propôs a runa de desvio como adaptação própria da campanha, sujeita à tua aprovação. O projeto está no papel.
+- **Condições do Jogador** — 39/39 PV, CA atual 17, espaços de magia de 1º círculo 2/2. Nenhum recurso gasto.
+
+**GitHub** — Commit confirmado na sessão 0002.

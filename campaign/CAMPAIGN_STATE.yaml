@@ -6595,3 +6595,8 @@ day78_enchantment_options:
   scene: "Baraz-Khaz"
   activity: "Consulta sobre cimitarra Língua de Fogo, arco +1, adaga de veneno, meia-armadura +1 e luvas de apanhar projéteis. Prioridade é proteção geral e contra flechas e virotes. Nenhuma encomenda ou alteração."
   last_saved_turn: 1803
+
+day78_deflection_proposal:
+  scene: "Baraz-Khaz"
+  activity: "Eron confirma cimitarra e adaga simultâneas e descarta luvas. Gruner propõe projeto homebrew de desvio (+2 CA contra ataques à distância com armas; CA19 situacional). Rascunho pendente de aprovação; nenhuma alteração ou gasto."
+  last_saved_turn: 1805

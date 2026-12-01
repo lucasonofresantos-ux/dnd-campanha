@@ -382,3 +382,5 @@
 - [1800–1801] Visita ao arquivo de Baraz-Khaz. Consulta com Gruner a estudos locais de cimitarra flamejante e armadura de resistência ao fogo; nenhum projeto iniciado. SESSION_0002_FULL.md.
 
 - [1802–1803] Consulta sobre cimitarra Língua de Fogo, arco +1, adaga de veneno, meia-armadura +1 e luvas de apanhar projéteis. Prioridade é proteção geral e contra flechas e virotes. Nenhuma encomenda ou alteração. SESSION_0002_FULL.md.
+
+- [1804–1805] Eron confirma cimitarra e adaga simultâneas e descarta luvas. Gruner propõe projeto homebrew de desvio (+2 CA contra ataques à distância com armas; CA19 situacional). Rascunho pendente de aprovação; nenhuma alteração ou gasto. SESSION_0002_FULL.md.
