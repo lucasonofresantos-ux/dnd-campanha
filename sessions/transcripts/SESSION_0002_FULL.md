@@ -18858,3 +18858,34 @@ Você desmonta e prende Breu ao poste diante do edifício. Ao entrar, encontra t
 - **Patrimônio pessoal:** 1 PO, 2 PP e 8 PC.
 
 Adotei viagem em ritmo moderado, com três descansos noturnos e despesas ordinárias de 5 PO pessoais, incluindo hospedagem, alimentação e trato de Breu. Nenhum teste foi necessário no percurso. A situação do pedido externo ainda não foi consultada.
+
+
+## [1626] JOGADOR
+
+- Bom dia sou Eron River vim do condado de três fontes, protocolei este pedido de aquisição e qual o nome desse condado por favor?
+
+## [1627] MESTRE
+
+### Dia 68 — 09h35 | Intendência de Ribeira Alta
+
+— Seja bem-vindo ao condado de Ribeira Alta, senhor River. Sou Helena Voss, escrivã desta intendência.
+
+Ela consulta o livro de protocolos, passando o dedo pelas últimas anotações.
+
+— Eron River... Sim, aqui está. Pedido de aquisição de 2.200 hectares da serra do Veyra, incluindo os direitos minerais disponíveis. Recebemos também a documentação complementar enviada pelas Três Fontes, ontem à tarde.
+
+Ela coloca um marcador entre as páginas.
+
+— O processo está em análise. Ainda não consta decisão definitiva nem avaliação financeira neste livro. O intendente está no gabinete nesta manhã. O senhor trouxe algum documento adicional ou deseja solicitar uma audiência com ele?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência do condado de Ribeira Alta, Dia 68, 09h35.
+- **NPCs Presentes e Relação:** Helena Voss — escrivã local, primeiro contato; Breu — diante da intendência.
+- **Linha de Missão Ativa:** Aquisição dos 2.200 hectares e dos direitos minerais disponíveis na jurisdição vizinha.
+- **Eventos Cruciais Ocorridos:** Pedido localizado; recebimento da documentação complementar confirmado no Dia 67.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.510 PO.
+
+Ribeira Alta e a escrivã Helena são elementos originais da campanha, nomeados nesta cena. Nenhuma despesa ou rolagem.

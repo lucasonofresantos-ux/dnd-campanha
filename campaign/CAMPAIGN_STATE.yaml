@@ -5369,3 +5369,20 @@ day68_external_intendencia_arrival:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1625
+
+
+day68_ribeira_alta_protocol_check:
+  time: "09h35"
+  scene: "Intendência do condado de Ribeira Alta"
+  present: ["Helena Voss — escrivã local"]
+  activity: "Eron identifica-se e pergunta nome do condado e sobre pedido. Helena confirma Ribeira Alta, localiza requerimento dos 2200ha e direitos minerais disponíveis, confirma recebimento da documentação complementar Dia67 à tarde. Livro sem decisão definitiva ou avaliação financeira; intendente no gabinete. Escrivã pergunta sobre documentos adicionais ou audiência."
+  jurisdiction: "Ribeira Alta — nome original da campanha"
+  external_request_status: "em análise; recebimento complementar confirmado; decisão e avaliação não registradas"
+  territorial_cash_gp: 4510
+  personal_money: {gold: 1, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1627
