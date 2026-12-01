@@ -1213,3 +1213,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia76, 06h20–11h40: Eron parte montado em Breu ao encontro da família. Percepção 20+7=27, Sobrevivência 19+5=24, faces informadas pelo jogador. Às11h40 avista as duas carroças e quatro guardas; reconhece Gruner, que o chama. Guarda sinaliza redução da marcha. Horário adjudicado, nenhuma chegada a Três Fontes, despesa ou XP. Turnos1690–1691.
 
 - Dia76, 11h41: Eron saúda Gruner; carroça para, Gruner desce e abre os braços. Nikka, Brakka, Thaelion e três irmãos reagem à chegada. Reencontro dos sete familiares, comitiva parada. Desmontagem e abraço de Eron ainda não realizados. Sem rolagem ou despesa. Turnos1692–1693.
+
+- Dia76, 11h45: Eron abraça seus sete familiares; Nikka relata viagem cansativa sem doenças, Brakka elogia organização, Gruner confirma ferramentas e pergunta o que Eron encontrou. Comitiva parada, nenhuma revelação sobre Thûn-Khazad, despesa ou rolagem. Turnos1694–1695.
