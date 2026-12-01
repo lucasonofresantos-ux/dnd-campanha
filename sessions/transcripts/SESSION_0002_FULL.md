@@ -1969,3 +1969,39 @@ Gharum concorda.
 
 *Processos metalúrgicos rúnicos são elementos homebrew de Thûn-Khazad. A visita não concede automaticamente proficiências ou bônus mecânicos. Nenhuma amostra retirada, fabricação adicional iniciada, rolagem ou despesa.*
 
+
+## [1788] JOGADOR
+
+- por favor vamos testar um pouco
+
+## [1789] MESTRE
+
+### Dia 78 — 09h20 | Khaz-Vardun, a Oficina
+
+Gharum separa um quilograma de mithral refinado e um quilograma de adamantina das reservas da Mina para os experimentos. Os construtos registram a transferência e levam as amostras até a bancada de Gruner.
+
+Seu pai prepara pequenas peças de teste, utilizando também retalhos de aço comum da própria Oficina.
+
+— Vamos começar comparando a resistência à deformação, a flexibilidade e o desgaste. Depois tentaremos unir uma superfície de adamantina a um corpo de mithral. Imagino uma ferramenta leve, mas com uma ponta extremamente resistente.
+
+Gruner posiciona as amostras junto à pequena forja de experimentação.
+
+— Vamos trabalhar juntos, filho. Quero ver se conseguimos uma união resistente entre os dois metais.
+
+**Teste solicitado:** Inteligência (Ferramentas de Ferreiro), com vantagem pelo auxílio de Gruner.
+
+`2d20kh1+6`
+
+Pode rolar os dados ou autorizar minha rolagem.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Khaz-Vardun, a Oficina.
+- **NPCs Presentes e Relação:** Gruner — pai adotivo; construtos — aliados.
+- **Linha de Missão Ativa:** Desenvolvimento experimental de ferramentas especiais.
+- **Eventos Cruciais Ocorridos:** Transferidos 1 kg de mithral e 1 kg de adamantina refinados para ensaios na Oficina.
+- **Condições do Jogador:** 39/39 PV | CA 17 | Magias 2/2.
+
+*Quantidades experimentais adjudicadas pelo Mestre. Transferência interna, sem desembolso. Nenhum resultado de ensaio ou bônus mecânico estabelecido; rolagem pendente.*
+
