@@ -1099,3 +1099,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia65, 08h45: Harlan entrega 7210 PO da consignação, 2700 PO separados para aquisição local, 4510 PO livres da retirada; caixa territorial total 7355 PO. Eron abre carta de Gruner, que confirma os sete passageiros e ferramentas; partida prevista Dia66 ainda não realizada. Nenhum pagamento à Intendência ou rolagem. Turnos 1574–1575.
 
 - Dia65, 08h50: Harlan estima viagem de 10–14 dias, chegada Dias76–80 se partida Dia66; promete avisar de notícias. Eron acondiciona 7210 PO na Bolsa Porta-Tudo, incluindo reserva separada de 2700 PO. Sem despesa ou rolagem; chegada não garantida. Turnos 1576–1577.
+
+- Dia65, 08h52–09h05: Eron autoriza Harlan a descontar despesas adicionais da viagem familiar nas vendas futuras, encontra Ed e vai à Intendência. Maela informa que intendente está no gabinete com tesoureiro. Sem pagamento, despesa nova ou rolagem. Turnos 1578–1579.
