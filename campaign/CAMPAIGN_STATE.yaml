@@ -5657,3 +5657,20 @@ day72_alda_ed_sad_announcement:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1655
+
+
+day72_alda_title_reveal:
+  time: "Dia72 18h14"
+  scene: "Salão da estalagem de Alda"
+  present: ["Alda", "Ed Harren", "quatro auxiliares de Ed"]
+  activity: "Eron revela aquisição integral, apresenta título de Ribeira Alta e convida à comemoração. Ed examina selo, reage com alívio, chama auxiliares e propõe brinde; Alda oferece rodada para todos, ainda não encomendada. Nenhuma despesa adicional, pagamento, XP ou rolagem. Conta pessoal anterior 8PC."
+  definitive_area_total_ha: 4500
+  territorial_cash_gp: 1732.5
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 8
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1657
