@@ -19102,3 +19102,72 @@ O intendente fecha a pasta e sorri.
 - **Montaria:** Breu, diante da Intendência.
 
 *Estalagem e proprietária são elementos originais da campanha. O limite de 20% e a multa ainda aguardam confirmação normativa. Nenhuma despesa ou nova rolagem.*
+
+
+## [1638] JOGADOR
+
+- Estarei lá aguardando a resposta e o valor a ser pago muito obrigado
+
+Vou para a estalagem
+
+- Bom dia por favor um quarto almoço jantar e café da manhã e bebidas de boa qualidade e quanto devo por isso?
+
+Role percepção para o salão da estalagem
+
+## [1639] MESTRE
+
+### Dia 68 — 10h40 | Estalagem da Ponte de Pedra
+
+Você se despede do intendente, recolhe Breu e segue até a estalagem. O edifício possui dois pavimentos, paredes de pedra, vigas de carvalho e um pátio lateral com estábulos.
+
+Ao entrar, encontra uma mulher de aproximadamente cinquenta anos organizando algumas garrafas atrás do balcão.
+
+— Bom dia, viajante! Sou Marta, proprietária da casa. Temos um bom quarto disponível no andar superior, com vista para a praça.
+
+— Quanto às bebidas, temos cerveja artesanal, hidromel envelhecido e bons vinhos das propriedades ao sul do condado.
+
+| Serviço | Valor |
+|---|---:|
+| Quarto privativo | 8 PP |
+| Almoço | 3 PP |
+| Jantar | 4 PP |
+| Café da manhã | 2 PP |
+| Bebidas de qualidade (3 doses) | 5 PP |
+| Estábulo, água e alimentação de Breu | 3 PP |
+| **Total** | **2 PO e 5 PP** |
+
+— O banho quente está incluído na hospedagem. Bebidas adicionais são cobradas à parte.
+
+**Sabedoria (Percepção)**
+1d20 + 7 → [5] + 7
+12
+Rolagem executada em Python.
+
+Você observa o salão da estalagem:
+
+- Dois comerciantes discutem preços de cereais junto à janela.
+- Três carroceiros tomam cerveja perto da lareira.
+- Um anão de barba grisalha, com roupas de viagem e um martelo preso ao cinto, toma sua refeição sozinho.
+- Dois homens uniformizados com o brasão de Ribeira Alta conversam em uma mesa próxima à escada.
+- Uma jovem atendente organiza as mesas para o almoço.
+
+O estabelecimento parece limpo, organizado e relativamente tranquilo. Você não percebe nenhuma ameaça imediata.
+
+Marta coloca uma chave de bronze sobre o balcão.
+
+— Quarto número quatro. Deseja acertar a conta agora ou quando partir?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem da Ponte de Pedra, Ribeira Alta.
+- **NPCs Presentes e Relação:** Marta Vale — receptiva; oito clientes desconhecidos e uma atendente.
+- **Linha de Missão Ativa:** Aguardar avaliação territorial e reunião do Conselho.
+- **Eventos Cruciais Ocorridos:** Chegada à estalagem; orçamento da hospedagem apresentado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Dinheiro pessoal:** 1 PO, 2 PP e 8 PC.
+- **Caixa territorial:** 4.510 PO.
+- **Horário:** Dia 68, 10h40.
+
+*Valores e ocupantes da estalagem definidos nesta cena pelo Mestre. Nenhum pagamento efetuado.*
