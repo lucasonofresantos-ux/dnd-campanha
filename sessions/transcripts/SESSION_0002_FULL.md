@@ -17185,3 +17185,45 @@ Ed fecha a pasta.
 - Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro | Crédito na Intendência: 470 PO.
 
 A cláusula de reserva contra novas concessões incompatíveis já constava da decisão do Dia 52. A prioridade automática sobre requerimento anterior ainda não está comprovada. Nenhum novo protocolo, pagamento ou avanço para o dia seguinte.
+
+## [1544] JOGADOR — 2026-11-30
+
+- Se lembra que falei que posse provisória é 60 porcento? Era disso a nossa passa na frente e ele devia ter pedido isso, então ele por um detalhe perde e peça o subsolo completo para nós oque da mais direito ainda e como não tivemos problemas vai manter no custo mínimo e a partir do momento que receber o custo tenho 15 dias para pagar se não me engano mas isso tem que estar pronto amanhã
+
+## [1545] MESTRE — 2026-11-30
+
+### Dia 63 — 17h41 | Estalagem de Alda
+
+— Lembro, Eron. Você disse que a posse provisória representava sessenta por cento do caminho para a aquisição definitiva. Agora temos também o perímetro fechado, os memoriais e as duas autorizações. O outro requerente não obteve essa proteção administrativa.
+
+Ed acrescenta uma última instrução aos documentos.
+
+— Vou requerer a integralidade dos direitos sobre o subsolo dos 4.500 hectares disponíveis, e não apenas a exploração de ferro. Incluirei os minerais metálicos, não metálicos, pedras preciosas e demais recursos minerais passíveis de concessão, respeitando os direitos anteriores já constituídos.
+
+— Quanto ao preço, pedirei a avaliação pela faixa mínima, fundamentada na ausência de ocupações particulares identificadas, na natureza montanhosa das terras e no levantamento já concluído. Vou confirmar com Maela os quinze dias para pagamento após a notificação do valor.
+
+Ele amarra a pasta com uma tira de couro.
+
+— Deixe comigo. Amanhã, às seis, estarei aqui com tudo preparado para protocolarmos.
+
+**Referência financeira preliminar já informada pela Intendência**
+
+| Despesa | Faixa mínima estimada |
+|---|---:|
+| Aquisição das terras | 4.000 PO |
+| Direitos de exploração | 1.000 PO |
+| Taxas, registros e licenças | 230 PO |
+| Total estimado | 5.230 PO |
+| Crédito na Intendência | −470 PO |
+| Saldo estimado, se aplicado o crédito integral | 4.760 PO |
+
+O valor não é uma avaliação oficial do subsolo integral. A aplicação do crédito, o preço final, o prazo de quinze dias e a prioridade sobre o requerimento anterior dependem de confirmação administrativa. Os 60% foram registrados no Dia 52 como sua estimativa de progresso, não como percentual legal de preferência.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 63, 17h41.
+- NPCs Presentes e Relação: Ed, quatro auxiliares, Garrick e Alda — aliados.
+- Linha de Missão Ativa: Aquisição definitiva da superfície e da integralidade dos direitos minerais disponíveis.
+- Eventos Cruciais Ocorridos: Ed recebeu instruções para requerer o subsolo integral, a avaliação mínima e a confirmação do prazo de pagamento; documentação prevista para Dia 64 às 06h.
+- Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro | Crédito administrativo: 470 PO.
+
+Nenhum pagamento adicional ou novo protocolo efetuado.
