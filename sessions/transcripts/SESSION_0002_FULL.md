@@ -18452,3 +18452,44 @@ Ed permanece ao seu lado, observando os cavalos.
 - **Patrimônio pessoal:** 6 PO, 2 PP e 8 PC.
 
 Os seis cavalos presentes foram definidos pelo Mestre; disponibilidade para venda, características e preços ainda não verificados. Nenhuma compra, despesa ou rolagem.
+
+
+## [1604] JOGADOR
+
+- Qual o seu melhor cavalo, quero um rápido para viagens longas e que aguente bem caso precise subir uma montanha, e que por favor não se assuste com uma ponte
+
+## [1605] MESTRE
+
+### Dia 65 — 10h42 | Estábulo de Osric
+
+Osric dá uma risada.
+
+— Um cavalo que não tenha medo de pontes? Já teve problemas com alguma montaria, meu amigo?
+
+Ele conduz vocês até o último cercado, onde está um cavalo de pelagem negra, com uma pequena mancha branca na testa, pernas musculosas e cascos bem cuidados.
+
+— Este é o Breu. Tem seis anos, foi criado nas terras altas e treinado para transportar mensageiros. É rápido, resistente e está acostumado a caminhos pedregosos, travessias de rios e pontes de madeira.
+
+Osric abre o cercado e conduz o animal pelas rédeas. Breu se aproxima tranquilamente, observando vocês com as orelhas erguidas.
+
+— Não é um cavalo de guerra, mas tem um temperamento equilibrado. Para o que descreveu, é o melhor que tenho. Recomendo uma sela militar, que lhe dará mais estabilidade nas subidas e descidas.
+
+| Item | Valor |
+|---|---:|
+| Breu — cavalo de montaria | 75 PO |
+| Sela militar completa, com arreios e rédeas | 20 PO |
+| **Total** | **95 PO** |
+
+— Pode examiná-lo e experimentar a montaria antes de comprar. Não tenho nada a esconder.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estábulo de Osric, Dia 65, 10h42.
+- **NPCs Presentes e Relação:** Ed — amigo; Osric — comerciante.
+- **Linha de Missão Ativa:** Comprar montaria para a viagem à jurisdição vizinha.
+- **Eventos Cruciais Ocorridos:** Breu apresentado por 75 PO; sela militar completa oferecida por 20 PO.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO livres; patrimônio pessoal de 6 PO, 2 PP e 8 PC.
+
+Regras de 2024: a sela militar concede vantagem nos testes de atributo para permanecer montado e inclui os acessórios necessários. Preços de referência conforme D&D Beyond Basic Rules 2024, Equipment. Breu e seu treinamento são elementos originais da campanha; as qualidades descritas são alegações de Osric, não imunidade a sustos ou confirmação por teste. Nenhuma compra ou rolagem.
