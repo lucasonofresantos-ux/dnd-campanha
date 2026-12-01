@@ -6291,3 +6291,13 @@ day77_family_security_and_future:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1741
+
+
+day77_family_justice_and_council:
+  time: "Dia77 16h23"
+  scene: "Thoradin, Porto"
+  activity: "Eron declara intenção de preservar um reino justo, pacífico e livre, necessidade de dividir responsabilidades e continuar investigação sobre pais biológicos, povoados destruídos e incriminação. Nikka apoia a busca de justiça; Thaelion recomenda distinguir provas e suspeitas; Gruner lembra antiga estrutura do Conselho dos Seis; Tharandor defende voz dos habitantes; Brakka propõe discutir responsabilidades, direitos e limites da autoridade e pergunta se Eron pretende restaurar o Conselho. Reações adjudicadas; nenhuma nova pista, vínculo causal confirmado, nomeação, alteração de governo, rolagem ou despesa."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1743
