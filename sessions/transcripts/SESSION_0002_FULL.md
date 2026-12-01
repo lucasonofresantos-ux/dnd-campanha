@@ -1764,3 +1764,29 @@ Gruner cruza os braços, orgulhoso.
 
 *Acabamento e ajuste adjudicados pelo Mestre. Nenhum bônus mágico adicional à CA ou à Furtividade. Sem rolagens ou despesas.*
 
+
+## [1778] JOGADOR
+
+- nossa é leve
+
+## [1779] MESTRE
+
+### Dia 78 — 06h43 | Khaz-Vardun, a Oficina
+
+— Essa é a maravilha do mithral, meu filho! — responde Gruner, sorrindo. — Resistente e leve. Para alguém que gosta de se esgueirar por aí, dificilmente encontraria metal melhor.
+
+Ele examina novamente as articulações da armadura.
+
+— E pensar que temos acesso a esse material aqui... Quero aprender tudo sobre o processo de beneficiamento dele. Talvez possamos fazer uma bela rapieira também, algum dia.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Khaz-Vardun, a Oficina.
+- **NPCs Presentes e Relação:** Gruner — pai adotivo; construtos — aliados.
+- **Linha de Missão Ativa:** Aprimoramento dos equipamentos.
+- **Eventos Cruciais Ocorridos:** Gruner comenta as propriedades do mithral e sugere um futuro projeto de arma.
+- **Condições do Jogador:** 39/39 PV | CA 17 | Magias 2/2.
+
+*Sem novos projetos autorizados, alterações mecânicas, rolagens ou despesas.*
+
