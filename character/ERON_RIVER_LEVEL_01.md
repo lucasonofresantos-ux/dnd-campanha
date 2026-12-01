@@ -788,3 +788,7 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 
 ### Atualização de inventário — Dia77, 16h50 (turnos1752–1753)
 - Aproximadamente 70 kg de ferramentas pertencentes a Gruner, anteriormente transportadas na Bolsa Porta-Tudo, foram entregues ao proprietário e guardadas no armário individual de Khaz-Vardun. Não integram mais o conteúdo da bolsa. Peso externo da bolsa inalterado; carga interna exata restante não aferida.
+
+
+### Atualização de equipamento — Dia78, 06h42 (turnos1776–1777)
+- Meia-armadura de mithral (armadura média, item mágico incomum, sem sintonização) recebida de Khaz-Vardun e equipada; CA17 = 15 + DES máximo2. Furtividade+9 sem desvantagem imposta pela armadura. Armadura de couro anterior permanece em posse, desequipada. PV39/39, magias2/2, Inspiração Heroica disponível. Sem rolagem ou despesa.
