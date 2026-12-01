@@ -20805,3 +20805,39 @@ Um dos guardas percebe sua aproximação e ergue a mão, sinalizando para que di
 
 *Valores interpretados como faces naturais, conforme o padrão anterior. Horário do encontro adjudicado pelo Mestre; nenhuma rolagem automática.*
 
+
+## [1692] JOGADOR
+
+- Até que enfim porra pela fornalha dos anões que saudade!
+
+## [1693] MESTRE
+
+### Dia 76 — 11h41 | Estrada comercial de Valdreon
+
+— PARE ESSA MALDITA CARROÇA! É MEU FILHO! — berra Gruner ao condutor.
+
+O anão desce assim que a carroça para, quase tropeçando nos próprios pés. Abre um sorriso enorme, com os olhos marejados.
+
+— Seu desgraçado! Nem para avisar que vinha nos buscar! E anda logo, desce desse cavalo e vem abraçar teu velho pai!
+
+Ao ouvir a gritaria, Nikka afasta a cobertura da carroça. Fica imóvel por um instante, leva as mãos à boca e exclama:
+
+— MEU MENINO!
+
+Brakka aparece atrás dela, rindo, enquanto Thaelion Vento-Cinzento surge da segunda carroça. Seus três irmãos também se agitam ao ouvir seu nome.
+
+— Ora, ora... — diz Thaelion, com um sorriso. — O grande caçador de ursos-coruja finalmente resolveu aparecer.
+
+Gruner estende os braços, esperando por você.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estrada comercial de Valdreon.
+- **NPCs Presentes e Relação:** Gruner, Nikka, Brakka, Thaelion e seus três irmãos — família; condutores e quatro guardas.
+- **Linha de Missão Ativa:** Recepção da família.
+- **Eventos Cruciais Ocorridos:** Reencontro com os sete familiares; comitiva parada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Sem rolagens ou despesas. Reações e posicionamento dos familiares adjudicados pelo Mestre.*
+
