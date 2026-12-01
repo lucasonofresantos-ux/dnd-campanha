@@ -1286,3 +1286,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78, 06h14: Eron consulta sensores de Thoradin. Sistema relata cinco alvos flutuantes nas últimas 24h (três costeiros e dois fluviais), compatíveis com embarcações, sem origem confirmada; nenhuma cidade identificada na cobertura nem aproximação direta registrada. Portas exteriores de Thoradin seladas. Sistema oferece estudo de trânsito e mapas históricos. Sem exploração, abertura, rolagem ou despesa. Turnos1764–1765.
 
 - Dia78, 06h16: Eron autoriza compilação dos registros de trânsito e mapas históricos de Thoradin para Brakka, sem abertura exterior. Nikka apresenta planos de conhecer instalações de saúde, jardins medicinais, pomares e cozinha e organizar família. Compilação e visitas pendentes. Sem rolagens ou despesas. Turnos1766–1767.
+
+- Dia78, 06h18: Eron pergunta sobre os planos de Thaelion, que pretende explorar Barak-Zirak com Tharandor para conhecer fauna, trilhas e equilíbrio ecológico; cogita passeio educativo com os pequenos, condicionado à concordância de Tharandor. Sem passeio iniciado, caça, intervenção ambiental, rolagem ou despesa. Turnos1768–1769.
