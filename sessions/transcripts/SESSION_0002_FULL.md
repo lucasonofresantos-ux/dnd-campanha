@@ -18363,3 +18363,56 @@ Ed sorri.
 - **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
 
 A duração da viagem a cavalo é uma estimativa nova do Mestre. A decisão externa e o preço permanecem pendentes; a carta ainda não foi emitida. Nenhuma partida, despesa ou rolagem.
+
+
+## [1600] JOGADOR
+
+- Ótimo por favor a carta
+- Ed quero falar com você antes de partir
+- E onde eu compro um cavalo bom com sela aqui
+
+## [1601] MESTRE
+
+### Dia 65 — 10h22 | Intendência das Três Fontes
+
+— Certamente — responde Maela, pegando uma folha de pergaminho.
+
+Ela prepara a carta, reúne as cópias autenticadas e solicita a assinatura do intendente.
+
+Poucos minutos depois, entrega-lhe uma pasta de couro contendo os documentos.
+
+INTENDÊNCIA DAS TRÊS FONTES
+
+Carta oficial de apresentação
+
+À autoridade administrativa da jurisdição vizinha,
+
+Apresentamos o senhor Eron River, legítimo proprietário de 2.300 hectares do Monte Veyra e da cadeia montanhosa adjacente, incluindo os direitos minerais disponíveis.
+
+O referido proprietário cumpriu integralmente as exigências administrativas, técnicas e financeiras estabelecidas por nosso Conselho.
+
+Recomendamos especial atenção à tramitação de seu requerimento complementar de aquisição territorial e mineral, considerando a continuidade da propriedade e os potenciais benefícios comerciais para ambas as jurisdições.
+
+Solicitamos a colaboração das autoridades competentes para a célere apreciação do processo.
+
+*Assinado e selado pelo intendente das Três Fontes.*
+
+**Dia 65**
+
+— Quanto ao cavalo, procure Osric, no estábulo próximo à saída norte do povoado. Ele comercializa montarias, selas, arreios e alforjes. Costuma ter animais adequados para viagens longas — explica Maela.
+
+Ed ajeita sua bolsa de documentos.
+
+— Claro, meu amigo. Tenho tempo. Quer conversar aqui ou prefere algum lugar mais reservado?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência das Três Fontes, Dia 65, aproximadamente 10h30.
+- **NPCs Presentes e Relação:** Maela, Ed e intendente — aliados.
+- **Linha de Missão Ativa:** Preparativos para viagem à jurisdição vizinha.
+- **Eventos Cruciais Ocorridos:** Carta de apresentação e cópias autenticadas recebidas; indicação do estábulo de Osric.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
+
+Osric e seu estabelecimento são elementos originais introduzidos pelo Mestre nesta cena. Disponibilidade e preços das montarias ainda não consultados. Nenhuma compra, despesa ou rolagem.
