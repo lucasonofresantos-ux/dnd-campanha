@@ -17476,3 +17476,39 @@ Ed ergue a caneca.
 - Caixa territorial: 145 PO e quatro barras de ouro; adiantamento administrativo de 470 PO permanece separado da aquisição.
 
 A conta da mesa foi paga com recursos pessoais: 1 PO e 5 PP. A decisão vale apenas para a parcela sob jurisdição das Três Fontes; não constitui ainda título definitivo, pois depende da quitação. A avaliação exata ainda não foi emitida. A certidão externa foi ordenada, mas o protocolo e a decisão da outra jurisdição continuam pendentes. Nenhuma rolagem nova.
+
+## [1558] JOGADOR — 2026-11-30
+
+- Porra, mas este deve ser encaminhado para a outra jurisprudência vai dar mais peso ainda caralho, temos 90 % agora me trás mais uma rodada Alda pelo amor dos deuses e protocolar uma cópia para a outra jurisprudência com a data de hoje, essa é nossa caralho
+
+## [1559] MESTRE — 2026-11-30
+
+### Dia 64 — 14h25 | Estalagem de Alda
+
+— Pelos deuses, Alda, traga logo essas cervejas antes que ele compre outra montanha! — exclama Ed, gargalhando.
+
+Alda aparece com três canecas cheias.
+
+— À Serra do Veyra! E que vocês não me apareçam amanhã querendo comprar o reino inteiro!
+
+Maela sorri e entrega a certidão ao funcionário.
+
+— Registre uma cópia autenticada como complemento ao requerimento desta manhã, com a data de hoje. Encaminhe em caráter prioritário à outra jurisdição e solicite confirmação de recebimento.
+
+Às 14h45, o funcionário retorna com o comprovante do protocolo complementar e da remessa. Maela coloca-o junto aos demais documentos.
+
+— Aqui está. Agora o outro Conselho terá diante de si não apenas sua posse provisória, mas também a decisão favorável das Três Fontes sobre a aquisição definitiva da superfície e do subsolo disponível. Isso fortalece bastante nosso argumento de continuidade territorial.
+
+Ed ergue a caneca.
+
+— Ao futuro dono do Veyra, meu amigo!
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 64, 14h45.
+- NPCs Presentes e Relação: Alda, Ed e Maela — aliados; funcionário da Intendência.
+- Linha de Missão Ativa: Obter avaliação local, quitar a aquisição e acompanhar a decisão externa.
+- Eventos Cruciais Ocorridos: Certidão da decisão favorável protocolada como complemento e remetida à jurisdição vizinha no Dia 64, às 14h45.
+- Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro.
+- Patrimônio pessoal: 25 PO e 9 PP; conta pendente com Alda: 16 PO, 6 PP e 2 PC.
+
+A rodada de três cervejas acrescentou 12 PC à conta. Os 90% são sua estimativa de progresso, não uma probabilidade oficial. O recebimento e o protocolo na autoridade externa ainda aguardam confirmação. A decisão local fortalece a impugnação dos 60 hectares na jurisdição vizinha, mas não decide diretamente aquele processo. Nenhuma nova rolagem ou pagamento.
