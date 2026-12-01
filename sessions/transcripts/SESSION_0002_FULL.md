@@ -224,3 +224,48 @@ Gruner respira fundo.
 
 *Reações familiares adjudicadas pelo Mestre. Nenhuma rolagem ou despesa. Estado do fechamento da entrada exterior após a passagem ainda não confirmado.*
 
+
+## [1716] JOGADOR
+
+- Todos, já vou apresentar a vocês, mas antes sistema por favor chame os administradores eles queriam conhecer minha família
+- (O NOME DO DRAGÃO) MINHA FAMÍLIA CHEGOU VEM CONHECER!!!
+
+## [1717] MESTRE
+
+### Dia 77 — 06h56 | Barak-Zirak
+
+— Convocação transmitida aos administradores, Guardião. Informarei também Vaeltharion da chegada de seus familiares — responde o Sistema Central.
+
+Gruner arregala os olhos ao ouvir a voz.
+
+— Guardião?! Eron, essa montanha acabou de chamar você de GUARDIÃO?!
+
+Seu grito pelo dragão ecoa pelo Vale. Brakka olha imediatamente para o céu, enquanto Nikka e seus irmãos procuram de onde poderia surgir a criatura.
+
+### Dia 77 — 07h10 | Margem do reservatório
+
+Tharandor, o imponente ente, aproxima-se com passos pesados, acompanhado de Lethárien, a dríade. Das águas do reservatório emerge Ssyraeth, o elemental de forma serpentina.
+
+— Sejam bem-vindos a Barak-Zirak, familiares de nosso amigo — saúda Tharandor.
+
+Lethárien sorri para Nikka.
+
+— Eron nos falou muito sobre vocês. Estávamos ansiosos para conhecê-los.
+
+Thaelion contempla os três habitantes com evidente admiração. Brakka permanece de boca aberta. Gruner, ainda tentando assimilar tudo, murmura:
+
+— Um ente, uma dríade, um elemental... e ainda falta o maldito dragão!
+
+— Gharum e Thar'Gorun receberam o convite e estão a caminho — informa o Sistema Central. — Aguardando confirmação de Vaeltharion.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Barak-Zirak, margem do reservatório.
+- **NPCs Presentes e Relação:** Sete familiares, Tharandor, Lethárien e Ssyraeth — amigos e aliados.
+- **Linha de Missão Ativa:** Apresentação da família aos habitantes de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Administradores convocados; três administradores do Vale presentes; convite transmitido ao dragão.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Chegada dos administradores e reações adjudicadas pelo Mestre. Vaeltharion ainda não confirmou presença. Nenhuma rolagem ou despesa.*
+
