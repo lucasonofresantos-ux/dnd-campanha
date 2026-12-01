@@ -6570,3 +6570,8 @@ day78_finishing_tools:
   ac: 17
   spell_slots_level_1: "2/2"
   last_saved_turn: 1793
+
+day78_workshop_mark:
+  scene: "Khaz-Vardun"
+  activity: "Eron propõe um círculo com seis traços que cruzam a borda. Gruner aprova e esboça a marca em giz. Gravação pendente."
+  last_saved_turn: 1795

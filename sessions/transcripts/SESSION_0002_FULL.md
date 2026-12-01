@@ -2072,3 +2072,27 @@ Gruner guarda o martelo velho no passador do avental. O novo ele deixa na bancad
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Material retirado do lote experimental já disponível. Desembolso de 0 PO.
 
 **GitHub** — Commit da interação confirmado na sessão 0002.
+
+## [1794] JOGADOR
+
+- bom oque o pai acha de um cisculo com 6 traços saindo de dentro e passando a borda externa, representando os 6 caminhos?
+
+### MESTRE — atualização
+
+Gruner pega um pedaço de giz e limpa com a manga um canto escuro da bancada.
+
+## [1795] MESTRE
+
+— Gostei, filho. — Gruner risca o círculo na bancada e puxa seis traços de dentro dele, cada um cruzando a borda e seguindo um pouco além. Pousa a ponta do giz no espaço que deixou entre eles. — Olha aqui. Até o Salão apareceu no desenho. Dá pra ver onde a gente estava de pé quando tu me mostrou os caminhos.
+
+Ele copia o símbolo menor, do tamanho que caberia na lateral do martelo, e afasta a peça para enxergá-la à distância de um braço. — Eu deixaria essas pontinhas de fora bem visíveis. Um dia esse martelo vai estar gasto que nem o meu, e eu ainda quero poder contar os seis. — Gruner sorri e te estende o giz. — Por mim, é essa. Era assim que tu imaginava?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Khaz-Vardun, bancada de acabamento, tarde do dia 78.
+- **NPCs Presentes e Relação** — Gruner Barba de Cobre, pai adotivo e parceiro de forja. Construtos aliados na Oficina.
+- **Linha de Missão Ativa** — Definir a marca da primeira peça feita por pai e filho.
+- **Eventos Cruciais Ocorridos** — Gruner aprovou a proposta de Eron e a esboçou em giz. A gravação no metal aguarda Eron.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

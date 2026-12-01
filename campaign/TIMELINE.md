@@ -1312,3 +1312,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78, 10h40: Eron e Gruner obtêm sucesso no primeiro ensaio de união de mithral e adamantina (2d20kh1+6 [9,11], total17, CD17; Python executado e hash conferido). Junção resiste a ensaios iniciais, durabilidade prolongada pendente. Nenhuma ferramenta definitiva ou bônus concedido. Turnos1790–1791.
 
 - Dia 78, 14h10. Eron e Gruner concluem martelo de acabamento e punção de centro na Oficina. INT/Ferreiro com vantagem, 23 contra CD 17. Peças aprovadas em bancada, marca por decidir.
+
+- Dia 78, após 14h10. Eron propõe um círculo com seis traços que cruzam a borda. Gruner aprova e esboça a marca em giz. Gravação pendente.

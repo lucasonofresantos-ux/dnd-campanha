@@ -372,3 +372,5 @@
 - [1570–1573] Dia65, 08h35–08h40. Retorno a Harlan; prestação de contas de ouro e confirmação de viagem familiar; carta lacrada de Gruner entregue. Transcrição em SESSION_0002_FULL.md.
 
 - [1792–1793] Dia 78, 14h10. Eron e Gruner concluem martelo de acabamento e punção de centro na Oficina. INT/Ferreiro com vantagem, 23 contra CD 17. Peças aprovadas em bancada, marca por decidir. SESSION_0002_FULL.md.
+
+- [1794–1795] Eron propõe um círculo com seis traços que cruzam a borda. Gruner aprova e esboça a marca em giz. Gravação pendente. SESSION_0002_FULL.md.
