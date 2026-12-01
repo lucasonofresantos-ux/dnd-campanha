@@ -5267,3 +5267,21 @@ day65_alda_accounts_private_room:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1615
+
+
+day65_ed_confidentiality_reinforced:
+  time: "11h32"
+  scene: "Quarto reservado na estalagem de Alda"
+  present: ["Ed Harren"]
+  activity: "Eron pede sigilo reforçado até saída da documentação externa, sem divulgação de mapas ou descobertas, instrução de sigilo aos auxiliares e oferece gratificação adicional. Ed aceita, ressalvadas exigências legais; promete registro separado de descobertas, comunicação exclusiva a Eron e nenhuma exploração autônoma. Pergunta motivo da preocupação."
+  prior_agreement: "Dia51 turnos 1382–1383"
+  assistant_briefing: "pendente, antes do início Dia66"
+  confidentiality_bonus_gp: null
+  territorial_cash_gp: 4560
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1617

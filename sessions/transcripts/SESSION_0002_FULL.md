@@ -18685,3 +18685,34 @@ Alda permite que utilizem um quarto desocupado para a conversa. Vocês sobem, Ed
 - **Caixa territorial:** 4.560 PO.
 
 O adiantamento de 30 PO já foi pago no Dia 52. O saldo efetivo das despesas da equipe ainda não está conciliado. Nenhum novo pagamento ou rolagem.
+
+
+## [1616] JOGADOR
+
+- Um pedido, enquanto a documentação do outro lado não sair se achar algo diferente no Veyra não comente com ninguém e não mostre mapa nenhum a ninguém, e peça sigilo dos auxiliares e pago a mais por isso
+
+## [1617] MESTRE
+
+### Dia 65 — 11h32 | Quarto reservado na estalagem de Alda
+
+Ed apoia os antebraços sobre a mesa e baixa a voz.
+
+— Combinado, meu amigo. Já tínhamos acertado o sigilo quando me contratou, mas vou reforçar isso com os quatro auxiliares antes de começarmos amanhã. Nenhum mapa do levantamento será mostrado ou entregue a terceiros sem sua autorização, ressalvado o que for legalmente exigido.
+
+— Se encontrarmos alguma construção antiga, entrada de caverna, veio mineral ou qualquer coisa fora do comum, vou registrar separadamente e comunicar exclusivamente a você. Não mandarei ninguém explorar por conta própria.
+
+Ele faz uma breve pausa.
+
+— Quanto à gratificação, podemos acertar depois. Mas me diga uma coisa, Eron: está preocupado com alguém disputando os direitos sobre a serra ou tem motivos para acreditar que encontraremos alguma coisa diferente por lá?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Quarto reservado na estalagem de Alda, Dia 65, 11h32.
+- **NPCs Presentes e Relação:** Ed — amigo e cartógrafo contratado.
+- **Linha de Missão Ativa:** Aquisição territorial e levantamento detalhado do Veyra.
+- **Eventos Cruciais Ocorridos:** Ed aceitou reforçar o acordo de confidencialidade e comunicar descobertas incomuns exclusivamente a Eron.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.560 PO.
+
+A gratificação adicional ainda não tem valor definido. Os auxiliares ainda precisam receber as instruções; o compromisso de Ed não garante o comportamento de terceiros. Nenhuma despesa ou rolagem.
