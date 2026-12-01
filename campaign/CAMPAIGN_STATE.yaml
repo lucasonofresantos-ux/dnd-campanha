@@ -4586,3 +4586,15 @@ day63_preference_legal_strategy:
   dice_rolled: false
   last_saved_turn: 1543
   transcription_commit: "93d903683fc7c81749a1faec565a8085b14b9cd1"
+
+day63_full_subsoil_instruction:
+  time: "17h41"
+  scene: "Estalagem de Alda"
+  activity: "Eron reitera estimativa de 60% de progresso pela posse provisória e instrui Ed a requerer integralidade dos direitos minerais disponíveis sob 4500 ha, faixa mínima de avaliação e confirmação de prazo de 15 dias após notificação do preço. Ed compromete entrega documental Dia64 06h. Referência preliminar 5230 PO, saldo hipotético 4760 PO após crédito de 470 PO; valor integral do subsolo e aplicação do crédito não confirmados. Nenhum novo protocolo, gasto ou decisão."
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  hp: 39
+  dice_rolled: false
+  last_saved_turn: 1545
+  transcription_commit: "2dff4febec30d5ca5f089ea213a262a350b8d1bb"
