@@ -1115,3 +1115,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia65, 10h12: Eron define intenção de estrada particular de livre circulação e domínio privado. Intendente estima rota comercial existente em 12–14 dias; Ed estima meta de 6–7 dias condicionada à viabilidade altimétrica. Intendente oferece defender cooperação futura se projeto viável; nenhum fechamento irrestrito, financiamento ou licença formalizado. Sem despesa ou rolagem. Turnos 1592–1593.
 
 - Dia65, 10h15: Eron determina sequência de levantamento detalhado local, integração externa após decisão, projeto, orçamento e apresentação ao Conselho sem obrigação de cooperação. Ed propõe equipe Dia66 às 06h00 na Alda e pergunta se Eron acompanhará. Sem obra, financiamento, licença, despesa ou rolagem. Turnos 1594–1595.
+
+- Dia65, 10h18: Eron delega levantamento interno dos 2300 ha a Ed sem escolta, preparação hoje e início previsto Dia66 06h00, relatórios diários na Alda. Gratificação prometida após aquisição externa, valor indefinido. Maela estima resposta externa Dias69–71, sem garantia. Nenhuma despesa, rolagem ou avanço de campo. Turnos 1596–1597.
