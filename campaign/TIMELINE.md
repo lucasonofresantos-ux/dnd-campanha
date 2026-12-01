@@ -1300,3 +1300,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78, 06h43: Eron comenta leveza da meia-armadura; Gruner manifesta interesse pelo beneficiamento do mithral e sugere futura rapieira. Nenhum projeto autorizado, rolagem ou despesa. Turnos1778–1779.
 
 - Dia78, 07h00: Eron e Gruner consultam projeto do Manto Élfico em Baraz-Khaz. Requisitos de fabricação conforme D&D 2024 identificados: 200 PO em materiais, 10 dias de trabalho ou 5 com dois artesãos qualificados. Estoque e especialistas ainda não verificados; fabricação não autorizada nem iniciada. Cimitarra cogitada. Sem rolagens ou despesas. Turnos1780–1781.
+
+- Dia78, 07h05: Eron solicita conferência dos materiais do Manto Élfico. Sistema confirma disponibilidade interna de componentes, estação operacional e dois artesãos qualificados. Desembolso previsto zero PO, consumo de materiais equivalente a 200 PO, prazo de cinco dias de trabalho. Fabricação aguarda autorização. Sem consumo, despesa ou rolagem. Turnos1782–1783.
