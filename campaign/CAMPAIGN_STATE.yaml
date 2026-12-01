@@ -6549,3 +6549,14 @@ day78_metalworking_experiment_preparation:
   ac: 17
   spell_slots_level_1: "2/2"
   last_saved_turn: 1789
+
+
+day78_metalworking_experiment_success:
+  time: "Dia78 10h40"
+  scene: "Khaz-Vardun, a Oficina"
+  activity: "Eron autoriza rolagem com vantagem. Teste INT/Ferramentas de Ferreiro 2d20kh1+6, faces 9 e 11, mantido 11, total17, CD17 definida previamente, sucesso. Execução real container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido. Gruner e Eron unem pequena superfície de adamantina à base de mithral por estabilização rúnica, junção resiste a ensaios iniciais. Durabilidade prolongada não comprovada; proposta de ferramentas de ferreiro, funileiro e ladrão. Protótipo homebrew sem bônus mecânico; consumo exato de amostras não aferido; sem desembolso."
+  pending_check: null
+  hp: 39
+  ac: 17
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1791
