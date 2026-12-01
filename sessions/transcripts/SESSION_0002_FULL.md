@@ -472,3 +472,48 @@ Lethárien começa a rir, e Nikka aponta para o prato de Gruner.
 
 *Consentimentos e reações adjudicados pelo Mestre. Voos ainda não realizados; carne servida das reservas, quantidade e consumo a conciliar. Nenhuma rolagem ou despesa em moedas.*
 
+
+## [1726] JOGADOR
+
+- Sim está vamos terminar o café e deixar os pequenos voarem um pouco enquanto conversamos
+- Obrigado pela paciência meu amigo, e por favor não deixe meu pai vender voos de dragão conheço a cara desse goblin ele já vai ter muito trabalho gerindo o porto
+
+## [1727] MESTRE
+
+### Dia 77 — 08h10 | Barak-Zirak
+
+Vaeltharion termina sua porção de carne e responde com uma risada:
+
+— Fique tranquilo, Eron. Não pretendo me tornar uma embarcação comercial com asas.
+
+Brakka levanta a mão, indignado.
+
+— Ora, eu nem tinha oferecido nada ainda! Mas... espere. Que história é essa de administrar um porto?
+
+Nikka começa a rir.
+
+— Conheço essa cara, Brakka. Nem pense em cobrar passagem das crianças!
+
+Depois do café, Vaeltharion leva seus irmãos, um de cada vez, para pequenas voltas sobre os campos. Mantém o voo suave, retorna ao mesmo local e espera cada passageiro desembarcar antes de receber o próximo. Os três retornam ilesos, contando animadamente o que viram lá de cima.
+
+Enquanto isso, Gruner aproxima sua cadeira da sua.
+
+— Então temos uma Grande Forja funcionando, uma mina e agora um porto? Rapaz, acho que você está nos devendo uma explicação sobre o que pretende fazer com toda essa riqueza.
+
+Brakka inclina-se sobre a mesa.
+
+— E principalmente sobre esse porto!
+
+Thaelion sorri e continua conversando com Tharandor sobre as florestas. Nikka e Lethárien observam as crianças voltarem dos voos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Barak-Zirak, margem do reservatório.
+- **NPCs Presentes e Relação:** Sete familiares, cinco administradores e Vaeltharion — aliados.
+- **Linha de Missão Ativa:** Integração da família e apresentação dos Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Três voos recreativos concluídos; Brakka informado da intenção de lhe confiar o porto.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Voos tranquilos e reações adjudicados sem testes, por ausência de risco relevante identificado. Administração do porto ainda não formalizada nem aceita por Brakka. Nenhuma despesa em moedas.*
+
