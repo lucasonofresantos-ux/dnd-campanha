@@ -20841,3 +20841,45 @@ Gruner estende os braços, esperando por você.
 
 *Sem rolagens ou despesas. Reações e posicionamento dos familiares adjudicados pelo Mestre.*
 
+
+## [1694] JOGADOR
+
+Dou um abraço neles
+
+- Como estão? Foram bem de viagem, vocês cresceram em Gruner você e Thaelion não envelhecem mesmo Nikka Brakka como estão? Mãe pais que saúde da porra de vocês!
+
+## [1695] MESTRE
+
+### Dia 76 — 11h45 | Estrada comercial de Valdreon
+
+Gruner aperta você num abraço forte e dá duas palmadas nas suas costas.
+
+— Envelhecer? Eu?! Ainda tenho muita lenha para queimar, seu anão que cresceu demais! E não esqueci a promessa daquele martelo, viu? — diz ele, gargalhando enquanto enxuga discretamente os olhos.
+
+Nikka envolve você nos braços, demora a soltá-lo e segura seu rosto entre as mãos.
+
+— Estamos bem, meu filho. A viagem foi cansativa, mas ninguém adoeceu. E você? Está comendo direito? Deixa eu olhar para você!
+
+Brakka lhe dá um abraço apertado.
+
+— Pela primeira vez na vida, alguém organizou uma viagem em que não precisei discutir com os guardas! Estamos inteiros, rapaz. Mas que história é essa de trazer a família inteira para cá?
+
+Thaelion abraça você e sorri.
+
+— Você continua fazendo mais barulho do que um urso-coruja. Algumas coisas nunca mudam. É muito bom rever você, meu filho.
+
+Seus três irmãos se juntam aos abraços, falando todos ao mesmo tempo. Gruner olha para as carroças e depois para você.
+
+— Trouxe minhas ferramentas, como pediu. Mas me conta, rapaz: que diabos você encontrou por estas bandas?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estrada comercial de Valdreon.
+- **NPCs Presentes e Relação:** Gruner, Nikka, Brakka, Thaelion e três irmãos — família.
+- **Linha de Missão Ativa:** Recepção e alojamento da família.
+- **Eventos Cruciais Ocorridos:** Abraços e reencontro familiar; Nikka relata viagem sem doenças.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Sem rolagens ou despesas. Reações familiares adjudicadas pelo Mestre.*
+
