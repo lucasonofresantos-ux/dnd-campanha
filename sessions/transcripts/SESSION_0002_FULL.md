@@ -1301,3 +1301,44 @@ Gruner levanta-se.
 
 *As ferramentas de Gruner, aproximadamente 70 kg, continuam na Bolsa Porta-Tudo até a entrega. Bagagens e montarias permanecem no Vale. Nenhuma transferência, deslocamento ou descanso consumado nesta interação. Sem rolagens ou despesas.*
 
+
+## [1752] JOGADOR
+
+- Vamos lá pai vamos aguardar isso na oficina
+- Ah e aqui tem água quente e é boa de mais vão gostar, e vai tomar um banho Brakka, sem desculpa que está cansado
+
+## [1753] MESTRE
+
+### Dia 77 — 16h35 | Thoradin
+
+— Até meu filho agora fiscaliza meus banhos?! — protesta Brakka.
+
+Nikka aponta para ele.
+
+— Ouviu muito bem. Banho primeiro, cama depois.
+
+— Está bem, está bem! — resmunga o goblin, arrancando risadas dos pequenos.
+
+### Dia 77 — 16h50 | Khaz-Vardun, a Oficina
+
+Você acompanha Gruner através do Salão até a Oficina. O Sistema disponibiliza uma bancada com morsa, iluminação rúnica e um armário reforçado. Vocês retiram da Bolsa Porta-Tudo as ferramentas trazidas de Valdreon, aproximadamente setenta quilos. Gruner organiza seus martelos, tenazes, limas e demais instrumentos, examinando a bancada com satisfação.
+
+— Depois de tantos anos trabalhando com minhas velhas ferramentas, quem diria que acabaria numa oficina dessas?
+
+Ele fecha o armário, abraça você e dá duas palmadas em suas costas.
+
+— Obrigado, filho. Agora vá descansar. Amanhã teremos muito tempo para conversar.
+
+O calor da Grande Forja preenche a oficina, acompanhado pelo som cadenciado dos construtos trabalhando. Seus aposentos estão disponíveis no Salão.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Khaz-Vardun, a Oficina.
+- **NPCs Presentes e Relação:** Gruner — pai adotivo; construtos da Oficina — aliados.
+- **Linha de Missão Ativa:** Acomodação familiar e visita a Três Fontes amanhã.
+- **Eventos Cruciais Ocorridos:** Bancada e armário disponibilizados a Gruner; ferramentas entregues e guardadas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2. Descanso longo ainda não iniciado.
+
+*Transferência de aproximadamente 70 kg de ferramentas concluída, liberando capacidade interna da Bolsa Porta-Tudo, cujo peso externo permanece inalterado. As ferramentas pertencem a Gruner. Nenhuma nomeação administrativa, rolagem ou despesa. Horários e reações adjudicados.*
+
