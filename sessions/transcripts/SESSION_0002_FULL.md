@@ -17916,3 +17916,46 @@ Ela se levanta, pronta para anunciar sua chegada.
 - **Caixa territorial:** 7.355 PO, sendo 2.700 PO reservadas para quitação local.
 
 Nenhuma despesa nova, pagamento ou rolagem. Mantido o nome canônico Maela Voss.
+
+
+## [1580] JOGADOR
+
+- sim vim cumprir a palavra e pagar no prazo
+
+## [1581] MESTRE
+
+### Dia 65 — 09h07 | Intendência das Três Fontes
+
+Maela ergue as sobrancelhas, surpresa.
+
+— Já? Entreguei-lhe a avaliação há menos de uma hora! Pelo visto, não gosta mesmo de deixar dívidas pendentes.
+
+Ed solta uma gargalhada.
+
+— Eu avisei, Maela. Quando esse homem promete alguma coisa, é melhor deixar os recibos preparados.
+
+Ela os conduz ao gabinete, onde o intendente está reunido com o tesoureiro.
+
+— Senhor intendente, Eron veio quitar integralmente a aquisição.
+
+O intendente deixa a pena sobre a mesa e sorri.
+
+— Excelente notícia! Vamos providenciar a quitação e a expedição do título definitivo.
+
+O tesoureiro abre o livro de registros, prepara a balança e confere a notificação.
+
+— São exatamente 2.700 peças de ouro. Com isso, ficam quitadas a aquisição dos 2.300 hectares e a concessão dos direitos minerais disponíveis, conforme a decisão do Conselho.
+
+Ele aguarda a entrega das moedas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Gabinete da Intendência, Dia 65, 09h07.
+- **NPCs Presentes e Relação:** Ed, Maela, intendente e tesoureiro.
+- **Linha de Missão Ativa:** Quitação e registro definitivo da parcela local do Veyra.
+- **Eventos Cruciais Ocorridos:** Tesouraria preparada para receber 2.700 PO.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 7.355 PO, das quais 2.700 reservadas.
+
+Pagamento ainda não entregue; título não expedido. Nenhuma rolagem.
