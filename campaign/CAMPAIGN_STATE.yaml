@@ -6176,3 +6176,13 @@ day77_family_administrator_introductions:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1719
+
+
+day77_family_breakfast_dragon_arrival:
+  time: "Dia77 07h25"
+  scene: "Barak-Zirak, margem do reservatório"
+  activity: "Eron solicita café reforçado e pergunta por Vaeltharion. Sistema confirma convite recebido; construtos servem pão, queijo, ovos, frutas, mel, leite e carne das reservas, consumo exato não conciliado. Familiares e administradores conversam. Vaeltharion pousa em área livre afastada das montarias e se apresenta à família. Reações e chegada adjudicadas. Sem despesa em moedas ou rolagem. Fechamento exterior ainda não confirmado."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1721
