@@ -16837,3 +16837,72 @@ Garrick intervém:
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 
 A meta é uma estimativa do cartógrafo, não um resultado garantido. A prorrogação da escolta ainda não foi solicitada nem paga. Nenhuma rolagem ou despesa.
+
+GitHub sincronizado. Três commits confirmados.
+
+## [1532] JOGADOR
+
+- Por favor pode falar que solicito e aqui 6 PO para mais 3 diárias
+- Então já que está planejado vamos comer dormir e continuar amanhã como hoje, bora
+
+## [1533] MESTRE
+
+### Dia 55 — 18h10 | Estalagem de Alda
+
+Garrick recebe as seis peças de ouro e segue até o posto da Vigília. Algum tempo depois, retorna com a autorização de Iria e o recibo das três novas diárias.
+
+— Tudo acertado, Eron. Estarei aqui amanhã antes das seis.
+
+Após a refeição, vocês revisam os equipamentos. Você se recolhe às 20h30 e desperta às 05h00, completando um descanso longo.
+
+### Dia 56 — 06h00–17h35 | Monte Veyra
+
+Com a rede de apoio estabelecida, o levantamento ganha velocidade. Os auxiliares distribuem as balizas enquanto você e Ed conferem as divisas, registrando caminhos, confrontações e restrições de ocupação.
+
+**Rolagens do quarto dia**
+
+| Teste | Vantagem | Orientação | Total |
+|---|---|---|---:|
+| Sobrevivência — progressão pelo terreno | [17, ~~10~~] +5 | 1 | 23 |
+| Investigação — delimitação | [19, ~~4~~] +6 | 2 | 27 |
+| Investigação — conferência independente | [11, ~~6~~] +6 | 3 | 20 |
+
+Todos os testes foram bem-sucedidos na primeira tentativa. As seis expressões foram efetivamente executadas em Python, utilizando o script do repositório com hash verificado.
+
+As refeições ocorrem às 05h30, 08h30, 11h30, 14h30 e 17h30. Nenhum incidente interrompe o levantamento.
+
+**Produção do quarto dia**
+Perímetro novo medido: 3.600 m
+Linhas de apoio adicionais: 800 m
+Perímetro novo nos últimos dois dias
+Dia 55: 2.400 m
+Dia 56: 3.600 m
+Total dos dois dias, sem contar linhas de apoio: 6.000 m
+
+### 17h35 | Estalagem de Alda
+
+Ao retornarem, Alda entrega um envelope da Intendência.
+
+— Maela mandou deixar isso para você.
+
+A comunicação informa que **a outra jurisdição confirmou o recebimento do requerimento**, mas ainda não emitiu decisão sobre a posse provisória. A consulta aos registros territoriais e minerais está em andamento.
+
+Ed sorri.
+
+— Finalmente alguma notícia. Enquanto eles trabalham nos documentos, continuamos medindo deste lado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 56, 17h35.
+- **NPCs Presentes e Relação:** Ed, quatro auxiliares, Garrick e Alda.
+- **Linha de Missão Ativa:** Levantamento e aquisição integral da serra.
+- **Eventos Cruciais Ocorridos:** Quarto dia de campo concluído; 3.600 m de perímetro novo; recebimento do pedido externo confirmado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Experiência:** 3.950/6.500 XP provisórios.
+- **Patrimônio pessoal:** 27 PO e 4 PP; conta pessoal pendente de 4 PO e 5 PP.
+- **Caixa territorial:** 164 PO e quatro barras de ouro.
+- **Escolta:** 4/6 diárias cumpridas, duas já pagas restantes.
+
+As distâncias são estimativas narrativas de campo, ainda sujeitas aos cálculos de fechamento. Os 6.000 m correspondem somente aos dias 55 e 56, não ao perímetro acumulado integral. Despesas da equipe a conciliar. Nenhum XP novo.
