@@ -361,3 +361,57 @@ Vaeltharion inclina respeitosamente a cabeça diante da família.
 
 *Chegada do dragão e reações adjudicadas pelo Mestre. Alimentos provenientes das reservas do Vale, consumo exato ainda não conciliado. Nenhuma rolagem ou despesa em moedas.*
 
+
+## [1722] JOGADOR
+
+- Ah eu também levei um susto mas é gente boa, bendito sim falou que queria conhecer eles e como você está? Ah deixa eu apresentar todos
+
+(Apresento todos eles)
+
+## [1723] MESTRE
+
+### Dia 77 — 07h30 | Barak-Zirak
+
+— Estou muito bem, meu amigo. A caça tem sido abundante e minha morada continua tranquila. Mas admito que estava curioso para conhecer aqueles que criaram o atual Guardião dos Seis Caminhos — responde Vaeltharion.
+
+Você apresenta Gruner Barba de Cobre, Nikka, Brakka, Thaelion Vento-Cinzento e seus três irmãos.
+
+Vaeltharion abaixa a cabeça até ficar próximo à altura de Gruner.
+
+— Então você é o mestre ferreiro que ensinou Eron a trabalhar o metal. Seu filho falou sobre sua habilidade e seu interesse por escamas de dragão.
+
+Gruner observa atentamente as escamas de bronze.
+
+— Pelas forjas de Moradin... Que material extraordinário!
+
+— Posso guardar algumas das escamas que se desprenderem naturalmente — responde Vaeltharion. — Mas prefiro que não tente arrancá-las.
+
+Brakka cai na gargalhada. Nikka, recuperada do susto, aponta para a mesa.
+
+— Já tomou café da manhã, meu querido? Você come carne?
+
+O dragão olha para a pequena travessa de carne assada e depois para você.
+
+— Eron, começo a compreender por que estava tão preocupado com minha alimentação quando me falou de sua mãe.
+
+Thaelion sorri, enquanto um dos seus irmãos pergunta:
+
+— Senhor Vaeltharion... é verdade que nosso irmão já voou nas suas costas?
+
+— Sim. E devo reconhecer que ele se comportou admiravelmente durante o voo.
+
+Os três irmãos imediatamente voltam os olhos para você.
+
+— NÓS TAMBÉM PODEMOS?!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Barak-Zirak, margem do reservatório.
+- **NPCs Presentes e Relação:** Sete familiares, cinco administradores e Vaeltharion — amigos e aliados.
+- **Linha de Missão Ativa:** Recepção da família em Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Apresentações concluídas; familiares demonstram interesse pelo dragão.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Reações adjudicadas pelo Mestre. Nenhum voo autorizado, escama entregue, gasto ou rolagem. Nomes individuais dos três irmãos ainda não estabelecidos nos registros consultados.*
+
