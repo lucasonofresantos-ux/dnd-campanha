@@ -18276,3 +18276,47 @@ Ed se volta para você.
 - **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
 
 O início dos trabalhos foi proposto para o Dia 66, às 06h00. Nenhuma licença de construção, cooperação financeira, nova despesa ou rolagem neste turno.
+
+
+## [1596] JOGADOR
+
+- Agora pode conduzir os trabalhos e não precisa de escolta e quando vier o resultado do outro lado com o valor e o título definitivo eu te dou a gratificação ed, mas hoje aproveita e se prepara só gostaria de ter uma previsão da resposta do outro lado
+
+## [1597] MESTRE
+
+### Dia 65 — 10h18 | Intendência das Três Fontes
+
+Ed aperta sua mão.
+
+— Combinado, meu amigo. Hoje vou reunir a equipe, conferir os instrumentos e dividir a propriedade em setores. Amanhã, às seis, começaremos o levantamento detalhado, sem escolta. Deixarei relatórios diários na estalagem da Alda para você acompanhar nosso progresso.
+
+— Quanto à gratificação, agradeço pela consideração. Vamos primeiro concluir nosso trabalho!
+
+Maela consulta o livro de correspondências.
+
+— Considerando o tempo de tramitação do pedido anterior e os documentos complementares que enviamos, acredito que teremos uma resposta entre os dias 69 e 71. Se não houver exigências adicionais, talvez recebamos a decisão acompanhada da avaliação oficial.
+
+| Previsão | Acontecimento |
+|---|---|
+| Dia 65 — Hoje | Preparação da equipe de Ed |
+| Dia 66 | Início do levantamento detalhado local |
+| Dias 69–71 | Previsão de resposta da outra jurisdição |
+| Dias 76–80 | Previsão de chegada da sua família |
+
+— Assim que chegar qualquer correspondência, mandarei procurá-lo na Alda — promete Maela.
+
+Ed sorri.
+
+— Agora pode cuidar dos seus outros assuntos, Eron. Deixe a cartografia comigo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência das Três Fontes, Dia 65, 10h18.
+- **NPCs Presentes e Relação:** Ed, Maela e intendente — aliados.
+- **Linha de Missão Ativa:** Aquisição externa e levantamento detalhado delegado a Ed.
+- **Eventos Cruciais Ocorridos:** Ed autorizado a conduzir os trabalhos sem escolta, com início amanhã. Gratificação condicionada à conclusão da aquisição externa.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
+
+A previsão dos dias 69–71 foi estabelecida pelo Mestre com base na tramitação anterior; não é prazo garantido. O valor da gratificação permanece indefinido. Nenhuma nova despesa, rolagem ou avanço de campo.
