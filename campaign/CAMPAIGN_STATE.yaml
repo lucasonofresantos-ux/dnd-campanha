@@ -4706,3 +4706,21 @@ day64_local_council_decision:
   dice_rolled: false
   last_saved_turn: 1557
   transcription_commit: "e82a1c6a8cefd8259344634a05d630b3eff539a5"
+
+day64_local_decision_certificate_dispatched:
+  time: "14h45"
+  scene: "Estalagem de Alda"
+  present: ["Alda Tress", "Ed Harren", "Maela Voss", "funcionário da Intendência"]
+  activity: "Eron pede rodada de três cervejas e protocolo de cópia autenticada da decisão local para a outra jurisdição. Certidão registrada como complemento na Intendência e remetida em caráter prioritário Dia64 14h45; comprovante entregue. Recebimento e protocolo na autoridade externa pendentes. Esclarecimento jurisdicional: a sobreposição de 60 ha pertence à jurisdição externa; decisão local sustenta a impugnação e não decide diretamente o processo externo. 90% é estimativa do jogador. Rodada de 12 PC lançada à conta, sem pagamento."
+  personal_money: {gold: 25, silver: 9, copper: 0}
+  personal_pending_bill_cp: 1662
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1559
+  transcription_commit: "757ece990f9c243841918fcfea262df082bba62b"
