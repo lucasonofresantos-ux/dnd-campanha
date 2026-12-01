@@ -5470,3 +5470,20 @@ day68_ribeira_alta_inn_recommendation:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1637
+
+
+day68_ponte_de_pedra_arrival:
+  time: "10h40"
+  scene: "Salão da Estalagem da Ponte de Pedra, Ribeira Alta"
+  present: ["Marta Vale", "atendente desconhecida", "dois comerciantes", "três carroceiros", "anão viajante grisalho", "dois uniformizados do condado"]
+  activity: "Eron se despede de Alaric, recolhe Breu e chega à estalagem. Marta oferece quarto 4, refeições, três doses de bebida de qualidade, banho incluído e estábulo com alimentação, total 2PO5PP; pergunta se prefere pagar agora ou na saída. Nenhum pagamento ou aceite definitivo. Percepção 1d20+7 [5]+7=12 executada em Python; nenhuma ameaça imediata percebida."
+  lodging_quote: {room_sp: 8, lunch_sp: 3, dinner_sp: 4, breakfast_sp: 2, drinks_three_servings_sp: 5, stable_sp: 3, total_sp: 25, payment_status: "pendente de aceite"}
+  council_hearing_planned: "Dia69 14h00"
+  territorial_cash_gp: 4510
+  personal_money: {gold: 1, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: true
+  last_saved_turn: 1639
