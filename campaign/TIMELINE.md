@@ -1260,3 +1260,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 16h17: Família discute autossuficiência dos Seis Caminhos e possibilidade de negociar sem necessidade de vender; Sistema ressalva limites não certificados. Brakka pergunta sobre planos pessoais de Eron. Sem nova ordem, despesa ou rolagem. Turnos1738–1739.
 
 - Dia77, 16h20: Eron expõe receios sobre a segurança e o futuro dos Seis Caminhos; familiares discutem sigilo, liberdade e responsabilidade compartilhada. Sistema ressalva superioridade militar não demonstrada e ausência de reconhecimento externo de soberania. Nenhuma mudança de governo, abertura, nova ordem, despesa ou rolagem. Turnos1740–1741.
+
+- Dia77, 16h23: Eron declara princípios de justiça, paz e liberdade e intenção de investigar a morte dos pais biológicos, destruição dos povoados e sua incriminação. Família e Tharandor discutem responsabilidades e direitos; Brakka pergunta sobre restauração do Conselho dos Seis. Nenhuma nova pista, nomeação, alteração de governo, rolagem ou despesa. Turnos1742–1743.
