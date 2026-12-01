@@ -1294,3 +1294,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78, 06h21: Sistema confirma por sensores fechamento, selamento rúnico e camuflagem da entrada original do Veyra; nenhuma presença humanoide detectada na cobertura. Pendência administrativa de confirmação encerrada. Sem abertura, deslocamento, rolagem ou despesa. Turnos1772–1773.
 
 - Dia78, 06h35: Eron acompanha Gruner até Khaz-Vardun e examina a meia-armadura de mithral concluída. Gruner aprova acabamento e propõe prova. Armadura ainda na bancada, não equipada nem incorporada ao inventário. Sem rolagem ou despesa. Turnos1774–1775.
+
+- Dia78, 06h42: Eron recebe e veste meia-armadura de mithral com auxílio de Gruner. CA16→17, Furtividade+9 sem desvantagem. Armadura de couro permanece em posse, desequipada. Sem rolagem ou despesa. Turnos1776–1777.
