@@ -1240,3 +1240,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 07h15: Eron apresenta três administradores do Vale e explica autonomia do Vale e Mina; Sistema disponibiliza tradução. Thaelion e Nikka demonstram interesse; Gharum e Thar'Gorun chegam. Vaeltharion ainda ausente. Sem despesa ou rolagem. Turnos1718–1719.
 
 - Dia77, 07h25: Eron solicita café da manhã; construtos servem alimentos do Vale, consumo exato a conciliar. Vaeltharion chega e se apresenta à família, pousando longe das montarias. Sem gasto em moedas ou rolagem. Turnos1720–1721.
+
+- Dia77, 07h30: Eron apresenta sete familiares a Vaeltharion; dragão relata bem-estar, reitera oferta de escamas naturais, confirma voo anterior de Eron. Irmãos perguntam se podem voar. Sem autorização, entrega, gasto ou rolagem. Turnos1722–1723.
