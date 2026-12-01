@@ -4552,3 +4552,25 @@ day63_team_wages:
   audit_correction: "Turno1537: 32 expressões sem execução Python comprovada; certificação anterior incorreta; narrativa preservada sem rerrolagem."
   last_saved_turn: 1539
   transcription_commit: "24caa0c63114110b98b7ceb2edcf2224d9dc373d"
+
+day63_team_bonus_and_legal_instruction:
+  time: "17h35"
+  scene: "Estalagem de Alda"
+  present: ["Ed Harren", "quatro auxiliares", "Garrick", "Alda Tress"]
+  activity: "Eron entrega 7 PO de gratificação aos quatro auxiliares (2 PO cada medidor, 2 PO guia, 1 PO auxiliar), do caixa territorial. Gratificação futura para Ed sem valor definido. Ed compromete-se a preparar com Maela até Dia64 06h os mapas, memoriais, requerimentos de aquisição e lavra para ambas jurisdições, reconhecimento de preferência e impugnação da prospecção concorrente, suspensão cautelar e pedido subsidiário para áreas incontroversas. Verificará transmissão simultânea e recibos. Nenhum protocolo novo ou decisão neste turno."
+  area_net_ha: 4500
+  overlap_pending_prospect_ha: 60
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  personal_money: {gold: 27, silver: 4, copper: 0}
+  personal_pending_bill_cp: 1500
+  administrative_credit_gp: 470
+  escort_paid_days: 12
+  escort_days_used: 10
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1541
+  transcription_commit: "0622cd3032cfb471350a310fad7b4d43a87d6b85"
