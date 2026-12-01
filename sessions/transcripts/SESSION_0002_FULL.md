@@ -19616,3 +19616,51 @@ Ed fecha os mapas e aguarda sua resposta.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
 - **Conta pessoal:** 8 PC pelas duas cervejas.
 
+
+
+## [1656] JOGADOR
+
+- Então eles queriam dar prioridade a lavra de ferro... Mas eu esfreguei a lei na cara deles e paguei aquela porra avista tá aqui o caralho do título aquisitivo, sou dono do Veyra e da serra do Veyra porra! Vamos beber caralho
+
+## [1657] MESTRE
+
+### Dia 72 — 18h14 | Estalagem de Alda
+
+Ed arregala os olhos, olha para o título sobre a mesa e solta uma gargalhada.
+
+— **FILHO DA PUTA!** Quase me matou do coração!
+
+Ele pega o documento, examina o selo de Ribeira Alta e bate a mão sobre a mesa.
+
+— Quatro mil e quinhentos hectares! Conseguimos aquela maldita serra inteira!
+
+Alda começa a rir.
+
+— Pelos deuses, Eron! Com essa cara triste, achei que tinha perdido tudo!
+
+Ed ergue a caneca e chama seus quatro auxiliares.
+
+— Venham cá, seus desgraçados! Temos motivo para comemorar! Todo aquele trabalho valeu a pena!
+
+Ele estende a caneca na sua direção.
+
+— **Ao Veyra, ao nosso trabalho e ao proprietário mais teimoso que já conheci!**
+
+Alda coloca as mãos na cintura, sorrindo.
+
+— E então, senhor proprietário da montanha, posso trazer uma rodada para todos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Três Fontes.
+- **NPCs Presentes e Relação:** Alda, Ed e quatro auxiliares — comemorando.
+- **Linha de Missão Ativa:** Levantamento detalhado e planejamento da propriedade.
+- **Eventos Cruciais Ocorridos:** Aquisição definitiva revelada à equipe.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Propriedade:** 4.500 hectares.
+- **Caixa territorial:** 1.732 PO e 5 PP.
+- **Conta pessoal:** 8 PC.
+
+*Nenhuma nova despesa ou rolagem.*
