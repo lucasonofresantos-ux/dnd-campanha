@@ -6206,3 +6206,13 @@ day77_family_breakfast_stories_and_flight_consent:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1725
+
+
+day77_family_flights_and_port_proposal:
+  time: "Dia77 08h10"
+  scene: "Barak-Zirak, margem do reservatório"
+  activity: "Eron termina café, permite voos conforme consentimentos anteriores e pede a Vaeltharion que não aceite comercialização por Brakka. Dragão concorda. Brakka ouve intenção de administrar porto, questiona detalhes; nenhuma nomeação formal ou aceite. Três irmãos realizam voos individuais curtos e tranquilos, desembarcam ilesos; adjudicação sem testes por ausência de risco relevante identificado. Gruner pergunta planos de Eron. Sem gasto em moedas, XP ou rolagem. Fechamento exterior ainda não confirmado."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1727
