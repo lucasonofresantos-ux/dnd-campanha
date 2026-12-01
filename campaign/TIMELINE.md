@@ -1316,3 +1316,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 78, após 14h10. Eron propõe um círculo com seis traços que cruzam a borda. Gruner aprova e esboça a marca em giz. Gravação pendente.
 
 - Dia 78, tarde. Eron aprova o desenho. Gruner grava a marca dos Seis Caminhos na lateral do martelo de acabamento junto à sua própria marca.
+
+- Dia 78, tarde. Eron e Gruner visitam a galeria de montagem. Engenheiro demonstra desacoplamento mecânico do ombro de um construtor industrial em montagem.

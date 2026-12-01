@@ -6580,3 +6580,8 @@ day78_hammer_signed:
   scene: "Khaz-Vardun"
   activity: "Eron aprova o desenho. Gruner grava a marca dos Seis Caminhos na lateral do martelo de acabamento junto à sua própria marca."
   last_saved_turn: 1797
+
+day78_constructor_assembly_visit:
+  scene: "Khaz-Vardun, galeria de montagem"
+  activity: "Eron e Gruner visitam a galeria de montagem. Engenheiro demonstra desacoplamento mecânico do ombro de um construtor industrial em montagem."
+  last_saved_turn: 1799

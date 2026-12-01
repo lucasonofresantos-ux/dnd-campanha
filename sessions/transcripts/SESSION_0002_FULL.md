@@ -2122,3 +2122,29 @@ Gruner apoia o pulso na morsa e grava o círculo na lateral do martelo. A cada u
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1798] JOGADOR
+
+- pai ainda da tempo de fazer mais umas coisas, vem vamos ver a construção dos construtors
+
+### MESTRE — atualização
+
+Gruner tira o avental, dá uma sacudida nele e o pendura junto à bancada. — Ainda dá tempo, sim. Vamos lá, filho.
+
+## [1799] MESTRE
+
+Na galeria de montagem de Khaz-Vardun, uma talha sustenta o braço de um construtor industrial à altura do ombro. O corpo está preso a um cavalete. Um engenheiro guia o encaixe enquanto outro, do lado de trás, gira o eixo à mão. Gruner dá a volta na bancada para ver o que esse segundo está fazendo.
+
+— Pai, mãe e quatro irmãos pra botar um casaco numa criança, mas pra montar um braço desses bastam dois, hein? — Ele se abaixa quando o eixo dá meia-volta. Uma lingueta de cobre, quase escondida debaixo do ombro, sobe e desce. — Ah! Olha ali, filho. Pra que serve aquela pecinha?
+
+O engenheiro intercala uma tira de couro entre o braço e o cavalete. Ao girar o eixo outra vez, a lingueta salta com um *tec*. O braço para, e a manivela continua girando livre. — Quando a carga prende, isto solta a transmissão. — Ele retira o couro e rearma a lingueta com o polegar. Gruner pede licença, pega a manivela e repete o ensaio devagar, sentindo o instante em que o peso desaparece da mão. Abre um sorriso. — Agora entendi. E olha que dá pra trocar essa lingueta por fora. Quem desenhou isso já teve que consertar um ombro desses, aposto.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Khaz-Vardun, galeria de montagem, tarde do dia 78.
+- **NPCs Presentes e Relação** — Gruner, pai adotivo de Eron, e engenheiros da Oficina, aliados.
+- **Linha de Missão Ativa** — Acompanhar a montagem de um construtor industrial.
+- **Eventos Cruciais Ocorridos** — Um engenheiro demonstrou o mecanismo que desacopla a transmissão do ombro quando o braço trava. A unidade está no cavalete, em montagem.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

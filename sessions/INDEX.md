@@ -376,3 +376,5 @@
 - [1794–1795] Eron propõe um círculo com seis traços que cruzam a borda. Gruner aprova e esboça a marca em giz. Gravação pendente. SESSION_0002_FULL.md.
 
 - [1796–1797] Eron aprova o desenho. Gruner grava a marca dos Seis Caminhos na lateral do martelo de acabamento junto à sua própria marca. SESSION_0002_FULL.md.
+
+- [1798–1799] Eron e Gruner visitam a galeria de montagem. Engenheiro demonstra desacoplamento mecânico do ombro de um construtor industrial em montagem. SESSION_0002_FULL.md.
