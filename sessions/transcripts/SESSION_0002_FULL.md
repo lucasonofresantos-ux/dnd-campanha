@@ -2263,3 +2263,30 @@ A voz do Sistema vem da mesa de consulta. — **Estimativa para a runa de desvio
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Armadura equipada, materiais em estoque e nenhum gasto.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1808] JOGADOR
+
+- Show podem começar a fazer então e me tragam uma besta leve por favor e acho que vou precisar fazer uma cemitarra, de que material fica bom?
+- A e pai me responde alguém andou perguntando por mim nesse tempo que fiquei fora?
+
+### MESTRE — atualização
+
+A mesa de consulta se ilumina. — Autorização recebida, Guardião. Vou chamar a equipe da Oficina e pedir que tragam a besta leve aqui ao Saber.
+
+## [1809] MESTRE
+
+— **Pra tua cimitarra, eu escolheria aço bom da Oficina**, filho. Tu já achou um desenho de lâmina flamejante de que gostou. Eu faria a peça pra tua mão, com espaço pra inscrição e pros nossos seis caminhos. O mithral me dá curiosidade também, mas até agora o que testamos juntos foi um martelo e um punção. Antes de te prometer que tu vai gostar mais dele, eu queria te ver experimentar as duas e dizer qual assenta melhor na tua mão.
+
+Quando ouve a pergunta sobre tua ausência, Gruner deixa o caderno de lado. — Lá em Valdreon? Na minha ferraria, de vez em quando um conhecido perguntava se eu tinha notícia tua. Gente que te conheceu pequeno. **Ninguém veio me pedir teu paradeiro, nem apareceu guarda com ordem ou retrato teu.** Na viagem também ninguém me abordou por tua causa. Do que perguntaram na banca do Brakka, ele vai saber te contar melhor que eu. — Ele baixa um pouco a voz. — Aconteceu alguma coisa por aqui que te fez lembrar disso, filho?
+
+Um construto chega de Dun-Khazâr e deposita na mesa uma **besta leve comum**, com a coronha voltada para ti. O Sistema confirma que Saber e Oficina já começaram o ensaio da **runa de desvio**. Separaram o fio de prata, o pó de cristal e a lâmina de mithral. Hoje, dia 78, conta como o primeiro dia de trabalho. **A previsão é pedir tua meia-armadura no dia 82**, depois de avaliar o ensaio. Até lá, ela continua contigo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Arquivo de Baraz-Khaz, tarde do dia 78.
+- **NPCs Presentes e Relação** — Gruner, pai adotivo e ferreiro. Sistema do Salão e construto de Dun-Khazâr, aliados.
+- **Linha de Missão Ativa** — Ensaio da runa em andamento. Gruner recomenda aço para a cimitarra. A escolha do material fica contigo.
+- **Eventos Cruciais Ocorridos** — Besta leve comum entregue a Eron, por transferência interna. Tiro Repetitivo continua disponível como escolha de plano. Gruner relatou apenas o que presenciou em Valdreon e na viagem.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Meia-armadura de mithral equipada. Materiais da runa no valor de 200 PO reservados do estoque, desembolso de 0 PO.
+
+**GitHub** — Commit confirmado na sessão 0002.

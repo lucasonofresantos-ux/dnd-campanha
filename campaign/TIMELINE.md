@@ -1326,3 +1326,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 78, tarde. Eron confirma cimitarra e adaga simultâneas e descarta luvas. Gruner propõe projeto homebrew de desvio (+2 CA contra ataques à distância com armas; CA19 situacional). Rascunho pendente de aprovação; nenhuma alteração ou gasto.
 
 - Dia 78, tarde. Orçamento homebrew runa de desvio: 5 dias, 200 PO em estoque, 0 desembolso, peça necessária no quinto dia; produção não autorizada. Gruner recomenda besta leve com Tiro Repetitivo, plano não escolhido.
+
+- Dia78: runa iniciada, materiais de 200 PO reservados do estoque, 0 PO em moedas. Previsão de entrega da armadura à Oficina no dia82 após ensaio. Besta leve comum entregue, sem escolha de plano. Gruner recomenda aço; relata conhecidos perguntando por notícias, sem pedidos de paradeiro na ferraria ou abordagem em viagem.
