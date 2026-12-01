@@ -5800,3 +5800,23 @@ day73_refund_family_departure_confirmation:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1671
+
+
+day73_return_to_hall_with_breu:
+  time: "Dia73 12h40"
+  scene: "Salão dos Seis Caminhos, Thûn-Khazad"
+  present: ["Sistema Central", "Breu"]
+  activity: "Eron confirma retorno pretendido Dia76 06h00, sai de Três Fontes às 09h30 com Breu. Dados naturais informados: Furtividade 20+9=29, Sobrevivência 18+5=23, Percepção 19+7=26; sem Python ou rerrolagem. Minimiza rastros de ferraduras e não percebe observadores ou perseguidores. Chega entrada original 12h15; desmonta, conduz Breu pela abertura acionada pela Marca e degraus, passagem adjudicada viável pelo Mestre, entrada novamente selada e camuflada. Chega Salão 12h40. Sistema oferece alojamento, água e alimentação em Barak-Zirak, ainda não aceitos. Nenhum XP, despesa ou dano."
+  intended_return: "Dia76 06h00"
+  mount_location: "Salão dos Seis Caminhos com Eron"
+  mount_health: "saudável, sem ferimento aparente"
+  entrance_state: "selada e camuflada após travessia"
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: true
+  dice_source: "jogador; sem Python"
+  last_saved_turn: 1673

@@ -20009,3 +20009,63 @@ Ele consulta sua correspondência comercial.
 
 *Nenhuma nova rolagem. Confirmação da partida adjudicada pelo Mestre, sem garantir a data exata da chegada. Seu destino antes do retorno ainda não foi declarado.*
 
+
+## [1672] JOGADOR
+
+- Pode deixar vou estar aqui, mas no momento vou sair e volto dia 76 as 6 da manhã
+
+Volto para o Veyra com o cavalo
+
+Furtividade 20
+
+Sobrevivência 18
+
+Percepção 19
+
+Para ir sem deixar rastros e ninguém ver vou entrar com o breu no salão dos 6
+
+## [1673] MESTRE
+
+### Dia 73 — 09h30 | Três Fontes
+
+— Pode deixar, Eron. Se receber alguma notícia, guardarei o recado para você — responde Harlan.
+
+Você recolhe Breu e segue em direção ao Veyra.
+
+| Teste | Dado informado | Modificador | Total |
+|---|---:|---:|---:|
+| Furtividade | 20 natural | +9 | **29** |
+| Sobrevivência | 18 | +5 | **23** |
+| Percepção | 19 | +7 | **26** |
+
+### Dia 73 — 12h15 | Monte Veyra
+
+Você evita os caminhos mais movimentados, aproveitando os terrenos pedregosos e a cobertura vegetal para dificultar o rastreamento das ferraduras de Breu. Não percebe ninguém seguindo você ou observando a entrada secreta.
+
+Próximo à entrada, você desmonta e conduz Breu pelas rédeas. Ao utilizar a Marca da Bigorna Velada, a passagem se abre. O garanhão hesita diante da escuridão e do ruído dos mecanismos, mas acompanha você pelo acesso, descendo cuidadosamente pelos degraus.
+
+A passagem se fecha e recupera sua camuflagem.
+
+### Dia 73 — 12h40 | Salão dos Seis Caminhos
+
+As ferraduras de Breu ecoam pelo enorme salão circular. As runas se iluminam, e a familiar voz do Sistema Central ressoa em anão:
+
+— **Bem-vindo de volta, Guardião Eron Barba de Cobre. Detectada a presença de um equino sob sua companhia. Posso providenciar alojamento, água e alimentação para o animal em Barak-Zirak.**
+
+Breu observa os enormes arcos rúnicos, movendo as orelhas atentamente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Salão dos Seis Caminhos, Thûn-Khazad.
+- **NPCs Presentes e Relação:** Sistema Central — subordinado ao Guardião.
+- **Montaria:** Breu, saudável e acompanhado de Eron.
+- **Linha de Missão Ativa:** Restauração de Thûn-Khazad, levantamento territorial e chegada da família.
+- **Eventos Cruciais Ocorridos:** Retorno discreto ao complexo com Breu; entrada novamente selada e camuflada.
+- **Caixa territorial:** 2.073 PO, 2 PP e 2 PC.
+- **Retorno programado às Três Fontes:** Dia 76, às 06h00.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Dados naturais fornecidos pelo jogador, sem rerrolagem. A passagem de Breu pelo acesso foi adjudicada pelo Mestre. Os rastros foram minimizados, sem garantia de que sejam absolutamente indetectáveis.*
+
