@@ -4598,3 +4598,15 @@ day63_full_subsoil_instruction:
   dice_rolled: false
   last_saved_turn: 1545
   transcription_commit: "2dff4febec30d5ca5f089ea213a262a350b8d1bb"
+
+day63_cartography_quality_instruction:
+  time: "17h42"
+  scene: "Estalagem de Alda"
+  activity: "Eron instrui Ed a não sacrificar qualidade do mapa pela pressa; Ed confirma revisão final do fechamento, escala, marcos, confrontações, exclusões e consistência mapa-memorial antes do protocolo. Entrega prevista Dia64 06h, sem avanço de dia ou gasto."
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  hp: 39
+  dice_rolled: false
+  last_saved_turn: 1547
+  transcription_commit: "44acf34384282ffd07ba299192ab45e6ef883eda"
