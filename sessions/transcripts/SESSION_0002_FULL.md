@@ -19279,3 +19279,60 @@ Caso o Conselho aprove a avaliação, restarão **1.737 PO e 5 PP** no seu caixa
 - **Horário:** Dia 69, 10h20.
 
 *O preço preliminar e o horário da entrega foram definidos pelo Mestre. Nenhum pagamento territorial novo, teste ou aprovação definitiva ocorreu.*
+
+
+## [1644] JOGADOR
+
+- agradeço estarei lá
+
+Almoco bebo pago as demais despesas e vou para a intendência para a reunião às 14 hrs
+
+- Boa tarde intendente
+
+## [1645] MESTRE
+
+### Dia 69 — 13h40 | Estalagem da Ponte de Pedra
+
+Após o almoço e mais uma taça de vinho, você acerta as despesas com Marta. Ela cobra apenas **3 PP pelo almoço adicional**, pois a bebida ainda estava incluída no pagamento anterior.
+
+— Foi um prazer recebê-lo, senhor River. Boa sorte com seus negócios!
+
+Você devolve a chave, recolhe Breu e segue para a Intendência.
+
+### Dia 69 — 14h00 | Conselho de Ribeira Alta
+
+— Boa tarde, senhor River! Seja bem-vindo — responde Alaric.
+
+Helena o conduz à sala do Conselho. Uma grande mesa de madeira ocupa o centro do recinto, onde estão sentados cinco conselheiros, além do intendente e da escrivã. Sobre a mesa repousam seus memoriais, mapas, o título das Três Fontes e a avaliação da Fazenda.
+
+Alaric inicia a reunião:
+
+— Senhores, estamos reunidos para deliberar sobre a aquisição de 2.200 hectares de terras públicas e dos respectivos direitos minerais disponíveis pelo senhor Eron River. Meu parecer é favorável ao reconhecimento de sua preferência administrativa, à continuidade territorial e à avaliação apresentada pela Fazenda.
+
+Um dos conselheiros examina a planta e toma a palavra.
+
+— Examinei a documentação e não encontrei irregularidades na demarcação. Entretanto, gostaria que constasse expressamente que a aquisição não extinguirá eventuais direitos de passagem anteriormente constituídos.
+
+Outro conselheiro intervém:
+
+— Quanto ao requerimento de Baldren Ferraz, não encontramos concessão mineral constituída que impeça a aquisição.
+
+Alaric volta-se para você.
+
+— Senhor River, antes de submetermos a matéria à votação, deseja acrescentar alguma consideração ao seu requerimento?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Sala do Conselho de Ribeira Alta.
+- **NPCs Presentes e Relação:** Alaric Dorn — favorável; Helena Voss — cooperativa; cinco conselheiros.
+- **Linha de Missão Ativa:** Aquisição definitiva dos 2.200 hectares.
+- **Eventos Cruciais Ocorridos:** Audiência iniciada; parecer favorável apresentado ao Conselho.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.507 PO e 5 PP.
+- **Dinheiro pessoal:** 9 PP e 8 PC.
+- **Valor da aquisição pretendida:** 2.770 PO.
+- **Horário:** Dia 69, 14h00.
+
+*Almoço adicional debitado do dinheiro pessoal. Composição do Conselho e manifestações dos conselheiros definidas pelo Mestre. Nenhuma rolagem ou votação concluída.*
