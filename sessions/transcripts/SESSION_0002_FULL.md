@@ -17764,3 +17764,69 @@ O envelope está lacrado, com seu nome escrito à mão.
 - Disponível com Harlan: 7.210 PO; 24 barras ainda consignadas.
 
 As notícias comerciais e familiares foram adjudicadas pelo Mestre; dos 250 PO destinados à viagem, 100 PO foram pagos em sinal e 150 PO permanecem reservados. O embarque e a chegada ainda não ocorreram. Nenhum valor foi transferido a Eron neste turno, e a carta ainda não foi aberta. Nenhuma rolagem nova.
+
+
+## [1574] JOGADOR — 2026-11-30
+
+- Por favor pode separar sim e me deixe 2700 separadas a parte e deixa eu ler a carta
+
+## [1575] MESTRE — 2026-11-30
+
+### Dia 65 — 08h45 | Sala reservada de Harlan
+
+— Claro, meu amigo. Vou separar tudo agora mesmo.
+
+Harlan abre o cofre e começa a organizar as moedas em bolsas reforçadas, conferindo os valores e registrando a retirada no livro-caixa.
+
+— Aqui estão as 2.700 peças separadas, como pediu. As outras estão nestas bolsas.
+
+| Valores entregues | Quantidade |
+|---|---:|
+| Ouro reservado para aquisição territorial | 2.700 PO |
+| Ouro disponível para outras despesas | 4.510 PO |
+| **Total entregue** | **7.210 PO** |
+| Barras restantes sob consignação | 24 |
+| Valor bruto das barras restantes | 6.000 PO |
+
+Você rompe o lacre do envelope e desdobra a carta. Reconhece imediatamente a caligrafia de Gruner.
+
+Carta de Gruner Barba de Cobre
+
+Seu desgraçado caçador de ursos-coruja,
+
+Receber notícias suas depois de tanto tempo já foi motivo suficiente para abrir um barril de cerveja.
+
+Nikka chorou quando soube de você e depois começou a reclamar que não escreve com frequência. Brakka já está organizando nossas coisas, e o orelhudo concordou em nos acompanhar.
+
+Iremos todos os sete.
+
+Quanto às ferramentas, não existe lugar neste mundo para onde eu vá sem meu martelo e minhas ferramentas de forja. Espero que tenha espaço para um velho anão trabalhar.
+
+Não sei o que encontrou nessas terras, nem o que anda aprontando, mas confio em você, meu filho.
+
+E quanto ao martelo que me deve, vou cobrar pessoalmente. Com juros de todos esses anos!
+
+Cuide-se até chegarmos. Já passamos tempo demais separados.
+
+Que a forja nunca esfrie.
+
+Seu velho pai,
+
+**Gruner Barba de Cobre**
+
+Harlan permanece em silêncio enquanto você lê. Depois de alguns instantes, serve duas pequenas canecas de cerveja.
+
+— Pelo que meu representante contou, o velho anão está mais ansioso pela viagem do que qualquer um dos outros. Amanhã, se tudo correr conforme o planejado, estarão na estrada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Armazém de Harlan, Dia 65, 08h45.
+- **NPCs Presentes e Relação:** Harlan — amigo e parceiro comercial.
+- **Linha de Missão Ativa:** Aquisição do Veyra e reunião familiar.
+- **Eventos Cruciais Ocorridos:** Recebimento de 7.210 PO, reserva de 2.700 PO e leitura da carta de Gruner.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Caixa territorial:** 7.355 PO (2.700 reservadas e 4.655 livres), quatro barras em posse de Eron e 24 consignadas.
+- **Patrimônio pessoal:** 6 PO, 2 PP e 8 PC.
+
+O valor reservado ainda não foi pago à Intendência. A carta foi criada pelo Mestre nesta cena; a partida da família permanece prevista para o Dia 66. Nenhuma rolagem necessária.
