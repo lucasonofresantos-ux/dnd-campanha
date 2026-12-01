@@ -5779,3 +5779,24 @@ day73_ed_full_survey_instruction:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1669
+
+
+day73_refund_family_departure_confirmation:
+  time: "Dia73 09h25"
+  scene: "Depósito de Harlan"
+  present: ["Harlan"]
+  activity: "Eron visita Intendência às 09h00 e recebe restituição de 345PO do adiantamento original de 500PO (30PO certidões, 125PO taxas locais), com comprovante. Maela e tesoureiro atendem; nenhum débito administrativo de aquisição. Às 09h25 visita Harlan, que confirma partida da família de Valdreon Dia66, sete passageiros, duas carroças e quatro guardas. Previsão Dias76–80 mantida, Harlan recomenda retorno na manhã do Dia76. Confirmação de partida adjudicada nesta cena. Eron pretende sair e retornar para aguardar família; destino não especificado, ainda não saiu. Nenhum pagamento adicional, XP ou rolagem."
+  administrative_credit_gp: 0
+  administrative_refund_gp: 345
+  family_transport: {passengers: 7, carts: 2, guards: 4, actual_departure: "Dia66", expected_arrival: "Dias76–80", arrival: null}
+  intended_return: "Dia76"
+  definitive_area_total_ha: 4500
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 0
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1671

@@ -19961,3 +19961,51 @@ Restam 4.190 hectares.
 
 *Nenhuma nova despesa ou rolagem. Prazo estimado por extrapolação da produtividade atual, sem garantia de conclusão nessa data.*
 
+
+## [1670] JOGADOR
+
+- sem problema quero passar na intendência pegar o que sobrou dos 500 PO que deixei lá e ver a previsão de chegada da minha família e vou sair devo voltar no dia da previsão de chegada da minha família e vou esperar eles chegarem por aqui
+
+## [1671] MESTRE
+
+### Dia 73 — 09h00 | Intendência das Três Fontes
+
+Maela recebe você e consulta o livro de contas da Intendência.
+
+— Bom dia, senhor River. Soube que conseguiu concluir a aquisição em Ribeira Alta. Meus parabéns!
+
+Ela confere seu adiantamento administrativo.
+
+| Descrição | Valor |
+|---|---:|
+| Adiantamento original | 500 PO |
+| Certidões iniciais | −30 PO |
+| Taxas administrativas da aquisição | −125 PO |
+| **Valor restituído** | **345 PO** |
+
+O tesoureiro entrega as moedas e o comprovante de restituição. Você não possui débitos administrativos referentes à aquisição.
+
+### 09h25 | Depósito de Harlan
+
+Harlan abre um sorriso ao reconhecer você.
+
+— Eron! Tenho boas notícias. Recebi a confirmação de que sua família partiu de Valdreon no dia 66, conforme planejado. Os sete estão viajando nas duas carroças, acompanhados pelos quatro guardas.
+
+Ele consulta sua correspondência comercial.
+
+— A previsão continua entre os dias 76 e 80. Se eu fosse você, estaria aqui na manhã do dia 76, para não correr o risco de perder a chegada deles.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Depósito de Harlan.
+- **NPCs Presentes e Relação:** Harlan — amigo e parceiro comercial.
+- **Linha de Missão Ativa:** Recepção da família e levantamento territorial.
+- **Eventos Cruciais Ocorridos:** Restituição de 345 PO e confirmação da partida da família.
+- **Caixa territorial:** 2.073 PO, 2 PP e 2 PC.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Retorno pretendido às Três Fontes:** Dia 76.
+
+*Nenhuma nova rolagem. Confirmação da partida adjudicada pelo Mestre, sem garantir a data exata da chegada. Seu destino antes do retorno ainda não foi declarado.*
+
