@@ -1352,3 +1352,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 79, manhã. Alda informa que desde a partida da família só Ed perguntou na estalagem se Eron voltara. Carroceiro de Barra da Garça perguntou sobre passagem de carroça pelo Veyra até Ribeira Alta para transportar peixe, sem mencionar Eron. Informações limitadas ao testemunho de Alda.
 
 - Manhã dia79: Alda concilia 14 diárias coletivas (noites 65–78) a 3 PO, fixadas nesta cena, total 42 PO. Crédito 41 PO esgotado, saldo em aberto 1 PO. Nenhum pagamento efetuado.
+
+- Dia79, manhã: Eron entrega 50 PO territoriais a Alda. Quita 1 PO devido, restam 49 PO de crédito para estadia e alimentação de Ed e quatro auxiliares. Caixa territorial 2073,22→2023,22 PO. Recibo entregue.

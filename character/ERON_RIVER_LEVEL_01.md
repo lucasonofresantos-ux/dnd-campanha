@@ -800,3 +800,5 @@ Dia 78, jantar: besta leve comum confiada à Oficina para Tiro Repetitivo. Cimit
 Dia 79 às 06h: descanso longo concluído (22h–06h), PV 39/39, espaços 1º 2/2, CA 17.
 
 Dia79, manhã: conta de Ed e quatro auxiliares com Alda, crédito 0 PO, saldo a pagar 1 PO, sem débito em caixa.
+
+Dia79, manhã: Eron entrega 50 PO territoriais a Alda. Quita 1 PO devido, restam 49 PO de crédito para estadia e alimentação de Ed e quatro auxiliares. Caixa territorial 2073,22→2023,22 PO. Recibo entregue.

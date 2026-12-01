@@ -6663,3 +6663,10 @@ day79_alda_team_account:
   team_credit_gp: 0
   team_amount_due_gp: 1
   last_saved_turn: 1833
+
+day79_alda_team_payment:
+  activity: "Dia79, manhã: Eron entrega 50 PO territoriais a Alda. Quita 1 PO devido, restam 49 PO de crédito para estadia e alimentação de Ed e quatro auxiliares. Caixa territorial 2073,22→2023,22 PO. Recibo entregue."
+  territorial_cash_gp: 2023.22
+  team_credit_gp: 49
+  team_amount_due_gp: 0
+  last_saved_turn: 1835

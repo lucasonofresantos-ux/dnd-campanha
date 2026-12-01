@@ -2596,3 +2596,25 @@ Ela deixa o livro aberto no balcão. — Se quiser só acertar até hoje, é ess
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Nenhum pagamento efetuado.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1834] JOGADOR
+
+aqui mais 50 e ja deixamos isso resolvido
+
+### MESTRE — atualização
+
+Alda conta as cinquenta moedas no balcão e abre o livro na página da equipe do Ed.
+
+## [1835] MESTRE
+
+— Pronto, Eron. **A conta tá em dia e ficaram 49 PO de crédito** pro Ed e pros quatro auxiliares. — Alda anota a moeda que faltava pelo café e pela última noite, assina o recibo das 50 PO e te entrega. — A três moedas por dia, dá pra mais **dezesseis noites com comida**, e ainda sobra uma. Quando estiver perto de acabar, eu te aviso.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Estalagem da Alda, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Alda, amiga e estalajadeira.
+- **Linha de Missão Ativa** — Levantamento do Veyra. A hospedagem e a alimentação da equipe estão cobertas até a manhã do dia 95, mantida a diária atual.
+- **Eventos Cruciais Ocorridos** — Alda recebeu 50 PO do caixa territorial, quitou 1 PO em aberto e registrou 49 PO de adiantamento. Recibo entregue a Eron.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. **Caixa territorial após o pagamento: 2.023,22 PO.**
+
+**GitHub** — Commit confirmado na sessão 0002.
