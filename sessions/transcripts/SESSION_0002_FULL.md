@@ -20883,3 +20883,42 @@ Seus três irmãos se juntam aos abraços, falando todos ao mesmo tempo. Gruner 
 
 *Sem rolagens ou despesas. Reações familiares adjudicadas pelo Mestre.*
 
+
+## [1696] JOGADOR
+
+- Ah vocês vão gostar prometo, e não consegui esperar quando soube que estavam no caminho corri para encontrar vocês, e prometo que vão gostar só não vou estragar a surpresa
+- Pai coloque as ferramentas aqui na bolsa vai aliviar a carroça e chegamos ainda hoje
+
+## [1697] MESTRE
+
+### Dia 76 — 12h00 | Estrada comercial de Valdreon
+
+Gruner olha para a bolsa, depois para a carroça carregada.
+
+— Aqui? E onde você pretende enfiar meus martelos, tenazes, limas e todas as outras ferramentas, rapaz?
+
+Quando começa a colocar as ferramentas na Bolsa Porta-Tudo e percebe que elas não ocupam espaço como numa bolsa comum, o anão solta uma gargalhada.
+
+— Ora, pelas barbas de Moradin! Andou aprendendo uns bons truques enquanto esteve longe! Se soubesse disso, teria trazido mais ferramentas!
+
+Com a conferência da carga, vocês acomodam aproximadamente 70 kg de ferramentas compactas na bolsa, sem exceder sua capacidade estimada. As caixas vazias e as demais bagagens permanecem na carroça. As ferramentas continuam pertencendo a Gruner.
+
+Brakka ajuda a reorganizar a carga e conversa com os condutores.
+
+— Assim podemos avançar um pouco melhor. Se a estrada ajudar, chegamos hoje. Mas nada de arrebentar os cavalos na última etapa!
+
+Nikka sorri para você.
+
+— Está bem, não vamos estragar sua surpresa. Mas pelo menos me diga uma coisa: onde vamos dormir esta noite?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estrada comercial de Valdreon.
+- **NPCs Presentes e Relação:** Sete familiares, condutores e quatro guardas.
+- **Linha de Missão Ativa:** Conduzir a família a Três Fontes.
+- **Eventos Cruciais Ocorridos:** Ferramentas de Gruner transferidas para a Bolsa Porta-Tudo, aliviando a carroça.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Peso das ferramentas estimado pelo Mestre; carga total da bolsa ainda não aferida com precisão. Chegada hoje possível, não confirmada. Sem rolagens ou despesas.*
+
