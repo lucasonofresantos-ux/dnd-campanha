@@ -1272,3 +1272,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 16h33: Eron prevê visita a Três Fontes amanhã, libera familiares para circulação e descanso e pergunta destino das ferramentas de Gruner. Gruner indica Oficina; Sistema oferece bancada, armário e transporte das bagagens. Ferramentas permanecem na Bolsa Porta-Tudo; descanso e deslocamento ainda não iniciados. Sem despesa ou rolagem. Turnos1750–1751.
 
 - Dia77, 16h35–16h50: Eron recomenda banho quente à família e acompanha Gruner até Khaz-Vardun. Sistema disponibiliza bancada e armário; aproximadamente 70kg de ferramentas de Gruner retirados da Bolsa Porta-Tudo e guardados na Oficina. Eron permanece na Oficina; descanso ainda não iniciado. Sem despesa ou rolagem. Turnos1752–1753.
+
+- Dia77, 16h51: Eron despede-se de Gruner, que permanece na Oficina junto à bancada. Descanso longo ainda não iniciado. Sem rolagens ou despesas. Turnos1754–1755.
