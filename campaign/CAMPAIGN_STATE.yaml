@@ -5761,3 +5761,21 @@ day73_ed_survey_report:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1667
+
+
+day73_ed_full_survey_instruction:
+  time: "Dia73 08h25"
+  scene: "Sala reservada da estalagem de Alda"
+  present: ["Ed Harren"]
+  activity: "Eron ordena levantamento integral da propriedade antes de selecionar traçado e avaliar custos/tempos por alternativa. Adia visita prometida a Ed para após chegada da família, sem revelar destino. Ed aceita manter sigilo e relatórios diários; prevê aproximadamente 95 dias de campo restantes por extrapolação de 310ha/7dias, sem revisão final e sujeito a relevo e inverno. Escopo inclui altimetria, hidrografia, solo aparente, vegetação, caminhos, servidões, materiais, traçados, terraplenagem, drenagem, pontes, custos e tempos de viagem a pé, cavalo e carroça carregada. Nenhum avanço de campo, nova despesa, XP ou rolagem."
+  survey: {total_area_ha: 4500, detailed_ha: 310, remaining_ha: 4190, progress_percent_approx: 6.89, remaining_field_days_estimate: 95, priority: "integral", route_feasibility_confirmed: false}
+  definitive_area_total_ha: 4500
+  territorial_cash_gp: 1728.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 0
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1669

@@ -19908,3 +19908,56 @@ Ele abre o terceiro mapa.
 
 *Pagamento de 4 PO, 2 PP e 8 PC retirado do caixa territorial, pois o saldo pessoal era insuficiente. Café já incluído na conta; despesas da equipe permanecem separadas. Avanço de campo e alternativas preliminares adjudicados pelo Mestre, sem novas rolagens.*
 
+
+## [1668] JOGADOR
+
+- Faça a propriedade toda e analisamos por completo assim podemos ver tudo, e vou te levar lá onde prometi depois que minha família chegar, me toquei agora que se te levar antes apanho deles kkkkkkkk, e inteiro vemos mais detalhes e podemos avaliar os custos de cada parte de maneira mais precisa e o tempo estimado de viagem de cada uma
+
+## [1669] MESTRE
+
+### Dia 73 — 08h25 | Sala reservada da estalagem
+
+Ed cai na gargalhada.
+
+— Então não quero ser responsável por uma briga de família! Já esperei até agora, posso esperar mais alguns dias. Mas confesso que estou cada vez mais curioso sobre esse lugar.
+
+Ele volta a examinar os mapas.
+
+— Concordo contigo. Vamos levantar os 4.500 hectares integralmente. Assim não corremos o risco de escolher um traçado aparentemente bom e descobrir depois uma alternativa melhor.
+
+Ed começa a anotar os elementos que deverão compor o levantamento:
+
+- Curvas de nível, declividades e acidentes do relevo.
+- Rios, nascentes, áreas inundáveis e travessias.
+- Formações rochosas, vegetação e características aparentes do solo.
+- Caminhos existentes, servidões e restrições territoriais.
+- Disponibilidade de madeira, pedra e outros materiais para construção.
+- Alternativas de traçado, volumes estimados de terraplenagem, pontes, drenagem e custos por trecho.
+- Estimativa de viagem a pé, a cavalo e com carroças carregadas.
+
+— Mantendo a produtividade atual, temos aproximadamente 95 dias de campo pela frente, sem contar a revisão final. O relevo e o inverno podem alterar bastante esse prazo. Vou continuar com a equipe e manter os relatórios diários.
+
+Ele enrola os mapas cuidadosamente.
+
+— E quanto àquele lugar, meu amigo, fica tranquilo. Nossa conversa continua entre nós.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Três Fontes.
+- **NPCs Presentes e Relação:** Ed Harren — amigo e colaborador de confiança.
+- **Linha de Missão Ativa:** Levantamento planialtimétrico integral do Veyra.
+- **Eventos Cruciais Ocorridos:** Definido o levantamento completo da propriedade antes da escolha do traçado rodoviário.
+- **Área levantada:** 310 de 4.500 hectares (6,89%).
+
+Progresso geral **6,89%**
+
+Restam 4.190 hectares.
+
+- **Caixa territorial:** 1.728 PO, 2 PP e 2 PC.
+- **Chegada prevista da família:** Dias 76–80, ainda não confirmada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Nenhuma nova despesa ou rolagem. Prazo estimado por extrapolação da produtividade atual, sem garantia de conclusão nessa data.*
+
