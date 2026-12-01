@@ -5436,3 +5436,21 @@ day68_ribeira_alta_competing_applicant:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1633
+
+
+day68_ribeira_alta_favorable_opinion:
+  time: "10h25"
+  scene: "Gabinete da Intendência de Ribeira Alta"
+  present: ["Alaric Dorn", "Helena Voss"]
+  activity: "Eron dispensa exame do pedido e apresenta tese de preferência por posse provisória, levantamento e continuidade; solicita arquivamento do concorrente e faixa mínima. Inteligência 24 e Persuasão 23, faces naturais fornecidas pelo jogador. Alaric consulta compêndio e assina parecer favorável à preferência, arquivamento após consolidação e avaliação mínima sem adicional pelo pedido pendente. Solicita verificação da multa de 1000 PO, não confirmada, e avaliação preliminar pela Fazenda. Decisão do Conselho continua pendente para Dia69 14h. Nenhum pagamento, XP ou gasto de recursos."
+  external_request_status: "parecer favorável assinado, avaliação preliminar solicitada, decisão final pendente"
+  council_hearing_planned: "Dia69 14h00"
+  territorial_cash_gp: 4510
+  personal_money: {gold: 1, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: true
+  dice_source: "jogador; sem execução Python"
+  last_saved_turn: 1635
