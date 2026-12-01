@@ -5837,3 +5837,22 @@ day73_barak_zirak_reunion:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1675
+
+
+day73_barak_zirak_qualitative_reports:
+  time: "Dia73 13h00"
+  scene: "Barak-Zirak"
+  present: ["Tharandor", "Lethárien", "Ssyraeth", "Sistema Central", "Breu"]
+  activity: "Eron apresenta Breu e comunica aquisição da serra e previsão de chegada da família Dias76–80. Lethárien observa Breu beber água e propõe alojamento separado e observação de saúde/fertilidade; sem exame formal ou reprodução autorizada. Tharandor relata recuperação de cercados, instalações, preparo de cultivos sem derrubada e reforço de forragem. Lethárien relata cavalos selvagens aceitando alimentação manual, ainda não aptos a montaria. Ssyraeth relata estação profunda operacional, acompanhamento de reprodução e pesca sustentável. Sistema confirma continuidade qualitativa das seis operações e oferece balanço atualizado. Nenhum quantitativo novo, preparo familiar específico, XP, despesa ou rolagem."
+  mount_location: "Barak-Zirak, com Eron"
+  mount_water_consumed: true
+  family_expected_arrival: "Dias76–80"
+  intended_return: "Dia76 06h00"
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1677

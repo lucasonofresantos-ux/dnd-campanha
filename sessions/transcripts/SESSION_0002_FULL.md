@@ -20115,3 +20115,61 @@ Um construto aproxima-se trazendo água para Breu.
 
 *Evolução qualitativa do Vale durante a ausência adjudicada pelo Mestre. Inventários, produção e efetivos ainda não conferidos. Nenhuma nova rolagem.*
 
+
+## [1676] JOGADOR
+
+- Ah esse é breu, precisei adquirí-lo e consegui a documentação de toda serra do veyra, e achei um bom garanhao parece bom e me contem como estão as coisas? A e minha família chega pelo dia 76 a 80
+
+## [1677] MESTRE
+
+### Dia 73 — 13h00 | Barak-Zirak
+
+Lethárien examina Breu enquanto ele bebe água.
+
+— Belo garanhão, Eron! Podemos preparar um espaço para ele, separado das manadas selvagens por enquanto. Quero observar como os outros cavalos reagem à sua presença.
+
+Tharandor inclina a cabeça.
+
+— Então agora também possui legalmente a montanha que protege nosso Salão? Excelente notícia, meu amigo.
+
+Ssyraeth demonstra entusiasmo ao saber da chegada da sua família.
+
+— Finalmente conheceremos o famoso ferreiro e os irmãos do Cavaleiro das Panelas!
+
+Os três começam a relatar os acontecimentos durante sua ausência.
+
+**Tharandor — Agricultura e pecuária**
+
+— Recuperamos mais cercados e instalações agrícolas. Estamos preparando novas áreas de cultivo dentro dos limites existentes, sem derrubar a floresta. Também estamos reforçando os estoques de forragem para os períodos mais frios.
+
+**Lethárien — Fauna e montarias**
+
+— Os cavalos selvagens estão mais confiantes. Alguns já aceitam alimento diretamente de nossas mãos. Ainda não os considero preparados para montaria, mas estamos progredindo. Breu poderá ser interessante para nosso programa de reprodução, depois de avaliarmos sua saúde e fertilidade.
+
+**Ssyraeth — Recursos aquáticos**
+
+— A estação de cultivo profundo continua funcionando. Estamos acompanhando a reprodução dos peixes e recuperando os ambientes aquáticos. Não permitimos que a pesca ultrapasse a capacidade de reposição.
+
+A voz do Sistema Central manifesta-se:
+
+— Guardião, durante sua ausência foram mantidas as operações dos seis territórios, incluindo fabricação de construtos, beneficiamento mineral, pesquisas, manutenção e produção de suprimentos. Os registros estão disponíveis para apresentação de um balanço geral atualizado.
+
+Lethárien sorri.
+
+— Agora precisamos preparar tudo para receber sua família. Aposto que Gruner vai querer conhecer a Grande Forja antes mesmo de desfazer as malas!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak.
+- **NPCs Presentes e Relação:** Tharandor, Lethárien e Ssyraeth — amigos e administradores; Sistema Central.
+- **Linha de Missão Ativa:** Desenvolvimento de Thûn-Khazad e recepção da família.
+- **Eventos Cruciais Ocorridos:** Administradores informados da aquisição do Veyra e da chegada dos familiares.
+- **Montaria:** Breu, em avaliação para integração ao Vale.
+- **Chegada da família:** Dias 76–80.
+- **Caixa territorial pessoal:** 2.073 PO, 2 PP e 2 PC.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Progresso qualitativo dos territórios adjudicado pelo Mestre. Balanço quantitativo ainda não apresentado. Nenhuma nova despesa, rolagem ou reprodução autorizada.*
+
