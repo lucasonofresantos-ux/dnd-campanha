@@ -6362,3 +6362,19 @@ day77_gruner_farewell:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1755
+
+
+day78_eron_long_rest:
+  time: "Dia77 17h05–Dia78 06h00"
+  scene: "Aposentos de Eron, Salão dos Seis Caminhos"
+  activity: "Eron sorri e vai dormir. Retorna aos aposentos e dorme 12h55 sem interrupções; duração adjudicada pela intenção anterior de dormir bastante. Desperta às06h00 Dia78, Sistema anuncia café disponível. Descanso longo concluído; recursos completos. Nenhuma refeição consumida, rolagem ou despesa. Visita a Três Fontes prevista, ainda não iniciada."
+  last_long_rest_end: "Dia78 06h00"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  hit_dice_available: "4d8"
+  tinkers_magic_available: 4
+  heroic_inspiration_available: true
+  exhaustion: 0
+  conditions: []
+  last_saved_turn: 1757
