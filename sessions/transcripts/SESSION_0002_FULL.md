@@ -1223,3 +1223,43 @@ Brakka então pergunta:
 
 *Nenhum contato externo informado sobre Thûn-Khazad, nenhuma nomeação formal, doação ou compromisso comercial novo. Reações adjudicadas; sem rolagens ou despesas.*
 
+
+## [1748] JOGADOR
+
+- É um condado instável, e por incrível que pareça só achei dois filhos da puta lá um está preso e o outro fugiu, de resto são pessoas boas, a estrada vai levar valor para o lugar e por isso propus é bom para nós e para eles
+
+## [1749] MESTRE
+
+### Dia 77 — 16h30 | Thoradin, o Porto
+
+— Uma estrada que beneficia os dois lados é um ótimo começo — responde Brakka. — Os comerciantes terão menos despesas com viagens, os produtores poderão alcançar outros mercados e nós teremos uma ligação comercial sem precisar revelar os Caminhos. Se Três Fontes prosperar conosco, teremos bons motivos para manter uma relação de amizade.
+
+Thaelion olha para Tharandor.
+
+— Desde que o traçado respeite as nascentes, as florestas e os animais. Uma estrada mal construída pode causar problemas durante décadas.
+
+— Podemos contribuir com nosso conhecimento quando o levantamento estiver disponível — responde o ente.
+
+O Sistema Central acrescenta:
+
+— O levantamento detalhado delegado a Ed Harren ainda precisa ser recebido e analisado. O itinerário entre Três Fontes e Ribeira Alta atualmente demanda aproximadamente doze a catorze dias. A redução para seis ou sete dias é uma hipótese preliminar, condicionada à viabilidade do traçado.
+
+Gruner bate de leve na mesa.
+
+— Ora, temos uma oficina inteira para fabricar ferramentas e equipamentos para a obra. Mas primeiro precisamos saber o que será necessário.
+
+Brakka volta-se para você.
+
+— E quando pretende nos apresentar ao pessoal de Três Fontes, filho? Quero conhecer esse Harlan e entender como funciona o comércio da região.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados.
+- **Linha de Missão Ativa:** Organização dos Seis Caminhos e integração econômica com Três Fontes e Ribeira Alta.
+- **Eventos Cruciais Ocorridos:** Família discute benefícios mútuos da estrada, viabilidade técnica e preservação ambiental.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Reações adjudicadas. Nenhum novo relatório de Ed recebido, traçado aprovado, obra iniciada ou cooperação formalizada. Sem rolagens ou despesas.*
+
