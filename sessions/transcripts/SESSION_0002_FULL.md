@@ -958,3 +958,47 @@ Ele olha para Gruner, depois para Nikka.
 
 *Balanço físico de referência do Dia 73 e censo de construtos do Dia 76. Valores novos são referências comerciais do DMG 2024 e do equipamento de 2024, não receitas realizadas. Reposição do ouro, catalogação das 73 gemas e reparação da frota sem conclusão quantitativa posterior certificada. O caixa territorial externo e o patrimônio pessoal de Eron não integram o total. Não houve rolagens ou despesas.*
 
+
+## [1736] JOGADOR
+
+- isso que tirei 15k de ouro para legalizar o Veyra no meu nome e tenho bastante aqui ainda e está tudo pago, o chá fez bem mas peço mais um copo e isso fora as pedras que não foram catalogadas e lapidadas o ouro bruto entre outras coisas que não apareceram mas acredito que em pouco tempo chegamos a 1 milhão de PO principalmente se chegarmos no veio de platina e jóias preciosas, nosso problema não é dinheiro, é não ter como colocar isso no mercado sem derrubar o valor dos metais kkkkkk
+
+## [1737] MESTRE
+
+### Dia 77 — 16h15 | Thoradin, o Porto
+
+— UM MILHÃO?!
+
+Brakka segura a xícara com as duas mãos. O construto aproxima-se e serve mais chá. Nikka dá uma palmada gentil nas costas dele.
+
+— Respira, Brakka. O dinheiro não vai fugir.
+
+— Esse é justamente o problema, mulher! — responde o goblin, olhando novamente para os números. — Nosso filho tem uma mina regenerativa e um porto próprio! E ainda comprou a montanha inteira para proteger a entrada!
+
+Brakka toma um longo gole e começa a recuperar a compostura.
+
+— Mas você tem razão, filho. Se despejarmos ouro, prata e pedras preciosas num único mercado, derrubaremos os preços e despertaremos a curiosidade de mercadores, nobres e autoridades. Eu começaria vendendo pequenas remessas em mercados diferentes. E, Gruner, por que vender metal bruto quando podemos vender ferramentas, armas e artigos acabados por um valor maior?
+
+Gruner sorri.
+
+— Finalmente você está falando a minha língua, seu goblin ganancioso.
+
+Thar'Gorun intervém:
+
+— Desde que a extração respeite a regeneração dos veios. Quanto à platina, ainda estamos investigando a ocorrência. Não temos uma jazida explorável confirmada.
+
+Brakka apoia os cotovelos na mesa.
+
+— Filho, agora entendo por que quer que eu cuide do porto. Não precisamos enriquecer depressa. Precisamos construir um comércio que dure gerações. Quero estudar as rotas, a demanda e a capacidade dos mercados antes de colocar nossa primeira carga no mar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados.
+- **Linha de Missão Ativa:** Integração familiar e planejamento comercial sustentável.
+- **Eventos Cruciais Ocorridos:** Brakka propõe comercialização gradual, diversificação de mercados e venda de produtos beneficiados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*O milhão de PO é uma projeção de Eron, não uma avaliação confirmada. Nenhuma venda, abertura comercial, nomeação ou nova extração autorizada nesta interação. Sem rolagens ou despesas em moedas.*
+
