@@ -18650,3 +18650,38 @@ Pouco adiante, a fachada da estalagem de Alda já está à vista. O cheiro de ca
 - **Caixa territorial:** 4.560 PO.
 
 Nenhuma rolagem ou despesa. A conferência das contas com Alda permanece pendente.
+
+
+## [1614] JOGADOR
+
+- Vamos conversar lá dentro no quarto e tenho que ver se devo algo e se suas diárias e alimentação está paga também
+
+## [1615] MESTRE
+
+### Dia 65 — 11h25 | Estalagem de Alda
+
+— Melhor mesmo — concorda Ed. — Lá podemos conversar sem ouvidos curiosos.
+
+Ao chegarem, você desmonta e prende Breu ao poste de amarração, diante da estalagem. Alda os recebe com um sorriso.
+
+— Ora, Eron! Agora temos um cavaleiro entre nós!
+
+Ao ouvir sua pergunta sobre as contas, ela abre o livro de registros.
+
+— A sua conta pessoal está quitada. Quanto ao Ed e aos rapazes, aquelas trinta moedas que você adiantou estão registradas. Ainda preciso fechar as despesas de hospedagem e alimentação da equipe para saber quanto falta acertar. Deixe comigo enquanto vocês conversam.
+
+Alda permite que utilizem um quarto desocupado para a conversa. Vocês sobem, Ed fecha a porta e se senta junto à mesa de madeira.
+
+— Pronto, meu amigo. Aqui podemos falar à vontade. O que tem em mente?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Quarto reservado na estalagem de Alda, Dia 65, 11h30.
+- **NPCs Presentes e Relação:** Ed — amigo; Alda — amiga, no salão; Breu — amarrado diante da estalagem.
+- **Linha de Missão Ativa:** Preparativos para a viagem e continuidade dos levantamentos.
+- **Eventos Cruciais Ocorridos:** Conta pessoal quitada; conferência das despesas da equipe solicitada; conversa privada com Ed.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.560 PO.
+
+O adiantamento de 30 PO já foi pago no Dia 52. O saldo efetivo das despesas da equipe ainda não está conciliado. Nenhum novo pagamento ou rolagem.

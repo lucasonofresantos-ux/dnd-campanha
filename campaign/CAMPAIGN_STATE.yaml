@@ -5248,3 +5248,22 @@ day65_riding_to_alda:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1613
+
+
+day65_alda_accounts_private_room:
+  time: "11h30"
+  scene: "Quarto reservado na estalagem de Alda"
+  present: ["Ed Harren"]
+  activity: "Eron solicita conferência de contas pessoais e hospedagem/alimentação de Ed e equipe. Breu amarrado diante da estalagem. Alda confirma conta pessoal quitada e adiantamento de 30PO registrado, conciliará despesas enquanto Eron e Ed conversam. Alda permite uso de quarto desocupado, Ed fecha porta e pergunta assunto. Sem novo pagamento ou teste."
+  territorial_cash_gp: 4560
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  personal_pending_bill_cp: 0
+  alda_team_advance_paid_gp: 30
+  alda_team_credit_reconciliation_pending: true
+  alda_team_net_balance_gp: null
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1615

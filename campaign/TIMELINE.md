@@ -1133,3 +1133,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia65, 11h15: Eron aceita Breu e paga 95PO (75 montaria, 20 sela militar completa) do caixa territorial, saldo 4655→4560PO. Osric entrega rédeas e recibo e declara nunca ter usado Breu para cobrir suas próprias éguas; fertilidade não comprovada. Ed propõe ida à Alda e conversa pendente. Nenhuma rolagem. Turnos 1610–1611.
 
 - Dia65, 11h20: Eron monta Breu e segue ao passo com Ed a pé rumo à Alda. Breu mantém marcha tranquila ao passar por carroça; Ed pergunta sobre a conversa pendente. Estalagem à vista, contas não conferidas. Sem despesa ou rolagem. Turnos 1612–1613.
+
+- Dia65, 11h25–11h30: Eron desmonta e amarra Breu diante da estalagem de Alda. Solicita conferência da conta pessoal e despesas de hospedagem/alimentação de Ed e equipe. Alda confirma conta pessoal quitada, adiantamento de 30PO registrado e conciliação pendente; oferece conferir enquanto Eron e Ed conversam em quarto desocupado, sem cobrança definida. Ed fecha porta e aguarda assunto. Nenhuma despesa ou rolagem. Turnos 1614–1615.
