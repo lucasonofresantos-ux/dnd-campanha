@@ -2342,3 +2342,29 @@ Depois que todos se servem, Gruner pousa a caneca. — Brakka, o Eron me pergunt
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Meia-armadura equipada. Besta leve entregue à Oficina. Nenhum novo desembolso.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1814] JOGADOR
+
+- Francamente nem em confusão tenho me metido mais, está bem quieto, e quem me incriminou não ia ficar feliz em me deixar vivo, desde que vim para o três fontes nem precisei desembainhar a espada, só estou achando estranho tudo muito parado
+
+### MESTRE — atualização
+
+Brakka pousa a colher. Desta vez, deixa o filho terminar antes de responder.
+
+## [1815] MESTRE
+
+— Ah, filho. Eu tava te respondendo quem passou na minha banca, e tu tava tentando entender por que te deixaram chegar até aqui. — Brakka passa o polegar na borda da tigela. — Isso eu não sei. O carroceiro perguntou da guarda. Fui eu que mencionei que tu tinha saído, e a conversa acabou ali. Se eu te disser que ele tava sondando, vou estar botando palavra minha na boca dele.
+
+Nikka parte o pão que tem na mão. — Desde que chegamos, eu vi o jeito que a Alda te recebe. Tu fala da Iria, do Ed, daquela estrada que deu um trabalhão. Fico contente de saber que tu teve com quem contar aqui, Eron. E gostei de te ouvir dizer isso da espada. Eu passei um bocado de noite em Valdreon querendo saber justamente se tu tava conseguindo viver assim.
+
+Thaelion espera um pouco antes de falar. — Sobre quem armou aquilo, tem uma coisa que eu queria entender, se tu quiser contar. Quando tu saiu de Valdreon, aconteceu alguma coisa que te fez pensar que ainda queriam tua morte? Alguma coisa que tu viu, ou que alguém te disse? — Ele deixa a pergunta contigo. A concha volta a passar de mão em mão.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Refeitório do Salão dos Seis Caminhos, jantar do dia 78.
+- **NPCs Presentes e Relação** — Brakka, Nikka, Gruner, Thaelion e teus três irmãos, em família.
+- **Linha de Missão Ativa** — Conversa sobre a falsa acusação em Valdreon e a tranquilidade em Três Fontes.
+- **Eventos Cruciais Ocorridos** — Eron explicou sua preocupação. Brakka confirmou os limites do relato sobre o carroceiro. A família ainda desconhece o paradeiro e as intenções de quem incriminou Eron.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.
