@@ -2572,3 +2572,27 @@ Alda indica com o queixo a carroça na rua. — **Pelo Veyra, sim. Aquele ali da
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1832] JOGADOR
+
+- ah no momento não vou a ferraria, e as moedas ja foram usadas ou tem algo ainda para pagar a estadia e alimentação do cartografo e dos auxiliares?
+
+### MESTRE — atualização
+
+Alda puxa o livro de contas debaixo do balcão e procura o último adiantamento na página do Ed e da equipe.
+
+## [1833] MESTRE
+
+— **Falta 1 peça de ouro, Eron**, contando até o café desta manhã. — Alda vira o livro pra ti e acompanha os lançamentos com o dedo. — Das **50 PO** que tu deixou no dia 65, **9 PO** fecharam a conta antiga e **41 PO** ficaram de crédito. Daquela noite até hoje foram **14 diárias**, a **3 PO por dia pelo grupo inteiro**, com cama e comida pro Ed e pros quatro auxiliares. Deu **42 PO**. A última moeda ficou em aberto hoje cedo.
+
+Ela deixa o livro aberto no balcão. — Se quiser só acertar até hoje, é essa moedinha. A próxima noite abre conta nova.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Estalagem da Alda, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Alda, estalajadeira e amiga de Eron.
+- **Linha de Missão Ativa** — Conferência da hospedagem e alimentação da equipe de levantamento do Veyra.
+- **Eventos Cruciais Ocorridos** — Crédito consumido. **Saldo a pagar: 1 PO.** A diária coletiva de 3 PO foi fixada nesta cena para o período posterior ao último acerto.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Nenhum pagamento efetuado.
+
+**GitHub** — Commit confirmado na sessão 0002.

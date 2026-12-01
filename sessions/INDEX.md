@@ -410,3 +410,5 @@
 - [1828–1829] Eron janta, dorme 22h–06h, completa descanso longo, toma café com Brakka e visita o Pouso das Três Fontes com Breu por volta de 09h do dia79. Alda menciona carroça com destino a Barra da Garça após almoço; localização e relação com Thoradin não confirmadas. Intenção de verificar entorno do porto hoje se houver tempo. SESSION_0002_FULL.md.
 
 - [1830–1831] Alda informa que desde a partida da família só Ed perguntou na estalagem se Eron voltara. Carroceiro de Barra da Garça perguntou sobre passagem de carroça pelo Veyra até Ribeira Alta para transportar peixe, sem mencionar Eron. Informações limitadas ao testemunho de Alda. SESSION_0002_FULL.md.
+
+- [1832–1833] Manhã dia79: Alda concilia 14 diárias coletivas (noites 65–78) a 3 PO, fixadas nesta cena, total 42 PO. Crédito 41 PO esgotado, saldo em aberto 1 PO. Nenhum pagamento efetuado. SESSION_0002_FULL.md.

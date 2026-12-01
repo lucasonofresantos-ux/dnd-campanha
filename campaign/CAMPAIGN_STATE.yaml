@@ -6657,3 +6657,9 @@ day79_three_springs:
 day79_alda_news:
   activity: "Alda informa que desde a partida da família só Ed perguntou na estalagem se Eron voltara. Carroceiro de Barra da Garça perguntou sobre passagem de carroça pelo Veyra até Ribeira Alta para transportar peixe, sem mencionar Eron. Informações limitadas ao testemunho de Alda."
   last_saved_turn: 1831
+
+day79_alda_team_account:
+  activity: "Manhã dia79: Alda concilia 14 diárias coletivas (noites 65–78) a 3 PO, fixadas nesta cena, total 42 PO. Crédito 41 PO esgotado, saldo em aberto 1 PO. Nenhum pagamento efetuado."
+  team_credit_gp: 0
+  team_amount_due_gp: 1
+  last_saved_turn: 1833
