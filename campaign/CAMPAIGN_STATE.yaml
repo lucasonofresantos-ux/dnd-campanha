@@ -6463,3 +6463,13 @@ day78_veyra_entrance_seal_confirmation:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1773
+
+
+day78_mithral_half_plate_presentation:
+  time: "Dia78 06h35"
+  scene: "Khaz-Vardun, Oficina"
+  activity: "Eron e Gruner visitam a Oficina. Construto apresenta meia-armadura de mithral concluída, placas prateadas, relevos geométricos anões e base de couro flexível; acabamento adjudicado pelo Mestre. Gruner examina e propõe experimentar. Armadura na bancada, ainda não retirada, incorporada ao inventário ou equipada. Regras oficiais 2024 consultadas: armadura média incomum, CA15+DES máximo2, sem desvantagem de Furtividade, sem sintonização. Eron teria CA17 e Furtividade+9 ao equipar; CA atual16. Sem rolagem ou despesa."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1775
