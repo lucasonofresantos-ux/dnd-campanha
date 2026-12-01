@@ -1881,3 +1881,48 @@ Gruner sorri.
 
 *Disponibilidade adjudicada pelo Mestre nesta consulta. Estoques físicos exatos ainda não quantificados; fabricação aguarda autorização. Nenhum material consumido, moeda gasta ou rolagem realizada.*
 
+
+## [1784] JOGADOR
+
+- pode iniciar então
+- pai vamos la na mina pedir umas explicações sobre o mithral e o outro material
+
+## [1785] MESTRE
+
+### Dia 78 — 07h06 | Baraz-Khaz, o Saber
+
+— Autorização registrada, Guardião. Os dois artesãos iniciarão a fabricação do Manto Élfico hoje. Materiais equivalentes a 200 PO reservados. Previsão de conclusão: final do Dia 82, se não houver interrupções. Nenhum desembolso em moedas.
+
+### Dia 78 — 07h25 | Karak-Mith, a Mina
+
+Gruner acompanha você até a Mina. O som dos equipamentos de beneficiamento ecoa pelas galerias, entre reflexos azulados dos cristais e o brilho metálico das reservas. Vocês encontram Gharum e Thar'Gorun junto às instalações de processamento.
+
+— Ora, o Cavaleiro das Panelas e seu pai ferreiro! — exclama Gharum. — O que os traz aqui tão cedo?
+
+Gruner aponta para sua nova armadura.
+
+— Quero conhecer melhor o mithral e a adamantina. Principalmente como são extraídos e trabalhados.
+
+Thar'Gorun indica dois lingotes de amostra.
+
+— O mithral é particularmente valioso quando precisamos combinar resistência e leveza. A adamantina, por sua vez, destaca-se pela dureza. É excelente para aplicações que exigem resistência ao desgaste e aos impactos. Os dois metais exigem técnicas diferentes de beneficiamento.
+
+Gharum acrescenta:
+
+— Aqui podemos extraí-los respeitando a regeneração dos veios. Se quiserem, podemos mostrar desde o minério bruto até o lingote refinado.
+
+Gruner olha para você, interessado.
+
+— Vamos conhecer o processo inteiro, filho?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, a Mina.
+- **NPCs Presentes e Relação:** Gruner — pai adotivo; Gharum e Thar'Gorun — administradores aliados.
+- **Linha de Missão Ativa:** Estudo dos metais especiais e fabricação do Manto Élfico.
+- **Eventos Cruciais Ocorridos:** Fabricação do manto autorizada, materiais reservados e visita à Mina iniciada.
+- **Condições do Jogador:** 39/39 PV | CA 17 | Magias 2/2.
+
+*Previsão de fabricação baseada em cinco dias de trabalho, com dois artesãos qualificados. Materiais reservados, ainda sem consumo integral. Propriedades narrativas dos metais não concedem bônus adicionais aos itens. Sem rolagens ou despesas em moedas.*
+
