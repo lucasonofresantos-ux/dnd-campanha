@@ -269,3 +269,50 @@ Thaelion contempla os três habitantes com evidente admiração. Brakka permanec
 
 *Chegada dos administradores e reações adjudicadas pelo Mestre. Vaeltharion ainda não confirmou presença. Nenhuma rolagem ou despesa.*
 
+
+## [1718] JOGADOR
+
+- Ah eles estavam aqui quando reativei os caminhos e como entendem mais que eu deixei eles administrar o vale e os elementais de pedra administrar a mina
+- Pais, irmãos e mãe esse (eu os apresento e as espécies) se não entenderem o idioma de algum deles o sistema traduz
+
+## [1719] MESTRE
+
+### Dia 77 — 07h15 | Barak-Zirak
+
+Você apresenta Tharandor, o ente, Lethárien, a dríade, e Ssyraeth, o elemental da água, explicando suas responsabilidades na administração do Vale.
+
+— Protocolo de tradução disponível. Intermediarei a comunicação sempre que necessário — informa o Sistema Central.
+
+Thaelion inclina respeitosamente a cabeça diante dos três.
+
+— É uma honra conhecê-los. Nunca imaginei encontrar uma comunidade como esta. Pelo que vejo, vocês conseguiram recuperar estas terras sem destruir a floresta.
+
+Tharandor concorda.
+
+— Seu filho compreendeu que este Vale não precisava apenas de trabalhadores, mas de habitantes que conhecessem suas necessidades.
+
+Nikka aproxima-se de Lethárien.
+
+— Então é você quem cuida destas plantações? Precisamos conversar! Quero conhecer tudo o que cresce por aqui.
+
+Nesse momento, dois vultos rochosos aproximam-se pelo caminho. São Gharum e Thar'Gorun, os elementais da terra responsáveis pela Mina.
+
+— CAVALEIRO DAS PANELAS! — exclama Gharum, abrindo os braços. — Finalmente trouxe sua família!
+
+Gruner olha imediatamente para você.
+
+— Cavaleiro das Panelas?! Até as pedras desta montanha conhecem aquela história?!
+
+Brakka começa a gargalhar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Barak-Zirak, margem do reservatório.
+- **NPCs Presentes e Relação:** Sete familiares e os cinco administradores aliados.
+- **Linha de Missão Ativa:** Apresentação da família aos habitantes dos Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Administradores do Vale apresentados; tradução disponibilizada; administradores da Mina chegaram.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Reações e chegada dos elementais adjudicadas pelo Mestre. Vaeltharion ainda não chegou. Nenhuma rolagem ou despesa.*
+
