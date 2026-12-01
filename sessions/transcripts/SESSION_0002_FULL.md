@@ -2005,3 +2005,38 @@ Pode rolar os dados ou autorizar minha rolagem.
 
 *Quantidades experimentais adjudicadas pelo Mestre. Transferência interna, sem desembolso. Nenhum resultado de ensaio ou bônus mecânico estabelecido; rolagem pendente.*
 
+
+## [1790] JOGADOR
+
+Pode rolar com vantagem
+
+## [1791] MESTRE
+
+### Dia 78 — 10h40 | Khaz-Vardun, a Oficina
+
+**Inteligência (Ferramentas de Ferreiro) — vantagem**
+- Expressão: 2d20kh1+6
+- Dados: [9, 11]
+- Mantido: 11 | Descartado: 9
+- Total: 11 + 6 = 17
+- Resultado: sucesso.
+
+Após alguns ensaios comparativos, vocês conseguem unir uma pequena superfície de adamantina a uma base de mithral, recorrendo à estabilização rúnica da forja. Gruner prende a peça experimental na morsa e submete a junção a esforços controlados. Ela permanece intacta.
+
+— Funcionou, filho! — exclama ele, examinando a peça. — Ainda precisamos verificar como essa união se comporta depois de muitas horas de trabalho, mas já temos um excelente começo.
+
+Gruner desenha dois esboços sobre a bancada.
+
+— Para mim, gostaria de desenvolver martelos, tenazes e punções. Para você, podemos pensar em instrumentos de precisão, ferramentas de funileiro e até ferramentas de ladrão. O que gostaria de fabricar primeiro?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Khaz-Vardun, a Oficina.
+- **NPCs Presentes e Relação:** Gruner — pai adotivo; construtos — aliados.
+- **Linha de Missão Ativa:** Desenvolvimento experimental de ferramentas especiais.
+- **Eventos Cruciais Ocorridos:** Primeira união experimental de mithral e adamantina bem-sucedida; durabilidade prolongada ainda não comprovada.
+- **Condições do Jogador:** 39/39 PV | CA 17 | Magias 2/2.
+
+*Rolagem executada em Python pelo script do repositório, com hash Git conferido. CD 17 definida antes da rolagem. Protótipo homebrew, sem bônus mecânico ou ferramenta definitiva concedida. Consumo exato das amostras ainda não aferido; nenhuma despesa em moedas.*
+
