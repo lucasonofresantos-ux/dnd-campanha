@@ -1550,3 +1550,38 @@ O Sistema acrescenta:
 
 *Leituras de sensores e tráfego adjudicados pelo Mestre como novos elementos do cenário. Identificação das embarcações e localização dos povoados não confirmadas. Nenhuma abertura exterior, exploração, rolagem ou despesa.*
 
+
+## [1766] JOGADOR
+
+- ja reuna então e o pai vai dar um olhada
+- mãe oque pretende fazer hoje?
+
+## [1767] MESTRE
+
+### Dia 78 — 06h16 | Refeitório do Salão dos Seis Caminhos
+
+— Ordem recebida, Guardião. Reunirei os registros de movimentação fluvial e marítima e os mapas históricos de Thoradin para consulta de Brakka. Os acessos exteriores permanecerão selados.
+
+Brakka esfrega as mãos.
+
+— Ótimo! Vou começar por isso depois do café. Quero descobrir para onde essas embarcações estão indo.
+
+Nikka pousa a caneca e sorri.
+
+— Hoje quero conhecer melhor os jardins medicinais e as instalações de cura do Saber. Quero conversar com os responsáveis, descobrir quais remédios temos e aprender o que puder. Depois gostaria de visitar os pomares e a cozinha do Vale. Também preciso organizar nossas coisas e ver onde os pequenos vão ficar enquanto estivermos ocupados.
+
+Ela coloca mais um pedaço de pão no próprio prato.
+
+— Não quero passar os dias sem fazer nada, meu filho. Mas também não quero deixar de aproveitar a companhia de vocês. Depois de tanto tempo separados, temos muito o que conversar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos.
+- **NPCs Presentes e Relação:** Sete familiares e Sistema Central — aliados.
+- **Linha de Missão Ativa:** Integração familiar, reconhecimento de Thoradin e aprimoramento de equipamentos.
+- **Eventos Cruciais Ocorridos:** Compilação dos registros e mapas de Thoradin autorizada para Brakka; Nikka apresenta seus planos para o dia.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Compilação solicitada, ainda não concluída. Nenhuma abertura exterior, nomeação, rolagem ou despesa.*
+
