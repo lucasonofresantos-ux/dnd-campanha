@@ -5992,3 +5992,21 @@ day76_family_route:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1689
+
+
+day76_family_encounter:
+  time: "Dia76 11h40"
+  scene: "Estrada comercial de Valdreon, diante da comitiva familiar"
+  activity: "Eron parte às06h20 montado em Breu, alterna trote e passo e realiza pausas para água. Percepção 20 natural+7=27, Sobrevivência 19+5=24, faces informadas pelo jogador. Às11h40 avista duas carroças cobertas e quatro guardas, reconhece Gruner sentado ao lado do condutor da primeira. Guarda sinaliza para diminuir marcha; Gruner reconhece Eron verbalmente. Sem confirmação visual individual dos outros familiares, sem chegada a Três Fontes, sem nova despesa ou XP. Horário adjudicado."
+  family_transport: {carts: 2, guards: 4, located: true, arrived_at_tres_fontes: false, gruner_seen: true}
+  mount_location: "Estrada comercial com Eron"
+  mount_health: "sem lesões aparentes"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  dice_rolled: true
+  dice_source: "jogador; sem Python"
+  last_saved_turn: 1691
