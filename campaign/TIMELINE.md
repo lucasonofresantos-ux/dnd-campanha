@@ -1304,3 +1304,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78, 07h05: Eron solicita conferência dos materiais do Manto Élfico. Sistema confirma disponibilidade interna de componentes, estação operacional e dois artesãos qualificados. Desembolso previsto zero PO, consumo de materiais equivalente a 200 PO, prazo de cinco dias de trabalho. Fabricação aguarda autorização. Sem consumo, despesa ou rolagem. Turnos1782–1783.
 
 - Dia78, 07h06–07h25: Eron autoriza Manto Élfico, materiais internos equivalentes a 200 PO reservados e dois artesãos designados; conclusão prevista final do Dia82, sem desembolso em moedas. Visita Karak-Mith com Gruner para consultar Gharum e Thar’Gorun sobre mithral e adamantina; demonstração oferecida, ainda não iniciada. Sem rolagens. Turnos1784–1785.
+
+- Dia78, 07h30–09h00: Gharum e Thar’Gorun ensinam Eron e Gruner sobre extração sustentável e beneficiamento de mithral e adamantina. Gruner propõe ensaios para ferramentas especiais; Gharum oferece amostras refinadas ainda não entregues. Sem nova retirada, fabricação, rolagem ou despesa. Turnos1786–1787.
