@@ -5009,3 +5009,25 @@ day65_local_definitive_title:
   dice_rolled: false
   last_saved_turn: 1587
   transcription_commit: "21b992dc7d55ec25485ddb7b565d8fa1c15aa959"
+
+
+day65_fencing_and_road_intention:
+  time: "10h08"
+  scene: "Intendência das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "Intendente"]
+  activity: "Eron anuncia intenção de cercar propriedade e construir estradas ligando os dois povoados. Intendente recorda obra anterior, confirma cercamento dentro dos limites registrados com preservação de caminhos públicos, servidões e acesso à concessão anterior; recomenda aguardar título externo antes de fechar perímetro. Ed propõe estudo de traçado, travessias, declividades e materiais durante levantamento interno. Intendente cogita proposta de cooperação ao Conselho, sem compromisso, e pergunta se estrada será pública ou particular com passagem autorizada. Nenhuma obra, autorização adicional, financiamento ou pagamento."
+  area_net_ha: {local_definitive: 2300, external_provisional: 2200, total_requested: 4500}
+  perimeter_m: 29300
+  external_status: "Recebimento do expediente e decisão pendentes"
+  territorial_cash_gp: 4655
+  bars_with_eron: 4
+  bars_consigned: 24
+  administrative_credit_gp: 345
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1591
+  transcription_commit: "c3a4cdf39f3daa47b0d4de0bc22f9f378d372b18"
