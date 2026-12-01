@@ -6516,3 +6516,14 @@ day78_elven_cloak_material_check:
   ac: 17
   spell_slots_level_1: "2/2"
   last_saved_turn: 1783
+
+
+day78_elven_cloak_authorized_mine_visit:
+  time: "Dia78 07h25"
+  scene: "Karak-Mith, a Mina"
+  activity: "Eron autoriza fabricação do Manto Élfico; Sistema reserva materiais equivalentes a 200 PO, designa dois artesãos qualificados, início previsto Dia78 e conclusão ao final do Dia82 se ininterrupto. Sem desembolso monetário; consumo integral ainda não ocorrido. Eron e Gruner chegam à Mina às07h25, encontram Gharum e Thar’Gorun e consultam propriedades de mithral e adamantina. Administradores oferecem demonstração do beneficiamento, ainda não iniciada. Propriedades narrativas sem bônus mecânicos adicionais. Sem rolagens."
+  cloak_of_elvenkind: {status: "autorizado, materiais reservados", material_value_gp: 200, artisans: 2, cash_cost_gp: 0, planned_start: "Dia78", estimated_completion: "Dia82", attunement_required: true}
+  hp: 39
+  ac: 17
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1785
