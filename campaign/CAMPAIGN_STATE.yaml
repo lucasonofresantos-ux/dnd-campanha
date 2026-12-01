@@ -4842,3 +4842,27 @@ day65_harlan_gold_and_family_report:
   dice_rolled: false
   last_saved_turn: 1573
   transcription_commit: "78495d39c929297eb3c60975b6f83d1cf9bf9330"
+
+
+day65_harlan_withdrawal_and_gruner_letter:
+  time: "08h45"
+  scene: "Sala reservada do armazém de Harlan"
+  present: ["Harlan"]
+  activity: "Eron solicita retirada integral de 7210 PO e separação de 2700 PO. Harlan entrega moedas em bolsas reforçadas, registra retirada; 4510 PO livres da retirada. Eron abre e lê carta de Gruner, conteúdo literal no turno1575; Gruner confirma sete viajantes, ferramentas, saudades e confiança. Duas canecas de cerveja servidas por Harlan; consumo e custo não registrados. Nenhum pagamento à Intendência, nenhuma rolagem."
+  consignment: {original_bars: 60, sold_bars: 36, remaining_bars: 24, gross_realized_gp: 9000, commission_paid_gp: 540, advance_deducted_gp: 1000, transport_paid_gp: 100, transport_reserved_gp: 150, available_for_withdrawal_gp: 0, remaining_gross_estimate_gp: 6000, transferred_this_turn_gp: 7210}
+  family_transport: {passengers_confirmed: 7, expected_departure: "Dia66", actual_departure: null, arrival: null, gruner_reply: "Aberta e lida; íntegra no turno1575."}
+  territorial_cash_gp: 7355
+  territorial_cash_reserved_local_gp: 2700
+  territorial_cash_free_gp: 4655
+  bars_with_eron: 4
+  administrative_credit_gp: 345
+  valuation_local_due_gp: 2700
+  payment_deadline: "Dia80"
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1575
+  transcription_commit: "8ec7dc3013a002a8964bea91be98222d3251287b"
