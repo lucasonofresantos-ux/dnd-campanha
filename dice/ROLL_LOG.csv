@@ -1173,3 +1173,24 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-30,ERON-RIVER-ASTERION-001,day56_boundary_guidance,1,1d4,2,"container.exec Python executado; combinado 27 sucesso",2,true
 2026-11-30,ERON-RIVER-ASTERION-001,day56_closure_investigation,1,2d20kh1+6,"11;6","container.exec Python executado; índice 0; combinado 20 sucesso",17,true
 2026-11-30,ERON-RIVER-ASTERION-001,day56_closure_guidance,1,1d4,3,"container.exec Python executado; combinado 20 sucesso",3,true
+2026-11-30,ERON-RIVER-ASTERION-001,audit_correction_turn1533_all_six_expressions,1,2d20kh1+6,,"Seis expressões do turno1533 sem execução Python comprovada; certificação anterior inválida; narrativa preservada sem rerrolagem",,false
+2026-11-30,ERON-RIVER-ASTERION-001,day57_route_survival,1,2d20kh1+5,"4;3","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 0; combinado 13 falha",9,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_route_guidance,1,1d4,4,"container.exec Python; combinado 13 falha",4,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_route_survival,2,2d20kh1+5,"5;5","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 0; combinado 11 falha",10,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_route_guidance,2,1d4,1,"container.exec Python; combinado 11 falha",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_route_survival,3,2d20kh1+5,"9;19","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 1; combinado 26 sucesso",24,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_route_guidance,3,1d4,2,"container.exec Python; combinado 26 sucesso",2,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_boundary_investigation,1,2d20kh1+6,"7;5","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 0; combinado 14 falha",13,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_boundary_guidance,1,1d4,1,"container.exec Python; combinado 14 falha",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_boundary_investigation,2,2d20kh1+6,"1;3","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 1; combinado 10 falha",9,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_boundary_guidance,2,1d4,1,"container.exec Python; combinado 10 falha",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_boundary_investigation,3,2d20kh1+6,"2;20","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 1; combinado 27 sucesso",26,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_boundary_guidance,3,1d4,1,"container.exec Python; combinado 27 sucesso",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_closure_investigation,1,2d20kh1+6,"15;1","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 0; combinado 25 sucesso",21,true
+2026-11-30,ERON-RIVER-ASTERION-001,day57_closure_guidance,1,1d4,4,"container.exec Python; combinado 25 sucesso",4,true
+2026-11-30,ERON-RIVER-ASTERION-001,day58_route_survival,1,2d20kh1+5,"20;13","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 0; combinado 26 sucesso",25,true
+2026-11-30,ERON-RIVER-ASTERION-001,day58_route_guidance,1,1d4,1,"container.exec Python; combinado 26 sucesso",1,true
+2026-11-30,ERON-RIVER-ASTERION-001,day58_boundary_investigation,1,2d20kh1+6,"18;6","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 0; combinado 27 sucesso",24,true
+2026-11-30,ERON-RIVER-ASTERION-001,day58_boundary_guidance,1,1d4,3,"container.exec Python; combinado 27 sucesso",3,true
+2026-11-30,ERON-RIVER-ASTERION-001,day58_closure_investigation,1,2d20kh1+6,"9;8","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice 0; combinado 19 sucesso",15,true
+2026-11-30,ERON-RIVER-ASTERION-001,day58_closure_guidance,1,1d4,4,"container.exec Python; combinado 19 sucesso",4,true
