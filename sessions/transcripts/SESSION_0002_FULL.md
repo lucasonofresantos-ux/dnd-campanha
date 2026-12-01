@@ -2418,3 +2418,29 @@ Thaelion espera Brakka terminar. — Tu viu Ralf e Darian indo falar com o bruxo
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1820] JOGADOR
+
+- na verdade eu torturei o sargento na frente do ralf para quebrar ele ele começou a falar e quando chegou no nome pronunciou um Gra e pegou fogo sozinho... não me orgulho do que fiz mas realmente eu estava possesso
+
+### MESTRE — atualização
+
+Por um momento, só se ouve o estalo da lenha no refeitório. Thaelion deixa que termines de falar.
+
+## [1821] MESTRE
+
+— Eu tenho raiva do que fizeram contigo, Eron — diz Gruner, depois de um tempo. — E me dói imaginar o que tu fez com Darian. Vou precisar de um tempo pra digerir isso, filho. Obrigado por confiar em mim o bastante pra contar.
+
+Nikka puxa a travessa para o lado, abre espaço entre os dois pratos e deixa a mão ali, perto da tua. — Eu te amo, filho. Até hoje, quando eu pensava nos teus anos fora, tentava imaginar quem tinha cuidado de ti. Essa parte eu nunca tinha imaginado.
+
+Thaelion fala por último, mais baixo. — Agora entendo por que aquele começo de nome ficou contigo. Tu ouviu “Gra…” e, antes que viesse o resto, ele pegou fogo ali, na tua frente. Eu ia te perguntar mais sobre o bruxo. Isso pode esperar. — Ele se recosta no banco. Pela primeira vez desde que a conversa começou, ninguém à mesa te pede explicação.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Refeitório do Salão dos Seis Caminhos, jantar do dia 78.
+- **NPCs Presentes e Relação** — Gruner, Nikka, Thaelion, Brakka e teus três irmãos. A família ouviu a confissão.
+- **Linha de Missão Ativa** — Investigar a falsa acusação e o episódio do Pulgueiro. A causa do fogo e a identidade do mandante continuam desconhecidas.
+- **Eventos Cruciais Ocorridos** — Eron contou que torturou o sargento Darian diante de Ralf para pressionar Ralf a falar. Relatou ter ouvido “Gra” imediatamente antes da combustão e admitiu à família a raiva que sentia e o pesar pelo que fez.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

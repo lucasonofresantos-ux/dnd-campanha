@@ -1338,3 +1338,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 78, jantar. Thaelion reconhece Ralf Veyran e o nome do sargento Darian Voss. Pergunta se Eron se refere ao reencontro pós-exílio; não estabelece detalhes de Pulgueiro.
 
 - Dia 78, jantar. Eron relata à família que viu Ralf e Darian no Pulgueiro, fora de Valéria, evitando reconhecimento a caminho de conversar com um bruxo. Segundo Eron, Ralf confessou tê-lo drogado por ordem de alguém cujo nome começa com Gra. Identidade do mandante e ligação com o bruxo por esclarecer.
+
+- Dia 78, jantar. Eron conta que torturou Darian diante de Ralf para quebrar Ralf. Relata o fragmento Gra seguido de combustão inexplicada, raiva à época e pesar atual. O pronome do depoimento não esclarece inequivocamente quem pegou fogo; registros históricos divergem. Família ouve, sem teste.

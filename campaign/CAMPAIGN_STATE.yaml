@@ -6632,3 +6632,7 @@ day78_ralf_sergeant:
 day78_pulgueiro_testimony:
   activity: "Eron relata à família que viu Ralf e Darian no Pulgueiro, fora de Valéria, evitando reconhecimento a caminho de conversar com um bruxo. Segundo Eron, Ralf confessou tê-lo drogado por ordem de alguém cujo nome começa com Gra. Identidade do mandante e ligação com o bruxo por esclarecer."
   last_saved_turn: 1819
+
+day78_confession:
+  activity: "Eron conta que torturou Darian diante de Ralf para quebrar Ralf. Relata o fragmento Gra seguido de combustão inexplicada, raiva à época e pesar atual. O pronome do depoimento não esclarece inequivocamente quem pegou fogo; registros históricos divergem. Família ouve, sem teste."
+  last_saved_turn: 1821
