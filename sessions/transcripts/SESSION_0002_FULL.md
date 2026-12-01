@@ -20968,3 +20968,51 @@ Gruner observa as construções do povoado.
 
 *Horário de chegada e relatos dos familiares adjudicados pelo Mestre. Nenhuma nova rolagem, despesa liquidada ou revelação de Thûn-Khazad.*
 
+
+## [1700] JOGADOR
+
+- Mais ou menos aqui na cidade em geral fico na Alda, mas não é aqui que moro, vou levar vocês lá depois mas deixa eu apresentar vocês para o halan e para a Alda e o Ed, aliás foi com o Ed que consegui aquele mapa kkkkkkk a e tá vendo a montanha, se chama Veyra e eu sou o dono de toda a serra
+
+## [1701] MESTRE
+
+### Dia 76 — 20h10 | Estalagem de Alda, Três Fontes
+
+Brakka vira a cabeça na direção da silhueta do Veyra, recortada contra o céu escuro.
+
+— Espera aí... Você comprou uma montanha inteira?! E toda a serra também?! Filho, eu passei metade da vida discutindo pelo direito de ocupar o espaço de uma barraca!
+
+Thaelion contempla a montanha com interesse, enquanto Nikka balança a cabeça, sorrindo.
+
+— Pelo menos agora ninguém poderá reclamar que você está fazendo fogueiras nas terras dos outros — comenta o elfo.
+
+Vocês chegam à estalagem de Alda, onde Ed está terminando sua refeição. Um dos condutores segue ao depósito para comunicar a chegada a Harlan. Alda sai de trás do balcão ao ver a família.
+
+— Então são vocês! Sejam todos muito bem-vindos! Eron estava contando os dias para essa chegada.
+
+Gruner olha para Ed assim que você o apresenta.
+
+— Então você é o cartógrafo que conseguiu aquele mapa? Me diga, pelo amor de Moradin, conhece o desgraçado que copiou aquelas runas?
+
+Ed larga a colher, olha para você e começa a rir.
+
+— Ah, então era para o senhor aquele mapa! Não fui eu quem copiou as runas, e agradeço aos deuses por isso!
+
+Pouco depois, Harlan chega à estalagem e cumprimenta a família.
+
+— Bem-vindos às Três Fontes! Eron, fico contente que tenha conseguido encontrá-los. Os condutores vão me entregar os registros da viagem para conferirmos tudo.
+
+Alda olha para o grupo e aponta para as mesas.
+
+— E então, Eron? Preparo uma janta para todos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Três Fontes.
+- **NPCs Presentes e Relação:** Sete familiares; Alda, Ed Harren e Harlan — amigos e parceiros.
+- **Linha de Missão Ativa:** Recepção da família e apresentação da surpresa.
+- **Eventos Cruciais Ocorridos:** Família informada da aquisição da Serra do Veyra e apresentada aos três amigos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Presença de Ed e chegada de Harlan adjudicadas pelo Mestre. Nenhuma refeição, hospedagem ou quitação contratada nesta cena; Thûn-Khazad permanece em segredo.*
+
