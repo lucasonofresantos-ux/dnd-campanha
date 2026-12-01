@@ -6246,3 +6246,18 @@ day77_brakka_tea_before_revelation:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1733
+
+
+day77_family_patrimonial_report:
+  time: "Dia77 16h10"
+  scene: "Thoradin, Porto"
+  activity: "Eron explica aptidões e interesses dos pais e solicita inventário e valores dos Seis Caminhos. Sistema apresenta balanço físico Dia73 e censo Dia76; Brakka surpreendido e pede mais chá. Reações adjudicadas, sem rolagem, gasto, nomeação ou transferência."
+  valuation_gp: {mine: 167167.79, valley: 629.96, lance: 17460, saber: 6000, thoradin: 69600, total_partial: 260857.75, coin_reserves: 84000, catalogued_gems: 134600, other_appraised: 42257.75}
+  valuation_method: "Preços de referência DMG2024 Trade Goods e equipamento 2024; conversão 1 lb = 0.45359237 kg. Ferro 0.1 PO/lb, cobre 0.5, prata 5, ouro 50; animais conforme tabela de mercadorias; munição 1 PO/20, kit cura 5 PO, poção comum 50 PO. Aves e bovinos tratados como equivalentes a galinhas e vacas para estimativa. Não constitui caixa ou venda realizada."
+  excluded: ["Estoques brutos", "Aço, bronze, estanho, mithral, adamantina", "73 gemas não avaliadas", "Terrenos, instalações e tecnologia", "Alimentos", "Arsenal não discriminado e máquinas", "Poções maiores e artefatos", "Frota e armazéns", "Construtos", "Caixa territorial externo e patrimônio pessoal"]
+  references: ["https://roll20.net/compendium/dnd5e/Rules:Trade%20Goods?expansion=33359", "https://www.dndbeyond.com/sources/dnd/br-2024/equipment/"]
+  inventory_cutoff: "Dia73; efetivo Dia76; sem nova contagem, reposição do ouro, gemas e frota sem conclusão quantitativa posterior certificada."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1735
