@@ -2470,3 +2470,29 @@ Thaelion acompanha com o dedo o nome de Pedra Branca. — Tem um pedaço dessa h
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1824] JOGADOR
+
+- os dois ataques não foram aleatorios, pareciam rituais, não cheguei a um nome mas começou a indicar a corte, comentei com ele e estavam me pressionando para parar, mas eu não largo o osso, e para me incriminar daquela forma tem que ser gente grande, não acredito que o aurelian estava envolvido afinal fui exilado e não enforcado, mas teve muita gente descontente com esta decisão
+
+### MESTRE — atualização
+
+Gruner empurra a folha de volta para o meio da mesa. Abaixo de Pedra Branca, escreve o nome de Edric.
+
+## [1825] MESTRE
+
+— Então, quando tu falou com o Edric, ainda não tinha um nome — diz Thaelion. — Tinha visto alguma coisa nos dois povoados que te fez pensar em ritual, e a investigação tava te levando pra corte. — Ele olha para os nomes na folha. — Um dia eu queria entender o que tu reconheceu em Pedra Branca depois de tantos anos. Imagino o que deve ter custado te abaixar pra examinar aquilo uma segunda vez.
+
+— Eu sou grato ao Aurelian por ter te deixado sair vivo — diz Gruner. — Naquele dia eu ainda pude te entregar a espada e me despedir de ti. Entendo por que tu dá peso à decisão dele. — Ele esfrega a mancha de carvão no polegar. — Quanto aos descontentes, alguns podem ter acreditado de verdade que tu matou o Edric. Quem armou aquilo precisava justamente que acreditassem.
+
+Brakka, que até ali escutava com o queixo apoiado na mão, ergue os olhos. — Filho, no julgamento tinha gente ouvindo uma acusação pronta. **Quem te pressionou antes da morte do Edric já sabia no que tu tava mexendo.** Dessa pessoa talvez tu lembre melhor do que dos rostos no julgamento. Como esse pedido pra parar chegou até ti?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Refeitório do Salão dos Seis Caminhos, jantar do dia 78.
+- **NPCs Presentes e Relação** — Gruner, Brakka, Nikka, Thaelion e teus três irmãos, em família.
+- **Linha de Missão Ativa** — Reconstituir a pressão sofrida por Eron durante a investigação de Pedra Branca.
+- **Eventos Cruciais Ocorridos** — Segundo Eron, os ataques pareciam rituais. As pistas apontavam para a corte, ainda sem um nome, e ele conversou com Edric a respeito. Eron considera improvável a participação de Aurelian IV por ter comutado sua pena em exílio. Recorda que a decisão desagradou a muita gente.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

@@ -1342,3 +1342,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 78, jantar. Eron conta que torturou Darian diante de Ralf para quebrar Ralf. Relata o fragmento Gra seguido de combustão inexplicada, raiva à época e pesar atual. O pronome do depoimento não esclarece inequivocamente quem pegou fogo; registros históricos divergem. Família ouve, sem teste.
 
 - Dia 78, jantar. Eron pergunta se os dois incêndios, sua incriminação e o encontro no Pulgueiro indicam atuação fora do reino e por que tudo se aquietou. Família pondera hipóteses. Thaelion pergunta qual era a última pista antes da morte de Edric. Nenhuma ligação confirmada.
+
+- Dia 78, jantar. Eron considera rituais os ataques aos povoados; investigação apontava para a corte sem identificação individual. Falou com Edric e sofreu pressão para parar. Eron duvida do envolvimento de Aurelian IV em razão da comutação da pena e recorda descontentamento. Brakka pergunta como a pressão chegou a Eron.
