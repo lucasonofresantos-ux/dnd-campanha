@@ -19069,3 +19069,36 @@ Ele estende a mão.
 - **Próxima reunião do Conselho:** Dia 69, às 14h.
 
 *Os dados foram informados pelo jogador e interpretados como resultados naturais. A multa de 1.000 PO não estava confirmada nos registros consultados. A decisão definitiva permanece pendente.*
+
+
+## [1636] JOGADOR
+
+- Ah multa é no caso de após pretende o requerimento eu não cumpra com o pagamento no prazo estabelecido e como já tenho o preço de três fontes pago seu que aqui não pode dar diferença maior que 20%. Por favor tem alguma estalagem que o senhor me recomenda aqui na cidade
+
+## [1637] MESTRE
+
+### Dia 68 — 10h28 | Intendência de Ribeira Alta
+
+— Compreendo, senhor River. Refere-se à penalidade por inadimplemento após o deferimento da aquisição, e não à simples desistência de um requerimento — responde Alaric.
+
+— Quanto à diferença de vinte por cento, solicitarei à Fazenda que confronte as tabelas dos dois condados. Naturalmente, devemos comparar os valores unitários e os direitos efetivamente adquiridos, considerando a diferença de área.
+
+O intendente fecha a pasta e sorri.
+
+— Quanto à hospedagem, recomendo a **Estalagem da Ponte de Pedra**, administrada por Marta Vale. Fica a duas ruas daqui, próxima à praça do mercado. Possui quartos privativos, banhos quentes, boa cozinha e um estábulo coberto. Costumo recomendar o estabelecimento aos representantes comerciais que visitam nosso condado.
+
+— Aproveite para conhecer nossa cidade. Amanhã, às quatorze horas, espero encontrá-lo aqui novamente. Se a Fazenda concluir a avaliação antes disso, mandarei avisá-lo na estalagem.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência de Ribeira Alta.
+- **NPCs Presentes e Relação:** Alaric Dorn — favorável; Helena Voss — cooperativa.
+- **Linha de Missão Ativa:** Aquisição definitiva dos 2.200 hectares restantes.
+- **Eventos Cruciais Ocorridos:** Solicitada comparação das tabelas territoriais; estalagem recomendada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.510 PO.
+- **Montaria:** Breu, diante da Intendência.
+
+*Estalagem e proprietária são elementos originais da campanha. O limite de 20% e a multa ainda aguardam confirmação normativa. Nenhuma despesa ou nova rolagem.*
