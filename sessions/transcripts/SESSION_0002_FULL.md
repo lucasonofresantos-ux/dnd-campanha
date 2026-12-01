@@ -19583,3 +19583,36 @@ Ele afasta alguns mapas e puxa uma cadeira.
 - **Conta pessoal na estalagem:** 4 PC pela cerveja.
 
 *Nenhuma nova rolagem. O progresso quantitativo do levantamento ainda não foi apresentado por Ed.*
+
+
+## [1654] JOGADOR
+
+- alda uma bebida para o Ed também e tenho notícias... (Falo com a voz triste)
+
+## [1655] MESTRE
+
+### Dia 72 — 18h13 | Estalagem de Alda
+
+— Claro, Eron — responde Alda, trazendo outra caneca.
+
+Ao perceber seu tom de voz, o sorriso de Ed desaparece lentamente. Ele pousa a caneca sem beber e se inclina sobre a mesa.
+
+— O que aconteceu, meu amigo? Negaram o requerimento?
+
+Alda permanece junto à mesa, olhando para você com preocupação.
+
+— Mas você está bem, não está?
+
+Ed fecha os mapas e aguarda sua resposta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda.
+- **NPCs Presentes e Relação:** Ed e Alda — amigos, preocupados.
+- **Linha de Missão Ativa:** Levantamento detalhado do Veyra.
+- **Eventos Cruciais Ocorridos:** Ed e Alda aguardam notícias da aquisição.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Conta pessoal:** 8 PC pelas duas cervejas.
+
