@@ -794,3 +794,5 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 - Meia-armadura de mithral (armadura média, item mágico incomum, sem sintonização) recebida de Khaz-Vardun e equipada; CA17 = 15 + DES máximo2. Furtividade+9 sem desvantagem imposta pela armadura. Armadura de couro anterior permanece em posse, desequipada. PV39/39, magias2/2, Inspiração Heroica disponível. Sem rolagem ou despesa.
 
 Dia 78, interação 1808–1809: +1 besta leve comum (transferência interna de Dun-Khazâr). Sem encantamento ou desembolso.
+
+Dia 78, jantar: besta leve comum confiada à Oficina para Tiro Repetitivo. Cimitarra de aço Língua de Fogo e Adaga de Veneno encomendadas, ainda não entregues. Sem mudança de planos pessoais.

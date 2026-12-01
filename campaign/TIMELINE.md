@@ -1330,3 +1330,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78: runa iniciada, materiais de 200 PO reservados do estoque, 0 PO em moedas. Previsão de entrega da armadura à Oficina no dia82 após ensaio. Besta leve comum entregue, sem escolha de plano. Gruner recomenda aço; relata conhecidos perguntando por notícias, sem pedidos de paradeiro na ferraria ou abordagem em viagem.
 
 - Dia 78, tarde. Eron estranha a quietude. Gruner o escuta e menciona Brakka como possível fonte, sem nova pista concreta.
+
+- Jantar dia78 no refeitório com sete familiares. Eron delega três encomendas: cimitarra de aço Língua de Fogo, Adaga de Veneno, Tiro Repetitivo na besta da Oficina. Planos pessoais preservados, sem prazo das armas. Runa em curso. Brakka relata carroceiro conhecido de vista que perguntou se Eron ainda estava na guarda, sem pedir endereço. Nikka e Thaelion não relatam procura.

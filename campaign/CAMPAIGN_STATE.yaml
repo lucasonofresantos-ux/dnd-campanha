@@ -6614,3 +6614,8 @@ day78_deflection_started:
 day78_gruner_conversation:
   activity: "Eron estranha a quietude. Gruner o escuta e menciona Brakka como possível fonte, sem nova pista concreta."
   last_saved_turn: 1811
+
+day78_family_dinner_commissions:
+  scene: "Refeitório dos Seis Caminhos"
+  activity: "Jantar dia78 no refeitório com sete familiares. Eron delega três encomendas: cimitarra de aço Língua de Fogo, Adaga de Veneno, Tiro Repetitivo na besta da Oficina. Planos pessoais preservados, sem prazo das armas. Runa em curso. Brakka relata carroceiro conhecido de vista que perguntou se Eron ainda estava na guarda, sem pedir endereço. Nikka e Thaelion não relatam procura."
+  last_saved_turn: 1813

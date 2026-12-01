@@ -390,3 +390,5 @@
 - [1808–1809] Dia78: runa iniciada, materiais de 200 PO reservados do estoque, 0 PO em moedas. Previsão de entrega da armadura à Oficina no dia82 após ensaio. Besta leve comum entregue, sem escolha de plano. Gruner recomenda aço; relata conhecidos perguntando por notícias, sem pedidos de paradeiro na ferraria ou abordagem em viagem. SESSION_0002_FULL.md.
 
 - [1810–1811] Eron estranha a quietude. Gruner o escuta e menciona Brakka como possível fonte, sem nova pista concreta. SESSION_0002_FULL.md.
+
+- [1812–1813] Jantar dia78 no refeitório com sete familiares. Eron delega três encomendas: cimitarra de aço Língua de Fogo, Adaga de Veneno, Tiro Repetitivo na besta da Oficina. Planos pessoais preservados, sem prazo das armas. Runa em curso. Brakka relata carroceiro conhecido de vista que perguntou se Eron ainda estava na guarda, sem pedir endereço. Nikka e Thaelion não relatam procura. SESSION_0002_FULL.md.

@@ -2314,3 +2314,31 @@ Ele fica um instante quieto contigo. — Se eu lembrar de alguém que perguntou 
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1812] JOGADOR
+
+- Pai vamos deixar os construtors fazerem oque tem que fazer e vamos reunir os nossos para jantar e já conversamos todos juntos
+- Sistema por favor pode prosseguir com os encantamentos e com a cemitarra e a adaga de veneno e o encantamento da besta
+- Vamos para a mesa
+
+### MESTRE — atualização
+
+Gruner fecha o caderno do armeiro. — Vamos, filho. Quero ouvir o que o Brakka lembra também. E, dessa vez, dá pra conversar com a comida ainda quente.
+
+## [1813] MESTRE
+
+— Ordens recebidas, Guardião. — O Sistema lê a encomenda de volta. — A runa de desvio segue em ensaio. Para a **cimitarra Língua de Fogo**, a Oficina vai trabalhar em aço, conforme a indicação de Gruner, e reservar espaço para a marca dos Seis Caminhos. O Saber recebeu a encomenda da **Adaga de Veneno** e a tua **besta leve** para o encantamento de **Tiro Repetitivo**. Os construtos vão conferir os componentes e preparar as peças. Por enquanto, o único prazo confirmado é o da meia-armadura, prevista para o dia 82. — O construto leva a besta para a Oficina. Como tu encarregou os artesãos da fabricação, teus planos pessoais de Artífice continuam disponíveis.
+
+À hora do jantar, Nikka já está repartindo o pão quando tu e Gruner chegam ao refeitório. Thaelion abre espaço no banco. Teus três irmãos estão tentando descobrir quem ficou com o pedaço de carne mais comprido, até Brakka esticar o garfo, apanhar justamente aquele pedaço e encerrar a discussão em benefício próprio. Nikka dá uma cotovelada nele. Brakka corta a carne em três e distribui, com toda a dignidade de quem sempre teve essa intenção.
+
+Depois que todos se servem, Gruner pousa a caneca. — Brakka, o Eron me perguntou se alguém andou atrás dele enquanto a gente ainda tava em Valdreon. Na ferraria, só ouvi os conhecidos querendo notícia. E na tua banca? — Brakka engole antes de responder. — Um carroceiro que te conhecia de vista perguntou se tu ainda tava na guarda. Eu disse que fazia tempo que tu tinha saído. Ele pagou o que devia e foi embora. Isso eu lembro. Agora, alguém me pedir teu endereço, oferecer moeda ou querer saber com quem tu andava? Comigo, não. — Nikka acrescenta que ninguém bateu em casa perguntando por ti. Thaelion balança a cabeça. — A mim também não procuraram. — Brakka serve um pouco mais de caldo e deixa a concha ao teu alcance. — Tu queria saber de alguém em particular, filho?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Refeitório do Salão dos Seis Caminhos, jantar do dia 78.
+- **NPCs Presentes e Relação** — Gruner, Brakka, Nikka, Thaelion e teus três irmãos, reunidos em família.
+- **Linha de Missão Ativa** — Conversa sobre Valdreon. Oficina e Saber cuidam das encomendas.
+- **Eventos Cruciais Ocorridos** — Cimitarra de aço Língua de Fogo, Adaga de Veneno e besta leve de Tiro Repetitivo encomendadas. Brakka recordou a pergunta de um carroceiro sobre a antiga ocupação de Eron. O motivo da pergunta é desconhecido.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Meia-armadura equipada. Besta leve entregue à Oficina. Nenhum novo desembolso.
+
+**GitHub** — Commit confirmado na sessão 0002.
