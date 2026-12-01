@@ -18235,3 +18235,44 @@ O intendente olha diretamente para você.
 - **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
 
 Os tempos de viagem foram estabelecidos nesta cena como estimativas do intendente e de Ed. A redução depende do levantamento e não está comprovada. Nenhum direito de fechamento irrestrito, financiamento ou licença de obra foi formalizado. Nenhuma despesa ou rolagem.
+
+
+## [1594] JOGADOR
+
+- Eu também, primeiro vamos esperar a resposta do outro lado enquanto isso o Ed vai fazendo os detalhes do lado de cá e sabemos que tem muita coisa para ser feita do lado de ca, e quando vier a do outro lado, aí terminamos o levantamento e projetamos e eu estimo o valor, dependendo eu executo sozinho, mas se for necessária a cooperação apresento sim, e claro vou apresentar a proposta para o conselho apresar de manter o direito de fazer por conta própria
+
+## [1595] MESTRE
+
+### Dia 65 — 10h15 | Intendência das Três Fontes
+
+— Uma decisão sensata — responde o intendente. — Apresentar o projeto ao Conselho não significa transferir a propriedade da estrada ou assumir obrigação de aceitar nossa participação. Quando tiver os custos estimados, discutiremos as condições de uma eventual cooperação.
+
+Maela concorda.
+
+— E podemos utilizar a proposta de integração comercial como argumento complementar perante a outra jurisdição. Afinal, o empreendimento poderá beneficiar ambos os territórios.
+
+Ed começa a enrolar os mapas.
+
+— Então, meu amigo, amanhã podemos iniciar o levantamento detalhado dos 2.300 hectares que já são seus. Vamos aproveitar a mesma rede de referência e manter o padrão de precisão do levantamento anterior.
+
+— Quero levantar o relevo, as nascentes, os cursos d'água, os caminhos existentes, as formações rochosas e as possíveis passagens naturais. Assim, quando chegar a outra decisão, integraremos tudo num único projeto.
+
+O intendente estende a mão.
+
+— Parabéns novamente, Eron. Confesso que estou bastante curioso para ver o que fará com aquela serra.
+
+Ed se volta para você.
+
+— Posso reunir novamente a equipe para amanhã, às seis horas, na Alda. Pretende acompanhar essa etapa também ou prefere que eu conduza os trabalhos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência das Três Fontes, Dia 65, 10h15.
+- **NPCs Presentes e Relação:** Ed, Maela e intendente — colaboradores.
+- **Linha de Missão Ativa:** Aguardar aquisição externa e iniciar levantamento interno dos 2.300 ha registrados.
+- **Eventos Cruciais Ocorridos:** Definida a sequência de levantamento, projeto, orçamento e apresentação ao Conselho, sem compromisso de aceitar cooperação.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
+
+O início dos trabalhos foi proposto para o Dia 66, às 06h00. Nenhuma licença de construção, cooperação financeira, nova despesa ou rolagem neste turno.
