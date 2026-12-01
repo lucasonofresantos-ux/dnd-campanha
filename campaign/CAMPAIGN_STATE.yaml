@@ -6486,3 +6486,13 @@ day78_mithral_half_plate_equipped:
   stealth_modifier: 9
   spell_slots_level_1: "2/2"
   last_saved_turn: 1777
+
+
+day78_gruner_mithral_comment:
+  time: "Dia78 06h43"
+  scene: "Khaz-Vardun, Oficina"
+  activity: "Eron comenta leveza da armadura. Gruner explica propriedades do mithral, manifesta interesse em seu beneficiamento e sugere eventual rapieira. Nenhum projeto autorizado, alteração mecânica, rolagem ou despesa."
+  hp: 39
+  ac: 17
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1779
