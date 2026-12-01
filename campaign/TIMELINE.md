@@ -1252,3 +1252,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 08h20–16h00: Visita familiar aos seis Caminhos com administradores e Sistema; Vale, Mina, Oficina, almoço no Salão, Lança, Saber e Porto. Vaeltharion permanece no Vale; Breu/mulas/bagagens sob cuidados dos construtos. Gruner quer retornar à Oficina; Brakka quer estudar Porto antes de aceitar. Família e administradores em Thoradin. Sem nomeação, abertura exterior, rolagem ou gasto em moedas. Turnos1730–1731.
 
 - Dia77, 16h05: Em Thoradin, Eron solicita chá calmante para Brakka; Sistema providencia, Brakka aceita e aguarda próxima revelação. Sem rolagem, gasto em moedas ou efeito mecânico. Turnos1732–1733.
+
+- Dia77, 16h10: Eron apresenta aptidões da família e solicita inventário patrimonial dos Seis Caminhos. Sistema consolida balanço físico Dia73 e efetivo Dia76, 3.975 construtos; avaliação parcial de referência 260.857,75 PO, incluindo 84.000 PO em moedas e 134.600 PO em gemas avaliadas; patrimônio restante sem avaliação, caixa externo excluído. Brakka surpreende-se e pede mais chá. Sem rolagem ou gasto. Turnos1734–1735.
