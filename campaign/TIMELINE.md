@@ -1268,3 +1268,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 16h28: Eron identifica contatos de confiança em Três Fontes (Alda, Ed, Iria, Harlan, Durnak, intendente e Maela Voss), sem nomeações. Família discute cooperação e assistência preservando sigilo. Tharandor convida Thaelion a colaborar no Vale. Nenhuma doação, compromisso comercial novo, revelação externa, despesa ou rolagem. Turnos1746–1747.
 
 - Dia77, 16h30: Eron comenta situação de Três Fontes e benefícios mútuos da estrada. Família discute comércio, proteção ambiental e viabilidade do traçado; Brakka deseja conhecer Harlan. Nenhuma obra iniciada, relatório novo, cooperação formalizada, despesa ou rolagem. Turnos1748–1749.
+
+- Dia77, 16h33: Eron prevê visita a Três Fontes amanhã, libera familiares para circulação e descanso e pergunta destino das ferramentas de Gruner. Gruner indica Oficina; Sistema oferece bancada, armário e transporte das bagagens. Ferramentas permanecem na Bolsa Porta-Tudo; descanso e deslocamento ainda não iniciados. Sem despesa ou rolagem. Turnos1750–1751.
