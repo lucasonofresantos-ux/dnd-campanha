@@ -1179,3 +1179,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia72, 18h14: Eron revela a aquisição definitiva dos 4500ha a Ed e Alda, apresenta título de Ribeira Alta e convida à celebração. Ed examina selo, chama os quatro auxiliares e propõe brinde; Alda oferece rodada para todos, ainda não encomendada. Conta pessoal 8PC, sem despesa nova, XP ou rolagem. Turnos 1656–1657.
 
 - Dia72, 18h30: Eron autoriza comemoração com boa cerveja, comida e participação de Alda. Duas jarras e travessas servidas, brindes com Ed e quatro auxiliares. Despesa adicional adjudicada 26PP; conta total pendente 2PO6PP8PC. Ed sugere tratar dos mapas amanhã; celebração continua. Sem pagamento, XP, rolagem ou efeito mecânico novo. Turnos 1658–1659.
+
+- Dia72, 18h35: Eron e Ed comemoram aquisição, brincam sobre mapas antigos e brindam à cartografia e ao Veyra com Alda e auxiliares. Conta pendente permanece 268PC. Sem gasto novo, XP ou rolagem. Turnos 1660–1661.
