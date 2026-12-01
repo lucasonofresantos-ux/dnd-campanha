@@ -396,3 +396,5 @@
 - [1814–1815] Eron relata que não desembainhou a espada desde a chegada a Três Fontes e estranha a quietude após a falsa acusação. Brakka esclarece o alcance do relato; Thaelion pergunta pelas circunstâncias da partida de Valdreon. Nenhuma nova evidência de perseguição. SESSION_0002_FULL.md.
 
 - [1816–1817] Thaelion reconhece Ralf Veyran e o nome do sargento Darian Voss. Pergunta se Eron se refere ao reencontro pós-exílio; não estabelece detalhes de Pulgueiro. SESSION_0002_FULL.md.
+
+- [1818–1819] Eron relata à família que viu Ralf e Darian no Pulgueiro, fora de Valéria, evitando reconhecimento a caminho de conversar com um bruxo. Segundo Eron, Ralf confessou tê-lo drogado por ordem de alguém cujo nome começa com Gra. Identidade do mandante e ligação com o bruxo por esclarecer. SESSION_0002_FULL.md.

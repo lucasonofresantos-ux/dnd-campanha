@@ -1336,3 +1336,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 78, jantar. Eron relata que não desembainhou a espada desde a chegada a Três Fontes e estranha a quietude após a falsa acusação. Brakka esclarece o alcance do relato; Thaelion pergunta pelas circunstâncias da partida de Valdreon. Nenhuma nova evidência de perseguição.
 
 - Dia 78, jantar. Thaelion reconhece Ralf Veyran e o nome do sargento Darian Voss. Pergunta se Eron se refere ao reencontro pós-exílio; não estabelece detalhes de Pulgueiro.
+
+- Dia 78, jantar. Eron relata à família que viu Ralf e Darian no Pulgueiro, fora de Valéria, evitando reconhecimento a caminho de conversar com um bruxo. Segundo Eron, Ralf confessou tê-lo drogado por ordem de alguém cujo nome começa com Gra. Identidade do mandante e ligação com o bruxo por esclarecer.

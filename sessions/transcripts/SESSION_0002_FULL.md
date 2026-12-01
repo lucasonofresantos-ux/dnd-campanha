@@ -2392,3 +2392,29 @@ Thaelion deixa a caneca onde está. — Quando te perguntei da tua saída de Val
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1818] JOGADOR
+
+- Eu estava no pulgueiro e vi os dois indo falar com um bruxo tomando todo cuidado para não serem reconhecidos, era fora do território de valeria, o Ralf confessou que me drogou a mando de alguém que o nome começa com Gra
+
+### MESTRE — atualização
+
+Ao ouvir que foi Ralf quem te drogou, Thaelion tira a mão da caneca e se volta para ti.
+
+## [1819] MESTRE
+
+— O Ralf, filho? — Nikka ainda segura o pedaço de pão que ia levar à boca. — Eu lembro de ti falando dele lá em casa. Que coisa dura de ouvir da boca de alguém que te conhecia desde menino.
+
+— Agora entendo por que tu perguntou se alguém passou na banca — diz Brakka. — Tu já tinha saído de Valéria e, mesmo assim, deu de cara com os dois no Pulgueiro. Se acontecer de alguém me perguntar onde tu mora, eu quero lembrar das palavras exatas pra te contar.
+
+Thaelion espera Brakka terminar. — Tu viu Ralf e Darian indo falar com o bruxo. Depois, o Ralf te confessou que te drogou por ordem de alguém. Quero entender uma coisa, filho: **ele chegou a dizer se o bruxo era quem deu a ordem?** Ou o que tu conseguiu ouvir do nome foi só esse começo, *Gra…*?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Refeitório do Salão dos Seis Caminhos, jantar do dia 78.
+- **NPCs Presentes e Relação** — Thaelion, Brakka, Nikka, Gruner e teus três irmãos, reunidos em família.
+- **Linha de Missão Ativa** — Identificar quem mandou Ralf drogar Eron e esclarecer a participação do bruxo.
+- **Eventos Cruciais Ocorridos** — Segundo Eron, ele viu Ralf e Darian evitando ser reconhecidos a caminho de uma conversa com um bruxo no Pulgueiro, fora de Valéria. Ralf confessou ter drogado Eron a mando de alguém cujo nome começa com **Gra**. A identidade do mandante segue em aberto.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.
