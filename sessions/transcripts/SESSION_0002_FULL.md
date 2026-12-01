@@ -19336,3 +19336,60 @@ Alaric volta-se para você.
 - **Horário:** Dia 69, 14h00.
 
 *Almoço adicional debitado do dinheiro pessoal. Composição do Conselho e manifestações dos conselheiros definidas pelo Mestre. Nenhuma rolagem ou votação concluída.*
+
+
+## [1646] JOGADOR
+
+- Qualquer direito de passagem anterior constituído permanecera aberto e de livre acesso, mas somente ao acesso e qual o valor a ser pago
+
+## [1647] MESTRE
+
+### Dia 69 — 14h05 | Conselho de Ribeira Alta
+
+O conselheiro concorda com sua declaração.
+
+— Perfeitamente. O direito de passagem não confere direito de ocupação, extração mineral, exploração florestal ou utilização das demais áreas da propriedade.
+
+Alaric pede que Helena registre sua manifestação em ata e inicia a votação. Os cinco conselheiros manifestam-se favoravelmente.
+
+— **Aprovado por unanimidade, senhor River.** Reconhecemos sua preferência administrativa e deferimos a aquisição integral da área requerida, incluindo os direitos minerais disponíveis. O requerimento de Baldren Ferraz será arquivado após a consolidação da sua propriedade.
+
+Helena apresenta a avaliação definitiva.
+
+CONSELHO DE RIBEIRA ALTA — AQUISIÇÃO DEFERIDA
+
+2.770 PO
+
+Valor definitivo a pagar
+
+| Descrição | Valor |
+|---|---:|
+| Superfície — 2.200 hectares | 2.000 PO |
+| Direitos minerais disponíveis | 650 PO |
+| Taxas e registros | 120 PO |
+| **Total** | **2.770 PO** |
+
+**Prazo de pagamento:** Dia 84.
+
+**Caixa disponível:** 4.507 PO e 5 PP.
+
+**Saldo após quitação:** 1.737 PO e 5 PP.
+
+— Mantivemos integralmente a avaliação mínima — prossegue Alaric. — Se desejar efetuar o pagamento agora, podemos providenciar a emissão do título definitivo ainda nesta tarde.
+
+Ele estende a mão, sorrindo.
+
+— Parabéns, senhor River.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Conselho de Ribeira Alta, Dia 69, 14h20.
+- **NPCs Presentes e Relação:** Alaric, Helena e cinco conselheiros — favoráveis.
+- **Linha de Missão Ativa:** Quitar a aquisição e receber o título definitivo.
+- **Eventos Cruciais Ocorridos:** Aquisição aprovada por 5 votos a 0; preferência reconhecida; avaliação mínima confirmada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Área definitiva após quitação e registro:** 4.500 hectares — 45 km².
+
+*Votação e decisão administrativa adjudicadas pelo Mestre com base nos testes anteriores e na documentação apresentada. Nenhuma nova rolagem ou pagamento efetuado.*
