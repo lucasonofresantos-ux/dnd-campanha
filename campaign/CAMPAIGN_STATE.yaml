@@ -6422,3 +6422,13 @@ day78_thoradin_external_sensor_report:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1765
+
+
+day78_brakka_reconnaissance_and_nikka_plans:
+  time: "Dia78 06h16"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  activity: "Eron autoriza reunião dos registros de trânsito e mapas históricos de Thoradin para consulta de Brakka e pergunta planos de Nikka. Sistema aceita ordem, compilação pendente, acessos exteriores de Thoradin permanecem selados. Brakka pretende estudar registros após café. Nikka pretende conhecer jardins medicinais e instalações de cura de Baraz-Khaz, conversar com responsáveis, visitar pomares e cozinha do Vale e organizar pertences e cuidados dos pequenos. Planos ainda não executados. Nenhuma nomeação, abertura exterior, rolagem ou despesa."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1767
