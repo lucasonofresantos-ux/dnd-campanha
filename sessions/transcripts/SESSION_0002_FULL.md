@@ -18131,3 +18131,50 @@ O intendente sorri.
 - **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
 
 **Progresso territorial:** 2.300 de 4.500 ha requeridos (51,11%) registrados definitivamente. Os 2.200 ha restantes continuam sob posse provisória, respeitados os direitos anteriores. Nenhuma concessão externa foi cancelada ou confirmada neste turno; o recebimento e a decisão externa seguem pendentes. O título e suas cláusulas são elementos jurídicos fictícios adjudicados pelo Mestre. Nenhuma despesa ou rolagem nova.
+
+
+## [1588] JOGADOR
+
+- Vou sim e pretendo cerca a área é também fazer estradas para ligar os dois povos
+
+## [1589] MESTRE — resposta interrompida
+
+### Dia 65 — 10h08 | Intendência das Três Fontes
+
+O intendente demonstra interesse imediato.
+
+— Estradas ligando os dois povoados? Isso seria excelente para o comércio da região. Você já demonstrou que sabe construir uma boa estrada, Eron. Aquela que recuperou anteriormente continua nos servindo muito bem.
+
+Ele se aproxima do mapa.
+
+— Quanto ao cercamento, poderá execut
+
+## [1590] JOGADOR
+
+Continue
+
+## [1591] MESTRE
+
+— Quanto ao cercamento, poderá executá-lo dentro dos limites registrados, desde que preserve os caminhos públicos, as servidões de passagem e o acesso à concessão mineral preexistente. Na outra jurisdição, recomendo aguardar o título definitivo antes de fechar o perímetro.
+
+Ed abre o mapa sobre a mesa.
+
+— Podemos aproveitar o levantamento interno para estudar o traçado das estradas, identificar os melhores pontos de travessia dos rios e evitar declividades excessivas. Também podemos calcular a quantidade de materiais necessária para o cercamento.
+
+O intendente cruza os braços, interessado.
+
+— Dependendo do traçado e dos benefícios para os dois povoados, posso apresentar ao Conselho uma proposta de cooperação. Talvez consigamos contribuir com trabalhadores ou materiais.
+
+— Diga-me, Eron, pretende construir uma estrada pública atravessando sua propriedade ou uma estrada particular com passagem autorizada aos viajantes e comerciantes?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência das Três Fontes, Dia 65, 10h08.
+- **NPCs Presentes e Relação:** Ed, Maela e intendente — colaboradores.
+- **Linha de Missão Ativa:** Aquisição dos 2.200 ha restantes; planejamento de cercamento e estradas.
+- **Eventos Cruciais Ocorridos:** Intenção de construir ligação entre os povoados comunicada ao intendente; possível cooperação municipal em discussão.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
+
+A resposta anterior foi interrompida e seu trecho visível foi preservado na transcrição. Nenhuma obra, financiamento, autorização adicional, despesa ou rolagem neste turno.
