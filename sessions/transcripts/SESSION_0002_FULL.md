@@ -18320,3 +18320,46 @@ Ed sorri.
 - **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
 
 A previsão dos dias 69–71 foi estabelecida pelo Mestre com base na tramitação anterior; não é prazo garantido. O valor da gratificação permanece indefinido. Nenhuma nova despesa, rolagem ou avanço de campo.
+
+
+## [1598] JOGADOR
+
+- E se eu for para lá? Será que anda mais rápido?
+
+## [1599] MESTRE
+
+### Dia 65 — 10h20 | Intendência das Três Fontes
+
+Maela considera sua pergunta por alguns instantes.
+
+— É possível, Eron. A sua presença não fará o Conselho deliberar imediatamente, mas poderá evitar dias de espera com a troca de correspondências. Se houver alguma exigência, poderá resolvê-la pessoalmente.
+
+O intendente concorda.
+
+— E agora você possui um título definitivo, documentos autenticados e recursos para efetuar o pagamento. Se deferirem o pedido enquanto estiver lá, poderá solicitar a avaliação, quitar o valor e aguardar a expedição do título sem precisar retornar para cá.
+
+Maela apresenta uma estimativa:
+
+| Alternativa | Previsão |
+|---|---|
+| Aguardar aqui | Resposta entre os dias 69 e 71 |
+| Viajar a cavalo hoje | Chegada entre os dias 67 e 68 |
+| Tratar pessoalmente do processo | Possibilidade de antecipar a conclusão em alguns dias |
+
+— Posso preparar uma carta de apresentação assinada pelo intendente, além das cópias autenticadas de todo o processo. Assim, você chegaria lá com nossa recomendação formal.
+
+Ed sorri.
+
+— Enquanto isso, eu cuido da serra. Quando voltar, espero já ter bastante coisa para lhe apresentar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência das Três Fontes, Dia 65, 10h20.
+- **NPCs Presentes e Relação:** Maela, Ed e intendente — aliados.
+- **Linha de Missão Ativa:** Aquisição externa; levantamento local delegado a Ed.
+- **Eventos Cruciais Ocorridos:** Possibilidade de acompanhamento presencial do processo e oferta de carta de apresentação.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
+
+A duração da viagem a cavalo é uma estimativa nova do Mestre. A decisão externa e o preço permanecem pendentes; a carta ainda não foi emitida. Nenhuma partida, despesa ou rolagem.
