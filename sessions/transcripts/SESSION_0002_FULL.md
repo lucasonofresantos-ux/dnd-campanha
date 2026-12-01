@@ -19205,3 +19205,77 @@ Ela aponta para as mesas disponíveis.
 - **Dinheiro pessoal:** 1 PO, 2 PP e 8 PC.
 
 *Hospedagem debitada do caixa territorial por se tratar de viagem administrativa e pela insuficiência do saldo pessoal. Correção de auditoria: a rolagem anterior de Percepção não foi efetivamente executada em Python. O resultado numérico é inválido; a descrição geral do salão permanece. Nenhuma nova rolagem neste turno.*
+
+
+## [1642] JOGADOR
+
+- Por favor e se eu tiver outra despesa pago na saída
+
+Vou comer beber comer e dormir até às 14 horas do outro dia ou me mandarem alguma coisa da intendência
+
+## [1643] MESTRE
+
+### Dia 68 — Estalagem da Ponte de Pedra
+
+— Combinado, senhor River. Anotarei qualquer despesa adicional em sua conta.
+
+Marta serve o hidromel envelhecido. Ao meio-dia, você almoça carne de porco assada, batatas, legumes e pão fresco. A tarde transcorre tranquilamente, seguida de um jantar acompanhado de vinho tinto e um banho quente.
+
+Breu permanece no estábulo, alimentado e escovado pelo tratador. Você se recolhe ao quarto às 20h30.
+
+### Dia 69 — 10h20
+
+Após uma noite tranquila e um café da manhã reforçado, você ouve Marta chamando:
+
+— Senhor River! Chegou um mensageiro da Intendência.
+
+O rapaz entrega um envelope com o selo administrativo de Ribeira Alta. Dentro dele, encontra-se a avaliação preliminar da Fazenda.
+
+CONDADO DE RIBEIRA ALTA
+
+Avaliação territorial e mineral
+
+Requerente: Eron River
+
+Monte Veyra e cadeia montanhosa adjacente
+
+Área territorial líquida — **2.200 ha**
+
+Aquisição da superfície — **2.000 PO**
+
+Direitos minerais disponíveis — **650 PO**
+
+Taxas e registros — **120 PO**
+
+Valor integral preliminar — **2.770 PO**
+
+Aguardando deliberação do Conselho
+
+Uma breve mensagem de Alaric acompanha o documento:
+
+— Senhor River, a Fazenda aplicou a faixa mínima de avaliação, sem acréscimo decorrente do requerimento de prospecção de ferro. A reunião permanece confirmada para as quatorze horas.
+
+**Patrimônio projetado após a aquisição:**
+
+| Propriedade | Área | Valor |
+|---|---:|---:|
+| Três Fontes | 2.300 ha | 2.825 PO |
+| Ribeira Alta | 2.200 ha | 2.770 PO |
+| **Total** | **4.500 ha** | **5.595 PO** |
+
+Caso o Conselho aprove a avaliação, restarão **1.737 PO e 5 PP** no seu caixa territorial após o pagamento integral em Ribeira Alta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem da Ponte de Pedra.
+- **NPCs Presentes e Relação:** Marta Vale — cordial; mensageiro da Intendência.
+- **Linha de Missão Ativa:** Concluir a aquisição do Veyra.
+- **Eventos Cruciais Ocorridos:** Avaliação preliminar recebida; descanso longo concluído.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Caixa territorial:** 4.507 PO e 5 PP.
+- **Despesas adicionais na estalagem:** Nenhuma.
+- **Horário:** Dia 69, 10h20.
+
+*O preço preliminar e o horário da entrega foram definidos pelo Mestre. Nenhum pagamento territorial novo, teste ou aprovação definitiva ocorreu.*
