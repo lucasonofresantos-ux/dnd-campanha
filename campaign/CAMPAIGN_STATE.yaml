@@ -6043,3 +6043,18 @@ day76_gruner_tools_transfer:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1697
+
+
+day76_family_arrival_tres_fontes:
+  time: "Dia76 19h50"
+  scene: "Entrada de Três Fontes"
+  activity: "Eron acompanha comitiva desde12h05; Gruner confirma recebimento do mapa, três noites estudando inscrições defeituosas e posse atual do documento; Thaelion relata caça de cervos e javalis; Brakka relata banca suficiente para viver, conflitos fiscais e mercadoria restante deixada com comerciante conhecido. Nikka convida para comer na parada. Parada para alimentação, água e descanso animal; consumo individual não especificado. Chegada às19h50 sem incidente relevante. Gruner pergunta se Eron mora ali. Nenhuma hospedagem, quitação de transporte, revelação ou novo destino. Relatos e horário adjudicados."
+  family_transport: {passengers: 7, carts: 2, guards: 4, arrived_at_tres_fontes: true, arrival: "Dia76 19h50", contract_settlement: "pendente de conferência"}
+  mount_location: "Entrada de Três Fontes, com Eron"
+  mount_health: "cansado, sem lesões aparentes"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  last_saved_turn: 1699
