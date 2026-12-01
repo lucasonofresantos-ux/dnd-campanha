@@ -1442,3 +1442,40 @@ Brakka, com os cabelos penteados e as roupas limpas, ergue a caneca.
 
 *Refeição iniciada, consumo exato não aferido. Sem rolagens ou despesas em moedas.*
 
+
+## [1760] JOGADOR
+
+- dormi sim, estava precisando, ah sim o banho quente renova a gente, aqui tem muita coisa boa, e oque pretende fazer na oficina?
+- ainda não sei se vou para tres coroas hoje pai, mas é uma ideia
+
+## [1761] MESTRE
+
+### Dia 78 — 06h10 | Refeitório do Salão dos Seis Caminhos
+
+Gruner termina de mastigar um pedaço de pão e sorri.
+
+— Primeiro quero conhecer a Grande Forja. Entender como ela controla a temperatura, como as runas funcionam e como os construtos trabalham os metais. Depois quero experimentar pequenas quantidades de mithral e adamantina, com a autorização dos responsáveis pelas reservas. Nunca tive acesso a tanto material de qualidade.
+
+Ele ergue a caneca.
+
+— E gostaria de fabricar minhas próprias ferramentas com esses metais. Quem sabe, depois, possamos trabalhar juntos numa peça especial. O que acha, filho?
+
+Brakka dá de ombros.
+
+— Três Fontes pode esperar. Tenho trinta e quatro armazéns e uma frota inteira para conhecer melhor. Se ficarmos por aqui hoje, trabalho não vai faltar!
+
+Nikka ri.
+
+— Chegamos ontem e vocês já estão arranjando serviço. Pelo menos terminem o café primeiro.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos.
+- **NPCs Presentes e Relação:** Sete familiares e construtos de serviço — aliados.
+- **Linha de Missão Ativa:** Integração familiar e organização de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Gruner apresenta seus projetos iniciais; Brakka manifesta interesse em estudar o Porto; visita a Três Fontes permanece indefinida.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2. Descansado.
+
+*Projetos propostos pelos NPCs, sem início de fabricação, retirada de materiais ou nomeação administrativa. Sem rolagens ou despesas.*
+
