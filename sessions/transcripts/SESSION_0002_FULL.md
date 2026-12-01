@@ -20922,3 +20922,49 @@ Nikka sorri para você.
 
 *Peso das ferramentas estimado pelo Mestre; carga total da bolsa ainda não aferida com precisão. Chegada hoje possível, não confirmada. Sem rolagens ou despesas.*
 
+
+## [1698] JOGADOR
+
+- Vamos de vez e tenho me alimentando direito mãe vamos logo, e Gruner oque achou do mapa?
+- Thaelion tem caçado muito
+- Brakka como estava a banca?
+
+## [1699] MESTRE
+
+### Dia 76 — 12h05 | Estrada comercial de Valdreon
+
+A comitiva retoma a viagem, e você acompanha as carroças montado em Breu. Gruner ri ao ouvir sua pergunta.
+
+— Aquele mapa?! Pelo amor de Moradin, quem foi o FILHO DA PUTA que copiou aquelas runas? Passei três noites tentando entender aquilo! Tinha inscrição invertida, traço faltando e símbolo que não significava porra nenhuma! Trouxe o mapa comigo, inclusive. Quero saber de onde você tirou aquela desgraça!
+
+Thaelion responde com tranquilidade:
+
+— Tenho caçado, sim. Principalmente cervos e javalis. Mas estava começando a me cansar de percorrer sempre as mesmas florestas. Estou curioso para conhecer estas montanhas. Há boa caça por aqui?
+
+Brakka se acomoda na carroça e resmunga:
+
+— A banca estava dando para viver. Os fiscais continuavam querendo inventar taxas, e os guardas continuavam querendo me mudar de lugar. Deixei a mercadoria restante com um comerciante conhecido. Agora quero descobrir o que meu filho está aprontando para trazer todos nós até aqui.
+
+Nikka interrompe:
+
+— E vocês parem de interrogar o menino! Teremos tempo para conversar. Eron, venha comer alguma coisa conosco quando pararmos.
+
+### Dia 76 — 19h50 | Três Fontes
+
+Após uma parada para alimentação, água e descanso dos animais, a viagem prossegue sem incidentes relevantes. Já ao anoitecer, as duas carroças chegam à entrada de Três Fontes. Algumas lanternas iluminam a rua principal, e o cheiro de lenha queimada anuncia as cozinhas em funcionamento.
+
+Gruner observa as construções do povoado.
+
+— Então é aqui que você está morando, filho?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada de Três Fontes.
+- **NPCs Presentes e Relação:** Sete familiares, condutores e quatro guardas.
+- **Linha de Missão Ativa:** Alojamento da família e apresentação da surpresa.
+- **Eventos Cruciais Ocorridos:** Chegada da família a Três Fontes no Dia 76; recebimento do mapa confirmado por Gruner.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2. Breu cansado, sem lesões aparentes.
+
+*Horário de chegada e relatos dos familiares adjudicados pelo Mestre. Nenhuma nova rolagem, despesa liquidada ou revelação de Thûn-Khazad.*
+
