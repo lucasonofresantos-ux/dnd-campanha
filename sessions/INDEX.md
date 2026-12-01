@@ -370,3 +370,5 @@
 - [1564–1565] Dia64 19h00. Celebração e jantar na estalagem; conta a pagar no café do Dia65. Transcrição em SESSION_0002_FULL.md.
 - [1566–1567] Dia65 08h20. Avaliação local de 2.700 PO a pagar até Dia80, conta pessoal quitada e descanso longo. Transcrição em SESSION_0002_FULL.md.
 - [1570–1573] Dia65, 08h35–08h40. Retorno a Harlan; prestação de contas de ouro e confirmação de viagem familiar; carta lacrada de Gruner entregue. Transcrição em SESSION_0002_FULL.md.
+
+- [1792–1793] Dia 78, 14h10. Eron e Gruner concluem martelo de acabamento e punção de centro na Oficina. INT/Ferreiro com vantagem, 23 contra CD 17. Peças aprovadas em bancada, marca por decidir. SESSION_0002_FULL.md.

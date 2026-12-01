@@ -2040,3 +2040,35 @@ Gruner desenha dois esboços sobre a bancada.
 
 *Rolagem executada em Python pelo script do repositório, com hash Git conferido. CD 17 definida antes da rolagem. Protótipo homebrew, sem bônus mecânico ou ferramenta definitiva concedida. Consumo exato das amostras ainda não aferido; nenhuma despesa em moedas.*
 
+
+## [1792] JOGADOR
+
+- vamos la vamos fazer umas ferramentas de qualidade
+
+aqui pode rolar oque precisar até ter sucesso
+
+### MESTRE — atualização
+
+Vou conferir onde ficou a cena na mina e quais ferramentas Eron e Gruner estavam preparando. Você já autorizou as rolagens necessárias.
+
+## [1793] MESTRE
+
+### Dia 78, 14h10 | Khaz-Vardun, a Oficina
+
+Gruner vira o próprio martelo de lado e passa o polegar pela face gasta. — Esse aqui fez até a fivela do teu primeiro cinto. Hoje ele vai fazer o próximo. — Põe o martelo entre vocês e puxa dois esboços para perto da bigorna. Um martelo de acabamento e um punção de centro, ambos leves o bastante para trabalho fino.
+
+**Inteligência com ferramentas de ferreiro, com vantagem pelo auxílio de Gruner.** `2d20kh1+6` → [17, 11]. Mantido 17, descartado 11. **17 + 6 = 23**, sucesso na primeira tentativa contra CD 17.
+
+A forja rúnica mantém estável a união do mithral com a adamantina enquanto vocês ajustam as duas peças. Depois da pausa para comer, vem a prova de bancada. Gruner apoia o punção no cruzamento de dois riscos finíssimos e dá uma pancada curta com o martelo novo. Sob a lupa, a marca cai bem no centro. Ele repete em outros três pontos. A ponta conserva o perfil, e a face polida do martelo assenta um pequeno rebite sem riscar a chapa.
+
+Gruner guarda o martelo velho no passador do avental. O novo ele deixa na bancada, ao lado do punção. Vira o cabo do punção na tua direção. — Na minha oficina, quem fazia ferramenta comigo tinha direito a pôr a marca junto da minha. Que marca tu quer deixar na nossa primeira peça, filho?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Bancada de acabamento de Khaz-Vardun, dia 78, 14h10.
+- **NPCs Presentes e Relação** — Gruner Barba de Cobre, pai adotivo e parceiro de forja. Construtos aliados na Oficina.
+- **Linha de Missão Ativa** — Acompanhar o desgaste das ferramentas durante o uso cotidiano.
+- **Eventos Cruciais Ocorridos** — Um martelo de acabamento e um punção de centro concluídos e aprovados na bancada. Peças próprias da campanha, de qualidade artesanal, sem bônus numérico.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Material retirado do lote experimental já disponível. Desembolso de 0 PO.
+
+**GitHub** — Commit da interação confirmado na sessão 0002.

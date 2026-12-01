@@ -6560,3 +6560,13 @@ day78_metalworking_experiment_success:
   ac: 17
   spell_slots_level_1: "2/2"
   last_saved_turn: 1791
+
+day78_finishing_tools:
+  time: "Dia78 14h10"
+  scene: "Khaz-Vardun"
+  activity: "Dia 78, 14h10. Eron e Gruner concluem martelo de acabamento e punção de centro na Oficina. INT/Ferreiro com vantagem, 23 contra CD 17. Peças aprovadas em bancada, marca por decidir."
+  cash_cost_gp: 0
+  hp: 39
+  ac: 17
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1793
