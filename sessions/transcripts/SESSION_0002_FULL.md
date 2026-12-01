@@ -17382,3 +17382,30 @@ São 08h15. A documentação está encaminhada e você tem a manhã livre até a
 - Caixa territorial: 145 PO e quatro barras de ouro | Crédito administrativo: 470 PO.
 
 A data efetiva do protocolo externo, a situação atual do concorrente, a preferência definitiva, o preço e as decisões ainda não foram confirmados. A reunião às 14h foi definida pelo Mestre, sem garantia de deferimento. Nenhuma cobrança ou rolagem nova.
+
+## [1554] JOGADOR — 2026-11-30
+
+- Então agora só resta esperar?
+
+## [1555] MESTRE — 2026-11-30
+
+### Dia 64 — 08h16 | Intendência
+
+— Por enquanto, sim — responde Maela. — Da sua parte, a documentação está completa. Agora precisamos da deliberação do Conselho daqui e da confirmação do protocolo na outra jurisdição.
+
+O intendente acrescenta:
+
+— Não precisa ficar aqui esperando. Volte às quatorze horas, caso queira acompanhar a reunião. Se surgir alguma exigência antes disso, mandarei avisá-lo na estalagem de Alda.
+
+Ed sorri.
+
+— Depois de dez dias subindo e descendo aquela serra, acho que merecemos uma manhã de folga.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Intendência das Três Fontes, Dia 64, 08h16.
+- NPCs Presentes e Relação: Ed, Maela e intendente — colaboradores.
+- Linha de Missão Ativa: Aguardar deliberação local e confirmação do protocolo externo.
+- Eventos Cruciais Ocorridos: Nenhuma nova exigência comunicada; reunião às 14h.
+- Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro.
+
+Nenhum pagamento, rolagem ou decisão administrativa nova.
