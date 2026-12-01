@@ -6116,3 +6116,18 @@ day77_family_departure_for_veyra:
   heroic_inspiration: true
   long_rest_completed_this_night: false
   last_saved_turn: 1707
+
+
+day77_family_at_secret_entrance:
+  time: "Dia77 06h40"
+  scene: "Entrada secreta de Thûn-Khazad, Monte Veyra"
+  activity: "Eron conduz sete familiares, Breu e três mulas, testes fornecidos Furtividade20+9=29, Sobrevivência19+5=24, Percepção18+7=25. Furtividade coletiva CD12 definida para percurso, animais considerados na dificuldade; NPCs rolados com Python e hash conferido: Gruner13, Nikka3, Brakka8, Thaelion14, irmãos8/14/13; 5 de 8 sucessos. Modificadores NPC adjudicados. Chegada06h40 adjudicada, nenhum observador percebido; não garante ausência de rastros ou observadores. Entrada permanece fechada e camuflada, Marca com Eron, família aguarda explicação. Sem gasto ou XP."
+  family_count: 7
+  animals: {breu: 1, mules: 3}
+  entrance_state: "fechada e camuflada"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  dice_rolled: true
+  last_saved_turn: 1709
