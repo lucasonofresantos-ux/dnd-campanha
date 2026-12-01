@@ -5724,3 +5724,22 @@ day72_public_road_intent:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1663
+
+
+day73_alda_breakfast:
+  time: "Dia73 08h00"
+  scene: "Salão da estalagem de Alda"
+  present: ["Alda", "Ed Harren", "dois auxiliares de Ed"]
+  activity: "Celebração até 23h30 do Dia72; Eron recebe chave de quarto, dorme sem interrupção e desce para café às 08h00 do Dia73. Alda serve café da manhã e apresenta conta. Ed oferece apresentar levantamento após café; progresso quantitativo ainda não apresentado. Cervejas adicionais 1PO e quarto com café 6PP, arbitrados pelo Mestre; total pendente 428PC. Nenhum pagamento, XP ou rolagem. Sem condição mecânica de álcool. Breu não atualizado nesta cena."
+  long_rest_completed: "Dia73 08h00"
+  definitive_area_total_ha: 4500
+  territorial_cash_gp: 1732.5
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 428
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  family_expected_arrival: "Dias76–80, partida ainda não confirmada"
+  dice_rolled: false
+  last_saved_turn: 1665

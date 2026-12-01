@@ -19796,3 +19796,55 @@ Alda e os auxiliares acompanham o brinde.
 
 *Nenhuma nova rolagem ou despesa. A construção da estrada permanece condicionada à viabilidade do traçado.*
 
+
+## [1664] JOGADOR
+
+- Vamos beber que hoje merecemos!
+
+Passamks a noite comemorando até dormir e acordo no outro dia e vou para o café da manhã
+
+## [1665] MESTRE
+
+### Dia 72 — 23h30 | Estalagem de Alda
+
+A comemoração se estende pela noite, entre novas jarras de cerveja, gargalhadas e histórias dos trabalhos na serra. Aos poucos, os auxiliares se recolhem.
+
+Ed termina sua última caneca e se despede:
+
+— Boa noite, meu amigo! Amanhã temos uma montanha inteira para planejar!
+
+Alda entrega a chave do quarto, e a noite transcorre sem interrupções.
+
+### Dia 73 — 08h00 | Estalagem de Alda
+
+Você desce as escadas. O cheiro de pão recém-assado, ovos, bacon e café quente toma conta do salão.
+
+— Bom dia, senhor dono da montanha! Sobreviveu à comemoração? — pergunta Alda, sorrindo enquanto serve seu café da manhã.
+
+Ed já está sentado à mesa, comendo, acompanhado de dois auxiliares. Ao vê-lo, puxa uma cadeira.
+
+— Bom dia, meu amigo! Depois do café, quero te mostrar tudo o que levantamos durante esses sete dias.
+
+Alda deixa a conta da noite anterior sobre a mesa.
+
+| Descrição | Valor |
+|---|---:|
+| Consumo anterior | 2 PO, 6 PP e 8 PC |
+| Cervejas adicionais | 1 PO |
+| Quarto e café da manhã | 6 PP |
+| **Total pendente** | **4 PO, 2 PP e 8 PC** |
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Três Fontes.
+- **NPCs Presentes e Relação:** Alda, Ed e dois auxiliares — aliados.
+- **Linha de Missão Ativa:** Levantamento detalhado do Veyra e estudo do traçado até Ribeira Alta.
+- **Eventos Cruciais Ocorridos:** Comemoração encerrada; início do dia 73.
+- **Condições do Jogador:** Descanso longo concluído. 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Caixa territorial:** 1.732 PO e 5 PP.
+- **Chegada prevista da família:** Entre os dias 76 e 80, ainda sem confirmação da viagem.
+
+*Consumo adicional e hospedagem arbitrados pelo Mestre. Nenhum pagamento efetuado e nenhuma nova rolagem.*
+

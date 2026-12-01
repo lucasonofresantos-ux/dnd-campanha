@@ -1183,3 +1183,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia72, 18h35: Eron e Ed comemoram aquisição, brincam sobre mapas antigos e brindam à cartografia e ao Veyra com Alda e auxiliares. Conta pendente permanece 268PC. Sem gasto novo, XP ou rolagem. Turnos 1660–1661.
 
 - Dia72, 18h40: Eron anuncia na estalagem intenção de ligar Três Fontes a Ribeira Alta por estrada, condicionada à viabilidade do traçado, visando circulação regional pelo Veyra e porto. Ed destaca declividades, travessias e trânsito de carroças carregadas; Alda e auxiliares comentam demanda comercial potencial; fregueses próximos prestam atenção. Brinde coletivo. Sem compromisso de obra, gasto, XP ou rolagem. Turnos 1662–1663.
+
+- Dia72, 18h40–23h30, e Dia73, 08h00: Eron comemora com Ed, equipe e Alda, dorme na estalagem sem interrupção e desce para café da manhã. Descanso longo concluído; Alda serve café e apresenta conta de 4PO2PP8PC (268PC anteriores + 100PC cervejas + 60PC quarto/café). Ed e dois auxiliares presentes, relatório de levantamento oferecido após café. Nenhum pagamento, XP ou rolagem. Turnos 1664–1665.
