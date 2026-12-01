@@ -1234,3 +1234,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 - Dia77, 06h42–06h50: Eron abre entrada com chave herdada, apresenta Salão dos Seis Caminhos e conduz família e animais ao Vale. Interação pendente recuperada dos textos visíveis. Fechamento exterior posterior não confirmado. Turnos1712–1713.
 - Dia77, 06h55: Eron confirma realidade dos Seis Caminhos e informa sobre moradores e dragão aliado. Gruner reconhece lendas familiares, pergunta pela Grande Forja; demais reagem. Sem novo encontro, gasto ou rolagem. Turnos1714–1715.
+
+- Dia77, 06h56–07h10: Eron convoca administradores e chama Vaeltharion; Sistema transmite convites. Gruner ouve tratamento Guardião. Tharandor, Lethárien e Ssyraeth chegam e saúdam família; administradores da Mina a caminho, dragão ainda não confirmou. Sem despesa ou rolagem. Turnos1716–1717.
