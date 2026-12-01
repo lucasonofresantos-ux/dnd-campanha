@@ -6142,3 +6142,17 @@ day77_gruner_examines_entrance:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1711
+
+
+day77_family_revealed_thun_khazad:
+  time: "Dia77 06h42–06h55"
+  scene: "Barak-Zirak, o Vale"
+  activity: "Recuperação da interação anterior pendente: Eron usa chave herdada de Gruner, abre entrada, apresenta Salão dos Seis Caminhos e conduz sete familiares e quatro animais ao Vale. Às06h55 revela realidade dos Seis Caminhos, moradores e dragão aliado. Gruner reconhece lendas familiares e pergunta pela Grande Forja; Brakka surpreende-se com dragão, Thaelion e Nikka reagem com curiosidade. Reações adjudicadas, nenhum encontro efetivo com dragão ou administradores nesta cena. Sem despesa ou rolagem."
+  family_knows_thun_khazad: true
+  entrance_state: "aberta para travessia; fechamento posterior não confirmado"
+  mount_location: "Barak-Zirak, Breu e três mulas com família"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  last_saved_turn: 1715
