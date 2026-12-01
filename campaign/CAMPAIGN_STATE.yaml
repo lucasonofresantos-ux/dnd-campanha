@@ -6473,3 +6473,16 @@ day78_mithral_half_plate_presentation:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1775
+
+
+day78_mithral_half_plate_equipped:
+  time: "Dia78 06h42"
+  scene: "Khaz-Vardun, Oficina"
+  activity: "Eron aceita experimentar a armadura. Gruner auxilia retirada da armadura de couro, colocação e ajuste da meia-armadura de mithral; apresenta espelho. Armadura recebida e equipada, couro anterior permanece em posse de Eron, desequipado. CA passa de16 para17 (15+DES limitado a2); Furtividade+9 sem desvantagem, sem sintonização. Acabamento e ajuste adjudicados. Nenhum bônus mágico adicional, rolagem ou despesa."
+  equipped_armor: "Meia-armadura de mithral"
+  previous_armor: "Armadura de couro, em posse, desequipada"
+  hp: 39
+  ac: 17
+  stealth_modifier: 9
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1777
