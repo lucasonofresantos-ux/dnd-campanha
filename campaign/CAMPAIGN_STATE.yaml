@@ -5707,3 +5707,20 @@ day72_alda_cartography_toast:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1661
+
+
+day72_public_road_intent:
+  time: "Dia72 18h40"
+  scene: "Salão da estalagem de Alda"
+  present: ["Alda", "Ed Harren", "quatro auxiliares de Ed", "fregueses próximos"]
+  activity: "Eron anuncia publicamente intenção condicional de ligar Três Fontes a Ribeira Alta por estrada e tornar Três Fontes centro de distribuição comercial com acesso regional ao porto. Ed aponta viabilidade para carroças carregadas, declividades, travessias e dificuldades; Alda e auxiliar imaginam demanda por hospedagem e serviços. Fregueses próximos prestam atenção. Brinde coletivo. Nenhuma obra aprovada, iniciada ou garantida; nenhuma nova despesa, XP ou rolagem."
+  definitive_area_total_ha: 4500
+  territorial_cash_gp: 1732.5
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 268
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1663

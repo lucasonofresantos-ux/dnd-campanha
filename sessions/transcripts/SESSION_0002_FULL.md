@@ -19753,3 +19753,46 @@ Ele brinda com você.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
 - **Conta pendente:** 2 PO, 6 PP e 8 PC.
 
+
+## [1662] JOGADOR
+
+- Um brinde a isso também!
+- E vou anunciar aqui, que se encontrarmos um traçado que comporte, quero fazer uma estrada que ligue o três fontes ao Ribeira alta, três fontes se tornaram uma rota comercial importante passando mercadorias de toda região pelo Veyra e pelo porto como centro de distribuição da região!
+
+## [1663] MESTRE
+
+### Dia 72 — 18h40 | Estalagem de Alda
+
+Ed abaixa lentamente a caneca, olhando para você com um sorriso cada vez maior.
+
+— Porra, Eron... Se encontrarmos uma passagem que permita o trânsito de carroças carregadas, podemos mudar toda a circulação de mercadorias desta região! Precisaremos estudar as declividades, as travessias dos rios e os pontos de maior dificuldade. Não adianta construir uma estrada pela qual ninguém consiga transportar carga.
+
+Alda olha ao redor da estalagem, imaginando o movimento.
+
+— Mercadores, viajantes, caravanas... Vou acabar tendo que ampliar esta estalagem!
+
+Um dos auxiliares de Ed ergue a caneca.
+
+— E vão precisar de armazéns, estábulos, ferrarias e gente para trabalhar!
+
+Alguns fregueses das mesas próximas começam a prestar atenção no anúncio. Ed se levanta e estende a caneca em sua direção.
+
+— **Ao futuro das Três Fontes! E que o Veyra, em vez de separar dois condados, passe a uni-los!**
+
+Alda e os auxiliares acompanham o brinde.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Três Fontes.
+- **NPCs Presentes e Relação:** Alda, Ed Harren e quatro auxiliares — amistosos e entusiasmados.
+- **Linha de Missão Ativa:** Levantamento topográfico do Veyra e estudo de viabilidade da ligação rodoviária entre os condados.
+- **Eventos Cruciais Ocorridos:** Anúncio público da intenção de transformar Três Fontes em um centro de distribuição comercial regional.
+- **Propriedade:** 4.500 hectares.
+- **Caixa territorial:** 1.732 PO e 5 PP.
+- **Conta pendente:** 2 PO, 6 PP e 8 PC.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Nenhuma nova rolagem ou despesa. A construção da estrada permanece condicionada à viabilidade do traçado.*
+
