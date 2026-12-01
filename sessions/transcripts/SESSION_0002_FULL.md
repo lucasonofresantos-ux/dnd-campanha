@@ -1372,3 +1372,41 @@ O velho anão lhe dá uma última palmada carinhosa no ombro antes de voltar à 
 
 *Sem rolagens, despesas ou alterações mecânicas.*
 
+
+## [1756] JOGADOR
+
+eu dou um sorriso e vou dormir
+
+## [1757] MESTRE
+
+### Dia 77 — 17h05 | Salão dos Seis Caminhos
+
+Você retorna aos seus aposentos. O ruído das oficinas desaparece atrás da porta, e a iluminação rúnica mantém o quarto suavemente iluminado. Depois de uma madrugada inteira acordado e de um dia apresentando os Caminhos à sua família, finalmente se deita.
+
+O sono transcorre sem interrupções.
+
+### Dia 78 — 06h00 | Seus aposentos
+
+Você desperta após quase treze horas de sono. Do corredor vem o aroma de pão recém-assado e o som distante das conversas no refeitório.
+
+— Bom dia, Guardião. Seu descanso foi concluído. O café da manhã está disponível.
+
+**Descanso longo concluído.**
+- PV: 39/39.
+- Espaços de magia de 1º círculo: 2/2.
+- Dados de Vida: 4d8.
+- Usos de Magia de Funileiro: 4/4.
+- Inspiração Heroica: disponível.
+- Exaustão: 0.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Aposentos de Eron, Salão dos Seis Caminhos.
+- **NPCs Presentes e Relação:** Sistema Central — aliado.
+- **Linha de Missão Ativa:** Integração familiar e visita prevista a Três Fontes.
+- **Eventos Cruciais Ocorridos:** Descanso noturno concluído; início do Dia 78.
+- **Condições do Jogador:** Descansado, recursos completos, sem condições adversas.
+
+*Duração do sono adjudicada considerando a intenção anterior de dormir bastante. Nenhuma rolagem, despesa ou refeição consumida nesta interação.*
+
