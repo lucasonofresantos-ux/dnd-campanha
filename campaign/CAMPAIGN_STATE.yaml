@@ -6442,3 +6442,13 @@ day78_thaelion_valley_plans:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1769
+
+
+day78_pending_matters_report:
+  time: "Dia78 06h20"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  activity: "Eron deixa família à vontade e pergunta ao Sistema sobre pendências. Sistema relata nenhuma emergência comunicada e enumera verificação da entrada original do Veyra, retirada da meia-armadura e decisão sobre Manto Élfico, Conselho dos Seis, levantamento de Ed, conciliação com Harlan, balanço patrimonial e investigação do Grande Selamento. Recomenda verificar entrada cujo fechamento após chegada familiar não está confirmado; isto não estabelece que esteja aberta. Produção militar, manutenção, Mina e Vale seguem diretrizes existentes. Nenhuma nova ordem executada, rolagem ou despesa."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1771
