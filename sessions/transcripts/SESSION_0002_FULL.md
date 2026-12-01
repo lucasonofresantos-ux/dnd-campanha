@@ -1263,3 +1263,41 @@ Brakka volta-se para você.
 
 *Reações adjudicadas. Nenhum novo relatório de Ed recebido, traçado aprovado, obra iniciada ou cooperação formalizada. Sem rolagens ou despesas.*
 
+
+## [1750] JOGADOR
+
+- Amanhã hoje podem andar por tudo comer e descansar e eu preciso dormir e dormir bastante e acho que vocês também devem estar cansados e pai as ferramentas que estão na bolsa coloco aonde?
+
+## [1751] MESTRE
+
+### Dia 77 — 16h33 | Thoradin, o Porto
+
+Gruner dá uma risada.
+
+— Na Oficina, filho! Se o Sistema puder reservar uma bancada e um armário para mim, já está ótimo. São uns setenta quilos de ferramentas. Não precisa continuar carregando tudo isso.
+
+— Posso disponibilizar uma estação de trabalho em Khaz-Vardun, com armário individual — informa o Sistema. — Os alojamentos da família também estão preparados. Os construtos podem transportar as bagagens que permanecem no Vale.
+
+Nikka olha para todos.
+
+— Amanhã continuamos. Hoje quero um banho quente, uma boa refeição e uma cama de verdade. E você, Eron, precisa dormir. Passamos a madrugada inteira viajando.
+
+Brakka espreguiça-se e concorda.
+
+— O comércio pode esperar mais um dia.
+
+Gruner levanta-se.
+
+— Vamos passar na Oficina para guardar minhas ferramentas? Depois deixo você descansar, prometo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados.
+- **Linha de Missão Ativa:** Acomodação da família; visita a Três Fontes prevista para amanhã.
+- **Eventos Cruciais Ocorridos:** Gruner indica a Oficina como destino de suas ferramentas; Sistema oferece bancada, armário e transporte das bagagens.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2. Descanso longo ainda não iniciado.
+
+*As ferramentas de Gruner, aproximadamente 70 kg, continuam na Bolsa Porta-Tudo até a entrega. Bagagens e montarias permanecem no Vale. Nenhuma transferência, deslocamento ou descanso consumado nesta interação. Sem rolagens ou despesas.*
+
