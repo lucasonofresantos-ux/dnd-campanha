@@ -1513,3 +1513,40 @@ Gruner termina seu leite.
 
 *Armadura ainda não retirada ou equipada. Fabricação do manto e das ferramentas ainda não iniciada. Nenhuma retirada de materiais, rolagem ou despesa.*
 
+
+## [1764] JOGADOR
+
+- podemos sim... só deixa eu ver uma coisa (falo de boca cheia)
+- sistema tem alguma cidade proxima de thoradin sente alguma coisa nos sensores?
+
+## [1765] MESTRE
+
+### Dia 78 — 06h14 | Refeitório do Salão dos Seis Caminhos
+
+— Um momento, Guardião. Consultando o monitoramento exterior de Thoradin.
+
+Brakka interrompe o café e presta atenção. O Sistema projeta uma representação do litoral nas runas do terminal.
+
+— Os sensores identificam movimentação na superfície do mar e no rio navegável. Nas últimas vinte e quatro horas, foram registrados três pequenos alvos flutuantes deslocando-se ao longo da costa e dois pelo rio. O padrão de movimento é compatível com embarcações, mas não posso confirmar sua origem, tripulação ou carga.
+
+— Não há concentração urbana identificada dentro da cobertura dos sensores. Os registros cartográficos anteriores ao Grande Selamento não são suficientes para determinar a localização das cidades atuais. Nenhuma aproximação direta às entradas do porto foi registrada nesse intervalo. Os acessos de Thoradin permanecem selados.
+
+Brakka se inclina sobre a mesa.
+
+— Embarcações no rio e no mar? Então talvez exista algum povoado pesqueiro ou entreposto comercial na região. Podemos descobrir bastante acompanhando esse movimento antes de abrir qualquer coisa.
+
+O Sistema acrescenta:
+
+— Posso reunir os registros de trânsito e consultar os mapas históricos para orientar uma futura exploração, sem abrir as comportas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos.
+- **NPCs Presentes e Relação:** Sete familiares e Sistema Central — aliados.
+- **Linha de Missão Ativa:** Reconhecimento da região de Thoradin e aprimoramento de equipamentos.
+- **Eventos Cruciais Ocorridos:** Sensores indicam possível tráfego fluvial e marítimo; nenhuma cidade atual identificada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Leituras de sensores e tráfego adjudicados pelo Mestre como novos elementos do cenário. Identificação das embarcações e localização dos povoados não confirmadas. Nenhuma abertura exterior, exploração, rolagem ou despesa.*
+
