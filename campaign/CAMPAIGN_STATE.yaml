@@ -6311,3 +6311,13 @@ day77_path_administration_and_candidates:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1745
+
+
+day77_three_fountains_cooperation:
+  time: "Dia77 16h28"
+  scene: "Thoradin, Porto"
+  activity: "Eron aceita em princípio a discussão anterior e identifica Alda, Ed, Iria, Harlan, Durnak, intendente e Maela Voss como pessoas de confiança em Três Fontes, sem pretender nomeá-las administradoras por ora. Brakka sugere cooperação preservando sigilo; Nikka propõe assistência sem contrapartida; Gruner deseja conhecer Durnak. Tharandor convida Thaelion a colaborar no Vale e conhecer suas habilidades. Brakka pergunta pelas necessidades das famílias pobres do povoado. Nenhuma nomeação, doação, revelação externa ou compromisso comercial novo; reações adjudicadas, sem rolagens ou despesas."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1747
