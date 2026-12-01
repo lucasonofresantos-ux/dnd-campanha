@@ -18416,3 +18416,39 @@ Ed ajeita sua bolsa de documentos.
 - **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
 
 Osric e seu estabelecimento são elementos originais introduzidos pelo Mestre nesta cena. Disponibilidade e preços das montarias ainda não consultados. Nenhuma compra, despesa ou rolagem.
+
+
+## [1602] JOGADOR
+
+- Ah conversamos no caminho depois que eu comprar o cavalo vou a Alda ver se fiquei devendo alguma coisa
+
+## [1603] MESTRE
+
+### Dia 65 — 10h32 | Ruas das Três Fontes
+
+— Então vamos juntos, meu amigo — responde Ed.
+
+Vocês se despedem de Maela e do intendente e seguem pela rua principal em direção à saída norte do povoado. O movimento comercial já é intenso, com carroças transportando cereais, madeira e ferramentas.
+
+### Dia 65 — 10h40 | Estábulo de Osric
+
+O cheiro de feno e couro curtido toma conta do ambiente. Há seis cavalos nos cercados, enquanto um homem robusto, de barba grisalha, escova uma égua castanha.
+
+Ao perceber a aproximação de vocês, ele deixa a escova de lado.
+
+— Bom dia, senhores! Sou Osric. Procuram uma montaria, um animal de carga ou precisam de algum serviço?
+
+Ed permanece ao seu lado, observando os cavalos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estábulo de Osric, Dia 65, 10h40.
+- **NPCs Presentes e Relação:** Ed — amigo; Osric — comerciante recém-conhecido.
+- **Linha de Missão Ativa:** Adquirir montaria e preparar viagem à jurisdição vizinha.
+- **Eventos Cruciais Ocorridos:** Chegada ao estábulo; conversa com Ed e visita a Alda ainda pendentes.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
+- **Patrimônio pessoal:** 6 PO, 2 PP e 8 PC.
+
+Os seis cavalos presentes foram definidos pelo Mestre; disponibilidade para venda, características e preços ainda não verificados. Nenhuma compra, despesa ou rolagem.
