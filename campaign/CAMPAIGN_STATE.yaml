@@ -4631,3 +4631,21 @@ day64_documents_delivered:
   dice_rolled: false
   last_saved_turn: 1549
   transcription_commit: "955db8801cc64f91e6d62f90bc0aa1ed5c592fcc"
+
+day64_legal_review_by_eron:
+  time: "06h40"
+  scene: "Estalagem de Alda"
+  activity: "Eron revisa documentos por 40 minutos; Inteligência 20 informado como face natural +4 =24, sucesso. Áreas conferidas; identifica vinculação expressa à reserva, necessidade de certidão atualizada e cópia integral da prospecção concorrente, planta específica de 60 ha, pedido integral de subsolo, saneamento prévio de pendências e condições de pagamento. Ed e Maela aguardam autorização para alterações e assinaturas. Nenhum protocolo, pagamento ou decisão."
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  personal_money: {gold: 27, silver: 4, copper: 0}
+  personal_pending_bill_cp: 1650
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: true
+  roll_source: "Jogador informou 20, interpretado como natural; sem execução Python."
+  last_saved_turn: 1551
+  transcription_commit: "1a263f5547e4a314f5b27099b1a384b5fffd43c2"
