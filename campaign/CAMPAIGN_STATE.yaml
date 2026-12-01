@@ -5982,3 +5982,13 @@ day76_harlan_family_travel_update:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1687
+ 
+
+day76_family_route:
+  time: "Dia76 06h17"
+  scene: "Depósito de Harlan, Três Fontes"
+  activity: "Harlan indica estrada comercial principal de Valdreon, trecho final do último entreposto diretamente a Três Fontes; recomenda seguir em sentido contrário. Estima encontro hoje a cavalo, sem garantia; posição atual desconhecida. Trecho final adjudicado pelo Mestre. Eron ainda não partiu."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1689
