@@ -1288,3 +1288,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78, 06h16: Eron autoriza compilação dos registros de trânsito e mapas históricos de Thoradin para Brakka, sem abertura exterior. Nikka apresenta planos de conhecer instalações de saúde, jardins medicinais, pomares e cozinha e organizar família. Compilação e visitas pendentes. Sem rolagens ou despesas. Turnos1766–1767.
 
 - Dia78, 06h18: Eron pergunta sobre os planos de Thaelion, que pretende explorar Barak-Zirak com Tharandor para conhecer fauna, trilhas e equilíbrio ecológico; cogita passeio educativo com os pequenos, condicionado à concordância de Tharandor. Sem passeio iniciado, caça, intervenção ambiental, rolagem ou despesa. Turnos1768–1769.
+
+- Dia78, 06h20: Eron consulta pendências. Sistema informa ausência de emergência comunicada e recomenda verificar o selamento da entrada original do Veyra; apresenta demais assuntos administrativos, equipamentos, estrada, conciliação comercial, patrimônio e investigação histórica. Nenhuma nova ordem executada, rolagem ou despesa. Turnos1770–1771.
