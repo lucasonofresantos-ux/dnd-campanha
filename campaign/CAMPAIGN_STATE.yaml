@@ -6527,3 +6527,13 @@ day78_elven_cloak_authorized_mine_visit:
   ac: 17
   spell_slots_level_1: "2/2"
   last_saved_turn: 1785
+
+
+day78_metalworking_demonstration:
+  time: "Dia78 09h00"
+  scene: "Karak-Mith, instalações de beneficiamento"
+  activity: "Eron e Gruner acompanham demonstração de extração sustentável e beneficiamento de mithral e adamantina por Gharum e Thar’Gorun, das 07h30 às 09h00. Núcleo de mithral com cristais azulados permanece preservado. Gruner propõe ensaios de ferramentas com componentes de mithral para precisão e superfícies de adamantina para trabalho pesado. Gharum oferece pequenas amostras refinadas, ainda não entregues. Processos rúnicos homebrew, sem bônus ou proficiências automáticos, sem retirada de amostras, rolagem, despesa ou fabricação adicional."
+  hp: 39
+  ac: 17
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1787
