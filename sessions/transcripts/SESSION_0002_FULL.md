@@ -17548,3 +17548,28 @@ A tarde segue tranquila, entre conversas, risadas e cerveja. Às 16h00, vocês c
 - Patrimônio pessoal: 25 PO e 9 PP; conta pendente com Alda: 17 PO e 2 PC.
 
 A jarra especial e os petiscos custaram 4 PP, lançadas à conta; preço definido pelo Mestre. Nenhuma rolagem ou condição mecânica nova.
+
+## [1562] JOGADOR — 2026-11-30
+
+- Vamos beber, mas não te esquece que tem depois os detalhamentos mas vai ter uma gratificação depois
+
+## [1563] MESTRE — 2026-11-30
+
+### Dia 64 — 16h05 | Estalagem de Alda
+
+Ed dá uma gargalhada e ergue a caneca.
+
+— Eu sabia que não ia me livrar daquela serra tão cedo! Pode deixar, meu amigo. Ainda temos o levantamento interno: relevo, curvas de nível, nascentes, cursos d'água, caminhos, afloramentos rochosos e construções. Tudo amarrado à rede de referência que estabelecemos. Essa etapa continua no nosso acordo.
+
+— Quanto à gratificação, agradeço. Mas hoje vamos comemorar o trabalho que já fizemos!
+
+Alda balança a cabeça, divertida, enquanto Ed serve mais cerveja da jarra que está sobre a mesa.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 64, 16h05.
+- NPCs Presentes e Relação: Alda, Ed e Maela — amigos e colaboradores.
+- Linha de Missão Ativa: Aguardar avaliação local e decisão externa; levantamento interno detalhado ainda pendente.
+- Eventos Cruciais Ocorridos: Ed reafirma o compromisso com a próxima etapa contratada.
+- Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro.
+
+Nenhum novo gasto ou rolagem; gratificação de Ed ainda sem valor definido.
