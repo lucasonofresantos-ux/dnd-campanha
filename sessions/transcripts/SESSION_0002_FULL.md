@@ -19546,3 +19546,40 @@ Harlan ainda precisa confirmar a partida efetiva da família.
 - **Caixa territorial:** 1.732 PO e 5 PP.
 
 *Viagem de retorno e despesas adjudicadas pelo Mestre, seguindo o padrão da viagem de ida. Despesa debitada do caixa territorial. Nenhuma nova rolagem.*
+
+
+## [1652] JOGADOR
+
+- boa tarde Alda o Ed está e eu quero entrar e tomar uma cerveja
+
+## [1653] MESTRE
+
+### Dia 72 — 18h12 | Estalagem de Alda
+
+— Boa tarde, Eron! Está sim. Chegou há pouco com a equipe e está naquela mesa do canto, trabalhando nos mapas. Esses homens saem antes do sol nascer e voltam quase ao anoitecer.
+
+Alda serve uma caneca de cerveja bem fresca e a coloca diante de você.
+
+— Deixe Breu descansar. Posso mandar cuidar dele no estábulo.
+
+Ed percebe sua chegada, larga a pena e se levanta, sorrindo.
+
+— Finalmente, meu amigo! Temos bastante coisa para conversar. Avançamos bem no levantamento, mas ainda temos muito trabalho pela frente.
+
+Ele afasta alguns mapas e puxa uma cadeira.
+
+— E então? Conseguiu os direitos do outro lado?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Salão da estalagem de Alda.
+- **NPCs Presentes e Relação:** Alda e Ed Harren — amigos e colaboradores.
+- **Linha de Missão Ativa:** Levantamento detalhado do Veyra.
+- **Eventos Cruciais Ocorridos:** Reencontro com Ed após sete dias de ausência.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 1.732 PO e 5 PP.
+- **Conta pessoal na estalagem:** 4 PC pela cerveja.
+
+*Nenhuma nova rolagem. O progresso quantitativo do levantamento ainda não foi apresentado por Ed.*
