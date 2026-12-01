@@ -6236,3 +6236,13 @@ day77_family_six_paths_tour:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1731
+
+
+day77_brakka_tea_before_revelation:
+  time: "Dia77 16h05"
+  scene: "Thoradin, Porto"
+  activity: "Eron oferece chá calmante a Brakka antes da próxima revelação; Sistema atende por construto, Brakka aceita e toma um gole, senta-se e pergunta o que falta mostrar. Reações e horário adjudicados. Sem efeito mecânico, rolagem ou gasto em moedas; entrada original ainda sem fechamento confirmado."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1733
