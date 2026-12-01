@@ -1926,3 +1926,46 @@ Gruner olha para você, interessado.
 
 *Previsão de fabricação baseada em cinco dias de trabalho, com dois artesãos qualificados. Materiais reservados, ainda sem consumo integral. Propriedades narrativas dos metais não concedem bônus adicionais aos itens. Sem rolagens ou despesas em moedas.*
 
+
+## [1786] JOGADOR
+
+- por favor nos ensine, que francamente ai é dominio de voces
+
+## [1787] MESTRE
+
+### Dia 78 — 07h30–09h00 | Karak-Mith, a Mina
+
+— Finalmente alguém que entende que a pedra também precisa descansar! — responde Gharum, satisfeito.
+
+Os dois elementais conduzem vocês pelas galerias de extração e pelas instalações de beneficiamento. Gharum mostra como os construtos identificam os limites dos veios, retiram pequenas porções de minério e alternam as frentes de trabalho, permitindo que a energia do Plano Elemental da Terra favoreça sua regeneração. Diante da formação de mithral entrelaçada com cristais azulados, ele faz questão de explicar que aquele núcleo permanece preservado.
+
+Nas estações de processamento, Thar'Gorun demonstra as diferenças entre os materiais:
+
+| Etapa | Mithral | Adamantina |
+|---|---|---|
+| Separação | Remoção cuidadosa da rocha matriz | Fragmentação controlada e seleção das porções metálicas |
+| Refino | Calor uniforme e estabilização rúnica | Calor intenso e contenção rúnica reforçada |
+| Conformação | Favorece peças finas e leves | Exige ferramentas e matrizes resistentes |
+| Aplicações | Armaduras, mecanismos leves e instrumentos delicados | Matrizes, bigornas, ferramentas de corte e peças sujeitas a impactos |
+
+— Não confundam dureza com qualidade universal — adverte Thar'Gorun. — Uma ferramenta precisa ter as propriedades adequadas ao trabalho. Uma tenaz, um martelo e uma lima não precisam ser feitos inteiramente do mesmo metal.
+
+Gruner acompanha cada demonstração com atenção, fazendo perguntas sobre temperaturas, desgaste e composição dos lingotes. Ao final, volta-se para você.
+
+— Já tenho algumas ideias. Ferramentas de precisão com componentes de mithral e ferramentas de trabalho pesado com superfícies de adamantina. Mas gostaria de fazer alguns ensaios antes de fabricar os conjuntos definitivos.
+
+Gharum concorda.
+
+— Podemos separar pequenas amostras das reservas refinadas para vocês estudarem na Oficina, sem necessidade de retirar mais minério dos veios.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Karak-Mith, instalações de beneficiamento.
+- **NPCs Presentes e Relação:** Gruner, Gharum e Thar'Gorun — aliados.
+- **Linha de Missão Ativa:** Estudo e desenvolvimento de ferramentas especiais.
+- **Eventos Cruciais Ocorridos:** Demonstração de extração sustentável e beneficiamento de mithral e adamantina; proposta de ensaios com amostras refinadas.
+- **Condições do Jogador:** 39/39 PV | CA 17 | Magias 2/2.
+
+*Processos metalúrgicos rúnicos são elementos homebrew de Thûn-Khazad. A visita não concede automaticamente proficiências ou bônus mecânicos. Nenhuma amostra retirada, fabricação adicional iniciada, rolagem ou despesa.*
+
