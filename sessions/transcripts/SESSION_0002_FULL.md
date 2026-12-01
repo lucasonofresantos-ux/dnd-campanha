@@ -2548,3 +2548,27 @@ Por volta das nove, Breu te traz ao **Pouso das Três Fontes**, o povoado da Ald
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Meia-armadura de mithral equipada.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1830] JOGADOR
+
+- Alda como esta as coisas? alguem perguntando por mim ou pelo veyra
+
+### MESTRE — atualização
+
+Alda põe uma caneca de café no balcão, ao alcance da tua mão.
+
+## [1831] MESTRE
+
+— Por aqui tá tudo bem, Eron. **Por ti, desde que tu saiu com a família, só o Ed me perguntou.** Passou ontem pra jantar, quis saber se tu já tinha voltado. Eu disse que ainda não tinha te visto. Ele comeu, pagou e foi embora. Ninguém veio aqui me descrever um sujeito pra ver se eu reconhecia, se é isso que tu quer saber.
+
+Alda indica com o queixo a carroça na rua. — **Pelo Veyra, sim. Aquele ali da Barra da Garça.** Hoje cedo perguntou se já dava pra passar de carroça pela serra até Ribeira Alta. Queria saber se compensava levar o peixe por ali. Eu disse que de peixe salgado eu entendo, mas que estrada ele tratasse de perguntar a quem já andou nela. Teu nome não entrou na conversa. — Lá fora, o homem termina a conta dos cestos e senta na traseira da carroça com um pedaço de pão. Alda volta a encher o bule. — Se tu quiser saber por onde ele vem, agora é uma boa hora. Quando os bois tiverem comido, vai ser mais difícil fazer os três pararem pra prosa.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Estalagem da Alda, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Alda, amiga de Eron. O carroceiro da Barra da Garça está na rua, junto de Breu e da carroça.
+- **Linha de Missão Ativa** — Situar Barra da Garça em relação a Thoradin.
+- **Eventos Cruciais Ocorridos** — Segundo Alda, Ed perguntou pelo retorno de Eron. O carroceiro perguntou pela travessia do Veyra até Ribeira Alta para transporte de peixe. A condição da passagem continua por verificar.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

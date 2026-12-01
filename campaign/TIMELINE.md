@@ -1348,3 +1348,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 78, jantar. Segundo Eron, foi o sargento Darian Voss que o pressionou para parar. Eron decide aguardar acontecimentos. Família retoma o jantar.
 
 - Eron janta, dorme 22h–06h, completa descanso longo, toma café com Brakka e visita o Pouso das Três Fontes com Breu por volta de 09h do dia79. Alda menciona carroça com destino a Barra da Garça após almoço; localização e relação com Thoradin não confirmadas. Intenção de verificar entorno do porto hoje se houver tempo.
+
+- Dia 79, manhã. Alda informa que desde a partida da família só Ed perguntou na estalagem se Eron voltara. Carroceiro de Barra da Garça perguntou sobre passagem de carroça pelo Veyra até Ribeira Alta para transportar peixe, sem mencionar Eron. Informações limitadas ao testemunho de Alda.

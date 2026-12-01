@@ -408,3 +408,5 @@
 - [1826–1827] Segundo Eron, foi o sargento Darian Voss que o pressionou para parar. Eron decide aguardar acontecimentos. Família retoma o jantar. SESSION_0002_FULL.md.
 
 - [1828–1829] Eron janta, dorme 22h–06h, completa descanso longo, toma café com Brakka e visita o Pouso das Três Fontes com Breu por volta de 09h do dia79. Alda menciona carroça com destino a Barra da Garça após almoço; localização e relação com Thoradin não confirmadas. Intenção de verificar entorno do porto hoje se houver tempo. SESSION_0002_FULL.md.
+
+- [1830–1831] Alda informa que desde a partida da família só Ed perguntou na estalagem se Eron voltara. Carroceiro de Barra da Garça perguntou sobre passagem de carroça pelo Veyra até Ribeira Alta para transportar peixe, sem mencionar Eron. Informações limitadas ao testemunho de Alda. SESSION_0002_FULL.md.
