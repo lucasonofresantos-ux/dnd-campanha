@@ -5674,3 +5674,20 @@ day72_alda_title_reveal:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1657
+
+
+day72_alda_celebration_feast:
+  time: "Dia72 18h30"
+  scene: "Salão da estalagem de Alda"
+  present: ["Alda", "Ed Harren", "quatro auxiliares de Ed"]
+  activity: "Eron autoriza rodada de boa cerveja, comida e convida Alda. Duas grandes jarras e travessas de carne, linguiça, queijo, batatas e pão servidas; Alda e equipe brindam. Ed sugere discutir mapas amanhã, sem adiar por decisão do jogador. Celebração em andamento. Preço adicional adjudicado 26PP, conta total 268PC incluindo 8PC anteriores; não quitada. Nenhum efeito mecânico de álcool, XP ou rolagem."
+  definitive_area_total_ha: 4500
+  territorial_cash_gp: 1732.5
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 268
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1659
