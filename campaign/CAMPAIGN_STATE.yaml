@@ -6196,3 +6196,13 @@ day77_dragon_family_introductions:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1723
+
+
+day77_family_breakfast_stories_and_flight_consent:
+  time: "Dia77 07h40"
+  scene: "Barak-Zirak, margem do reservatório"
+  activity: "Eron solicita carne para Vaeltharion e condiciona voo ao consentimento dos pais e dragão. Nikka e Brakka consentem com voos curtos e seguros, sem acrobacias; Vaeltharion aceita levar um irmão por vez após café, se confortáveis. Nenhum voo realizado. Construtos trazem carne, quantidade e consumo a conciliar. Administradores relatam autonomia e proteção ambiental; Gharum confirma Grande Forja restaurada, Gruner reage. Sem rolagem ou despesa em moedas. Fechamento exterior ainda não confirmado."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1725
