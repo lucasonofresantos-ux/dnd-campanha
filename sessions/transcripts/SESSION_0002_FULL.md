@@ -316,3 +316,48 @@ Brakka começa a gargalhar.
 
 *Reações e chegada dos elementais adjudicadas pelo Mestre. Vaeltharion ainda não chegou. Nenhuma rolagem ou despesa.*
 
+
+## [1720] JOGADOR
+
+- Ah podem conversar a vontade eu só quero escutar e dar risada
+- Sistema um café da manhã reforçado para todos e cadê o bendito do (o nome do dragão)
+
+## [1721] MESTRE
+
+### Dia 77 — 07h25 | Barak-Zirak
+
+— Providenciarei o café da manhã, Guardião. Vaeltharion confirmou o recebimento do convite e está se deslocando de sua morada até o Vale — responde o Sistema Central.
+
+Os construtos de serviço começam a trazer pão, queijo, ovos, frutas, mel, leite e carne assada para uma mesa próxima ao reservatório. Nikka observa atentamente o trabalho deles.
+
+— Eron, você tem até quem lave as panelas aqui?!
+
+Gharum responde, às gargalhadas:
+
+— Ainda bem, senhora Nikka! Pelo que ouvimos, seu filho não deveria ficar sozinho com uma panela e um martelo!
+
+Gruner começa a contar sua versão da história, enquanto Thaelion conversa com Tharandor sobre as florestas e os animais do Vale.
+
+De repente, uma sombra atravessa os campos. O bater de enormes asas faz as folhas das árvores estremecerem. Vaeltharion, o dragão de bronze, pousa em uma área livre, afastada das montarias, e recolhe as asas.
+
+— Bendito? — pergunta o dragão, olhando para você com evidente diversão. — Espero não ter chegado atrasado para conhecer a ilustre família do Cavaleiro das Panelas!
+
+Brakka fica imóvel, segurando um pedaço de pão. Seus irmãos olham maravilhados para o dragão. Nikka ergue a cabeça para contemplá-lo.
+
+— Pelos deuses, Eron! Você não disse que ele era desse tamanho!
+
+Vaeltharion inclina respeitosamente a cabeça diante da família.
+
+— Sou Vaeltharion. É um prazer finalmente conhecê-los.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Barak-Zirak, margem do reservatório.
+- **NPCs Presentes e Relação:** Sete familiares, cinco administradores e Vaeltharion — amigos e aliados.
+- **Linha de Missão Ativa:** Apresentar Thûn-Khazad à família.
+- **Eventos Cruciais Ocorridos:** Café da manhã servido; Vaeltharion chegou e se apresentou.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Chegada do dragão e reações adjudicadas pelo Mestre. Alimentos provenientes das reservas do Vale, consumo exato ainda não conciliado. Nenhuma rolagem ou despesa em moedas.*
+
