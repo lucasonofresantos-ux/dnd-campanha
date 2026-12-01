@@ -1841,3 +1841,43 @@ Gruner observa os desenhos.
 
 *Regras de fabricação e propriedades: D&D 2024. Componentes narrativos do projeto são adjudicações do Mestre. Disponibilidade de materiais e especialistas ainda não confirmada. Nenhum material reservado ou consumido; fabricação não iniciada. Sem rolagens ou despesas.*
 
+
+## [1782] JOGADOR
+
+- confira mas acredito que tenhamos todo material em estoque, ai ja não da custo para fazer
+
+## [1783] MESTRE
+
+### Dia 78 — 07h05 | Biblioteca de Baraz-Khaz
+
+O Sistema consulta os inventários do Saber, do Vale e da Oficina.
+
+— Sua estimativa está correta, Guardião. Temos todos os componentes necessários em nossas reservas, além de dois construtos especializados e qualificados para a fabricação.
+
+| Recurso | Disponibilidade |
+|---|---|
+| Tecido fino e fios | Suficiente |
+| Pigmentos e reagentes | Suficiente |
+| Componentes de encantamento | Suficiente |
+| Estação de tecelagem e encantamento | Operacional |
+| Artesãos qualificados | Dois disponíveis |
+
+— Não será necessário comprar materiais nem contratar mão de obra externa. O desembolso será de zero moedas de ouro. Utilizaremos, entretanto, materiais das reservas equivalentes a 200 PO, que serão consumidos durante a fabricação. Prazo estimado: cinco dias de trabalho.
+
+Gruner sorri.
+
+— Essa é uma das vantagens de termos nossas próprias oficinas, filho.
+
+— Posso iniciar a fabricação imediatamente, mediante sua autorização — informa o Sistema.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Biblioteca de Baraz-Khaz.
+- **NPCs Presentes e Relação:** Gruner e Sistema Central — aliados.
+- **Linha de Missão Ativa:** Fabricação do Manto Élfico.
+- **Eventos Cruciais Ocorridos:** Disponibilidade de materiais, instalações e dois artesãos confirmada.
+- **Condições do Jogador:** 39/39 PV | CA 17 | Magias 2/2.
+
+*Disponibilidade adjudicada pelo Mestre nesta consulta. Estoques físicos exatos ainda não quantificados; fabricação aguarda autorização. Nenhum material consumido, moeda gasta ou rolagem realizada.*
+
