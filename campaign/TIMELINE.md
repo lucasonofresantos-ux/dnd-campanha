@@ -1231,3 +1231,6 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 03h00–06h40: Eron conduz sete familiares e quatro animais até entrada secreta, Furtividade29, Sobrevivência24, Percepção25 (faces do jogador). Furtividade coletiva 5/8 sucessos, sete testes NPC Python com hash conferido. Chegada sem observadores percebidos, porta fechada e camuflada. Horário/modificadores adjudicados. Sem gasto ou XP. Turnos1708–1709.
 
 - Dia77, 06h41: Eron indica a porta; Gruner examina rocha e pergunta sobre entrada escondida. Porta fechada. Auditoria: sete dados NPC do turno1709 não executados em Python, invalidados sem rerrolagem; chegada preservada como adjudicação narrativa. Três testes do jogador válidos. Turnos1710–1711.
+
+- Dia77, 06h42–06h50: Eron abre entrada com chave herdada, apresenta Salão dos Seis Caminhos e conduz família e animais ao Vale. Interação pendente recuperada dos textos visíveis. Fechamento exterior posterior não confirmado. Turnos1712–1713.
+- Dia77, 06h55: Eron confirma realidade dos Seis Caminhos e informa sobre moradores e dragão aliado. Gruner reconhece lendas familiares, pergunta pela Grande Forja; demais reagem. Sem novo encontro, gasto ou rolagem. Turnos1714–1715.
