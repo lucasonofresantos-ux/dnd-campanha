@@ -359,3 +359,4 @@
 - [1536–1537] Dias58–63. Sessão 0002, ERON-RIVER-ASTERION-001. Levantamento e memoriais concluídos, 29.300 m de perímetro e 4.500 ha líquidos requeridos. Aquisição e preferência pendentes. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1538–1539] Dia63 17h31. Sessão 0002. Ed informa diárias dos auxiliares, 7 PO/dia no total, incluídas no contrato; gratificação pendente. Correção da auditoria das rolagens do turno1537.
+- [1540–1541] Dia63 17h35. Sessão 0002. Gratificação de 7 PO paga; Ed prepara pedidos territoriais e minerais e impugnação para Dia64. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
