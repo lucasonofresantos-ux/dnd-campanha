@@ -17873,3 +17873,46 @@ Quatro barras em sua posse 1.000 PO
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
 
 A bolsa registrada na ficha é a Bolsa Porta-Tudo (Bag of Holding), não a Bolsa Devoradora. Interpretei sua ação como uso do item que Eron possui. As 7.210 moedas pesam 144,2 lb (aproximadamente 65,4 kg); o peso total dos demais conteúdos não está integralmente conciliado, mas a capacidade registrada é de 500 lb. A previsão de viagem é uma estimativa nova de Harlan, não uma chegada garantida. Nenhuma rolagem ou despesa nova.
+
+
+## [1578] JOGADOR
+
+- Obrigado meu amigo, muito obrigado mesmo, e qualquer custo pode descontar meu amigo e vou indo
+
+Pego o Ed e vou a intendência
+
+- Marla como você está? O intendente se encontra?
+
+## [1579] MESTRE
+
+### Dia 65 — 08h52 | Armazém de Harlan
+
+— Não precisa agradecer tanto, meu amigo. E fique tranquilo, qualquer despesa adicional será registrada e descontada das próximas vendas. Vou cuidar bem da sua família.
+
+Harlan aperta sua mão e o acompanha até a saída.
+
+### Dia 65 — 09h05 | Intendência das Três Fontes
+
+Você encontra Ed na estalagem de Alda e, juntos, seguem até a Intendência.
+
+Maela levanta os olhos dos documentos e sorri ao vê-los.
+
+— Bom dia novamente, Eron! Estou bem, obrigada. O intendente está no gabinete, conferindo alguns registros com o tesoureiro.
+
+Ela observa Ed e depois volta sua atenção para você.
+
+— Pela sua expressão, imagino que tenha mais boas notícias. Deseja tratar da aquisição do Veyra?
+
+Ela se levanta, pronta para anunciar sua chegada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência das Três Fontes, Dia 65, 09h05.
+- **NPCs Presentes e Relação:** Ed Harren e Maela Voss — aliados; intendente no gabinete.
+- **Linha de Missão Ativa:** Aquisição definitiva do Veyra e direitos minerais.
+- **Eventos Cruciais Ocorridos:** Harlan autorizado a descontar despesas adicionais da viagem familiar das próximas vendas. Chegada à Intendência.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Caixa territorial:** 7.355 PO, sendo 2.700 PO reservadas para quitação local.
+
+Nenhuma despesa nova, pagamento ou rolagem. Mantido o nome canônico Maela Voss.
