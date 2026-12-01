@@ -6537,3 +6537,15 @@ day78_metalworking_demonstration:
   ac: 17
   spell_slots_level_1: "2/2"
   last_saved_turn: 1787
+
+
+day78_metalworking_experiment_preparation:
+  time: "Dia78 09h20"
+  scene: "Khaz-Vardun, a Oficina"
+  activity: "Eron aceita testar materiais com Gruner. Gharum separa e transfere internamente 1kg de mithral refinado e 1kg de adamantina refinada da Mina para Oficina, amostras adjudicadas. Gruner prepara ensaios comparativos com retalhos de aço e propõe união de superfície de adamantina a corpo de mithral. Teste solicitado Inteligência (Ferramentas de Ferreiro), vantagem por auxílio de Gruner, 2d20kh1+6, aguardando dado ou autorização. Nenhum resultado, bônus, consumo integral das amostras ou desembolso. Estoque consolidado permanece sujeito à conciliação."
+  experimental_material_transfer: {from: "Karak-Mith", to: "Khaz-Vardun", refined_mithral_kg: 1, refined_adamantine_kg: 1, cash_cost_gp: 0}
+  pending_check: "2d20kh1+6, INT/Ferreiro, vantagem por auxílio de Gruner"
+  hp: 39
+  ac: 17
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1789
