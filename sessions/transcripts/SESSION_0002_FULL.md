@@ -20740,3 +20740,30 @@ Ele solta uma gargalhada.
 
 *Andamento da viagem adjudicado pelo Mestre. Nenhuma nova despesa ou rolagem.*
 
+
+## [1688] JOGADOR
+
+- Ah eu vou encontrar eles só me diz a rota que estão fazendo
+
+## [1689] MESTRE
+
+### Dia 76 — 06h17 | Depósito de Harlan
+
+Harlan abre um mapa comercial sobre o balcão e aponta para a estrada.
+
+— Eles vêm de Valdreon pela estrada principal de comércio. Saíram do último entreposto e seguem diretamente para Três Fontes. Pegue a mesma estrada no sentido contrário, mantendo-se na rota das carroças. São duas carroças acompanhadas de quatro guardas; não será difícil reconhecê-las.
+
+— Com Breu, acredito que consiga encontrá-los ainda hoje. Só não sei exatamente onde estão nesta manhã. A última notícia que recebi foi ontem à noite.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Depósito de Harlan, Três Fontes.
+- **NPCs Presentes e Relação:** Harlan — amigo e parceiro comercial.
+- **Linha de Missão Ativa:** Reencontro familiar.
+- **Eventos Cruciais Ocorridos:** Rota comercial de aproximação indicada por Harlan.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Trecho final da rota definido pelo Mestre; posição atual das carroças desconhecida. Nenhum deslocamento ou rolagem realizado.*
+
