@@ -1229,3 +1229,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia76 20h40–Dia77 03h00: Celebração familiar, três mulas e selas entregues por Osric, Harlan efetiva adiantamento 46PO para compensação futura; bagagens distribuídas sem peso aferido. Breu alimentado e repousado. Partida às03h00 com sete familiares. Sem descanso longo; extras a conciliar. Testes Furtividade+9, Sobrevivência+5, Percepção+7 pendentes, chegada à porta não resolvida. Turnos1706–1707.
 
 - Dia77, 03h00–06h40: Eron conduz sete familiares e quatro animais até entrada secreta, Furtividade29, Sobrevivência24, Percepção25 (faces do jogador). Furtividade coletiva 5/8 sucessos, sete testes NPC Python com hash conferido. Chegada sem observadores percebidos, porta fechada e camuflada. Horário/modificadores adjudicados. Sem gasto ou XP. Turnos1708–1709.
+
+- Dia77, 06h41: Eron indica a porta; Gruner examina rocha e pergunta sobre entrada escondida. Porta fechada. Auditoria: sete dados NPC do turno1709 não executados em Python, invalidados sem rerrolagem; chegada preservada como adjudicação narrativa. Três testes do jogador válidos. Turnos1710–1711.
