@@ -6331,3 +6331,13 @@ day77_road_regional_cooperation_discussion:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1749
+
+
+day77_family_lodging_and_gruner_tools:
+  time: "Dia77 16h33"
+  scene: "Thoradin, Porto"
+  activity: "Eron prevê visita a Três Fontes amanhã, permite que familiares circulem, comam e descansem hoje e manifesta necessidade de dormir. Pergunta destino das ferramentas de Gruner. Gruner indica Khaz-Vardun; Sistema oferece estação de trabalho e armário individual, confirma alojamentos preparados e possibilidade de transporte de bagagens do Vale. Gruner convida Eron a passar na Oficina. Cerca de 70kg de ferramentas ainda na Bolsa Porta-Tudo, bagagens e montarias no Vale; nenhuma transferência, deslocamento ou descanso consumado. Reações adjudicadas; sem rolagens ou despesas."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1751
