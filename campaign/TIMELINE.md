@@ -1125,3 +1125,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia65, 10h32–10h40: Eron e Ed saem da Intendência e chegam ao estábulo de Osric. Seis cavalos visíveis; comerciante cumprimenta ambos. Eron pretende conversar com Ed e visitar Alda após compra. Nenhuma compra, despesa ou rolagem. Turnos 1602–1603.
 
 - Dia65, 10h42: Osric apresenta Breu, cavalo de montaria negro de seis anos alegadamente treinado para mensageiros e terreno montanhoso, por 75 PO; sela militar completa por 20 PO. Total ofertado 95 PO. Eron ainda não comprou nem testou. Sem despesa ou rolagem. Turnos 1604–1605.
+
+- Dia65, 10h55: Eron examina Breu com Medicina vantagem e Orientação, 2d20kh1+3 [13,8] mantido13+3=16; 1d4 [3]; total19, execução Python efetiva. Garanhão inteiro de cerca de seis anos, sem claudicação visível ao passo/trote em linha reta, quatro ferraduras firmes, aptidão reprodutiva física favorável sem fertilidade comprovada. Osric oferece teste montado. Nenhuma compra ou despesa, espaços preservados. Turnos 1606–1607.

@@ -1228,3 +1228,6 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-11-30,ERON-RIVER-ASTERION-001,day63_crosscheck_guidance,1,1d4,4,"container.exec Python; combinado 29 sucesso",4,true
 2026-11-30,ERON-RIVER-ASTERION-001,audit_correction_turn1537_all_32_expressions,1,2d20kh1+6,,"32 expressões do turno1537 sem execução Python comprovada; certificações anteriores inválidas; narrativa preservada sem rerrolagem",,false
 2026-11-30,ERON-RIVER-ASTERION-001,day64_legal_review_intelligence,1,1d20+4,20,"Face informada pelo jogador; interpretada como natural; sucesso",24,false
+
+2026-11-30,ERON-RIVER-ASTERION-001,day65_breu_medical_examination,1,2d20kh1+3,"13;8","container.exec Python; código do rolador consultado e reproduzido localmente; índice 0; combinado 19",16,true
+2026-11-30,ERON-RIVER-ASTERION-001,day65_breu_medical_guidance,1,1d4,3,"container.exec Python; combinado 19",3,true

@@ -5178,3 +5178,18 @@ day65_osric_riding_horse_offer:
   dice_rolled: false
   last_saved_turn: 1605
   transcription_commit: "794477fcc3aba5ab9cb0bb32613570d52ba42a9e"
+
+
+day65_breu_examination:
+  time: "10h55"
+  scene: "Estábulo de Osric"
+  present: ["Ed Harren", "Osric", "Breu"]
+  activity: "Eron examina Breu com vantagem e Orientação; Osric conduz animal ao passo e trote. Garanhão não castrado, aproximadamente seis anos, musculatura forte, dentição saudável, patas alinhadas, articulações sem inchaço aparente, cascos sem rachaduras relevantes, quatro ferraduras firmes e pouco desgastadas; marcha sem claudicação observada; calmo e atento; testículos simétricos sem alteração perceptível. Aptidão reprodutiva física favorável, fertilidade não comprovada. Conformação favorável para montanhas; desempenho prolongado e pontes ainda não testados. Osric oferece teste montado. Nenhuma compra ou partida."
+  check: {skill: "Medicina +3", expression: "2d20kh1+3", faces: [13, 8], kept_index: 0, subtotal: 16, guidance: 3, total: 19, python_execution: true}
+  territorial_cash_gp: 4655
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  last_saved_turn: 1607

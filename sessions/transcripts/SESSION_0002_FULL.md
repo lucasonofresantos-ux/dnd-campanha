@@ -18493,3 +18493,59 @@ Osric abre o cercado e conduz o animal pelas rédeas. Breu se aproxima tranquila
 - **Caixa territorial:** 4.655 PO livres; patrimônio pessoal de 6 PO, 2 PP e 8 PC.
 
 Regras de 2024: a sela militar concede vantagem nos testes de atributo para permanecer montado e inclui os acessórios necessários. Preços de referência conforme D&D Beyond Basic Rules 2024, Equipment. Breu e seu treinamento são elementos originais da campanha; as qualidades descritas são alegações de Osric, não imunidade a sustos ou confirmação por teste. Nenhuma compra ou rolagem.
+
+
+## [1606] JOGADOR
+
+- Deixa só eu dar um olhada no animal
+
+Role com vantagem para avaliar o animal e use orientação também e para saber se é um bom reprodutor e ver as patas se manca e está bem ferrado
+
+## [1607] MESTRE
+
+### Dia 65 — 10h55 | Estábulo de Osric
+
+— Claro, fique à vontade — responde Osric, entregando-lhe as rédeas.
+
+Você conjura **Orientação** e inicia uma avaliação cuidadosa de Breu, examinando sua dentição, musculatura, articulações, tendões, cascos e órgãos reprodutivos. Pede que Osric conduza o animal em linha reta, ao passo e ao trote, para observar sua movimentação.
+
+Sabedoria (Medicina) +3 — Vantagem e Orientação
+D20: 13 — Mantido
+D20: 8 — Descartado
+Orientação: +3 (D4)
+Resultado: 19 (13 + 3 + 3)
+Dados executados em Python — secrets.randbelow().
+
+**Avaliação de Breu**
+
+| Característica | Resultado |
+|---|---|
+| Sexo | Garanhão, não castrado |
+| Idade | Aproximadamente 6 anos |
+| Musculatura | Forte e bem desenvolvida |
+| Dentição | Saudável |
+| Patas | Bem alinhadas |
+| Articulações | Sem inchaços aparentes |
+| Cascos | Saudáveis, sem rachaduras relevantes |
+| Ferraduras | Quatro, firmes e pouco desgastadas |
+| Marcha | Regular, sem sinais de claudicação |
+| Temperamento | Calmo e atento durante o exame |
+| Reprodução | Boa aptidão física aparente |
+| Terrenos montanhosos | Conformação física favorável |
+
+Os dois testículos estão presentes, simétricos e sem alterações perceptíveis. Tudo indica que Breu é um bom candidato à reprodução, embora sua fertilidade efetiva e a qualidade de sua descendência não possam ser garantidas apenas pelo exame.
+
+Osric observa a minúcia da sua avaliação.
+
+— Entende de cavalos, pelo visto. Se pretende utilizá-lo como reprodutor também, fez bem em examiná-lo. Pode montá-lo e experimentar o trote e o galope antes de fecharmos negócio.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estábulo de Osric, Dia 65, 10h55.
+- **NPCs Presentes e Relação:** Ed — amigo; Osric — comerciante; Breu — montaria em avaliação.
+- **Linha de Missão Ativa:** Adquirir montaria e preparar viagem à jurisdição vizinha.
+- **Eventos Cruciais Ocorridos:** Exame de Breu concluído, sem sinais aparentes de claudicação; aptidão reprodutiva física favorável, fertilidade não comprovada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2. Nenhuma compra realizada.
+
+Usei Medicina para o exame físico, com vantagem autorizada e Orientação. A resistência em viagem e o comportamento em pontes ainda não foram testados.
