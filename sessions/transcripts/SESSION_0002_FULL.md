@@ -20569,3 +20569,42 @@ Os cinco administradores estão novamente reunidos diante de você.
 *Ordens registradas, com execução ainda em andamento. Nenhuma embarcação reparada ou gema catalogada instantaneamente. Nenhuma nova rolagem.*
 
 [Nota de registro: cartão gráfico de reposição representado pelos seus rótulos e valores em texto.]
+
+## [1682] JOGADOR
+
+- ótimas, até agora deu tudo certo, consegui os documentos da serra do Veyra e minha família chega do dia 76 ao 80 e aqui como as coisas estão?
+
+## [1683] MESTRE
+
+### Dia 73 — 13h55 | Barak-Zirak
+
+— Finalmente conheceremos sua família! — exclama Gharum. — Quero conhecer pessoalmente o anão que ensinou um humano a trabalhar numa forja!
+
+Thar'Gorun acomoda-se próximo à mesa.
+
+— Quanto à Mina, estamos muito bem. Os veios estão respondendo favoravelmente aos períodos de repouso. Com os novos construtos, conseguimos dedicar mais trabalhadores ao beneficiamento sem aumentar a extração.
+
+Gharum acrescenta:
+
+— Encontramos outras ocorrências de platina, mas ainda estamos estudando sua concentração. E aqueles cristais azulados associados ao mithral continuam crescendo. Preservamos a formação principal, como combinamos.
+
+Thar'Gorun olha para os demais administradores.
+
+— A cooperação entre os territórios está funcionando. A Oficina fornece equipamentos, o Saber nos auxilia nas pesquisas e o Vale mantém nossas reservas. Não precisamos que você resolva pessoalmente cada problema que aparece.
+
+Gharum bate amistosamente a mão em seu ombro.
+
+— Mas agora me diga, Cavaleiro das Panelas: pretende trazer toda sua família para morar conosco? Será bom ouvir novamente o som de um anão trabalhando na Grande Forja!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, margem do reservatório.
+- **NPCs Presentes e Relação:** Os cinco administradores — amigos e aliados.
+- **Linha de Missão Ativa:** Desenvolvimento dos Seis Caminhos e recepção da família.
+- **Eventos Cruciais Ocorridos:** Administradores da Mina informados da aquisição territorial e da chegada da família.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Relato qualitativo da recuperação mineral adjudicado pelo Mestre. Nenhuma nova jazida confirmada, despesa ou rolagem.*
+

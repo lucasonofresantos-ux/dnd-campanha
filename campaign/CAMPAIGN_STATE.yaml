@@ -5919,3 +5919,20 @@ day73_gold_gems_fleet_orders_and_reunion:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1681
+
+
+day73_mine_administrators_reunion_report:
+  time: "Dia73 13h55"
+  scene: "Barak-Zirak, margem do reservatório"
+  present: ["Gharum", "Thar'Gorun", "Tharandor", "Lethárien", "Ssyraeth", "Sistema Central", "Breu"]
+  activity: "Eron informa os administradores da Mina sobre aquisição do Veyra e chegada da família Dias76–80. Gharum e Thar'Gorun relatam resposta favorável dos veios ao repouso, aumento de capacidade de beneficiamento sem aumento da extração, ocorrências de platina ainda em estudo, crescimento dos cristais azulados associados a mithral com formação principal preservada, e cooperação entre territórios. Gharum pergunta se família pretende morar no complexo. Nenhum novo quantitativo, jazida confirmada, despesa, XP ou rolagem."
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  family_expected_arrival: "Dias76–80"
+  intended_return: "Dia76 06h00"
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1683
