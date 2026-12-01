@@ -18178,3 +18178,60 @@ O intendente cruza os braços, interessado.
 - **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
 
 A resposta anterior foi interrompida e seu trecho visível foi preservado na transcrição. Nenhuma obra, financiamento, autorização adicional, despesa ou rolagem neste turno.
+
+
+## [1592] JOGADOR
+
+- Será público privada, não a tornarei pública, caso um dia precise fechar por qualquer motivo, mas ninguém vai precisar de autorização, isso vai diminuir em muito o tempo do outro condado até o porto e aqui se torna um ponto comercial vai fortalecer o comércio da região e em muito, demora quanto para contornar o Veyra 2 semanas? Assim vai reduzir na metade o tempo ou menos se a declividade permitir
+
+## [1593] MESTRE
+
+### Dia 65 — 10h12 | Intendência das Três Fontes
+
+O intendente observa o mapa com renovado interesse.
+
+— Entendo. Uma estrada de propriedade particular, mas de livre circulação. Você conserva o domínio e a administração, sem exigir autorização individual dos viajantes. Parece-me perfeitamente razoável.
+
+Ele aproxima uma cadeira e se senta diante do mapa de Ed.
+
+— Atualmente, uma caravana comercial pode levar de doze a quatorze dias pelo itinerário que contorna a região montanhosa. Não pela extensão da serra propriamente dita, mas pelos desvios, travessias e condições dos caminhos existentes.
+
+Ed acompanha com o dedo os possíveis corredores entre as montanhas.
+
+— Se encontrarmos uma passagem favorável, com declividade adequada para carroças carregadas, podemos estudar uma redução para seis ou sete dias, talvez menos. Precisamos do levantamento altimétrico para confirmar.
+
+Potencial de redução do tempo de viagem
+
+Caravanas comerciais — estimativa preliminar
+
+Rota atual **12–14 dias**
+
+Nova estrada **6–7 dias**
+
+≈ 50% de redução
+
+Meta condicionada à viabilidade do traçado e às condições de circulação.
+
+O intendente começa a enumerar as possibilidades.
+
+— Mais comerciantes, hospedarias, ferrarias, estábulos, armazéns e oportunidades de trabalho. E nosso povoado passaria a integrar uma rota comercial importante em direção ao porto.
+
+Maela acrescenta:
+
+— Podemos preservar juridicamente a natureza particular da estrada, deixando expresso que a livre circulação não representa transferência do domínio ao Conselho. Apenas devemos distinguir essa nova estrada dos caminhos públicos já existentes.
+
+O intendente olha diretamente para você.
+
+— Eron, se apresentar um projeto viável, eu mesmo defenderei uma proposta de cooperação perante o Conselho. Tenho interesse genuíno em ver essa estrada construída.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência das Três Fontes, Dia 65, 10h12.
+- **NPCs Presentes e Relação:** Ed, Maela e intendente — colaboradores.
+- **Linha de Missão Ativa:** Aquisição dos 2.200 ha restantes e planejamento viário.
+- **Eventos Cruciais Ocorridos:** Definida a intenção de estrada particular de livre circulação, mantendo o domínio privado; intendente manifesta interesse em cooperação.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
+
+Os tempos de viagem foram estabelecidos nesta cena como estimativas do intendente e de Ed. A redução depende do levantamento e não está comprovada. Nenhum direito de fechamento irrestrito, financiamento ou licença de obra foi formalizado. Nenhuma despesa ou rolagem.
