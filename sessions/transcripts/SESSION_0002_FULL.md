@@ -2236,3 +2236,30 @@ Gruner pega uma folha de rascunho e desenha por cima do contorno do peitoral. **
 - **Condições do Jogador** — 39/39 PV, CA atual 17, espaços de magia de 1º círculo 2/2. Nenhum recurso gasto.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1806] JOGADOR
+
+- Por favor pai se puder agradeço e muito
+- E acha melhor arco ou uma besta leve posso fazer um tiro repetitivo e acabar com a recarga e acho que gera mais estranho a bestta
+
+### MESTRE — atualização
+
+— Claro, filho. Sistema, vê o material e o prazo da runa pra meia-armadura dele. Enquanto isso, me mostra o verbete do Tiro Repetitivo.
+
+## [1807] MESTRE
+
+— **Pra ti, eu escolheria a besta leve com Tiro Repetitivo**, filho. E, se tu quis dizer *mais estrago*, dá um pouco mais, sim. Teu arco curto e a besta têm o mesmo alcance, **80/320 pés**. O arco causa **1d6** e a besta **1d8** de dano perfurante. Comparando os dois com o mesmo encanto, dá **um ponto de dano a mais, em média, por acerto**. Teu Ataque Furtivo funciona com qualquer dos dois quando tu cumpre as condições. genui{"citation":{"ref":"turn412497057view1"}}
+
+Gruner acompanha com o dedo o desenho de um virote surgindo na guia. — A parte boa pra ti é esta. Se a besta estiver vazia, o encanto cria o virote na hora do disparo. **Tiro Repetitivo** exige sintonização, dá **+1 para acertar e no dano** dos ataques à distância e permite ignorar a propriedade **Recarga**. Tu ainda usa as duas mãos pra disparar e, com teu treino atual, faz **um disparo com a ação Atacar**. O encanto também funciona no arco, mas a besta aproveita os três benefícios. Como Artífice 2, tu já pode escolher esse plano. genui{"citation":{"refs":["turn412497057view0","turn378636646search0","turn412497057view1"]}}
+
+A voz do Sistema vem da mesa de consulta. — **Estimativa para a runa de desvio na meia-armadura de mithral: cinco dias de trabalho conjunto do Saber e da Oficina.** Um fio de prata para a inscrição, pó de cristal rúnico e uma lâmina fina de mithral para o ensaio. Há material em estoque, avaliado em **200 PO**, com **desembolso de 0 PO**. Podemos fazer o ensaio nos primeiros quatro dias. Precisaremos da tua meia-armadura apenas no quinto, para gravar e testar a peça definitiva. — Gruner sorri. — Gostei dessa parte. Tu pode continuar usando tua armadura enquanto a gente descobre se a runa merece ir nela.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Baraz-Khaz, arquivo de encantamentos, tarde do dia 78.
+- **NPCs Presentes e Relação** — Gruner, pai adotivo e parceiro de forja. Sistema do Salão, aliado.
+- **Linha de Missão Ativa** — Avaliar a runa de desvio e escolher a arma de disparo.
+- **Eventos Cruciais Ocorridos** — Orçamento do projeto próprio da campanha concluído. Gruner recomenda a besta leve com Tiro Repetitivo. A fabricação da runa e a escolha do plano aguardam tua decisão.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Armadura equipada, materiais em estoque e nenhum gasto.
+
+**GitHub** — Commit confirmado na sessão 0002.

@@ -1324,3 +1324,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 78, tarde. Consulta sobre cimitarra Língua de Fogo, arco +1, adaga de veneno, meia-armadura +1 e luvas de apanhar projéteis. Prioridade é proteção geral e contra flechas e virotes. Nenhuma encomenda ou alteração.
 
 - Dia 78, tarde. Eron confirma cimitarra e adaga simultâneas e descarta luvas. Gruner propõe projeto homebrew de desvio (+2 CA contra ataques à distância com armas; CA19 situacional). Rascunho pendente de aprovação; nenhuma alteração ou gasto.
+
+- Dia 78, tarde. Orçamento homebrew runa de desvio: 5 dias, 200 PO em estoque, 0 desembolso, peça necessária no quinto dia; produção não autorizada. Gruner recomenda besta leve com Tiro Repetitivo, plano não escolhido.
