@@ -6010,3 +6010,15 @@ day76_family_encounter:
   dice_rolled: true
   dice_source: "jogador; sem Python"
   last_saved_turn: 1691
+
+
+day76_family_reunion:
+  time: "Dia76 11h41"
+  scene: "Estrada comercial de Valdreon"
+  present: ["Gruner", "Nikka", "Brakka", "Thaelion Vento-Cinzento", "três irmãos", "condutores", "quatro guardas", "Breu"]
+  activity: "Eron saúda Gruner; Gruner manda parar carroça, desce e abre os braços. Nikka, Brakka, Thaelion e três irmãos reagem à chegada. Comitiva parada; abraço, desmontagem e destino seguinte ainda não decididos por Eron. Reações e posicionamento adjudicados. Sem despesa, XP ou rolagem."
+  family_transport: {passengers: 7, carts: 2, guards: 4, reunion: true, arrived_at_tres_fontes: false}
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1693
