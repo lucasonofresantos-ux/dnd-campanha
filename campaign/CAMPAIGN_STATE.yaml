@@ -6398,3 +6398,16 @@ day78_family_initial_projects:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1761
+
+
+day78_equipment_projects_discussion:
+  time: "Dia78 06h12"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  activity: "Eron sugere que Gruner faça ferramentas também para ele, menciona meia-armadura de mithral e interesse em Manto Élfico. Gruner propõe estudar adequação dos metais a cada ferramenta. Sistema confirma meia-armadura concluída e disponível em Khaz-Vardun, ainda não retirada ou equipada; projeto do Manto Élfico localizado em Baraz-Khaz, não encaminhado à Oficina, requisitos a consultar. Thaelion comenta utilidade do manto. Gruner propõe ir à Oficina após o café. Nenhuma fabricação nova iniciada, retirada de material, rolagem ou despesa."
+  mithral_half_plate: "Concluída; aguardando retirada em Khaz-Vardun"
+  cloak_of_elvenkind: "Projeto localizado em Baraz-Khaz; fabricação não iniciada"
+  tools: "Proposta de conjuntos para Gruner e Eron; requisitos e materiais ainda não definidos"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1763
