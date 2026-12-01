@@ -4469,3 +4469,40 @@ day56_survey_fourth_workday:
   roll_verification: "Seis expressões executadas via container.exec Python; git hash-object d35af70119bf684ea055619bb10678a1c4b03bbb conferido; totais 23,27,20."
   last_saved_turn: 1533
   transcription_commit: "05d821ea2c8d4edda7114fe09c6964a4d86eb093"
+
+day58_survey_sixth_workday_external_decision:
+  time: "17h40"
+  scene: "Estalagem de Alda"
+  present: ["Ed Harren", "Garrick — guarda", "Alda Tress", "quatro auxiliares"]
+  activity: "Continuidade Dias57–58, refeições a cada três horas desde 05h30; descanso longo até 05h00 em ambos os dias. Dia57 quatro falhas (13,11,14,10) e sucessos 26,27,25; Dia58 sucessos 26,27,19. Vinte expressões realmente executadas via container.exec Python, hash Git conferido; quatro falhas consumiram 2h adicionais Dia57. Resposta externa recebida Dia58: posse provisória por 120 dias sobre terras públicas disponíveis, reserva administrativa e levantamento autorizados, direitos anteriores ressalvados. Consulta mineral: nenhuma lavra vigente identificada na área preliminar consultada; um requerimento de prospecção de ferro do Dia47 ainda não deferido, confrontação espacial pendente. Nenhuma nova concessão mineral. Escolta esgotada, nova prorrogação pendente."
+  day55_new_perimeter_m_preliminary: 2400
+  day56_new_perimeter_m_preliminary: 3600
+  day57_new_perimeter_m_preliminary: 2200
+  day58_new_perimeter_m_preliminary: 3900
+  day55_58_new_perimeter_m_preliminary: 12100
+  council_status: "Posse provisória e levantamento nas duas jurisdições deferidos, reserva administrativa, direitos anteriores ressalvados; aquisição definitiva, perímetro total, área e direitos minerais pendentes."
+  external_prospecting_request: {mineral: "ferro", filed_day: 47, status: "pendente", boundary_overlap: "a verificar"}
+  personal_money: {gold: 27, silver: 4, copper: 0}
+  personal_pending_bill_cp: 750
+  territorial_cash_gp: 164
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  alda_team_credit_gp: 30
+  alda_team_credit_reconciliation_pending: true
+  escort_daily_gp: 2
+  escort_prepaid_gp: 12
+  escort_paid_days: 6
+  escort_days_used: 6
+  escort_extension_pending: true
+  ed_contract_balance_gp: 0
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  last_long_rest_end: "Dia58 05h00"
+  xp_provisional: 3950
+  combat: false
+  dice_rolled: true
+  roll_verification: "Vinte expressões executadas via container.exec Python, hash Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado."
+  audit_correction: "Turno1533: seis expressões sem execução comprovada; certificação inválida; narrativa preservada."
+  last_saved_turn: 1535
+  transcription_commit: "f8b1100f2a434e52d38d5478e01002a3b90c1fb5"
