@@ -1296,3 +1296,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78, 06h35: Eron acompanha Gruner até Khaz-Vardun e examina a meia-armadura de mithral concluída. Gruner aprova acabamento e propõe prova. Armadura ainda na bancada, não equipada nem incorporada ao inventário. Sem rolagem ou despesa. Turnos1774–1775.
 
 - Dia78, 06h42: Eron recebe e veste meia-armadura de mithral com auxílio de Gruner. CA16→17, Furtividade+9 sem desvantagem. Armadura de couro permanece em posse, desequipada. Sem rolagem ou despesa. Turnos1776–1777.
+
+- Dia78, 06h43: Eron comenta leveza da meia-armadura; Gruner manifesta interesse pelo beneficiamento do mithral e sugere futura rapieira. Nenhum projeto autorizado, rolagem ou despesa. Turnos1778–1779.
