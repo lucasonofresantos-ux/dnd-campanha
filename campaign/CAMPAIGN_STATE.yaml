@@ -5575,3 +5575,32 @@ day69_ribeira_alta_council_approval:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1647
+
+
+day69_ribeira_alta_title_definitive:
+  time: "Dia69 15h30"
+  scene: "Intendência de Ribeira Alta"
+  present: ["Alaric Dorn", "Helena Voss"]
+  activity: "Eron aperta a mão de Alaric e quita integralmente 2770PO do caixa territorial. Tesoureiro confere moedas e assina quitação. Helena registra título definitivo da parcela de 2200ha às 15h30; Alaric assina e entrega o documento. Ordena arquivamento do pedido de Baldren e remessa de cópia autenticada às Três Fontes, execução dessas duas ordens ainda não confirmada. Direitos de passagem e concessão de ferro preexistente nas Três Fontes preservados. Aquisição dos 4500ha requeridos concluída. Levantamento interno e projeto de estrada permanecem como próximos objetivos, sem aprovação de obras."
+  title_definitive: true
+  title_delivered: true
+  surface_ha_ribeira_alta: 2200
+  surface_ha_tres_fontes: 2300
+  definitive_area_total_ha: 4500
+  definitive_area_total_km2: 45
+  ribeira_alta_total_paid_gp: 2770
+  combined_acquisition_cost_gp: 5595
+  outstanding_acquisition_gp: 0
+  territorial_cash_gp: 1737.5
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  gold_bars_in_possession: 4
+  gold_bars_consigned_last_known: 24
+  tres_fontes_administrative_credit_gp: 345
+  competing_request_status: "arquivamento ordenado, efetivação não confirmada"
+  title_copy_dispatch_status: "ordenado, remessa não confirmada"
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1649
