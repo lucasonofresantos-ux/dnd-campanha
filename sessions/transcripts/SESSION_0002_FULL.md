@@ -18922,3 +18922,42 @@ O intendente cruza as mãos sobre a mesa e aguarda sua manifestação.
 - **Caixa territorial:** 4.510 PO.
 
 Alaric Dorn é um NPC original introduzido nesta cena. Nenhum deferimento, avaliação financeira, pagamento ou rolagem.
+
+
+## [1630] JOGADOR
+
+- Primeiramente venho reintersr que segui os procedimentos legais incluindo a posse provisória e o pedido de demarcação, e que como já adquirir a outra parte e tenho aqui o título de aquisição da área (coloco o título sobre a mesa), possuo o direito e preferência de continuidade de propriedade e também tenho a intenção de abrir uma estrada do Ribeira alta até o três fontes, se a altimetria e a topografia comportar, será uma estrada público privada
+
+## [1631] MESTRE
+
+### Dia 68 — 10h05 | Gabinete da Intendência de Ribeira Alta
+
+Alaric examina o título, confere o selo das Três Fontes e compara a planta anexa com os documentos de seu processo.
+
+— Está correto, senhor River. Nossa própria administração concedeu a posse provisória, a reserva administrativa e a autorização de levantamento. Agora, com o domínio definitivo dos 2.300 hectares do outro lado, seu argumento de continuidade territorial ganha força considerável.
+
+— Temos, entretanto, aquele requerimento de prospecção de ferro, protocolado no Dia 47, que se sobrepõe a 60 hectares da área pretendida. Ele é anterior à sua reserva, mas não constitui, por si só, uma concessão mineral definitiva. Precisamos decidir sua prioridade.
+
+Ao ouvir sobre a estrada, Alaric se levanta e aproxima-se do mapa na parede.
+
+— Uma ligação direta com as Três Fontes nos daria um caminho mais curto em direção ao porto. Se o terreno permitir, isso interessa bastante ao nosso comércio. Entendo que pretende conservar a propriedade particular da estrada, permitindo a circulação pública.
+
+Ele se volta para Helena.
+
+— Inclua essa intenção no parecer. Quero que o Conselho aprecie conjuntamente a continuidade territorial, a preferência administrativa e a questão mineral. Podemos incluir a matéria na reunião de amanhã, às 14 horas.
+
+Alaric retorna à mesa.
+
+— Diga-me, senhor River: pretende financiar essa estrada com recursos próprios ou tem interesse em discutir uma cooperação entre os dois condados?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Gabinete da Intendência de Ribeira Alta, Dia 68, 10h05.
+- **NPCs Presentes e Relação:** Alaric Dorn — intendente, receptivo; Helena Voss — escrivã.
+- **Linha de Missão Ativa:** Aquisição definitiva dos 2.200 hectares e direitos minerais disponíveis.
+- **Eventos Cruciais Ocorridos:** Título das Três Fontes apresentado e conferido; argumento de continuidade territorial reconhecido; reunião do Conselho prevista para o Dia 69, às 14h.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.510 PO.
+
+A reunião foi definida nesta cena pelo Mestre. A preferência definitiva, a avaliação mínima e a resolução da sobreposição de 60 hectares continuam pendentes. Nenhuma despesa ou rolagem.

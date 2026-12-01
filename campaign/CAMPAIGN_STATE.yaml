@@ -5402,3 +5402,20 @@ day68_ribeira_alta_audience:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1629
+
+
+day68_ribeira_alta_title_and_road_argument:
+  time: "10h05"
+  scene: "Gabinete da Intendência de Ribeira Alta"
+  present: ["Alaric Dorn", "Helena Voss"]
+  activity: "Eron apresenta título local e invoca continuidade, posse provisória e demarcação, propõe estrada particular de circulação pública condicionada à topografia. Alaric confere selo e planta, confirma posse provisória, reserva e levantamento externos anteriormente autorizados. Reconhece força do argumento sem deferir prioridade; ressalva requerimento de prospecção do Dia47 anterior à reserva, sobreposição de 60ha e ausência de concessão definitiva. Ordena inclusão no parecer e prevê reunião Dia69 14h; pergunta financiamento próprio ou cooperação."
+  council_hearing_planned: "Dia69 14h00"
+  external_request_status: "em análise; preferência, avaliação e impugnação pendentes"
+  territorial_cash_gp: 4510
+  personal_money: {gold: 1, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1631
