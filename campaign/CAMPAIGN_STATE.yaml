@@ -5386,3 +5386,19 @@ day68_ribeira_alta_protocol_check:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1627
+
+
+day68_ribeira_alta_audience:
+  time: "09h50"
+  scene: "Gabinete da Intendência de Ribeira Alta"
+  present: ["Alaric Dorn — intendente", "Helena Voss — escrivã"]
+  activity: "Eron solicita audiência; Helena consulta o intendente e o conduz ao gabinete. Alaric Dorn recebe Eron, abre processo e menciona extensão territorial, direitos minerais e pedido concorrente de prospecção. Aguarda manifestação de Eron antes de encaminhamento ao Conselho. Nenhuma decisão ou avaliação."
+  external_request_status: "em análise"
+  territorial_cash_gp: 4510
+  personal_money: {gold: 1, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1629

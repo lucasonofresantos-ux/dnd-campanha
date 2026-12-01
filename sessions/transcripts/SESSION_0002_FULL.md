@@ -18889,3 +18889,36 @@ Ela coloca um marcador entre as páginas.
 - **Caixa territorial:** 4.510 PO.
 
 Ribeira Alta e a escrivã Helena são elementos originais da campanha, nomeados nesta cena. Nenhuma despesa ou rolagem.
+
+
+## [1628] JOGADOR
+
+- Gostaria de uma audiência com ele
+
+## [1629] MESTRE
+
+### Dia 68 — 09h50 | Gabinete da Intendência de Ribeira Alta
+
+— Certamente, senhor River. Aguarde um instante.
+
+Helena recolhe a pasta do seu processo e sobe as escadas. Cerca de quinze minutos depois, retorna e o conduz ao gabinete. Atrás de uma ampla mesa de carvalho está um homem de aproximadamente cinquenta anos, de cabelos grisalhos nas têmporas. Um mapa do condado ocupa boa parte da parede.
+
+— Bom dia, senhor River. Sou **Alaric Dorn**, intendente de Ribeira Alta. Recebemos notícias das Três Fontes sobre a aquisição da serra. Confesso que não esperava sua presença pessoalmente.
+
+Ele indica uma cadeira diante da mesa e abre a pasta.
+
+— Seu requerimento envolve uma extensão considerável de terras e direitos minerais, inclusive uma área sobre a qual existe outro pedido de prospecção. Gostaria de ouvir suas considerações antes de encaminharmos a matéria ao Conselho.
+
+O intendente cruza as mãos sobre a mesa e aguarda sua manifestação.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Gabinete da Intendência de Ribeira Alta, Dia 68, 09h50.
+- **NPCs Presentes e Relação:** Alaric Dorn — intendente, primeiro contato; Helena Voss — escrivã.
+- **Linha de Missão Ativa:** Aquisição definitiva dos 2.200 hectares e direitos minerais disponíveis.
+- **Eventos Cruciais Ocorridos:** Audiência concedida; processo aberto diante do intendente.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.510 PO.
+
+Alaric Dorn é um NPC original introduzido nesta cena. Nenhum deferimento, avaliação financeira, pagamento ou rolagem.
