@@ -17338,3 +17338,47 @@ Os dois aguardam suas instruções. Nenhum requerimento foi assinado ou protocol
 - Caixa territorial: 145 PO e quatro barras de ouro.
 
 A rolagem foi informada pelo jogador, sem execução Python. O teste não garante deferimento administrativo. As medidas são possibilidades identificadas, não alterações já autorizadas; a cópia integral e a situação atual do requerimento concorrente permanecem pendentes.
+
+## [1552] JOGADOR — 2026-11-30
+
+- Ótimo vamos anexar este e protocolar as 8 nos dois o do conselho daqui vou ter a decisão ainda hoje, e o de lá não vai pode correr outro na frente com este protocolado hoje e se correr vão ter que voltar atrás pela nossa prioridade
+
+## [1553] MESTRE — 2026-11-30
+
+### Dia 64 — 08h00 | Intendência das Três Fontes
+
+Ed conclui a planta da sobreposição enquanto Maela incorpora as fundamentações adicionais. Você assina os requerimentos, e os três chegam à Intendência no momento da abertura.
+
+Maela registra os pedidos e carimba as vias de recibo.
+
+| Documento | Situação às 08h00 |
+|---|---|
+| Aquisição definitiva — jurisdição local | Protocolado |
+| Direitos integrais disponíveis sobre o subsolo — jurisdição local | Protocolado |
+| Aquisição definitiva e direitos minerais — jurisdição vizinha | Registrados para remessa oficial |
+| Impugnação da prospecção concorrente | Anexada à remessa externa |
+| Avaliação mínima e reconhecimento da preferência | Requeridos |
+
+A remessa externa sai às 08h00, com pedido de confirmação da recepção e da data efetiva do protocolo na jurisdição competente.
+
+— A reserva continua vigente — explica Maela. — Uma concessão incompatível, concedida em desrespeito a ela, poderá ser impugnada. Pedi também que decidam expressamente sobre a preferência antes de deferir o requerimento concorrente. Isso não significa que toda decisão contrária seja automaticamente anulada.
+
+O intendente examina a documentação, detendo-se nos mapas de Ed.
+
+— Excelente trabalho. Vou incluir os pedidos locais na reunião do Conselho de hoje, às quatorze horas. Pretendo obter uma deliberação ainda hoje, desde que não surjam exigências.
+
+Ele devolve sua via do protocolo.
+
+— Quanto ao outro lado, solicitei a certidão atualizada e a cópia integral do processo de prospecção. Assim que responderem, saberemos exatamente em que situação ele se encontra.
+
+São 08h15. A documentação está encaminhada e você tem a manhã livre até a reunião.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Intendência das Três Fontes, Dia 64, 08h15.
+- NPCs Presentes e Relação: Ed, Maela e intendente — colaboradores.
+- Linha de Missão Ativa: Aquisição definitiva da superfície e direitos integrais disponíveis sobre o subsolo.
+- Eventos Cruciais Ocorridos: Pedidos locais protocolados às 08h; remessa externa registrada e despachada às 08h; reunião local marcada para 14h.
+- Condições do Jogador: 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- Caixa territorial: 145 PO e quatro barras de ouro | Crédito administrativo: 470 PO.
+
+A data efetiva do protocolo externo, a situação atual do concorrente, a preferência definitiva, o preço e as decisões ainda não foram confirmados. A reunião às 14h foi definida pelo Mestre, sem garantia de deferimento. Nenhuma cobrança ou rolagem nova.
