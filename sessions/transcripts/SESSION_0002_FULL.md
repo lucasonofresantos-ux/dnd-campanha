@@ -1665,3 +1665,27 @@ Gruner olha para você.
 
 *O relatório distingue pendências de emergências; ausência de confirmação do fechamento não significa que a entrada esteja aberta. Nenhuma nova ordem executada, rolagem ou despesa.*
 
+
+## [1772] JOGADOR
+
+- mas a porta esta fechada correto? isso seus sensores pegam
+
+## [1773] MESTRE
+
+### Dia 78 — 06h21 | Refeitório do Salão dos Seis Caminhos
+
+— Correto, Guardião. Acabo de consultar diretamente os sensores da entrada original do Veyra.
+
+— Porta fechada, selamento rúnico ativo e camuflagem operacional. Nenhuma presença humanoide detectada nas imediações cobertas pelos sensores.
+
+— A pendência era apenas a confirmação no registro administrativo. Está resolvida. Não é necessário deslocar-se até a entrada.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos.
+- **NPCs Presentes e Relação:** Sete familiares e Sistema Central — aliados.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Selamento e camuflagem da entrada original confirmados pelos sensores.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Verificação operacional adjudicada pelo Mestre. Pendência de confirmação encerrada, sem abertura da porta, rolagem ou despesa.*
+
