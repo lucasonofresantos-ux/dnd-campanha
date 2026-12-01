@@ -19393,3 +19393,98 @@ Ele estende a mão, sorrindo.
 - **Área definitiva após quitação e registro:** 4.500 hectares — 45 km².
 
 *Votação e decisão administrativa adjudicadas pelo Mestre com base nos testes anteriores e na documentação apresentada. Nenhuma nova rolagem ou pagamento efetuado.*
+
+
+## [1648] JOGADOR
+
+Pego na mão dele
+
+- Obrigado e aqui o pagamento integral
+
+## [1649] MESTRE
+
+### Dia 69 — 14h20 | Intendência de Ribeira Alta
+
+Alaric aperta firmemente sua mão.
+
+— Uma satisfação fazer negócios com alguém que respeita os procedimentos e honra seus compromissos.
+
+O tesoureiro é chamado para conferir as 2.770 peças de ouro. Após a contagem, ele assina o termo de quitação e o entrega a Helena, que inicia a preparação do registro definitivo.
+
+### Dia 69 — 15h30 | Registro de propriedade
+
+Helena retorna com o documento assinado e selado. Alaric confere o registro pela última vez e entrega o título em suas mãos.
+
+CONSELHO DE RIBEIRA ALTA
+
+Título Definitivo de Propriedade Territorial e Direitos Minerais
+
+**Titular:** Eron River
+
+**Imóvel:** Monte Veyra e cadeia montanhosa adjacente — parcela de Ribeira Alta.
+
+**Área:** 2.200 hectares (22 km²).
+
+**Direitos reconhecidos:**
+- Domínio definitivo da superfície delimitada.
+- Prospecção, extração e exploração dos recursos minerais disponíveis.
+- Uso, administração e proteção da propriedade.
+- Transmissão por herança ou alienação.
+- Preservação dos direitos de passagem e demais direitos anteriormente constituídos.
+
+**Anexos:** Planta territorial e memorial descritivo.
+
+**Valor integral:** 2.770 PO — quitado.
+
+**Registro:** Dia 69, às 15h30.
+
+PROPRIEDADE DEFINITIVA
+
+Assinado por Alaric Dorn e registrado por Helena Voss.
+
+— Helena, arquive o requerimento de prospecção de Baldren Ferraz e encaminhe uma cópia autenticada deste título às Três Fontes — determina Alaric.
+
+— Agora, senhor River, toda a extensão requerida da serra pertence legalmente ao senhor, respeitados os direitos preexistentes. Espero receber notícias daquele projeto de estrada.
+
+## Patrimônio territorial de Eron River
+
+Área total adquirida
+
+4.500 ha
+
+45 km²
+
+Investimento na aquisição
+
+5.595 PO
+
+Integralmente quitado
+
+Três Fontes — 2.300 ha
+Ribeira Alta — 2.200 ha
+
+51,11%
+48,89%
+
+**100% da área requerida adquirida**
+
+| Recursos restantes | Quantidade |
+|---|---:|
+| Caixa territorial | 1.737 PO e 5 PP |
+| Dinheiro pessoal | 9 PP e 8 PC |
+| Barras de ouro em posse | 4 |
+| Barras consignadas com Harlan | 24 |
+| Crédito administrativo nas Três Fontes | 345 PO |
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência de Ribeira Alta.
+- **NPCs Presentes e Relação:** Alaric Dorn e Helena Voss — favoráveis.
+- **Linha de Missão Ativa:** Levantamento interno detalhado e planejamento da propriedade.
+- **Eventos Cruciais Ocorridos:** Aquisição territorial concluída; título definitivo entregue; arquivamento do requerimento concorrente ordenado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Horário:** Dia 69, 15h30.
+
+*Horário de emissão definido pelo Mestre. A concessão de ferro preexistente nas Três Fontes e os direitos de passagem constituídos permanecem preservados. Nenhuma nova rolagem.*
