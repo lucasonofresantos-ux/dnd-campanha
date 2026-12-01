@@ -16771,3 +16771,37 @@ Ainda não chegou resposta da outra jurisdição.
 - **Escolta:** 3/3 dias pagos cumpridos; prorrogação pendente.
 
 Nenhum pagamento novo. Despesas da equipe a conciliar. O fechamento da rede de apoio não equivale ao fechamento integral do perímetro. Não foram calculados valores de área ou erro de fechamento. Horários e avanço de campo adjudicados pelo Mestre.
+
+GitHub sincronizado. Transcrição, estado, cronologia, ficha e registro de rolagens atualizados, com cinco commits confirmados.
+
+## [1528] JOGADOR
+
+- Ah isso é interessante, e cara que demora da resposta da outra jurisdição, acho que ainda temos muito a percorrer amanhã, fizemos quantos metros de perímetro hoje?
+
+## [1529] MESTRE
+
+### Dia 55 — 17h38 | Estalagem de Alda
+
+Ed consulta a caderneta e soma as distâncias anotadas.
+
+— Hoje avançamos aproximadamente 2.400 metros de perímetro externo. Além disso, medimos cerca de 1.800 metros de linhas de apoio e amarração para fechar o circuito. Essas últimas não entram no comprimento do perímetro.
+
+Ele aponta para os trechos ainda sem medição no mapa.
+
+— Amanhã podemos avançar mais. Agora que temos a rede de apoio fechada, não precisaremos gastar tanto tempo estabelecendo referências. Quanto à outra jurisdição, o expediente saiu anteontem. Ainda nem recebemos confirmação de entrega. Amanhã podemos cobrar uma atualização da Maela.
+
+Garrick continua aguardando sua decisão sobre a prorrogação da escolta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Dia 55, 17h38.
+- **NPCs Presentes e Relação:** Ed, Garrick, Alda e auxiliares.
+- **Linha de Missão Ativa:** Levantamento e aquisição da serra.
+- **Eventos Cruciais Ocorridos:** Relatório preliminar de 2.400 m de perímetro novo e 1.800 m de linhas de apoio no terceiro dia.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+
+As distâncias são valores narrativos preliminares estabelecidos nesta interação; não representam cálculos a partir de uma caderneta real. Nenhuma rolagem, despesa ou alteração de XP. A área e a extensão total continuam pendentes.
+
+**Auditoria:** as seis expressões do turno 1527 também não tiveram execução Python comprovada, apesar da afirmação anterior. Registro a correção sem alterar os acontecimentos já narrados.
