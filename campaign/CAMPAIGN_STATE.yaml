@@ -6506,3 +6506,13 @@ day78_elven_cloak_project_review:
   ac: 17
   spell_slots_level_1: "2/2"
   last_saved_turn: 1781
+
+
+day78_elven_cloak_material_check:
+  time: "Dia78 07h05"
+  scene: "Biblioteca de Baraz-Khaz"
+  activity: "Sistema consulta estoques e confirma disponibilidade suficiente de tecido, fios, pigmentos, reagentes e componentes de encantamento, estação operacional e dois construtos qualificados. Disponibilidade adjudicada, quantidades físicas exatas não aferidas. Materiais equivalentes a 200 PO serão consumidos se fabricação autorizada; desembolso previsto zero PO, prazo cinco dias de trabalho. Fabricação ainda não autorizada nem iniciada. Nenhum material consumido, moeda gasta ou rolagem."
+  hp: 39
+  ac: 17
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1783
