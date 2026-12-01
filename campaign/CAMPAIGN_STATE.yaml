@@ -4915,3 +4915,24 @@ day65_return_to_intendencia:
   dice_rolled: false
   last_saved_turn: 1579
   transcription_commit: "6df3c5aa49101b2ca61893093d80a7d3f66a52ba"
+
+
+day65_local_payment_audience:
+  time: "09h07"
+  scene: "Gabinete da Intendência das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "Intendente", "Tesoureiro"]
+  activity: "Eron manifesta intenção de quitar dentro do prazo. Maela o conduz com Ed ao gabinete. Tesoureiro confere avaliação e prepara recebimento de 2700 PO; aguarda entrega. Nenhum pagamento ou título expedido."
+  territorial_cash_gp: 7355
+  territorial_cash_reserved_local_gp: 2700
+  territorial_cash_free_gp: 4655
+  valuation_local_due_gp: 2700
+  area_local_ha: 2300
+  payment_deadline: "Dia80"
+  administrative_credit_gp: 345
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1581
+  transcription_commit: "ce1cff4b6cf49debb5a1c991f41f1f29e5e871d7"
