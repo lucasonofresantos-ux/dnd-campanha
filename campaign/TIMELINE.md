@@ -1215,3 +1215,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia76, 11h41: Eron saúda Gruner; carroça para, Gruner desce e abre os braços. Nikka, Brakka, Thaelion e três irmãos reagem à chegada. Reencontro dos sete familiares, comitiva parada. Desmontagem e abraço de Eron ainda não realizados. Sem rolagem ou despesa. Turnos1692–1693.
 
 - Dia76, 11h45: Eron abraça seus sete familiares; Nikka relata viagem cansativa sem doenças, Brakka elogia organização, Gruner confirma ferramentas e pergunta o que Eron encontrou. Comitiva parada, nenhuma revelação sobre Thûn-Khazad, despesa ou rolagem. Turnos1694–1695.
+
+- Dia76, 12h00: Eron mantém surpresa e oferece Bolsa Porta-Tudo; Gruner transfere cerca de 70kg de ferramentas compactas em custódia, mantendo propriedade. Capacidade estimada compatível, carga total não aferida; caixas e demais bagagens permanecem. Brakka estima chegada hoje se estrada permitir; Nikka pergunta alojamento. Sem despesa ou rolagem. Turnos1696–1697.
