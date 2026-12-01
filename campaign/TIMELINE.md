@@ -1258,3 +1258,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 16h15: Eron comenta aquisição quitada do Veyra, perspectiva de patrimônio de 1 milhão PO e risco de desvalorização dos metais; Brakka recebe mais chá, propõe diversificação de mercados, remessas graduais e produtos acabados, deseja estudar comércio antes de primeira carga. Platina explorável ainda não confirmada. Sem novas ordens comerciais, gasto ou rolagem. Turnos1736–1737.
 
 - Dia77, 16h17: Família discute autossuficiência dos Seis Caminhos e possibilidade de negociar sem necessidade de vender; Sistema ressalva limites não certificados. Brakka pergunta sobre planos pessoais de Eron. Sem nova ordem, despesa ou rolagem. Turnos1738–1739.
+
+- Dia77, 16h20: Eron expõe receios sobre a segurança e o futuro dos Seis Caminhos; familiares discutem sigilo, liberdade e responsabilidade compartilhada. Sistema ressalva superioridade militar não demonstrada e ausência de reconhecimento externo de soberania. Nenhuma mudança de governo, abertura, nova ordem, despesa ou rolagem. Turnos1740–1741.
