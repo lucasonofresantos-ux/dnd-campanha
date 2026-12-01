@@ -4742,3 +4742,16 @@ day64_celebration_at_alda:
   dice_rolled: false
   last_saved_turn: 1561
   transcription_commit: "e14091d3326fa9dd9c7cb587e19773185a8a8512"
+
+day64_detailed_survey_reminder:
+  time: "16h05"
+  scene: "Estalagem de Alda"
+  activity: "Eron lembra Ed do levantamento interno detalhado e promete gratificação futura; Ed reafirma etapa contratada, relevo, hidrografia, caminhos, afloramentos e construções vinculados à rede de referência. Celebração continua com jarra existente. Sem gasto, rolagem, nova decisão ou início do levantamento interno."
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  personal_money: {gold: 25, silver: 9, copper: 0}
+  personal_pending_bill_cp: 1702
+  hp: 39
+  dice_rolled: false
+  last_saved_turn: 1563
+  transcription_commit: "c6cd0802b9fc793a8bb6059277e4cfa7ad1e9ea8"
