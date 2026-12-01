@@ -19002,3 +19002,70 @@ Alaric aponta para o documento.
 - **Caixa territorial:** 4.510 PO.
 
 Baldren Ferraz é um NPC original nomeado nesta cena. A prioridade entre os requerimentos permanece pendente de decisão. Nenhuma despesa ou rolagem.
+
+
+## [1634] JOGADOR
+
+- Não não é necessário...
+
+20 para história ou inteligência na questão de leis e melhores o diálogo a seguir e 19 para persuasão
+
+- Pela lei do reino, se existe um conflito como este a primeira questão é quem seguiu os devidos procedimentos, posse provisória e permissão para levantamento, depois continuidade e só se nenhum destes for atendido entra em questão a data do pedido caso contrário o pedido que seguiu os requerimento desde que tenha requerido o direito a superfície e aquisição de todos os direitos deve ser tratado como preferêncial e prioritario e o outro deve ser arquivado e só retomado se o requerente que seguiu os demais procedimentos não cumprir com o pagamento sobre multa de 1000 PO e o requerimento de ferro nesse caso não deve nem ser considerado no valor então no meu caso permanece o valor mínimo
+
+## [1635] MESTRE
+
+### Dia 68 — 10h15 | Intendência de Ribeira Alta
+
+**Inteligência — Conhecimento das leis**
+1d20 + 4 → 20 + 4 = **24**
+Sucesso
+
+**Persuasão**
+1d20 + 4 → 19 + 4 = **23**
+Sucesso
+
+**Eron River:**
+
+— Não, não será necessário. Pela legislação territorial e mineral, diante de um conflito entre requerimentos, deve-se observar primeiramente o cumprimento dos procedimentos administrativos: a obtenção da posse provisória, a autorização para levantamento e, posteriormente, o direito de preferência decorrente da continuidade territorial. Somente na ausência desses critérios deverá prevalecer a ordem cronológica dos protocolos.
+
+— Tendo eu cumprido esses requisitos e solicitado expressamente a aquisição da superfície e da integralidade dos direitos minerais disponíveis, meu requerimento deve receber tratamento preferencial e prioritário. O pedido concorrente deverá ser arquivado, ressalvada a possibilidade de reativação caso eu deixe de cumprir minhas obrigações, inclusive o pagamento dentro do prazo legal, observada a multa de mil peças de ouro, se aplicável.
+
+— Ademais, um mero requerimento de prospecção de ferro não constitui direito mineral adquirido, tampouco justifica a majoração do preço da propriedade. Portanto, reivindico a manutenção da faixa mínima de avaliação, nos mesmos termos reconhecidos pelas Três Fontes.
+
+Alaric permanece em silêncio por alguns instantes, folheando o processo. Em seguida, pede a Helena que lhe traga o compêndio de disposições territoriais.
+
+— Helena, veja a seção referente à concorrência entre requerimentos ainda não deferidos.
+
+A escrivã localiza a passagem e entrega o livro ao intendente. Alaric lê atentamente, compara as datas e recosta-se na cadeira.
+
+— Sua interpretação quanto à preferência é bem fundamentada, senhor River. Baldren possui anterioridade de protocolo, mas o senhor possui reserva territorial, levantamento autorizado e continuidade de domínio. São fundamentos administrativos consideravelmente mais fortes.
+
+Ele pega a pena.
+
+— Encaminharei ao Conselho um parecer favorável à sua preferência, ao arquivamento do requerimento concorrente após a consolidação da aquisição e à aplicação da faixa mínima de avaliação. Não vejo fundamento para cobrar um adicional pela mera existência daquele pedido de prospecção.
+
+— Quanto à multa de mil peças de ouro, Helena deverá verificar a disposição específica antes de incluí-la no parecer. Não pretendo fundamentar nossa decisão em uma penalidade cuja aplicação ainda não confirmamos.
+
+Alaric assina o parecer e entrega o documento à escrivã.
+
+— Helena, solicite também à Fazenda uma avaliação preliminar pelos valores mínimos. Quero que amanhã o Conselho tenha todos os elementos necessários para decidir. Senhor River, se não houver impedimento jurídico adicional, pretendo recomendar o deferimento integral do seu requerimento.
+
+Ele estende a mão.
+
+— Devo dizer que o senhor veio muito bem preparado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Intendência de Ribeira Alta, Dia 68, 10h25.
+- **NPCs Presentes e Relação:** Alaric Dorn — favorável à aquisição; Helena Voss — escrivã, cooperativa.
+- **Linha de Missão Ativa:** Aquisição dos 2.200 hectares restantes do Veyra e da serra.
+- **Eventos Cruciais Ocorridos:** Parecer favorável assinado; avaliação mínima recomendada; arquivamento do pedido concorrente recomendado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Caixa territorial:** 4.510 PO.
+- **Propriedade definitiva atual:** 2.300 hectares.
+- **Área total pretendida:** 4.500 hectares.
+- **Próxima reunião do Conselho:** Dia 69, às 14h.
+
+*Os dados foram informados pelo jogador e interpretados como resultados naturais. A multa de 1.000 PO não estava confirmada nos registros consultados. A decisão definitiva permanece pendente.*
