@@ -6281,3 +6281,13 @@ day77_family_self_sufficiency_discussion:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1739
+
+
+day77_family_security_and_future:
+  time: "Dia77 16h20"
+  scene: "Thoradin, Porto"
+  activity: "Eron declara prioridade de preservação, temor de apropriação externa e necessidade de decidir o futuro. Brakka destaca valor estratégico dos Caminhos e risco à autoridade pessoal do Guardião; Gruner defende responsabilidade compartilhada, Thaelion sigilo e Nikka liberdade familiar. Sistema distingue capacidade estratégica de superioridade militar não demonstrada e propriedade legal da serra de reconhecimento de soberania. Brakka propõe decidir organização futura e acesso ao segredo antes de abertura. Reações adjudicadas; nenhuma nova ordem, declaração externa, alteração de governo, rolagem ou despesa."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1741
