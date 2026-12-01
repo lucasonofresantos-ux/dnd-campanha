@@ -40,3 +40,62 @@ Pode informar os três resultados naturais ou autorizar que eu role. A Furtivida
 
 *Entrega e distribuição das bagagens adjudicadas pelo Mestre; peso exato não aferido. Adiantamento de 46 PO efetivado por Harlan, sem débito no caixa de Eron; eventuais extras da festa e do estábulo a conciliar. Testes pendentes; chegada à porta ainda não resolvida.*
 
+
+## [1708] JOGADOR
+
+Furtividade 20 
+Sobrevivência 19
+Percepção 18
+
+## [1709] MESTRE
+
+### Dia 77 — 03h00 a 06h40 | Monte Veyra
+
+**Testes de Eron:**
+- Furtividade: 20 natural + 9 = **29**.
+- Sobrevivência: 19 + 5 = **24**.
+- Percepção: 18 + 7 = **25**.
+
+**Furtividade dos familiares — dados rolados pelo Mestre em Python:**
+
+| Familiar | D20 + modificador | Total |
+|---|---:|---:|
+| Gruner | 13 + 0 | 13 |
+| Nikka | 1 + 2 | 3 |
+| Brakka | 6 + 2 | 8 |
+| Thaelion | 9 + 5 | 14 |
+| Irmão 1 | 6 + 2 | 8 |
+| Irmão 2 | 12 + 2 | 14 |
+| Irmão 3 | 11 + 2 | 13 |
+
+**Teste coletivo: sucesso.** Cinco dos oito integrantes passam.
+
+Você conduz a família por terrenos firmes, evitando os caminhos mais expostos. Em alguns trechos, Gruner precisa apoiar-se nas pedras, e os cascos das mulas produzem ruídos que vocês não conseguem eliminar completamente. Thaelion auxilia os demais na travessia. Você não percebe sinais de observadores ou perseguidores.
+
+### Dia 77 — 06h40 | Entrada secreta de Thûn-Khazad
+
+Os primeiros raios do sol iluminam as montanhas e o vale abaixo. A névoa começa a se dissipar entre as árvores. Vocês chegam à saliência rochosa que oculta a entrada, com Breu, as três mulas e todas as bagagens transportadas.
+
+Nikka contempla a paisagem.
+
+— Ah, meu filho... Que lugar lindo!
+
+Gruner observa a parede de pedra, depois olha ao redor.
+
+— Muito bonito, rapaz. Mas onde está a sua casa? Não estou vendo nem uma chaminé!
+
+Brakka e Thaelion aguardam sua explicação, enquanto seus irmãos observam a vista.
+
+**A porta permanece fechada e camuflada. A Marca está em sua posse.**
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada secreta de Thûn-Khazad, Monte Veyra.
+- **NPCs Presentes e Relação:** Sete familiares — aliados; Breu e três mulas.
+- **Linha de Missão Ativa:** Apresentar Thûn-Khazad à família.
+- **Eventos Cruciais Ocorridos:** Subida concluída; nenhum perseguidor percebido; entrada não aberta.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+
+*Modificadores dos familiares e horário de chegada adjudicados pelo Mestre. Sete rolagens dos NPCs executadas com o script do repositório, hash conferido. Resultados de Eron fornecidos pelo jogador. Nenhuma nova despesa.*
+
