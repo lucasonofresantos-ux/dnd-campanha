@@ -1248,3 +1248,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 08h10: Família termina café; Vaeltharion recusa voos comerciais e realiza três voltas individuais tranquilas com irmãos, todos retornam ilesos. Brakka informado de intenção de gerir porto, ainda sem nomeação ou aceite. Gruner pergunta planos. Sem rolagem ou gasto em moedas. Turnos1726–1727.
 
 - Dia77, 08h15: Eron apresenta planos de preservação, visita familiar, reabertura do porto e estrada para escoamento sustentável de excedentes; Brakka interessado, administradores apoiam sob condições de equilíbrio; Vaeltharion recomenda sigilo. Visita ainda não iniciada, sem obra, nomeação, gasto ou rolagem. Turnos1728–1729.
+
+- Dia77, 08h20–16h00: Visita familiar aos seis Caminhos com administradores e Sistema; Vale, Mina, Oficina, almoço no Salão, Lança, Saber e Porto. Vaeltharion permanece no Vale; Breu/mulas/bagagens sob cuidados dos construtos. Gruner quer retornar à Oficina; Brakka quer estudar Porto antes de aceitar. Família e administradores em Thoradin. Sem nomeação, abertura exterior, rolagem ou gasto em moedas. Turnos1730–1731.
