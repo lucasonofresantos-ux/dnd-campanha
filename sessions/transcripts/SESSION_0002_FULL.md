@@ -17573,3 +17573,35 @@ Alda balança a cabeça, divertida, enquanto Ed serve mais cerveja da jarra que 
 - Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro.
 
 Nenhum novo gasto ou rolagem; gratificação de Ed ainda sem valor definido.
+
+## [1564] JOGADOR — 2026-11-30
+
+- Alda trás oque quiserem e põe na minha conta que eu pago amanhã no café da manhã a gente merece e uma para você também
+
+## [1565] MESTRE — 2026-11-30
+
+### Dia 64 — 16h10 | Estalagem de Alda
+
+— Uma para mim também? Ora, finalmente alguém se lembrou da dona da estalagem! — responde Alda, rindo.
+
+Ela traz outra jarra da cerveja especial e enche a própria caneca.
+
+— Ao Veyra e à saúde de vocês. Mas amanhã quero todo mundo de pé para o café!
+
+Ed brinda com Alda. Maela permanece mais algum tempo à mesa, antes de retornar à Intendência para encerrar o expediente.
+
+Ao cair da tarde, Alda serve carne assada, batatas com ervas, pão e queijo. Ed se recosta na cadeira.
+
+— Sabe, Eron, quando terminarmos de mapear aquela serra, quero guardar uma cópia. Um trabalho desses não aparece duas vezes na vida de um cartógrafo.
+
+Às 19h00, a lareira está acesa e o salão começa a receber os fregueses da noite. Você e Ed continuam à mesa, sem novos recados da Intendência.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 64, 19h00.
+- NPCs Presentes e Relação: Alda e Ed — amigos; Maela retornou à Intendência.
+- Linha de Missão Ativa: Aguardar avaliação local e resposta da jurisdição vizinha.
+- Eventos Cruciais Ocorridos: Celebração e jantar; pagamento da conta combinado para o café da manhã.
+- Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro.
+- Patrimônio pessoal: 25 PO e 9 PP; conta pendente com Alda: 18 PO, 2 PP e 2 PC.
+
+As bebidas e os alimentos adicionais custaram 1 PO e 2 PP, preço adjudicado pelo Mestre e lançado à conta. Nenhum pagamento, descanso longo ou rolagem efetuado.
