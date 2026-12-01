@@ -1126,3 +1126,58 @@ Ele olha para os outros, aguardando suas manifestações, e então volta os olho
 
 *Reações adjudicadas. Nenhuma nova pista descoberta, vínculo causal confirmado, nomeação ou alteração de governo. Sem rolagens ou despesas.*
 
+
+## [1744] JOGADOR
+
+Francamente não quero interferir na mina e no vale, ninguém conhece aqueles lugares melhor que eles, e o conselho dos 6 é uma boa ideia, mas quem cuida de cada um dos outros caminhos?
+
+## [1745] MESTRE
+
+### Dia 77 — 16h25 | Thoradin, o Porto
+
+Tharandor e Gharum inclinam a cabeça em agradecimento. O Sistema Central responde:
+
+— Guardião, atualmente apenas dois Caminhos possuem administradores autônomos. Os quatro restantes estão sob sua autoridade direta, com a administração operacional exercida por mim e pelos construtos especializados.
+
+| Caminho | Administração atual |
+|---|---|
+| Barak-Zirak — Vale | Tharandor, Lethárien e Ssyraeth |
+| Karak-Mith — Mina | Gharum e Thar'Gorun |
+| Khaz-Vardun — Oficina | Eron e Sistema Central |
+| Dun-Khazâr — Lança | Eron e Sistema Central |
+| Baraz-Khaz — Saber | Eron e Sistema Central |
+| Thoradin — Porto | Eron e Sistema Central |
+
+— O Salão dos Seis Caminhos permanece sob sua autoridade como Guardião. Não constitui um sétimo Caminho.
+
+Gruner acaricia a barba.
+
+— Posso assumir responsabilidades na Oficina, filho. Tenho experiência como ferreiro, mas precisarei aprender a trabalhar com aquelas matrizes e com os construtos.
+
+Brakka concorda.
+
+— E eu estou disposto a estudar a administração do Porto. Só não confundamos minha experiência comercial com a de um capitão naval.
+
+Nikka acrescenta:
+
+— Posso ajudar na parte de saúde e cuidados do Saber, mas não sou especialista em magia rúnica. Não seria justo assumir toda a responsabilidade por aquilo que ainda não conheço.
+
+Thaelion olha para os três administradores do Vale.
+
+— Prefiro trabalhar com vocês na floresta, se me aceitarem. Não tenho interesse em substituir ninguém.
+
+O Sistema conclui:
+
+— Permanecem sem candidatos definidos para a administração integral o Saber e a Lança. Os especialistas construtos podem manter suas funções durante a transição. Quanto ao Conselho dos Seis, os administradores da Mina e do Vale poderiam escolher seus próprios representantes, preservando a autonomia já concedida.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados.
+- **Linha de Missão Ativa:** Organização administrativa e possível restauração do Conselho dos Seis.
+- **Eventos Cruciais Ocorridos:** Sistema esclarece as administrações vigentes; Gruner e Brakka manifestam disposição para assumir responsabilidades, Nikka e Thaelion oferecem colaboração especializada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Propostas e manifestações de interesse, não nomeações. Autonomia civil da Mina e do Vale preservada; comando militar permanece com Eron. Conselho ainda não constituído. Sem rolagens ou despesas.*
+
