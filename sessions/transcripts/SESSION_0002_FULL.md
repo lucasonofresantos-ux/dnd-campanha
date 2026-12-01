@@ -21062,3 +21062,55 @@ Nikka olha para você, sorrindo.
 
 *Disponibilidade dos animais e preço do jantar adjudicados pelo Mestre. Nenhum débito efetuado ainda; aquisição, entrega e capacidade efetiva de carga pendentes de conferência. Sem rolagens.*
 
+
+## [1704] JOGADOR
+
+- Um brinde a família reunida!
+- Pode descontar do valor e não se preocupe quando descer vemos isso se passou eu reponho sem problema
+- Sim de madrugada e aqui os títulos do Veyra para verem que não estou mentindo e os daqui podem confirmar
+
+## [1705] MESTRE
+
+### Dia 76 — 20h35 | Estalagem de Alda
+
+— À FAMÍLIA! — responde Gruner, erguendo a caneca. Todos acompanham o brinde.
+
+Harlan concorda com você.
+
+— Deixe comigo, meu amigo. Vou adiantar as 46 peças de ouro e descontá-las das próximas vendas das barras. Quando retornar, conferimos também as despesas da viagem.
+
+Brakka limpa as mãos antes de examinar os dois títulos aquisitivos. Gruner se inclina sobre a mesa, enquanto Thaelion observa os selos dos dois condados.
+
+— Dois mil e trezentos hectares deste lado... dois mil e duzentos do outro... QUATRO MIL E QUINHENTOS HECTARES?! — exclama Brakka.
+
+Ed confirma, orgulhoso:
+
+— Eu mesmo fiz a demarcação com seu filho. Os títulos são definitivos e estão integralmente quitados. Agora estamos realizando o levantamento detalhado da propriedade.
+
+Alda acrescenta, rindo:
+
+— Vocês precisavam ter visto a comemoração desses dois quando conseguiram os documentos!
+
+Gruner encara você por alguns segundos, depois abre um sorriso.
+
+— Rapaz, quando te ensinei a trabalhar na forja, esperava que um dia você tivesse sua própria oficina. Não que comprasse a porra de uma cadeia de montanhas inteira!
+
+Nikka segura sua mão.
+
+— Estou muito orgulhosa de você, meu filho.
+
+Thaelion devolve os documentos e pergunta:
+
+— A que horas pretende partir? Podemos deixar tudo preparado antes de dormir.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estalagem de Alda, Três Fontes.
+- **NPCs Presentes e Relação:** Família, Alda, Harlan e Ed.
+- **Linha de Missão Ativa:** Preparativos para a subida ao Veyra.
+- **Eventos Cruciais Ocorridos:** Títulos apresentados à família; aquisição de 4.500 ha confirmada por Ed; abatimento de 46 PO autorizado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Harlan assumiu o adiantamento de 46 PO, a compensar nas próximas vendas; não houve retirada do caixa de Eron. Entrega das mulas e prestação de contas do transporte pendentes. Nenhuma rolagem.*
+
