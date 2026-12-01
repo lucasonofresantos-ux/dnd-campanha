@@ -1585,3 +1585,40 @@ Ela coloca mais um pedaço de pão no próprio prato.
 
 *Compilação solicitada, ainda não concluída. Nenhuma abertura exterior, nomeação, rolagem ou despesa.*
 
+
+## [1768] JOGADOR
+
+- concordo mãe, mas fique avontade
+- pai thaelion o senhor vai explorar o vale hoje?
+
+## [1769] MESTRE
+
+### Dia 78 — 06h18 | Refeitório do Salão dos Seis Caminhos
+
+— Pretendo, sim — responde Thaelion, passando mel sobre uma fatia de pão. — Tharandor me convidou para conhecer as florestas. Quero observar os animais, identificar as trilhas e aprender como funciona o equilíbrio daquele lugar.
+
+— Nunca vi um vale tão bem preservado. Antes de pensar em caçar ou manejar qualquer coisa, quero entender como eles cuidam de tudo há tanto tempo.
+
+Ele olha para os pequenos.
+
+— Também pensei em levá-los comigo em algum passeio mais tranquilo, se Tharandor concordar. Seria bom que aprendessem a reconhecer plantas e rastros de animais.
+
+Nikka sorri.
+
+— Desde que não voltem trazendo mais bichos para dentro de casa.
+
+Thaelion ri.
+
+— Não prometo nada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos.
+- **NPCs Presentes e Relação:** Sete familiares e Sistema Central — aliados.
+- **Linha de Missão Ativa:** Integração familiar e recuperação de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Thaelion manifesta intenção de explorar Barak-Zirak acompanhado de Tharandor e conhecer seu ecossistema.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Passeios ainda não iniciados. Nenhuma caça, intervenção ambiental, rolagem ou despesa.*
+
