@@ -2522,3 +2522,29 @@ Gruner para de mastigar. Do outro lado da mesa, Brakka já começa a rir. — Se
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1828] JOGADOR
+
+- vamos comer e dormir, amanhã quero ir ao tres riachos e se der tempo verificar o entorno do porto atras de alguma cidade
+
+### MESTRE — atualização
+
+Nikka começa a recolher os pratos. Brakka guarda a folha debaixo da caneca vazia. — Amanhã, antes de tu sair, te mostro o que separei sobre o porto, filho.
+
+## [1829] MESTRE
+
+Às dez da noite, depois da ceia, tu te recolhe. O descanso transcorre tranquilo. **Dia 79, seis da manhã.** No café, Brakka abre o mapa de Thoradin, tomando cuidado com a manteiga. Marcou os três contatos costeiros e os dois fluviais do último relatório. — Ontem eu tava procurando uma cidade nesses pontinhos. Aí me ocorreu que em Três Fontes tem gente que compra sal, peixe e corda. Quem traz a mercadoria talvez saiba dizer de onde ela vem.
+
+Por volta das nove, Breu te traz ao **Pouso das Três Fontes**, o povoado da Alda. Na rua da estalagem, dois homens descarregam cestos que cheiram a salmoura. Um dos cestos cai de lado e deixa à mostra a tampa de madeira, marcada a ferro com uma garça de pernas compridas. — Cuidado com os vasilhames! — reclama Alda da soleira. — São emprestados. A carroça volta pra **Barra da Garça** depois do almoço e eu quero meu depósito de volta. — Só então ela te vê e abre um sorriso. — Bom dia, Eron! Entra. Tem café fresco.
+
+**Ainda dá tempo de visitar Thoradin hoje.** Por ora, Barra da Garça é um destino citado pela Alda. Falta situá-lo no mapa para saber se tem relação com o tráfego perto do porto. O carroceiro está ali mesmo, contando os cestos na calçada.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Pouso das Três Fontes, diante da estalagem da Alda, por volta das 9h do dia 79. Interpretei “três riachos” como o povoado conhecido de Eron.
+- **NPCs Presentes e Relação** — Alda, amiga e estalajadeira. Carroceiros em serviço. Breu acompanha Eron.
+- **Linha de Missão Ativa** — Visitar Três Fontes e verificar se existe uma cidade nas proximidades de Thoradin.
+- **Eventos Cruciais Ocorridos** — Descanso longo concluído. Brakka reuniu os registros de tráfego. Surgiu o nome Barra da Garça, ainda sem localização confirmada. A verificação do entorno do porto está pendente.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Meia-armadura de mithral equipada.
+
+**GitHub** — Commit confirmado na sessão 0002.

@@ -1346,3 +1346,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 78, jantar. Eron considera rituais os ataques aos povoados; investigação apontava para a corte sem identificação individual. Falou com Edric e sofreu pressão para parar. Eron duvida do envolvimento de Aurelian IV em razão da comutação da pena e recorda descontentamento. Brakka pergunta como a pressão chegou a Eron.
 
 - Dia 78, jantar. Segundo Eron, foi o sargento Darian Voss que o pressionou para parar. Eron decide aguardar acontecimentos. Família retoma o jantar.
+
+- Eron janta, dorme 22h–06h, completa descanso longo, toma café com Brakka e visita o Pouso das Três Fontes com Breu por volta de 09h do dia79. Alda menciona carroça com destino a Barra da Garça após almoço; localização e relação com Thoradin não confirmadas. Intenção de verificar entorno do porto hoje se houver tempo.

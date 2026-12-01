@@ -796,3 +796,5 @@ Escolha expressa: Ladino 2 / Artífice 2. Ação Ardilosa; Ataque Furtivo 1d6; p
 Dia 78, interação 1808–1809: +1 besta leve comum (transferência interna de Dun-Khazâr). Sem encantamento ou desembolso.
 
 Dia 78, jantar: besta leve comum confiada à Oficina para Tiro Repetitivo. Cimitarra de aço Língua de Fogo e Adaga de Veneno encomendadas, ainda não entregues. Sem mudança de planos pessoais.
+
+Dia 79 às 06h: descanso longo concluído (22h–06h), PV 39/39, espaços 1º 2/2, CA 17.

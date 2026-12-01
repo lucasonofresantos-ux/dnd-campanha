@@ -6648,3 +6648,8 @@ day78_royal_court_testimony:
 day78_darian_pressure:
   activity: "Segundo Eron, foi o sargento Darian Voss que o pressionou para parar. Eron decide aguardar acontecimentos. Família retoma o jantar."
   last_saved_turn: 1827
+
+day79_three_springs:
+  activity: "Eron janta, dorme 22h–06h, completa descanso longo, toma café com Brakka e visita o Pouso das Três Fontes com Breu por volta de 09h do dia79. Alda menciona carroça com destino a Barra da Garça após almoço; localização e relação com Thoradin não confirmadas. Intenção de verificar entorno do porto hoje se houver tempo."
+  current_location: "Três Fontes, estalagem de Alda"
+  last_saved_turn: 1829

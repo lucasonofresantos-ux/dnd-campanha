@@ -406,3 +406,5 @@
 - [1824–1825] Eron considera rituais os ataques aos povoados; investigação apontava para a corte sem identificação individual. Falou com Edric e sofreu pressão para parar. Eron duvida do envolvimento de Aurelian IV em razão da comutação da pena e recorda descontentamento. Brakka pergunta como a pressão chegou a Eron. SESSION_0002_FULL.md.
 
 - [1826–1827] Segundo Eron, foi o sargento Darian Voss que o pressionou para parar. Eron decide aguardar acontecimentos. Família retoma o jantar. SESSION_0002_FULL.md.
+
+- [1828–1829] Eron janta, dorme 22h–06h, completa descanso longo, toma café com Brakka e visita o Pouso das Três Fontes com Breu por volta de 09h do dia79. Alda menciona carroça com destino a Barra da Garça após almoço; localização e relação com Thoradin não confirmadas. Intenção de verificar entorno do porto hoje se houver tempo. SESSION_0002_FULL.md.
