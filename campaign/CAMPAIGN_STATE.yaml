@@ -6352,3 +6352,13 @@ day77_gruner_tools_delivered:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1753
+
+
+day77_gruner_farewell:
+  time: "Dia77 16h51"
+  scene: "Khaz-Vardun, Oficina"
+  activity: "Eron deseja boa noite a Gruner e deixa-o à vontade. Gruner retribui a despedida e permanece na Oficina junto à bancada. Eron ainda na Oficina; descanso longo não iniciado. Sem rolagens, despesas ou alterações mecânicas."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1755
