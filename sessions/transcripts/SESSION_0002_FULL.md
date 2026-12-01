@@ -20767,3 +20767,41 @@ Harlan abre um mapa comercial sobre o balcão e aponta para a estrada.
 
 *Trecho final da rota definido pelo Mestre; posição atual das carroças desconhecida. Nenhum deslocamento ou rolagem realizado.*
 
+
+## [1690] JOGADOR
+
+- Ótimo é só oque preciso vou lá
+- Percepção 20
+- Sobrevivência 19
+
+Para encontrar eles e ir mais rápido
+
+## [1691] MESTRE
+
+### Dia 76 — 06h20 | Estrada comercial de Valdreon
+
+**Testes informados pelo jogador:**
+- Percepção: 20 natural + 7 = **27**.
+- Sobrevivência: 19 + 5 = **24**.
+
+Você parte montado em Breu, alternando o trote com períodos ao passo para preservar o garanhão. A leitura do terreno permite aproveitar os trechos mais firmes da estrada, evitando desvios e passagens enlameadas. Durante a manhã, você faz breves paradas para oferecer água a Breu.
+
+### Dia 76 — 11h40
+
+Ao alcançar o alto de uma colina, você avista duas carroças cobertas seguindo na direção das Três Fontes, acompanhadas por quatro guardas. Na primeira carroça, sentado ao lado do condutor, está um anão de barba conhecida. Você reconhece Gruner antes mesmo de conseguir distinguir seu rosto com clareza.
+
+Um dos guardas percebe sua aproximação e ergue a mão, sinalizando para que diminua a marcha. Gruner olha na sua direção, estreita os olhos e se inclina para a frente.
+
+— Pelas barbas dos meus antepassados... ERON?!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estrada comercial de Valdreon, diante da comitiva familiar.
+- **NPCs Presentes e Relação:** Gruner — pai adotivo; comitiva familiar e quatro guardas.
+- **Linha de Missão Ativa:** Reencontro familiar.
+- **Eventos Cruciais Ocorridos:** Comitiva localizada às 11h40 do Dia 76.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2. Breu sem lesões aparentes.
+
+*Valores interpretados como faces naturais, conforme o padrão anterior. Horário do encontro adjudicado pelo Mestre; nenhuma rolagem automática.*
+
