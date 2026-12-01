@@ -6100,3 +6100,19 @@ day76_titles_family_and_offset:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1705
+
+
+day77_family_departure_for_veyra:
+  time: "Dia77 03h00"
+  scene: "Três Fontes, partida para Veyra"
+  activity: "Celebração com comida, bebida e histórias; Osric entrega três mulas e selas/arreios; Harlan efetiva adiantamento de 46PO, compensação em futuras vendas pendente. Bagagens distribuídas, peso exato não aferido; 70kg estimados de ferramentas de Gruner permanecem na Bolsa Porta-Tudo. Breu recebe água, forragem e repouso. Família e Eron deixam estalagem às03h00. Sem descanso longo nesta noite. Extras de festa/estábulo a conciliar. Testes de Eron Furtividade+9, Sobrevivência+5, Percepção+7 pendentes; furtividade coletiva a resolver. Entrada fechada, chegada ainda não resolvida."
+  mules: {count: 3, delivered: true, paid_by_harlan: true, tack: 3, baggage_weight: "não aferido"}
+  consignment_advance_gp: 46
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  long_rest_completed_this_night: false
+  last_saved_turn: 1707
