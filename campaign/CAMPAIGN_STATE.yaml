@@ -6452,3 +6452,14 @@ day78_pending_matters_report:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1771
+
+
+day78_veyra_entrance_seal_confirmation:
+  time: "Dia78 06h21"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  activity: "Eron pergunta se sensores confirmam fechamento da entrada original. Sistema consulta sensores: porta fechada, selamento rúnico ativo, camuflagem operacional e nenhuma presença humanoide detectada nas imediações cobertas. Pendência administrativa de confirmação resolvida. Verificação adjudicada pelo Mestre; sem abertura, deslocamento, rolagem ou despesa."
+  entrance_original: {closed: true, runic_seal_active: true, camouflage_operational: true, humanoids_detected_in_coverage: false, confirmation_pending: false}
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1773
