@@ -6087,3 +6087,16 @@ day76_family_dinner_mule_preparations:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1703
+
+
+day76_titles_family_and_offset:
+  time: "Dia76 20h35"
+  scene: "Estalagem de Alda"
+  activity: "Brinde à família; Eron autoriza desconto de 46PO nas próximas vendas, Harlan aceita adiantar valor e compensar futuramente. Sem saída do caixa de Eron; entrega das mulas e liquidação de adiantamento pendentes. Eron apresenta dois títulos, família lê, Ed confirma 2300+2200ha e quitação integral. Thaelion devolve títulos e pergunta horário de partida. Sem revelação de Thûn-Khazad, XP ou rolagem."
+  consignment: {remaining_bars_last_known: 24, new_advance_committed_gp: 46, offset_pending: true, transport_reconciliation_pending: true}
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1705
