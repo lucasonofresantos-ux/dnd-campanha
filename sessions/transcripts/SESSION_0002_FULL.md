@@ -1082,3 +1082,47 @@ Brakka olha para os demais e volta-se para você.
 
 *Reações adjudicadas. Nenhuma abertura de acesso, alteração de governo, declaração de soberania externa ou nova ordem militar. Sem rolagens ou despesas.*
 
+
+## [1742] JOGADOR
+
+- Sim e não posso fazer isso sozinho e também preciso descobrir oque aconteceu com meu pai e minha mãe de sangue por que queimaram dois povoados e por que me incriminaram, quero que este seja um reino justo, quero um reino pacífico, mas sei que haverá desafios e não pretendo criar uma prisão
+
+## [1743] MESTRE
+
+### Dia 77 — 16h23 | Thoradin, o Porto
+
+Nikka estende a mão e segura a sua.
+
+— Aldren e Mirella merecem justiça, meu filho. E você também. Ter encontrado um lar não significa que precise abandonar a busca pela verdade.
+
+Thaelion permanece pensativo.
+
+— Riacho de Pedra, Pedra Branca, a morte de Edric... Ainda existem perguntas sem resposta. Quando decidir voltar a investigar, não confunda suspeitas com provas. E não deixe que aqueles que fizeram isso transformem você naquilo que disseram que era.
+
+Gruner puxa uma cadeira para junto da sua.
+
+— Os antigos anões tinham um Guardião e um Conselho dos Seis. Não vejo motivo para que você tenha de administrar cada oficina, cada campo e cada depósito pessoalmente.
+
+Tharandor inclina a cabeça.
+
+— Os habitantes do Vale devem ter voz nas decisões que afetam suas vidas. Se pretendemos construir um reino justo, essa justiça precisa existir também dentro de suas fronteiras.
+
+Brakka afasta a xícara vazia.
+
+— Então vamos conversar como família e administradores. Podemos discutir a divisão das responsabilidades, os direitos dos habitantes e os limites da nossa autoridade. Assim, quando você precisar partir em busca de respostas, terá uma casa para onde voltar.
+
+Ele olha para os outros, aguardando suas manifestações, e então volta os olhos para você.
+
+— O que acha, filho? Está pensando em restaurar o antigo Conselho dos Seis?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados.
+- **Linha de Missão Ativa:** Preservação e organização de Thûn-Khazad; investigação pessoal sobre Aldren, Mirella, os povoados destruídos e a incriminação de Eron.
+- **Eventos Cruciais Ocorridos:** Eron declara seus princípios de justiça, paz e liberdade; família propõe discutir responsabilidades e restauração do Conselho.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Reações adjudicadas. Nenhuma nova pista descoberta, vínculo causal confirmado, nomeação ou alteração de governo. Sem rolagens ou despesas.*
+
