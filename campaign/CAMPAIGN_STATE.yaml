@@ -6496,3 +6496,13 @@ day78_gruner_mithral_comment:
   ac: 17
   spell_slots_level_1: "2/2"
   last_saved_turn: 1779
+
+
+day78_elven_cloak_project_review:
+  time: "Dia78 07h00"
+  scene: "Biblioteca de Baraz-Khaz, o Saber"
+  activity: "Eron menciona possível cimitarra e acompanha Gruner para consultar projeto do Manto Élfico. Sistema apresenta requisitos: item incomum, materiais equivalentes a 200 PO, proficiências em Arcanismo e ferramentas de Tecelão ou Funileiro, 10 dias de 8h por artesão ou 5 dias com dois qualificados, sem exigência de magias preparadas, sintonização necessária. Vantagem em Furtividade e desvantagem em Percepção para detectar usuário conforme regras 2024. Componentes têxteis e reagentes descritos narrativamente pelo Mestre; disponibilidade de estoques e especialistas não verificada. Sistema pede autorização para conferir estoques e encaminhar fabricação. Nenhum material reservado, gasto, rolagem ou fabricação iniciada. Cimitarra apenas cogitada."
+  hp: 39
+  ac: 17
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1781
