@@ -17959,3 +17959,71 @@ Ele aguarda a entrega das moedas.
 - **Caixa territorial:** 7.355 PO, das quais 2.700 reservadas.
 
 Pagamento ainda não entregue; título não expedido. Nenhuma rolagem.
+
+
+## [1582] JOGADOR
+
+- Aqui as 2700 moedas de ouro, pode conferir
+
+## [1583] MESTRE
+
+### Dia 65 — 09h08 | Intendência das Três Fontes
+
+O tesoureiro recebe as bolsas e começa a conferir as moedas, utilizando a balança e separando-as em lotes de cem. Maela acompanha a conferência, anotando os valores no livro da Fazenda.
+
+Ed permanece ao seu lado, sorrindo enquanto observa o pagamento.
+
+Às 09h35, o tesoureiro conclui a conferência.
+
+— Duas mil e setecentas peças de ouro. Valor integral, sem nenhuma divergência. Está quitado, senhor Eron.
+
+O intendente assina o termo de quitação e determina que Maela proceda ao registro definitivo da propriedade e dos direitos minerais.
+
+— Meus parabéns, Eron. Cumpriu todas as exigências e antecipou o pagamento em quinze dias. Vamos formalizar sua aquisição ainda nesta manhã.
+
+Maela entrega-lhe o recibo devidamente assinado e selado.
+
+Termo de Quitação Integral
+
+Intendência das Três Fontes — Fazenda Territorial
+
+**Adquirente:** Eron River
+
+**Imóvel:** Monte Veyra e cadeia montanhosa adjacente — parcela da jurisdição das Três Fontes.
+
+| Descrição | Valor |
+|---|---:|
+| Área líquida | 2.300 ha |
+| Aquisição territorial | 2.050 PO |
+| Direitos minerais disponíveis | 650 PO |
+| Taxas administrativas anteriormente cobertas | 125 PO |
+| Total da aquisição | 2.825 PO |
+| Pagamento realizado hoje | 2.700 PO |
+| Saldo devedor | 0 PO |
+
+INTEGRALMENTE QUITADO
+
+Dia 65 — 09h35
+
+Documento assinado pelo intendente e pelo tesoureiro, com selo oficial da Intendência.
+
+Ed coloca a mão sobre seu ombro.
+
+— Vinte e três milhões de metros quadrados, meu amigo! E agora não devemos mais uma única moeda por esse lado da serra.
+
+Maela reúne os mapas, memoriais e o termo de quitação.
+
+— Vou preparar o título definitivo. Aproveito para encaminhar uma cópia autenticada da quitação à outra jurisdição?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência das Três Fontes, Dia 65, 09h35.
+- **NPCs Presentes e Relação:** Ed, Maela, intendente e tesoureiro.
+- **Linha de Missão Ativa:** Expedição do título local e aquisição dos 2.200 ha da jurisdição vizinha.
+- **Eventos Cruciais Ocorridos:** Pagamento integral de 2.700 PO confirmado; termo de quitação recebido.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
+- **Crédito administrativo:** 345 PO.
+
+A quitação não substitui o registro definitivo, ainda em preparação. O prazo de conferência foi definido pelo Mestre; nenhuma rolagem necessária. Direitos anteriores permanecem ressalvados.
