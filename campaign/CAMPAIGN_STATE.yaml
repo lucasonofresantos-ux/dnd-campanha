@@ -4670,3 +4670,14 @@ day64_acquisition_and_mineral_filings:
   dice_rolled: false
   last_saved_turn: 1553
   transcription_commit: "7f704a4428b1fc29916212b56019b9ca43a7de82"
+
+day64_waiting_for_council:
+  time: "08h16"
+  scene: "Intendência das Três Fontes"
+  activity: "Maela confirma documentação completa para submissão; intendente oferece avisar na estalagem se houver exigência e convida Eron a acompanhar reunião às 14h. Aguardam deliberação local e confirmação externa. Nenhuma decisão, pagamento ou rolagem nova."
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  hp: 39
+  dice_rolled: false
+  last_saved_turn: 1555
+  transcription_commit: "de28fc4fa37348df8aed0e1490db418f8184e3cc"
