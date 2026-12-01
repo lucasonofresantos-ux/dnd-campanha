@@ -565,3 +565,97 @@ Gruner já está de pé.
 
 *Reações adjudicadas pelo Mestre. Nenhuma obra iniciada, abertura comercial autorizada ou nomeação formal realizada. Nenhuma rolagem ou despesa.*
 
+
+## [1730] JOGADOR
+
+- Vou apresentar cada lugar em detalhes e que os administradores me ajudem a mostrar tudo, lamento meu amigo alado mas ainda não achei uma rota para você passar por dentro de cada lugar
+
+## [1731] MESTRE
+
+### Dia 77 — 08h20 | Barak-Zirak
+
+Vaeltharion inclina a cabeça.
+
+— Não se preocupe, meu amigo. Tenho todo um céu à minha disposição. Quando encontrar uma passagem adequada, ficarei satisfeito em conhecer os outros Caminhos. Mas não comprometa suas defesas por minha causa.
+
+Tharandor, Lethárien, Ssyraeth, Gharum e Thar'Gorun concordam em acompanhar a visita. Os construtos ficam encarregados das montarias e das bagagens durante o passeio.
+
+### 08h30–09h30 | Barak-Zirak — O Vale
+
+Os três administradores apresentam os campos cultivados, os pomares, os pastos, os animais, os canais de irrigação, os reservatórios e as áreas de floresta preservada. Explicam como os construtos auxiliam na produção e na recuperação do território.
+
+Thaelion fica particularmente interessado na fauna e no manejo das florestas. Nikka faz inúmeras perguntas sobre frutas, legumes, criação de animais e armazenamento de alimentos.
+
+— Eron, aqui podemos alimentar uma comunidade inteira! — exclama sua mãe.
+
+### 09h40–10h40 | Karak-Mith — A Mina
+
+Gharum e Thar'Gorun assumem a condução da visita. Mostram as galerias, os veios minerais, as instalações de beneficiamento, os depósitos de metais e as áreas onde ocorre a regeneração mineral. A passagem para o Plano Elemental da Terra é observada de uma distância segura.
+
+Gruner examina os metais com atenção profissional.
+
+— Ferro, cobre, ouro, mithral... Filho, você compreende o que um ferreiro pode fazer com acesso a tudo isso?
+
+Brakka observa as reservas, mas os elementais fazem questão de explicar que a regeneração não significa extração ilimitada.
+
+### 10h50–12h00 | Khaz-Vardun — A Oficina
+
+O calor da Grande Forja envolve a comitiva. Os construtos trabalham entre bancadas, ferramentas, estações de fabricação e equipamentos de manutenção.
+
+Gruner permanece diante da forja por um longo momento. Examina as runas, os mecanismos e a estrutura que conduz a energia.
+
+— E foi você quem colocou essa maravilha de volta em funcionamento?
+
+Ele passa a mão pela barba.
+
+— Seu desgraçado... Estou tão orgulhoso de você!
+
+### 12h00–12h40 | Salão dos Seis Caminhos
+
+A comitiva faz uma pausa para almoço. O Sistema Central explica o funcionamento dos Caminhos, demonstrando como as passagens permitem alcançar regiões muito distantes sem percorrer toda a distância pela superfície.
+
+Brakka fica especialmente intrigado com as possibilidades comerciais dessa ligação.
+
+### 12h50–13h40 | Dun-Khazâr — A Lança
+
+O Sistema apresenta as instalações militares, as armas conservadas, os espaços de treinamento e as unidades construtas. Explica que a fabricação militar recebeu prioridade recentemente.
+
+Thaelion observa os equipamentos e a organização defensiva.
+
+— Uma força considerável. Espero que nunca precise empregar tudo isso.
+
+### 13h50–14h40 | Baraz-Khaz — O Saber
+
+A família conhece a biblioteca, os arquivos históricos, os estudos rúnicos e as instalações destinadas à cura e à pesquisa.
+
+Gruner procura inscrições relacionadas aos Barba de Cobre. Nikka interessa-se pelos conhecimentos medicinais, enquanto os pequenos fazem perguntas ao Sistema sobre a história dos antigos habitantes.
+
+### 14h50–16h00 | Thoradin — O Porto
+
+O cheiro de maresia substitui o ar das galerias. Brakka contempla as instalações portuárias, os depósitos, as embarcações e os trabalhos de conservação.
+
+— Pelos deuses! Quando você disse porto, imaginei alguns barcos e um cais! Não uma estrutura dessas!
+
+Ele observa os acessos e pergunta ao Sistema quais embarcações estão em condições de navegar. O Sistema esclarece que as verificações e os reparos ainda estão em andamento e que a abertura comercial depende de preparação.
+
+Brakka olha para você.
+
+— Se realmente quiser que eu cuide disso, filho, quero estudar tudo antes. Não vou prometer negócios sem conhecer nossas condições.
+
+Gruner acrescenta:
+
+— E eu gostaria de voltar à Oficina amanhã. Há muito que quero aprender naquela forja.
+
+A visita aos seis territórios está concluída. A família permanece reunida em Thoradin.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados. Vaeltharion ficou no Vale.
+- **Linha de Missão Ativa:** Integração da família e recuperação dos Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Visita aos seis territórios concluída; Gruner e Brakka demonstram interesse pela Oficina e pelo Porto.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Horários, almoço, assistência dos construtos e reações adjudicados pelo Mestre. Breu e três mulas permanecem no Vale sob cuidados dos construtos; bagagens não descarregadas por ordem do jogador. Consumo de alimentos não conciliado. Nenhuma nomeação, abertura exterior, nova rolagem ou despesa em moedas. Fechamento da entrada original após a chegada continua não confirmado.*
+
