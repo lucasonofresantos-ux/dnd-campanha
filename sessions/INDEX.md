@@ -388,3 +388,5 @@
 - [1806–1807] Orçamento homebrew runa de desvio: 5 dias, 200 PO em estoque, 0 desembolso, peça necessária no quinto dia; produção não autorizada. Gruner recomenda besta leve com Tiro Repetitivo, plano não escolhido. SESSION_0002_FULL.md.
 
 - [1808–1809] Dia78: runa iniciada, materiais de 200 PO reservados do estoque, 0 PO em moedas. Previsão de entrega da armadura à Oficina no dia82 após ensaio. Besta leve comum entregue, sem escolha de plano. Gruner recomenda aço; relata conhecidos perguntando por notícias, sem pedidos de paradeiro na ferraria ou abordagem em viagem. SESSION_0002_FULL.md.
+
+- [1810–1811] Eron estranha a quietude. Gruner o escuta e menciona Brakka como possível fonte, sem nova pista concreta. SESSION_0002_FULL.md.

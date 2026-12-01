@@ -2290,3 +2290,27 @@ Um construto chega de Dun-Khazâr e deposita na mesa uma **besta leve comum**, c
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Meia-armadura de mithral equipada. Materiais da runa no valor de 200 PO reservados do estoque, desembolso de 0 PO.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1810] JOGADOR
+
+- Só uma dúvida mesmo tá tudo muito quieto, e estou começando a achar estranho isso
+
+### MESTRE — atualização
+
+Gruner afasta a besta um pouco, abrindo espaço para apoiar os cotovelos na mesa.
+
+## [1811] MESTRE
+
+— Eu também pensei nisso, filho. Quando chegou aquele mapa que tu mandou, fiquei três noites xingando as runas tortas. Tua mãe acabou me perguntando se eu achava mesmo que o sujeito que copiou aquilo ia me ouvir lá de casa. — Gruner sorri de leve. — A verdade é que eu queria saber como tu tava. O mapa era o que eu tinha de teu pra segurar na mão.
+
+Ele fica um instante quieto contigo. — Se eu lembrar de alguém que perguntou por ti de um jeito esquisito, eu te conto. Pode perguntar ao Brakka também. Na banca dele passa gente que nunca poria o pé na minha ferraria. Mas, pelo que eu vi com meus olhos, filho, hoje eu tô tranquilo. — Ele encosta de leve o ombro no teu. — E se um dia tu quiser me contar o que esperava que já tivesse acontecido a essa altura, eu quero ouvir.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Arquivo de Baraz-Khaz, tarde do dia 78.
+- **NPCs Presentes e Relação** — Gruner, pai adotivo e confidente.
+- **Linha de Missão Ativa** — Esclarecer quem pode ter procurado Eron em Valdreon. O relato de Brakka ainda está por ouvir.
+- **Eventos Cruciais Ocorridos** — Eron confidenciou que a quietude o incomoda. Gruner ouviu e se dispôs a avisá-lo caso recorde algo concreto.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

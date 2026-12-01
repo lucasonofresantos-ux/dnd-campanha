@@ -6610,3 +6610,7 @@ day78_deflection_started:
   scene: "Baraz-Khaz"
   activity: "Dia78: runa iniciada, materiais de 200 PO reservados do estoque, 0 PO em moedas. Previsão de entrega da armadura à Oficina no dia82 após ensaio. Besta leve comum entregue, sem escolha de plano. Gruner recomenda aço; relata conhecidos perguntando por notícias, sem pedidos de paradeiro na ferraria ou abordagem em viagem."
   last_saved_turn: 1809
+
+day78_gruner_conversation:
+  activity: "Eron estranha a quietude. Gruner o escuta e menciona Brakka como possível fonte, sem nova pista concreta."
+  last_saved_turn: 1811
