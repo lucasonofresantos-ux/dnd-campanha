@@ -2174,3 +2174,39 @@ A placa pertence ao estudo de uma **armadura de resistência ao fogo**. No decal
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Consulta sem gasto de materiais.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1802] JOGADOR
+
+- Duas, uma para cemitarra outra para arco, adaga e por fim para meia armadura quero algo que aumente a resistência geral principalmente contra disparos de longe como flechas e virotes
+
+### MESTRE — atualização
+
+Gruner abre o caderno numa folha limpa. — Flecha e virote, entendi. Vamos ver o que os armeiros tinham pra isso.
+
+## [1803] MESTRE
+
+— Então tua preocupação é a flecha que vem de longe, quando o arqueiro já te viu e tu ainda tá procurando de onde veio o disparo. — Gruner volta uma página. — Nesse caso, filho, eu começaria por aqui.
+
+Ele põe lado a lado os desenhos de uma **meia-armadura +1** e de um par de **luvas de apanhar projéteis**. Com a primeira, tua **CA passaria de 17 para 18** enquanto a vestisses. Isso ajuda contra qualquer ataque que precise acertar tua CA, inclusive uma flecha ou um virote. O arquivo descreve a meia-armadura +1 como uma peça própria. Acrescentar essa proteção à tua meia-armadura de mithral **preservando a furtividade** exigiria um projeto específico e aprovação da mesa. genui{"citation":{"ref":"turn248899910search1"}}
+
+— As luvas eu usaria com a armadura que tu já tem — diz Gruner. — Tua mão fica livre quando tu anda só com a cimitarra. E é justamente dessa mão que elas precisam. — O verbete confirma que as luvas exigem **sintonização**. Quando uma arma de disparo ou de arremesso te acerta, podes usar **tua reação**, se tiveres uma mão livre, para reduzir o dano daquele acerto em **1d10 + teu modificador de Destreza**. Se outra flecha vier antes de recuperares a reação, ela pode passar. genui{"citation":{"ref":"turn596680461search12"}}
+
+Gruner marca mais três páginas para ti.
+
+| Peça | Encantamento encontrado |
+|---|---|
+| **Cimitarra** | **Língua de Fogo.** Com sintonização, uma palavra de comando e uma ação bônus acendem a lâmina. Acesa, ela causa **2d6 de fogo adicionais** ao acertar e ilumina o entorno. Gruner dá um sorriso. — Pra andar escondido, melhor lembrar de apagar. genui{"citation":{"ref":"turn248899910search0"}} |
+| **Arco** | **Arco +1.** Concede **+1 nas jogadas de ataque e dano** feitas com ele. O encanto fica no arco e funciona com flechas comuns. Dispensa sintonização. genui{"citation":{"ref":"turn248899910search1"}} |
+| **Adaga** | **Adaga de Veneno.** Tem **+1 nas jogadas de ataque e dano** e pode produzir veneno mágico na lâmina. Dispensa sintonização. genui{"citation":{"ref":"turn248899910search2"}} |
+
+Gruner deixa o dedo sobre o desenho das luvas. — Agora, se tu quer que **a própria placa** amorteça o virote mesmo com as duas mãos ocupadas, aí temos uma boa pergunta pros mestres de Baraz-Khaz. É esse efeito que tu imaginou?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Arquivo de Baraz-Khaz, tarde do dia 78.
+- **NPCs Presentes e Relação** — Gruner, pai adotivo e parceiro de forja. Sistema do Salão, aliado.
+- **Linha de Missão Ativa** — Escolher encantamentos para cimitarra, arco e adaga e investigar proteção contra disparos.
+- **Eventos Cruciais Ocorridos** — Consulta a modelos de D&D 2024. A adaptação da meia-armadura de mithral segue em estudo.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Nenhum item encomendado ou recurso gasto.
+
+**GitHub** — Commit confirmado na sessão 0002.

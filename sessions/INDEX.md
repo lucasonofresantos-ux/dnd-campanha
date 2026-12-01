@@ -380,3 +380,5 @@
 - [1798–1799] Eron e Gruner visitam a galeria de montagem. Engenheiro demonstra desacoplamento mecânico do ombro de um construtor industrial em montagem. SESSION_0002_FULL.md.
 
 - [1800–1801] Visita ao arquivo de Baraz-Khaz. Consulta com Gruner a estudos locais de cimitarra flamejante e armadura de resistência ao fogo; nenhum projeto iniciado. SESSION_0002_FULL.md.
+
+- [1802–1803] Consulta sobre cimitarra Língua de Fogo, arco +1, adaga de veneno, meia-armadura +1 e luvas de apanhar projéteis. Prioridade é proteção geral e contra flechas e virotes. Nenhuma encomenda ou alteração. SESSION_0002_FULL.md.

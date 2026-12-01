@@ -1320,3 +1320,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 78, tarde. Eron e Gruner visitam a galeria de montagem. Engenheiro demonstra desacoplamento mecânico do ombro de um construtor industrial em montagem.
 
 - Dia 78, tarde. Visita ao arquivo de Baraz-Khaz. Consulta com Gruner a estudos locais de cimitarra flamejante e armadura de resistência ao fogo; nenhum projeto iniciado.
+
+- Dia 78, tarde. Consulta sobre cimitarra Língua de Fogo, arco +1, adaga de veneno, meia-armadura +1 e luvas de apanhar projéteis. Prioridade é proteção geral e contra flechas e virotes. Nenhuma encomenda ou alteração.
