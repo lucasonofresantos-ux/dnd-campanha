@@ -5051,3 +5051,23 @@ day65_private_road_public_access_intention:
   dice_rolled: false
   last_saved_turn: 1593
   transcription_commit: "1dabfbc2437701bf206190c5cb9340193476b301"
+
+
+day65_detailed_survey_and_road_sequence:
+  time: "10h15"
+  scene: "Intendência das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "Intendente"]
+  activity: "Eron define levantamento detalhado local enquanto aguarda decisão externa, integração posterior dos 2200 ha externos, projeto e orçamento próprios, apresentação ao Conselho sem obrigação de aceitar cooperação, execução particular se viável. Intendente concorda em discutir condições após orçamento. Maela sugere integração comercial como argumento externo, sem remessa adicional nesta cena. Ed propõe reunir equipe Dia66 às 06h00 na Alda, usar rede anterior e mapear relevo, hidrografia, caminhos, rochas e passagens naturais; pergunta se Eron acompanhará. Nenhum levantamento iniciado, licença, financiamento ou pagamento novo."
+  area_net_ha: {local_definitive: 2300, external_provisional: 2200, total_requested: 4500}
+  territorial_cash_gp: 4655
+  bars_with_eron: 4
+  bars_consigned: 24
+  administrative_credit_gp: 345
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1595
+  transcription_commit: "90f5edd330b922c7516fe368830b220455e1d5f7"
