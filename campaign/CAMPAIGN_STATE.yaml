@@ -6156,3 +6156,13 @@ day77_family_revealed_thun_khazad:
   spell_slots_level_1: "2/2"
   heroic_inspiration: true
   last_saved_turn: 1715
+
+
+day77_family_valley_administrators:
+  time: "Dia77 06h56–07h10"
+  scene: "Barak-Zirak, margem do reservatório"
+  activity: "Eron confirma existência de todos os Caminhos, convoca administradores pelo Sistema e chama Vaeltharion em voz alta. Sistema transmite convites; Gruner ouve título Guardião. Às07h10 Tharandor, Lethárien e Ssyraeth chegam e cumprimentam família; Gharum e Thar'Gorun a caminho; confirmação de Vaeltharion pendente. Reações e horário adjudicados. Sem despesa, XP ou rolagem. Fechamento exterior ainda não confirmado."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1717
