@@ -4755,3 +4755,18 @@ day64_detailed_survey_reminder:
   dice_rolled: false
   last_saved_turn: 1563
   transcription_commit: "c6cd0802b9fc793a8bb6059277e4cfa7ad1e9ea8"
+
+day64_celebration_evening:
+  time: "19h00"
+  scene: "Estalagem de Alda"
+  present: ["Alda Tress", "Ed Harren"]
+  activity: "Eron oferece bebidas e alimentos aos presentes, incluindo Alda, com pagamento da conta no café do Dia65. Maela retorna à Intendência; Ed manifesta desejo de guardar cópia da cartografia detalhada quando concluída. Jantar e bebidas adicionais por 1 PO 2 PP lançados à conta pessoal. Nenhuma notícia administrativa nova, pagamento, descanso longo ou rolagem."
+  personal_money: {gold: 25, silver: 9, copper: 0}
+  personal_pending_bill_cp: 1822
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  hp: 39
+  dice_rolled: false
+  last_saved_turn: 1565
+  transcription_commit: "3be0a0028c057f8879be74c995a088033210666e"
