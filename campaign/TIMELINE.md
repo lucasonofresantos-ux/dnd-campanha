@@ -1175,3 +1175,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia72, 18h12: Eron entra na estalagem de Alda, pergunta por Ed e pede cerveja; caneca servida, 4PC à conta pessoal. Alda oferece estábulo ainda não aceito. Ed está com a equipe trabalhando em mapas após retorno do campo, relata avanço qualitativo e pergunta resultado da aquisição. Quantidades e despesas da equipe não conferidas. Sem pagamento, XP ou rolagem. Turnos 1652–1653.
 
 - Dia72, 18h13: Eron encomenda cerveja para Ed e anuncia notícias em tom triste. Ed e Alda manifestam preocupação, aguardam explicação; aquisição não revelada por Eron. Conta pessoal 8PC pelas duas cervejas, sem pagamento, XP ou rolagem. Turnos 1654–1655.
+
+- Dia72, 18h14: Eron revela a aquisição definitiva dos 4500ha a Ed e Alda, apresenta título de Ribeira Alta e convida à celebração. Ed examina selo, chama os quatro auxiliares e propõe brinde; Alda oferece rodada para todos, ainda não encomendada. Conta pessoal 8PC, sem despesa nova, XP ou rolagem. Turnos 1656–1657.
