@@ -1410,3 +1410,35 @@ Você desperta após quase treze horas de sono. Do corredor vem o aroma de pão 
 
 *Duração do sono adjudicada considerando a intenção anterior de dormir bastante. Nenhuma rolagem, despesa ou refeição consumida nesta interação.*
 
+
+## [1758] JOGADOR
+
+- bom dia vou la comer
+
+## [1759] MESTRE
+
+### Dia 78 — 06h05 | Refeitório do Salão dos Seis Caminhos
+
+Ao entrar no refeitório, você encontra sua família reunida à mesa. Há pão quente, ovos, queijo, frutas, mel e leite fresco. Um construto coloca um prato à sua disposição, e você começa a comer.
+
+— Bom dia, meu filho! Dormiu bem? — pergunta Nikka.
+
+Gruner está particularmente animado.
+
+— Rapaz, aquele banho quente é uma maravilha! E já estou pensando no que quero fazer naquela oficina.
+
+Brakka, com os cabelos penteados e as roupas limpas, ergue a caneca.
+
+— Antes que pergunte: sim, tomei banho! Agora, qual é o plano para hoje? Vamos conhecer esse povoado de que tanto fala?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos.
+- **NPCs Presentes e Relação:** Sete familiares e construtos de serviço — aliados.
+- **Linha de Missão Ativa:** Integração familiar e visita a Três Fontes.
+- **Eventos Cruciais Ocorridos:** Reencontro familiar durante o café da manhã; Brakka confirma que tomou banho.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2. Descansado.
+
+*Refeição iniciada, consumo exato não aferido. Sem rolagens ou despesas em moedas.*
+
