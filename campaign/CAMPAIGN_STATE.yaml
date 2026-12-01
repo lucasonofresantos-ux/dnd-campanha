@@ -4681,3 +4681,28 @@ day64_waiting_for_council:
   dice_rolled: false
   last_saved_turn: 1555
   transcription_commit: "de28fc4fa37348df8aed0e1490db418f8184e3cc"
+
+day64_local_council_decision:
+  time: "14h25"
+  scene: "Estalagem de Alda"
+  present: ["Alda Tress", "Ed Harren", "Maela Voss", "Intendência messenger"]
+  activity: "Eron paga 1 PO 5 PP por refeições e bebidas para três pessoas. Conselho das Três Fontes reconhece preferência administrativa local com peso de 60% fundada na posse provisória do Dia52 e reserva vigente; pedido concorrente de prospecção de ferro sobre 60 ha, ainda não convertido em concessão/lavra, tem análise subordinada à preferência de Eron. Deferida condicionalmente aquisição da superfície e dos direitos minerais integrais disponíveis na parcela local, ressalvada concessão preexistente de ferro de 90 ha e outros direitos anteriormente constituídos. Aplicada faixa mínima de avaliação; Fazenda emite valor discriminado até Dia65. Prazo de 15 dias inicia com notificação formal do preço; título definitivo após quitação. Certidão de preferência será remetida à jurisdição vizinha, cuja recepção e decisão permanecem pendentes."
+  local_decision: "Aquisição condicionalmente deferida; pagamento e título definitivo pendentes."
+  local_preference_weight: "60% conforme regra administrativa local vinculada à posse provisória"
+  competing_prospecting_request: {mineral: "ferro", overlap_ha: 60, status: "pedido pendente, sem concessão/lavra; subordinado à preferência local"}
+  preexisting_iron_concession_ha: 90
+  valuation: {basis: "faixa mínima autorizada", amount: null, expected_notice: "Dia65"}
+  payment_deadline: "15 dias após notificação formal da avaliação"
+  external_jurisdiction: "Certidão da decisão local ordenada para remessa; protocolo e decisão externos pendentes."
+  personal_money: {gold: 25, silver: 9, copper: 0}
+  personal_pending_bill_cp: 1650
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1557
+  transcription_commit: "e82a1c6a8cefd8259344634a05d630b3eff539a5"
