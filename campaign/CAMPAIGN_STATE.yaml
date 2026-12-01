@@ -5158,3 +5158,23 @@ day65_arrival_osric_stable:
   dice_rolled: false
   last_saved_turn: 1603
   transcription_commit: "87b8a2f6badc5ee0d58e9c352faea3f3724fd5f0"
+
+
+day65_osric_riding_horse_offer:
+  time: "10h42"
+  scene: "Estábulo de Osric"
+  present: ["Ed Harren", "Osric", "Breu — cavalo de montaria"]
+  activity: "Eron pede cavalo rápido, resistente para viagens e montanhas, habituado a pontes. Osric apresenta Breu, negro com mancha branca na testa, seis anos, alegadamente treinado para mensageiros, pedras, rios e pontes, temperamento equilibrado; oferece exame e teste de montaria. Cavalo 75 PO, sela militar completa 20 PO, total 95 PO. Nenhuma compra ou exame independente."
+  mount_offer: {name: "Breu", type: "Riding Horse 2024", age_years: 6, horse_price_gp: 75, military_saddle_price_gp: 20, total_gp: 95, custody: "Osric", temperament: "alegação comercial ainda não testada", source: "https://www.dndbeyond.com/sources/dnd/br-2024/equipment"}
+  territorial_cash_gp: 4655
+  bars_with_eron: 4
+  bars_consigned: 24
+  administrative_credit_gp: 345
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1605
+  transcription_commit: "794477fcc3aba5ab9cb0bb32613570d52ba42a9e"
