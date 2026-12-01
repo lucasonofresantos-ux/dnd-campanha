@@ -1131,3 +1131,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia65, 10h55–11h10: Osric encilha Breu com sela militar ofertada; Eron realiza volta de aproximadamente 800m, passo, trote e galope regulares, resposta pronta às rédeas, sem claudicação aparente ou esforço excessivo ao final. Retorna ao estábulo, compra pendente por 95PO. Nenhum teste necessário ou despesa. Resistência prolongada e pontes não testadas. Turnos 1608–1609. Auditoria: rolagens do exame anterior [1607] não tiveram execução Python comprovada; narrativa preservada.
 
 - Dia65, 11h15: Eron aceita Breu e paga 95PO (75 montaria, 20 sela militar completa) do caixa territorial, saldo 4655→4560PO. Osric entrega rédeas e recibo e declara nunca ter usado Breu para cobrir suas próprias éguas; fertilidade não comprovada. Ed propõe ida à Alda e conversa pendente. Nenhuma rolagem. Turnos 1610–1611.
+
+- Dia65, 11h20: Eron monta Breu e segue ao passo com Ed a pé rumo à Alda. Breu mantém marcha tranquila ao passar por carroça; Ed pergunta sobre a conversa pendente. Estalagem à vista, contas não conferidas. Sem despesa ou rolagem. Turnos 1612–1613.

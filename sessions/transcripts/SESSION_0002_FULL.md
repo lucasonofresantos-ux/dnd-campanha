@@ -18623,3 +18623,30 @@ Ed aproxima-se.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
 
 O pagamento saiu do caixa territorial, por ser a reserva disponível para a viagem. Patrimônio pessoal preservado: 6 PO, 2 PP e 8 PC. Nenhuma rolagem necessária. A fertilidade de Breu permanece não comprovada.
+
+
+## [1612] JOGADOR
+
+- Vamos lá meu amigo vou montado para o Breu se acostumar comigo
+
+## [1613] MESTRE
+
+### Dia 65 — 11h20 | Ruas das Três Fontes
+
+Você monta Breu e segue ao passo, acompanhando Ed, que caminha ao seu lado. O garanhão movimenta as orelhas ao passar por uma carroça carregada de lenha, mas mantém a marcha tranquila e responde aos pequenos ajustes das rédeas.
+
+— Então, meu amigo — diz Ed, olhando para você. — Sobre o que queria conversar comigo antes de partir?
+
+Pouco adiante, a fachada da estalagem de Alda já está à vista. O cheiro de carne assada e pão fresco anuncia a proximidade do almoço.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Rua próxima à estalagem de Alda, Dia 65, 11h20.
+- **NPCs Presentes e Relação:** Ed — amigo e cartógrafo contratado; Breu — montaria de Eron.
+- **Linha de Missão Ativa:** Preparativos para a viagem à jurisdição vizinha.
+- **Eventos Cruciais Ocorridos:** Primeiro deslocamento de Breu após a compra; conversa com Ed iniciada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.560 PO.
+
+Nenhuma rolagem ou despesa. A conferência das contas com Alda permanece pendente.
