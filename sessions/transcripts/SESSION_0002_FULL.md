@@ -1622,3 +1622,46 @@ Thaelion ri.
 
 *Passeios ainda não iniciados. Nenhuma caça, intervenção ambiental, rolagem ou despesa.*
 
+
+## [1770] JOGADOR
+
+- fiquem a vontade eles são gente boa
+- sistema tem alguma pendendia ou algo por fazer que exija minha atenção?
+
+## [1771] MESTRE
+
+### Dia 78 — 06h20 | Refeitório do Salão dos Seis Caminhos
+
+— Obrigado, filho. Vou procurar Tharandor depois do café — responde Thaelion.
+
+O Sistema Central realiza uma breve consulta aos registros operacionais.
+
+— Guardião, não há emergência comunicada pelos Seis Caminhos. Entretanto, existem assuntos que dependem de sua decisão ou acompanhamento.
+
+| Pendência | Situação |
+|---|---|
+| Segurança | Verificar o selamento da entrada original do Veyra após a chegada da família. |
+| Equipamentos | Retirar sua meia-armadura de mithral e decidir sobre a fabricação do Manto Élfico. |
+| Administração | Definir a composição do Conselho dos Seis e delegar responsabilidades. |
+| Estrada comercial | Aguardar o levantamento detalhado de Ed Harren. |
+| Comércio exterior | Conciliar as despesas do transporte familiar e os adiantamentos com Harlan. |
+| Patrimônio | Atualizar o balanço das reservas, incluindo a reposição do ouro e os reparos da frota. |
+| História de Thûn-Khazad | Prosseguir na investigação das circunstâncias do Grande Selamento. |
+
+— Recomendo verificar primeiro a entrada do Veyra, cujo fechamento após a chegada de seus familiares ainda não foi confirmado no registro. Os demais assuntos podem ser tratados gradualmente. A produção militar, a manutenção das instalações e as atividades da Mina e do Vale continuam sob as diretrizes existentes.
+
+Gruner olha para você.
+
+— Pelo menos não precisamos resolver tudo antes do almoço, rapaz.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos.
+- **NPCs Presentes e Relação:** Sete familiares e Sistema Central — aliados.
+- **Linha de Missão Ativa:** Administração e segurança de Thûn-Khazad.
+- **Eventos Cruciais Ocorridos:** Sistema apresenta pendências administrativas, patrimoniais, técnicas e de segurança.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*O relatório distingue pendências de emergências; ausência de confirmação do fechamento não significa que a entrada esteja aberta. Nenhuma nova ordem executada, rolagem ou despesa.*
+
