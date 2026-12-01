@@ -19488,3 +19488,61 @@ Ribeira Alta — 2.200 ha
 - **Horário:** Dia 69, 15h30.
 
 *Horário de emissão definido pelo Mestre. A concessão de ferro preexistente nas Três Fontes e os direitos de passagem constituídos permanecem preservados. Nenhuma nova rolagem.*
+
+
+## [1650] JOGADOR
+
+- Ótimo e obrigado, assim que tiver a altimetria e puder definir um traçado aviso o senhor agora tenho que voltar para o três fontes
+- Volto para a estalagem da Alda no três fontes
+
+(Quando minha família chega mesmo?)
+
+## [1651] MESTRE
+
+### Dia 69 — 15h35 | Intendência de Ribeira Alta
+
+— Ficarei aguardando, senhor River. Uma boa viagem de retorno e que os deuses protejam seu caminho — responde Alaric.
+
+Você guarda os documentos na Bolsa Porta-Tudo, monta Breu e inicia a viagem de volta às Três Fontes.
+
+### Dia 72 — 18h10 | Estalagem de Alda
+
+Após três noites em hospedarias pelo caminho, você avista novamente o povoado das Três Fontes. Breu chega cansado, mas sem ferimentos aparentes.
+
+Ao vê-lo diante da estalagem, Alda abre um sorriso.
+
+— Ora, ora! Finalmente voltou! Estava começando a achar que tinha comprado o outro condado inteiro!
+
+Ela limpa as mãos no avental.
+
+— E então? Conseguiu o restante da serra?
+
+---
+
+**Previsão de chegada da sua família**
+
+Dia 66 — Dia 72 — Dia 76 — Dia 80
+Hoje: Dia 72
+Chegada prevista: Dia 76–80
+
+- Partida prevista de Valdreon: Dia 66.
+- Sete passageiros, duas carroças e quatro guardas.
+- Chegada estimada: entre os dias 76 e 80.
+- **Faltam de 4 a 8 dias**, caso a viagem esteja seguindo o planejamento.
+
+Harlan ainda precisa confirmar a partida efetiva da família.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Três Fontes.
+- **NPCs Presentes e Relação:** Alda — amiga.
+- **Linha de Missão Ativa:** Levantamento detalhado da propriedade e chegada da família.
+- **Eventos Cruciais Ocorridos:** Retorno com os dois títulos definitivos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Propriedade:** 4.500 hectares.
+- **Despesa da viagem:** 5 PO.
+- **Caixa territorial:** 1.732 PO e 5 PP.
+
+*Viagem de retorno e despesas adjudicadas pelo Mestre, seguindo o padrão da viagem de ida. Despesa debitada do caixa territorial. Nenhuma nova rolagem.*
