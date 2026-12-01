@@ -1280,3 +1280,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia78, 06h05: Eron reúne-se à família no refeitório e inicia café da manhã. Gruner elogia banho quente, Brakka confirma banho e pergunta sobre visita a Três Fontes. Consumo exato não aferido. Sem rolagens ou despesas. Turnos1758–1759.
 
 - Dia78, 06h10: Eron pergunta projetos de Gruner e mantém visita ao povoado indefinida. Gruner deseja estudar Grande Forja e produzir ferramentas próprias; Brakka pretende conhecer melhor Porto. Nenhum projeto iniciado, retirada, nomeação, viagem, rolagem ou despesa. Turnos1760–1761.
+
+- Dia78, 06h12: Eron sugere ferramentas especiais para si e consulta armadura de mithral e Manto Élfico. Sistema confirma armadura pronta em Khaz-Vardun e projeto do manto localizado em Baraz-Khaz. Gruner propõe visitar Oficina após café. Nenhuma retirada, fabricação nova, rolagem ou despesa. Turnos1762–1763.
