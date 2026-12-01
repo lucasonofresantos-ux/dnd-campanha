@@ -6058,3 +6058,18 @@ day76_family_arrival_tres_fontes:
   territorial_cash_gp: 2073.22
   personal_money: {gold: 0, silver: 9, copper: 8}
   last_saved_turn: 1699
+
+
+day76_family_introductions:
+  time: "Dia76 20h10"
+  scene: "Estalagem de Alda, Três Fontes"
+  present: ["sete familiares", "Alda", "Ed Harren", "Harlan"]
+  activity: "Eron explica que não mora na estalagem, revela propriedade da serra e origem do mapa com Ed. Família reage; chega à Alda, onde Ed termina refeição. Condutor avisa Harlan, que comparece e aguarda registros de viagem. Apresentações realizadas, Gruner questiona mapa e Ed nega autoria da cópia das runas. Alda oferece jantar, ainda não aceito. Presenças e reações adjudicadas. Sem hospedagem, quitação, revelação do complexo, gasto, XP ou rolagem."
+  family_knows_veyra_ownership: true
+  family_knows_thun_khazad: false
+  transport_settlement: "pendente de conferência"
+  mount_location: "Três Fontes, junto à estalagem; alojamento não contratado"
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1701
