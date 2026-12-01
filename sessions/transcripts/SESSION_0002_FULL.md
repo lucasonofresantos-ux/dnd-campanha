@@ -133,3 +133,94 @@ Nikka e seus irmãos se aproximam, curiosos. A porta continua fechada, sem revel
 
 *Correção de auditoria: os sete dados dos familiares apresentados no turno anterior não foram efetivamente executados em Python. Invalidei esses resultados no registro, preservando a chegada já narrada como adjudicação do Mestre e os três testes legítimos de Eron. Nenhuma nova rolagem.*
 
+
+## [1712] JOGADOR
+
+Eu só dou um sorriso retiro a chave que herdei dele e encaixo
+
+- Bem vindos a (o nome do salão dos 6) o salão dos 6 nossa nova casa vamos ao vale, o nascer do sol lá é lindo
+
+## [1713] MESTRE
+
+### Dia 77 — 06h42 | Entrada secreta de Thûn-Khazad
+
+Você sorri, retira a chave herdada de **Gruner Barba de Cobre** e a encaixa no ponto exato da rocha.
+
+Por um instante, nada acontece. Então runas antigas despertam sob a superfície da pedra, emitindo um brilho baixo e quente. Um som profundo ecoa do interior da montanha — metal antigo movendo-se sobre trilhos esquecidos — e a parede de rocha se separa lentamente, revelando a passagem oculta. O ar que sai lá de dentro é fresco, seco e carregado com o cheiro de pedra, forja adormecida e história.
+
+— **Bem-vindos ao Salão dos Seis Caminhos... nossa nova casa. Vamos ao Vale. O nascer do sol lá é lindo.**
+
+Por alguns segundos, ninguém fala. Gruner fica imóvel, encarando a abertura como se tivesse deixado de respirar. Nikka leva a mão ao peito. Brakka apenas deixa escapar um palavrão baixo. Thaelion estreita os olhos, atento, admirado. Seus irmãos olham para a entrada com a mesma expressão de quem vê uma lenda ganhar forma diante dos próprios olhos.
+
+### Dia 77 — 06h50 | Interior da montanha
+
+Você conduz a família, Breu e as mulas pelos corredores de pedra até o coração do complexo. A luz do amanhecer ainda toca a entrada atrás de vocês quando o caminho se abre no grande **Salão dos Seis Caminhos** — vasto, silencioso e monumental. Colunas anãs sobem como troncos de uma floresta de pedra, e os antigos corredores irradiam em seis direções.
+
+Gruner passa a mão pela barba, sem tirar os olhos da arquitetura.
+
+— ...Pelas forjas sagradas...
+
+Sem demora, você segue pelo caminho até **Barak-Zirak, o Vale**. E então o amanhecer finalmente se derrama sobre o lugar: o ouro do sol toca os campos, os canais brilham como fitas de metal líquido, a névoa sobe devagar sobre a água, e o vale inteiro parece despertar diante deles como uma promessa cumprida.
+
+Nikka para ao seu lado, com os olhos úmidos.
+
+— Você tinha razão, meu filho... é lindo.
+
+Gruner continua em silêncio. Pela primeira vez desde que chegou, ele parece não encontrar palavras.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Barak-Zirak, o Vale, em Thûn-Khazad.
+- **NPCs Presentes e Relação:** Sete familiares — aliados e família adotiva; Breu e três mulas de carga.
+- **Linha de Missão Ativa:** Revelar Thûn-Khazad à família e conduzi-los ao Vale.
+- **Eventos Cruciais Ocorridos:** Entrada secreta aberta com a chave herdada; família apresentada ao Salão dos Seis Caminhos e ao Vale.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+
+**Sincronização:** pendência de salvamento no GitHub nesta conversa, porque a ferramenta de GitHub não está disponível para mim agora. Não houve commit confirmado.
+
+## [1714] JOGADOR
+
+- Pai eu achei, não eram contos de fadas, é real os 6 caminhos são reais e este é Barak-Zirak, e por favor não se assustem com os moradores daqui ou o dragão são gente boa
+
+## [1715] MESTRE
+
+### Dia 77 — 06h55 | Barak-Zirak, o Vale
+
+Gruner olha para você e depois para os campos iluminados pelo amanhecer. Seus lábios tremem.
+
+— Barak-Zirak... Meu avô falava desse lugar. O Vale que alimentava os Seis Caminhos. E aquela chave... Pelas barbas de Moradin, passei a vida inteira carregando a chave de Thûn-Khazad sem saber!
+
+O velho anão enxuga os olhos com a manga e pousa a mão sobre seu ombro.
+
+— Você encontrou, meu filho. Você encontrou aquilo que gerações da nossa família acreditavam estar perdido para sempre.
+
+Brakka, que até então admirava os canais e as plantações, vira-se lentamente para você.
+
+— Espera aí. Volta naquela última parte... UM DRAGÃO?!
+
+Thaelion ergue uma sobrancelha.
+
+— Um dragão que conversa, presumo?
+
+Nikka coloca as mãos na cintura.
+
+— Ora, se meu filho diz que são gente boa, vamos conhecê-los. Mas espero que esse dragão não tenha o costume de comer visitas!
+
+Seus irmãos começam a perguntar uns aos outros se o dragão é grande, se sabe falar e se pode voar com alguém nas costas. Ao longe, alguns construtos agrícolas trabalham nos campos, e a água corre pelos canais recuperados.
+
+Gruner respira fundo.
+
+— Diga-me, Eron... Os outros cinco Caminhos também existem? A Grande Forja ainda está de pé?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Barak-Zirak, o Vale.
+- **NPCs Presentes e Relação:** Gruner, Nikka, Brakka, Thaelion e três irmãos — família.
+- **Linha de Missão Ativa:** Apresentar os Seis Caminhos e seus habitantes à família.
+- **Eventos Cruciais Ocorridos:** Família informada da existência dos Seis Caminhos e do dragão aliado.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+
+*Reações familiares adjudicadas pelo Mestre. Nenhuma rolagem ou despesa. Estado do fechamento da entrada exterior após a passagem ainda não confirmado.*
+
