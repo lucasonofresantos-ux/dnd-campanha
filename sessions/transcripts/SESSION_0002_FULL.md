@@ -20698,3 +20698,45 @@ Até o momento, nenhuma das duas carroças da família chegou ao povoado.
 *Interpretei sua declaração como autorização para avançar o tempo, realizar preparativos ordinários, descansar e retornar com Breu. A produção foi adjudicada pelo Mestre. Nenhuma missão específica foi concluída automaticamente, nenhum equipamento foi trocado e nenhuma nova rolagem foi necessária no percurso conhecido, sem ameaça imediata detectada.*
 
 [Nota de registro: indicador gráfico de efetivo representado em texto.]
+
+## [1686] JOGADOR
+
+- Bom dia exatamente e já vou ao Harlan ver se tem notícias
+
+Halan tudo bem me diz que tem notícias meu amigo
+
+## [1687] MESTRE
+
+### Dia 76 — 06h15 | Depósito de Harlan
+
+Harlan está conferindo algumas mercadorias quando você chega. Ao reconhecer sua voz, fecha o livro de registros e abre um sorriso.
+
+— Bom dia, meu amigo! Tenho notícias, sim!
+
+Ele retira um pequeno pergaminho de uma gaveta.
+
+— Recebi ontem à noite uma mensagem de um dos meus correspondentes. As duas carroças passaram pelo último entreposto comercial antes das Três Fontes. Os sete passageiros estão bem, assim como os guardas e os cavalos.
+
+Harlan aproxima-se e coloca a mão em seu ombro.
+
+— Se mantiverem o ritmo, **devem chegar amanhã, no Dia 77, durante a tarde.** Talvez antes do anoitecer de hoje, caso avancem mais do que o previsto.
+
+— E pelo que me informaram, Gruner não deixou nenhuma das suas ferramentas para trás! A carroça de bagagens está bastante carregada!
+
+Ele solta uma gargalhada.
+
+— Falta pouco, meu amigo. Muito pouco.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Depósito de Harlan, Três Fontes.
+- **NPCs Presentes e Relação:** Harlan — amigo e parceiro comercial.
+- **Linha de Missão Ativa:** Reencontro familiar.
+- **Eventos Cruciais Ocorridos:** Recebidas notícias favoráveis da viagem dos sete familiares.
+- **Previsão atualizada de chegada:** Dia 77, à tarde, sujeita às condições da estrada.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Andamento da viagem adjudicado pelo Mestre. Nenhuma nova despesa ou rolagem.*
+

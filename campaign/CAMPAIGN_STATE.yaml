@@ -5964,3 +5964,21 @@ day76_military_priority_and_return:
   dice_rolled: false
   adjudication: "Avanço temporal e preparativos ordinários interpretados da declaração do jogador; produção narrativa de 48 unidades, materiais consumidos ainda não conciliados; nenhuma missão específica concluída automaticamente. Percurso conhecido sem ameaça imediata detectada não exigiu teste; não garante ausência de observadores fora dos sensores."
   last_saved_turn: 1685
+
+
+day76_harlan_family_travel_update:
+  time: "Dia76 06h15"
+  scene: "Depósito de Harlan, Três Fontes"
+  present: ["Harlan", "Eron"]
+  activity: "Eron cumprimenta Alda e segue ao depósito para consultar Harlan. Harlan relata mensagem recebida na noite do Dia75: duas carroças familiares passaram pelo último entreposto comercial antes de Três Fontes; sete passageiros, guardas e cavalos bem segundo correspondente; carroça de bagagens bastante carregada com ferramentas de Gruner. Previsão revisada Dia77 à tarde, possibilidade de chegada antes do anoitecer do Dia76 se ritmo superior. Nenhuma chegada efetiva confirmada. Andamento narrativo adjudicado pelo Mestre."
+  family_transport: {passengers: 7, carts: 2, guards: 4, departure: "Dia66", expected_arrival: "Dia77 à tarde", earlier_possible: "Dia76 antes do anoitecer", arrival_confirmed: false, latest_report: "Dia75 à noite, último entreposto comercial; todos bem segundo correspondente"}
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 0
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1687
