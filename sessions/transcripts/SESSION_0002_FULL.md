@@ -19664,3 +19664,48 @@ Alda coloca as mãos na cintura, sorrindo.
 - **Conta pessoal:** 8 PC.
 
 *Nenhuma nova despesa ou rolagem.*
+
+
+## [1658] JOGADOR
+
+- Mas claro que pode e beba junto e da boa e comida também quero comemorar caralho
+
+## [1659] MESTRE
+
+### Dia 72 — 18h30 | Estalagem de Alda
+
+— Então hoje ninguém sai daqui de barriga vazia! — exclama Alda, rindo.
+
+Ela traz duas grandes jarras de sua melhor cerveja, travessas de carne assada, linguiças defumadas, queijos, batatas temperadas e pão fresco. Enche a própria caneca e se junta à mesa.
+
+Ed se levanta para brindar.
+
+— Há três semanas estávamos desenterrando documentos, examinando aqueles mapas horrorosos e discutindo com a Intendência. Agora esse desgraçado é dono de uma montanha inteira!
+
+Os auxiliares caem na gargalhada e erguem suas canecas.
+
+— **AO VEYRA!**
+
+Alda brinda com vocês e dá um longo gole.
+
+— E que nunca falte ouro para pagar a conta desta estalagem!
+
+Ed ri, enche novamente sua caneca e olha para você.
+
+— Amanhã conversamos sobre os mapas. Hoje vamos comemorar essa porra!
+
+A celebração prossegue entre cervejas, comida e histórias dos últimos dias de trabalho.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Três Fontes.
+- **NPCs Presentes e Relação:** Alda, Ed e quatro auxiliares — comemorando.
+- **Linha de Missão Ativa:** Levantamento detalhado do Veyra.
+- **Eventos Cruciais Ocorridos:** Celebração pela aquisição definitiva dos 4.500 hectares.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Conta da comemoração até o momento:** 2 PO, 6 PP e 8 PC, incluindo as duas cervejas anteriores.
+- **Caixa territorial:** 1.732 PO e 5 PP.
+
+*Preço das travessas e jarras estabelecido nesta cena. Conta ainda não quitada. Nenhuma nova rolagem.*
