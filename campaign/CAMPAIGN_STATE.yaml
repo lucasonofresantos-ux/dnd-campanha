@@ -5622,3 +5622,22 @@ day72_return_to_tres_fontes:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1651
+
+
+day72_alda_ed_reunion:
+  time: "Dia72 18h12"
+  scene: "Salão da estalagem de Alda"
+  present: ["Alda", "Ed Harren", "equipe de Ed"]
+  activity: "Eron pergunta por Ed e pede cerveja; Alda serve caneca por 4PC à conta pessoal, oferece cuidados de Breu ainda não aceitos. Ed voltou com equipe e trabalha em mapas; relata avanço qualitativo, sem dados quantitativos ainda. Puxa cadeira e pergunta sobre direitos do outro lado. Nenhum pagamento, consumo integral, XP ou rolagem. Presença da equipe e avanço qualitativo adjudicados pelo Mestre conforme trabalho delegado Dia65."
+  territorial_cash_gp: 1732.5
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 4
+  survey_progress_quantified: false
+  alda_team_credit_last_known_gp: 41
+  alda_team_credit_current: null
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1653
