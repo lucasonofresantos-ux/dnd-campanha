@@ -17830,3 +17830,46 @@ Harlan permanece em silêncio enquanto você lê. Depois de alguns instantes, se
 - **Patrimônio pessoal:** 6 PO, 2 PP e 8 PC.
 
 O valor reservado ainda não foi pago à Intendência. A carta foi criada pelo Mestre nesta cena; a partida da família permanece prevista para o Dia 66. Nenhuma rolagem necessária.
+
+
+## [1576] JOGADOR
+
+- Hoje é um dia ótimo e sabe quando eles chegam?
+
+Quardo o ouro na bolsa devoradora
+
+## [1577] MESTRE
+
+### Dia 65 — 08h50 | Armazém de Harlan
+
+Harlan sorri e ergue sua caneca.
+
+— E que venham muitos dias como este, meu amigo!
+
+Ele consulta seu livro de transportes.
+
+— Se partirem amanhã, calculo entre dez e catorze dias de viagem. Devem chegar entre os dias 76 e 80. As carroças estarão carregadas, principalmente com as ferramentas de Gruner. Pedi aos condutores que priorizem a segurança, não a velocidade.
+
+— Assim que receber notícias da caravana, mando avisá-lo pessoalmente.
+
+Você guarda as 7.210 peças de ouro na sua Bolsa Porta-Tudo, mantendo as 2.700 PO destinadas à Intendência separadas das demais.
+
+CAIXA TERRITORIAL
+
+7.355 PO
+
+Reserva para aquisição **2.700 PO**
+Saldo livre **4.655 PO**
+Quatro barras em sua posse 1.000 PO
+24 barras consignadas, valor bruto 6.000 PO
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Armazém de Harlan, Dia 65, 08h50.
+- **NPCs Presentes e Relação:** Harlan — amigo e parceiro comercial.
+- **Linha de Missão Ativa:** Aquisição do Veyra e chegada da família.
+- **Eventos Cruciais Ocorridos:** Ouro acondicionado; chegada estimada entre os dias 76 e 80.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+
+A bolsa registrada na ficha é a Bolsa Porta-Tudo (Bag of Holding), não a Bolsa Devoradora. Interpretei sua ação como uso do item que Eron possui. As 7.210 moedas pesam 144,2 lb (aproximadamente 65,4 kg); o peso total dos demais conteúdos não está integralmente conciliado, mas a capacidade registrada é de 500 lb. A previsão de viagem é uma estimativa nova de Harlan, não uma chegada garantida. Nenhuma rolagem ou despesa nova.
