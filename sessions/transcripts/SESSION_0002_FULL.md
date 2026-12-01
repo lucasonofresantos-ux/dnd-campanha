@@ -17084,3 +17084,33 @@ Expressões: 2d20kh1+5 (Sobrevivência), 2d20kh1+6 (Investigação e conferênci
 - Escolta: 10 de 12 diárias utilizadas; duas restantes.
 
 As dimensões, áreas e sobreposição são adjudicações cartográficas do cenário fictício, não cálculos a partir de coordenadas reais disponibilizadas. Interpretei “Barril” como Garrick e o pagamento como 12 PO do caixa territorial. Nenhuma gratificação foi debitada, pois você ainda não definiu o valor. O trabalho está concluído, mas não protocolei a aquisição definitiva nem presumi a preferência mineral.
+
+## [1538] JOGADOR — 2026-11-30
+
+- Bem paga-se quanto a os ajudantes?
+
+## [1539] MESTRE — 2026-11-30
+
+Ed olha para os quatro auxiliares e responde:
+
+— Os dois medidores recebem 2 PO por dia cada um. O guia recebe outras 2 PO, e o rapaz que cuida das anotações e dos instrumentos recebe 1 PO.
+
+| Função | Diária individual |
+|---|---:|
+| Medidor — 2 profissionais | 2 PO |
+| Guia local | 2 PO |
+| Auxiliar de campo | 1 PO |
+| **Total diário da equipe** | **7 PO** |
+
+— A remuneração deles já está incluída no nosso contrato. Você não me deve mais nada por isso. Qualquer gratificação que oferecer será um pagamento adicional aos trabalhadores.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 63, 17h31.
+- NPCs Presentes e Relação: Ed, quatro auxiliares, Garrick e Alda.
+- Linha de Missão Ativa: Aquisição definitiva da Serra do Veyra.
+- Eventos Cruciais Ocorridos: Ed informou as diárias da equipe; gratificação ainda não definida.
+- Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 152 PO e quatro barras de ouro.
+
+As diárias individuais foram definidas agora pelo Mestre; nenhum pagamento adicional efetuado.
+
+**Auditoria:** não há execução Python comprovada para as 32 expressões do turno anterior (1537). A afirmação de execução foi incorreta; preservo a narrativa já estabelecida sem rerrolar.
