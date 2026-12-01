@@ -18064,3 +18064,70 @@ Maela autentica uma cópia do termo de quitação e protocola o expediente compl
 - **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
 
 Remessa prevista para hoje; recebimento, preferência e avaliação mínima externos ainda não confirmados. Nenhuma nova despesa ou rolagem.
+
+
+## [1586] JOGADOR
+
+- Sim vou encaminhar uma cópia do título definitivo e o requerimento, se deram para alguém o direito ou lavra nesse meio tempo vão ter que cancelar
+
+## [1587] MESTRE
+
+### Dia 65 — 09h42 | Intendência das Três Fontes
+
+— Exatamente o que vamos requerer — responde o intendente. — Se concederam algum direito incompatível com a reserva administrativa depois de sua entrada em vigor, teremos fundamento para solicitar a suspensão e a anulação desse ato. Vamos exigir também uma certidão atualizada dos registros minerais.
+
+Maela acrescenta essas solicitações ao requerimento, incluindo a manutenção da avaliação na faixa mínima.
+
+### Dia 65 — 10h05 | Registro definitivo
+
+Após conferir os memoriais e os mapas elaborados por Ed, Maela conclui o registro. O intendente assina o título e imprime sobre a cera o selo oficial das Três Fontes.
+
+CONSELHO DAS TRÊS FONTES
+
+Título Definitivo de Propriedade Territorial e Direitos Minerais
+
+**Titular:** Eron River
+
+**Denominação:** Monte Veyra e cadeia montanhosa adjacente — parcela das Três Fontes.
+
+Área territorial: 2.300 ha
+
+Extensão superficial: 23 km²
+
+**Direitos reconhecidos**
+- Domínio definitivo da superfície delimitada.
+- Direitos de prospecção, extração e exploração dos recursos minerais disponíveis no subsolo.
+- Uso e administração da propriedade, respeitadas as restrições e os direitos anteriores legalmente constituídos.
+- Transmissão por herança ou alienação.
+
+**Anexos:** planta territorial e memorial descritivo.
+
+**Valor integral:** 2.825 PO — quitado.
+
+**Data de registro:** Dia 65, às 10h05.
+
+PROPRIEDADE DEFINITIVA
+
+Assinado, registrado e selado pela Intendência.
+
+Maela entrega o título original e prepara uma cópia autenticada, anexando-a ao requerimento, ao termo de quitação e à decisão do Conselho. O expediente é entregue ao serviço de mensageria oficial.
+
+Ed contempla o documento e estende a mão para cumprimentá-lo.
+
+— Parabéns, proprietário do Veyra! Temos 2.300 hectares definitivamente registrados. Agora faltam os outros 2.200.
+
+O intendente sorri.
+
+— Espero que faça bom uso dessas terras, Eron.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Intendência das Três Fontes, Dia 65, 10h05.
+- **NPCs Presentes e Relação:** Ed, Maela e intendente — colaboradores.
+- **Linha de Missão Ativa:** Aquisição dos 2.200 ha restantes e levantamento interno detalhado.
+- **Eventos Cruciais Ocorridos:** Título definitivo local expedido e entregue; expediente complementar entregue à mensageria oficial.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO livres, quatro barras em posse e 24 consignadas.
+
+**Progresso territorial:** 2.300 de 4.500 ha requeridos (51,11%) registrados definitivamente. Os 2.200 ha restantes continuam sob posse provisória, respeitados os direitos anteriores. Nenhuma concessão externa foi cancelada ou confirmada neste turno; o recebimento e a decisão externa seguem pendentes. O título e suas cláusulas são elementos jurídicos fictícios adjudicados pelo Mestre. Nenhuma despesa ou rolagem nova.
