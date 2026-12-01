@@ -1334,3 +1334,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Jantar dia78 no refeitório com sete familiares. Eron delega três encomendas: cimitarra de aço Língua de Fogo, Adaga de Veneno, Tiro Repetitivo na besta da Oficina. Planos pessoais preservados, sem prazo das armas. Runa em curso. Brakka relata carroceiro conhecido de vista que perguntou se Eron ainda estava na guarda, sem pedir endereço. Nikka e Thaelion não relatam procura.
 
 - Dia 78, jantar. Eron relata que não desembainhou a espada desde a chegada a Três Fontes e estranha a quietude após a falsa acusação. Brakka esclarece o alcance do relato; Thaelion pergunta pelas circunstâncias da partida de Valdreon. Nenhuma nova evidência de perseguição.
+
+- Dia 78, jantar. Thaelion reconhece Ralf Veyran e o nome do sargento Darian Voss. Pergunta se Eron se refere ao reencontro pós-exílio; não estabelece detalhes de Pulgueiro.

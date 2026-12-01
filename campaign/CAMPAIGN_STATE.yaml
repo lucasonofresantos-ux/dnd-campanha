@@ -6624,3 +6624,7 @@ day78_family_concern:
   scene: "Refeitório dos Seis Caminhos"
   activity: "Eron relata que não desembainhou a espada desde a chegada a Três Fontes e estranha a quietude após a falsa acusação. Brakka esclarece o alcance do relato; Thaelion pergunta pelas circunstâncias da partida de Valdreon. Nenhuma nova evidência de perseguição."
   last_saved_turn: 1815
+
+day78_ralf_sergeant:
+  activity: "Thaelion reconhece Ralf Veyran e o nome do sargento Darian Voss. Pergunta se Eron se refere ao reencontro pós-exílio; não estabelece detalhes de Pulgueiro."
+  last_saved_turn: 1817

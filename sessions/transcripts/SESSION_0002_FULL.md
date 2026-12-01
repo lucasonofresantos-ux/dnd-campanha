@@ -2368,3 +2368,27 @@ Thaelion espera um pouco antes de falar. — Sobre quem armou aquilo, tem uma co
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1816] JOGADOR
+
+- Se lembra do Ralf e do desgraçado do sargento?
+
+### MESTRE — atualização
+
+Thaelion pousa a caneca ao ouvir o nome de Ralf.
+
+## [1817] MESTRE
+
+— **Ralf Veyran?** Lembro, filho. Tu já conhecia o Ralf lá nas Ruas Baixas, antes de entrar pra Guarda. E o sargento era **Darian Voss**. Dele eu lembro o nome. Conhecia melhor o Ralf.
+
+Thaelion deixa a caneca onde está. — Quando te perguntei da tua saída de Valdreon, achei que tu tava falando dos dias logo depois do exílio. Tu tá falando de quando tornou a encontrar aqueles dois?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Refeitório do Salão dos Seis Caminhos, jantar do dia 78.
+- **NPCs Presentes e Relação** — Thaelion, Brakka, Nikka, Gruner e teus três irmãos, em família.
+- **Linha de Missão Ativa** — Conversa sobre Ralf Veyran e o sargento Darian Voss.
+- **Eventos Cruciais Ocorridos** — Thaelion reconheceu os nomes e deu espaço para Eron contar o que houve depois do exílio.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.
