@@ -355,3 +355,5 @@
 - [1502–1503] Dia52 15h35. Sessão 0002, ERON-RIVER-ASTERION-001. Durnak relata pistas preliminares sobre pedreira de origem do mithral, em conversa reservada. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
 
 - [1504–1505] Dia52 15h38. Sessão 0002, ERON-RIVER-ASTERION-001. Conversa reservada com Durnak sobre aquisição, limites da reserva e pedreira. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+
+- [1536–1537] Dias58–63. Sessão 0002, ERON-RIVER-ASTERION-001. Levantamento e memoriais concluídos, 29.300 m de perímetro e 4.500 ha líquidos requeridos. Aquisição e preferência pendentes. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
