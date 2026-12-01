@@ -5936,3 +5936,31 @@ day73_mine_administrators_reunion_report:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1683
+
+
+day76_military_priority_and_return:
+  time: "Dia76 06h00"
+  scene: "Estalagem de Alda, Três Fontes"
+  present: ["Alda", "Breu", "Eron"]
+  activity: "Eron confirma intenção de trazer família para morar em Thûn-Khazad, sem atribuir cargos nem decidir por eles. Ordena prioridade à fabricação militar. Sistema aceita, preservando serviços essenciais, manutenção e acordos ambientais. Durante Dias73–75, Eron acompanha administração e preparativos ordinários; alojamentos existentes disponibilizados para sete familiares, Breu alimentado e descansado. Fabricadas 48 unidades militares destinadas à Lança, 36 sentinelas convencionais, 6 guardiões da fortaleza e 6 bastiões rúnicos. Outros projetos prosseguem sem novos números ou conclusão. Dia76 03h00 após descanso e café, Eron parte com Breu, sensores sem humanoides detectados nas proximidades, entrada selada e camuflada após saída. Chega à Alda às06h00. Duas carroças familiares ainda não chegaram. Sem nova rolagem, XP, gasto ou transferência de equipamento."
+  production_priority: "militar, sem interromper serviços essenciais e acordos ambientais"
+  new_fabrication: {sentinels: 36, fortress_guardians: 6, runic_bastions: 6, total: 48, destination: "Dun-Khazâr"}
+  active: {hall: 150, workshop: 561, mine: 570, valley: 822, lance: 880, saber: 432, thoradin: 540, escort: 20, total: 3975}
+  military: {sentinels: 637, fortress_guardians: 22, runic_bastions: 38, runic_artillery: 24, engineering_colossi: 24, total: 745, escort: 20}
+  lance_target: {current: 880, target: 1200, gap: 320, progress_pct_approx: 73.3}
+  original_scope_target: {current: 3003, target: 3362, gap: 359}
+  family: {lodging_available: 7, consent_to_reside: pending, expected_arrival: "Dias76–80", arrived: false}
+  mount_location: "Estalagem de Alda, com Eron"
+  mount_health: "alimentado, descansado, sem lesões relatadas"
+  entrance_state: "selada e camuflada"
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  personal_pending_bill_cp: 0
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  adjudication: "Avanço temporal e preparativos ordinários interpretados da declaração do jogador; produção narrativa de 48 unidades, materiais consumidos ainda não conciliados; nenhuma missão específica concluída automaticamente. Percurso conhecido sem ameaça imediata detectada não exigiu teste; não garante ausência de observadores fora dos sensores."
+  last_saved_turn: 1685

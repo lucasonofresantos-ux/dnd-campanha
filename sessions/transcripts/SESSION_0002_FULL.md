@@ -20608,3 +20608,93 @@ Gharum bate amistosamente a mão em seu ombro.
 
 *Relato qualitativo da recuperação mineral adjudicado pelo Mestre. Nenhuma nova jazida confirmada, despesa ou rolagem.*
 
+
+## [1684] JOGADOR
+
+- Pretendo sim, e que bom que tudo está ocorrendo bem
+- Sistema uma coisa priorize a fabricação das unidades militares por favor
+
+Vou resolver tudo até estar dia ,76 as 6 nas três fontes
+
+## [1685] MESTRE
+
+### Dia 73 — 14h00 | Barak-Zirak
+
+— Compreendido, Guardião. A fabricação de unidades militares passará a ter prioridade sobre a expansão civil, preservando os serviços essenciais, a manutenção e os acordos estabelecidos com os administradores — responde o Sistema Central.
+
+Thar'Gorun concorda:
+
+— Temos reservas suficientes para sustentar a produção sem aumentar o ritmo de extração.
+
+Gharum sorri.
+
+— E quando sua família chegar, queremos conhecê-la!
+
+## Dias 73 a 75 — Thûn-Khazad
+
+Você permanece no complexo, acompanhando as atividades administrativas, convivendo com seus amigos e organizando os preparativos para a recepção dos familiares.
+
+São disponibilizados alojamentos para os sete integrantes da família, sem atribuir cargos ou funções antecipadamente. Breu recebe alimentação, água e descanso.
+
+### Balanço antes da partida
+
+| Indicador | Dia 73 | Dia 76 |
+|---|---:|---:|
+| Construtos operacionais | 3.927 | 3.975 |
+| Efetivo militar geral | 697 | 745 |
+| Efetivo de Dun-Khazâr | 832 | 880 |
+| Escolta pessoal | 20 | 20 |
+
+**Novas unidades militares fabricadas:**
+
+| Unidade | Quantidade |
+|---|---:|
+| Sentinelas convencionais | 36 |
+| Guardiões da Fortaleza | 6 |
+| Bastiões rúnicos | 6 |
+| **Total** | **48** |
+
+**Meta de efetivo de Dun-Khazâr: 73,3%**
+
+880 / 1.200
+
+Restam 320 unidades de diversas especializações para atingir a meta territorial.
+
+A reposição do ouro, a recuperação naval, as pesquisas rúnicas e a catalogação das gemas continuam em andamento.
+
+---
+
+### Dia 76 — 03h00 | Salão dos Seis Caminhos
+
+Após descansar e tomar o café da manhã, você recolhe Breu e se prepara para partir.
+
+— Sensores exteriores não indicam presença de humanoides nas proximidades da entrada, Guardião. Boa viagem. Aguardaremos seu retorno com sua família.
+
+Você percorre o caminho conhecido durante a madrugada. A entrada permanece selada e camuflada após sua saída.
+
+### Dia 76 — 06h00 | Estalagem de Alda, Três Fontes
+
+O povoado começa a despertar. O cheiro de pão assado escapa pelas janelas da estalagem enquanto os primeiros comerciantes abrem suas portas.
+
+Alda reconhece você quando chega com Breu.
+
+— Bom dia, Eron! Chegou cedo! Veio esperar sua família, não foi?
+
+Até o momento, nenhuma das duas carroças da família chegou ao povoado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda, Três Fontes.
+- **NPCs Presentes e Relação:** Alda — amiga.
+- **Linha de Missão Ativa:** Recepcionar a família.
+- **Eventos Cruciais Ocorridos:** Produção militar priorizada; 48 novas unidades fabricadas; retorno no horário planejado.
+- **Condições do Jogador:** Descansado | 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- **Caixa territorial:** 2.073 PO, 2 PP e 2 PC.
+- **Data atual:** Dia 76, às 06h00.
+- **Chegada prevista da família:** Entre hoje e o Dia 80.
+
+*Interpretei sua declaração como autorização para avançar o tempo, realizar preparativos ordinários, descansar e retornar com Breu. A produção foi adjudicada pelo Mestre. Nenhuma missão específica foi concluída automaticamente, nenhum equipamento foi trocado e nenhuma nova rolagem foi necessária no percurso conhecido, sem ameaça imediata detectada.*
+
+[Nota de registro: indicador gráfico de efetivo representado em texto.]
