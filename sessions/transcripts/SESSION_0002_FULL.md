@@ -1342,3 +1342,33 @@ O calor da Grande Forja preenche a oficina, acompanhado pelo som cadenciado dos 
 
 *Transferência de aproximadamente 70 kg de ferramentas concluída, liberando capacidade interna da Bolsa Porta-Tudo, cujo peso externo permanece inalterado. As ferramentas pertencem a Gruner. Nenhuma nomeação administrativa, rolagem ou despesa. Horários e reações adjudicados.*
 
+
+## [1754] JOGADOR
+
+- Boa noite pai, até depois e fique a vontade
+
+## [1755] MESTRE
+
+### Dia 77 — 16h51 | Khaz-Vardun, a Oficina
+
+Gruner sorri por entre a barba ruiva.
+
+— Boa noite, meu filho. E que a forja nunca se apague!
+
+Ele olha para a Grande Forja e depois para suas ferramentas recém-guardadas.
+
+— Acho que ainda vou ficar um pouquinho por aqui. Faz muito tempo que não me sinto tão em casa.
+
+O velho anão lhe dá uma última palmada carinhosa no ombro antes de voltar à bancada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Khaz-Vardun, a Oficina.
+- **NPCs Presentes e Relação:** Gruner — pai adotivo; construtos — aliados.
+- **Linha de Missão Ativa:** Acomodação familiar e visita a Três Fontes amanhã.
+- **Eventos Cruciais Ocorridos:** Despedida de Gruner, que permanece na Oficina.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2. Descanso longo ainda não iniciado.
+
+*Sem rolagens, despesas ou alterações mecânicas.*
+
