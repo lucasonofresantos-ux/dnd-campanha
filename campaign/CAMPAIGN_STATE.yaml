@@ -6022,3 +6022,13 @@ day76_family_reunion:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1693
+
+
+day76_family_embrace:
+  time: "Dia76 11h45"
+  scene: "Estrada comercial de Valdreon"
+  activity: "Eron abraça familiares e pergunta sobre saúde e viagem. Gruner brinca sobre martelo e idade, Nikka relata viagem cansativa sem doenças, Brakka elogia organização e pergunta motivo do convite, Thaelion e irmãos abraçam Eron. Gruner confirma ferramentas e pergunta o que Eron encontrou. Comitiva permanece parada; nenhum segredo revelado, gasto, XP ou rolagem. Reações adjudicadas pelo Mestre."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1695
