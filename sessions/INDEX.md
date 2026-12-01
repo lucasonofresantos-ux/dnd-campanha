@@ -360,3 +360,4 @@
 
 - [1538–1539] Dia63 17h31. Sessão 0002. Ed informa diárias dos auxiliares, 7 PO/dia no total, incluídas no contrato; gratificação pendente. Correção da auditoria das rolagens do turno1537.
 - [1540–1541] Dia63 17h35. Sessão 0002. Gratificação de 7 PO paga; Ed prepara pedidos territoriais e minerais e impugnação para Dia64. Transcrição em sessions/transcripts/SESSION_0002_FULL.md.
+- [1542–1543] Dia63 17h38. Eron esclarece estratégia de preferência territorial e mineral; Ed consultará Maela e solicitará avaliação integral. Nenhum novo protocolo. Transcrição em SESSION_0002_FULL.md.
