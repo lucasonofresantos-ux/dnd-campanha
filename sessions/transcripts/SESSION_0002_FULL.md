@@ -17152,3 +17152,36 @@ Ele enumera o que será preparado:
 - Caixa territorial: 145 PO e quatro barras de ouro.
 
 A gratificação saiu do caixa territorial: 2 PO para cada medidor, 2 PO para o guia e 1 PO para o auxiliar. A gratificação de Ed permanece sem valor definido. Os novos requerimentos ainda não foram protocolados; a preferência e o indeferimento concorrente não estão garantidos.
+
+## [1542] JOGADOR — 2026-11-30
+
+- A diferença é que estamos pegando também o direito sobre a superfície e pagando inteiro a preferência é nossa principalmente pelo pedido de posse provisória a partir do momento que for protocolado a nossa passa na frente e aí é se tenho o dinheiro suficiente para pagar a licença do outro e como não foi deferido deixa de ser uma disputa, por isso pedi a posse provisória coisa que o outro deixou passar
+
+## [1543] MESTRE — 2026-11-30
+
+### Dia 63 — 17h38 | Estalagem de Alda
+
+Ed volta a abrir o documento do Conselho e passa o dedo sobre uma das cláusulas.
+
+— Exatamente por isso a reserva administrativa foi importante. Está escrito aqui: proibição de novas concessões incompatíveis enquanto a reserva estiver vigente. Eles apresentaram um pedido de prospecção, mas, na última consulta, não possuíam concessão deferida nem direito constituído sobre a superfície.
+
+— Nós temos a posse provisória aprovada nas duas jurisdições, o levantamento completo e a intenção de adquirir tanto a superfície quanto os direitos minerais. Se a reserva externa abrange aqueles sessenta hectares, temos um fundamento concreto para impedir a concessão incompatível enquanto nosso processo tramita.
+
+Ele faz uma anotação na margem do requerimento.
+
+— Vou pedir que Maela confirme se o protocolo anterior deles lhes conferiu alguma preferência expressa. Se não conferiu, não estaremos tomando uma lavra de ninguém. Estaremos requerendo direitos ainda disponíveis, sob uma reserva que já está em seu nome.
+
+— E vou solicitar a avaliação oficial do preço integral das terras e das licenças. Se aceitarem sua preferência e você puder quitar os valores, podemos concluir tudo sem parcelamento. Não vejo motivo para oferecer indenização por uma licença que nunca foi concedida, salvo se houver algum direito indenizável previsto nos registros.
+
+Ed fecha a pasta.
+
+— Agora entendo melhor por que você insistiu tanto naquela posse provisória.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 63, 17h38.
+- NPCs Presentes e Relação: Ed, quatro auxiliares, Garrick e Alda — aliados.
+- Linha de Missão Ativa: Aquisição definitiva da superfície e dos direitos minerais.
+- Eventos Cruciais Ocorridos: Estratégia jurídica esclarecida; Ed incluirá pedido de avaliação integral e verificação da prioridade do requerimento anterior.
+- Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro | Crédito na Intendência: 470 PO.
+
+A cláusula de reserva contra novas concessões incompatíveis já constava da decisão do Dia 52. A prioridade automática sobre requerimento anterior ainda não está comprovada. Nenhum novo protocolo, pagamento ou avanço para o dia seguinte.
