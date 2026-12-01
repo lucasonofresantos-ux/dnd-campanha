@@ -1119,3 +1119,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia65, 10h18: Eron delega levantamento interno dos 2300 ha a Ed sem escolta, preparação hoje e início previsto Dia66 06h00, relatórios diários na Alda. Gratificação prometida após aquisição externa, valor indefinido. Maela estima resposta externa Dias69–71, sem garantia. Nenhuma despesa, rolagem ou avanço de campo. Turnos 1596–1597.
 
 - Dia65, 10h20: Eron consulta possibilidade de acelerar processo presencialmente; Maela estima chegada a cavalo Dias67–68 se partir hoje e oferece carta de apresentação e cópias. Deliberação e avaliação não garantidas; nenhuma partida, emissão, despesa ou rolagem. Turnos 1598–1599.
+
+- Dia65, 10h22–10h30: Maela entrega carta oficial de apresentação assinada e selada e cópias autenticadas do processo. Indica Osric, comerciante de montarias no estábulo da saída norte. Ed aguarda escolha de lugar para conversa antes da viagem. Nenhuma compra, partida, despesa ou rolagem. Turnos 1600–1601.
