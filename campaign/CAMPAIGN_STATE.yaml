@@ -6073,3 +6073,17 @@ day76_family_introductions:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1701
+
+
+day76_family_dinner_mule_preparations:
+  time: "Dia76 20h25"
+  scene: "Estalagem de Alda"
+  activity: "Eron solicita jantar e bebidas de qualidade para todos e animais de carga para partida de madrugada. Alda serve jantar para 11 à mesa (Eron, 7 familiares, 3 amigos), preço 7PO adjudicado. Harlan consulta Osric por ajudante, reserva 3 mulas a 8PO e 3 selas de carga com arreios a 5PO, entrega antes da madrugada prevista, não realizada. Total 46PO a acertar, nenhum débito efetuado; hospedagem, peso de bagagens e prestação de contas transporte anterior pendentes. Nikka pergunta sobre montanha. Sem rolagem ou XP."
+  pending_expenses_gp: {dinner: 7, mules_and_tack: 39, total: 46}
+  mule_reservation: {count: 3, delivered: false, paid: false, baggage_weight_confirmed: false}
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1703
