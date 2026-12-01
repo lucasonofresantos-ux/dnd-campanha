@@ -19709,3 +19709,47 @@ A celebração prossegue entre cervejas, comida e histórias dos últimos dias d
 - **Caixa territorial:** 1.732 PO e 5 PP.
 
 *Preço das travessas e jarras estabelecido nesta cena. Conta ainda não quitada. Nenhuma nova rolagem.*
+
+
+## [1660] JOGADOR
+
+- A gente merece porra!
+- Valeu a pena passar dias querendo arrancar os próprios olhos da cara vendo aqueles mapas, porra valeu a pena!
+
+## [1661] MESTRE
+
+### Dia 72 — 18h35 | Estalagem de Alda
+
+Ed quase engasga com a cerveja de tanto rir.
+
+— E aquele mapa em que o desgraçado desenhou um riacho subindo a montanha? Até hoje não sei como aquele sujeito conseguiu autorização para trabalhar como cartógrafo!
+
+Um dos auxiliares começa a rir.
+
+— Mestre Ed, nunca vi o senhor xingar tanto um pedaço de papel!
+
+— E com razão, porra! — responde Ed, batendo na mesa.
+
+Alda balança a cabeça, divertida.
+
+— Vocês compraram uma montanha e estão comemorando porque não precisam mais olhar para mapas ruins?
+
+Ed ergue novamente a caneca.
+
+— Eron, quando terminarmos nosso levantamento, aquela intendência vai descobrir como se faz um mapa de verdade!
+
+Ele brinda com você.
+
+— **À cartografia decente e ao caralho do Veyra!**
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Estalagem de Alda.
+- **NPCs Presentes e Relação:** Alda, Ed e quatro auxiliares — amizade e camaradagem.
+- **Linha de Missão Ativa:** Levantamento detalhado da serra.
+- **Eventos Cruciais Ocorridos:** Celebração da aquisição.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Conta pendente:** 2 PO, 6 PP e 8 PC.
+
