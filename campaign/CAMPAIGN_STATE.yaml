@@ -6226,3 +6226,13 @@ day77_family_sustainable_trade_intentions:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1729
+
+
+day77_family_six_paths_tour:
+  time: "Dia77 08h20–16h00"
+  scene: "Thoradin, Porto"
+  activity: "Eron pede visita detalhada a todos os Caminhos com cinco administradores; Vaeltharion aceita permanecer no Vale. Construtos cuidam de Breu, três mulas e bagagens. Visita Barak-Zirak 08h30–09h30, Karak-Mith 09h40–10h40, Khaz-Vardun 10h50–12h00, almoço Salão 12h00–12h40, Dun-Khazâr 12h50–13h40, Baraz-Khaz 13h50–14h40, Thoradin 14h50–16h00. Sistema explica instalações sem certificar novos inventários. Gruner deseja voltar à Oficina; Brakka interessado em porto mas requer estudo, nenhum aceite definitivo ou nomeação. Familiares e administradores em Thoradin. Animais e bagagens no Vale sob cuidados. Horários, almoço e reações adjudicados; consumo não conciliado. Sem rolagem, gasto em moedas ou abertura exterior. Fechamento da entrada original continua não confirmado."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1731
