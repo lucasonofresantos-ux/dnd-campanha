@@ -20173,3 +20173,336 @@ Lethárien sorri.
 
 *Progresso qualitativo dos territórios adjudicado pelo Mestre. Balanço quantitativo ainda não apresentado. Nenhuma nova despesa, rolagem ou reprodução autorizada.*
 
+
+## [1678] JOGADOR
+
+- Ah vão gostar deles
+- Sistema por favor o relatório completo
+
+## [1679] MESTRE
+
+# Dia 73 — 13h10 | Barak-Zirak
+
+O Sistema Central responde, em anão:
+
+— Conforme solicitado, Guardião. Apresentarei o balanço administrativo, patrimonial, produtivo e militar de Thûn-Khazad. Durante sua ausência, respeitamos as determinações estabelecidas e a autonomia dos administradores da Mina e do Vale.
+
+Os construtos trazem os registros para a mesa, enquanto Tharandor, Lethárien e Ssyraeth acompanham a apresentação.
+
+# Relatório geral de Thûn-Khazad
+
+Construtos operacionais: 3.927
++528 desde o Dia 50
+
+Caminhos operacionais: 6/6
+Trânsito interno disponível
+
+Reservas alimentares: 19,1 t
+
+Tesouraria interna em moedas: 84.000 PO
+Equivalência monetária
+
+## 1. Efetivo de construtos
+
+| Território | Efetivo / meta | Progresso | Variação |
+|---|---:|---|---:|
+| Salão dos Seis Caminhos | 150 / 150 | 100,0% da meta | Sem alteração |
+| Khaz-Vardun — Oficina | 561 / 561 | 100,0% da meta | +93 unidades |
+| Karak-Mith — Mina | 570 / 609 | 93,6% da meta | +108 unidades |
+| Barak-Zirak — Vale | 822 / 822 | 100,0% da meta | +247 unidades |
+| Dun-Khazâr — Lança | 832 / 1200 | 69,3% da meta | +80 unidades |
+| Baraz-Khaz — Saber | 432 | Meta de expansão ainda não definida | Sem alteração |
+| Thoradin — Balança | 540 | Meta de expansão ainda não definida | Sem alteração |
+| Escolta pessoal | 20 / 20 | 100,0% da meta | Sem alteração |
+
+| Produção e recuperação | Quantidade |
+|---|---:|
+| Construtos novos fabricados | 520 |
+| Construtos aquáticos recuperados | 8 |
+| Total incorporado | **528** |
+| Média de fabricação diária | 23,6 |
+
+**Progresso da meta original de efetivo: 87,9%**
+
+2.955 de 3.362 unidades. Restam 407. A meta original não inclui o Saber nem a Balança.
+
+— A Oficina e o Vale atingiram suas metas quantitativas. Ainda precisamos ajustar a distribuição das especializações e das reservas de manutenção. A expansão militar permaneceu em prioridade secundária.
+
+## 2. Karak-Mith — Mina
+
+Administradores: Gharum e Thar'Gorun
+
+A extração foi reduzida em determinadas galerias para permitir a regeneração dos veios. O beneficiamento dos estoques existentes recebeu prioridade.
+
+| Material | Bruto | Beneficiado |
+|---|---:|---:|
+| Ferro | 208.000 kg | 26.800 kg |
+| Aço | — | 20.400 kg |
+| Cobre | 46.000 kg | 6.900 kg |
+| Bronze | — | 5.100 kg |
+| Estanho | 21.000 kg | 1.950 kg |
+| Carvão | 244.000 kg | — |
+| Prata | 6.800 kg | 460 kg |
+| Ouro | 2.600 kg | 126,85 kg |
+| Mithral | 900 kg | 330 kg |
+| Adamantina | 180 kg | 68 kg |
+| Cristais rúnicos | 1.420 kg | — |
+| **Total** | **530.900 kg** | **62.134,85 kg** |
+
+### Recuperação da reserva de ouro
+
+Após a retirada dos 64 lingotes: **44,85 kg**
+
+Reserva atual: **126,85 kg**
+
+Referência anterior à retirada: 190 kg. Foram recuperados 82 kg por beneficiamento.
+
+**Platina:** a prospecção identificou novas ocorrências mineralizadas, mas ainda não foi confirmada uma jazida com concentração suficiente para exploração regular. Nenhuma platina refinada foi produzida.
+
+### Pedras preciosas
+
+| Gema | Quantidade catalogada |
+|---|---:|
+| Ágata | 320 |
+| Jaspe | 180 |
+| Quartzo | 240 |
+| Ônix | 96 |
+| Ametista | 84 |
+| Granada | 62 |
+| Água-marinha | 24 |
+| Topázio | 18 |
+| Esmeralda | 12 |
+| Safira | 8 |
+| Rubi | 6 |
+| Diamante | 4 |
+| **Total** | **1.054** |
+
+Além dessas, existem 73 novas pedras aguardando classificação e avaliação.
+
+**Valor estimado das gemas catalogadas: 134.600 PO.**
+
+## 3. Barak-Zirak — Vale
+
+Administradores: Tharandor, Lethárien e Ssyraeth
+
+Distribuição territorial — 2.400 hectares
+
+Agricultura: 680 ha
+Pastagens: 420 ha
+Pomares: 160 ha
+Florestas: 960 ha
+Demais áreas: 180 ha
+
+### Estoques de alimentos
+
+[Gráfico de barras: Cereais 10400 kg; Leguminosas 2200 kg; Hortaliças 3100 kg; Frutas 2700 kg; Carnes e peixes 460 kg; Queijo e mel 240 kg.]
+
+**Reserva total: 19.100 kg de alimentos.**
+
+### Rebanhos
+
+| Animal | Último censo | Atual |
+|---|---:|---:|
+| Bovinos | 32 | 33 |
+| Ovinos | 84 | 88 |
+| Caprinos | 46 | 49 |
+| Suínos | 18 | 24 |
+| Aves | 126 | 148 |
+| Cavalos domesticados | 0 | 0 |
+| **Total sob manejo** | **306** | **342** |
+
+Breu não está incluído no patrimônio pecuário do Vale, pois pertence a você.
+
+Seis cavalos selvagens já aceitam aproximação e alimentação manual. Nenhum foi submetido ao treinamento de montaria.
+
+### Estação de cultivo profundo
+
+**Construtos aquáticos originais: 12/12**
+
+Recuperação dos equipamentos aquáticos originais concluída.
+
+**Meta de unidades aquáticas especializadas: 54**
+
+Faltam 42 unidades. Essa meta deverá ser conciliada com o efetivo geral do Vale.
+
+As nove espécies botânicas especiais continuam preservadas e em cultivo. As pesquisas medicinais e de respiração aquática prosseguem, mas ainda não produziram novos preparados certificados.
+
+— Estamos recuperando o Vale sem destruir aquilo que o manteve vivo durante três milênios — comenta Tharandor.
+
+## 4. Khaz-Vardun — Oficina
+
+Coordenação: Sistema Central
+
+| Projeto | Situação |
+|---|---|
+| Construtos industriais | 192 operacionais |
+| Efetivo geral | 561 unidades |
+| Ferramentas agrícolas | Produção contínua |
+| Equipamentos de mineração | Manutenção contínua |
+| Peças de reposição | Estoques em formação |
+| Meia armadura de mithral | Concluída |
+| Manto Élfico | Projeto localizado; fabricação não iniciada |
+
+— Sua meia armadura de mithral está disponível para retirada, Guardião. Foi produzida utilizando nossas reservas, sem desembolso monetário pessoal.
+
+Ela ainda não foi equipada. Sua CA permanece inalterada.
+
+## 5. Dun-Khazâr — Lança
+
+Coordenação: Sistema Central
+
+Efetivo militar dos territórios, incluindo escolta: 697 unidades
+
+Sentinelas convencionais: 601
+Guardiões da Fortaleza: 16
+Bastiões rúnicos: 32
+Artilheiros rúnicos: 24
+Colossos de engenharia: 24
+
+### Arsenal militar
+
+Última contagem patrimonial de referência, com manutenção em andamento:
+
+| Equipamento | Quantidade |
+|---|---:|
+| Machados de batalha | 840 |
+| Martelos de guerra | 480 |
+| Lanças | 1.200 |
+| Espadas longas | 540 |
+| Adagas | 900 |
+| Bestas leves | 420 |
+| Bestas pesadas | 240 |
+| Escudos | 1.200 |
+| Cotas de malha | 600 |
+| Armaduras de placas | 360 |
+| Meias armaduras | 240 |
+| Bruneas | 300 |
+| Armaduras de couro batido | 180 |
+| Flechas | 18.600 |
+| Virotes | 38.400 |
+| Balistas | 24 |
+| Catapultas | 8 |
+
+Os 37 equipamentos mágicos catalogados anteriormente estão incluídos no arsenal, não constituindo unidades adicionais.
+
+Sua escolta pessoal permanece com 20 construtos.
+
+## 6. Baraz-Khaz — Saber
+
+Coordenação: Sistema Central
+
+Poções de cura: 120
++66 produzidas
+
+Poções de cura maior: 8
+
+A fabricação das 66 novas poções consumiu ingredientes próprios equivalentes a 1.650 PO, sem desembolso em moedas.
+
+### Investigação do Grande Selamento
+
+| Pesquisa | Resultado |
+|---|---|
+| Cópias das matrizes originais | Concluídas |
+| Cópias das configurações atuais | Concluídas |
+| Preservação das divergências | Concluída |
+| Testes em matrizes independentes | Em andamento |
+| Identificação dos responsáveis pelas alterações | Inconclusiva |
+| Destino dos antigos habitantes | Desconhecido |
+| Confirmação de sabotagem | Não comprovada |
+
+— Nenhuma matriz dos Caminhos ativos foi modificada experimentalmente. As pesquisas continuam respeitando suas ordens.
+
+## 7. Thoradin — Balança
+
+Coordenação: Sistema Central
+
+As instalações portuárias permanecem operacionais. O inventário físico das embarcações e dos armazéns avançou consideravelmente.
+
+### Frota naval
+
+42 de 48
+Embarcações históricas localizadas
+
+Aprovadas em inspeção estática: 12
+Necessitam reparos: 18
+Necessitam reconstrução extensa: 12
+Não localizadas: 6
+
+Nenhuma embarcação foi submetida a testes de navegação exterior. As comportas externas permanecem fechadas.
+
+Dos 34 armazéns, 30 foram inventariados e quatro ainda aguardam conclusão da inspeção.
+
+## 8. Tesouraria de Thûn-Khazad
+
+— Concluímos a contagem física das duas tesourarias de Thoradin. As reservas monetárias históricas registradas foram localizadas.
+
+| Moeda | Dun-Khazâr | Thoradin | Total |
+|---|---:|---:|---:|
+| Cobre | — | 120.000 | 120.000 |
+| Prata | 24.000 | 64.000 | 88.000 |
+| Ouro | 12.000 | 38.000 | 50.000 |
+| Platina | — | 2.400 | 2.400 |
+| **Equivalente em PO** | **14.400** | **69.600** | **84.000** |
+
+Patrimônio interno monetário e gemológico avaliado
+
+218.600 PO
+
+Moedas: **84.000 PO**
+
+Gemas catalogadas: **134.600 PO**
+
+Não inclui minérios, metais beneficiados, artefatos, armamentos, terras, embarcações, mercadorias ou recursos mantidos no exterior.
+
+— As reservas de platina em moedas são patrimônio histórico de Thoradin. Não se confundem com a prospecção mineral realizada atualmente em Karak-Mith.
+
+## 9. Salão dos Seis Caminhos
+
+| Sistema | Estado |
+|---|---|
+| Grande Forja | Operacional |
+| Núcleo das Runas | Operacional |
+| Distribuição energética | Estável |
+| Comunicação entre territórios | Operacional |
+| Seis Caminhos internos | Abertos |
+| Acessos exteriores | Selados e camuflados |
+| Sensores exteriores | Operacionais |
+| Defesa e vigilância | Ativas |
+| Saída alternativa para Vaeltharion | Ainda não certificada |
+
+— Nenhuma intrusão foi registrada durante sua ausência. Entretanto, nossa vigilância está limitada à cobertura dos sensores.
+
+## 10. Assuntos que exigem atenção
+
+O Sistema Central encerra o balanço:
+
+- Concluir as metas de efetivo e a distribuição das especializações.
+- Prosseguir com a recuperação naval e o inventário dos armazéns.
+- Investigar as alterações rúnicas anteriores ao Grande Selamento.
+- Continuar a prospecção sustentável de platina.
+- Preparar instalações para receber sua família, conforme suas determinações.
+
+— **Não há nenhuma emergência administrativa ou militar registrada, Guardião. Thûn-Khazad manteve sua capacidade de funcionamento durante sua ausência.**
+
+Tharandor volta-se para você.
+
+— Agora, Eron, talvez possa passar alguns dias conosco sem precisar consertar uma montanha inteira.
+
+Lethárien ri.
+
+— Embora, conhecendo você, duvido que consiga ficar parado!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Barak-Zirak, Dia 73, aproximadamente 13h30.
+- **NPCs Presentes e Relação:** Tharandor, Lethárien, Ssyraeth e Sistema Central — aliados.
+- **Linha de Missão Ativa:** Desenvolvimento de Thûn-Khazad e chegada da família.
+- **Eventos Cruciais Ocorridos:** Novo balanço geral apresentado; recuperação das tesourarias de Thoradin; meia armadura de mithral concluída.
+- **Condições do Jogador:** Ladino 2 / Artífice 2 | 39/39 PV | CA 16 | Magias 2/2 | 3.950/6.500 XP provisórios.
+- **Caixa territorial em posse de Eron:** 2.073 PO, 2 PP e 2 PC.
+
+*Os novos quantitativos são adjudicações do Mestre para a evolução dos 22 dias de ausência, fundamentadas nos balanços anteriores. O arsenal mantém a contagem de referência; a conciliação integral de materiais consumidos, matrículas e mercadorias ainda está pendente. Nenhuma nova rolagem, XP ou retirada patrimonial nesta interação.*
+
+[Nota de registro: os componentes gráficos e cartões visíveis foram representados por texto e tabelas com seus rótulos e valores; não são cópia literal da estrutura visual.]

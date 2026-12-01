@@ -5856,3 +5856,46 @@ day73_barak_zirak_qualitative_reports:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1677
+
+
+day73_thun_khazad_full_balance:
+  time: "Dia73 13h10–13h30"
+  scene: "Barak-Zirak"
+  present: ["Tharandor", "Lethárien", "Ssyraeth", "Sistema Central", "Breu"]
+  authority: "Mina e Vale com administradores autônomos; demais sob Eron e Sistema Central."
+  active: {hall: 150, workshop: 561, mine: 570, valley: 822, lance: 832, saber: 432, thoradin: 540, escort: 20, total: 3927}
+  previous_census_day50: 3399
+  fabrication: {workshop: 93, mine: 108, valley: 239, lance: 80, total: 520, aquatic_restored: 8, net_added: 528}
+  target_original_scope: {current: 2955, target: 3362, gap: 407, progress_pct_approx: 87.9, excludes: ["Saber", "Balança"]}
+  military: {sentinels: 601, fortress_guardians: 16, runic_bastions: 32, runic_artillery: 24, engineering_colossi: 24, total: 697, escort: 20}
+  workshop_industrial: 192
+  raw_kg: {iron_ore: 208000, copper_ore: 46000, tin_ore: 21000, coal: 244000, silver_ore: 6800, gold_ore: 2600, mithral: 900, adamantine: 180, runic_crystals: 1420, total: 530900}
+  refined_kg: {iron: 26800, steel: 20400, copper: 6900, bronze: 5100, tin: 1950, silver: 460, gold: 126.85, mithral: 330, adamantine: 68, total: 62134.85}
+  gold_refined_after_withdrawal_kg: 44.85
+  gold_replenished_kg: 82
+  platinum: {new_occurrences: true, exploitable_deposit_confirmed: false, refined_kg: 0}
+  gems: {agate: 320, jasper: 180, quartz: 240, onyx: 96, amethyst: 84, garnet: 62, aquamarine: 24, topaz: 18, emerald: 12, sapphire: 8, ruby: 6, diamond: 4, count: 1054, value_gp: 134600, unclassified_new: 73}
+  valley_area_ha: {agriculture: 680, pasture: 420, orchard: 160, forest: 960, other: 180, total: 2400}
+  food_kg: {cereals: 10400, legumes: 2200, vegetables: 3100, fruit: 2700, meat_fish: 460, cheese_honey: 240, total: 19100}
+  livestock: {cattle: 33, sheep: 88, goats: 49, pigs: 24, poultry: 148, horses_domesticated: 0, total: 342, wild_horses_approachable: 6, Breu_excluded: true}
+  aquatic: {original_active: 12, original_total: 12, target: 54, gap: 42, botanical_species: 9, new_preparations_certified: false}
+  equipment_projects: {mithral_half_plate: "Concluída, disponível para retirada; não transferida ou equipada", cloak_of_elvenkind: "Projeto localizado; fabricação não iniciada"}
+  potions: {common_total: 120, greater_total: 8, common_added: 66, material_gp_equivalent: 1650, coin_spent: 0}
+  research: {original_copies: complete, current_copies: complete, discrepancy_preservation: complete, independent_tests: ongoing, perpetrators: unknown, inhabitants_fate: unknown, sabotage_confirmed: false, active_matrix_experimental_change: false}
+  thoradin: {ships_registered: 48, ships_located: 42, static_pass: 12, repairs: 18, extensive_rebuild: 12, missing: 6, external_navigation_tested: false, warehouses_total: 34, warehouses_inventoried: 30, pending: 4}
+  treasury: {lance_gold: 12000, lance_silver: 24000, thoradin_gold: 38000, thoradin_silver: 64000, thoradin_copper: 120000, thoradin_platinum: 2400, equivalent_gp: 84000, combined_with_catalogued_gems_gp: 218600, excludes_external_cash_and_other_assets: true}
+  arsenal: "Mantida contagem histórica de 7500 peças incluindo 37 mágicas; 18600 flechas, 38400 virotes, 24 balistas, 8 catapultas. Conservação e conciliação em andamento."
+  security: {internal_paths_open: 6, exterior_sealed_camouflaged: true, intrusions_recorded: 0, alternative_exit_certified_for_dragon: false, emergency_reported: false}
+  mount_location: "Barak-Zirak, com Eron"
+  family_expected_arrival: "Dias76–80"
+  intended_return: "Dia76 06h00"
+  territorial_cash_gp: 2073.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  adjudication: "Novos quantitativos adjudicados pelo Mestre para evolução delegada dos 22 dias; balanço físico narrativo não substitui conciliação integral de entradas/saídas, matrículas e consumo. Sem XP, retirada patrimonial, nova ordem ou rolagem."
+  dice_rolled: false
+  last_saved_turn: 1679
