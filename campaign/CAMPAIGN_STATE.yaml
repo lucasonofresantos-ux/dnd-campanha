@@ -4770,3 +4770,28 @@ day64_celebration_evening:
   dice_rolled: false
   last_saved_turn: 1565
   transcription_commit: "3be0a0028c057f8879be74c995a088033210666e"
+
+day65_local_valuation_notice:
+  time: "08h20"
+  scene: "Estalagem de Alda"
+  present: ["Alda Tress", "Ed Harren", "Maela Voss"]
+  activity: "Eron autoriza Ed a guardar cópia após aquisição; comemoração encerrada, descanso longo Dia64 20h30–Dia65 05h00 e café. Despesas adicionais de 1 PO 4 PP (rodada, quarto e café, sem duplicar jantar), conta total 19 PO 6 PP 2 PC quitada conforme promessa. Maela entrega avaliação oficial local na faixa mínima às 08h20. Nenhum protocolo externo confirmado."
+  area_net_ha: {local: 2300, external: 2200, total: 4500}
+  valuation_local_gp: {surface: 2050, mineral_rights: 650, fees: 125, total: 2825, fees_from_advance: 125, amount_due: 2700}
+  payment_deadline: "Dia80, 15 dias após notificação Dia65"
+  local_title_status: "Deferido condicionalmente; título após quitação integral."
+  external_status: "Recebimento e protocolo externo, avaliação e decisão pendentes."
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  personal_pending_bill_cp: 0
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  bars_appraised_total_gp: 1000
+  administrative_credit_gp: 345
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  last_long_rest_end: "Dia65 05h00"
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1567
+  transcription_commit: "0f97dd3fc0e89eddef8eee71b00607e318107d26"
