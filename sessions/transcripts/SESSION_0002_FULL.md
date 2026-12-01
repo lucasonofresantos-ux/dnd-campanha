@@ -18716,3 +18716,34 @@ Ele faz uma breve pausa.
 - **Caixa territorial:** 4.560 PO.
 
 A gratificação adicional ainda não tem valor definido. Os auxiliares ainda precisam receber as instruções; o compromisso de Ed não garante o comportamento de terceiros. Nenhuma despesa ou rolagem.
+
+
+## [1618] JOGADOR
+
+- Acho difícil que encontrem... Mas peguei confiança em você, então depois do título eu te mostro o motivo meu amigo, mas não será um veio mineral ou mina, isso pode acreditar, pelo menos nenhum que eu saiba
+
+## [1619] MESTRE
+
+### Dia 65 — 11h34 | Quarto reservado na estalagem de Alda
+
+Ed ergue uma sobrancelha, intrigado, mas acaba sorrindo.
+
+— Depois de duas semanas medindo aquela serra com você, já percebi que não é homem de fazer as coisas sem motivo. Se prefere esperar pelo título, esperarei. Fico contente por confiar em mim.
+
+Ele estende a mão sobre a mesa.
+
+— Enquanto estiver fora, cuidarei dos levantamentos e manterei os mapas sob minha guarda. Se encontrar algo incomum, registro o local e deixo como está até você voltar. E não precisa me contar mais nada agora.
+
+— Só tome cuidado nessa viagem, meu amigo. Quero você de volta inteiro para conferirmos aqueles mapas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Quarto reservado na estalagem de Alda, Dia 65, 11h34.
+- **NPCs Presentes e Relação:** Ed — amigo e cartógrafo de confiança.
+- **Linha de Missão Ativa:** Aquisição definitiva da serra e levantamento detalhado do Veyra.
+- **Eventos Cruciais Ocorridos:** Ed respeitou a decisão de Eron de revelar o motivo do sigilo somente após a obtenção do título.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.560 PO.
+
+Nenhum segredo específico foi revelado a Ed. Nenhuma despesa ou rolagem.
