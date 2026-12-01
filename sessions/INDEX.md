@@ -374,3 +374,5 @@
 - [1792–1793] Dia 78, 14h10. Eron e Gruner concluem martelo de acabamento e punção de centro na Oficina. INT/Ferreiro com vantagem, 23 contra CD 17. Peças aprovadas em bancada, marca por decidir. SESSION_0002_FULL.md.
 
 - [1794–1795] Eron propõe um círculo com seis traços que cruzam a borda. Gruner aprova e esboça a marca em giz. Gravação pendente. SESSION_0002_FULL.md.
+
+- [1796–1797] Eron aprova o desenho. Gruner grava a marca dos Seis Caminhos na lateral do martelo de acabamento junto à sua própria marca. SESSION_0002_FULL.md.

@@ -6575,3 +6575,8 @@ day78_workshop_mark:
   scene: "Khaz-Vardun"
   activity: "Eron propõe um círculo com seis traços que cruzam a borda. Gruner aprova e esboça a marca em giz. Gravação pendente."
   last_saved_turn: 1795
+
+day78_hammer_signed:
+  scene: "Khaz-Vardun"
+  activity: "Eron aprova o desenho. Gruner grava a marca dos Seis Caminhos na lateral do martelo de acabamento junto à sua própria marca."
+  last_saved_turn: 1797

@@ -2096,3 +2096,29 @@ Ele copia o símbolo menor, do tamanho que caberia na lateral do martelo, e afas
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1796] JOGADOR
+
+- sim assim mesmo, esta perfeito
+
+### MESTRE — atualização
+
+Gruner pousa o giz e prende o martelo novo na morsa, com a lateral voltada para cima.
+
+## [1797] MESTRE
+
+— Então vai ficar assim, filho.
+
+Gruner apoia o pulso na morsa e grava o círculo na lateral do martelo. A cada um dos seis traços, o buril atravessa a borda e levanta uma rebarba fina. No fim, ele passa o polegar sobre a gravação já polida e põe a marca de ferreiro dele ao lado da tua. Solta o martelo e o vira sob a luz da forja. Mesmo de longe dá pra contar os seis caminhos.
+
+— Quando fiz a fivela daquele teu cinto, tive que te levantar pra tu enxergar por cima da bancada. — Ele ri pelo nariz e te oferece o martelo pelo cabo. — Gostei de passar o dia contigo, Eron.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Khaz-Vardun, bancada de acabamento, tarde do dia 78.
+- **NPCs Presentes e Relação** — Gruner Barba de Cobre, pai adotivo e parceiro de forja. Construtos aliados na Oficina.
+- **Linha de Missão Ativa** — Observar o desgaste do martelo e do punção durante o uso.
+- **Eventos Cruciais Ocorridos** — Com a aprovação de Eron, Gruner gravou no martelo de acabamento a marca dos Seis Caminhos ao lado da sua.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.
