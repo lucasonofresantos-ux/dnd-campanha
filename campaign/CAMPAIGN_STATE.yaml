@@ -6321,3 +6321,13 @@ day77_three_fountains_cooperation:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1747
+
+
+day77_road_regional_cooperation_discussion:
+  time: "Dia77 16h30"
+  scene: "Thoradin, Porto"
+  activity: "Eron descreve condado instável, sua percepção favorável dos moradores e benefícios mútuos da estrada. Brakka destaca cooperação comercial e deseja conhecer Harlan; Thaelion e Tharandor ressaltam proteção ambiental; Sistema recorda levantamento delegado a Ed, itinerário atual estimado em 12 a 14 dias e hipótese de 6 a 7 dias condicionada à viabilidade. Gruner oferece capacidade da Oficina em princípio. Nenhum novo relatório recebido, traçado aprovado, obra iniciada, cooperação formalizada, despesa ou rolagem. Reações adjudicadas."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1749
