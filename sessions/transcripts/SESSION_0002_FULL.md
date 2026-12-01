@@ -689,3 +689,272 @@ Um construto aproxima-se trazendo uma xícara de chá de ervas. Brakka aceita, s
 
 *Sem rolagens, despesas em moedas ou alterações mecânicas. Fechamento da entrada original ainda não confirmado.*
 
+
+## [1734] JOGADOR
+
+- É que pai, o pai Gruner é ferreiro, gosta de ouro sim mas ele é apaixonado por metais e ferraria e pela oficina, o pai Thaelion é caçador e gosta da floresta e do equilíbrio e do que vier dessa ligação até com os elementais e o dragão, a mãe Nikka é saúde e comida e cuidar da gente o senhor bem sempre lutou por dinheiro e isso pode ser um pouco de mais
+- Sistema me dá o inventário de do que temos nos seus caminhos os valores e o valor total de tudo junto por favor
+
+## [1735] MESTRE
+
+### Dia 77 — 16h10 | Thoradin, o Porto
+
+Brakka olha para a xícara de chá, depois para você.
+
+— Filho, passei a vida inteira negociando. Já vi muito dinheiro passar pelas minhas mãos. Acho que consigo lidar com alguns números.
+
+Gruner solta uma gargalhada e Nikka aproxima outra cadeira.
+
+As runas do terminal se iluminam, projetando os registros patrimoniais de Thûn-Khazad.
+
+— **Guardião, apresentando balanço patrimonial consolidado.** Utilizando os últimos inventários físicos disponíveis e os registros de fabricação posteriores.
+
+# Inventário geral de Thûn-Khazad
+
+## 1. Karak-Mith — A Mina
+
+### Matéria-prima bruta
+
+| Material | Quantidade |
+|---|---:|
+| Minério de ferro | 208.000 kg |
+| Minério de cobre | 46.000 kg |
+| Minério de estanho | 21.000 kg |
+| Carvão | 244.000 kg |
+| Minério de prata | 6.800 kg |
+| Minério de ouro | 2.600 kg |
+| Mithral bruto | 900 kg |
+| Adamantina bruta | 180 kg |
+| Cristais rúnicos | 1.420 kg |
+| **Total** | **530.900 kg** |
+
+### Metais beneficiados
+
+| Metal | Quantidade | Valor de referência |
+|---|---:|---:|
+| Ferro | 26.800 kg | 5.908,39 PO |
+| Aço | 20.400 kg | A avaliar |
+| Cobre | 6.900 kg | 7.605,95 PO |
+| Bronze | 5.100 kg | A avaliar |
+| Estanho | 1.950 kg | A avaliar |
+| Prata | 460 kg | 5.070,63 PO |
+| Ouro | 126,85 kg | 13.982,82 PO |
+| Mithral | 330 kg | A avaliar |
+| Adamantina | 68 kg | A avaliar |
+| **Total** | **62.134,85 kg** | **32.567,79 PO parciais** |
+
+### Pedras preciosas
+
+| Pedra | Quantidade |
+|---|---:|
+| Ágata | 320 |
+| Jaspe | 180 |
+| Quartzo | 240 |
+| Ônix | 96 |
+| Ametista | 84 |
+| Granada | 62 |
+| Água-marinha | 24 |
+| Topázio | 18 |
+| Esmeralda | 12 |
+| Safira | 8 |
+| Rubi | 6 |
+| Diamante | 4 |
+| Novas pedras em catalogação | 73 |
+| **Total** | **1.127** |
+
+Valor das 1.054 pedras já avaliadas
+134.600 PO
+Subtotal avaliado da Mina: 167.167,79 PO
+
+Gruner inclina-se para observar o relatório.
+
+— Trezentos e trinta quilos de mithral beneficiado? Pelas barbas dos meus ancestrais...
+
+Brakka interrompe o movimento da xícara a meio caminho da boca.
+
+— Cento e trinta e quatro mil só em pedras?!
+
+## 2. Barak-Zirak — O Vale
+
+2.400 hectares
+Distribuição territorial
+Florestas 960 ha
+Agricultura 680 ha
+Pastagens 420 ha
+Pomares 160 ha
+Demais áreas 180 ha
+
+### Reservas alimentares
+
+| Alimentos | Quantidade |
+|---|---:|
+| Cereais | 10.400 kg |
+| Leguminosas | 2.200 kg |
+| Vegetais | 3.100 kg |
+| Frutas | 2.700 kg |
+| Carnes e pescados | 460 kg |
+| Queijos e mel | 240 kg |
+| **Total** | **19.100 kg** |
+
+### Animais de criação
+
+| Animal | Quantidade | Valor de referência |
+|---|---:|---:|
+| Bovinos | 33 | 330 PO |
+| Ovelhas | 88 | 176 PO |
+| Cabras | 49 | 49 PO |
+| Suínos | 24 | 72 PO |
+| Aves | 148 | 2,96 PO |
+| **Total** | **342** | **629,96 PO** |
+
+Há ainda seis cavalos selvagens habituados à aproximação dos responsáveis pelo Vale, além da fauna silvestre, dos recursos pesqueiros e da flora medicinal.
+
+O valor das terras, plantações, alimentos, instalações e recursos naturais não está incluído nesse subtotal.
+
+## 3. Khaz-Vardun — A Oficina
+
+| Patrimônio | Quantidade |
+|---|---:|
+| Construtos operacionais | 561 |
+| Construtos industriais, incluídos acima | 192 |
+| Grande Forja | 1 |
+| Meia-armadura de mithral concluída | 1 |
+
+Também integram o patrimônio as oficinas especializadas, matrizes de fabricação, equipamentos industriais, ferramentas, estações de encantamento e projetos de fabricação.
+
+**Valor patrimonial: avaliação pendente.**
+
+## 4. Dun-Khazâr — A Lança
+
+| Equipamento | Quantidade |
+|---|---:|
+| Armas e escudos | 5.820 |
+| Armaduras | 1.680 |
+| Peças potencialmente mágicas, incluídas no arsenal | 37 |
+| Flechas | 18.600 |
+| Virotes | 38.400 |
+| Balistas | 24 |
+| Catapultas | 8 |
+| Kits de manutenção | 96 |
+| Kits de primeiros socorros | 42 |
+
+### Tesouraria militar
+
+| Moeda | Quantidade | Equivalente em PO |
+|---|---:|---:|
+| Ouro | 12.000 | 12.000 |
+| Prata | 24.000 | 2.400 |
+| **Total** | | **14.400 PO** |
+
+As munições e os kits de primeiros socorros representam outros 3.060 PO em valores de referência.
+
+**Subtotal avaliado: 17.460 PO**, sem incluir armamentos, armaduras, máquinas de cerco, fortificações ou construtos.
+
+## 5. Baraz-Khaz — O Saber
+
+| Patrimônio | Quantidade |
+|---|---:|
+| Construtos especializados | 432 |
+| Esfera de ressonância espacial | 1 |
+| Lentes de análise rúnica | 3 |
+| Placas de matrizes de encantamento | 6 |
+| Recipiente de contenção arcana | 1 |
+
+### Reserva medicinal consolidada
+
+| Poção | Quantidade | Valor de referência |
+|---|---:|---:|
+| Cura comum | 120 | 6.000 PO |
+| Cura maior | 8 | A avaliar |
+
+Ainda integram o território a Grande Biblioteca, os arquivos históricos, laboratórios arcanos, centros médicos, jardins medicinais e oficinas de encantamento.
+
+**Subtotal avaliado: 6.000 PO.**
+
+## 6. Thoradin — O Porto
+
+### Frota naval
+
+| Situação | Embarcações |
+|---|---:|
+| Aprovadas em inspeção estática | 12 |
+| Necessitando de reparos | 18 |
+| Necessitando de reconstrução extensa | 12 |
+| Ainda não localizadas | 6 |
+| **Total histórico** | **48** |
+
+Nenhuma embarcação teve sua navegabilidade externa certificada no último balanço.
+
+### Tesouraria portuária
+
+| Moeda | Quantidade | Equivalente em PO |
+|---|---:|---:|
+| Ouro | 38.000 | 38.000 |
+| Prata | 64.000 | 6.400 |
+| Cobre | 120.000 | 1.200 |
+| Platina | 2.400 | 24.000 |
+| **Total** | | **69.600 PO** |
+
+O porto também possui 34 armazéns, dos quais 30 foram inventariados, além de cais, estaleiros e instalações comerciais.
+
+**Subtotal avaliado: 69.600 PO**, sem incluir embarcações e infraestrutura.
+
+## 7. Efetivo geral de construtos
+
+Unidades operacionais — último censo do Dia 76
+3.975
+Salão Central 150
+Oficina 561
+Mina 570
+Vale 822
+Lança 880
+Saber 432
+Porto 540
+Escolta 20
+
+Entre as unidades militares registradas existem 637 sentinelas, 22 guardiões da fortaleza, 38 bastiões rúnicos, 24 unidades de artilharia rúnica e 24 colossos de engenharia.
+
+O custo de fabricação e o valor patrimonial dessas unidades ainda precisam de avaliação específica.
+
+# Balanço financeiro consolidado
+
+| Patrimônio avaliado | Valor |
+|---|---:|
+| Karak-Mith | 167.167,79 PO |
+| Barak-Zirak | 629,96 PO |
+| Khaz-Vardun | Pendente |
+| Dun-Khazâr | 17.460,00 PO |
+| Baraz-Khaz | 6.000,00 PO |
+| Thoradin | 69.600,00 PO |
+| **Total parcial avaliado** | **260.857,75 PO** |
+
+260.857,75 PO
+Patrimônio com avaliação disponível
+Reservas em moedas
+**84.000 PO**
+Pedras preciosas avaliadas
+**134.600 PO**
+Demais bens avaliados
+**42.257,75 PO**
+
+— Guardião, esclareço que esse montante representa apenas uma fração do patrimônio. Não inclui o valor dos territórios, das jazidas regenerativas, dos metais especiais, dos construtos, da frota, das estruturas militares, das oficinas ou da tecnologia dos Seis Caminhos. O valor integral ainda é indeterminado.
+
+Brakka pousa a xícara cuidadosamente sobre a mesa.
+
+— Duzentas e sessenta mil peças de ouro... E você está dizendo que ainda falta avaliar praticamente todo o patrimônio produtivo?
+
+Ele olha para Gruner, depois para Nikka.
+
+— Amor, acho que vou precisar de mais chá.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Thoradin, o Porto.
+- **NPCs Presentes e Relação:** Sete familiares e cinco administradores — aliados.
+- **Linha de Missão Ativa:** Integração familiar e recuperação dos Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Apresentação do inventário patrimonial; Brakka conhece a dimensão das reservas.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Balanço físico de referência do Dia 73 e censo de construtos do Dia 76. Valores novos são referências comerciais do DMG 2024 e do equipamento de 2024, não receitas realizadas. Reposição do ouro, catalogação das 73 gemas e reparação da frota sem conclusão quantitativa posterior certificada. O caixa territorial externo e o patrimônio pessoal de Eron não integram o total. Não houve rolagens ou despesas.*
+
