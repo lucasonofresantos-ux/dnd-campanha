@@ -6411,3 +6411,14 @@ day78_equipment_projects_discussion:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1763
+
+
+day78_thoradin_external_sensor_report:
+  time: "Dia78 06h14"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  activity: "Eron aceita proposta de visitar Oficina e pergunta se há cidade próxima de Thoradin e o que sensores detectam. Sistema consulta registros das últimas 24h: três pequenos alvos flutuantes costeiros e dois fluviais, compatíveis com embarcações, origem, tripulação e carga desconhecidas; nenhuma concentração urbana identificada dentro da cobertura, nenhuma aproximação direta às entradas registrada no intervalo. Acessos de Thoradin permanecem selados. Brakka sugere possível povoado pesqueiro ou entreposto, hipótese não confirmada. Sistema oferece reunir trânsito e mapas históricos sem abrir comportas; trabalho adicional não autorizado. Leituras adjudicadas pelo Mestre como elementos novos do cenário, não rolagens."
+  sensor_report: {coastal_targets: 3, river_targets: 2, interval_hours: 24, vessels_confirmed: false, settlement_identified: false, direct_approach_detected: false, thoradin_exterior_sealed: true}
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1765
