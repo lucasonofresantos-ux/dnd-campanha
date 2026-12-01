@@ -365,3 +365,4 @@
 - [1548–1549] Dia63–64, 06h00. Sessão 0002. Descanso longo e entrega dos documentos territoriais e minerais; assinaturas e protocolos pendentes. Transcrição em SESSION_0002_FULL.md.
 - [1550–1551] Dia64 06h40. Revisão documental de Eron, Inteligência 24 com face 20 informada; medidas jurídicas identificadas, assinaturas e protocolos pendentes. Transcrição em SESSION_0002_FULL.md.
 - [1552–1553] Dia64 08h15. Protocolo local e remessa externa de aquisição e subsolo às 08h; reunião local 14h. Transcrição em SESSION_0002_FULL.md.
+- [1556–1557] Dia64, 08h30–14h25. Celebração na estalagem e decisão favorável condicional do Conselho local: preferência de 60%, superfície e subsolo disponível deferidos sujeitos a pagamento; avaliação mínima a emitir Dia65; jurisdição vizinha pendente. Transcrição em SESSION_0002_FULL.md.
