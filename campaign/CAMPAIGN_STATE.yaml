@@ -4610,3 +4610,24 @@ day63_cartography_quality_instruction:
   dice_rolled: false
   last_saved_turn: 1547
   transcription_commit: "44acf34384282ffd07ba299192ab45e6ef883eda"
+
+day64_documents_delivered:
+  time: "06h00"
+  scene: "Estalagem de Alda"
+  present: ["Alda Tress", "Ed Harren", "Maela Voss"]
+  activity: "Eron janta, dorme Dia63 20h30–Dia64 05h00 e toma café; descanso longo concluído. Ed e Maela entregam mapas e memoriais conferidos e requerimentos das duas jurisdições: aquisição da superfície, subsolo integral disponível, impugnação da sobreposição de 60 ha, avaliação mínima, preferência e reserva. Maela confirma prazo ordinário de pagamento de 15 dias após notificação formal da avaliação, regra administrativa adjudicada nesta cena. Intendência abre às 08h. Aguardam assinaturas e consulta atual do pedido concorrente; nenhum novo protocolo ou preço oficial."
+  personal_money: {gold: 27, silver: 4, copper: 0}
+  personal_pending_bill_cp: 1650
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  escort_paid_days: 12
+  escort_days_used: 10
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  last_long_rest_end: "Dia64 05h00"
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1549
+  transcription_commit: "955db8801cc64f91e6d62f90bc0aa1ed5c592fcc"
