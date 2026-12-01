@@ -6388,3 +6388,13 @@ day78_family_breakfast:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1759
+
+
+day78_family_initial_projects:
+  time: "Dia78 06h10"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  activity: "Eron confirma ter dormido bem, pergunta projetos de Gruner e deixa indefinida visita ao povoado hoje. Gruner propõe aprender Grande Forja, runas e processos dos construtos, experimentar pequenas quantidades de mithral e adamantina com autorização dos responsáveis e fabricar ferramentas próprias, sugerindo projeto futuro conjunto. Brakka pretende conhecer melhor Porto; Nikka pede que terminem café. Menção a tres coroas interpretada contextualmente como Três Fontes; nenhuma viagem iniciada. Nenhuma fabricação, retirada de material, nomeação, rolagem ou despesa. Reações adjudicadas."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1761
