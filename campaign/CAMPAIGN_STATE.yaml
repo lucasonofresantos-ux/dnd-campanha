@@ -5115,3 +5115,24 @@ day65_external_personal_visit_option:
   dice_rolled: false
   last_saved_turn: 1599
   transcription_commit: "a9d433b94894125a481221f06fb2748e54e44dc7"
+
+
+day65_travel_preparation_letter:
+  time: "aproximadamente 10h30"
+  scene: "Intendência das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "Intendente"]
+  activity: "Eron solicita carta, conversa com Ed antes da partida e indicação de vendedor de cavalo com sela. Maela entrega pasta de couro com carta oficial assinada e selada e cópias autenticadas do processo. Indica Osric, comerciante de montarias, selas, arreios e alforjes no estábulo junto à saída norte. Ed aguarda escolha de local para conversa. Nenhuma compra ou partida."
+  documents_received: ["Carta oficial de apresentação assinada e selada — íntegra turno1601", "Cópias autenticadas do processo em pasta de couro"]
+  npc_new: {name: "Osric", profession: "comerciante de montarias e acessórios", location: "estábulo próximo à saída norte das Três Fontes", status: "indicado por Maela; ainda não encontrado", source: "criação original da campanha"}
+  territorial_cash_gp: 4655
+  bars_with_eron: 4
+  bars_consigned: 24
+  administrative_credit_gp: 345
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1601
+  transcription_commit: "14ca93f48891f9c227d8ba8e89ebed2e6075d4f2"
