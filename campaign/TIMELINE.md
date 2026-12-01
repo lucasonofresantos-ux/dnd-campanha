@@ -1123,3 +1123,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia65, 10h22–10h30: Maela entrega carta oficial de apresentação assinada e selada e cópias autenticadas do processo. Indica Osric, comerciante de montarias no estábulo da saída norte. Ed aguarda escolha de lugar para conversa antes da viagem. Nenhuma compra, partida, despesa ou rolagem. Turnos 1600–1601.
 
 - Dia65, 10h32–10h40: Eron e Ed saem da Intendência e chegam ao estábulo de Osric. Seis cavalos visíveis; comerciante cumprimenta ambos. Eron pretende conversar com Ed e visitar Alda após compra. Nenhuma compra, despesa ou rolagem. Turnos 1602–1603.
+
+- Dia65, 10h42: Osric apresenta Breu, cavalo de montaria negro de seis anos alegadamente treinado para mensageiros e terreno montanhoso, por 75 PO; sela militar completa por 20 PO. Total ofertado 95 PO. Eron ainda não comprou nem testou. Sem despesa ou rolagem. Turnos 1604–1605.
