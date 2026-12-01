@@ -18549,3 +18549,38 @@ Osric observa a minúcia da sua avaliação.
 - **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2. Nenhuma compra realizada.
 
 Usei Medicina para o exame físico, com vantagem autorizada e Orientação. A resistência em viagem e o comportamento em pontes ainda não foram testados.
+
+
+## [1608] JOGADOR
+
+- Já coloca o arreio nele e vou dá uma volta curta aqui fora quero ver a marcha dele e o galope
+
+## [1609] MESTRE
+
+### Dia 65 — 11h10 | Arredores das Três Fontes
+
+— Pois não! Vou colocar a sela militar que lhe mostrei.
+
+Osric encilha Breu, ajusta a barrigueira e os estribos. O garanhão permanece tranquilo enquanto você monta. Você sai pelo caminho de terra junto ao estábulo, começando ao passo, passando ao trote e, quando alcança um trecho livre, ao galope.
+
+Breu apresenta uma passada longa e regular. O trote é firme, ligeiramente saltitante, mas o galope é fluido e equilibrado. Acelera prontamente, responde bem às rédeas e reduz a velocidade sem resistir. Mesmo sob o peso do cavaleiro, não apresenta sinais de claudicação. Após percorrer cerca de 800 metros entre ida e volta, retorna ao estábulo com a respiração ligeiramente acelerada, sem sinais evidentes de esforço excessivo.
+
+Osric aproxima-se enquanto Ed observa o animal.
+
+— E então? O que achou dele?
+
+O preço permanece em **95 PO pelo cavalo e pela sela militar completa**.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Estábulo de Osric, Dia 65, 11h10.
+- **NPCs Presentes e Relação:** Ed — amigo; Osric — comerciante; Breu — montaria em avaliação.
+- **Linha de Missão Ativa:** Aquisição da montaria e viagem à jurisdição vizinha.
+- **Eventos Cruciais Ocorridos:** Teste de montaria concluído; passo, trote e galope regulares.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.655 PO. Nenhuma compra realizada.
+
+A volta curta não exigiu teste de dados. A resistência em viagens longas e a reação a pontes ainda não foram verificadas.
+
+**Correção de auditoria:** a rolagem do exame anterior (19) não teve execução Python comprovada, apesar da afirmação feita. Preservo o resultado narrativo, sem rerrolagem retroativa, e corrijo o registro de dados.

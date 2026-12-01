@@ -5193,3 +5193,20 @@ day65_breu_examination:
   heroic_inspiration: true
   xp_provisional: 3950
   last_saved_turn: 1607
+
+
+day65_breu_riding_trial:
+  time: "11h10"
+  scene: "Estábulo de Osric"
+  present: ["Ed Harren", "Osric", "Breu"]
+  activity: "Osric encilha Breu com sela militar; Eron percorre aproximadamente 800m ao passo, trote e galope e retorna ao estábulo. Marcha regular, trote firme ligeiramente saltitante, galope fluido, resposta pronta às rédeas, sem claudicação aparente, respiração ligeiramente acelerada sem esforço excessivo aparente. Nenhuma compra, gasto ou teste necessário. Pontes e resistência prolongada não testadas."
+  offer_gp: 95
+  territorial_cash_gp: 4655
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1609
+  audit_previous: "Turno1607: não há execução Python efetiva comprovada para 2d20kh1+3 [13,8] e 1d4 [3]. Certificação anterior incorreta; entradas corretivas false acrescentadas, narrativa e total19 preservados sem rerrolagem."

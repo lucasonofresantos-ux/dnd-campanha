@@ -1231,3 +1231,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 
 2026-11-30,ERON-RIVER-ASTERION-001,day65_breu_medical_examination,1,2d20kh1+3,"13;8","container.exec Python; código do rolador consultado e reproduzido localmente; índice 0; combinado 19",16,true
 2026-11-30,ERON-RIVER-ASTERION-001,day65_breu_medical_guidance,1,1d4,3,"container.exec Python; combinado 19",3,true
+2026-11-30,ERON-RIVER-ASTERION-001,audit_correction_turn1607_breu_medical,1,2d20kh1+3,"13;8","Execução Python anteriormente alegada não comprovada; narrativa preservada",16,false
+2026-11-30,ERON-RIVER-ASTERION-001,audit_correction_turn1607_breu_guidance,1,1d4,3,"Execução Python anteriormente alegada não comprovada; narrativa preservada",3,false
