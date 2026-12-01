@@ -6166,3 +6166,13 @@ day77_family_valley_administrators:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1717
+
+
+day77_family_administrator_introductions:
+  time: "Dia77 07h15"
+  scene: "Barak-Zirak, margem do reservatório"
+  activity: "Eron explica autonomia do Vale e Mina e apresenta Tharandor, ente, Lethárien, dríade, Ssyraeth, elemental da água. Sistema disponibiliza tradução. Thaelion elogia recuperação ambiental, Nikka demonstra interesse pelas plantações. Gharum e Thar'Gorun chegam; Gharum usa apelido Cavaleiro das Panelas, família reage. Vaeltharion ainda ausente. Sem despesa ou rolagem; fechamento exterior ainda não confirmado."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1719
