@@ -6261,3 +6261,13 @@ day77_family_patrimonial_report:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1735
+
+
+day77_brakka_trade_strategy:
+  time: "Dia77 16h15"
+  scene: "Thoradin, Porto"
+  activity: "Eron menciona financiamento em ouro da aquisição do Veyra, quitação e projeção de patrimônio de 1 milhão PO, alerta para desvalorização por excesso de oferta e pede mais chá para Brakka. Brakka recebe chá, propõe pequenas remessas, diversificação de mercados e venda de artigos acabados; quer estudar rotas, demanda e absorção antes de primeira carga. Gruner concorda; Thar\u0027Gorun ressalta regeneração e ausência de jazida de platina explorável confirmada. Reações adjudicadas. Projeção não avaliada, nenhuma nomeação, aceite formal, venda, abertura comercial, gasto ou rolagem."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1737
