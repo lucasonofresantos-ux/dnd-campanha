@@ -4649,3 +4649,24 @@ day64_legal_review_by_eron:
   roll_source: "Jogador informou 20, interpretado como natural; sem execução Python."
   last_saved_turn: 1551
   transcription_commit: "1a263f5547e4a314f5b27099b1a384b5fffd43c2"
+
+day64_acquisition_and_mineral_filings:
+  time: "08h15"
+  scene: "Intendência das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "intendente"]
+  activity: "Eron autoriza anexos da revisão e assina requerimentos. Às 08h00, aquisição definitiva e direitos integrais disponíveis sobre subsolo protocolados localmente; pedidos externos e impugnação registrados para remessa oficial e despachados no mesmo horário. Confirmação do recebimento e data efetiva do protocolo externo solicitadas; consulta atualizada e cópia integral do processo concorrente pendentes. Reunião local do Conselho agendada para Dia64 14h00; decisão pretendida, não garantida. Reserva vigente; decisão contrária incompatível passível de impugnação, sem anulação automática. Nenhum preço oficial, decisão, cobrança ou rolagem."
+  council_status: "Local: requerimentos protocolados; reunião 14h. Externo: remessa despachada, protocolo na autoridade competente não confirmado. Preferência e aquisição definitivas pendentes."
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 470
+  personal_money: {gold: 27, silver: 4, copper: 0}
+  personal_pending_bill_cp: 1650
+  escort_paid_days: 12
+  escort_days_used: 10
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1553
+  transcription_commit: "7f704a4428b1fc29916212b56019b9ca43a7de82"
