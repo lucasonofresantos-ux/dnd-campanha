@@ -6432,3 +6432,13 @@ day78_brakka_reconnaissance_and_nikka_plans:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1767
+
+
+day78_thaelion_valley_plans:
+  time: "Dia78 06h18"
+  scene: "Refeitório do Salão dos Seis Caminhos"
+  activity: "Eron concorda com Nikka e pergunta se Thaelion explorará o Vale hoje. Thaelion pretende aceitar convite de Tharandor, observar fauna, trilhas e equilíbrio ecológico antes de qualquer manejo ou caça. Cogita passeio educativo com os pequenos, condicionado à concordância de Tharandor. Nikka brinca sobre trazer animais para casa. Passeios ainda não iniciados; nenhuma caça, intervenção ambiental, rolagem ou despesa."
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1769
