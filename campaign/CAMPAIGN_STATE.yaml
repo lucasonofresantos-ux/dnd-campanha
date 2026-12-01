@@ -4808,3 +4808,18 @@ day65_payment_commitment:
   dice_rolled: false
   last_saved_turn: 1569
   transcription_commit: "91adcb30633fd21e47d5139e7747ecbe7056ddb5"
+
+day65_harlan_return:
+  time: "08h35"
+  scene: "Sala reservada do armazém de Harlan"
+  activity: "Eron sai da estalagem e cumprimenta Harlan. Comerciante recebe-o em sala privada e comunica 36 das 60 barras vendidas e integralmente pagas pelos compradores, 24 ainda consignadas. Harlan anuncia novidades familiares ainda não reveladas; prestação de contas e entrega de valores a Eron pendentes. Progresso comercial adjudicado de acordo com estimativas do Dia52."
+  consignment: {original_bars: 60, sold_bars: 36, remaining_bars: 24, commission_percent: 6, advance_already_paid_gp: 1000, proceeds_transferred_this_turn_gp: 0}
+  territorial_cash_gp: 145
+  bars_with_eron: 4
+  administrative_credit_gp: 345
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  personal_pending_bill_cp: 0
+  hp: 39
+  dice_rolled: false
+  last_saved_turn: 1571
+  transcription_commit: "dd8cc7f9ce90289134198b0d4ebe717fdde848ca"
