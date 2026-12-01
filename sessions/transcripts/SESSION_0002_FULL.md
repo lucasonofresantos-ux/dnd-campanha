@@ -18747,3 +18747,43 @@ Ele estende a mão sobre a mesa.
 - **Caixa territorial:** 4.560 PO.
 
 Nenhum segredo específico foi revelado a Ed. Nenhuma despesa ou rolagem.
+
+
+## [1620] JOGADOR
+
+- Vamos lá ver se a estalagem está paga e se já foi todo o pagamento
+
+## [1621] MESTRE
+
+### Dia 65 — 11h40 | Estalagem de Alda
+
+Vocês descem as escadas e encontram Alda atrás do balcão, com o livro de contas aberto.
+
+— Acabei de conferir, Eron. Você não me deve nada da sua conta pessoal. Agora, a hospedagem e a alimentação do Ed e dos quatro rapazes ficaram em 39 peças de ouro até esta manhã. Descontei as trinta que você me adiantou.
+
+| Descrição | Valor |
+|---|---:|
+| Conta pessoal pendente | 0 PO |
+| Hospedagem e alimentação da equipe | 39 PO |
+| Adiantamento recebido | −30 PO |
+| **Restante a pagar** | **9 PO** |
+
+Ed confirma:
+
+— Quanto aos meus honorários, as 420 peças estão integralmente pagas, inclusive a remuneração dos auxiliares. Não há outra diária de trabalho para acertar comigo. Vou guardar o recibo da Alda para conferirmos as despesas, conforme combinamos.
+
+Alda aponta para o livro.
+
+— Essas nove moedas acertam tudo até esta manhã. Se quiser deixar outro adiantamento para os próximos dias, anoto aqui e aviso quando estiver acabando.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão da estalagem de Alda, Dia 65, 11h40.
+- **NPCs Presentes e Relação:** Alda — amiga; Ed — amigo e cartógrafo; Breu — diante da estalagem.
+- **Linha de Missão Ativa:** Preparativos para a viagem à jurisdição vizinha.
+- **Eventos Cruciais Ocorridos:** Contas conciliadas; honorários de Ed quitados; saldo de 9 PO com Alda.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Caixa territorial:** 4.560 PO.
+
+O total de 39 PO foi definido nesta cena pelo Mestre como cobrança coletiva de hospedagem e alimentação da equipe, pois não havia discriminação anterior dessas despesas. Nenhuma nova moeda foi entregue e nenhuma rolagem realizada.

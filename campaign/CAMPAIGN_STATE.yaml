@@ -5301,3 +5301,26 @@ day65_ed_trust_and_future_disclosure:
   xp_provisional: 3950
   dice_rolled: false
   last_saved_turn: 1619
+
+
+day65_alda_accounts_reconciled:
+  time: "11h40"
+  scene: "Salão da estalagem de Alda"
+  present: ["Ed Harren", "Alda"]
+  activity: "Alda concilia despesas até esta manhã: conta pessoal quitada, hospedagem e alimentação de Ed e quatro auxiliares 39PO, adiantamento de 30PO integralmente consumido, saldo em aberto 9PO. Valor coletivo adjudicado nesta cena por ausência de discriminação anterior. Ed confirma honorários de 420PO integralmente quitados e remuneração dos auxiliares incluída; guardará recibo de despesas para conferência. Alda oferece novo adiantamento, ainda não pago."
+  personal_pending_bill_cp: 0
+  alda_team_total_gp: 39
+  alda_team_advance_paid_gp: 30
+  alda_team_credit_gp: 0
+  alda_team_credit_reconciliation_pending: false
+  alda_team_amount_due_gp: 9
+  ed_contract_gp: 420
+  ed_contract_balance_gp: 0
+  territorial_cash_gp: 4560
+  personal_money: {gold: 6, silver: 2, copper: 8}
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1621
