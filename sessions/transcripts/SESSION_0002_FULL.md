@@ -17114,3 +17114,41 @@ Ed olha para os quatro auxiliares e responde:
 As diárias individuais foram definidas agora pelo Mestre; nenhum pagamento adicional efetuado.
 
 **Auditoria:** não há execução Python comprovada para as 32 expressões do turno anterior (1537). A afirmação de execução foi incorreta; preservo a narrativa já estabelecida sem rerrolar.
+
+## [1540] JOGADOR — 2026-11-30
+
+- Aqui a gratificação que prometi, 7 PO para eles assim da o dobro da diária e eles trabalharam bem, e depois uma gratificação para ti também mas preciso desse mapa e memorial amanhã para protocolar nas duas jurídicoes os pedidos de aquisição e lavras completos e baseado legalmente para derrubar a que ainda não foi deferida do outro
+
+## [1541] MESTRE — 2026-11-30
+
+### Dia 63 — 17h35 | Estalagem de Alda
+
+Ed distribui as sete moedas entre os trabalhadores, respeitando a diária de cada um. O guia aperta sua mão, enquanto o auxiliar mais jovem guarda a moeda com um sorriso.
+
+— Muito obrigado, senhor Eron. Se precisar de nós novamente, pode contar comigo.
+
+Ed recolhe os memoriais e responde:
+
+— Amanhã, às seis, você terá duas vias assinadas de cada documento, os mapas e os requerimentos. Vou preparar a fundamentação junto com Maela, para que não deixemos nenhuma brecha documental.
+
+— Quanto aos sessenta hectares sobrepostos, vamos requerer a suspensão da análise do pedido concorrente até que sejam examinadas nossa reserva administrativa e a preferência territorial. Se houver fundamento para indeferi-lo, vamos demonstrá-lo. O protocolo deles é anterior ao nosso, mas ainda não sabemos se lhes confere prioridade jurídica.
+
+Ele enumera o que será preparado:
+
+- Pedidos de aquisição definitiva dos 4.500 hectares, divididos pelas respectivas jurisdições.
+- Requerimentos de direitos minerais e lavra, acompanhados dos mapas, memoriais e exclusões legais.
+- Pedido de reconhecimento da preferência decorrente das autorizações e reservas administrativas.
+- Impugnação fundamentada do requerimento concorrente de prospecção de ferro, com demonstração da sobreposição de 60 hectares e pedido de suspensão cautelar.
+- Pedido subsidiário de deferimento das áreas não contestadas, caso a sobreposição exija análise separada.
+
+— Vou conferir também se a Intendência pode transmitir os pedidos às duas autoridades amanhã mesmo. Quero recibos com data e hora. Não vamos perder tempo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, Dia 63, 17h35.
+- NPCs Presentes e Relação: Ed, quatro auxiliares, Garrick e Alda — aliados.
+- Linha de Missão Ativa: Aquisição definitiva e direitos minerais da Serra do Veyra.
+- Eventos Cruciais Ocorridos: Gratificação de 7 PO distribuída; preparação dos pedidos e da impugnação encomendada a Ed.
+- Condições do Jogador: 39/39 PV | CA 16 | Magias 2/2 | Inspiração Heroica disponível.
+- Caixa territorial: 145 PO e quatro barras de ouro.
+
+A gratificação saiu do caixa territorial: 2 PO para cada medidor, 2 PO para o guia e 1 PO para o auxiliar. A gratificação de Ed permanece sem valor definido. Os novos requerimentos ainda não foram protocolados; a preferência e o indeferimento concorrente não estão garantidos.
