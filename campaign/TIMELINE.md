@@ -1121,3 +1121,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia65, 10h20: Eron consulta possibilidade de acelerar processo presencialmente; Maela estima chegada a cavalo Dias67–68 se partir hoje e oferece carta de apresentação e cópias. Deliberação e avaliação não garantidas; nenhuma partida, emissão, despesa ou rolagem. Turnos 1598–1599.
 
 - Dia65, 10h22–10h30: Maela entrega carta oficial de apresentação assinada e selada e cópias autenticadas do processo. Indica Osric, comerciante de montarias no estábulo da saída norte. Ed aguarda escolha de lugar para conversa antes da viagem. Nenhuma compra, partida, despesa ou rolagem. Turnos 1600–1601.
+
+- Dia65, 10h32–10h40: Eron e Ed saem da Intendência e chegam ao estábulo de Osric. Seis cavalos visíveis; comerciante cumprimenta ambos. Eron pretende conversar com Ed e visitar Alda após compra. Nenhuma compra, despesa ou rolagem. Turnos 1602–1603.
