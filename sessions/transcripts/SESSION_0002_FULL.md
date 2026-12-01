@@ -517,3 +517,51 @@ Thaelion sorri e continua conversando com Tharandor sobre as florestas. Nikka e 
 
 *Voos tranquilos e reações adjudicados sem testes, por ausência de risco relevante identificado. Administração do porto ainda não formalizada nem aceita por Brakka. Nenhuma despesa em moedas.*
 
+
+## [1728] JOGADOR
+
+- Ah pai tem aqui o vale, a mina, a oficina, o porto, a lança e o saber, vou fazer um toor por tudo com vocês, francamente não ligo para a riqueza oque quero é ver este lugar funcione preservar ele, posso garantir que aqui não vamos nos preocupar com comida, falta de metal ouro dinheiro, e o porto eu quero abrir ele de volta e vou fazer uma estrada passando pela entrada dos seis caminhos para a gente escoar o excedente respeitando o equilíbrio e a regeneração
+
+## [1729] MESTRE
+
+### Dia 77 — 08h15 | Barak-Zirak
+
+Gruner escuta sua explicação e repousa a caneca sobre a mesa.
+
+— Ouro qualquer rei pode acumular, filho. Mas recuperar uma obra dessas e mantê-la viva para as próximas gerações... Isso é outra coisa. Quero conhecer cada um desses Caminhos.
+
+Brakka esfrega o queixo, pensativo.
+
+— Um porto, uma estrada comercial, mercadorias próprias... Podemos vender sem depender dos atravessadores. Mas precisarei conhecer os armazéns, os navios, as rotas e os custos antes de dizer o que conseguimos fazer.
+
+Thar'Gorun concorda com um movimento de cabeça.
+
+— Desde que as necessidades internas venham primeiro e a extração respeite a regeneração da Mina, terá nossa cooperação.
+
+Tharandor acrescenta:
+
+— O mesmo vale para os campos e as florestas. Podemos produzir excedentes sem comprometer aquilo que sustenta a vida aqui.
+
+Vaeltharion observa Brakka.
+
+— E convém pensar em como receber comerciantes sem revelar a natureza dos Seis Caminhos a qualquer visitante.
+
+Nikka recolhe sua caneca e chama os pequenos.
+
+— Vamos, crianças! Seu irmão vai nos mostrar nossa nova casa!
+
+Gruner já está de pé.
+
+— Eron, por onde começamos? Quero muito ver essa forja!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Barak-Zirak, margem do reservatório.
+- **NPCs Presentes e Relação:** Sete familiares, cinco administradores e Vaeltharion — aliados.
+- **Linha de Missão Ativa:** Visita familiar aos Seis Caminhos; planejamento da integração comercial sustentável.
+- **Eventos Cruciais Ocorridos:** Eron apresenta seus objetivos de preservação, reabertura do porto e comercialização dos excedentes; administradores manifestam apoio condicionado ao equilíbrio dos recursos.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+
+*Reações adjudicadas pelo Mestre. Nenhuma obra iniciada, abertura comercial autorizada ou nomeação formal realizada. Nenhuma rolagem ou despesa.*
+
