@@ -17719,3 +17719,48 @@ Harlan fecha a porta da sala e coloca o livro de negociações sobre a mesa.
 - Condições do Jogador: 39/39 PV | CA 16 | Caixa territorial: 145 PO e quatro barras de ouro.
 
 O progresso comercial foi adjudicado pelo Mestre conforme o prazo previamente acordado. Ainda não houve entrega de valores, prestação de contas detalhada ou confirmação da situação da família. Nenhuma rolagem nova.
+
+## [1572] JOGADOR — 2026-11-30
+
+- Já me veja os dois por favor, notícia boa é sempre bom
+
+## [1573] MESTRE — 2026-11-30
+
+### Dia 65 — 08h40 | Sala reservada de Harlan
+
+— Então começo pelo ouro, porque o outro assunto acho que vai deixá-lo ainda mais contente.
+
+Harlan abre o livro-caixa e vira-o em sua direção.
+
+| Prestação de contas | Valor |
+|---|---:|
+| 36 barras vendidas a 250 PO cada | 9.000 PO |
+| Comissão acordada de 6% | −540 PO |
+| Adiantamento recebido no Dia 52 | −1.000 PO |
+| Transporte familiar: despesas e reserva | −250 PO |
+| **Disponível para retirada hoje** | **7.210 PO** |
+
+— As outras 24 barras continuam guardadas comigo, avaliadas em 6.000 peças de ouro antes da comissão. Não precisei reduzir o preço de nenhuma.
+
+Ele fecha o livro e tira um envelope de uma gaveta.
+
+— Agora, sua família. Meu representante conseguiu entregar sua carta pessoalmente ao Gruner. Ele reconheceu a mensagem e confirmou que virão os sete. Já reservei as duas carroças cobertas, os condutores e os quatro guardas. O embarque está previsto para amanhã, se os preparativos terminarem a tempo.
+
+Harlan entrega o envelope.
+
+— Seu pai mandou uma resposta para você. Disse também que não sairia de lá sem as ferramentas dele. Já providenciei espaço para elas.
+
+O envelope está lacrado, com seu nome escrito à mão.
+
+— E quanto ao dinheiro, posso separar as 7.210 peças agora mesmo, se quiser.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Armazém de Harlan, Dia 65, 08h40.
+- NPCs Presentes e Relação: Harlan — amigo e parceiro comercial.
+- Linha de Missão Ativa: Quitar aquisição local do Veyra e reunir a família.
+- Eventos Cruciais Ocorridos: Prestação de contas de 36 barras vendidas; carta entregue a Gruner; sete passageiros confirmados e embarque previsto para o Dia 66.
+- Condições do Jogador: 39/39 PV | CA 16.
+- Caixa territorial em mãos: 145 PO e quatro barras avaliadas em 1.000 PO.
+- Disponível com Harlan: 7.210 PO; 24 barras ainda consignadas.
+
+As notícias comerciais e familiares foram adjudicadas pelo Mestre; dos 250 PO destinados à viagem, 100 PO foram pagos em sinal e 150 PO permanecem reservados. O embarque e a chegada ainda não ocorreram. Nenhum valor foi transferido a Eron neste turno, e a carta ainda não foi aberta. Nenhuma rolagem nova.
