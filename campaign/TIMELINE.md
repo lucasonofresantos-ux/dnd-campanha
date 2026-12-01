@@ -1274,3 +1274,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 16h35–16h50: Eron recomenda banho quente à família e acompanha Gruner até Khaz-Vardun. Sistema disponibiliza bancada e armário; aproximadamente 70kg de ferramentas de Gruner retirados da Bolsa Porta-Tudo e guardados na Oficina. Eron permanece na Oficina; descanso ainda não iniciado. Sem despesa ou rolagem. Turnos1752–1753.
 
 - Dia77, 16h51: Eron despede-se de Gruner, que permanece na Oficina junto à bancada. Descanso longo ainda não iniciado. Sem rolagens ou despesas. Turnos1754–1755.
+
+- Dia77, 17h05–Dia78, 06h00: Eron retorna aos aposentos e dorme 12h55 sem interrupções. Descanso longo concluído, recursos completos; Sistema anuncia café da manhã disponível, ainda não consumido. Sem despesa ou rolagem. Turnos1756–1757.
