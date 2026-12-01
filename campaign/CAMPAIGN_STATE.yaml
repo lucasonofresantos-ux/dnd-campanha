@@ -5031,3 +5031,23 @@ day65_fencing_and_road_intention:
   dice_rolled: false
   last_saved_turn: 1591
   transcription_commit: "c3a4cdf39f3daa47b0d4de0bc22f9f378d372b18"
+
+
+day65_private_road_public_access_intention:
+  time: "10h12"
+  scene: "Intendência das Três Fontes"
+  present: ["Ed Harren", "Maela Voss", "Intendente"]
+  activity: "Eron define intenção de estrada privada aberta à circulação sem autorização individual, preservando possibilidade de fechamento e domínio privado. Intendente estima itinerário comercial atual de 12–14 dias devido a desvios e travessias; Ed propõe meta preliminar de 6–7 dias condicionada à altimetria e viabilidade. Maela distingue nova estrada privada de caminhos públicos preexistentes; intendente oferece defender proposta de cooperação se projeto viável, sem compromisso financeiro. Nenhum direito de fechamento irrestrito, licença ou financiamento formalizado."
+  road_plan: {ownership_intent: "privada", access_intent: "livre circulação sem autorização individual", closure_intent: "preservar possibilidade de fechamento", current_itinerary_days_estimated: "12–14", target_itinerary_days: "6–7 ou menos se viável", status: "intenção e estudo preliminar; sem projeto aprovado"}
+  area_net_ha: {local_definitive: 2300, external_provisional: 2200, total_requested: 4500}
+  territorial_cash_gp: 4655
+  bars_with_eron: 4
+  bars_consigned: 24
+  administrative_credit_gp: 345
+  hp: 39
+  spell_slots_level_1: "2/2"
+  heroic_inspiration: true
+  xp_provisional: 3950
+  dice_rolled: false
+  last_saved_turn: 1593
+  transcription_commit: "1dabfbc2437701bf206190c5cb9340193476b301"
