@@ -6341,3 +6341,14 @@ day77_family_lodging_and_gruner_tools:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1751
+
+
+day77_gruner_tools_delivered:
+  time: "Dia77 16h35–16h50"
+  scene: "Khaz-Vardun, Oficina"
+  activity: "Eron acompanha Gruner até Oficina via Salão e recomenda banho quente à família, especialmente Brakka. Brakka concorda verbalmente, banho ainda não confirmado. Sistema disponibiliza bancada com morsa, iluminação rúnica e armário reforçado. Eron e Gruner retiram aproximadamente 70kg de ferramentas da Bolsa Porta-Tudo; Gruner organiza e guarda ferramentas de sua propriedade. Eron permanece na Oficina, aposentos no Salão disponíveis. Nenhuma nomeação, rolagem, despesa ou descanso iniciado. Horários e reações adjudicados."
+  gruner_tools: {weight_kg_approx: 70, owner: "Gruner", location: "Khaz-Vardun, armário individual", in_bag_of_holding: false}
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1753
