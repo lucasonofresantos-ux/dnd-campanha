@@ -6032,3 +6032,14 @@ day76_family_embrace:
   ac: 16
   spell_slots_level_1: "2/2"
   last_saved_turn: 1695
+
+
+day76_gruner_tools_transfer:
+  time: "Dia76 12h00"
+  scene: "Estrada comercial de Valdreon"
+  activity: "Eron preserva surpresa e oferece Bolsa Porta-Tudo para ferramentas. Gruner transfere aproximadamente 70kg de ferramentas compactas, propriedade mantida, caixas e demais bagagens na carroça. Capacidade estimada compatível, conteúdo total não aferido. Brakka reorganiza carga e estima chegada hoje condicionada à estrada; Nikka pergunta sobre alojamento. Comitiva ainda não chegou. Sem despesa, XP ou rolagem."
+  bag_custody: {owner: "Gruner", tools_added_kg_estimated: 70, total_contents_weight: "não conciliado", capacity_lb: 500}
+  hp: 39
+  ac: 16
+  spell_slots_level_1: "2/2"
+  last_saved_turn: 1697
