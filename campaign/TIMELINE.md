@@ -1276,3 +1276,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia77, 16h51: Eron despede-se de Gruner, que permanece na Oficina junto à bancada. Descanso longo ainda não iniciado. Sem rolagens ou despesas. Turnos1754–1755.
 
 - Dia77, 17h05–Dia78, 06h00: Eron retorna aos aposentos e dorme 12h55 sem interrupções. Descanso longo concluído, recursos completos; Sistema anuncia café da manhã disponível, ainda não consumido. Sem despesa ou rolagem. Turnos1756–1757.
+
+- Dia78, 06h05: Eron reúne-se à família no refeitório e inicia café da manhã. Gruner elogia banho quente, Brakka confirma banho e pergunta sobre visita a Três Fontes. Consumo exato não aferido. Sem rolagens ou despesas. Turnos1758–1759.
