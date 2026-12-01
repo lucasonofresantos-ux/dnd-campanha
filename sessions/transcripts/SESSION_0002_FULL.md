@@ -19171,3 +19171,37 @@ Marta coloca uma chave de bronze sobre o balcão.
 - **Horário:** Dia 68, 10h40.
 
 *Valores e ocupantes da estalagem definidos nesta cena pelo Mestre. Nenhum pagamento efetuado.*
+
+
+## [1640] JOGADOR
+
+- Aqui está pago e me chamo Eron River se alguém me procurar pode me chamar
+
+## [1641] MESTRE
+
+### Dia 68 — 10h42 | Estalagem da Ponte de Pedra
+
+— Muito prazer, senhor River. Seja bem-vindo à Ribeira Alta!
+
+Marta confere as moedas, registra seu nome no livro de hóspedes e entrega a chave do quarto.
+
+— Está tudo quitado. Avisarei pessoalmente caso alguém o procure. Vou pedir ao tratador que acomode seu cavalo e cuide da alimentação dele.
+
+Ela aponta para as mesas disponíveis.
+
+— O almoço estará pronto ao meio-dia. Enquanto isso, posso lhe servir um hidromel envelhecido em barril de carvalho. É uma das especialidades da casa.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Salão da Estalagem da Ponte de Pedra.
+- **NPCs Presentes e Relação:** Marta Vale — cordial; demais clientes.
+- **Linha de Missão Ativa:** Aguardar resposta da Intendência.
+- **Eventos Cruciais Ocorridos:** Hospedagem quitada, quarto nº 4 reservado e recados autorizados.
+- **Condições do Jogador:** 39/39 PV | CA 16 | Magias 2/2.
+- **Despesa:** 2 PO e 5 PP.
+- **Caixa territorial:** 4.507 PO e 5 PP.
+- **Dinheiro pessoal:** 1 PO, 2 PP e 8 PC.
+
+*Hospedagem debitada do caixa territorial por se tratar de viagem administrativa e pela insuficiência do saldo pessoal. Correção de auditoria: a rolagem anterior de Percepção não foi efetivamente executada em Python. O resultado numérico é inválido; a descrição geral do salão permanece. Nenhuma nova rolagem neste turno.*
