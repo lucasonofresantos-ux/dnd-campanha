@@ -6585,3 +6585,8 @@ day78_constructor_assembly_visit:
   scene: "Khaz-Vardun, galeria de montagem"
   activity: "Eron e Gruner visitam a galeria de montagem. Engenheiro demonstra desacoplamento mecânico do ombro de um construtor industrial em montagem."
   last_saved_turn: 1799
+
+day78_enchantment_archive:
+  scene: "Baraz-Khaz"
+  activity: "Visita ao arquivo de Baraz-Khaz. Consulta com Gruner a estudos locais de cimitarra flamejante e armadura de resistência ao fogo; nenhum projeto iniciado."
+  last_saved_turn: 1801

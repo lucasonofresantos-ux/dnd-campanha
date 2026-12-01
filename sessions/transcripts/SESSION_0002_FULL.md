@@ -2148,3 +2148,29 @@ O engenheiro intercala uma tira de couro entre o braço e o cavalete. Ao girar o
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1800] JOGADOR
+
+- Pai vamos dar um olhada nos encantamentos de armas e armaduras no caminho do saber
+
+### MESTRE — atualização
+
+Gruner devolve a manivela ao engenheiro. — Vamos, filho. Sempre quis perguntar a um encantador o que acontece com a magia quando eu preciso consertar a peça.
+
+## [1801] MESTRE
+
+Em **Baraz-Khaz, o Caminho do Saber**, o Sistema indica a estante de *Projetos de construtos e encantamentos*. Gruner leva para a mesa um caderno de armeiro com as quinas gastas. Aberto, ele ocupa quase a largura da bancada. Numa página há uma cimitarra desenhada em tamanho natural. Na outra, alguém decalcou em carvão as duas faces de uma placa de armadura.
+
+Na cimitarra, a inscrição para despertar uma chama corre pelo dorso da lâmina. Junto ao desenho, uma aprendiz perguntou em anão miúdo: *“Até onde posso afiar?”* O mestre respondeu com um risco vermelho indicando a folga e, embaixo, escreveu: *“Na próxima, deixa esse tanto no desenho. Quem for cuidar dela daqui a cem anos não vai poder te perguntar.”* Gruner solta uma risada. — Gostei desse velho. Já me respondeu uma.
+
+A placa pertence ao estudo de uma **armadura de resistência ao fogo**. No decalque da face externa aparecem três rebites substituídos durante um reparo. No da face interna, a inscrição de proteção contorna os três furos. Gruner encosta um dedo limpo na margem. — Olha o capricho, filho. O sujeito já sabia onde a correia ia arrebentar um dia. — Ele deixa o caderno aberto entre vocês. — E tu, quando falou em encantamento, tinha alguma coisa em mente pra tua meia-armadura ou foi aquela história da cimitarra que te trouxe aqui?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Baraz-Khaz, arquivo de projetos e encantamentos, tarde do dia 78.
+- **NPCs Presentes e Relação** — Gruner, pai adotivo e ferreiro. Sistema do Salão, aliado.
+- **Linha de Missão Ativa** — Explorar os registros de encantamentos de armas e armaduras.
+- **Eventos Cruciais Ocorridos** — Eron e Gruner consultaram dois estudos anões, um sobre uma lâmina flamejante e outro sobre proteção contra fogo. As anotações de oficina são próprias da campanha.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Consulta sem gasto de materiais.
+
+**GitHub** — Commit confirmado na sessão 0002.

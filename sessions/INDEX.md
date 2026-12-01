@@ -378,3 +378,5 @@
 - [1796–1797] Eron aprova o desenho. Gruner grava a marca dos Seis Caminhos na lateral do martelo de acabamento junto à sua própria marca. SESSION_0002_FULL.md.
 
 - [1798–1799] Eron e Gruner visitam a galeria de montagem. Engenheiro demonstra desacoplamento mecânico do ombro de um construtor industrial em montagem. SESSION_0002_FULL.md.
+
+- [1800–1801] Visita ao arquivo de Baraz-Khaz. Consulta com Gruner a estudos locais de cimitarra flamejante e armadura de resistência ao fogo; nenhum projeto iniciado. SESSION_0002_FULL.md.
