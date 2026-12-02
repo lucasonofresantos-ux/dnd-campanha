@@ -1368,3 +1368,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79, manhã. Durnak guarda os dois moldes e vai consultar o cliente sobre entrega no fim do dia. Combina encontrar Eron na Alda. Eron segue antes ao depósito de Harlan, onde encontra Harlan e Lessa. Quatro ferraduras ainda por fazer.
 
 - Dia79, manhã. Harlan confirma 46 PO para compensar na próxima venda (7 jantar, 24 mulas, 15 selas), 24 barras ainda consignadas e 250 PO já reservados ao transporte. Sem nova cobrança ou transferência. Harlan e Lessa pedem amostras e cotação de quatro rolos de corda de 20 m e duas lonas enceradas 3 x 4 m. Sem contrato.
+
+- Dia79, manhã. Eron expressa confiança em Harlan, pretende tentar obter corda e lona até o fim do dia e volta à Alda. Harlan oferece privacidade e aceita avaliar amostras. As 46 PO ficam para compensação futura. Durnak espera com os moldes, cliente concordou com a retirada das oito ferraduras no fim do dia. Quatro por fabricar.

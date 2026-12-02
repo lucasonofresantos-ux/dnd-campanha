@@ -2858,3 +2858,27 @@ Lessa vira a prancheta para Harlan e bate com a unha em duas linhas. — Corda e
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Nenhuma movimentação de moedas ou mercadorias.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1850] JOGADOR
+
+- preciso falar com você provou que é discreto e honesto, então se não devo nada ja fico feliz, vou para a alda e ver se consigo a corda e a lona para final do dia
+
+### MESTRE — atualização
+
+Harlan fecha o livro das consignações e baixa a voz para responder.
+
+## [1851] MESTRE
+
+— Agradeço a confiança, Eron. Quando quiser conversar, a gente senta lá nos fundos com a porta fechada. E pode guardar a bolsa. As **46 PO** estão anotadas pra descontar da próxima venda. — Harlan dobra o papel com as medidas e te entrega. — Se conseguir só as amostras até o fim do dia, já serve. A Lessa confere o material e a gente acerta o preço.
+
+De volta à estalagem da Alda, tu encontra Durnak junto à porta, com os moldes de arame embrulhados debaixo do braço. — Falei com o dono dos cavalos. Ele vai buscar as oito ferraduras no fim do dia. As quatro que faltam são por estes moldes aqui. — Ele dá duas batidinhas no embrulho, olha para Breu e sorri. — Pois então, Eron. O que tem lá no Veyra que tu quer tanto me mostrar?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Estalagem da Alda, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Durnak, ferreiro de confiança, pronto para acompanhar Eron.
+- **Linha de Missão Ativa** — Visitar o Veyra com Durnak. Eron pretende verificar se consegue corda e lona para Harlan até o fim do dia.
+- **Eventos Cruciais Ocorridos** — O cliente aceitou retirar as ferraduras no fim do dia. Durnak trouxe os moldes. Harlan se colocou à disposição para uma conversa reservada.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Nenhum pagamento ou venda nesta visita.
+
+**GitHub** — Commit confirmado na sessão 0002.
