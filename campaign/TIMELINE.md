@@ -1362,3 +1362,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79, manhã. Eron deixa a visita a Lina para a tarde e chega à ferraria. Percepção 1d20+7, face 6, total 13; vê aro de roda cedendo. Durnak cumprimenta em anão.
 
 - Dia79, manhã. Eron usa Consertar durante um minuto para reparar uma rachadura pequena na madeira da roda. Durnak testa o reparo e pode sair brevemente agora, com ferraduras prometidas para depois do almoço. Aguarda destino. Sem teste ou gasto de espaço.
+
+- Dia79, manhã. Durnak quer ir ao Veyra. Encomenda de oito ferraduras para dois cavalos, quatro prontas e quatro por concluir. Cliente retira após almoço. Durnak propõe concluir e combinar entrega antes de fechar; ainda na ferraria.

@@ -6686,3 +6686,7 @@ day79_smith_visit:
 day79_mended_wheel:
   activity: "Eron usa Consertar durante um minuto para reparar uma rachadura pequena na madeira da roda. Durnak testa o reparo e pode sair brevemente agora, com ferraduras prometidas para depois do almoço. Aguarda destino. Sem teste ou gasto de espaço."
   last_saved_turn: 1843
+
+day79_durnak_veyra:
+  activity: "Durnak quer ir ao Veyra. Encomenda de oito ferraduras para dois cavalos, quatro prontas e quatro por concluir. Cliente retira após almoço. Durnak propõe concluir e combinar entrega antes de fechar; ainda na ferraria."
+  last_saved_turn: 1845

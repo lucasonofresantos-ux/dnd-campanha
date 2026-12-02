@@ -2784,3 +2784,27 @@ Com a roda parada, dá pra ver a causa da folga. A madeira rachou logo abaixo do
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1844] JOGADOR
+
+- para o veyra, e quantas ferraduras precisa?
+
+### MESTRE — atualização
+
+Durnak olha para as ferraduras penduradas junto à forja e conta os pares.
+
+## [1845] MESTRE
+
+— **São oito, pra dois cavalos. Quatro já estão prontas, faltam quatro.** — Durnak te mostra dois moldes de arame, um mais largo que o outro. — O dono me deixou as medidas ontem. Vem buscar as ferraduras depois do almoço e leva pra pregar em casa.
+
+Ao ouvir o destino, ele tira a mão do trinco. — Pro Veyra? Aí é outra conversa, Eron. Dá umas três horas só pra chegar ao pé da serra a cavalo. Quero ir contigo. Se a gente terminar as quatro e eu combinar a entrega com o freguês antes de sair, posso fechar a ferraria pelo resto do dia. — Ele pousa os moldes na bancada. — O que tu quer me mostrar lá?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Ferraria de Durnak, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Durnak, ferreiro e conhecido de Eron, interessado em visitar o Veyra.
+- **Linha de Missão Ativa** — Viabilizar a saída de Durnak para a serra.
+- **Eventos Cruciais Ocorridos** — Das oito ferraduras encomendadas, quatro estão prontas. Durnak precisa concluir as restantes e acertar a entrega antes de partir.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

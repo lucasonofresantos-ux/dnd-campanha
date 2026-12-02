@@ -422,3 +422,5 @@
 - [1840–1841] Eron deixa a visita a Lina para a tarde e chega à ferraria. Percepção 1d20+7, face 6, total 13; vê aro de roda cedendo. Durnak cumprimenta em anão. SESSION_0002_FULL.md.
 
 - [1842–1843] Eron usa Consertar durante um minuto para reparar uma rachadura pequena na madeira da roda. Durnak testa o reparo e pode sair brevemente agora, com ferraduras prometidas para depois do almoço. Aguarda destino. Sem teste ou gasto de espaço. SESSION_0002_FULL.md.
+
+- [1844–1845] Durnak quer ir ao Veyra. Encomenda de oito ferraduras para dois cavalos, quatro prontas e quatro por concluir. Cliente retira após almoço. Durnak propõe concluir e combinar entrega antes de fechar; ainda na ferraria. SESSION_0002_FULL.md.
