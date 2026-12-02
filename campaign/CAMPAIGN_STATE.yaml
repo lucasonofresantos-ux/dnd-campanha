@@ -6682,3 +6682,7 @@ day79_lina_food:
 day79_smith_visit:
   activity: "Eron deixa a visita a Lina para a tarde e chega à ferraria. Percepção 1d20+7, face 6, total 13; vê aro de roda cedendo. Durnak cumprimenta em anão."
   last_saved_turn: 1841
+
+day79_mended_wheel:
+  activity: "Eron usa Consertar durante um minuto para reparar uma rachadura pequena na madeira da roda. Durnak testa o reparo e pode sair brevemente agora, com ferraduras prometidas para depois do almoço. Aguarda destino. Sem teste ou gasto de espaço."
+  last_saved_turn: 1843

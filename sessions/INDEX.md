@@ -420,3 +420,5 @@
 - [1838–1839] Alda relata a necessidade de Lina, lavadeira com mão ferida já atendida por Olma, e dois filhos: farinha e feijão para cerca de três dias. Indica casa próxima à ponte do moinho e sugere consultar Olma sobre demanda por remédios. Sem compromisso ou gasto. SESSION_0002_FULL.md.
 
 - [1840–1841] Eron deixa a visita a Lina para a tarde e chega à ferraria. Percepção 1d20+7, face 6, total 13; vê aro de roda cedendo. Durnak cumprimenta em anão. SESSION_0002_FULL.md.
+
+- [1842–1843] Eron usa Consertar durante um minuto para reparar uma rachadura pequena na madeira da roda. Durnak testa o reparo e pode sair brevemente agora, com ferraduras prometidas para depois do almoço. Aguarda destino. Sem teste ou gasto de espaço. SESSION_0002_FULL.md.

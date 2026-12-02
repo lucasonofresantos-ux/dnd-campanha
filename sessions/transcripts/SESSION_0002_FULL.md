@@ -2756,3 +2756,31 @@ Durnak te avista e te cumprimenta em anão. — Bom dia, Eron. Me dá um instant
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Interação e rolagem confirmadas na sessão 0002.
+
+## [1842] JOGADOR
+
+- deixa eu arrumar isso para te adiantar
+
+uso concertar
+
+- como esta de serviço hoje, pode dar uma saida?
+
+### MESTRE — atualização
+
+Durnak firma a roda e vira a marca de giz para ti. — Fica à vontade, Eron.
+
+## [1843] MESTRE
+
+Com a roda parada, dá pra ver a causa da folga. A madeira rachou logo abaixo do aro, bem onde Durnak marcou. Durante o minuto de **Consertar**, as bordas da rachadura se unem. Durnak gira a roda duas voltas, depois tira o calço e deixa o peso da carroça assentar sobre ela. A linha de giz passa rente ao aro. A fresta sumiu.
+
+— Agora sim. Obrigado, Eron. **Posso sair agora, sim.** Tenho umas ferraduras prometidas pra depois do almoço. Se for aqui pelo povoado, dá tempo tranquilo. — Ele desata o avental e o pendura num prego junto à porta. — Pra onde tu quer me levar?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Ferraria de Durnak, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Durnak, ferreiro e conhecido de Eron, disponível para uma saída breve.
+- **Linha de Missão Ativa** — Durnak aguarda o destino. A visita a Lina está prevista para a tarde.
+- **Eventos Cruciais Ocorridos** — Eron reparou a rachadura da roda com o truque Consertar. Durnak conferiu o reparo com a carroça apoiada na roda.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.
