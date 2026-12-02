@@ -432,3 +432,5 @@
 - [1850–1851] Eron expressa confiança em Harlan, pretende tentar obter corda e lona até o fim do dia e volta à Alda. Harlan oferece privacidade e aceita avaliar amostras. As 46 PO ficam para compensação futura. Durnak espera com os moldes, cliente concordou com a retirada das oito ferraduras no fim do dia. Quatro por fabricar. SESSION_0002_FULL.md.
 
 - [1852–1853] Eron e Durnak partem a cavalo, chegam perto do meio-dia ao sopé do Veyra junto à aproximação da entrada original. Durnak leva moldes; acesso não revelado. Sem teste ou despesa. SESSION_0002_FULL.md.
+
+- [1854–1855] Eron indica a porta original; Durnak leva o pônei até ela. Breu presente. Durnak conhece o local indicado mas não viu a abertura. Porta fechada. SESSION_0002_FULL.md.

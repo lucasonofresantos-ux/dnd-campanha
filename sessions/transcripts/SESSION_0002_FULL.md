@@ -2908,3 +2908,29 @@ Durnak tira os moldes do alforje e os enfia no cinto para ficar com as mãos liv
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Breu acompanha Eron.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1854] JOGADOR
+
+- traga ele, vamos para a porta ali
+
+### MESTRE — atualização
+
+Durnak espera o pônei erguer a cabeça da água, pega as rédeas e segue contigo pela margem.
+
+## [1855] MESTRE
+
+Breu vai à frente. Durnak traz o pônei pela rédea até a porta original do Veyra. Ali, bem de perto, o ferreiro acompanha com os olhos um veio claro que atravessa a pedra de lado a lado. Volta a olhar para o ponto que tu indicou.
+
+— A porta é *aqui*? — Ele estica a mão como se fosse examinar a rocha, mas para antes de encostar. — Pela minha barba, Eron. Se eu passasse sozinho, seguia andando.
+
+O pônei se acomoda ao lado de Breu. Durnak fica junto de ti, com os moldes no cinto e os olhos na pedra. A passagem continua fechada.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Diante da entrada original do Monte Veyra, perto do meio-dia do dia 79.
+- **NPCs Presentes e Relação** — Durnak, ferreiro de confiança, com seu pônei. Breu acompanha Eron.
+- **Linha de Missão Ativa** — Apresentar o Veyra a Durnak.
+- **Eventos Cruciais Ocorridos** — Durnak chegou ao ponto indicado por Eron e sabe onde fica a porta. Ainda não presenciou sua abertura.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

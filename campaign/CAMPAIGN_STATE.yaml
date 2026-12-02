@@ -6706,3 +6706,7 @@ day79_return_to_alda:
 day79_veyra_with_durnak:
   activity: "Eron e Durnak partem a cavalo, chegam perto do meio-dia ao sopé do Veyra junto à aproximação da entrada original. Durnak leva moldes; acesso não revelado. Sem teste ou despesa."
   last_saved_turn: 1853
+
+day79_durnak_at_door:
+  activity: "Eron indica a porta original; Durnak leva o pônei até ela. Breu presente. Durnak conhece o local indicado mas não viu a abertura. Porta fechada."
+  last_saved_turn: 1855
