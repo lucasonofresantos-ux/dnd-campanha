@@ -2678,3 +2678,27 @@ Vou deixar explícito nas regras que a fantasia sombria e a classificação 18+ 
 Combinado, Lucas. A campanha do Eron mantém a investigação, a exploração, a intriga política, a gestão da fortaleza, os vínculos familiares e o combate tático. **A fantasia sombria (*dark fantasy*) se soma a esses temas, com classificação de mesa 18+.**
 
 A atualização foi confirmada no GitHub. A cena segue pausada na estalagem da Alda, na manhã do dia 79.
+
+## [1836] JOGADOR
+
+(vamos voltar a cena)
+
+- alda se o ed volta a noite com a equipe?
+
+### MESTRE — atualização
+
+Alda fecha o livro de contas e olha pela janela, na direção da estrada do Veyra.
+
+## [1837] MESTRE
+
+— Volta, sim, Eron. Ontem, quando veio jantar, o Ed pediu que eu guardasse comida pros cinco hoje. Conto com eles aqui pelo anoitecer. Hora certa ele não me deu. — Alda pendura o pano no ombro. — Se tu quer pegar a equipe toda, aparece um pouco antes da janta. É mais fácil achar os cinco em volta da panela.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Estalagem da Alda, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Alda, amiga e estalajadeira.
+- **Linha de Missão Ativa** — Localizar Ed e os auxiliares. A visita ao entorno de Thoradin continua nos planos de Eron.
+- **Eventos Cruciais Ocorridos** — Segundo Alda, Ed pediu jantar para os cinco. A equipe é esperada ao anoitecer, sem horário marcado.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

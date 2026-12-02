@@ -6670,3 +6670,7 @@ day79_alda_team_payment:
   team_credit_gp: 49
   team_amount_due_gp: 0
   last_saved_turn: 1835
+
+day79_ed_expected_at_dinner:
+  activity: "Retomada na manhã do dia79. Alda relata pedido de jantar de Ed para cinco e estima retorno ao anoitecer, sem horário marcado."
+  last_saved_turn: 1837

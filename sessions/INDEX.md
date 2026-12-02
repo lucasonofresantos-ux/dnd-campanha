@@ -414,3 +414,5 @@
 - [1832–1833] Manhã dia79: Alda concilia 14 diárias coletivas (noites 65–78) a 3 PO, fixadas nesta cena, total 42 PO. Crédito 41 PO esgotado, saldo em aberto 1 PO. Nenhum pagamento efetuado. SESSION_0002_FULL.md.
 
 - [1834–1835] Dia79, manhã: Eron entrega 50 PO territoriais a Alda. Quita 1 PO devido, restam 49 PO de crédito para estadia e alimentação de Ed e quatro auxiliares. Caixa territorial 2073,22→2023,22 PO. Recibo entregue. SESSION_0002_FULL.md.
+
+- [1836–1837] Retomada na manhã do dia79. Alda relata pedido de jantar de Ed para cinco e estima retorno ao anoitecer, sem horário marcado. SESSION_0002_FULL.md.

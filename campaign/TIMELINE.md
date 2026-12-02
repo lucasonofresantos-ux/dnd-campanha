@@ -1354,3 +1354,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Manhã dia79: Alda concilia 14 diárias coletivas (noites 65–78) a 3 PO, fixadas nesta cena, total 42 PO. Crédito 41 PO esgotado, saldo em aberto 1 PO. Nenhum pagamento efetuado.
 
 - Dia79, manhã: Eron entrega 50 PO territoriais a Alda. Quita 1 PO devido, restam 49 PO de crédito para estadia e alimentação de Ed e quatro auxiliares. Caixa territorial 2073,22→2023,22 PO. Recibo entregue.
+
+- Retomada na manhã do dia79. Alda relata pedido de jantar de Ed para cinco e estima retorno ao anoitecer, sem horário marcado.
