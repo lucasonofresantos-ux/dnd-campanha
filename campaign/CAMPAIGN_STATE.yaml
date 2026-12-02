@@ -6678,3 +6678,7 @@ day79_ed_expected_at_dinner:
 day79_lina_food:
   activity: "Alda relata a necessidade de Lina, lavadeira com mão ferida já atendida por Olma, e dois filhos: farinha e feijão para cerca de três dias. Indica casa próxima à ponte do moinho e sugere consultar Olma sobre demanda por remédios. Sem compromisso ou gasto."
   last_saved_turn: 1839
+
+day79_smith_visit:
+  activity: "Eron deixa a visita a Lina para a tarde e chega à ferraria. Percepção 1d20+7, face 6, total 13; vê aro de roda cedendo. Durnak cumprimenta em anão."
+  last_saved_turn: 1841

@@ -2726,3 +2726,33 @@ Alda pousa o bule e baixa um pouco a voz.
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Nenhum recurso gasto.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1840] JOGADOR
+
+- obrigado, vou agora na ferraria e a tarde vou nela
+
+pode rolar percepção
+
+### MESTRE — atualização
+
+No caminho até a ferraria de Durnak, vou rolar a Percepção de Eron com o modificador da ficha.
+
+## [1841] MESTRE
+
+**Sabedoria (Percepção)** — `1d20+7` → [6]. Dado mantido: 6. **Total: 13.**
+
+— Se passar lá de tarde, pega a Lina em casa — diz Alda, enquanto tu sai.
+
+Na rua da ferraria, tu ouve algumas pancadas espaçadas e depois o rangido de uma roda. Durnak está agachado junto a uma carroça erguida sobre um calço. Ele faz a roda dianteira girar devagar. A cada volta, o aro de ferro se afasta da madeira no mesmo ponto, mesmo depois das marteladas. Da porta, tu consegue ver a fresta abrir e fechar.
+
+Durnak te avista e te cumprimenta em anão. — Bom dia, Eron. Me dá um instante. — Ele risca com giz o ponto onde o aro levanta e enfim se põe de pé, estalando um joelho. — Pronto. Agora posso largar isso sem ter que procurar a maldita fresta outra vez. Que te traz à minha forja?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Ferraria de Durnak, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Durnak, ferreiro e conhecido de Eron.
+- **Linha de Missão Ativa** — Conversar com Durnak. A visita a Lina ficou para a tarde.
+- **Eventos Cruciais Ocorridos** — Eron chegou à ferraria e percebeu onde o aro da roda estava cedendo.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Interação e rolagem confirmadas na sessão 0002.

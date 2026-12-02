@@ -1263,3 +1263,4 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-01,ERON-RIVER-ASTERION-001,day78_mithral_adamantine_bond,1,2d20kh1+6,"9;11","container.exec Python; hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índice mantido 1; CD17; sucesso",17,true
 
 2026-12-01,ERON-RIVER-ASTERION-001,day78_finishing_tools,1,2d20kh1+6,"17;11","Python; mantido índice 0; Gruner; CD17",23,true
+2026-12-02,ERON-RIVER-ASTERION-001,day79_perception_smith,1,1d20+7,6,"Python; índice mantido 0",13,true
