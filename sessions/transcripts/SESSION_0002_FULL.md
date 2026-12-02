@@ -2882,3 +2882,29 @@ De volta à estalagem da Alda, tu encontra Durnak junto à porta, com os moldes 
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Nenhum pagamento ou venda nesta visita.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1852] JOGADOR
+
+- só vamos durnak, vamos de vez
+
+### MESTRE — atualização
+
+Durnak ajeita o embrulho dos moldes no alforje. — Vamos, Eron. Tu mostra quando a gente chegar.
+
+## [1853] MESTRE
+
+Durnak sobe no pônei que deixou no pátio da estalagem e acompanha Breu pela estrada do Veyra. Nas primeiras subidas, ele ainda vira na sela para olhar Três Fontes lá embaixo. Depois, a trilha entra na mata, e o único som atrás de ti é o casco do pônei procurando chão firme entre as pedras.
+
+Perto do meio-dia, depois de quase três horas de viagem, vocês chegam ao pé do **Monte Veyra**. O povoado já ficou fora de vista. A trilha se alarga junto a um córrego, no trecho que tu conhece da aproximação à entrada original. Durnak desmonta, afrouxa a barrigueira do pônei e deixa o bicho beber. Da margem, a encosta parece uma parede contínua de rocha e vegetação.
+
+Durnak tira os moldes do alforje e os enfia no cinto para ficar com as mãos livres. — Pronto, Eron. Daqui pra frente eu vou atrás de ti.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Sopé do Monte Veyra, perto do meio-dia do dia 79.
+- **NPCs Presentes e Relação** — Durnak, ferreiro de confiança, acompanha Eron e traz os moldes das quatro ferraduras.
+- **Linha de Missão Ativa** — Visita de Durnak ao Veyra. O cliente espera as ferraduras em Três Fontes no fim do dia.
+- **Eventos Cruciais Ocorridos** — Eron e Durnak concluíram a viagem até a serra. O acesso ao Salão continua oculto aos olhos de Durnak.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Breu acompanha Eron.
+
+**GitHub** — Commit confirmado na sessão 0002.

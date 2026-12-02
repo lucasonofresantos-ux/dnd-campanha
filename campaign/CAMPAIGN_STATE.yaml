@@ -6702,3 +6702,7 @@ day79_harlan_accounts_goods:
 day79_return_to_alda:
   activity: "Eron expressa confiança em Harlan, pretende tentar obter corda e lona até o fim do dia e volta à Alda. Harlan oferece privacidade e aceita avaliar amostras. As 46 PO ficam para compensação futura. Durnak espera com os moldes, cliente concordou com a retirada das oito ferraduras no fim do dia. Quatro por fabricar."
   last_saved_turn: 1851
+
+day79_veyra_with_durnak:
+  activity: "Eron e Durnak partem a cavalo, chegam perto do meio-dia ao sopé do Veyra junto à aproximação da entrada original. Durnak leva moldes; acesso não revelado. Sem teste ou despesa."
+  last_saved_turn: 1853
