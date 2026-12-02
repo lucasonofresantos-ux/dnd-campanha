@@ -2630,3 +2630,21 @@ Fora de personagem, a cena fica pausada na estalagem da Alda.
 ### Mestre
 
 Claro, Lucas. O que tu quer conversar comigo como Mestre?
+
+## Conversa fora de personagem — jogador
+
+(me diga esta campanha vai ter um pouco de ação e como ela esta classificada?)
+
+### Mestre — atualização
+
+Vou conferir como o projeto descreve a campanha e te responder como mestre, sem revelar o que vem pela frente.
+
+### Mestre
+
+**Sim, Lucas. Vai ter ação, inclusive combate.** Nos últimos arcos eu dei bastante espaço à restauração do Salão, à compra do Veyra e à chegada da família. E deixei o ritmo investigativo cair: no jantar, por exemplo, vários NPCs pediram que tu recontasse o passado do Eron, e a conversa te deu pouca coisa nova sobre a qual agir. Quando voltarmos, vou dar mais espaço a descobertas em campo, conflitos que avançam por iniciativa dos NPCs e situações em que decidir na hora faz diferença. Tu continua decidindo quando vale sacar a espada.
+
+**Eu classificaria a campanha como fantasia medieval de investigação e exploração, em mundo aberto**, com intriga política, gestão da fortaleza e combate tático. Pelo que jogamos até aqui, a frequência de combate foi **baixa**. Quanto à **faixa etária**, as regras da campanha preveem **tom adulto** e consequências severas. Minha indicação informal seria **16+**, pelos temas de perseguição, morte e tortura tratados em cena. Essa é uma avaliação minha como mestre.
+
+Estamos fora de personagem. Eron continua na estalagem da Alda, na manhã do dia 79.
+
+**GitHub** — Conversa de mesa registrada na sessão 0002.
