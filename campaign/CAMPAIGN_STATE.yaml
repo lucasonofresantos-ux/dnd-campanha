@@ -6722,3 +6722,7 @@ day79_brakka_map_room:
 day79_welcome_and_family:
   activity: "Sistema chama Brakka e Nikka ao Salão; ambos chegam. Em nome dos Barba de Cobre, Gruner acolhe Durnak Mão de Ferro com cerveja, apresenta os seis caminhos e inicia a visita pela Oficina, onde quatro ferraduras estão em preparo."
   last_saved_turn: 1861
+
+day79_food_and_port_goods:
+  activity: "Nikka separa do Vale provisões para Lina e dois filhos por 30 dias. Confirmar eventual remédio com Olma. Brakka confere e reserva de Thoradin quatro rolos de corda de 20m e duas lonas enceradas de 3x4m. Lotes na saída, não carregados, vendidos nem entregues."
+  last_saved_turn: 1863

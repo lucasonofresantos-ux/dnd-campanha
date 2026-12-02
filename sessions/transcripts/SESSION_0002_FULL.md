@@ -3015,3 +3015,29 @@ Pouco depois, Nikka chega e se senta contigo num banco do Salão. Brakka aparece
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1862] JOGADOR
+
+- agora não halan pediu corda e lona encerada (a quantidade de cada), e mãe tem uma mulher la em tres fontes precisando de comida e remedios, pode separar comida para um mes para que eu leve para ela? E pai tem como ver se a genete tem corda e lona para mandar para o halan?
+
+### MESTRE — atualização
+
+Brakka deixa o mapa enrolado e chama o almoxarifado de Thoradin. Nikka pede que tragam a balança e os sacos de mantimentos do Vale.
+
+## [1863] MESTRE
+
+— Pra Lina e pros dois meninos? Separo, sim, filho. — Nikka começa pela farinha e pelo feijão que Lina pediu à Alda. Completa a provisão com grãos, legumes secos, fruta seca, azeite e sal. Em vez de fechar tudo num sacão, divide os mantimentos em pacotes que Lina consiga abrir com uma mão. — **Aqui tem comida pros três por trinta dias.** Os sacos maiores tu deixa perto da despensa pra ela. Sobre o remédio, fala com a Olma quando chegar. Foi ela que cuidou do corte e sabe se a Lina ainda precisa de alguma coisa.
+
+Brakka confere a carga que os construtos trazem de Thoradin. Desenrola a ponta de uma das cordas, torce as pernas da fibra entre os dedos e abre uma das lonas contra a luz. — **Tem o pedido inteiro do Harlan: quatro rolos de corda de vinte metros cada e duas lonas enceradas de três por quatro metros cada.** Dá pra tirar do estoque disponível do porto. — Ele amarra as lonas à parte. — Deixei os nós fáceis de abrir. A Lessa vai querer estender uma dessas no chão antes de falar em preço.
+
+Os construtos acomodam os dois lotes junto à saída do Salão. Nikka prende uma tira azul aos sacos de Lina para distingui-los da mercadoria. — Se quiser levar tudo numa viagem só, filho, tem as mulas de carga. Assim tu chega em Três Fontes com o Breu descansado e a farinha inteira.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Salão dos Seis Caminhos, início da tarde do dia 79.
+- **NPCs Presentes e Relação** — Nikka e Brakka, pais adotivos de Eron.
+- **Linha de Missão Ativa** — Levar os mantimentos a Lina e apresentar a corda e as lonas a Harlan e Lessa.
+- **Eventos Cruciais Ocorridos** — Dois lotes separados para retirada. A necessidade de medicamento específico aguarda consulta a Olma. As ferraduras seguem em preparo na Oficina.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Carga ainda no Salão. Nenhum pagamento ou venda efetuados.
+
+**GitHub** — Commit confirmado na sessão 0002.
