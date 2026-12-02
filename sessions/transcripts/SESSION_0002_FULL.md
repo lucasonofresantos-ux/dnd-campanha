@@ -2832,3 +2832,29 @@ Pouco depois, quando tu chega ao depósito, Harlan está à porta com Lessa, con
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1848] JOGADOR
+
+- achou sim e esta mais contente que pinto no lixo, vim ver se te devo algo e como esta as coisas, e se precisa de alguma mercadoria, seja ela qual for.
+
+### MESTRE — atualização
+
+Harlan ri da descrição de Gruner e pede a Lessa o livro das consignações.
+
+## [1849] MESTRE
+
+— Com a bancada montada e a família por perto? Acredito — diz Harlan. Ele corre o dedo até o último lançamento. — **Tenho 46 PO a receber, mas hoje tu não precisa tirar moeda da bolsa.** Foram 7 do jantar, 24 das três mulas e 15 das selas com arreios. Combinamos descontar isso da próxima venda. Das tuas barras, vendi 36 e já te entreguei as 7.210 PO líquidas. **Ainda tenho 24 em consignação.** As 250 PO do transporte da família já ficaram reservadas naquela primeira conta. Se aparecer algum extra da viagem, eu te mostro o recibo.
+
+Lessa vira a prancheta para Harlan e bate com a unha em duas linhas. — Corda e lona. Ele vai te falar dos metais e esquecer de novo o que eu pedi. — Harlan olha para ela, depois para ti. — Ia mesmo. O movimento tá bom, Eron. O que anda me faltando é **corda boa pra amarrar carga e lona encerada pra cobrir carroça**. Com essa gente da Barra da Garça trazendo peixe, tenho conseguido frete de volta. Só que, se a farinha pega chuva no caminho, quem paga sou eu.
+
+— Se tu consegue essas coisas, me traz uma amostra de cada e me diz teu preço. Pra começar, **quatro rolos de corda de vinte metros e duas lonas de três por quatro metros** me servem bem. — Lessa anota as medidas num retalho de papel e o deixa sobre o balcão. Harlan acrescenta: — E, se quiser saber o que anda faltando lá na Barra, o homem que trouxe o peixe da Alda faz a volta hoje. Ele sabe o que vende no cais dele melhor do que eu.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Depósito de Harlan, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Harlan, comerciante de confiança, e Lessa, responsável pela conferência do depósito.
+- **Linha de Missão Ativa** — Possível fornecimento de corda e lona. Durnak espera encontrar Eron na Alda.
+- **Eventos Cruciais Ocorridos** — Conferidas 46 PO a compensar na próxima venda e 24 barras em consignação. Harlan pediu amostras e uma cotação. Preço e entrega seguem em aberto.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Nenhuma movimentação de moedas ou mercadorias.
+
+**GitHub** — Commit confirmado na sessão 0002.
