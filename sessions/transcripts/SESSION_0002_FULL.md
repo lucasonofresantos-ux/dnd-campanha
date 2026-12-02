@@ -2648,3 +2648,19 @@ Vou conferir como o projeto descreve a campanha e te responder como mestre, sem 
 Estamos fora de personagem. Eron continua na estalagem da Alda, na manhã do dia 79.
 
 **GitHub** — Conversa de mesa registrada na sessão 0002.
+
+## Conversa fora de personagem — jogador
+
+(pode adicionar dark sem sensura e para maiores de 18 anos?)
+
+### Mestre — atualização
+
+Vou registrar o tom de fantasia sombria e a indicação de 18+ para a campanha do Eron. A cena continua pausada.
+
+### Mestre
+
+Sim, Lucas. Ficou registrado: **a campanha do Eron passa a ser fantasia sombria (*dark fantasy*), com classificação de mesa 18+.**
+
+Vou narrar em linguagem direta, com espaço para palavrões, horror, violência, intriga e escolhas moralmente difíceis. Quando Eron encontrar algo brutal, vou descrever o que ele consegue perceber e deixar contigo a decisão de como reagir. E os momentos bons com a família, a Alda e o pessoal do Salão continuam tendo lugar. São vínculos que importam pro Eron e dão peso ao perigo.
+
+A cena segue pausada na estalagem da Alda, na manhã do dia 79. **Alteração confirmada no GitHub.**

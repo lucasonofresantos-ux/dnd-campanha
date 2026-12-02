@@ -28,3 +28,6 @@ Misturar combate, exploração/investigação e interpretação social. O tom po
 - Início: Ladino 1 com **0 XP**; próximo nível **300 XP**; nível 3 **900 XP**; usar os limiares de `campaign/PROGRESSION_XP.md` e SRD 5.2.1.
 - Conceder XP ao superar conflitos por combate, negociação, investigação, solução técnica e exploração significativa quando houver risco/dificuldade; não premiar ações triviais, repetir desafios ou forçar ritmos. Registrar em `campaign/XP_LOG.csv`, `campaign/CAMPAIGN_STATE.yaml` e transcript.
 - A XP não são aplicados bônus retrospectivos por quatro anos de história passada. O jogador decide a classe a adquirir ao subir de nível, inclusive a possibilidade de Artífice no futuro sob fonte oficial aprovada.
+
+## Tom da campanha de Eron River (ERON-RIVER-ASTERION-001)
+Por escolha do jogador em 2026-12-02, a classificação de mesa é 18+ e o gênero inclui fantasia sombria (dark fantasy). Usar linguagem adulta direta, inclusive palavrões quando naturais, e dar espaço a horror, violência, intriga e dilemas morais com consequências coerentes. Preservar a agência do jogador e os vínculos construídos na campanha.
