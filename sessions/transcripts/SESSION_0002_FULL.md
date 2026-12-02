@@ -2988,3 +2988,30 @@ A voz do Sistema chega em anão pelo arco do Salão. — Brakka continua à mesa
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1860] JOGADOR
+
+- pede para ele e a mãe virem aqui
+- pai apresenta os caminhos para o mão de ferro em nome dos barba de cobre e da umka cerveja para ele
+
+### MESTRE — atualização
+
+O Sistema transmite teu chamado a Brakka e Nikka e indica o Salão como ponto de encontro.
+
+## [1861] MESTRE
+
+Gruner busca duas canecas de cerveja e entrega uma a Durnak pela asa. Então fala em anão, com a voz que usaria para receber visita à porta de casa. — **Durnak Mão de Ferro, em nome dos Barba de Cobre, sê bem-vindo a Thûn-Khazad.** Meu filho me deu o gosto de te mostrar os Seis Caminhos. — Os dois brindam. Durnak toma um gole e responde também em anão. — É uma honra, Gruner. Tua casa me recebe bem.
+
+Do meio do Salão, Gruner aponta os arcos, um a um. — Por **Barak-Zirak** tu chega ao Vale. **Karak-Mith** leva à Mina. Aquele ali é **Baraz-Khaz**, o Saber, onde ontem eu e o Eron lemos as notas que um armeiro deixou pra aprendiz. **Dun-Khazâr** é a Lança. Por **Thoradin** se chega ao porto. E esse que tu achou de ouvido é **Khaz-Vardun**, a Oficina. Vamos começar por ele, que tu prometeu quatro ferraduras. — Durnak leva a caneca consigo. Os dois seguem conversando sobre o martelo de acabamento enquanto um construtor prepara o ferro.
+
+Pouco depois, Nikka chega e se senta contigo num banco do Salão. Brakka aparece pelo arco de Thoradin com o mapa debaixo do braço. — Teu pai achou que a gente ia precisar disto — diz Nikka, abrindo espaço no banco para ele. — Agora conta, filho. Pra que tu chamou a gente?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Salão dos Seis Caminhos, início da tarde do dia 79.
+- **NPCs Presentes e Relação** — Nikka e Brakka, pais adotivos, reunidos com Eron. Gruner acompanha Durnak na Oficina.
+- **Linha de Missão Ativa** — Conversa em família. Gruner conduz a visita de Durnak, começando pela Oficina.
+- **Eventos Cruciais Ocorridos** — Durnak recebeu as boas-vindas dos Barba de Cobre, uma cerveja e a apresentação dos seis caminhos. As quatro ferraduras estão em preparo.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

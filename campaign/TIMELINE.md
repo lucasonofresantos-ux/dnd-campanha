@@ -1378,3 +1378,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79. Eron corrige o ponto, desmonta e abre com a Marca. Durnak entra com seu pônei e Breu acompanha Eron. Entrada fechada depois da passagem. Gruner e Durnak se conhecem. Gruner aceita fazer quatro ferraduras com os moldes de Durnak e pede ferro a construtor; produção ainda pendente.
 
 - Dia79. Gruner informa e o Sistema confirma Brakka à mesa de mapas na sala da Balança, em Thoradin. Gruner e Durnak seguem para a Oficina; Eron permanece no Salão.
+
+- Dia79. Sistema chama Brakka e Nikka ao Salão; ambos chegam. Em nome dos Barba de Cobre, Gruner acolhe Durnak Mão de Ferro com cerveja, apresenta os seis caminhos e inicia a visita pela Oficina, onde quatro ferraduras estão em preparo.
