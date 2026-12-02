@@ -436,3 +436,5 @@
 - [1854–1855] Eron indica a porta original; Durnak leva o pônei até ela. Breu presente. Durnak conhece o local indicado mas não viu a abertura. Porta fechada. SESSION_0002_FULL.md.
 
 - [1856–1857] Eron corrige o ponto, desmonta e abre com a Marca. Durnak entra com seu pônei e Breu acompanha Eron. Entrada fechada depois da passagem. Gruner e Durnak se conhecem. Gruner aceita fazer quatro ferraduras com os moldes de Durnak e pede ferro a construtor; produção ainda pendente. SESSION_0002_FULL.md.
+
+- [1858–1859] Gruner informa e o Sistema confirma Brakka à mesa de mapas na sala da Balança, em Thoradin. Gruner e Durnak seguem para a Oficina; Eron permanece no Salão. SESSION_0002_FULL.md.

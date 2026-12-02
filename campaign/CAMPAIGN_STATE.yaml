@@ -6714,3 +6714,7 @@ day79_durnak_at_door:
 day79_durnak_inside:
   activity: "Eron corrige o ponto, desmonta e abre com a Marca. Durnak entra com seu pônei e Breu acompanha Eron. Entrada fechada depois da passagem. Gruner e Durnak se conhecem. Gruner aceita fazer quatro ferraduras com os moldes de Durnak e pede ferro a construtor; produção ainda pendente."
   last_saved_turn: 1857
+
+day79_brakka_map_room:
+  activity: "Gruner informa e o Sistema confirma Brakka à mesa de mapas na sala da Balança, em Thoradin. Gruner e Durnak seguem para a Oficina; Eron permanece no Salão."
+  last_saved_turn: 1859

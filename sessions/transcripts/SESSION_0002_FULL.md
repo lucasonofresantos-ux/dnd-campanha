@@ -2964,3 +2964,27 @@ Gruner atende ao chamado e vem da Oficina ainda com o avental. — Tu que é o D
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1858] JOGADOR
+
+- divirtam se, pai cade o brakka?
+
+### MESTRE — atualização
+
+Gruner entrega as tenazes a Durnak e se vira para ti antes de entrar na Oficina.
+
+## [1859] MESTRE
+
+— **Tá em Thoradin, na sala da Balança**, filho. Fui chamar ele pro almoço e encontrei o prato dele segurando a ponta de um mapa. Disse que, se eu tirasse o prato, o rio ia enrolar de novo. — Gruner ri. — Levei um peso de ferro pra ele poder comer em paz.
+
+A voz do Sistema chega em anão pelo arco do Salão. — Brakka continua à mesa de mapas da Balança, Guardião. — Gruner te dá um aceno e entra em Khaz-Vardun com Durnak, que já vai abrindo os moldes sobre a bancada.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Salão dos Seis Caminhos, junto à passagem da Oficina, pouco depois do meio-dia do dia 79.
+- **NPCs Presentes e Relação** — Gruner, pai adotivo, e Durnak, convidado, seguem para a forja. Brakka, pai adotivo, está em Thoradin.
+- **Linha de Missão Ativa** — Localizar Brakka enquanto os ferreiros trabalham.
+- **Eventos Cruciais Ocorridos** — O Sistema confirmou a presença de Brakka na sala da Balança. Eron ainda está no Salão.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

@@ -1376,3 +1376,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79, perto do meio-dia. Eron indica a porta original; Durnak leva o pônei até ela. Breu presente. Durnak conhece o local indicado mas não viu a abertura. Porta fechada.
 
 - Dia79. Eron corrige o ponto, desmonta e abre com a Marca. Durnak entra com seu pônei e Breu acompanha Eron. Entrada fechada depois da passagem. Gruner e Durnak se conhecem. Gruner aceita fazer quatro ferraduras com os moldes de Durnak e pede ferro a construtor; produção ainda pendente.
+
+- Dia79. Gruner informa e o Sistema confirma Brakka à mesa de mapas na sala da Balança, em Thoradin. Gruner e Durnak seguem para a Oficina; Eron permanece no Salão.
