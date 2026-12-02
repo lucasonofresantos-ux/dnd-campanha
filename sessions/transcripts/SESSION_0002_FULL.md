@@ -2702,3 +2702,27 @@ Alda fecha o livro de contas e olha pela janela, na direção da estrada do Veyr
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1838] JOGADOR
+
+- bom saber, e sabe me dizer se tem alguem aqui em tres fontes em uma situação dificil? precisando de comida ou remédio, se bem que é um povoado bem estavel
+
+### MESTRE — atualização
+
+Alda pousa o bule e baixa um pouco a voz.
+
+## [1839] MESTRE
+
+— Tem, Eron. A **Lina, a lavadeira**, tá precisando de comida em casa. Cortou a mão no começo da semana. Ontem veio aqui devolver a panela do caldo que eu mandei e me perguntou se eu tinha roupa que pudesse esperar uns dias. É assim que ela ganha o pão dela e dos dois meninos. A panela voltou tão limpa que eu podia guardar direto na prateleira.
+
+— A Olma já cuidou da mão. O que a Lina me pediu, se sobrasse, foi **farinha e feijão pra uns três dias**. Mora na última casa antes da ponte do moinho, a que tem um lençol azul servindo de cortina. Se tu for lá, pode dizer que fui eu que indiquei. — Alda volta a pegar o bule. — Quanto a remédio, a Olma sabe quem tá esperando o quê. Eu só sei do que chega aqui na minha cozinha.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Estalagem da Alda, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Alda, amiga e estalajadeira.
+- **Linha de Missão Ativa** — Eron procura moradores que precisem de ajuda. Alda indicou Lina para alimentos e Olma para informações sobre remédios.
+- **Eventos Cruciais Ocorridos** — Segundo Alda, Lina está temporariamente sem trabalhar e pediu mantimentos para si e os dois filhos. A ajuda ainda pode ser combinada diretamente com ela.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Nenhum recurso gasto.
+
+**GitHub** — Commit confirmado na sessão 0002.
