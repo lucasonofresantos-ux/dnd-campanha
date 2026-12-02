@@ -2664,3 +2664,17 @@ Sim, Lucas. Ficou registrado: **a campanha do Eron passa a ser fantasia sombria 
 Vou narrar em linguagem direta, com espaço para palavrões, horror, violência, intriga e escolhas moralmente difíceis. Quando Eron encontrar algo brutal, vou descrever o que ele consegue perceber e deixar contigo a decisão de como reagir. E os momentos bons com a família, a Alda e o pessoal do Salão continuam tendo lugar. São vínculos que importam pro Eron e dão peso ao perigo.
 
 A cena segue pausada na estalagem da Alda, na manhã do dia 79. **Alteração confirmada no GitHub.**
+
+## Conversa fora de personagem — jogador
+
+(por favor adicione alem dos temas ja ditos o dark com classificação para maiores de 18, obrigado)
+
+### Mestre — atualização
+
+Vou deixar explícito nas regras que a fantasia sombria e a classificação 18+ se somam aos temas já combinados.
+
+### Mestre
+
+Combinado, Lucas. A campanha do Eron mantém a investigação, a exploração, a intriga política, a gestão da fortaleza, os vínculos familiares e o combate tático. **A fantasia sombria (*dark fantasy*) se soma a esses temas, com classificação de mesa 18+.**
+
+A atualização foi confirmada no GitHub. A cena segue pausada na estalagem da Alda, na manhã do dia 79.

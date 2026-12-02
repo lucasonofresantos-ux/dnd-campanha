@@ -31,3 +31,5 @@ Misturar combate, exploração/investigação e interpretação social. O tom po
 
 ## Tom da campanha de Eron River (ERON-RIVER-ASTERION-001)
 Por escolha do jogador em 2026-12-02, a classificação de mesa é 18+ e o gênero inclui fantasia sombria (dark fantasy). Usar linguagem adulta direta, inclusive palavrões quando naturais, e dar espaço a horror, violência, intriga e dilemas morais com consequências coerentes. Preservar a agência do jogador e os vínculos construídos na campanha.
+
+A fantasia sombria acrescenta um tom aos temas já acordados para Eron: investigação, exploração, intriga política, gestão da fortaleza, vínculos familiares e combate tático. Todos continuam fazendo parte da campanha.
