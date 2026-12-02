@@ -2808,3 +2808,27 @@ Ao ouvir o destino, ele tira a mão do trinco. — Pro Veyra? Aí é outra conve
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1846] JOGADOR
+
+- promete a entrega para o final do dia e leva os moldes, e nem te preocupa, te espero na alda, vou dar uma passada no halan agora e vou la depois
+
+### MESTRE — atualização
+
+Durnak recolhe os dois moldes de arame e os embrulha num retalho de couro.
+
+## [1847] MESTRE
+
+— Te encontro na Alda com os moldes, então. Vou falar com o dono dos cavalos agora, antes que ele venha aqui à toa depois do almoço. — Durnak guarda o embrulho no bolso e deixa as quatro ferraduras prontas no gancho, junto à bancada.
+
+Pouco depois, quando tu chega ao depósito, Harlan está à porta com Lessa, conferindo os volumes que ela anotou numa prancheta. Ele termina de contar os sacos de uma pilha, deixa o dedo sobre a última linha e te cumprimenta. — Bom dia, Eron! Tua família se acomodou bem? Fiquei curioso pra saber se o Gruner já achou onde montar a bancada dele. — Ele sorri. — Entra, meu amigo. O que te traz aqui hoje?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Depósito de Harlan, Três Fontes, manhã do dia 79.
+- **NPCs Presentes e Relação** — Harlan, comerciante de confiança, e Lessa, do depósito.
+- **Linha de Missão Ativa** — Conversar com Harlan antes de voltar à estalagem da Alda para encontrar Durnak.
+- **Eventos Cruciais Ocorridos** — Durnak levou os moldes para propor ao cliente a entrega das ferraduras no fim do dia. A resposta do cliente está pendente.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

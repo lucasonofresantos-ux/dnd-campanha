@@ -424,3 +424,5 @@
 - [1842–1843] Eron usa Consertar durante um minuto para reparar uma rachadura pequena na madeira da roda. Durnak testa o reparo e pode sair brevemente agora, com ferraduras prometidas para depois do almoço. Aguarda destino. Sem teste ou gasto de espaço. SESSION_0002_FULL.md.
 
 - [1844–1845] Durnak quer ir ao Veyra. Encomenda de oito ferraduras para dois cavalos, quatro prontas e quatro por concluir. Cliente retira após almoço. Durnak propõe concluir e combinar entrega antes de fechar; ainda na ferraria. SESSION_0002_FULL.md.
+
+- [1846–1847] Durnak guarda os dois moldes e vai consultar o cliente sobre entrega no fim do dia. Combina encontrar Eron na Alda. Eron segue antes ao depósito de Harlan, onde encontra Harlan e Lessa. Quatro ferraduras ainda por fazer. SESSION_0002_FULL.md.
