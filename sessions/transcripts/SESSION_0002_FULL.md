@@ -2618,3 +2618,15 @@ Alda conta as cinquenta moedas no balcão e abre o livro na página da equipe do
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. **Caixa territorial após o pagamento: 2.023,22 PO.**
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## Conversa fora de personagem — jogador
+
+(quero falar com o mestre de masmorra)
+
+### Mestre — atualização
+
+Fora de personagem, a cena fica pausada na estalagem da Alda.
+
+### Mestre
+
+Claro, Lucas. O que tu quer conversar comigo como Mestre?
