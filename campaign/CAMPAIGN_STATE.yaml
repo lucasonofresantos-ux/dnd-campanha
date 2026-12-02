@@ -6710,3 +6710,7 @@ day79_veyra_with_durnak:
 day79_durnak_at_door:
   activity: "Eron indica a porta original; Durnak leva o pônei até ela. Breu presente. Durnak conhece o local indicado mas não viu a abertura. Porta fechada."
   last_saved_turn: 1855
+
+day79_durnak_inside:
+  activity: "Eron corrige o ponto, desmonta e abre com a Marca. Durnak entra com seu pônei e Breu acompanha Eron. Entrada fechada depois da passagem. Gruner e Durnak se conhecem. Gruner aceita fazer quatro ferraduras com os moldes de Durnak e pede ferro a construtor; produção ainda pendente."
+  last_saved_turn: 1857

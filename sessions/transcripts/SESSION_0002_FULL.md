@@ -2934,3 +2934,33 @@ O pônei se acomoda ao lado de Breu. Durnak fica junto de ti, com os moldes no c
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1856] JOGADOR
+
+- não é ali
+
+desço e abro a porta
+
+- prometi que ia te trazer aqui se lembra, vamos vou pedir pros construtors fazerem as ferraduras com base no molde isso se meu pai não quiser fazer
+
+### MESTRE — atualização
+
+Durnak recolhe a mão da pedra e acompanha teu gesto, com as rédeas do pônei na outra mão.
+
+## [1857] MESTRE
+
+Tu desmonta de Breu e encosta a Marca da Bigorna Velada no ponto certo. À esquerda do veio que Durnak examinava, a pedra recua. O ar fresco da passagem chega primeiro ao focinho do pônei, que fareja o escuro. Durnak leva um instante para tirar os olhos do encaixe da porta. — Lembro, Eron. Tu me prometeu, e aqui estamos. Obrigado por confiar em mim.
+
+Ele entra contigo, levando o pônei pela rédea. Depois que os quatro passam, a entrada volta a se fechar. Ao chegar ao Salão dos Seis Caminhos, Durnak para no último degrau. Deixa o olhar correr pelas seis passagens até ouvir, lá de Khaz-Vardun, a batida espaçada de um martelo. Aí ele sorri. — A oficina é por ali. Esse som eu conheço em qualquer língua.
+
+Gruner atende ao chamado e vem da Oficina ainda com o avental. — Tu que é o Durnak? Sou o Gruner, pai desse aí. Deixa eu ver esses moldes. — Durnak desembrulha os dois e mostra qual par falta de cada medida. Gruner vira um dos arames sobre a palma. — Quero fazer, sim. E quero usar o martelo que fiz ontem com o meu filho. — Pede a um construtor que prepare o ferro para **quatro ferraduras** e convida Durnak a acompanhá-lo à forja. O ferreiro de Três Fontes aceita com gosto. — Faço a conferência no molde enquanto tu trabalha. Afinal, fui eu que prometi as oito pro fim do dia.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Salão dos Seis Caminhos, junto à passagem de Khaz-Vardun, dia 79, pouco depois do meio-dia.
+- **NPCs Presentes e Relação** — Durnak, convidado de Eron, e Gruner, pai adotivo. Breu e o pônei entraram com vocês.
+- **Linha de Missão Ativa** — Concluir as quatro ferraduras restantes e retornar a Três Fontes para a entrega.
+- **Eventos Cruciais Ocorridos** — Eron abriu a entrada original e cumpriu a promessa de trazer Durnak. Os dois ferreiros se conheceram. Gruner assumiu a encomenda, com auxílio de um construtor e conferência de Durnak.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

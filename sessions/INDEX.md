@@ -434,3 +434,5 @@
 - [1852–1853] Eron e Durnak partem a cavalo, chegam perto do meio-dia ao sopé do Veyra junto à aproximação da entrada original. Durnak leva moldes; acesso não revelado. Sem teste ou despesa. SESSION_0002_FULL.md.
 
 - [1854–1855] Eron indica a porta original; Durnak leva o pônei até ela. Breu presente. Durnak conhece o local indicado mas não viu a abertura. Porta fechada. SESSION_0002_FULL.md.
+
+- [1856–1857] Eron corrige o ponto, desmonta e abre com a Marca. Durnak entra com seu pônei e Breu acompanha Eron. Entrada fechada depois da passagem. Gruner e Durnak se conhecem. Gruner aceita fazer quatro ferraduras com os moldes de Durnak e pede ferro a construtor; produção ainda pendente. SESSION_0002_FULL.md.
