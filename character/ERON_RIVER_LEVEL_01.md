@@ -806,3 +806,5 @@ Dia79, manhã: Eron entrega 50 PO territoriais a Alda. Quita 1 PO devido, restam
 Eron descarrega os pertences anteriores da Bolsa no Salão; caixa territorial 2023,22 PO dividido em 500 PO transportadas e 1523,22 PO em custódia. Bolsa recebe provisões de Lina e filhos por 30 dias, 4 cordas de 20 m, 2 lonas enceradas 3x4 m e 10 poções comuns. Reserva contabilizada 110 comuns e 8 maiores. Sem venda, consumo ou partida.
 
 Dia79, fim da tarde: mercadorias retiradas da Bolsa Porta-Tudo e apresentadas no depósito de Harlan; Eron conserva titularidade até acordo. Provisões de Lina, 500 PO e 10 poções comuns continuam na bolsa.
+
+Dia 79, depósito: quatro cordas e duas lonas vendidas. Eron aceita abater as 20 PO da encomenda. Saldo do adiantamento: 26 PO. Eron transporta 500 PO. Harlan consultará Eron quando houver procura por carvão ou ferro.
