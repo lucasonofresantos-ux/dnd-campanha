@@ -5100,3 +5100,40 @@ Thaelion aproxima-se da porta e retira o capuz.
 - **Linha de Missão Ativa:** Investigar o acampamento na Serra do Veyra.
 - **Eventos Cruciais Ocorridos:** Thaelion retornou do reconhecimento com informações parciais. Trinta unidades militares permanecem em prontidão.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Descanso longo ainda não concluído.
+
+*Reconhecimento resolvido mediante rolagem secreta em Python, utilizando `secrets.randbelow` diretamente, sem executar o script do repositório. Nenhuma rolagem do jogador.*
+
+**GitHub:** commits confirmados para a transcrição, estado da campanha, cronologia e registro reservado da rolagem.
+
+## [1990] JOGADOR
+
+- Que bom meu pai que deu tudo certo entre vamos tomar um café da manhã e me conta como foi
+- Vaeltharion vou pedir algo para você comer
+- Pai você já conseguiu se aproximar dele sem ser visto ou teu cheiro te entrega? Se bem que acho que tu já resolveu o problema do odor antes de eu nascer
+
+## [1991] MESTRE
+
+Thaelion aceita o convite e atravessa o portão contigo. Vaeltharion estica as patas dianteiras e recolhe as asas.
+
+— Aceitarei um desjejum, meu amigo. Carne, de preferência. E não precisa acordar o cartógrafo por minha causa.
+
+Thaelion solta uma risada ao ouvir tua pergunta sobre o odor.
+
+— Resolvi esse problema muito antes de conhecer teu pai Gruner. O segredo não é eliminar o próprio cheiro, rapaz, mas conhecer o vento. Contra um animal de bom olfato, até o sabão pode denunciar tua presença.
+
+Já no refeitório, um construtor serve água, pão fresco, ovos, queijo e carne defumada. Thaelion bebe um copo inteiro antes de começar seu relato.
+
+— Consegui chegar perto o suficiente para observar o acampamento. Não acredito que tenham me visto, mas não posso garantir. Há pelo menos quatro homens, duas carroças e um vigia armado. Uma das carroças estava parcialmente coberta por uma lona. Não consegui verificar sua carga.
+
+Ele pega um pedaço de pão e continua:
+
+— Aproveitei a escuridão e a vegetação para me aproximar. Quando ouvi movimentação além da fogueira, preferi recuar. Não encontrei evidências suficientes para afirmar que estão extraindo mithral. Precisamos examinar o lugar durante o dia.
+
+— Se vamos abordá-los como proprietário das terras, recomendo levar os títulos. E, conhecendo-te, imagino que também levarás alguma companhia.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, madrugada do dia 80.
+- **NPCs Presentes e Relação:** Thaelion, pai adotivo; Sistema e construtores. Vaeltharion junto ao portão e Ed nos aposentos.
+- **Linha de Missão Ativa:** Investigar o acampamento e a possível extração mineral no Veyra.
+- **Eventos Cruciais Ocorridos:** Thaelion retornou e iniciou seu relatório. Trinta unidades militares continuam em prontidão.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Descanso longo incompleto.
