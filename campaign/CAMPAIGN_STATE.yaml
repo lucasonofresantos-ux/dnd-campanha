@@ -6810,3 +6810,6 @@ day79_lina_tea_and_healing_audit:
   carried_common_healing_potions: 9
   last_saved_turn: 1901
 
+day79_lina_investigator_conversation:
+  activity: "Eron diz não ser cavaleiro, gosta de bons metais e se identifica como investigador. Filhos curiosos; Lina pergunta se já investigava antes de chegar à vila. Auditoria definitiva: ambas as rolagens anteriores da poção não executadas, inválidas. Execução real em container com hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido: 2d4+2 [2,1] = 5 PV, limitado aos PV perdidos. Recuperação narrativa de ferimento simples mantida, sem estabelecer PV máximos de Lina, sem segunda poção. Nove poções carregadas."
+  last_saved_turn: 1903
