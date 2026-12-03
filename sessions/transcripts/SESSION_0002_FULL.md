@@ -3854,3 +3854,30 @@ Ele toma outro gole de cerveja.
 **Auditoria definitiva:** os registros anteriores da poção de Lina não tinham execução demonstrada. Agora o script foi realmente executado, com hash conferido: 2d4+2 → [4, 3] → 9 PV potenciais. Os registros anteriores ficam invalidados. A recuperação de Lina permanece, sem novo consumo. Esta correção encerra a auditoria; não haverá nova rolagem dessa dose.
 
 **GitHub:** commits confirmados da transcrição, estado, índice, cronologia e registro de dados.
+
+## [1920] JOGADOR
+
+- Você que sabe, mas eles não tem licença reviramos tudo nos dois condados, se estiverem extraindo é ilegal, e pelo menos agora com a documentação posso mandar parar
+
+## [1921] MESTRE
+
+— Tem razão, Eron. Nós examinamos os registros dos dois condados. A única concessão de lavra vigente que identificamos dentro da propriedade é aquela de ferro, de 90 hectares, que ficou expressamente ressalvada nos documentos. O pedido de prospecção do Baldren nunca chegou a se tornar uma concessão.
+
+Ed dobra o mapa e separa-o dos demais.
+
+— Vou contigo amanhã. Deixo os quatro auxiliares continuarem o levantamento, para não atrasarmos o serviço. Levamos uma cópia da planta, o memorial e os títulos de aquisição. Se encontrarmos a pedreira dentro dos teus limites, fora da concessão existente, poderemos documentar a irregularidade e tu poderás exigir que interrompam os trabalhos.
+
+Ele ergue a caneca.
+
+— Saímos às seis da manhã? E acho prudente não anunciarmos nossa visita com antecedência.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Estalagem de Alda, noite do dia 79.
+- NPCs Presentes e Relação: Ed, quatro auxiliares e Alda.
+- Linha de Missão Ativa: Investigar possível extração irregular no Veyra.
+- Eventos Cruciais Ocorridos: Ed decidiu acompanhar Eron e propôs saída às 06h do dia 80. A concessão anterior de ferro permanece respeitada.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+**Registro:** nenhuma rolagem nesta cena. As antigas correções numéricas da poção de Lina não tiveram execução demonstrada, inclusive a última. O resultado numérico fica sem validação; preservo a recuperação narrativa e a dose já consumida, sem rerrolagem retroativa.
+
+**GitHub:** transcrição, estado, índice, cronologia e retificação do registro de dados com commits confirmados.
