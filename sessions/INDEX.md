@@ -528,3 +528,5 @@
 - [1948–1949] Percepção natural20+7=27 informada pelo jogador. Altitude histórica aproximada 780m; luzes compatíveis com Três Fontes e chama isolada no setor norte; Ribeira Alta oculta pelo relevo. Portão aberto. SESSION_0002_FULL.md.
 
 - [1950–1951] Estimativa condicional até setor norte: 3,5km retos, 5–6km pela estrada histórica. Ed sugere partida dia80 às06h; nenhuma partida. SESSION_0002_FULL.md.
+
+- [1952–1953] Eron pondera resistência e pergunta por Vento de Prata; designação não identificada, possível referência a Vaeltharion aguardando confirmação. SESSION_0002_FULL.md.
