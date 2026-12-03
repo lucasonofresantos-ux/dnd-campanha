@@ -5176,3 +5176,35 @@ Thaelion olha na direção da galeria.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Descanso longo incompleto.
 
 *Nenhuma rolagem ou deslocamento para o acampamento nesta interação. A composição definitiva da expedição ainda não foi estabelecida.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [1994] JOGADOR
+
+- Ah achei que ele ia se cagar todo kkkkkkkkkkkkk
+- Fala a verdade já conseguiu se aproximar do Vaeltharion sem ser visto
+
+## [1995] MESTRE
+
+Thaelion para de mastigar e olha para ti com um sorriso discreto.
+
+— Sem ser visto? Sim. Sem ser percebido? Isso já é outra história.
+
+Ele apoia os cotovelos sobre a mesa.
+
+— Os dragões possuem sentidos extraordinários. Podes permanecer completamente oculto entre as árvores, mas ainda assim ser denunciado pelo cheiro ou por um pequeno ruído. E Vaeltharion não é um dragão inexperiente.
+
+— Ainda não tentei aproximar-me dele deliberadamente sem ser percebido. Sempre que nos encontramos no Vale, vou conversar, não caçar.
+
+Thaelion estreita os olhos, divertido.
+
+— Mas agora despertaste minha curiosidade. Talvez devêssemos fazer uma pequena competição de furtividade. Aposto que ele aceitaria o desafio.
+
+Ele volta a comer, com um sorriso de quem acaba de encontrar uma nova diversão.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, madrugada do dia 80.
+- **NPCs Presentes e Relação:** Thaelion, pai adotivo; Sistema.
+- **Linha de Missão Ativa:** Investigar o acampamento no Veyra.
+- **Eventos Cruciais Ocorridos:** Thaelion demonstra interesse em testar sua furtividade contra os sentidos de Vaeltharion.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Descanso longo incompleto.
