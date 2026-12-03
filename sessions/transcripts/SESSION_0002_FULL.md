@@ -3970,3 +3970,30 @@ Ele olha para ti, completamente perplexo.
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns. Breu e a montaria de Ed no interior. Nenhum descanso longo ou consumo de cerveja ainda.
 
 **GitHub:** pendência anterior sincronizada; transcrição, estado, índice e cronologia atualizados com commits confirmados.
+
+## [1928] JOGADOR
+
+- Este é o salão dos 6, é mais antigo que o reino, e é minha herança, sou o último descente do guardião, adotado mas sou kkkkkkk venha vamos beber e mantenha a mente aberta, vai ser difícil te explica que em 50 metros atravessamos uma distância maior que 50 anos de viagem
+
+## [1929] MESTRE
+
+Ed fica alguns segundos em silêncio, olhando alternadamente para ti e para as seis passagens.
+
+— Cinquenta metros... cinquenta anos de viagem? Eron, eu sou cartógrafo. Tu acabou de mandar toda a minha profissão à merda!
+
+Ele começa a rir, ainda incrédulo, e acompanha-te até o refeitório. Um construto aproxima-se para atendê-los. Ed observa seus movimentos com fascínio.
+
+— Então foi por isso que tu fez tanta questão de adquirir a serra inteira e os direitos sobre o subsolo. Agora começo a entender. Fica tranquilo, meu amigo, o segredo permanece comigo.
+
+Ele se acomoda à mesa.
+
+— Mas começa pela cerveja, porque vou precisar de umas três canecas antes de tentar entender como é possível atravessar tamanha distância. Esses seis caminhos levam a outros lugares do mundo?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Refeitório do Salão dos Seis Caminhos, noite do dia 79.
+- NPCs Presentes e Relação: Ed, amigo e cartógrafo de confiança; construto de serviço.
+- Linha de Missão Ativa: Apresentar Thûn-Khazad a Ed; investigar a pedreira no dia 80.
+- Eventos Cruciais Ocorridos: Eron revelou a herança adotiva e a natureza extraordinária das passagens. Ed reafirmou o sigilo. A distância mencionada é relato de Eron, ainda não verificada por Ed.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns. Nenhuma rolagem, despesa ou descanso longo.
+
+**GitHub:** transcrição, estado, índice e cronologia atualizados; commits confirmados.
