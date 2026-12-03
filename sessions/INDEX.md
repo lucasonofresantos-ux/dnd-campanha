@@ -564,3 +564,5 @@
 - [1984–1985] Eron reafirma sigilo geográfico dos Caminhos e relata cinquenta anos de viagem até o mais próximo; distância não confirmada. Ed e Sistema preservam separação da cartografia externa. SESSION_0002_FULL.md.
 
 - [2028–2029] Borgan desconhece outra equipe de Baldren no topo do Veyra; duas cartas disponíveis para exame. SESSION_0002_FULL.md.
+
+- [2030–2031] Eron recebe seis documentos; duas cartas analisadas com Ed e Orientação; Baldren proíbe Borgan de subir pela antiga estrada. Outra equipe não confirmada. SESSION_0002_FULL.md.
