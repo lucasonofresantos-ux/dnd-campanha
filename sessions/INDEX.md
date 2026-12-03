@@ -483,3 +483,5 @@
 - [1902–1903] Eron se identifica como investigador; Lina pergunta sobre sua profissão anterior. Auditoria definitiva da poção: resultados anteriores inválidos; execução real [2,1]+2=5. Recuperação narrativa mantida. SESSION_0002_FULL.md.
 
 - [1904–1905] Eron relata suas profissões a Lina. Ela pergunta se pretende ficar na região. Auditoria: resultado efetivamente executado da poção [1,4]+2=7, substituindo os três registros não executados. Recuperação mantida. SESSION_0002_FULL.md.
+
+- [1906–1907] Eron compartilha intenção de residir na região e construir estrada para Ribeira Alta. Lina comenta benefícios comerciais; filho pergunta sobre moradia na montanha. Correção auditada da poção: execução real [4,4]+2=10, quatro resultados anteriores invalidados. SESSION_0002_FULL.md.
