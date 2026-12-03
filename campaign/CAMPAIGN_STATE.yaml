@@ -6861,3 +6861,13 @@ day79_ed_quarry_departure_proposal:
 day79_ed_veyra_arrival:
   activity: "Eron convida Ed a ir ao Veyra esta noite e partir de lá amanhã, cumprindo promessa de apresentação. Ed aceita, reúne mapas para vistoria e orienta quatro auxiliares a continuarem levantamento. Ed dispõe de montaria (adjudicação narrativa nesta cena). Viagem de quase três horas desde Alda; Eron com Breu e Ed chegam ao sopé, junto à aproximação da entrada original, noite do dia79. Ed ainda não viu a abertura ou o interior. Nenhuma rolagem, novo gasto em moeda, descanso longo ou entrada efetuada. Conta das duas jarras na Alda ainda pendente."
   last_saved_turn: 1923
+
+day79_ed_hidden_door:
+  activity: "Ed não percebe a porta camuflada e pede a Eron que a abra. Nenhuma entrada ou teste."
+  last_saved_turn: 1925
+
+day79_ed_six_paths_entry:
+  activity: "Eron desmonta de Breu, abre a entrada original com a Marca e convida Ed a entrar mencionando a cerveja. Ed testemunha a abertura e entra com Eron e as montarias. Entrada exterior fecha novamente; Ed vê o Salão, seis passagens e construtos e pergunta sobre o lugar. Sem visita aos Caminhos, consumo de cerveja, descanso longo, rolagem ou despesa."
+  scene: "Salão dos Seis Caminhos, noite do Dia79"
+  exterior_entry: "fechada"
+  last_saved_turn: 1927
