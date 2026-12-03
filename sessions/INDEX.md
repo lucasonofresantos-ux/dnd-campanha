@@ -524,3 +524,5 @@
 - [1944–1945] Eron e Ed visitam câmara interna do portão principal; abertura aproximada 12x9m. Selamento e camuflagem ativos; nenhuma abertura ou obra. SESSION_0002_FULL.md.
 
 - [1946–1947] Sensores sem humanoides detectados na cobertura; Eron autoriza abertura condicional, Sistema abre portão principal. Estrada histórica, plataforma, contenções, drenagem e ruína avistadas da soleira. Acesso aberto; sensores ativos. SESSION_0002_FULL.md.
+
+- [1948–1949] Percepção natural20+7=27 informada pelo jogador. Altitude histórica aproximada 780m; luzes compatíveis com Três Fontes e chama isolada no setor norte; Ribeira Alta oculta pelo relevo. Portão aberto. SESSION_0002_FULL.md.
