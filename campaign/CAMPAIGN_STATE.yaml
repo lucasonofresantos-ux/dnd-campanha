@@ -7379,3 +7379,19 @@ day80_borgan_offers_testimony:
   documents_collected: 6
   finds_collected: false
   last_saved_turn: 2033
+
+
+day80_return_to_main_gate_and_borgan_lodging:
+  activity: "Eron adia decisão de levar assunto ao intendente, oferece pouso e comida na Alda para Borgan e seus homens mediante conta a pagar, escreve e assina carta e entrega a Borgan. Anão agradece, oferece serviços futuros sem contratação, manda Garrick e Ordek recolher ferramentas e preparar carroças para Três Fontes, proíbe mexer na galeria. Caixa de achados permanece no armazém, sem recolhimento. Eron, Ed e Thaelion retornam pela antiga estrada à plataforma exterior do portão principal, subida de aproximadamente duas horas adjudicada, sem incidente narrado. Ed transporta pasta de seis documentos em custódia do grupo. Avistam unidades em prontidão e Vaeltharion nas proximidades. Ed sugere comparar mapas com acervo do Saber, ainda não realizado. Interpretação de 'voltar lá para cima' como retorno à plataforma, não exploração do cume. Carta entregue; pouso, chegada dos trabalhadores, quantidade de hóspedes e custos ainda não confirmados. Sem rolagem, débito, dano, gasto de espaços ou ordem de fechar portão."
+  scene: "Plataforma exterior do portão principal, Dia80"
+  party_present: [Eron, Ed, Thaelion]
+  borgan_lodging_letter_delivered: true
+  borgan_lodging_cost_gp: null
+  borgan_arrival_at_inn_confirmed: false
+  documents_collected: 6
+  documents_custody: "Ed, na bolsa, em nome de Eron"
+  finds_collected: false
+  military_reserve_ready: 30
+  gate_open: true
+  territorial_cash_carried_gp: 400
+  last_saved_turn: 2035
