@@ -568,3 +568,5 @@
 - [2030–2031] Eron recebe seis documentos; duas cartas analisadas com Ed e Orientação; Baldren proíbe Borgan de subir pela antiga estrada. Outra equipe não confirmada. SESSION_0002_FULL.md.
 
 - [2032–2033] Borgan oferece testemunho; conhecimento prévio de Baldren não comprovado. Correção de auditoria dos dados do turno2031. SESSION_0002_FULL.md.
+
+- [2034–2035] Carta de pouso e alimentação para Borgan e homens na Alda; retorno de Eron, Ed e Thaelion ao portão principal. SESSION_0002_FULL.md.
