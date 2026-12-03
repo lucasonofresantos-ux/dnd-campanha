@@ -582,3 +582,5 @@
 - [2044–2045] Retorno aéreo e comparação preliminar do mapa de Baldren no Saber; Sistema oferece planta técnica de ventilação. SESSION_0002_FULL.md.
 
 - [2046–2047] Planta restrita de ventilação confrontada com posição aproximada do acampamento; mesmo setor, sem intenção de invasão comprovada. SESSION_0002_FULL.md.
+
+- [2048–2049] Sistema apresenta avaliação qualitativa de risco na ventilação e recomenda vigilância interna, ainda não autorizada. SESSION_0002_FULL.md.
