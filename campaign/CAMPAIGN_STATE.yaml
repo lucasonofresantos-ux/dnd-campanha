@@ -7395,3 +7395,16 @@ day80_return_to_main_gate_and_borgan_lodging:
   gate_open: true
   territorial_cash_carried_gp: 400
   last_saved_turn: 2035
+
+
+day80_veyra_aerial_recon_proposal:
+  activity: "Eron autoriza Ed a comparar mapa e documentos com arquivos do Saber e convida Vaeltharion a reconhecimento aéreo do Veyra, cogita encontrar outro dragão e associação com vulcões adormecidos. Ed aceita encaminhar análise ao Sistema, ainda sem resultado; Vaeltharion aceita passeio e sugere contornar serra em altitude para reduzir exposição, comenta afinidade de dragões vermelhos com montanhas vulcânicas sem confirmar presença local. Thaelion brinca. Dragão se aproxima da extremidade da plataforma e abaixa corpo, aguarda Eron montar; nenhuma decolagem, nenhuma nova confirmação geológica ou de dragão, nenhuma mudança de recursos ou rolagem. Ed ainda porta documentos; nenhuma ordem de alteração de prontidão ou portão."
+  scene: "Plataforma exterior do portão principal, Dia80"
+  archive_comparison_authorized: true
+  archive_comparison_completed: false
+  vaeltharion_flight_consent: true
+  flight_started: false
+  other_dragon_confirmed: false
+  military_reserve_ready: 30
+  gate_open: true
+  last_saved_turn: 2037
