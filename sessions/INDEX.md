@@ -489,3 +489,5 @@
 - [1908–1909] Eron prioriza estrada antes da moradia. Lina comenta benefícios do comércio e filhos perguntam sobre ajudar. Auditoria definitiva da cura: execução real [3,2]+2=7; cinco resultados anteriores inválidos. SESSION_0002_FULL.md.
 
 - [1910–1911] Eron incentiva alfabetização dos meninos. Lina relata dificuldade de pagar ensino. Auditoria: execução real confirmada do script original, [4,3]+2=9; seis registros de cura anteriores invalidados. Nenhuma nova dose. SESSION_0002_FULL.md.
+
+- [1912–1913] Eron inclui escola nos planos, conclui visita a Lina e encontra Ed e quatro auxiliares na Alda ao anoitecer. Auditoria com execução real do script Python em container e hash conferido, [3,4]+2=9, substitui sete registros não executados da poção. SESSION_0002_FULL.md.
