@@ -7027,3 +7027,11 @@ day79_hunting_conversation:
   main_gate_open: true
   emergency_signal_detected: false
   last_saved_turn: 1973
+
+
+day79_dragon_takeoff_inspection_offer:
+  activity: "Eron relata episódio anterior de caça em que Thaelion o alcançou e seguiu apesar de um dia de vantagem, disparando flecha por cima do ombro sem ser percebido. Relato fornecido pelo jogador, sem teste retroativo. Eron descreve confiança nas capacidades de Thaelion, Gruner, próprias, Vaeltharion e forças militares, ressalvando que preparo de socorro é precaução; avaliações do personagem não garantem resultados mecânicos. Vaeltharion reage com humor e oferece examinar saída principal para verificar viabilidade de decolagem antes de emergência; aguarda resposta, sem deslocamento ou teste. Ed concorda com precauções. Alguns minutos de jantar transcorrem, sem sinal de emergência identificado. Eron e Ed no refeitório, Thaelion em reconhecimento ainda sem resultado confirmado, Vaeltharion junto ao Caminho do Vale, 30 construtos em prontidão, portão principal aberto. Nenhuma rolagem, combate, nova despesa ou voo."
+  scene: "Refeitório do Salão dos Seis Caminhos, noite do Dia79"
+  main_gate_open: true
+  emergency_signal_detected: false
+  last_saved_turn: 1975
