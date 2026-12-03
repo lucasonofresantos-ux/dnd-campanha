@@ -7509,3 +7509,12 @@ day80_boundary_sign_planning_and_companions:
   expedition_started: false
   gate_open: true
   last_saved_turn: 2053
+
+
+day80_suspected_ambush_and_recon_proposal:
+  activity: "Eron suspeita que ocupantes conheçam sua titularidade e possam ter ordem de matá-lo. Thaelion propõe reconhecimento prévio para identificar efetivo, armamento e vigias, oferece acompanhamento ou reconhecimento separado a critério de Eron. Ed lembra disputa administrativa e necessidade de provas; Vaeltharion reafirma disponibilidade de apoio. Nenhuma confirmação de emboscada, ordem de assassinato ou vínculo com Baldren. Reações adjudicadas. Sem partida, rolagem, despesa ou mudança de recursos."
+  scene: "Baraz-Khaz, Dia80"
+  assassination_order_confirmed: false
+  expedition_started: false
+  reconnaissance_proposed: true
+  last_saved_turn: 2055
