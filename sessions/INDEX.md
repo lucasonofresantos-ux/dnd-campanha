@@ -546,3 +546,5 @@
 - [1966–1967] Eron consulta presença de Vaeltharion; Sistema confirma dragão repousando no Vale. Ed pergunta seu porte. Reconhecimento de Thaelion em andamento. SESSION_0002_FULL.md.
 
 - [1968–1969] Vaeltharion aceita aguardar próximo ao Caminho do Vale; cerveja e ovelha assada requisitadas. Capacidade de carga desconhecida. SESSION_0002_FULL.md.
+
+- [1970–1971] Vaeltharion aceita apoio aéreo em emergência; provisões entregues e 30 construtos em prontidão. Nenhum sinal de emergência identificado. SESSION_0002_FULL.md.
