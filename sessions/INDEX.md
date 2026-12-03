@@ -464,3 +464,5 @@
 - [1882–1883] Eron deixa Durnak e apresenta as 4 cordas de 20m e 2 lonas enceradas 3x4m no depósito. Lessa confere mercadoria. Harlan oferece 2 PO/rolo e 6 PO/lona (20 PO); pagamento ou compensação propostos. Aguardando aceite; adiantamento ainda 46 PO, moedas transportadas 500. SESSION_0002_FULL.md.
 
 - [1884–1885] Eron aceita abater as 20 PO da encomenda. Saldo do adiantamento: 26 PO. Eron transporta 500 PO. Harlan consultará Eron quando houver procura por carvão ou ferro. SESSION_0002_FULL.md.
+
+- [1886–1887] Harlan combinará futuras encomendas com Eron. Eron chega à Casa das Ervas junto à segunda fonte; Olma o recebe. Nenhuma entrega, transação ou rolagem. SESSION_0002_FULL.md.
