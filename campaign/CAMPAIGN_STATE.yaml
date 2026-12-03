@@ -6782,3 +6782,7 @@ day79_olma_visit:
 day79_olma_lina:
   activity: "Olma viu Lina pela manhã: corte fechando, dor ao apertar a mão, medicamento disponível. Lina busca serviço que possa fazer com uma mão. Olma oferece atadura gratuita ainda no balcão e prevê visita amanhã cedo."
   last_saved_turn: 1889
+
+day79_lina_potion_consult:
+  activity: "Olma considera uma poção de cura comum provavelmente suficiente para a mão de Lina; relata não ter encontrado sinais de infecção ou lesão grave nos tendões e recomenda reexaminar após a cura. Nenhuma poção administrada, consumida ou entregue. Eron possui 10 poções comuns, 39 PV, CA17 e 2/2 espaços de nível 1."
+  last_saved_turn: 1891
