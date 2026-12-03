@@ -487,3 +487,5 @@
 - [1906–1907] Eron compartilha intenção de residir na região e construir estrada para Ribeira Alta. Lina comenta benefícios comerciais; filho pergunta sobre moradia na montanha. Correção auditada da poção: execução real [4,4]+2=10, quatro resultados anteriores invalidados. SESSION_0002_FULL.md.
 
 - [1908–1909] Eron prioriza estrada antes da moradia. Lina comenta benefícios do comércio e filhos perguntam sobre ajudar. Auditoria definitiva da cura: execução real [3,2]+2=7; cinco resultados anteriores inválidos. SESSION_0002_FULL.md.
+
+- [1910–1911] Eron incentiva alfabetização dos meninos. Lina relata dificuldade de pagar ensino. Auditoria: execução real confirmada do script original, [4,3]+2=9; seis registros de cura anteriores invalidados. Nenhuma nova dose. SESSION_0002_FULL.md.
