@@ -5624,3 +5624,44 @@ Borgan, que acompanha a inspeção, olha para a galeria.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Orientação encerrada.
 
 *Seis expressões executadas em Python com o script do GitHub, cujo hash foi conferido. CDs, duração e descobertas adjudicadas pelo Mestre. Nenhum gasto, pagamento ou retirada de minério; XP será avaliado ao concluir a investigação.*
+
+**GitHub:** transcrição, estado da campanha, cronologia e registro de dados atualizados. Quatro commits confirmados.
+
+## [2016] JOGADOR
+
+- Borgan aqui 100 PO assim já está pago, mesmo que a dívida não seja minha
+
+## [2017] MESTRE
+
+Borgan olha para as moedas e depois para ti, visivelmente surpreso.
+
+— Cem peças de ouro? Senhor River, são quinze a mais do que preciso.
+
+O anão recebe o pagamento, conta as moedas e guarda-as cuidadosamente.
+
+— Não esquecerei isso. O senhor tinha todo o direito de simplesmente nos expulsar destas terras. Em vez disso, garantiu o pagamento dos meus homens. Tem minha gratidão.
+
+Ele retira o caderno e prepara um recibo de 100 PO, assina-o e entrega-o a Ed.
+
+— Quanto ao armazém, deixaremos aqui todas as amostras recolhidas. Se precisar de informações sobre a galeria ou de serviços de mineração, estou à sua disposição.
+
+Ed guarda o recibo e sorri discretamente.
+
+**Controle financeiro**
+
+| Descrição | Valor |
+|---|---:|
+| Caixa territorial transportado | 500 PO |
+| Pagamento a Borgan | −100 PO |
+| **Saldo transportado** | **400 PO** |
+| Reserva no Salão | 1.523,22 PO |
+| **Caixa territorial total** | **1.923,22 PO** |
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Antigo armazém mineral, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Borgan, grato e cooperativo; Ed, aliado; Garrick e trabalhadores; Thaelion na vegetação.
+- **Linha de Missão Ativa:** Investigar e recuperar o antigo armazém.
+- **Eventos Cruciais Ocorridos:** Pagamento voluntário de 100 PO a Borgan, com recibo. Prospecção suspensa.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
+
+*Pagamento debitado do caixa territorial transportado, não do patrimônio pessoal. As amostras ainda não foram entregues. Nenhuma nova rolagem. Correção de auditoria: as seis expressões do turno anterior foram registradas, mas não tiveram execução Python comprovada; os resultados numéricos não são válidos como dados auditados. Preservo as descobertas narrativas já estabelecidas, sem rerrolagem retroativa.*
