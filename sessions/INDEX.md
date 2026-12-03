@@ -556,3 +556,5 @@
 - [1976–1977] Eron autoriza inspeção do portão; Vaeltharion chega ao Salão e conhece Ed. Inspeção ainda pendente. SESSION_0002_FULL.md.
 
 - [1978–1979] Eron, Ed e Vaeltharion visitam saída principal; dragão atravessa portão e considera possível decolagem e pouso emergenciais. Nenhum voo de teste ou sinal de emergência. SESSION_0002_FULL.md.
+
+- [1980–1981] Eron consulta olfato de Vaeltharion e ordena limpeza discreta da plataforma. Seis construtores e um engenheiro iniciam trabalhos; ausência de cheiro de sangue não confirma segurança de Thaelion. SESSION_0002_FULL.md.
