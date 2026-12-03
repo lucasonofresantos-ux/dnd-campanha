@@ -6871,3 +6871,8 @@ day79_ed_six_paths_entry:
   scene: "Salão dos Seis Caminhos, noite do Dia79"
   exterior_entry: "fechada"
   last_saved_turn: 1927
+
+day79_ed_inheritance_revelation:
+  activity: "Eron apresenta Salão dos Seis Caminhos como herança adotiva do Guardião, anterior ao reino; relata que em 50m atravessam distância superior a 50 anos de viagem. Ed ouve, não verifica medida, acompanha Eron ao refeitório, reafirma sigilo e pergunta se passagens levam a outros lugares do mundo. Construto aproxima-se para atender; nenhuma cerveja servida ou consumida ainda. Sem teste, gasto, descanso ou nova visita aos Caminhos."
+  scene: "Refeitório do Salão dos Seis Caminhos, noite do Dia79"
+  last_saved_turn: 1929
