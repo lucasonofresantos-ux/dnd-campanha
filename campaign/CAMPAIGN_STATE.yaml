@@ -7285,3 +7285,15 @@ day80_borgan_voluntary_payment:
   sample_transferred: false
   last_saved_turn: 2017
   transcription_commit: "20c7f5ef887836e33185a427ec1671da49cf896a"
+
+
+day80_borgan_additional_finds:
+  activity: "Eron pergunta por outros achados. Borgan chama Ordek, um dos trabalhadores já presentes, que traz caixa de madeira. Borgan apresenta sete fragmentos prateados semelhantes à amostra, três placas de bronze com inscrições em anão antigo, duas argolas de ferro, fragmento de cerâmica com possível marca comercial e peça metálica ornamentada de função desconhecida. Quantidade sete na caixa, relação com amostra examinada anteriormente ainda não explicitada; sem pesagem ou identificação individual. Borgan relata canaleta sob piso e moldura de pedra junto ao desmoronamento, possível porta, interior desconhecido. Oferece todos os achados a Eron, caixa à disposição sobre pedra, ainda não recolhida ao inventário. Ed observa placas sem interpretação declarada. Achados, nome e relato adjudicados pelo Mestre. Nenhuma rolagem, pagamento, deslocamento além da obstrução ou alteração de recursos."
+  scene: "Antigo armazém mineral, Serra do Veyra, Dia80"
+  finds_offered: {silver_colored_fragments: 7, bronze_plates: 3, iron_rings: 2, ceramic_fragment: 1, ornamented_metal_piece: 1}
+  finds_collected: false
+  sample_transferred: false
+  territorial_cash_carried_gp: 400
+  territorial_cash_gp: 1923.22
+  last_saved_turn: 2019
+  transcription_commit: "7de59c24e7e413d3ff0fe120f0d42f605805e15d"
