@@ -4409,3 +4409,27 @@ Ed começa a rir.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Distâncias e tempos adjudicados pelo Mestre como estimativas cartográficas, não medições de campo. Origem da luz ainda desconhecida; nenhuma partida ou rolagem.*
+
+## [1952] JOGADOR
+
+- É mas acho que quem entra em uma pedreira sem licença ou a lavra não costuma sair sem resistência...
+- Sistema o vento de prata está aqui?
+
+## [1953] MESTRE
+
+Ed perde o sorriso e volta a observar a luz distante.
+
+— Tens razão. Se estiverem extraindo mithral ilegalmente, provavelmente existe dinheiro suficiente envolvido para contratarem homens armados. Melhor descobrirmos quantos são antes de nos apresentarmos. E precisamos confirmar se estão mesmo dentro das tuas terras.
+
+O Sistema responde:
+
+— Guardião, não localizo a designação Vento de Prata nos registros disponíveis. Está se referindo a Vaeltharion? A última presença confirmada do dragão de bronze foi em Barak-Zirak. Posso consultar os sensores do Vale para verificar se ele permanece lá.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; duas sentinelas.
+- **Linha de Missão Ativa:** Investigar a possível extração irregular no setor norte.
+- **Eventos Cruciais Ocorridos:** Eron considera possível resistência. Identidade de Vento de Prata aguardando confirmação. Portão aberto.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Nota do Mestre: não encontrei a designação Vento de Prata nos registros consultados. Nenhuma presença hostil confirmada, convocação ou rolagem realizada.*
