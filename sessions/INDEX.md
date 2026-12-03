@@ -548,3 +548,5 @@
 - [1968–1969] Vaeltharion aceita aguardar próximo ao Caminho do Vale; cerveja e ovelha assada requisitadas. Capacidade de carga desconhecida. SESSION_0002_FULL.md.
 
 - [1970–1971] Vaeltharion aceita apoio aéreo em emergência; provisões entregues e 30 construtos em prontidão. Nenhum sinal de emergência identificado. SESSION_0002_FULL.md.
+
+- [1972–1973] Conversa sobre dragões e a furtividade de Thaelion. Vaeltharion cogita uma futura caçada com o elfo. Reconhecimento ainda em andamento. SESSION_0002_FULL.md.
