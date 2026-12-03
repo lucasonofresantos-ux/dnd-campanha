@@ -6813,3 +6813,7 @@ day79_lina_tea_and_healing_audit:
 day79_lina_investigator_conversation:
   activity: "Eron diz não ser cavaleiro, gosta de bons metais e se identifica como investigador. Filhos curiosos; Lina pergunta se já investigava antes de chegar à vila. Auditoria definitiva: ambas as rolagens anteriores da poção não executadas, inválidas. Execução real em container com hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido: 2d4+2 [2,1] = 5 PV, limitado aos PV perdidos. Recuperação narrativa de ferimento simples mantida, sem estabelecer PV máximos de Lina, sem segunda poção. Nove poções carregadas."
   last_saved_turn: 1903
+
+day79_lina_professions:
+  activity: "Eron relata ter sido investigador e guarda, caçar e ser artesão. Lina pergunta se pretende ficar em Três Fontes. Auditoria: os três resultados de cura anteriores sem execução são inválidos. Execução efetiva em container, hash Git d35af70119bf684ea055619bb10678a1c4b03bbb conferido, 2d4+2 [1,4] = 7 PV, ambos mantidos, limitado aos PV perdidos. Recuperação narrativa mantida; nenhuma poção adicional consumida. Nove poções carregadas."
+  last_saved_turn: 1905
