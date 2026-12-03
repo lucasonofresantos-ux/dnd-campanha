@@ -7053,3 +7053,12 @@ day79_vaeltharion_main_gate_inspection:
   main_gate_open: true
   emergency_signal_detected: false
   last_saved_turn: 1979
+
+
+day79_platform_clearance_order:
+  activity: "Eron confirma que luz distante é direção investigada por Thaelion, pergunta sobre cheiro de sangue e ordena limpeza silenciosa de árvores. Vaeltharion percebe odores locais de terra, resina e vegetação, não detecta sangue fresco, ressalva distância e vento; não estabelece segurança do elfo. Sem teste por ausência de informação olfativa confiável a essa distância. Sistema designa seis construtores e um engenheiro existentes para limpeza seletiva da plataforma com ferramentas manuais e descida controlada, preservando contenções, camuflagem vegetal e árvores que não interferem no voo. Equipe e condições adjudicadas; após poucos minutos, trabalhos iniciados com ruídos abafados, não silêncio absoluto, nenhuma árvore integralmente removida ou obra concluída confirmada. Vaeltharion permanece na lateral da plataforma em prontidão, Ed e Eron junto ao portão. Nenhum sinal de emergência identificado até então; reconhecimento de Thaelion ainda em andamento, sem resultado confirmado. Portão aberto, sensores ativos e 30 construtos militares em prontidão; nenhuma mobilização exterior militar, voo, combate, despesa ou rolagem."
+  scene: "Portão principal do Monte Veyra, noite do Dia79"
+  platform_work: {builders: 6, engineer: 1, status: "em andamento", camouflage_preservation: true, trees_removed_confirmed: 0}
+  main_gate_open: true
+  emergency_signal_detected: false
+  last_saved_turn: 1981
