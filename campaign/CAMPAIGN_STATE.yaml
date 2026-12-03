@@ -6991,3 +6991,11 @@ day79_recon_alert_and_dinner:
   alert: {active: true, emergency_signal_detected: false}
   assigned_response: {gate_sentinels: 6, gate_runic_artillery: 4, escort_guardians: 8, escort_bastions: 4, lance_guardians: 4, lance_bastions: 4, total: 30, present_at_gate: 10, preparing: 20}
   last_saved_turn: 1965
+
+
+day79_vaeltharion_location_confirmed:
+  activity: "Eron brinca sobre reação de Thaelion a caçadores de filhotes e consulta presença de Vaeltharion. Ed reage com humor, sem ato ou intenção concreta de violência estabelecidos. Sistema consulta sensores de Barak-Zirak e confirma Vaeltharion repousando junto ao grande reservatório, sem indicação de partida iminente; paradeiro adjudicado nesta cena. Ed pergunta sobre porte do dragão. Eron e Ed permanecem no refeitório, Thaelion em reconhecimento externo, portão aberto e vigilância ativa, 30 unidades designadas (10 confirmadas no portão e 20 em preparação na última atualização). Nenhuma convocação, sinal de emergência, despesa, combate ou rolagem."
+  scene: "Refeitório do Salão dos Seis Caminhos, noite do Dia79"
+  vaeltharion: {location: "Barak-Zirak, margem do grande reservatório", status: "repousando", summoned: false}
+  main_gate_open: true
+  last_saved_turn: 1967
