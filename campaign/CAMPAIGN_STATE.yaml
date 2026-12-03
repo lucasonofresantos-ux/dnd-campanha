@@ -6825,3 +6825,7 @@ day79_lina_road_discussion:
 day79_lina_road_priority:
   activity: "Eron prioriza estrada antes da própria moradia e explica benefícios econômicos esperados. Lina comenta comércio e solidariedade; filhos perguntam se podem ajudar na obra. Nenhum compromisso de contratação ou início de obra. Auditoria definitiva: cinco resultados anteriores da poção inválidos por falta de execução comprovada. Execução real container.exec, hash Git d35af70119bf684ea055619bb10678a1c4b03bbb, 2d4+2 [3,2] total7, índices 0 e 1. Cura limitada aos PV perdidos; recuperação narrativa preservada, nenhuma poção adicional. Nove poções carregadas."
   last_saved_turn: 1909
+
+day79_lina_literacy:
+  activity: "Eron incentiva os filhos de Lina a aprenderem a ler e escrever antes de trabalhar. Mais velho diz escrever o nome, menor contar até vinte. Lina relata alfabetização limitada e dificuldade de pagar ensino. Nenhum compromisso assumido, nenhum gasto ou teste da conversa. Auditoria: as seis rolagens anteriores de cura da mesma poção não tiveram execução demonstrada; todas inválidas. Nesta interação o container realmente executou o script cujo git hash-object retornou d35af70119bf684ea055619bb10678a1c4b03bbb; 2d4+2 [4,3], índices mantidos 0,1, total9. Cura potencial limitada aos PV perdidos; recuperação narrativa preservada, nenhuma dose adicional. Nove poções carregadas."
+  last_saved_turn: 1911
