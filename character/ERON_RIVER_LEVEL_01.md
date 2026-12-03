@@ -802,3 +802,5 @@ Dia 79 às 06h: descanso longo concluído (22h–06h), PV 39/39, espaços 1º 2/
 Dia79, manhã: conta de Ed e quatro auxiliares com Alda, crédito 0 PO, saldo a pagar 1 PO, sem débito em caixa.
 
 Dia79, manhã: Eron entrega 50 PO territoriais a Alda. Quita 1 PO devido, restam 49 PO de crédito para estadia e alimentação de Ed e quatro auxiliares. Caixa territorial 2073,22→2023,22 PO. Recibo entregue.
+
+Eron descarrega os pertences anteriores da Bolsa no Salão; caixa territorial 2023,22 PO dividido em 500 PO transportadas e 1523,22 PO em custódia. Bolsa recebe provisões de Lina e filhos por 30 dias, 4 cordas de 20 m, 2 lonas enceradas 3x4 m e 10 poções comuns. Reserva contabilizada 110 comuns e 8 maiores. Sem venda, consumo ou partida.

@@ -3041,3 +3041,29 @@ Os construtos acomodam os dois lotes junto à saída do Salão. Nikka prende uma
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Carga ainda no Salão. Nenhum pagamento ou venda efetuados.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1864] JOGADOR
+
+- deixa eu esvaziar a bolsa porta tudo, o restante do ouro vou deixar aqui, vou com 500 PO que pode ser necessario, assim da de levar tudo sem uma comitiva, e vou levar 10 porções de cura tambem
+
+### MESTRE — atualização
+
+Vou conferir o conteúdo da Bolsa Porta-Tudo, os saldos de ouro e a reserva de poções antes de fechar a carga de Eron.
+
+## [1865] MESTRE
+
+Tu esvazia a Bolsa Porta-Tudo sobre a mesa e separa **500 PO** para a viagem. Do caixa territorial de 2.023,22 PO, **1.523,22 PO ficam guardadas no Salão**. O Sistema registra a transferência. Nikka traz um caixote para os demais pertences que tu retirou da bolsa e o deixa junto ao depósito, com teu nome.
+
+Os pacotes de farinha, feijão e demais mantimentos para **Lina e os dois filhos por trinta dias** entram primeiro. Brakka enrola as **duas lonas enceradas de 3 × 4 m** e passa os **quatro rolos de corda de 20 m** pela boca da bolsa, um de cada vez. As **dez poções de cura comuns** vão por último, cada frasco protegido em seu próprio nicho de feltro. Com as moedas e os dois lotes acomodados, a bolsa fecha e a alça volta ao teu ombro com o mesmo peso de antes.
+
+— Pronto, filho. Quando chegar na porta da Lina, é só pedir pelos pacotes de fita azul — diz Nikka. Da Oficina ainda vem o som do martelo de Gruner. As mulas podem ficar no Vale.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Salão dos Seis Caminhos, início da tarde do dia 79.
+- **NPCs Presentes e Relação** — Nikka e Brakka, pais adotivos. Gruner e Durnak trabalham na Oficina.
+- **Linha de Missão Ativa** — Retornar a Três Fontes com as provisões de Lina, a mercadoria para Harlan e as ferraduras quando estiverem prontas.
+- **Eventos Cruciais Ocorridos** — Bolsa esvaziada e recarregada. Carga pronta para seguir com Eron sem animais de carga. Estoque contabilizado no Salão após a retirada: **110 poções de cura comuns e 8 de cura maior**.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Leva **500 PO e 10 poções de cura comuns**, além dos dois lotes. Nenhuma poção consumida.
+
+**GitHub** — Commit confirmado na sessão 0002.
