@@ -7367,3 +7367,15 @@ day80_baldren_correspondence_review:
   guidance_active: false
   territorial_cash_carried_gp: 400
   last_saved_turn: 2031
+
+
+day80_borgan_offers_testimony:
+  activity: "Eron diz a Ed acreditar que Baldren sabe e procura algo, comenta não haver como entrar, acusa contratante de usar Borgan como bode expiatório e suspeita que conhecia arquivamento. Ed responde discretamente a Eron e Thaelion, suspeita de interesse além do ferro e sugere investigar origem e extensão dos mapas. Borgan indignado relata risco jurídico e oferece testemunhar perante Conselho de Ribeira Alta; outros trabalhadores somente se consentirem. Conhecimento prévio do arquivamento, intenção de Baldren e outras equipes não comprovados. Reações adjudicadas. Sem rolagem, despesa ou mudança mecânica. Auditoria: quatro expressões do turno2031 não têm execução Python demonstrada; invalidar resultados como dados auditados, conservar descobertas narrativas e documentos em custódia sem rerrolagem retroativa."
+  scene: "Antigo armazém mineral, Serra do Veyra, Dia80"
+  borgan_willing_to_testify: true
+  other_witnesses_confirmed: false
+  baldren_prior_knowledge_of_archival_confirmed: false
+  upper_veyra_team_confirmed: false
+  documents_collected: 6
+  finds_collected: false
+  last_saved_turn: 2033
