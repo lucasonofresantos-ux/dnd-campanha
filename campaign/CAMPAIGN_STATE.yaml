@@ -7091,3 +7091,14 @@ day79_platform_conversation_continues:
   emergency_signal_detected: false
   last_saved_turn: 1987
   transcription_commit: "95a3b38b12d26374e000a8c0c5aba2a7d172f97c"
+
+
+day80_thaelion_recon_return:
+  activity: "Eron solicita vigilância das sentinelas e de Vaeltharion, repousa junto à porta e encaminha Ed a quarto de hóspedes. Sistema envia construtor para acompanhar Ed e fornece colchão, manta e travesseiro. Após cerca de 4h30 de repouso, já na madrugada do Dia80, sentinela avisa aproximação de Thaelion, que retorna sem ferimentos aparentes e relata pelo menos quatro homens, duas carroças e vigia armado, recuando por ouvir movimentação. Informação parcial, não confirma efetivo total, mineração ou titularidade. Eron acordado; descanso longo não concluído; recursos mantidos conforme último estado narrativo. Trinta militares permanecem em prontidão, sem deslocamento ou combate. Portão aberto. Nenhum sinal de emergência comunicado. Teste reservado de NPC executado via Python secrets.randbelow; detalhe em dm, não divulgar. Tempo, alojamento e observações do NPC adjudicados pelo Mestre."
+  scene: "Portão principal do Monte Veyra, madrugada do Dia80"
+  rest_hours_approx: 4.5
+  long_rest_completed: false
+  main_gate_open: true
+  thaelion_recon: {status: "retornou", emergency_signal_detected: false, observed_people_min: 4, carts: 2, armed_sentry_observed: true, visible_injuries: false, total_force_known: false}
+  last_saved_turn: 1989
+  transcription_commit: "1f1e33bbfc7d945ffaaff13125053e76acc0f44a"
