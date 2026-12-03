@@ -7008,3 +7008,14 @@ day79_vaeltharion_standby_request:
   provisions: {beer_barrel: 1, whole_roasted_sheep: 1, delivery_confirmed: false}
   main_gate_open: true
   last_saved_turn: 1969
+
+
+day79_vaeltharion_emergency_air_support:
+  activity: "Eron explica a Vaeltharion via Sistema reconhecimento de Thaelion na direção da luz distante estimada em 3,5km, suspeita não confirmada de extração ou furto de mithral e solicita apoio aéreo se sinal de emergência, pergunta sobre conversas de caça. Vaeltharion aceita auxílio condicional, sujeito a espaço de decolagem; relata conversas com Thaelion sobre reprodução animal, presas e territórios, brinca sobre furtividade. Relatos e diálogo adjudicados nesta cena. Sistema confirma dragão próximo à entrada do Caminho do Vale, entrega de um barril de cerveja e uma ovelha inteira assada das reservas, consumo ainda não confirmado; preparação dos 30 construtos concluída sem novas unidades produzidas. Dez já no portão, vinte reforços em prontidão; localização específica dos vinte não informada. Nenhum sinal de emergência identificado até agora. Eron e Ed permanecem no refeitório, portão aberto, Thaelion em reconhecimento; resultado/testes ainda não resolvidos. Nenhum voo, partida de reforços, combate, gasto em moedas ou rolagem."
+  scene: "Refeitório do Salão dos Seis Caminhos, noite do Dia79"
+  vaeltharion: {location: "Barak-Zirak, próximo à entrada do Caminho", agreed_to_emergency_transport: true, exterior_takeoff_verified: false}
+  provisions: {beer_barrel_delivered: 1, whole_roasted_sheep_delivered: 1, consumption_confirmed: false}
+  assigned_response: {total: 30, ready: 30, gate_confirmed: 10, dispatched: false}
+  main_gate_open: true
+  emergency_signal_detected: false
+  last_saved_turn: 1971
