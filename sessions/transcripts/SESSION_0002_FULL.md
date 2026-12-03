@@ -6709,3 +6709,43 @@ Ed permanece ao teu lado, aguardando que te apresentes.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Nenhuma nova rolagem, ataque ou iniciativa. Reações dos NPCs adjudicadas pelo Mestre. A detecção de Thaelion não foi confirmada; nenhum reforço foi acionado.*
+
+
+## [2062] JOGADOR
+
+- Ah eu sou só o dono da serra do Veyra, Eron River, e não sabia que precisava de permissão para andar em minhas terras, e quem são vocês?
+
+## [2063] MESTRE
+
+O homem examina tua armadura e teu equipamento. Ao ouvir teu nome, lança um breve olhar ao sujeito que recolheu o pergaminho.
+
+— Eron River? Entendo. Sou Roderic, responsável pela segurança desta expedição. Fomos contratados para acompanhar dois estudiosos durante uma investigação de antigas ruínas da região.
+
+Um homem de barba grisalha aproxima-se, limpando a poeira das mãos.
+
+— Mestre Othmar, estudioso de antiguidades. Desconhecíamos que estas terras haviam sido adquiridas recentemente. Nossa intenção é exclusivamente acadêmica.
+
+Ed intervém educadamente:
+
+— Interessante. Possuem autorização para realizar essas investigações? De qual instituição fazem parte?
+
+Othmar demora alguns instantes para responder.
+
+— Somos pesquisadores independentes.
+
+Roderic mantém a mão próxima ao cinturão, mas não desembainha a espada. Os demais observam a conversa em silêncio.
+
+**Teste disponível:** Sabedoria (Intuição), para avaliar a sinceridade das respostas e o comportamento dos desconhecidos.
+
+**Modificador de Intuição:** +5. Role 1d20+5, ou informe a face natural.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Trilha junto ao segundo acampamento, dia 80.
+- **NPCs Presentes e Relação:** Ed, aliado; Thaelion oculto; Roderic, Othmar e demais desconhecidos.
+- **Linha de Missão Ativa:** Identificar o contratante e verificar a alegada pesquisa acadêmica.
+- **Eventos Cruciais Ocorridos:** Dois integrantes apresentaram-se; nenhuma autorização foi exibida.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Identidades declaradas e reações adjudicadas pelo Mestre; veracidade ainda não confirmada. Teste de Intuição pendente. Nenhum combate ou gasto de recursos.*
