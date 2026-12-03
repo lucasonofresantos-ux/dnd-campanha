@@ -6435,3 +6435,56 @@ Ed observa a projeção.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Estimativas de segurança adjudicadas para a infraestrutura fictícia da campanha, condicionadas ao diagnóstico disponível; capacidades dos ocupantes desconhecidas. Nenhuma rolagem, inspeção física ou nova ordem de mobilização. Portão principal permanece aberto.*
+
+
+## [2050] JOGADOR
+
+- Faça isso sistema, e eu vou lá ver quem são nossos amigos quem quer ir comigo?
+- E Ed me diz placas de propriedade particular podem ajudar se espalhadas pelas divisas?
+
+## [2051] MESTRE
+
+— Ordem recebida, Guardião. Designarei quatro sentinelas para a proteção permanente do setor de ventilação e uma equipe de manutenção para inspecionar os condutos e as barreiras internas. Qualquer anomalia será comunicada imediatamente.
+
+Vaeltharion ergue a cabeça.
+
+— Posso acompanhar-te, mas acredito que minha presença dificultaria uma conversa espontânea com esses indivíduos. Posso permanecer de prontidão, caso necessites de auxílio.
+
+Ed começa a recolher os documentos.
+
+— Eu vou contigo. Levarei os títulos de propriedade e as plantas. Quanto ao teu pai, duvido que ele permita que vás sozinho.
+
+O Sistema encaminha o convite a Thaelion, que confirma sua disponibilidade.
+
+### Sobre as placas de propriedade particular
+
+Ed estende a planta do perímetro sobre a mesa.
+
+— Ajudariam bastante, Eron. Principalmente para eliminar a alegação de desconhecimento dos limites da propriedade.
+
+— Temos aproximadamente 29,3 quilômetros de perímetro. Eu recomendaria instalar placas nos acessos, nas estradas, nas trilhas e nos vértices devidamente identificados durante o levantamento. Devemos respeitar os direitos de passagem e a concessão mineral preexistente.
+
+Ed pega um pedaço de pergaminho e esboça uma sugestão:
+
+<box background="#735237" radius="lg" padding={3}>
+  <box border={{size:2,color:"#d9bf91"}} radius="sm" padding={4} gap={2}>
+    <title color="#fff2d4" size="xl" textAlign="center">PROPRIEDADE PARTICULAR</title>
+    <text color="#fff2d4" textAlign="center" weight="medium">SERRA E MONTE VEYRA</text>
+    <divider color="#d9bf91"/>
+    <text color="#fff2d4" textAlign="center">Proibidas a exploração mineral, a escavação e a retirada de recursos sem autorização do proprietário, ressalvados os direitos legalmente constituídos.</text>
+    <title color="#fff2d4" size="md" textAlign="center">ERON RIVER</title>
+  </box>
+</box>
+
+— E não precisamos mencionar o Salão, os construtos ou qualquer outra coisa que exista aqui. Para o mundo exterior, estas terras são simplesmente uma propriedade privada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baraz-Khaz, Caminho do Saber, dia 80.
+- **NPCs Presentes e Relação:** Ed e Thaelion disponíveis para acompanhar Eron; Vaeltharion oferece apoio de prontidão.
+- **Linha de Missão Ativa:** Identificar os ocupantes do segundo acampamento e proteger a ventilação.
+- **Eventos Cruciais Ocorridos:** Quatro sentinelas destinadas à vigilância interna; inspeção de manutenção autorizada. Ed propõe sinalização das divisas.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
+
+*As quatro sentinelas serão destacadas das 30 unidades em prontidão, sem fabricação adicional. Chegada ao posto e conclusão da inspeção ainda não confirmadas. Placas apenas propostas, sem fabricação ou instalação. Nenhuma rolagem, despesa ou partida. Portão principal permanece aberto.*
