@@ -818,3 +818,5 @@ Dia79, turno1913: provisões para Lina e seus dois filhos por 30 dias e atadura 
 Dia80, turno2017: Eron paga 100PO voluntariamente a Borgan. Caixa territorial transportado 500→400PO; custódia 1523,22PO; total1923,22PO. Patrimônio pessoal 9PP8PC inalterado. Recibo com Ed. PV39/39 CA17 slots2/2 nove poções comuns. Amostras ainda não entregues.
 
 Dia80, turno2031: Eron recebe em custódia pasta de Borgan com seis documentos (protocolo Dia47, contrato, planta de 60ha, mapa antigo copiado e duas cartas de Baldren). Peso não aferido. Caixa de achados ainda no local. PV39/39 CA17 espaços2/2 nove poções comuns; 400PO territoriais transportadas. Orientação encerrada.
+
+Dia80, turno2035: carta de autorização de pouso e comida entregue a Borgan, compromisso de pagamento na Alda sem valor definido ou débito realizado. Seis documentos sob custódia de Ed em nome de Eron. Retorno à plataforma exterior do portão principal. PV39/39 CA17 espaços2/2 nove poções comuns; 400PO territoriais transportadas, total1923,22PO. Sem rolagem.
