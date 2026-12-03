@@ -552,3 +552,5 @@
 - [1972–1973] Conversa sobre dragões e a furtividade de Thaelion. Vaeltharion cogita uma futura caçada com o elfo. Reconhecimento ainda em andamento. SESSION_0002_FULL.md.
 
 - [1974–1975] Eron relata episódio de caça com Thaelion e explica precauções. Vaeltharion oferece inspeção da saída principal antes de eventual socorro. Nenhum sinal de emergência. SESSION_0002_FULL.md.
+
+- [1976–1977] Eron autoriza inspeção do portão; Vaeltharion chega ao Salão e conhece Ed. Inspeção ainda pendente. SESSION_0002_FULL.md.
