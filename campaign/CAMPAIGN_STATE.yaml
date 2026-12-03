@@ -7071,3 +7071,14 @@ day79_veyra_valley_astronomical_estimate:
   main_gate_open: true
   emergency_signal_detected: false
   last_saved_turn: 1983
+
+
+day79_geographic_secrecy:
+  activity: "Eron manifesta preferência por manter geografia dos Seis Caminhos em sigilo e esclarece tradição segundo a qual viagem do Veyra ao Caminho mais próximo levava cinquenta anos. Relato do jogador preservado sem conversão em distância comprovada; já havia relato de mais de cinquenta anos no turno1928. Ed compromete-se a não inserir localização dos Caminhos nos mapas territoriais externos. Vaeltharion distingue latitude de distância total e conjectura longitude ou obstáculos históricos, sem confirmar rotas, geografia ou duração. Sistema oferece arquivo restrito separado e confirma exclusão de coordenadas estratégicas das plantas externas, sem novos arquivos geográficos produzidos. Eron, Ed e Vaeltharion permanecem junto à plataforma; limpeza em andamento, 30 construtos militares em prontidão, portão aberto e sensores ativos. Thaelion em reconhecimento sem resultado confirmado; nenhum sinal de emergência comunicado. Sem rolagem, voo, combate ou despesa."
+  scene: "Plataforma do portão principal, noite do Dia79"
+  geographic_secrecy: true
+  historical_travel_years_reported: 50
+  travel_distance_confirmed: false
+  main_gate_open: true
+  emergency_signal_detected: false
+  last_saved_turn: 1985
