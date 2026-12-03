@@ -4082,3 +4082,46 @@ Ed olha para ti, sorrindo.
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 **GitHub:** transcrição, estado, índice e cronologia com commits confirmados. Acervo histórico introduzido nesta cena pelo Mestre; nenhuma rolagem necessária.
+
+## [1934] JOGADOR
+
+- Por favor sistema pode fazer e aqui um do perímetro atual e quando o levantamento completo daqui estiver pronto eu te entrego para arquivar também
+
+## [1935] MESTRE
+
+— Ordem recebida, Guardião. O levantamento contemporâneo será preservado como referência territorial atual, mantendo os documentos históricos em suas versões originais.
+
+O Sistema examina a planta que entregaste. Sobre a mesa, as linhas do perímetro atual aparecem sobrepostas à representação antiga do relevo. Ed imediatamente se aproxima.
+
+— Caralho, Eron! Olha isso!
+
+A projeção apresenta as informações em camadas independentes:
+
+| Camada cartográfica | Situação |
+|---|---|
+| Perímetro atual | 29.300 metros |
+| Área da propriedade | 4.500 hectares |
+| Altimetria histórica | Disponível |
+| Hidrografia histórica | Disponível |
+| Caminhos antigos | Disponíveis |
+| Geologia e ocorrências minerais | Disponíveis |
+| Levantamento interno atual | 580 hectares concluídos |
+
+O Sistema prossegue:
+
+— Identifiquei duas antigas áreas de extração no setor norte da propriedade, próximas de afluentes. Uma corresponde a uma exploração de ferro. A outra está registrada como pedreira de rocha ornamental, com ocorrências metálicas secundárias. A correspondência com os locais atuais necessita de verificação.
+
+Ed apoia as duas mãos sobre a mesa.
+
+— Meu amigo, isso pode nos poupar semanas de reconhecimento! Sistema, consegue preparar uma cópia com as curvas de nível, a hidrografia e os caminhos antigos, juntamente com nosso perímetro atual?
+
+— Afirmativo. Preservarei também uma versão integral de acesso restrito ao Guardião, contendo as instalações e informações estratégicas do complexo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Baraz-Khaz, noite do dia 79.
+- NPCs Presentes e Relação: Ed, cartógrafo aliado; Sistema.
+- Linha de Missão Ativa: Compatibilizar cartografia e investigar a pedreira.
+- Eventos Cruciais Ocorridos: Planta perimetral entregue ao Saber; sobreposição preliminar realizada. Duas antigas explorações identificadas; posição e atividade atuais ainda não confirmadas. Cópias físicas em preparação.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+**GitHub:** commits confirmados da transcrição, estado, índice e cronologia. As duas explorações históricas são elementos narrativos introduzidos pelo Mestre; nenhuma rolagem ou nova medição de campo.
