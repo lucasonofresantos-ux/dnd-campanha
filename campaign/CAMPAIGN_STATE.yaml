@@ -7354,3 +7354,16 @@ day80_question_about_upper_veyra_team:
   other_team_confirmed: false
   letters_reviewed: false
   last_saved_turn: 2029
+
+
+day80_baldren_correspondence_review:
+  activity: "Eron pede todos os documentos que Baldren deu a Borgan, que voluntariamente entrega pasta contendo seis documentos: protocolo Dia47, contrato, planta60ha, mapa e duas cartas. Eron e Ed analisam por 40 minutos. Correspondência CD15: 2d20kh1+6 [1,10] mantém índice1=16; Orientação 1d4 [3], combinado19. Confronto documental/cartográfico CD17: 2d20kh1+6 [13,1] mantém índice0=19; Orientação 1d4 [3], combinado22. Ambas primeira tentativa; execução efetiva container.exec Python, git hash-object d35af70119bf684ea055619bb10678a1c4b03bbb, igual ao blob do repositório. Primeira carta confirma prioridade de estruturas antigas, preservação inscrições, comunicação exclusiva de metais incomuns, manufaturados e objetos inscritos, gratificação. Segunda carta após amostra confirma concentração na galeria, proíbe prosseguir pela estrada antiga rumo às partes superiores da montanha, exige comunicação de portas, compartimentos e mecanismos. Estrada histórica ultrapassa área contratada; sem outras estruturas identificadas no pergaminho. Thaelion sugere reconhecimento; Borgan desconhece equipes adicionais. Teor das cartas, CDs, duração e reações adjudicados; nenhuma outra equipe comprovada, nenhuma partida. Seis documentos recebidos em custódia por Eron; caixa de achados não recolhida. Sem despesa ou alteração mecânica, Orientação encerrada."
+  scene: "Antigo armazém mineral, Serra do Veyra, Dia80"
+  letters_reviewed: true
+  documents_collected: 6
+  map_collected: true
+  finds_collected: false
+  upper_veyra_team_confirmed: false
+  guidance_active: false
+  territorial_cash_carried_gp: 400
+  last_saved_turn: 2031
