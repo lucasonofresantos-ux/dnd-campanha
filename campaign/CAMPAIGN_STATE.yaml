@@ -7297,3 +7297,14 @@ day80_borgan_additional_finds:
   territorial_cash_gp: 1923.22
   last_saved_turn: 2019
   transcription_commit: "7de59c24e7e413d3ff0fe120f0d42f605805e15d"
+
+
+day80_warehouse_plates_read:
+  activity: "Eron lê as três placas e pergunta por que Borgan não conseguiu interpretá-las. Borgan relata reconhecer palavras, mas desconhecer abreviações comerciais antigas. Eron interpreta partes legíveis sem teste, por idioma e familiaridade adquirida com registros de Thûn-Khazad. Placa1 identifica armazém regional de trânsito para recebimento, classificação e distribuição de cargas minerais. Placa2 indica compartimento I ferro e cobre, II metais especiais, III reservas estratégicas de acesso restrito. Placa3 indica expedição fluvial, conferência obrigatória de carga e destino Thoradin; últimas linhas corroídas. Ed reconhece Thoradin sem comentar diante de Borgan; Borgan pergunta como Eron aprendeu escrita antiga. Conteúdo e reações adjudicados pelo Mestre; registros históricos não confirmam integridade, existência atual ou estoque remanescente dos compartimentos. Nenhuma rolagem, recolhimento dos achados, despesa ou alteração de recursos."
+  scene: "Antigo armazém mineral, Serra do Veyra, Dia80"
+  historical_compartments: {I: "ferro e cobre", II: "metais especiais", III: "reservas estratégicas, acesso restrito"}
+  historical_shipping_destination: "Thoradin"
+  compartments_inspected: false
+  finds_collected: false
+  last_saved_turn: 2021
+  transcription_commit: "f1179f33ae57307c26fd2f65281086504f809c50"
