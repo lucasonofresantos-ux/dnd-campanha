@@ -4536,3 +4536,45 @@ Thaelion volta os olhos para a luz distante.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *As lembranças de infância são relatos de Thaelion introduzidos nesta cena. Portão aberto; nenhuma partida ou rolagem.*
+
+## [1960] JOGADOR
+
+- Amanhã, melhor, mas quero deixar os sentinelas aqui e incluindo os de longo alcance que me fugiu o nome, caso haja resistência, se bem que se estiverem em menos de 30 nós dois ainda damos conta
+
+## [1961] MESTRE
+
+Thaelion arqueia uma sobrancelha e começa a rir.
+
+— Menos de trinta? Continuas bastante modesto, pelo visto. Mas prefiro voltar para jantar com tua mãe sem precisar explicar por que estamos cobertos de sangue.
+
+O Sistema intervém:
+
+— Guardião, as unidades de longo alcance são denominadas **Artilharia Rúnica**. Atualmente dispomos de 24 unidades ativas, quatro delas integrantes de sua escolta pessoal.
+
+— Designarei um destacamento preventivo para a defesa do portão principal.
+
+| Unidade | Quantidade |
+|---|---:|
+| Sentinelas já presentes | 2 |
+| Sentinelas da escolta | 4 |
+| Artilharia Rúnica da escolta | 4 |
+| **Total do destacamento** | **10** |
+
+— Permanecerão no interior da câmara, aguardando suas ordens. Nenhuma unidade será enviada ao exterior sem autorização.
+
+Thaelion volta a contemplar a luz distante.
+
+— Amanhã, então. Levo meu arco e minhas lâminas. Há muito tempo não saímos juntos para uma boa caçada. Só espero que desta vez não precisemos caçar ninguém.
+
+Ed dobra o mapa.
+
+— E eu levo os títulos e as plantas. Se estiverem dentro da propriedade, quero que tenhamos certeza antes de qualquer confronto.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Thaelion, pai adotivo; Ed, aliado; Sistema; duas sentinelas.
+- **Linha de Missão Ativa:** Reconhecimento da possível pedreira no dia 80.
+- **Eventos Cruciais Ocorridos:** Destacamento de dez unidades designado para o portão; oito reforços ainda a caminho.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Composição do destacamento definida pelo Mestre a partir das unidades existentes. Portão permanece aberto; nenhum combate, disparo ou rolagem.*
