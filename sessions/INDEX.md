@@ -578,3 +578,5 @@
 - [2040–2041] Hipótese de saída de ventilação; Vaeltharion mantém altitude e sugere conferência; correção de auditoria turno2039. SESSION_0002_FULL.md.
 
 - [2042–2043] Eron manifesta proteção a Vaeltharion; dragão reafirma amizade recíproca. Voo em curso. SESSION_0002_FULL.md.
+
+- [2044–2045] Retorno aéreo e comparação preliminar do mapa de Baldren no Saber; Sistema oferece planta técnica de ventilação. SESSION_0002_FULL.md.
