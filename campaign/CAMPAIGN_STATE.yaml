@@ -7122,3 +7122,12 @@ day80_expedition_companions_discussion:
   long_rest_completed: false
   last_saved_turn: 1993
   transcription_commit: "0fdde7c75362c10042f4e069d30d73d4478095c3"
+
+
+day80_thaelion_dragon_stealth_conversation:
+  activity: "Eron brinca sobre reação de Ed e pergunta se Thaelion já se aproximou de Vaeltharion sem ser visto. Thaelion distingue não ser visto de não ser percebido, afirma não ter tentado aproximação furtiva deliberada e sugere futura competição. Relato e proposta adjudicados pelo Mestre, sem teste retroativo, aceite do dragão ou agendamento. Cena permanece no refeitório; nenhuma rolagem, deslocamento, despesa ou alteração de recursos."
+  scene: "Refeitório do Salão dos Seis Caminhos, madrugada do Dia80"
+  main_gate_open: true
+  long_rest_completed: false
+  last_saved_turn: 1995
+  transcription_commit: "05c8ae47ef2f2304602459180bf4e9dc75dce433"
