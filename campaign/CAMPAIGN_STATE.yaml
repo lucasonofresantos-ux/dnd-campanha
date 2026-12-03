@@ -7156,3 +7156,17 @@ day80_expedition_approaches_camp:
   camp_contact: false
   last_saved_turn: 1999
   transcription_commit: "f362d79cf351bd41e6e2eeb2b14df332e01f3823"
+
+
+day80_first_camp_contact:
+  activity: "Eron pede que Thaelion permaneça em cobertura e sinalize para reforços se necessário; deseja preservar Ed. Thaelion aceita buscar posição de observação e sinalização, ressalvando visibilidade diurna dos lampejos; adentra vegetação, posição e ocultação ainda não verificadas. Eron e Ed avançam abertamente pela estrada simulando encontro casual, sem declaração enganosa efetivamente proferida. Clareira com duas carroças, três tendas, fogueira e pequena escavação na encosta; quatro homens visíveis, dois movimentando sacos, um manuseando ferramentas, um com armadura de couro e espada aproxima-se e cumprimenta os visitantes pacificamente, perguntando se estão perdidos. Conteúdo dos sacos, minério, efetivo total e situação legal desconhecidos. Descrição e falas adjudicadas pelo Mestre. Nenhuma rolagem, combate, sinal ou despacho de reforços; recursos inalterados."
+  scene: "Entrada do acampamento na Serra do Veyra, manhã do Dia80"
+  main_gate_open: true
+  long_rest_completed: false
+  party_present: [Eron, Ed]
+  thaelion: {status: "buscando cobertura", position_confirmed: false, emergency_signal_sent: false}
+  reserve_dispatched: false
+  camp_contact: true
+  visible_people: 4
+  last_saved_turn: 2001
+  transcription_commit: "18552e476767f8d83c2d8fbbb5a6b4d30474511c"
