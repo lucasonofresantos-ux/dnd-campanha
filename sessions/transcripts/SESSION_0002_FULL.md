@@ -4125,3 +4125,40 @@ Ed apoia as duas mãos sobre a mesa.
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 **GitHub:** commits confirmados da transcrição, estado, índice e cronologia. As duas explorações históricas são elementos narrativos introduzidos pelo Mestre; nenhuma rolagem ou nova medição de campo.
+
+## [1936] JOGADOR
+
+- Sistema sabe me dizer se estes afluentes eram navegaveis e se tinha um depósito por aqui nessa região?
+
+## [1937] MESTRE
+
+A projeção muda, destacando os cursos d'água em azul e as antigas rotas de transporte em amarelo.
+
+— Afirmativo, Guardião. Os registros históricos indicam que a região possuía uma infraestrutura de escoamento mineral.
+
+O Sistema apresenta os detalhes:
+
+| Elemento | Condição histórica |
+|---|---|
+| Afluente junto à exploração de ferro | Navegável por pequenas embarcações de carga em seu trecho inferior. |
+| Afluente junto à pedreira | Navegação limitada a pequenas barcaças, dependendo do nível da água. |
+| Rio principal | Rota regular de transporte de mercadorias. |
+| Depósito regional | Armazém de pedra para armazenamento e transferência de cargas. |
+| Estradas auxiliares | Ligavam as explorações minerais ao armazém e ao embarcadouro. |
+
+Um símbolo quadrangular começa a piscar na projeção, próximo à confluência de um dos afluentes com o rio principal.
+
+— O depósito está representado dentro do perímetro atual de sua propriedade. Entretanto, não disponho de informações contemporâneas sobre sua integridade estrutural ou sobre a navegabilidade desses cursos d'água.
+
+Ed aproxima seu mapa da projeção.
+
+— Eron, imagina se ainda existir parte dessa infraestrutura. Além da estrada, poderíamos ter uma rota fluvial para transportar cargas pesadas. Vale a pena conferir esse depósito também.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Baraz-Khaz, noite do dia 79.
+- NPCs Presentes e Relação: Ed, cartógrafo aliado; Sistema.
+- Linha de Missão Ativa: Investigar a pedreira e a antiga infraestrutura de transporte do Veyra.
+- Eventos Cruciais Ocorridos: Registros históricos indicam navegação fluvial, armazém e embarcadouro. Existência e condições atuais ainda não verificadas.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+**GitHub:** commits confirmados da transcrição, estado, índice e cronologia. Infraestrutura histórica introduzida pelo Mestre nesta cena, sem rolagem.
