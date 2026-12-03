@@ -3325,3 +3325,27 @@ Quando tu chega ao depósito, Lessa já está recolhendo os sacos que passaram a
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Na bolsa, 500 PO, dez poções de cura e as provisões de Lina. O adiantamento com Harlan segue em 46 PO.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1884] JOGADOR
+
+- Por favor, coloca no livro, e se precisar de mais algo me avisa, carvão ferro me dá um toque, consigo quase tudo
+
+## MESTRE — atualização
+
+Vou registrar o acerto com Harlan no livro do depósito e na sessão.
+
+## [1885] MESTRE
+
+Harlan molha a pena e escreve por extenso: quatro rolos de corda, oito peças de ouro. Duas lonas enceradas, doze. Vira o livro na tua direção e passa o dedo pela última linha.
+
+— Vinte abatidas. **Sobram 26 PO do adiantamento**, Eron. — Ele sopra a tinta enquanto Lessa leva a primeira lona para cobrir a farinha. — Quanto ao ferro, tu consegue em barra? Às vezes me pedem pouca coisa, só o bastante pra um lote de pregos ou umas dobradiças. Se eu puder juntar esses pedidos, já vale uma viagem. E, quando alguém vier atrás de carvão, eu te dou um toque. Primeiro te digo quanto querem e quanto pagam.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Depósito de Harlan, Três Fontes, fim da tarde do dia 79.
+- **NPCs Presentes e Relação** — Harlan, comerciante de confiança, e Lessa, encarregada do depósito.
+- **Linha de Missão Ativa** — Levar as provisões a Lina e encontrar Ed à noite na estalagem de Alda.
+- **Eventos Cruciais Ocorridos** — Venda concluída por 20 PO, lançadas contra o adiantamento. Harlan vai avisar quando houver procura por carvão ou ferro.
+- **Condições do Jogador** — 39/39 PV, CA 17, dois espaços de magia de 1º círculo disponíveis. Na bolsa, 500 PO, dez poções de cura e provisões para a família de Lina por trinta dias.
+
+**GitHub** — Commit confirmado na sessão 0002.
