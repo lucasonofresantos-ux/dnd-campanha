@@ -5015,3 +5015,36 @@ Vaeltharion contempla novamente o céu.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *O relato histórico de cinquenta anos não foi convertido em distância comprovada. Nenhum sinal de emergência comunicado; limpeza em andamento, portão aberto e nenhuma rolagem nesta cena.*
+
+## [1986] JOGADOR
+
+- Me admira muito como fizeram isso, acho magnífico, e se tiver fome tem o aperitivo que trouxe mas falei que pode dar ma digestão
+
+## [1987] MESTRE
+
+Vaeltharion vira lentamente a cabeça em direção a Ed, aproxima o focinho do cartógrafo e inspira profundamente.
+
+— Hmmm... Tinta, poeira, cerveja e um leve aroma de desespero. Receio que nem mesmo meu estômago seja capaz de suportar tamanha combinação.
+
+Ed cruza os braços, indignado.
+
+— Eron, começo a desconfiar que minha gratificação não será suficiente para compensar essa viagem.
+
+O dragão solta uma risada grave, recolhe a cabeça e volta a contemplar as estrelas.
+
+— Brincadeiras à parte, meu amigo, a engenharia deste lugar é extraordinária. Já vi impérios erguerem monumentos para demonstrar seu poder. Mas aqueles anões construíram algo que poderia transformar civilizações inteiras. Gostaria de ter conhecido seus criadores.
+
+Enquanto conversam, os construtores continuam trabalhando discretamente na plataforma. A pequena luz permanece visível ao longe, entre as árvores.
+
+— E quanto ao aperitivo, poupa o pobre cartógrafo. A ovelha que me ofereceste estava excelente.
+
+Ed suspira aliviado.
+
+— Finalmente alguém sensato nesta montanha.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Monte Veyra, plataforma do portão principal, noite do dia 79.
+- **NPCs Presentes e Relação:** Vaeltharion e Ed, aliados; Sistema e construtos.
+- **Linha de Missão Ativa:** Aguardar o retorno de Thaelion.
+- **Eventos Cruciais Ocorridos:** Limpeza da plataforma em andamento. Trinta unidades militares em prontidão. Nenhum sinal de emergência comunicado.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
