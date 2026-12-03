@@ -462,3 +462,5 @@
 - [1880–1881] Eron e Durnak retornam ao interior da ferraria. Eron considera exigir saída condicional à localização da pedreira e à ausência de autorização; nenhuma ordem emitida. Durnak recomenda cotejar anotações da equipe de Ed com informação do fornecedor. SESSION_0002_FULL.md.
 
 - [1882–1883] Eron deixa Durnak e apresenta as 4 cordas de 20m e 2 lonas enceradas 3x4m no depósito. Lessa confere mercadoria. Harlan oferece 2 PO/rolo e 6 PO/lona (20 PO); pagamento ou compensação propostos. Aguardando aceite; adiantamento ainda 46 PO, moedas transportadas 500. SESSION_0002_FULL.md.
+
+- [1884–1885] Eron aceita abater as 20 PO da encomenda. Saldo do adiantamento: 26 PO. Eron transporta 500 PO. Harlan consultará Eron quando houver procura por carvão ou ferro. SESSION_0002_FULL.md.
