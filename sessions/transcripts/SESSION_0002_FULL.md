@@ -6153,3 +6153,91 @@ O dragão vira a cabeça em tua direção.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
 
 *O voo ainda não começou. Nenhuma rolagem, despesa ou alteração de recursos. A presença de outro dragão no Veyra não foi confirmada.*
+
+
+## [2038] JOGADOR
+
+- Vamos meu amigo, faça como achar melhor
+
+Role percepção e oque precisar com orientação até ter sucesso e ver se tem algo a mais
+
+## [2039] MESTRE
+
+Vaeltharion espera que estejas acomodado sobre seu dorso, abre as enormes asas e lança-se da plataforma. Após algumas batidas vigorosas, vocês ultrapassam a copa das árvores e ganham altitude.
+
+— Magnífica região, Eron. Entendo por que desejas preservá-la.
+
+O dragão alterna períodos de voo planado com círculos sobre os pontos de interesse, indicando locais que merecem tua atenção. Conjuras Orientação antes de examinar cada setor.
+
+### Reconhecimento aéreo
+
+<card gap={3}>
+  {#each [{name:"Encostas e áreas de extração",dice:[9,8],g:2,dc:15,total:18},{name:"Estrada antiga e encostas superiores",dice:[11,9],g:3,dc:17,total:21},{name:"Cume do Monte Veyra",dice:[14,14],g:3,dc:18,total:24}] as r}
+    <box gap={1}>
+      **{r.name}**
+      <row align="center">
+        {#each r.dice as d,i}
+          <box border radius="md" size="44px" align="center" justify="center">
+            <title size="xl" color={i===0?"default":"secondary"}>{d}</title>
+          </box>
+        {/each}
+        <text>+ 7 + {r.g} =</text>
+        <title size="2xl" color="success">{r.total}</title>
+      </row>
+      <caption>2d20kh1+7 · Orientação 1d4: {r.g} · CD {r.dc} · Mantido primeiro dado</caption>
+      <text color="success" size="sm"><icon name="check-circle" inline size="sm"/> Sucesso na primeira tentativa</text>
+    </box>
+  {/each}
+</card>
+
+## O que vocês encontram
+
+<box gap={3}>
+  <row align="start">
+    <AsyncImage query="fantasy medieval mountain forest abandoned stone mining quarry small wooden carts aerial view" aspectRatio="4:3" maxWidth="128px"/>
+    <box gap={1}>
+      **Setor norte — Armazém mineral**
+
+      Os homens de Borgan estão preparando as carroças. Não há atividade de escavação visível.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="ancient overgrown stone mountain road winding through pine forest aerial fantasy landscape" aspectRatio="4:3" maxWidth="128px"/>
+    <box gap={1}>
+      **Encosta superior — Estrada antiga**
+
+      Identificas outro trecho da estrada histórica, parcialmente encoberto pela vegetação. Em determinado ponto, há arbustos recentemente cortados e uma pequena clareira com o que parecem ser duas tendas camufladas entre as árvores.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <AsyncImage query="high dormant volcanic mountain summit rocky crater alpine forest aerial fantasy landscape" aspectRatio="4:3" maxWidth="128px"/>
+    <box gap={1}>
+      **Cume do Veyra**
+
+      A vegetação torna-se progressivamente mais escassa, dando lugar a grandes afloramentos rochosos e uma depressão cercada por escarpas. Não avistas dragões, fumaça vulcânica ou atividade humana evidente no cume.
+    </box>
+  </row>
+</box>
+
+Vaeltharion inclina uma das asas e descreve um círculo amplo sobre a clareira da encosta superior.
+
+— Eron, olha entre aquelas árvores. A vegetação foi cortada recentemente. Aquilo não parece obra de animais.
+
+Durante a segunda passagem, consegues distinguir movimento humano próximo de uma das tendas. A cobertura das árvores impede determinar quantas pessoas estão ali.
+
+— Queres que eu me aproxime ou preferes que observemos de longe? Se descermos muito, dificilmente minha presença passará despercebida.
+
+Vocês continuam em voo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Em voo sobre a encosta superior do Monte Veyra, dia 80.
+- **NPCs Presentes e Relação:** Vaeltharion, aliado; Ed no complexo, encarregado dos mapas; Thaelion permaneceu na plataforma.
+- **Linha de Missão Ativa:** Investigar o possível segundo acampamento e sua relação com Baldren.
+- **Eventos Cruciais Ocorridos:** Três testes bem-sucedidos; duas possíveis tendas e movimento humano identificados nas partes altas.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns, 400 PO territoriais. Orientação encerrada.
+
+*Rolagens efetivamente executadas em Python, com o hash do script conferido. Vantagem pelo auxílio de Vaeltharion; CDs e descobertas adjudicados pelo Mestre. As imagens são ilustrativas. Não foi estabelecido quem ocupa o acampamento, se perceberam o dragão ou se trabalham para Baldren. Nenhum pouso, combate ou gasto de recursos.*
