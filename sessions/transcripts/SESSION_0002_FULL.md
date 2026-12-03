@@ -5829,3 +5829,88 @@ Borgan aponta para a pasta de documentos.
 
 *Depoimento de Borgan adjudicado pelo Mestre. O mapa e as duas cartas ainda não foram examinados. As intenções reais de Baldren permanecem desconhecidas. Nenhuma rolagem.*
 
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2026] JOGADOR
+
+- Me mostra por favor este mapa quero avaliar ele com o ed e se está em anão também
+
+Pode rolar com orientação até ter sucesso na análise
+
+## [2027] MESTRE
+
+— Claro, Eron. Aqui está.
+
+Borgan retira um pergaminho dobrado da pasta e o estende sobre uma superfície plana. Ed posiciona sua própria planta ao lado, enquanto conjuras Orientação e examinas as inscrições, a representação do relevo e os elementos hidrográficos.
+
+<card gap={2}>
+  **Investigação com auxílio de Ed e Orientação**
+  <row align="center">
+    <box border radius="md" size="48px" align="center" justify="center">
+      <title size="xl" color="secondary">13</title>
+    </box>
+    <box border radius="md" size="48px" align="center" justify="center">
+      <title size="xl">19</title>
+    </box>
+    <text>+ 6 + 3 =</text>
+    <title size="2xl" color="success">28</title>
+  </row>
+  <caption>2d20kh1+6 → [13, 19] · Mantido 19 · Orientação 1d4 → [3] · CD 16</caption>
+  <text color="success"><icon name="check-circle" size="sm" inline/> Sucesso na primeira tentativa</text>
+</card>
+
+### Mapa entregue por Baldren
+
+<box border radius="lg" padding={2} background="#e9d8ad">
+<svg viewBox="0 0 340 265" width="100%">
+<rect x="1" y="1" width="338" height="263" rx="5" fill="#e9d8ad" stroke="#8b7149"/>
+{#each [0,1,2,3,4,5] as i}
+<path d={`M ${15+i*12} 15 Q ${125+i*10} ${20+i*15} ${130+i*12} ${85+i*9} T ${75+i*13} 245`} fill="none" stroke="#9e8864" strokeWidth=".8" opacity=".7"/>
+{/each}
+<path d="M 285 5 Q 245 60 279 107 T 260 190 Q 237 225 270 262" fill="none" stroke="#78979c" strokeWidth="9"/>
+<path d="M 35 91 Q 100 76 150 129 T 260 190" stroke="#78979c" strokeWidth="4" fill="none"/>
+<path d="M 52 249 Q 80 185 118 170 T 170 102 L 205 45" stroke="#74583c" strokeWidth="2.5" strokeDasharray="6 4" fill="none"/>
+<ellipse cx="155" cy="127" rx="38" ry="34" stroke="#9a4939" strokeDasharray="5 3" fill="#a95f3c" fillOpacity=".1"/>
+<rect x="148" y="118" width="16" height="14" fill="#634c36"/>
+<path d="M144 118 L156 108 L168 118" stroke="#634c36" strokeWidth="2" fill="none"/>
+<g fill="#55442c" fontSize="10">
+<text x="174" y="114" fontWeight="bold">Escavação</text>
+<text x="174" y="127">indicada</text>
+<text x="24" y="72">Afluente</text>
+<text x="225" y="229">Confluência</text>
+<text x="15" y="220" transform="rotate(-47 15 220)">Estrada antiga</text>
+<text x="25" y="20" fontSize="12" fontWeight="bold">N</text>
+</g>
+<path d="M29 25 L23 45 L29 40 L35 45 Z" fill="#55442c"/>
+<circle cx="251" cy="191" r="4" fill="#55442c"/>
+<path d="M183 144 L204 157" stroke="#9a4939"/>
+<text x="207" y="162" fill="#9a4939" fontSize="10">Área de busca</text>
+</svg>
+<text color="#665137" size="xs" textAlign="center">Representação esquemática do pergaminho, sem escala.</text>
+</box>
+
+Após quinze minutos de análise, vocês constatam:
+
+- O mapa é uma **cópia relativamente recente de uma representação cartográfica antiga**.
+- As inscrições originais estão em anão antigo, mas algumas receberam traduções e anotações posteriores em comum.
+- O símbolo original na localização do armazém corresponde a uma instalação de armazenamento, não a uma mina.
+- A indicação de exploração de ferro foi acrescentada posteriormente, com tinta diferente.
+- Não há indicação dos acessos ao Salão dos Seis Caminhos.
+
+Ed aproxima-se e fala discretamente:
+
+— Eron, compare a simbologia e a representação dos afluentes. Lembra muito aquele mapa antigo que enviamos ao Gruner. Não é necessariamente uma cópia daquele mesmo exemplar, mas pode ter uma origem cartográfica comum.
+
+Borgan observa vocês.
+
+— Então Baldren sabia que poderia haver outra coisa aqui?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Antigo armazém mineral, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed e Thaelion, aliados; Borgan, amistoso; Garrick e trabalhadores.
+- **Linha de Missão Ativa:** Investigar a origem do mapa e os interesses de Baldren.
+- **Eventos Cruciais Ocorridos:** Mapa examinado; indicação de ferro acrescentada posteriormente. Possível origem cartográfica comum com o mapa de Gruner.
+- **Condições do Jogador:** 39/39 PV, CA 17, magias 2/2, nove poções comuns e 400 PO territoriais transportadas. Orientação encerrada.
+
+*Rolagem executada em Python, com hash do script conferido. CD 16, vantagem pelo auxílio de Ed e quinze minutos de análise adjudicados. O desenho é esquemático, não uma planta medida. Autoria das alterações desconhecida; cartas ainda não examinadas, mapa não recolhido.*
+
