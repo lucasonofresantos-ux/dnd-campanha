@@ -1408,3 +1408,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 79, fim da tarde. Harlan combinará futuras encomendas com Eron. Eron chega à Casa das Ervas junto à segunda fonte; Olma o recebe. Nenhuma entrega, transação ou rolagem.
 
 - Dia 79, fim da tarde. Olma viu Lina pela manhã: corte fechando, dor ao apertar a mão, medicamento disponível. Lina busca serviço que possa fazer com uma mão. Olma oferece atadura gratuita ainda no balcão e prevê visita amanhã cedo.
+
+- Dia79, fim da tarde. Eron visita Lina perto da ponte do moinho, oferece uma poção de cura comum; ela bebe, 2d4+2 [3,3]=8, recupera movimento sem dor. Atadura e mantimentos ainda por acomodar; chá em preparo.
