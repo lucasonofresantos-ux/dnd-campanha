@@ -3349,3 +3349,29 @@ Harlan molha a pena e escreve por extenso: quatro rolos de corda, oito peças de
 - **Condições do Jogador** — 39/39 PV, CA 17, dois espaços de magia de 1º círculo disponíveis. Na bolsa, 500 PO, dez poções de cura e provisões para a família de Lina por trinta dias.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1886] JOGADOR
+
+- Veja oque consegue e se precisar de algo só mandar vou na olma agora ver umas coisas
+
+## MESTRE — atualização
+
+Vou conferir no registro o que Olma já sabe sobre Lina antes de seguir com a visita.
+
+## [1887] MESTRE
+
+— Combinado, Eron. Quando eu tiver um pedido, te procuro — diz Harlan. Lessa ergue a mão em despedida, com a primeira lona já estendida sobre os sacos de farinha.
+
+Na **Casa das Ervas**, junto à segunda fonte, a porta ainda está aberta. Olma Ramo mede uma tira de linho do cotovelo até a ponta dos dedos, corta o pano e o enrola junto de outros dois. Ao te ver, afasta o cesto para abrir lugar no balcão.
+
+— Boa tarde, Eron. Da última vez que tu veio buscar atadura, o paciente tinha quatro patas e dente pra dar e vender. — Ela sorri. — Como posso te ajudar hoje?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Casa das Ervas, Três Fontes, fim da tarde do dia 79.
+- **NPCs Presentes e Relação** — Olma Ramo, boticária que já atendeu Eron e cuidou da mão de Lina.
+- **Linha de Missão Ativa** — Conversar com Olma. As provisões de Lina aguardam entrega, e Ed é esperado à noite na estalagem de Alda.
+- **Eventos Cruciais Ocorridos** — Harlan combinou avisar Eron quando surgir uma encomenda. Restam 26 PO do adiantamento.
+- **Condições do Jogador** — 39/39 PV, CA 17, dois espaços de magia de 1º círculo disponíveis. Na bolsa, 500 PO, dez poções de cura e comida para Lina e os dois filhos por trinta dias.
+
+**GitHub** — Commit confirmado na sessão 0002.
