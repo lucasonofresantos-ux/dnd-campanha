@@ -444,3 +444,5 @@
 - [1862–1863] Nikka separa do Vale provisões para Lina e dois filhos por 30 dias. Confirmar eventual remédio com Olma. Brakka confere e reserva de Thoradin quatro rolos de corda de 20m e duas lonas enceradas de 3x4m. Lotes na saída, não carregados, vendidos nem entregues. SESSION_0002_FULL.md.
 
 - [1864–1865] Eron descarrega os pertences anteriores da Bolsa no Salão; caixa territorial 2023,22 PO dividido em 500 PO transportadas e 1523,22 PO em custódia. Bolsa recebe provisões de Lina e filhos por 30 dias, 4 cordas de 20 m, 2 lonas enceradas 3x4 m e 10 poções comuns. Reserva contabilizada 110 comuns e 8 maiores. Sem venda, consumo ou partida. SESSION_0002_FULL.md.
+
+- [1866–1867] Eron brinca sobre os ferreiros; Durnak e Gruner divergem sobre a orientação do primeiro molde e se entendem entre risadas. Trabalho em andamento. SESSION_0002_FULL.md.

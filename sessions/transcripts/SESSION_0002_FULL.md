@@ -3067,3 +3067,30 @@ Os pacotes de farinha, feijão e demais mantimentos para **Lina e os dois filhos
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Leva **500 PO e 10 poções de cura comuns**, além dos dois lotes. Nenhuma poção consumida.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1866] JOGADOR
+
+- quanto tempo até os dois discutir pela maneira certa de fazer as ferraduras?
+
+### MESTRE — atualização
+
+Brakka inclina a cabeça na direção da Oficina, à escuta.
+
+## [1867] MESTRE
+
+— Dou até a segunda ferradura — diz Brakka.
+
+Lá de dentro vem a voz de Gruner. — Se tu virar esse molde mais uma vez, Durnak, eu vou acabar ferrando a tua mão.
+— Tô virando porque tu tá olhando o casco esquerdo pelo lado direito, Barba de Cobre.
+
+O martelo para. O silêncio dura uma batida de coração. — Ah, porra. Tô mesmo — admite Gruner. Durnak cai na risada, e logo dá pra ouvir os dois rindo. Nikka dá uma palmadinha no joelho de Brakka. — Segunda ferradura, é? Ainda tão na primeira.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Salão dos Seis Caminhos, início da tarde do dia 79.
+- **NPCs Presentes e Relação** — Nikka e Brakka contigo. Gruner e Durnak ao alcance da voz, na Oficina.
+- **Linha de Missão Ativa** — Aguardar as quatro ferraduras para o retorno a Três Fontes.
+- **Eventos Cruciais Ocorridos** — Durnak e Gruner acertaram a orientação do primeiro molde entre risadas.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.

@@ -6732,3 +6732,7 @@ day79_bag_repacked:
   territorial_cash_carried_gp: 500
   territorial_cash_stored_gp: 1523.22
   last_saved_turn: 1865
+
+day79_smiths_joke:
+  activity: "Eron brinca sobre os ferreiros; Durnak e Gruner divergem sobre a orientação do primeiro molde e se entendem entre risadas. Trabalho em andamento."
+  last_saved_turn: 1867
