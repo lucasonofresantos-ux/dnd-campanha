@@ -5137,3 +5137,42 @@ Ele pega um pedaço de pão e continua:
 - **Linha de Missão Ativa:** Investigar o acampamento e a possível extração mineral no Veyra.
 - **Eventos Cruciais Ocorridos:** Thaelion retornou e iniciou seu relatório. Trinta unidades militares continuam em prontidão.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Descanso longo incompleto.
+
+*Relato e detalhes do acampamento adjudicados pelo Mestre. Nenhuma nova rolagem. A refeição de Vaeltharion ainda não foi entregue.*
+
+**GitHub:** transcrição, estado da campanha e cronologia atualizados, com os três commits confirmados.
+
+## [1992] JOGADOR
+
+- Bem se forem poucos me viro sozinho, mas vou levar o Ed comigo pela questão dos documentos, e acredito que mesmo que eu mande você ficar aqui não adiantaria neh
+
+## [1993] MESTRE
+
+Thaelion interrompe o café, olha diretamente para ti e ergue uma sobrancelha.
+
+— Finalmente aprendeste alguma coisa comigo.
+
+Ele sorri e volta a comer.
+
+— Sei perfeitamente que sabes cuidar de ti mesmo, filho. Não pretendo interferir em tuas decisões, mas vou acompanhar-te. Conheço o terreno, sei onde está o acampamento e posso observar os arredores enquanto tu e Ed conversam com os responsáveis.
+
+Ele toma outro gole de água.
+
+— Quatro homens não me preocupam particularmente. O que me preocupa são aqueles que não consegui ver. E não sabemos se são simples trabalhadores, mercenários ou alguma companhia de mineração.
+
+O Sistema anuncia:
+
+— Guardião, as trinta unidades militares permanecem em prontidão. Vaeltharion também permanece junto ao portão principal.
+
+Thaelion olha na direção da galeria.
+
+— Deixemos o cartógrafo dormir mais um pouco. Afinal, pelo que ouvi ontem, sobreviver à companhia de um dragão já foi uma aventura e tanto para ele.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, madrugada do dia 80.
+- **NPCs Presentes e Relação:** Thaelion, pai adotivo; Sistema. Ed nos aposentos e Vaeltharion no portão.
+- **Linha de Missão Ativa:** Investigar o acampamento na Serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Thaelion manifesta intenção de acompanhar Eron e Ed. Trinta unidades militares em prontidão.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Descanso longo incompleto.
+
+*Nenhuma rolagem ou deslocamento para o acampamento nesta interação. A composição definitiva da expedição ainda não foi estabelecida.*
