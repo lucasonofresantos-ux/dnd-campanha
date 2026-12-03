@@ -4229,3 +4229,34 @@ Ed se inclina sobre a mesa, acompanhando com o dedo o traçado da antiga estrada
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Nota do Mestre: os detalhes logísticos novos são adjudicações narrativas; nenhuma abertura, inspeção presencial ou rolagem ocorreu.*
+
+## [1942] JOGADOR
+
+- Exato, e isso ajuda muito, vai poupar tempo e dinheiro e com os construtors da de reformar isso em uma semana e ainda talvez de para usar o colosso da engenharia, vai ser interessante, muito interessante
+
+## [1943] MESTRE
+
+Ed olha para ti, interrompendo o movimento do dedo sobre o mapa.
+
+— Colosso da engenharia? Eron, o tamanho daqueles construtos que vimos no Salão já me impressionou. Que tamanho tem um colosso?
+
+O Sistema responde:
+
+— Guardião, dispomos atualmente de **24 colossos de engenharia ativos**. Essas unidades podem auxiliar na movimentação de grandes blocos de pedra, remoção de obstáculos pesados e recuperação de infraestrutura, trabalhando em conjunto com construtores e engenheiros. Uma semana poderá ser suficiente para recuperar determinados trechos, dependendo da conservação das fundações, pontes e sistemas de drenagem.
+
+Ed abre um sorriso e volta a observar o mapa.
+
+— Se encontrarmos a plataforma original da estrada, podemos aproveitar os cortes, aterros e muros de contenção. Nem precisaremos começar o projeto do zero. Mas vamos precisar tomar cuidado para ninguém descobrir de onde vieram os trabalhadores.
+
+Ele olha para a representação do Monte Veyra.
+
+— Já que estamos aqui, meu amigo, vamos conhecer esse portão principal?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baraz-Khaz, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, cartógrafo aliado; Sistema.
+- **Linha de Missão Ativa:** Investigar a estrada histórica e a pedreira do Veyra.
+- **Eventos Cruciais Ocorridos:** Cogitado emprego de construtores e colossos na recuperação viária. Ed propõe visitar o portão principal.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*O prazo de uma semana permanece hipotético, condicionado à vistoria. Nenhuma mobilização, obra ou rolagem realizada.*
