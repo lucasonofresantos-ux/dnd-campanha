@@ -7228,3 +7228,17 @@ day80_camp_document_review:
   reserve_dispatched: false
   last_saved_turn: 2009
   transcription_commit: "96612ede251a7c980d169ad95a998d9ee683500c"
+
+
+day80_borgan_expenses_and_findings:
+  activity: "Eron pergunta quanto Borgan precisa e o que encontrou. Borgan declara despesas pendentes de 85PO (36 salários, 12 segurança, 22 ferramentas e materiais, 15 transporte e provisões), atribui dívida a Baldren e menciona adiantamento não quantificado. Relata ferro, cobre, antiga galeria, blocos trabalhados, estrutura construída e fragmentos metálicos prateados em entulho, não em veio. Afirma que Ruivo levou amostra semelhante, compatível com pista anterior de Durnak, sem confirmação de identidade material. Trabalhador traz fragmento para observação, sem transferência ou teste de identificação. Valores, relato e amostra adjudicados pelo Mestre; contas e mineralogia não verificadas independentemente. Trabalhos suspensos; nenhum pagamento, rolagem, combate, sinal ou alteração de recursos."
+  scene: "Acampamento de prospecção na Serra do Veyra, manhã do Dia80"
+  main_gate_open: true
+  long_rest_completed: false
+  expenses_claimed_gp: {wages: 36, security: 12, tools_materials: 22, transport_provisions: 15, total: 85}
+  payment_made: false
+  sample_identified: false
+  sample_transferred: false
+  temporary_suspension_confirmed: true
+  last_saved_turn: 2011
+  transcription_commit: "6ca9db48384e041fab6553ede25e2b50962f13c1"
