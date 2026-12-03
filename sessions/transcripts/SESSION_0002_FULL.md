@@ -4663,3 +4663,31 @@ Ele ergue a caneca.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Composição dos reforços definida pelo Mestre, utilizando unidades existentes. Nenhum sinal de emergência identificado até este momento; missão de Thaelion ainda em andamento. Portão aberto, nenhuma rolagem.*
+
+## [1966] JOGADOR
+
+- E que pelos deuses eles não sejam caçadores de filhotes que se não amanhã terei que encobrir uma chacina kkkkkkkkkk
+- Sistema sabe se Vaeltharion está pelo vale?
+
+## [1967] MESTRE
+
+Ed quase se engasga com a cerveja e começa a rir.
+
+— Pelos deuses! Vou acrescentar isso à lista de recomendações para quem quiser trabalhar nas tuas terras: jamais irritar o ferreiro, jamais enganar o goblin e, principalmente, jamais caçar filhotes perto do elfo.
+
+O Sistema responde:
+
+— Consultando os sensores de Barak-Zirak... Presença de Vaeltharion confirmada. Encontra-se repousando próximo à margem do grande reservatório. Não há indicação de que esteja prestes a deixar o Vale.
+
+Ed pousa lentamente a caneca sobre a mesa.
+
+— Eron... esse teu amigo dragão é grande o suficiente para carregar uma pessoa nas costas ou estamos falando de algo ainda maior?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema. Vaeltharion no Vale; Thaelion em reconhecimento.
+- **Linha de Missão Ativa:** Aguardar o retorno de Thaelion e preparar a expedição do dia 80.
+- **Eventos Cruciais Ocorridos:** Presença de Vaeltharion confirmada em Barak-Zirak. Vigilância do portão mantida.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Paradeiro atual do dragão adjudicado nesta cena. Nenhuma convocação, sinal de emergência ou rolagem.*
