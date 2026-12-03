@@ -5392,3 +5392,40 @@ Borgan estende a mão, mantendo uma postura cordial.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
 
 *Borgan e suas declarações foram introduzidos pelo Mestre. Nenhum documento foi entregue ou conferido, e nenhuma rolagem foi realizada.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2006] JOGADOR
+
+- sim aqui a autorização era de ribeira alta correto?
+
+## [2007] MESTRE
+
+Borgan confirma com a cabeça.
+
+— Sim, senhor River. Nosso contratante é Baldren Ferraz, comerciante de minérios de Ribeira Alta. Fomos contratados para prospectar ferro nesta região.
+
+Ed imediatamente reconhece o nome e olha para ti.
+
+— Eron, é aquele mesmo requerente cujo processo o Conselho determinou arquivar.
+
+O cartógrafo abre os dois títulos de aquisição e apresenta os respectivos selos, as plantas territoriais e a descrição dos direitos minerais adquiridos.
+
+Borgan examina os documentos atentamente, detendo-se na data do registro de Ribeira Alta.
+
+— Dia 69... Entendo. Preciso mostrar-lhe o documento que recebemos de Baldren. Não quero que meus trabalhadores sejam responsabilizados por uma irregularidade cometida pelo contratante.
+
+Ele chama Garrick.
+
+— Traga a pasta de documentos da minha tenda e peça aos homens que suspendam os trabalhos enquanto esclarecemos isso.
+
+O segurança obedece, sem demonstrar hostilidade.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Acampamento de prospecção, Serra do Veyra, manhã do dia 80.
+- **NPCs Presentes e Relação:** Ed, aliado; Borgan Pedrafunda, cooperativo; Garrick, segurança; três trabalhadores. Thaelion na vegetação.
+- **Linha de Missão Ativa:** Verificar a regularidade da prospecção mineral.
+- **Eventos Cruciais Ocorridos:** Baldren Ferraz identificado como contratante declarado. Títulos apresentados. Borgan ordenou a suspensão temporária dos trabalhos.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
+
+*Vínculo com Baldren e reação de Borgan adjudicados pelo Mestre. A autorização alegada ainda não foi examinada; o pedido de Baldren não equivalia a uma concessão de lavra. Nenhuma rolagem.*
