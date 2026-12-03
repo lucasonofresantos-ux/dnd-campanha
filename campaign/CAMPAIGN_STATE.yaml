@@ -7346,3 +7346,11 @@ day80_baldren_map_analysis:
   territorial_cash_carried_gp: 400
   last_saved_turn: 2027
   transcription_commit: "acdae36968c74e84c1ad3418500d6c14983d6312"
+
+
+day80_question_about_upper_veyra_team:
+  activity: "Eron pergunta se Baldren cogitou equipe mais próxima do topo do Veyra. Borgan declara que não discutiu isso com ele e desconhece contratação de outra equipe; Ed conjectura que outros mapas poderiam indicar outras estruturas, sem confirmação. Borgan coloca duas cartas ao lado do mapa, ainda não examinadas nem recolhidas. Depoimento e reações adjudicados; nenhuma rolagem, despesa, alteração de recursos ou deslocamento."
+  scene: "Antigo armazém mineral, Serra do Veyra, Dia80"
+  other_team_confirmed: false
+  letters_reviewed: false
+  last_saved_turn: 2029
