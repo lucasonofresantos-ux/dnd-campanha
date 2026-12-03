@@ -5708,3 +5708,48 @@ Ed examina as placas de bronze com particular interesse, mas permanece calado.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns. Caixa territorial transportado: 400 PO.
 
 *Achados e relato de Borgan adjudicados pelo Mestre. A caixa está à disposição de Eron, mas ainda não foi recolhida ao inventário. Nenhuma rolagem ou novo pagamento.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2020] JOGADOR
+
+Deixa eu ler estas placas, e Borgan você é anão como não conseguiu ler?
+
+## [2021] MESTRE
+
+Borgan solta uma risada e passa a mão pela barba.
+
+— Ser anão não significa compreender todas as formas antigas de nossa escrita, senhor River. Reconheço algumas palavras, mas essas placas utilizam abreviações comerciais e símbolos que nunca aprendi. Sou mineiro, não historiador.
+
+Graças aos ensinamentos de Gruner e à familiaridade que adquiriste com os registros de Thûn-Khazad, consegues interpretar boa parte das inscrições.
+
+**Primeira placa — Identificação da instalação**
+
+— Armazém regional de trânsito. Recebimento, classificação e distribuição de cargas minerais.
+
+**Segunda placa — Organização das reservas**
+
+— Compartimento I: ferro e cobre.  
+— Compartimento II: metais especiais.  
+— Compartimento III: reservas estratégicas. Acesso restrito.
+
+**Terceira placa — Controle de transporte**
+
+— Expedição por via fluvial. Conferência de carga obrigatória. Destino: Thoradin.
+
+Parte da terceira placa está corroída, impedindo a leitura das últimas linhas.
+
+Ed reconhece imediatamente o nome de Thoradin e olha para ti, evitando fazer qualquer comentário diante de Borgan.
+
+O anão ergue as sobrancelhas.
+
+— Onde aprendeu a ler essas inscrições, senhor River? Conheço poucos estudiosos capazes de interpretar documentos tão antigos.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Antigo armazém mineral, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Borgan, grato e cooperativo; Ed, aliado; Garrick e trabalhadores; Thaelion na vegetação.
+- **Linha de Missão Ativa:** Investigar e recuperar o armazém.
+- **Eventos Cruciais Ocorridos:** Três compartimentos históricos identificados e ligação logística com Thoradin estabelecida documentalmente.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
+
+*Inscrições e conteúdo documental adjudicados pelo Mestre. A leitura das partes legíveis dispensa teste pela familiaridade de Eron com a escrita antiga. A existência atual, integridade e conteúdo dos compartimentos permanecem desconhecidos. Nenhum item recolhido.*
