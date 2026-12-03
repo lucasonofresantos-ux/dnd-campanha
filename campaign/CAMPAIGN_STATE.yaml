@@ -7558,3 +7558,15 @@ day80_second_camp_first_contact:
   initiative_started: false
   affiliation_confirmed: false
   last_saved_turn: 2061
+
+
+day80_second_camp_declared_identities:
+  activity: "Eron apresenta-se como proprietário da serra e pergunta identidade dos ocupantes. Homem com couro reforçado apresenta-se como Roderic, responsável pela segurança, afirma contratação para escoltar dois estudiosos de ruínas. Homem grisalho apresenta-se como mestre Othmar, estudioso de antiguidades, alega desconhecer aquisição recente e objetivo acadêmico. Ed pergunta autorização e instituição; Othmar afirma pesquisadores independentes após breve demora, sem apresentar autorização. Roderic mantém mão próxima ao cinturão sem desembainhar; demais observam. Declarações não verificadas, contratante desconhecido. Teste de Sabedoria (Intuição) +5 disponível, ainda não realizado. Identidades declaradas, reações e falas adjudicadas. Nenhum combate, gasto, rolagem ou mudança de recursos."
+  scene: "Trilha junto ao segundo acampamento, Dia80"
+  declared_identities: [Roderic, Othmar]
+  identities_verified: false
+  authorization_presented: false
+  insight_check_pending: true
+  insight_modifier: 5
+  initiative_started: false
+  last_saved_turn: 2063
