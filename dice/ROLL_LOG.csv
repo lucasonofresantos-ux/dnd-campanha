@@ -1290,3 +1290,10 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-02,ERON-RIVER-ASTERION-001,audit_superseding_turn1921_lina_healing,1,2d4+2,,"Todos os onze resultados numéricos anteriores da mesma dose, inclusive day79_lina_healing_potion_final_turn1919, carecem de execução demonstrada; invalidar todos. Preservar histórico, recuperação narrativa e uma dose consumida. Nenhuma nova rolagem ou resultado numérico; não rerrolar retroativamente.",,false
 2026-12-02,ERON-RIVER-ASTERION-001,day79_main_gate_perception_turn1949,1,1d20+7,"20","Jogador informou Percepção 20; face natural conforme padrão anterior; modificador +7; sem rerrolagem ou Python",27,true
 2026-12-03,ERON-RIVER-ASTERION-001,day80_reserved_npc_recon_turn1989,1,,,,,"true"
+
+2026-12-03,ERON-RIVER-ASTERION-001,day80_warehouse_structure_turn2015,1,2d20kh1+6,"6;19","Mantido índice1; CD15; Python hash d35af70119bf684ea055619bb10678a1c4b03bbb; combinado com Orientação 29",25,true
+2026-12-03,ERON-RIVER-ASTERION-001,day80_warehouse_structure_guidance_turn2015,1,1d4,4,"Mantido índice0; Python verificado; combinado 29",4,true
+2026-12-03,ERON-RIVER-ASTERION-001,day80_warehouse_mineral_turn2015,1,2d20kh1+6,"3;18","Mantido índice1; CD16; Python hash d35af70119bf684ea055619bb10678a1c4b03bbb; combinado 26",24,true
+2026-12-03,ERON-RIVER-ASTERION-001,day80_warehouse_mineral_guidance_turn2015,1,1d4,2,"Mantido índice0; Python verificado; combinado 26",2,true
+2026-12-03,ERON-RIVER-ASTERION-001,day80_warehouse_cartography_turn2015,1,2d20kh1+6,"13;14","Mantido índice1; CD15; Python hash d35af70119bf684ea055619bb10678a1c4b03bbb; combinado 21",20,true
+2026-12-03,ERON-RIVER-ASTERION-001,day80_warehouse_cartography_guidance_turn2015,1,1d4,1,"Mantido índice0; Python verificado; combinado 21",1,true
