@@ -7537,3 +7537,11 @@ day80_second_camp_group_recon:
   affiliation_confirmed: false
   assassination_order_confirmed: false
   last_saved_turn: 2057
+
+
+day80_second_camp_approach_advice:
+  activity: "Eron comenta número de ocupantes e pede conselho. Thaelion ressalva que seis são os visíveis, sugere Eron e Ed apresentarem-se como proprietário e cartógrafo enquanto permanece oculto. Ed sugere perguntar contratante e justificativa, não mencionar ventilação nem armazém. Nenhuma abordagem executada, nenhum deslocamento, rolagem ou combate. Correção de auditoria: execução Python dos dois testes NPC no turno2057 não demonstrada; invalidar valores como dados auditados, conservar três testes informados pelo jogador e situação narrativa atual sem rerrolagem retroativa."
+  scene: "Vegetação próxima ao segundo acampamento, Dia80"
+  observed_individuals: 6
+  approach_executed: false
+  last_saved_turn: 2059
