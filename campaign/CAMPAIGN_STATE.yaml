@@ -7102,3 +7102,14 @@ day80_thaelion_recon_return:
   thaelion_recon: {status: "retornou", emergency_signal_detected: false, observed_people_min: 4, carts: 2, armed_sentry_observed: true, visible_injuries: false, total_force_known: false}
   last_saved_turn: 1989
   transcription_commit: "1f1e33bbfc7d945ffaaff13125053e76acc0f44a"
+
+
+day80_thaelion_breakfast_report:
+  activity: "Eron convida Thaelion ao café da manhã e oferece alimento a Vaeltharion, que aceita carne; entrega ao dragão ainda não confirmada. Thaelion explica manejo do odor pelo vento e relata aproximação sem detecção confirmada, pelo menos quatro homens, duas carroças, vigia armado, uma carroça parcialmente coberta por lona e carga desconhecida. Não confirma extração de mithral. Recomenda títulos na abordagem. Eron e Thaelion seguem ao refeitório; água, pão, ovos, queijo e carne defumada servidos, Thaelion bebe água e pega pão; consumo de Eron não confirmado. Ed nos aposentos, dragão junto ao portão, 30 militares em prontidão. Descanso longo incompleto; nenhuma nova rolagem, combate ou despesa. Detalhes narrativos adjudicados pelo Mestre."
+  scene: "Refeitório do Salão dos Seis Caminhos, madrugada do Dia80"
+  main_gate_open: true
+  long_rest_completed: false
+  dragon_food_requested_by_player: true
+  dragon_food_delivery_confirmed: false
+  last_saved_turn: 1991
+  transcription_commit: "262731a675f373155c3cf6a0e997486af90dc6f5"
