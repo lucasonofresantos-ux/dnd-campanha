@@ -1396,3 +1396,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79. Conciliação por local: 86 poções comuns no Saber, 24 comuns e 8 maiores na Lança, 10 comuns na bolsa de Eron. Estoque institucional 110 comuns e 8 maiores. Sem nova fabricação ou retirada nesta cena.
 
 - Dia79. Meta no Saber: 86 comuns +14 até 100, depois cura maior, ou alternativa curativa viável se necessário. Sem crédito de produção antecipado. Eron ajuda os ferreiros, quatro ferraduras concluídas às 14h e retorno à ferraria com os oito itens disponíveis ao cliente perto de 17h.
+
+- Dia79. Durnak relata retorno de Garrick Voss no dia78. O mercador atribuiu a amostra a um carroceiro chamado Ruivo. Fornecedor de ferramentas viu retirada de entulho no dia75. Extração e localização em relação à divisa não confirmadas. Fornecedor pode indicar o desvio em mapa.

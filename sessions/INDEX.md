@@ -456,3 +456,5 @@
 - [1874–1875] Conciliação por local: 86 poções comuns no Saber, 24 comuns e 8 maiores na Lança, 10 comuns na bolsa de Eron. Estoque institucional 110 comuns e 8 maiores. Sem nova fabricação ou retirada nesta cena. SESSION_0002_FULL.md.
 
 - [1876–1877] Meta no Saber: 86 comuns +14 até 100, depois cura maior, ou alternativa curativa viável se necessário. Sem crédito de produção antecipado. Eron ajuda os ferreiros, quatro ferraduras concluídas às 14h e retorno à ferraria com os oito itens disponíveis ao cliente perto de 17h. SESSION_0002_FULL.md.
+
+- [1878–1879] Durnak relata retorno de Garrick Voss no dia78. O mercador atribuiu a amostra a um carroceiro chamado Ruivo. Fornecedor de ferramentas viu retirada de entulho no dia75. Extração e localização em relação à divisa não confirmadas. Fornecedor pode indicar o desvio em mapa. SESSION_0002_FULL.md.

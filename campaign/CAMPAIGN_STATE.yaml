@@ -6758,3 +6758,7 @@ day79_potion_storage:
 day79_healing_order_and_return:
   activity: "Meta no Saber: 86 comuns +14 até 100, depois cura maior, ou alternativa curativa viável se necessário. Sem crédito de produção antecipado. Eron ajuda os ferreiros, quatro ferraduras concluídas às 14h e retorno à ferraria com os oito itens disponíveis ao cliente perto de 17h."
   last_saved_turn: 1877
+
+day79_garrick_quarry_news:
+  activity: "Durnak relata retorno de Garrick Voss no dia78. O mercador atribuiu a amostra a um carroceiro chamado Ruivo. Fornecedor de ferramentas viu retirada de entulho no dia75. Extração e localização em relação à divisa não confirmadas. Fornecedor pode indicar o desvio em mapa."
+  last_saved_turn: 1879

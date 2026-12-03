@@ -3249,3 +3249,29 @@ Na Oficina, tua ajuda libera Durnak para conferir cada ferradura assim que sai d
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Bolsa com as provisões, a mercadoria, 500 PO e dez poções de cura comuns.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1878] JOGADOR
+
+- Ah e vamos indo e me diz uma coisa quelé que trouxe o mithral voltou ou continua extraindo
+
+### MESTRE — atualização
+
+Durnak deixa as ferraduras no balcão e te acompanha até a porta para falar da pedreira.
+
+## [1879] MESTRE
+
+— **Garrick Voss? Voltou, sim.** Passou na ferraria ontem, perto de eu fechar. Lembra que eu fiquei de perguntar? Perguntei de onde ele tirou aquele pedaço de mithral. Disse que comprou a amostra de um carroceiro que fazia frete pra pedreira velha, uns dois dias ao norte daqui. Quando pedi o nome do homem, ele só soube me dizer o apelido: **Ruivo**.
+
+Durnak baixa a voz. — Agora, se continuam tirando mithral, isso eu não sei. Meu fornecedor entregou cunhas e dois cabos de picareta na pedreira há quatro dias. Viu gente levando entulho pra fora da galeria. Foi isso que ele viu. Até hoje, aquela amostra do Garrick é o único pedaço de mithral que chegou à minha bancada por esse caminho.
+
+— Pedi ao fornecedor que, na próxima entrega, marque por onde entrou a carroça. Ele disse que consegue me mostrar o desvio no mapa. Aí tu e o Ed podem conferir de que lado da tua divisa fica a boca da galeria.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — À porta da ferraria de Durnak, Três Fontes, fim da tarde do dia 79.
+- **NPCs Presentes e Relação** — Durnak, ferreiro e amigo de Eron.
+- **Linha de Missão Ativa** — Rastrear a origem da amostra de mithral e situar a galeria em relação à propriedade do Veyra.
+- **Eventos Cruciais Ocorridos** — Durnak confirmou o retorno do mercador Garrick Voss. Segundo Garrick, a amostra veio do carroceiro chamado Ruivo. Há relato recente de retirada de entulho. A extração de mithral permanece sem confirmação.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Provisões de Lina e mercadoria de Harlan na bolsa.
+
+**GitHub** — Commit confirmado na sessão 0002.
