@@ -5324,3 +5324,38 @@ Ed permanece ao teu lado, aguardando que conduzas a conversa.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
 
 *Descrição do acampamento e reações dos NPCs adjudicadas pelo Mestre. Nenhuma rolagem; a posição de Thaelion e a eficácia do sinal diurno ainda não foram verificadas.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2002] JOGADOR
+
+- Ah perdidos não, vim ver o interior de minhas terras, e olha só encontrei algo interessante
+
+## [2003] MESTRE
+
+O homem perde o sorriso por um instante.
+
+— Suas terras?
+
+Ele olha para a escavação e depois para os outros trabalhadores.
+
+— Perdoe-me, senhor, mas fomos informados de que estas terras pertenciam ao condado. Estamos trabalhando por contratação, procurando minério.
+
+Um dos homens junto à carroça interrompe o serviço e passa a acompanhar a conversa. O outro continua carregando os sacos.
+
+Ed permanece ao teu lado, com a bolsa de documentos fechada.
+
+— Meu nome é Garrick — apresenta-se o homem armado. — Sou responsável pela segurança dos trabalhadores. Se o senhor é realmente o proprietário, talvez seja melhor conversarmos com nosso encarregado.
+
+Ele indica a maior das três tendas.
+
+— Posso saber com quem tenho a honra de falar?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada do acampamento, Serra do Veyra, manhã do dia 80.
+- **NPCs Presentes e Relação:** Ed, aliado; Garrick, responsável declarado pela segurança; três trabalhadores visíveis. Thaelion na vegetação.
+- **Linha de Missão Ativa:** Verificar a legalidade da exploração mineral.
+- **Eventos Cruciais Ocorridos:** Eron declarou ser proprietário das terras. Garrick afirma que os trabalhadores foram contratados para procurar minério.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
+
+*Garrick e suas declarações foram introduzidos pelo Mestre. A contratação e a autorização de exploração ainda não foram comprovadas. Nenhuma rolagem.*
