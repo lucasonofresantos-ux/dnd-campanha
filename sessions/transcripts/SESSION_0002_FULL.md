@@ -3997,3 +3997,40 @@ Ele se acomoda à mesa.
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns. Nenhuma rolagem, despesa ou descanso longo.
 
 **GitHub:** transcrição, estado, índice e cronologia atualizados; commits confirmados.
+
+## [1930] JOGADOR
+
+- Sim levam, vai perceber que não é o mesmo pelas estrelas, se bem que o único de onde dá ver as estrelas é o vale o resto sem abrir não dá para ver elas, mas vamos para a cerveja o vale para ver que não minto pelas estrelas e depois o saber, eles devem ter mapas do Veyra, de uns 3000 anos atrás mas devem ter
+
+## [1931] MESTRE
+
+O construto serve duas grandes canecas de cerveja e uma travessa de queijo, pão e carne defumada. Ed prova a bebida, ergue as sobrancelhas e torna a beber.
+
+— Porra, Eron. Pelo menos sobre a cerveja tu não mentiu!
+
+Depois de beberem, vocês atravessam a passagem de **Barak-Zirak**. O ar fresco do vale contrasta com o ambiente do Salão. Ed contempla a vegetação, as águas e, finalmente, o céu. Retira uma pequena bússola do bolso e procura referências celestes. Permanece vários minutos observando.
+
+— Não pode ser... A posição das estrelas não corresponde à que vimos durante a subida do Veyra. Olha só a altura dessas constelações! Precisaria fazer medições para determinar onde estamos, mas certamente não estamos mais no mesmo lugar.
+
+Ele guarda a bússola e solta uma gargalhada.
+
+— E pensar que passei semanas medindo a porra dessa montanha!
+
+Vocês seguem para **Baraz-Khaz, o Caminho do Saber**. Entre os arquivos e as matrizes rúnicas, Ed observa os instrumentos de pesquisa com interesse renovado.
+
+O Sistema reconhece tua presença.
+
+— Boa noite, Guardião. Como posso auxiliá-lo?
+
+Ed volta-se imediatamente para ti.
+
+— Espera... Ele fala também?!
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Baraz-Khaz, Caminho do Saber, noite do dia 79.
+- NPCs Presentes e Relação: Ed, amigo e cartógrafo; Sistema do Salão.
+- Linha de Missão Ativa: Consultar mapas históricos do Veyra e investigar a pedreira no dia 80.
+- Eventos Cruciais Ocorridos: Ed visitou o Vale e observou diferenças nas posições das estrelas. A localização geográfica exata permanece indeterminada. Consulta aos mapas antigos ainda não realizada.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns. Cerveja servida e consumida; sem condição mecânica de embriaguez.
+
+**GitHub:** commits confirmados da transcrição, estado, índice e cronologia. Nenhuma rolagem nesta cena; observações astronômicas qualitativas adjudicadas pelo Mestre.
