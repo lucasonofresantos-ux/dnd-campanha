@@ -520,3 +520,5 @@
 - [1940–1941] Eron consulta logística histórica do Salão, não de Thoradin. Sistema identifica portão principal, estrada e postos de apoio; possível ligação com Três Fontes não confirmada. Visita interna oferecida, nenhuma abertura. SESSION_0002_FULL.md.
 
 - [1942–1943] Eron cogita recuperar estrada histórica com construtores e colossos. Sistema confirma 24 colossos ativos; prazo não confirmado. Ed propõe visitar portão principal. SESSION_0002_FULL.md.
+
+- [1944–1945] Eron e Ed visitam câmara interna do portão principal; abertura aproximada 12x9m. Selamento e camuflagem ativos; nenhuma abertura ou obra. SESSION_0002_FULL.md.
