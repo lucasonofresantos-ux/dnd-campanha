@@ -6347,3 +6347,52 @@ O Sistema intervém imediatamente:
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Retorno e comparação documental adjudicados pelo Mestre, sem nova rolagem. A planta técnica de ventilação foi oferecida, mas ainda não apresentada; a coincidência entre o acampamento e uma saída de ventilação continua por verificar.*
+
+
+## [2046] JOGADOR
+
+- Concordo sistema e deixa eu ver isso que se for oque estou pensando não são mineiros, são pessoas que estão para uma invasão e sabem que pela porta não entra, se bem que por lá também não mas vão tentar
+
+## [2047] MESTRE
+
+— Autorização do Guardião reconhecida. Exibindo cartografia de infraestrutura restrita — responde o Sistema.
+
+A projeção sobre a mesa muda, revelando um corte vertical do Monte Veyra. Surgem as galerias internas, os níveis subterrâneos do Salão e os condutos de circulação de ar. Com o auxílio de Vaeltharion, Ed identifica a clareira observada durante o voo e assinala sua posição aproximada.
+
+O Sistema sobrepõe as duas informações.
+
+— Guardião, sua suspeita é fundamentada. O acampamento está no mesmo setor de uma das estruturas exteriores de ventilação do Salão.
+
+### Diagnóstico da estrutura
+
+| Componente | Situação |
+|---|---|
+| Abertura exterior | Camuflada entre formações rochosas. |
+| Conduto de ventilação | Operacional. |
+| Barreiras internas de proteção | Operacionais. |
+| Acesso de manutenção | Protegido pelo lado interno. |
+| Violação detectada | Nenhuma registrada até o momento. |
+| Proximidade do acampamento | Compatível com a localização da estrutura, considerando a imprecisão da observação aérea. |
+
+Ed apoia as mãos sobre a mesa.
+
+— Eron, o armazém lá embaixo servia perfeitamente como justificativa para uma prospecção mineral. Mas esse segundo acampamento merece atenção. Especialmente depois daquela carta proibindo Borgan de subir a montanha.
+
+Vaeltharion observa a projeção.
+
+— Se estiverem procurando uma entrada, devem acreditar que existe alguma coisa aqui dentro. A questão é quanto realmente sabem.
+
+O Sistema acrescenta:
+
+— Guardião, recomendo inspecionar internamente o conduto, reforçar a vigilância do setor e considerar o fechamento do portão principal, que permanece aberto. Nenhuma dessas medidas exige revelar nossa presença aos ocupantes da encosta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baraz-Khaz, Caminho do Saber, dia 80.
+- **NPCs Presentes e Relação:** Ed e Vaeltharion, aliados; Sistema operacional.
+- **Linha de Missão Ativa:** Investigar possível tentativa de acesso clandestino ao Salão.
+- **Eventos Cruciais Ocorridos:** Confirmada a coincidência aproximada entre o setor do segundo acampamento e uma estrutura de ventilação.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
+
+*Características da ventilação e diagnóstico adjudicados pelo Mestre nesta cena. A intenção de invasão, a identidade dos ocupantes e a ligação com Baldren ainda não foram comprovadas. Nenhuma rolagem, despesa ou ordem de mobilização; portão principal permanece aberto.*
