@@ -6982,3 +6982,12 @@ day79_thaelion_night_recon_departure:
   gate_detachment: {sentinels_present: 6, runic_artillery_present: 4, total_present: 10, reinforcements_arrived: true}
   thaelion_recon: {status: "em deslocamento", emergency_signal: "três lampejos consecutivos em direção ao portão", planned_return: "antes do amanhecer se viável", checks_resolved: false}
   last_saved_turn: 1963
+
+
+day79_recon_alert_and_dinner:
+  activity: "Eron elogia discrição de Thaelion, ordena alerta dos sensores e notificação caso sinal combinado detectado, pede escolta e destacamento elite e vai comer com Ed. Sistema mantém sensores e observação das sentinelas, prepara 30 unidades no total, sem duplicação: 10 já no portão (6 sentinelas e 4 artilharias), 12 remanescentes da escolta pessoal (8 guardiões da fortaleza e 4 bastiões rúnicos), 8 adicionais da Lança (4 guardiões e 4 bastiões), vinte em preparação, sem chegada confirmada ou ordem de saída. Eron e Ed retornam ao refeitório, jantar servido (carne assada, batatas, legumes, pão, duas canecas de cerveja), consumo não quantificado. Ed brinda a Thaelion. Nenhum sinal de emergência identificado até este momento; Thaelion ainda em deslocamento/reconhecimento sem testes resolvidos; portão aberto, sem despesa, combate ou rolagem. Composição e refeição adjudicadas."
+  scene: "Refeitório do Salão dos Seis Caminhos, noite do Dia79"
+  main_gate_open: true
+  alert: {active: true, emergency_signal_detected: false}
+  assigned_response: {gate_sentinels: 6, gate_runic_artillery: 4, escort_guardians: 8, escort_bastions: 4, lance_guardians: 4, lance_bastions: 4, total: 30, present_at_gate: 10, preparing: 20}
+  last_saved_turn: 1965
