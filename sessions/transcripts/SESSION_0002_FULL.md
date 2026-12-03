@@ -5359,3 +5359,36 @@ Ele indica a maior das três tendas.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
 
 *Garrick e suas declarações foram introduzidos pelo Mestre. A contratação e a autorização de exploração ainda não foram comprovadas. Nenhuma rolagem.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2004] JOGADOR
+
+- Eron River, sou o atual dono de toda a serra do Veyra e da montanha também, se quiser temos os documentos aqui, mas chame o encarregado
+
+## [2005] MESTRE
+
+Garrick inclina levemente a cabeça.
+
+— Muito bem, senhor River. Um instante, por favor.
+
+Ele se dirige à maior das tendas. Pouco depois, retorna acompanhado de um anão de barba castanha, roupas de trabalho cobertas de poeira e um pequeno martelo de prospecção preso ao cinto.
+
+— Bom dia, senhor River. Sou Borgan Pedrafunda, encarregado desta prospecção. Garrick me informou que o senhor reivindica a propriedade da serra.
+
+O anão retira as luvas e olha para Ed, que abre a bolsa e prepara os documentos.
+
+— Quando iniciamos os trabalhos, fomos informados de que essas terras ainda estavam sob administração do condado. Temos uma autorização de prospecção fornecida por nosso contratante. Entretanto, se houve uma transferência de propriedade, precisamos esclarecer a situação.
+
+Borgan estende a mão, mantendo uma postura cordial.
+
+— Poderia examinar seus documentos?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Acampamento de prospecção, Serra do Veyra, manhã do dia 80.
+- **NPCs Presentes e Relação:** Ed, aliado; Garrick, segurança; Borgan Pedrafunda, encarregado; três trabalhadores. Thaelion na cobertura vegetal.
+- **Linha de Missão Ativa:** Verificar a autorização de prospecção e os direitos de exploração mineral.
+- **Eventos Cruciais Ocorridos:** Encarregado apresentado. Alega possuir autorização de prospecção.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
+
+*Borgan e suas declarações foram introduzidos pelo Mestre. Nenhum documento foi entregue ou conferido, e nenhuma rolagem foi realizada.*
