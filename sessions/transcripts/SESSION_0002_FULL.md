@@ -4897,3 +4897,38 @@ O Sistema informa:
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *A avaliação de Vaeltharion foi adjudicada nesta cena. Nenhum voo de teste, corte de árvores, banho de Ed ou rolagem realizado. Portão permanece aberto.*
+
+## [1980] JOGADOR
+
+- Sim é, sente cheiro de sangue ou algo assim? E as árvores peço para os construtors limparem sem fazer barulho
+
+## [1981] MESTRE
+
+Vaeltharion ergue a cabeça, fecha os olhos e inspira profundamente algumas vezes, procurando captar os odores trazidos pelo vento.
+
+— Sinto terra úmida, resina dos pinheiros e vegetação. Nenhum cheiro de sangue fresco, meu amigo. Entretanto, a essa distância, mesmo meus sentidos dependem da direção do vento. Não interpretes isso como garantia de que tudo esteja bem.
+
+O Sistema responde à tua ordem:
+
+— Designando seis construtores e um engenheiro para a desobstrução da plataforma. Utilizaremos ferramentas manuais e descida controlada dos troncos, evitando impactos contra o solo. Preservaremos as árvores que não interferem na trajetória de voo e a vegetação responsável pela camuflagem do acesso.
+
+Poucos minutos depois, os construtos começam a trabalhar, produzindo apenas ruídos abafados.
+
+Vaeltharion acomoda-se junto à lateral da plataforma, mantendo a luz distante em seu campo de visão.
+
+— Ficarei aqui contigo, Eron. Caso teu pai sinalize, poderemos partir imediatamente.
+
+Ed observa os construtos trabalhando.
+
+— Impressionante. Nem preciso pedir para que respeitem as contenções da estrada. Eles já estão tomando esse cuidado.
+
+Até o momento, nenhum sinal de emergência foi identificado.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed e Vaeltharion, aliados; Sistema; destacamento militar; Thaelion em reconhecimento.
+- **Linha de Missão Ativa:** Aguardar Thaelion e preparar eventual socorro.
+- **Eventos Cruciais Ocorridos:** Limpeza discreta da plataforma iniciada por seis construtores e um engenheiro. Vaeltharion permanece de prontidão.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Equipe e condições locais adjudicadas pelo Mestre. Não detectar sangue a essa distância não confirma a segurança de Thaelion. Limpeza ainda em andamento, portão aberto; nenhuma rolagem.*
