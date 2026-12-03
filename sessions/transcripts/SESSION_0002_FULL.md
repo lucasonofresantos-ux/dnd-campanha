@@ -5555,3 +5555,72 @@ Borgan continua:
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
 
 *Características e extensão relatadas por Borgan adjudicadas pelo Mestre. A identificação como depósito permanece uma hipótese. Nenhuma inspeção direta, rolagem ou pagamento.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2014] JOGADOR
+
+- Vamos lá, por favor me mostre
+
+Role oque precisar para analisar até ter sucesso e use orientação
+
+## [2015] MESTRE
+
+Borgan conduz vocês até a escavação, pega uma lanterna e ilumina a entrada. A terra removida revela blocos de pedra cuidadosamente encaixados. O piso apresenta dois sulcos paralelos, aparentemente produzidos pela passagem repetida de carroças carregadas.
+
+Com tua experiência em construção e metalurgia, conjuras **Orientação** e começas a examinar a estrutura e os materiais, contando também com o auxílio de Ed.
+
+### Testes de investigação
+
+<box border radius="lg" gap={3} padding={3}>
+  {#each [{name:"Investigação — estrutura e ferramentas de pedreiro",rolls:[6,19],guide:4,total:29,dc:15},{name:"Investigação — minério e ferramentas de ferreiro",rolls:[3,18],guide:2,total:26,dc:16},{name:"Investigação cartográfica — auxílio de Ed",rolls:[13,14],guide:1,total:21,dc:15}] as r}
+    <box gap={1}>
+      **{r.name}**
+      <row align="center">
+        {#each r.rolls as d,i}
+          <box radius="md" border background={d===Math.max(...r.rolls)?"surface":"surface-secondary"} size="44px" align="center" justify="center">
+            <title size="lg" color={d===Math.max(...r.rolls)?"default":"secondary"}>{d}</title>
+          </box>
+        {/each}
+        <text color="secondary">+ 6 + {r.guide}</text>
+        <spacer/>
+        <title size="2xl" color="success">{r.total}</title>
+      </row>
+      <caption>2d20kh1+6 · Orientação 1d4 · CD {r.dc}</caption>
+      <text color="success" size="sm"><icon name="check-circle" inline size="sm"/> Sucesso</text>
+    </box>
+  {/each}
+</box>
+
+Os três testes foram bem-sucedidos na primeira tentativa.
+
+### Resultado da análise
+
+Após aproximadamente quarenta minutos de investigação, consegues estabelecer algumas conclusões:
+
+- **Estrutura:** trata-se de uma antiga instalação de armazenamento e movimentação de cargas, não simplesmente de uma mina.
+- **Construção:** a técnica de encaixe das pedras e os padrões arquitetônicos são compatíveis com os empregados em Thûn-Khazad.
+- **Minério:** reconheces as inclusões metálicas da amostra como mithral bruto. Entretanto, os fragmentos encontrados no entulho não comprovam a existência de um veio no local.
+- **Cartografia:** a posição da estrutura é compatível com a localização aproximada do antigo depósito identificado nos mapas históricos.
+- **Conservação:** existe um desmoronamento após os quinze metros desobstruídos. A extensão restante e a estabilidade interna ainda são desconhecidas.
+
+Junto à base de uma das paredes, encontras uma inscrição em anão antigo, parcialmente coberta por terra. Após limpar cuidadosamente a superfície, consegues ler:
+
+*Armazém de trânsito — Recebimento e expedição de cargas minerais.*
+
+Ed observa a inscrição e aproxima-se de teu ouvido.
+
+— Eron, acho que encontramos o que procurávamos ontem.
+
+Borgan, que acompanha a inspeção, olha para a galeria.
+
+— Então era um armazém? Interessante. Dependendo do que houver atrás daquele desmoronamento, talvez ainda existam compartimentos intactos.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada do antigo armazém mineral, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed e Borgan, cooperativos; Thaelion na vegetação; Garrick e trabalhadores no acampamento.
+- **Linha de Missão Ativa:** Investigar o armazém e avaliar o desmoronamento.
+- **Eventos Cruciais Ocorridos:** Armazém identificado; amostra reconhecida como mithral bruto; três testes bem-sucedidos.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Orientação encerrada.
+
+*Seis expressões executadas em Python com o script do GitHub, cujo hash foi conferido. CDs, duração e descobertas adjudicadas pelo Mestre. Nenhum gasto, pagamento ou retirada de minério; XP será avaliado ao concluir a investigação.*
