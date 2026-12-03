@@ -6561,3 +6561,84 @@ Teu pai concorda e volta-se para ti.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Reações adjudicadas pelo Mestre. A existência de uma ordem para assassinar Eron não está comprovada. Nenhuma partida, rolagem ou alteração de recursos.*
+
+
+## [2056] JOGADOR
+
+- Vamos lá, assim que sairmos sistema feche as entradas e o Gruner fica a cargo como você guardião ou guardião interino até minha volta e fale para ele não vir atrás de mim, e não permita que ele saia atrás de mim
+- Vamos, e vamos juntos
+
+Furtividade 20&#x20;
+
+Percepção 18
+
+Sobrevivência 19
+
+## [2057] MESTRE
+
+— Ordem reconhecida, Guardião. Gruner Barba de Cobre receberá autoridade administrativa e defensiva interina até seu retorno. Sua instrução de não permitir que ele parta em sua procura será comunicada e aplicada aos acessos do complexo.
+
+Vaeltharion permanece no interior, de prontidão. Assim que tu, Ed e Thaelion atravessam o portão principal, as enormes portas de pedra se fecham, e os mecanismos de selamento e camuflagem são reativados.
+
+### Testes de reconhecimento
+
+<card gap={3}>
+  {#each [{name:"Furtividade",face:20,mod:9},{name:"Percepção",face:18,mod:7},{name:"Sobrevivência",face:19,mod:5}] as r}
+    <row align="center">
+      <box border radius="md" size="44px" align="center" justify="center">
+        <title size="xl">{r.face}</title>
+      </box>
+      <box flex={1} gap=0>
+        **{r.name}**
+        <caption>1d20 + {r.mod}</caption>
+      </box>
+      <title size="2xl" color="success">{r.face+r.mod}</title>
+    </row>
+  {/each}
+  <divider/>
+  **Furtividade coletiva**
+  <row>
+    <text>Thaelion</text>
+    <spacer/>
+    7 + 5 = 12
+  </row>
+  <row>
+    <text>Ed</text>
+    <spacer/>
+    15 + 0 = 15
+  </row>
+  <text color="success"><icon name="check-circle" inline size="sm"/> Sucesso coletivo — 2 de 3 integrantes.</text>
+</card>
+
+Após aproximadamente uma hora de caminhada, seguindo as referências identificadas durante o voo, vocês alcançam a vegetação próxima ao segundo acampamento.
+
+Thaelion agacha-se atrás de uma rocha, enquanto Ed permanece protegido entre os arbustos.
+
+Graças à tua percepção, consegues identificar:
+
+- Duas tendas camufladas.
+- Seis indivíduos visíveis, dos quais quatro portam armas.
+- Dois homens examinando uma formação rochosa com ferramentas e um pergaminho.
+- Mochilas, cordas e provisões de viagem.
+- Nenhuma carroça ou estrutura típica de uma operação de mineração.
+
+Um dos homens junto à formação rochosa fala em voz suficientemente alta para ser ouvido:
+
+— Confiram novamente as marcas. Deve ser por aqui.
+
+Thaelion aproxima a boca de teu ouvido.
+
+— Filho, pelo menos seis. E não me parecem mineiros.
+
+Até o momento, nenhum deles demonstra ter percebido a presença de vocês.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Vegetação próxima ao segundo acampamento, encosta superior do Monte Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed e Thaelion, aliados; seis desconhecidos à vista; Vaeltharion de prontidão no Salão.
+- **Linha de Missão Ativa:** Identificar os ocupantes e o objetivo da busca.
+- **Eventos Cruciais Ocorridos:** Portão principal selado e camuflado; Gruner designado Guardião interino; aproximação furtiva bem-sucedida.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Dados de Eron fornecidos pelo jogador como faces naturais. Rolagens de Thaelion e Ed executadas em Python com o hash do script conferido. Modificador de Ed (+0), dificuldade coletiva, duração e descobertas adjudicados pelo Mestre. Os demais acessos controlados devem permanecer selados; a ventilação continua operacional. A recepção pessoal da ordem por Gruner e a chegada das sentinelas ao posto ainda não foram confirmadas. Nenhum combate ou gasto de recursos.*
