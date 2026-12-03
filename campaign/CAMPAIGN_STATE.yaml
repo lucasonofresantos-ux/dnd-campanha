@@ -6750,3 +6750,7 @@ day79_construct_census:
   active: {hall: 150, workshop: 561, mine: 570, valley: 822, lance: 912, saber: 432, thoradin: 540, escort: 20, total: 4007}
   military: {sentinels: 661, fortress_guardians: 26, runic_bastions: 42, runic_artillery: 24, engineering_colossi: 24, total: 777, escort: 20}
   last_saved_turn: 1873
+
+day79_potion_storage:
+  activity: "Conciliação por local: 86 poções comuns no Saber, 24 comuns e 8 maiores na Lança, 10 comuns na bolsa de Eron. Estoque institucional 110 comuns e 8 maiores. Sem nova fabricação ou retirada nesta cena."
+  last_saved_turn: 1875

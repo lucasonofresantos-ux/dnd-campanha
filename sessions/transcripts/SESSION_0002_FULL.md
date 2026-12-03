@@ -3191,3 +3191,34 @@ O Sistema abre os registros de Khaz-Vardun e de Dun-Khazâr para conferir a prod
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1874] JOGADOR
+
+- ótimo, e do saber como estamos de porções de cura?
+
+### MESTRE — atualização
+
+O Sistema consulta o inventário de Baraz-Khaz e a última retirada para a tua Bolsa Porta-Tudo.
+
+## [1875] MESTRE
+
+— Guardião, **o Saber tem 86 poções de cura comuns disponíveis** depois da retirada dos dez frascos que estão contigo. A reserva da Lança está completa.
+
+| Local | Cura comum | Cura maior |
+|---|---:|---:|
+| Baraz-Khaz — estoque do Saber | 86 | 0 |
+| Dun-Khazâr — reserva da Lança | 24 | 8 |
+| **Total em estoque na fortaleza** | **110** | **8** |
+| Bolsa Porta-Tudo de Eron | 10 | 0 |
+
+— As dez da tua bolsa estão lançadas como transferência. Nenhuma foi consumida.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Salão dos Seis Caminhos, início da tarde do dia 79.
+- **NPCs Presentes e Relação** — Nikka e Brakka contigo. O Sistema presta contas.
+- **Linha de Missão Ativa** — Aguardar as ferraduras e levar as entregas a Três Fontes.
+- **Eventos Cruciais Ocorridos** — Estoque de cura conferido por local. Nenhuma nova retirada.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Dez poções de cura comuns na bolsa.
+
+**GitHub** — Commit confirmado na sessão 0002.

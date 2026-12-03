@@ -452,3 +452,5 @@
 - [1870–1871] Relatório do Sistema. Manto Élfico em produção, primeira jornada concluída e segunda em curso; dois artesãos, materiais equivalentes a 200 PO reservados, zero desembolso, previsão fim do dia82 condicionada à continuidade. Sem urgência comunicada. Ferraduras ainda por conferir. SESSION_0002_FULL.md.
 
 - [1872–1873] Censo narrativo Dia79: novo lote confirmado nesta cena 24 sentinelas, 4 guardiões, 4 bastiões, todos na Lança; nenhuma outra nova ativação. Total ativo 4007, militares 777 incluindo escolta. Lança 912/1200. SESSION_0002_FULL.md.
+
+- [1874–1875] Conciliação por local: 86 poções comuns no Saber, 24 comuns e 8 maiores na Lança, 10 comuns na bolsa de Eron. Estoque institucional 110 comuns e 8 maiores. Sem nova fabricação ou retirada nesta cena. SESSION_0002_FULL.md.
