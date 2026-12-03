@@ -6396,3 +6396,42 @@ O Sistema acrescenta:
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
 
 *Características da ventilação e diagnóstico adjudicados pelo Mestre nesta cena. A intenção de invasão, a identidade dos ocupantes e a ligação com Baldren ainda não foram comprovadas. Nenhuma rolagem, despesa ou ordem de mobilização; portão principal permanece aberto.*
+
+
+## [2048] JOGADOR
+
+- Sistema quais são as chances deles romperem a proteção dos sistemas de ventilação para entrar?
+
+## [2049] MESTRE
+
+— Guardião, considerando o estado operacional das proteções, a probabilidade de uma invasão bem-sucedida por esse conduto é **extremamente baixa**, caso disponham apenas de ferramentas convencionais.
+
+O Sistema amplia o corte técnico da estrutura.
+
+| Método de invasão | Risco estimado |
+|---|---|
+| Ferramentas comuns de mineração | Muito baixo |
+| Equipamentos pesados de escavação | Baixo |
+| Explosivos convencionais | Baixo para invasão, maior para danos estruturais |
+| Magia especializada | Indeterminado |
+| Artefatos anões de acesso autorizado | Depende das credenciais e permissões |
+| Sabotagem externa da ventilação | Possível, mesmo sem conseguir entrar |
+
+— As estruturas foram concebidas para impedir a entrada de criaturas e indivíduos não autorizados, preservando simultaneamente a circulação de ar. As barreiras internas encontram-se operacionais. Contudo, não posso calcular uma probabilidade exata sem conhecer os recursos dos indivíduos acampados.
+
+Ed observa a projeção.
+
+— Então o maior problema não é necessariamente conseguirem entrar, mas danificarem alguma coisa enquanto tentam.
+
+— Correto — confirma o Sistema. — Recomendo estabelecer vigilância permanente no setor interno e monitorar qualquer alteração nas condições do conduto. Dessa maneira, poderemos responder antes que uma eventual tentativa de invasão comprometa as instalações.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baraz-Khaz, Caminho do Saber, dia 80.
+- **NPCs Presentes e Relação:** Ed e Vaeltharion, aliados; Sistema operacional.
+- **Linha de Missão Ativa:** Investigar o segundo acampamento e proteger a ventilação.
+- **Eventos Cruciais Ocorridos:** Sistema avalia qualitativamente os riscos de invasão e sabotagem.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Estimativas de segurança adjudicadas para a infraestrutura fictícia da campanha, condicionadas ao diagnóstico disponível; capacidades dos ocupantes desconhecidas. Nenhuma rolagem, inspeção física ou nova ordem de mobilização. Portão principal permanece aberto.*
