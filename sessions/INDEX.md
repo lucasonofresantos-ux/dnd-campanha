@@ -550,3 +550,5 @@
 - [1970–1971] Vaeltharion aceita apoio aéreo em emergência; provisões entregues e 30 construtos em prontidão. Nenhum sinal de emergência identificado. SESSION_0002_FULL.md.
 
 - [1972–1973] Conversa sobre dragões e a furtividade de Thaelion. Vaeltharion cogita uma futura caçada com o elfo. Reconhecimento ainda em andamento. SESSION_0002_FULL.md.
+
+- [1974–1975] Eron relata episódio de caça com Thaelion e explica precauções. Vaeltharion oferece inspeção da saída principal antes de eventual socorro. Nenhum sinal de emergência. SESSION_0002_FULL.md.
