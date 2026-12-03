@@ -5914,3 +5914,31 @@ Borgan observa vocês.
 
 *Rolagem executada em Python, com hash do script conferido. CD 16, vantagem pelo auxílio de Ed e quinze minutos de análise adjudicados. O desenho é esquemático, não uma planta medida. Autoria das alterações desconhecida; cartas ainda não examinadas, mapa não recolhido.*
 
+
+
+## [2028] JOGADOR
+
+- ele cogito uma equipe mais para o topo do Veyra?
+
+## [2029] MESTRE
+
+Borgan pensa por alguns instantes, olhando na direção do Monte Veyra.
+
+— Comigo, não. Baldren pediu que concentrássemos os trabalhos nesta encosta. Se contratou outra equipe para explorar as partes mais altas do Veyra, não me comunicou.
+
+Ed volta a observar o pergaminho, acompanhando com o dedo o traçado da antiga estrada.
+
+— Eron, se Baldren possui outros mapas dessa mesma origem, talvez conheça outras estruturas antigas além deste armazém.
+
+Borgan retira as duas cartas da pasta e as coloca ao lado do mapa.
+
+— Estas são todas as instruções escritas que recebi dele. Talvez encontrem alguma informação que me passou despercebida.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Antigo armazém mineral, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed e Thaelion, aliados; Borgan, amistoso; Garrick e trabalhadores.
+- **Linha de Missão Ativa:** Investigar Baldren e as estruturas antigas do Veyra.
+- **Eventos Cruciais Ocorridos:** Borgan desconhece outra equipe no topo; duas cartas disponíveis para exame.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns e 400 PO do caixa territorial transportado.
+
+*Depoimento e reações adjudicados pelo Mestre. A existência de outras equipes não foi confirmada. Nenhuma rolagem ou mudança de recursos.*
