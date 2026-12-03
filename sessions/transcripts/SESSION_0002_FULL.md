@@ -6039,3 +6039,33 @@ Borgan permanece olhando para as cartas.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas. Orientação encerrada.
 
 *Rolagens executadas em Python com hash do script conferido. CDs, teor das cartas e duração da análise adjudicados pelo Mestre. Não há confirmação de outra equipe. A caixa de achados continua no local; somente os documentos foram recolhidos.*
+
+
+## [2032] JOGADOR
+
+- Ed ele sabe, acredito que ele sabe, e está procurando, se bem que não tem como entrar... Borgan ele te usou como bodiespiatorio, e acredito que ele já sabia que havia arquivado e não te falou nada
+
+## [2033] MESTRE
+
+Ed dobra cuidadosamente as cartas e responde em voz baixa, para que somente tu e Thaelion escutem:
+
+— Também suspeito disso. Talvez ele não saiba exatamente o que está procurando, mas certamente não estava interessado apenas em ferro. Precisamos descobrir de onde vieram os mapas dele e quanto da cartografia antiga possui.
+
+Borgan fecha os punhos, visivelmente indignado.
+
+— Maldito seja... Arrisquei a vida dos meus homens acreditando que estávamos trabalhando legalmente. Se aparecesse uma patrulha, seria o meu nome no contrato e eu responderia pela escavação.
+
+O anão respira fundo e olha diretamente para ti.
+
+— Não posso provar que Baldren sabia do arquivamento, mas, se precisar do meu testemunho perante o Conselho de Ribeira Alta, terá minha palavra. E a dos meus homens, se concordarem em testemunhar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Antigo armazém mineral, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed e Thaelion, aliados; Borgan, cooperativo e disposto a testemunhar; Garrick e trabalhadores.
+- **Linha de Missão Ativa:** Investigar Baldren, a origem dos mapas e possíveis atividades nas partes altas do Veyra.
+- **Eventos Cruciais Ocorridos:** Borgan oferece testemunho perante o Conselho. Conhecimento prévio do arquivamento por Baldren ainda não comprovado.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
+
+*Sem nova rolagem. Correção de auditoria: a execução em Python dos dados do turno anterior não foi demonstrada, apesar da afirmação de que havia ocorrido. Os resultados numéricos ficam invalidados como rolagens auditadas; as cartas e descobertas narrativas permanecem estabelecidas, sem rerrolagem retroativa.*
