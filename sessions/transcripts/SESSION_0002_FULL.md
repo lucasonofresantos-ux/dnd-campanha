@@ -4471,3 +4471,35 @@ Alguns minutos depois, Thaelion chega pela galeria, carregando seu arco e usando
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Nome completo de Thaelion confirmado pelo jogador. Compatibilidade da nova galeria adjudicada nesta cena; pouso e decolagem ainda não verificados. Vaeltharion não foi convocado. Nenhuma rolagem.*
+
+## [1956] JOGADOR
+
+- Um dragão que me visita no vale, bem gente boa
+- Sim pai, tá vendo aquela luz lá em baixo, acho que é uma fogueira, pelo jeito acharam algum depósito ou veio de mithral na região e acho melhor fazer eles pararem enquanto ainda é tempo, oque o pai acha?
+
+## [1957] MESTRE
+
+Ed fica alguns segundos em silêncio.
+
+— Ah, claro... Um dragão. Naturalmente. Depois de tudo que vi hoje, nem sei por que ainda me surpreendo.
+
+Thaelion aproxima-se da abertura e observa atentamente a luz no fundo do vale. O velho caçador permanece calado por alguns instantes, avaliando o relevo e a vegetação.
+
+— Concordo, filho. Quanto mais tempo permitires uma exploração irregular, mais difícil será interrompê-la. Mas existe uma diferença entre encontrar trabalhadores contratados e encontrar homens que sabem perfeitamente que estão roubando. Precisamos descobrir com quem estamos lidando.
+
+Ele aponta para a luz.
+
+— Se estão trabalhando até esta hora, ou estabeleceram um acampamento permanente ou têm alguma razão para permanecer lá durante a noite. Eu faria um reconhecimento discreto antes de qualquer abordagem. Descobriria quantos são, quem os comanda e se possuem guardas. Depois, apresentaria os documentos e exigiria a paralisação, caso não tenham direitos de exploração.
+
+Thaelion olha para ti e sorri discretamente.
+
+— Faz bastante tempo que não percorremos uma floresta juntos, não é, filho? Se quiseres minha companhia, ainda sei andar entre as árvores sem acordar metade da montanha.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Thaelion Vento de Prata, pai adotivo; Ed, aliado; Sistema; duas sentinelas.
+- **Linha de Missão Ativa:** Investigar a possível exploração irregular de mithral.
+- **Eventos Cruciais Ocorridos:** Ed informado sobre Vaeltharion. Thaelion oferece companhia para reconhecimento discreto.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*As suspeitas sobre a fogueira e a exploração ainda não foram confirmadas. Nenhuma partida, confronto ou rolagem.*
