@@ -518,3 +518,5 @@
 - [1938–1939] Eron entrega títulos para cópia no Saber e recebe originais de volta. Hipóteses sobre mithral em depósito e Três Fontes como ponto de apoio a Thoradin não confirmadas. SESSION_0002_FULL.md.
 
 - [1940–1941] Eron consulta logística histórica do Salão, não de Thoradin. Sistema identifica portão principal, estrada e postos de apoio; possível ligação com Três Fontes não confirmada. Visita interna oferecida, nenhuma abertura. SESSION_0002_FULL.md.
+
+- [1942–1943] Eron cogita recuperar estrada histórica com construtores e colossos. Sistema confirma 24 colossos ativos; prazo não confirmado. Ed propõe visitar portão principal. SESSION_0002_FULL.md.
