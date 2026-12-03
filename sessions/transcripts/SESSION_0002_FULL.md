@@ -3595,3 +3595,28 @@ Lina ri enquanto se senta do outro lado da mesa.
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 **GitHub:** transcrição, estado, índice e auditoria da cura registrados; commits confirmados.
+
+## [1904] JOGADOR
+
+- Já fui, investigador, fui guarda, caço e ainda sou artesão, então faço um pouco de tudo
+
+## [1905] MESTRE
+
+— Então é por isso que o senhor sabe fazer tanta coisa! — exclama o menino mais velho. — Quando eu crescer, quero aprender a caçar também.
+
+— Primeiro aprenda a arrumar sua própria cama — responde Lina, arrancando uma risada do irmão mais novo.
+
+Ela toma um gole de chá e observa a própria mão, ainda admirada com a recuperação.
+
+— Deve ter conhecido muitos lugares durante suas viagens, senhor Eron. Pretende ficar por aqui ou Três Fontes é apenas mais uma parada no seu caminho?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Casa de Lina, Três Fontes, fim da tarde do dia 79.
+- NPCs Presentes e Relação: Lina e seus dois filhos, amistosos.
+- Linha de Missão Ativa: Visita a Lina; encontro com Ed na estalagem.
+- Eventos Cruciais Ocorridos: Eron contou sobre suas profissões.
+- Condições do Jogador: 39/39 PV, CA 17, 2/2 espaços de magia, 9 poções comuns.
+
+**Auditoria:** as três rolagens anteriores da poção não foram efetivamente executadas. A execução agora verificada do script original produziu 2d4+2 → [1, 4] → 1 + 4 + 2 = 7 PV, ambos mantidos. Os resultados anteriores são inválidos; Lina continua recuperada e nenhuma poção adicional foi usada.
+
+**GitHub:** transcrição, estado, índice e correção do registro de dados com commits confirmados.
