@@ -7131,3 +7131,14 @@ day80_thaelion_dragon_stealth_conversation:
   long_rest_completed: false
   last_saved_turn: 1995
   transcription_commit: "05c8ae47ef2f2304602459180bf4e9dc75dce433"
+
+
+day80_ed_joins_breakfast:
+  activity: "Eron aceita interesse em competição futura e decide comer e aguardar Ed. Eron e Thaelion concluem café. Sistema encaminha carne das reservas para Vaeltharion, quantidade e consumo não confirmados. Após cerca de uma hora, Ed chega ao refeitório, banhado, com roupas limpas e bolsa de documentos; declara portar títulos dos dois condados, plantas do perímetro e material de campo, pergunta sobre partida após café. Thaelion recomenda que Ed coma. Horário relativo e acontecimentos adjudicados pelo Mestre. Nenhuma partida, rolagem, combate ou despesa em moedas; descanso longo de Eron incompleto, 30 militares em prontidão, portão aberto."
+  scene: "Refeitório do Salão dos Seis Caminhos, início da manhã do Dia80"
+  main_gate_open: true
+  long_rest_completed: false
+  ed_present: true
+  dragon_food_dispatched: true
+  last_saved_turn: 1997
+  transcription_commit: "4b03246098f22f079e877f3d729904fb5e5a7655"
