@@ -3424,3 +3424,24 @@ Ela apoia os braços no balcão.
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 10 poções de cura comuns e provisões para Lina por 30 dias.
 
 **GitHub:** transcrição da sessão 0002 com commit confirmado.
+
+## [1892] JOGADOR
+
+- Tenho, tenho sim e onde mesmo fica a casa dela?
+
+## [1893] MESTRE
+
+— Na última casa antes da ponte do moinho, aquela com um lençol azul servindo de cortina. Não tem como errar.
+
+Olma sorri e empurra o embrulho com a atadura na tua direção.
+
+— Vai ficar feliz em te ver. Se a poção funcionar, amanhã mesmo eu passo lá para examinar a mão dela. E, pelos deuses, Eron, obrigado por ajudar. Aquela mulher trabalha duro para sustentar os dois meninos.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Casa das Ervas, Três Fontes, fim da tarde do dia 79.
+- NPCs Presentes e Relação: Olma, boticária amiga.
+- Linha de Missão Ativa: Visitar Lina e encontrar Ed na estalagem.
+- Eventos Cruciais Ocorridos: Endereço de Lina confirmado. Atadura oferecida, ainda no balcão.
+- Condições do Jogador: 39/39 PV, CA 17, 2/2 espaços de magia, 10 poções de cura e provisões para Lina e seus filhos por 30 dias.
+
+**GitHub:** transcrição, estado e índice atualizados; commits confirmados.
