@@ -3881,3 +3881,32 @@ Ele ergue a caneca.
 **Registro:** nenhuma rolagem nesta cena. As antigas correções numéricas da poção de Lina não tiveram execução demonstrada, inclusive a última. O resultado numérico fica sem validação; preservo a recuperação narrativa e a dose já consumida, sem rerrolagem retroativa.
 
 **GitHub:** transcrição, estado, índice, cronologia e retificação do registro de dados com commits confirmados.
+
+## [1922] JOGADOR
+
+- Vamos para o Veyra hoje e saímos de lá amanhã, prometi que ia te apresentar
+
+## [1923] MESTRE
+
+Ed abre um sorriso.
+
+— Então finalmente vou descobrir o que tanto mistério esconde naquela montanha? Vamos, meu amigo. Confesso que estou curioso desde que começamos a demarcação.
+
+Ele reúne os mapas necessários para amanhã e orienta os quatro auxiliares a continuarem o levantamento normalmente durante sua ausência. Depois de buscar sua montaria, acompanha-te pela estrada do Veyra.
+
+Quase três horas depois, sob a luz das estrelas, vocês chegam ao sopé da montanha. O povoado está distante, e o silêncio da mata é interrompido pelo murmúrio do córrego. Ed reconhece alguns dos pontos de referência utilizados na demarcação.
+
+— Conheço esse trecho, Eron. Mas nunca encontrei nada de extraordinário por aqui.
+
+Ele olha para a encosta rochosa e depois para ti.
+
+— Afinal, o que tu encontrou nessa montanha?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Sopé do Monte Veyra, noite do dia 79.
+- NPCs Presentes e Relação: Ed, cartógrafo e amigo de confiança.
+- Linha de Missão Ativa: Apresentar Thûn-Khazad a Ed e investigar a pedreira amanhã.
+- Eventos Cruciais Ocorridos: Ed acompanhou Eron ao Veyra; auxiliares orientados a continuar o levantamento. Entrada do Salão ainda fechada.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns. Breu presente.
+
+**GitHub:** transcrição, estado, índice e cronologia atualizados; commits confirmados. Nenhuma rolagem nesta cena.
