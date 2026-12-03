@@ -6947,3 +6947,10 @@ day79_possible_resistance_and_silver_wind:
   activity: "Eron pondera resistência de possíveis exploradores sem licença e pergunta pelo Vento de Prata. Ed recomenda verificar localização, número e eventual resistência antes de abordagem; extração ilegal, mithral e homens armados não confirmados. Sistema não identifica designação Vento de Prata nos registros consultados e pergunta se Eron se refere a Vaeltharion, cuja última presença confirmada foi no Vale dia76; localização atual não verificada. Nenhuma convocação, consulta nova de sensores do Vale, deslocamento, abertura adicional, gasto ou rolagem. Portão principal permanece aberto."
   main_gate_open: true
   last_saved_turn: 1953
+
+
+day79_thaelion_and_dragon_clearance:
+  activity: "Eron esclarece que Vento de Prata é seu pai adotivo Thaelion Vento de Prata e solicita sua presença. Sistema localiza Thaelion nos aposentos familiares, encaminha solicitação; alguns minutos depois elfo chega à câmara do portão com arco e manto, cumprimenta Ed e pergunta o motivo. Sistema reafirma dimensões canônicas do dia50: Caminhos 8x9m, Salão 40m diâmetro e 15m altura, entrada da Lança 12x10m; portão principal 12x9m. Compatibilidade de galeria até portão para Vaeltharion com asas recolhidas adjudicada nesta cena; plataforma externa para pouso/decolagem não verificada. Ed pergunta quem é Vaeltharion. Dragão não convocado, presença atual desconhecida. Portão continua aberto, sensores ativos; nenhuma partida, despesa, combate ou rolagem."
+  thaelion_full_name: "Thaelion Vento de Prata"
+  main_gate_open: true
+  last_saved_turn: 1955
