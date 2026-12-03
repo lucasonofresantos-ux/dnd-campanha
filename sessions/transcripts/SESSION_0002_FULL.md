@@ -4162,3 +4162,36 @@ Ed aproxima seu mapa da projeção.
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 **GitHub:** commits confirmados da transcrição, estado, índice e cronologia. Infraestrutura histórica introduzida pelo Mestre nesta cena, sem rolagem.
+
+## [1938] JOGADOR
+
+- estou achando que nesse depósito tinha guardado minério de mithral, e pelo jeito está dentro das terras, e posso estar enganado mas onde é o três fontes acho que era um ponto de apoio para o porto
+- Sistema aqui os títulos mantenha uma cópia em arquivo por favor
+- Cara tem muito trabalho
+
+## [1939] MESTRE
+
+Ed cruza os braços, observando a carta mineral.
+
+— Faz sentido. Se aquela pedreira servia para extrair pedra ornamental, o mithral encontrado pode ter vindo de uma carga armazenada, e não necessariamente de um veio mineral. Precisamos descobrir o que aqueles homens estão desenterrando.
+
+O Sistema recebe os dois títulos de aquisição, registra cópias no arquivo do Guardião e devolve os originais.
+
+— Documentação arquivada. Domínio territorial registrado: 4.500 hectares, distribuídos entre as duas jurisdições atuais, respeitados os direitos anteriormente constituídos. Quanto à hipótese sobre Três Fontes, posso comparar as referências geográficas do povoado com os antigos registros logísticos de Thoradin. Ainda não possuo elementos suficientes para confirmar essa ligação.
+
+Ed passa a mão pelo rosto e começa a rir.
+
+— Muito trabalho? Tu comprou uma serra, herdou uma cidade anã, tem um porto, quer construir uma estrada entre dois condados e agora descobrimos um antigo depósito mineral! E eu achando que tinha sido contratado apenas para medir umas terras!
+
+Ele contempla novamente os mapas.
+
+— Mas vou te dizer uma coisa, Eron: nunca tive um trabalho tão interessante em toda a minha vida.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baraz-Khaz, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, cartógrafo aliado; Sistema.
+- **Linha de Missão Ativa:** Investigar a pedreira, o depósito histórico e a possível ligação de Três Fontes com Thoradin.
+- **Eventos Cruciais Ocorridos:** Cópias dos dois títulos arquivadas no Saber; originais devolvidos. Hipóteses sobre mithral armazenado e o antigo ponto de apoio portuário ainda não confirmadas.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+**GitHub:** commits confirmados da transcrição, estado, índice e cronologia. Nenhuma rolagem nesta cena.
