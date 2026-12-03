@@ -4756,3 +4756,33 @@ Ed toma mais um gole de cerveja.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Conversas entre Thaelion e Vaeltharion estabelecidas pelo Mestre nesta cena. Decolagem pela saída principal ainda depende de avaliação do espaço exterior. Nenhum sinal de emergência, voo ou nova rolagem.*
+
+## [1972] JOGADOR
+
+- E um exército se sentinelas e outros militares, a uns minutos, KKKKKKKKKKKK, e sim o dragão me conhece bem, e ele é bem gente boa, não acredite em todas as lendas elas contam só um lado da história
+- Ah e ele vai conseguir se aproximar sem ser visto acredite, se já não fez, o lazarento sabe ser sorrateiro, o homem sabe caçar e muito
+
+## [1973] MESTRE
+
+Ed ri, balançando a cabeça.
+
+— Vou lembrar disso quando ouvir outra história sobre dragões. Talvez o problema seja que normalmente as histórias são contadas por aqueles que foram lá roubar o tesouro deles.
+
+A voz de Vaeltharion volta a ressoar pelo Sistema:
+
+— Estás começando a despertar minha curiosidade, Eron. Talvez devesse convidar teu pai para uma caçada. Seria interessante comparar nossas habilidades. Naturalmente, sem utilizar o voo.
+
+Ed começa a rir ainda mais.
+
+— Um dragão e um elfo disputando quem consegue caçar sem ser percebido. Eu pagaria para assistir!
+
+O Sistema permanece em silêncio quanto ao alerta exterior. Até o momento, nenhum sinal de emergência foi comunicado.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; Vaeltharion no Vale; Thaelion em reconhecimento.
+- **Linha de Missão Ativa:** Aguardar o relatório de Thaelion.
+- **Eventos Cruciais Ocorridos:** Vaeltharion manifesta interesse em uma futura caçada com Thaelion. Trinta construtos permanecem em prontidão.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Nenhuma competição agendada ou rolagem realizada. O reconhecimento continua sem resultado confirmado.*
