@@ -4293,3 +4293,42 @@ Ed olha para ti, aguardando tua decisão.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Dimensões e características do portão estabelecidas pelo Mestre nesta cena. Nenhuma abertura, mobilização de trabalhadores ou rolagem realizada.*
+
+## [1946] JOGADOR
+
+- Análise os sensores externos se tem alguém próximo se não tiver abra querk ver oque tem do outro lado
+
+## [1947] MESTRE
+
+— Analisando os sensores exteriores, Guardião.
+
+Durante alguns segundos, as runas junto ao portão piscam.
+
+— Nenhuma presença humanoide detectada nas imediações cobertas pelos sensores. Identificada atividade de pequenos animais na vegetação. Iniciando abertura.
+
+As sentinelas afastam-se. Um ruído grave percorre a estrutura enquanto os enormes mecanismos recolhem as travas. As duas folhas do portão deslizam lentamente para as laterais. Uma corrente de ar frio, carregada de umidade e cheiro de pinheiros, invade a galeria.
+
+Do outro lado, sob a luz das estrelas, vocês conseguem distinguir:
+
+- Uma ampla plataforma de pedra, parcialmente coberta por terra e vegetação.
+- Dois antigos muros de contenção acompanhando a encosta.
+- Uma estrada de aproximadamente oito metros de largura junto à saída, desaparecendo entre as árvores.
+- Canaletas de drenagem escavadas na própria rocha, algumas obstruídas por raízes e sedimentos.
+- Uma pequena construção de pedra parcialmente desmoronada, aparentemente associada ao antigo acesso.
+
+Ed aproxima-se da soleira, sem atravessá-la, e observa o terreno.
+
+— Caralho, Eron... Olha a largura dessa estrada! Amanhã, com a luz do dia, conseguimos avaliar melhor. Mas só essas contenções já representam uma quantidade absurda de trabalho.
+
+— Portão aberto, Guardião. Sensores exteriores permanecem ativos — informa o Sistema.
+
+Vocês estão diante da antiga saída principal, com a floresta do Veyra à frente e o silêncio da noite interrompido apenas pelo vento entre as árvores.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Soleira interna do portão principal, Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; duas sentinelas.
+- **Linha de Missão Ativa:** Reconhecer a antiga infraestrutura viária do Veyra.
+- **Eventos Cruciais Ocorridos:** Sensores consultados; nenhuma presença humanoide detectada na cobertura. Portão principal aberto sob autorização. Estrada e estruturas antigas avistadas.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*O portão está aberto e o acesso não está oculto enquanto aberto. Características exteriores adjudicadas nesta cena; nenhuma vistoria estrutural, medição de campo ou rolagem realizada.*
