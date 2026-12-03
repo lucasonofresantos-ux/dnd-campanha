@@ -5477,3 +5477,48 @@ Ele cruza os braços.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
 
 *Documentos apresentados e reações dos NPCs adjudicados pelo Mestre, coerentes com o registro anterior do requerimento de Baldren. A execução formal do arquivamento ainda não foi conferida. Nenhuma rolagem.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2010] JOGADOR
+
+- Quanto é que precisa Borgan? E me diga oque encontrou
+
+## [2011] MESTRE
+
+Borgan parece surpreso com tua pergunta. Retira um pequeno caderno de contas do bolso e começa a conferir os valores.
+
+— Para encerrar os trabalhos, pagar meus homens e retornar a Ribeira Alta sem prejuízo, preciso de 85 peças de ouro. Baldren adiantou parte do pagamento, mas ainda me deve bastante.
+
+| Despesas pendentes | Valor |
+|---|---:|
+| Salários dos trabalhadores | 36 PO |
+| Pagamento da segurança | 12 PO |
+| Ferramentas e materiais | 22 PO |
+| Transporte e provisões | 15 PO |
+| **Total** | **85 PO** |
+
+— Mas essa dívida é de Baldren, senhor River, não sua.
+
+Borgan guarda o caderno e aponta para a escavação.
+
+— Quanto ao que encontramos, há minério de ferro, algumas ocorrências de cobre e uma antiga galeria escavada na rocha. Inicialmente pensamos que fosse uma mina abandonada, mas encontramos blocos de pedra trabalhada e vestígios de uma estrutura construída.
+
+Ele chama um dos trabalhadores.
+
+— Traga aquela amostra prateada que encontramos entre os escombros.
+
+O trabalhador retorna com um fragmento de rocha escura contendo pequenas inclusões metálicas prateadas.
+
+— Isto não parece prata comum. Uma das amostras semelhantes já foi levada por um carroceiro chamado Ruivo. Ainda não conseguimos determinar de onde veio o material. Encontramos os fragmentos entre o entulho, não em um veio mineral.
+
+Ed aproxima-se para observar a amostra e depois olha silenciosamente para ti.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Acampamento de prospecção, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed, aliado; Borgan, cooperativo; Garrick e trabalhadores; Thaelion na vegetação.
+- **Linha de Missão Ativa:** Encerrar a prospecção irregular e investigar a antiga galeria.
+- **Eventos Cruciais Ocorridos:** Borgan declara despesas pendentes de 85 PO e apresenta uma amostra metálica ainda não identificada.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
+
+*Valores e descobertas relatadas por Borgan adjudicados pelo Mestre. Nenhum pagamento, transferência da amostra ou teste de identificação realizado.*
