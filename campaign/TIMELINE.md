@@ -1431,3 +1431,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79, noite. Eron apresenta a herança adotiva do Guardião e relata natureza extraordinária das passagens a Ed, que reafirma sigilo e o acompanha ao refeitório. Nenhuma rolagem, despesa ou consumo registrado.
 
 - Dia79, noite. Eron e Ed bebem no Salão, visitam Barak-Zirak; Ed observa céu com posições de constelações distintas, sem localização exata. Chegam a Baraz-Khaz, Sistema cumprimenta Guardião. Mapas antigos ainda não consultados. Sem rolagem ou gasto monetário.
+
+- Dia79, noite. Eron solicita cartografia histórica do Veyra ao Saber. Sistema apresenta quatro conjuntos anteriores ao selamento: topografia regional, planta da montanha, geologia/mineralogia e ligações dos Caminhos. Ed cogita compatibilização com levantamento atual e identificação da pedreira; nenhuma verificação, cópia ou conclusão ainda.
