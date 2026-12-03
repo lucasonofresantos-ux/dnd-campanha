@@ -4578,3 +4578,41 @@ Ed dobra o mapa.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Composição do destacamento definida pelo Mestre a partir das unidades existentes. Portão permanece aberto; nenhum combate, disparo ou rolagem.*
+
+## [1962] JOGADOR
+
+- Pai a quanto tempo tu não erra uma flecha se quer?
+- Sim ed mas antes... Pai acha que consegue descer fazer um levantamento de quantos são e se estão armados? E se tem chance de resistência? Se der merda acenda uma fogueira ou faça uma luz com a lanterna para cá e eu desço isso aqui bem rápido com minha escolta, acha que consegue?
+
+## [1963] MESTRE
+
+Thaelion dá uma risada e bate de leve na aljava.
+
+— A última flecha que errei? Há algumas semanas, caçando um corço. O vento mudou. Nem mesmo teu velho pai é infalível, filho.
+
+Ele observa novamente a luz distante, ajusta as correias do equipamento e responde:
+
+— Consigo, sim. Vou descer sozinho esta noite, observar o acampamento, contar os homens, identificar suas armas e verificar se possuem vigias. Também tentarei descobrir o que estão extraindo, sem me envolver em combate.
+
+— Se houver problemas e eu não conseguir retornar discretamente, farei três sinais consecutivos com a lanterna na direção do portão. Mas lembra-te de que estarás a alguns quilômetros de distância. Não contarei com uma chegada imediata dos reforços.
+
+Ed parece um pouco preocupado, mas concorda.
+
+— Assim, amanhã poderemos ir preparados, sabendo exatamente o que nos espera.
+
+Nesse momento, chegam as quatro sentinelas e as quatro unidades de Artilharia Rúnica designadas pelo Sistema. Elas assumem posição no interior da câmara.
+
+Thaelion verifica o arco, as lâminas e a lanterna.
+
+— Vou aproveitar a escuridão. Se o terreno permitir, estarei de volta antes do amanhecer. Não te preocupes, filho. Não pretendo enfrentar ninguém sozinho.
+
+O elfo atravessa o portão e começa a descer pela antiga estrada, desaparecendo gradualmente entre os pinheiros.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; seis sentinelas e quatro unidades de Artilharia Rúnica. Thaelion em reconhecimento.
+- **Linha de Missão Ativa:** Reconhecimento noturno da possível pedreira; abordagem prevista para o dia 80.
+- **Eventos Cruciais Ocorridos:** Thaelion parte sozinho. Sinal de emergência combinado: três lampejos consecutivos. Destacamento completo presente.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Interpretei o pedido como reconhecimento ainda nesta noite, antes da expedição de amanhã. O resultado da missão e os testes de Thaelion ainda não foram resolvidos. Portão aberto; nenhuma rolagem nesta cena.*
