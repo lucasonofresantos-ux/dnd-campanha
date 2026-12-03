@@ -1413,3 +1413,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79, fim da tarde. Lina serve chá e pão a Eron, pede ajuda aos filhos para guardar os mantimentos e pretende retornar ao trabalho. Filho mais novo pergunta se Eron é cavaleiro. Correção da rolagem da cura: [4,2]+2=8, mesmo total; entrada anterior sem execução invalidada.
 
 - Dia79, fim da tarde. Eron recomenda que os filhos de Lina aprendam a ler e escrever; ela manifesta interesse em ensino acessível. Correção auditada da poção já consumida: 2d4+2 [4,3]=9, única execução demonstrada, substitui seis resultados anteriores inválidos. Recuperação e inventário preservados.
+
+- Dia79, anoitecer. Eron inclui escola nos projetos futuros, despede-se de Lina após entrega de ajuda e chega à estalagem de Alda, onde encontra Ed e seus quatro auxiliares. Auditoria real da dose já consumida: [3,4]+2=9, substitui sete registros sem execução.
