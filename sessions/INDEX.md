@@ -554,3 +554,5 @@
 - [1974–1975] Eron relata episódio de caça com Thaelion e explica precauções. Vaeltharion oferece inspeção da saída principal antes de eventual socorro. Nenhum sinal de emergência. SESSION_0002_FULL.md.
 
 - [1976–1977] Eron autoriza inspeção do portão; Vaeltharion chega ao Salão e conhece Ed. Inspeção ainda pendente. SESSION_0002_FULL.md.
+
+- [1978–1979] Eron, Ed e Vaeltharion visitam saída principal; dragão atravessa portão e considera possível decolagem e pouso emergenciais. Nenhum voo de teste ou sinal de emergência. SESSION_0002_FULL.md.
