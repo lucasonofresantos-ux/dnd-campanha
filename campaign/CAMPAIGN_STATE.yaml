@@ -7214,3 +7214,17 @@ day80_camp_titles_and_baldren:
   reserve_dispatched: false
   last_saved_turn: 2007
   transcription_commit: "38c0f3007ef98eac9bb85d769702bdad32918027"
+
+
+day80_camp_document_review:
+  activity: "Eron explica cadeia de aquisição dos dois condados e pede exame documental por Ed. Garrick traz pasta e comunica paralisação efetiva. Borgan entrega três documentos para conferência: comprovante de requerimento Dia47 de Baldren Ferraz, contrato Baldren/Borgan e planta de prospecção de ferro de 60ha. Ed identifica ausência de autorização definitiva e concessão de lavra nos documentos apresentados, distingue protocolo de deferimento e recorda ordem de arquivamento do Conselho. Borgan afirma ter recebido garantia de regularidade de Baldren, mantém suspensão e manifesta preocupação com salários e despesas, solicita decisão de Eron. Documentos e reações adjudicados pelo Mestre, sem verificar formalmente execução do arquivamento ou eventual outro título, sem determinar fraude ou responsabilidade definitiva. Concessão preexistente de 90ha permanece distinta e sem vínculo confirmado. Nenhuma rolagem, combate, sinal, reforço ou alteração de recursos."
+  scene: "Acampamento de prospecção na Serra do Veyra, manhã do Dia80"
+  main_gate_open: true
+  long_rest_completed: false
+  documents_reviewed: ["protocolo de requerimento Dia47", "contrato Baldren/Borgan", "planta 60ha"]
+  definitive_authorization_presented: false
+  mining_concession_presented: false
+  temporary_suspension_confirmed: true
+  reserve_dispatched: false
+  last_saved_turn: 2009
+  transcription_commit: "96612ede251a7c980d169ad95a998d9ee683500c"
