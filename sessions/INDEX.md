@@ -594,3 +594,5 @@
 - [2056–2057] Gruner designado interino; fechamento do portão; Eron, Ed e Thaelion chegam furtivamente ao segundo acampamento. Seis indivíduos visíveis. SESSION_0002_FULL.md.
 
 - [2058–2059] Thaelion sugere abordagem diplomática sob observação; auditoria dos testes NPC do turno2057. SESSION_0002_FULL.md.
+
+- [2060–2061] Eron e Ed aproximam-se pela trilha, Thaelion oculto; primeiro contato verbal com desconhecidos. SESSION_0002_FULL.md.
