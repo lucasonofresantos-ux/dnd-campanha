@@ -4932,3 +4932,55 @@ Até o momento, nenhum sinal de emergência foi identificado.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Equipe e condições locais adjudicadas pelo Mestre. Não detectar sangue a essa distância não confirma a segurança de Thaelion. Limpeza ainda em andamento, portão aberto; nenhuma rolagem.*
+
+## [1982] JOGADOR
+
+- Ed acredite, o trabalho que tive foi para ativar, depois disso andou praticamente sozinho, eles sempre fazem um ótimo serviço, não falo sempre para eles para não parecer um disco arranhado e não sei se gostam ou não do elogio, mas são magníficos no que fazem
+- Sim meu amigo, pode ficar e se importa se eu ficar aqui só seu lado? E conhece estas estrelas ou nunca chegou a vir para cá? Queria ter uma noção de distância daqui ao vale
+
+## [1983] MESTRE
+
+Ed observa os construtores enquanto um deles sustenta um tronco e outro trabalha cuidadosamente junto à base.
+
+— Percebi, Eron. Eles não precisam que alguém fique corrigindo o serviço a cada instante.
+
+O Sistema responde:
+
+— Guardião, seus elogios são registrados como confirmação de desempenho satisfatório. A repetição não prejudica nossas operações.
+
+Vaeltharion acomoda-se sobre a plataforma e estende uma das patas dianteiras, deixando espaço junto ao seu flanco.
+
+— Claro que podes ficar ao meu lado, meu amigo. Tua companhia é sempre bem-vinda.
+
+O dragão ergue a cabeça para observar o céu e permanece alguns instantes examinando as constelações.
+
+— Nunca estive especificamente no Monte Veyra, mas reconheço este céu. Já percorri regiões com posições estelares semelhantes. Estamos consideravelmente mais ao norte do que Barak-Zirak.
+
+Ed imediatamente retira seu caderno e a bússola.
+
+— Consegue estimar quanto?
+
+— Pela diferença de altura das estrelas de referência, diria que estamos separados por aproximadamente vinte a trinta graus de latitude.
+
+| Referência | Estimativa preliminar |
+|---|---:|
+| Separação norte-sul | 2.200 a 3.300 km |
+| Distância leste-oeste | Indeterminada |
+| Distância pelo Caminho | 50 metros |
+
+— A distância real poderá ser consideravelmente maior, dependendo de nossa posição longitudinal. Precisaríamos observar o céu nos dois lugares e estabelecer referências comuns.
+
+Ed olha para ti, entusiasmado.
+
+— Eron, com o auxílio dele e os arquivos do Saber, talvez consigamos elaborar um mapa geográfico mostrando onde realmente estão os seis territórios!
+
+Vaeltharion recolhe as asas e volta a observar a luz distante, permanecendo ao teu lado.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Plataforma do portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed e Vaeltharion, aliados; Sistema; construtos. Thaelion em reconhecimento externo.
+- **Linha de Missão Ativa:** Aguardar Thaelion e localizar geograficamente os Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Vaeltharion estima que Veyra esteja entre 20° e 30° de latitude ao norte do Vale. Limpeza da plataforma continua.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Estimativa astronômica introduzida pelo Mestre, adotando aproximadamente 111 km por grau de latitude. Não é uma medição confirmada nem determina a distância total. Nenhum sinal de emergência comunicado ou rolagem nesta cena.*
