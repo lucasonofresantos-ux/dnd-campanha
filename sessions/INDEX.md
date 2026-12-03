@@ -522,3 +522,5 @@
 - [1942–1943] Eron cogita recuperar estrada histórica com construtores e colossos. Sistema confirma 24 colossos ativos; prazo não confirmado. Ed propõe visitar portão principal. SESSION_0002_FULL.md.
 
 - [1944–1945] Eron e Ed visitam câmara interna do portão principal; abertura aproximada 12x9m. Selamento e camuflagem ativos; nenhuma abertura ou obra. SESSION_0002_FULL.md.
+
+- [1946–1947] Sensores sem humanoides detectados na cobertura; Eron autoriza abertura condicional, Sistema abre portão principal. Estrada histórica, plataforma, contenções, drenagem e ruína avistadas da soleira. Acesso aberto; sensores ativos. SESSION_0002_FULL.md.
