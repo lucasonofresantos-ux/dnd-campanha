@@ -4786,3 +4786,37 @@ O Sistema permanece em silêncio quanto ao alerta exterior. Até o momento, nenh
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Nenhuma competição agendada ou rolagem realizada. O reconhecimento continua sem resultado confirmado.*
+
+## [1974] JOGADOR
+
+- Acho melhor usar suas asas se não ele ganha, e falo por experiência, não voo, e sai uma vez atrás de uma caça um dia na frente dele, ele me achou, me seguiu o caminho todo e quando eu estava para soltar a flecha ele disparou por cima do meu ombro e eu só percebi quando a flecha dele passou a um palmo da minha cabeça
+- Ed aqui tem um elfo que consegue abater um pelotão sem ser visto, um ferreiro que se tiver um martelo de guerra e uma armadura de placas um escudo ninguém derruba e eu que não sou de jogar fora, e também um dragão e um exército praticamente de prontidão, minha preocupação com meu pai é por precaução que acho difícil descobrirem ele
+
+## [1975] MESTRE
+
+Vaeltharion solta uma gargalhada profunda, transmitida pelo Sistema.
+
+— Um dia inteiro de vantagem, e mesmo assim ele conseguiu seguir-te sem ser percebido? Confesso que estou começando a considerar seriamente a utilização das minhas asas.
+
+Ed apoia os cotovelos sobre a mesa.
+
+— E pensar que conheci teu pai como um simples caçador viajando com a família. E Gruner como um ferreiro... Vocês definitivamente não são uma família comum, Eron.
+
+Ele toma outro gole de cerveja e prossegue, agora num tom mais sério:
+
+— Mas compreendo tua preocupação. Por mais habilidoso que seja teu pai, é melhor preparar um socorro desnecessário do que precisar dele e não ter.
+
+O Sistema informa que a vigilância permanece ativa. Durante os minutos seguintes do jantar, nenhum sinal de emergência é identificado.
+
+Vaeltharion acrescenta:
+
+— Aproveitando que estou de prontidão, posso conhecer essa nova saída que encontraste. Seria prudente verificar se consigo decolar dali antes que realmente precisemos fazê-lo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; Vaeltharion no Vale; Thaelion em reconhecimento externo.
+- **Linha de Missão Ativa:** Aguardar o relatório de Thaelion e preparar eventual socorro.
+- **Eventos Cruciais Ocorridos:** Eron relata uma antiga experiência de caça com Thaelion. Vaeltharion oferece-se para verificar a saída principal.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*As capacidades de combate mencionadas são avaliações de Eron, não garantias mecânicas. Nenhum sinal de emergência, deslocamento do dragão ou rolagem nesta cena.*
