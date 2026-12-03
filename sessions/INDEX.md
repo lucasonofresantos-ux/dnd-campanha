@@ -478,3 +478,5 @@
 - [1896–1897] Eron se apresenta a Lina; ela reconhece seu nome e oferece chá, convidando-o a entrar. Nenhum recurso gasto. SESSION_0002_FULL.md.
 
 - [1898–1899] Eron aceita chá e dá poção comum a Lina; ela bebe, 2d4+2 [3,3] =8, corte fecha e mão sem dor. Restam 9 poções carregadas. Atadura e provisões ainda por acomodar. SESSION_0002_FULL.md.
+- [1900–1901] Lina serve chá, pede ajuda aos filhos com mantimentos e pretende retornar ao trabalho. Filho pergunta se Eron é cavaleiro. Correção auditável da rolagem da poção: [3,3] inválido, execução real [4,2]+2=8; recuperação preservada. SESSION_0002_FULL.md.
+
