@@ -7570,3 +7570,17 @@ day80_second_camp_declared_identities:
   insight_modifier: 5
   initiative_started: false
   last_saved_turn: 2063
+
+
+day80_second_camp_insight_and_letter_offer:
+  activity: "Eron fornece face natural 16 para Intuição +5=21, sucesso, adverte Roderic a não sacar espada nem mentir, afirma aquisição pública e deduz abastecimento recente em Ribeira Alta, questiona identidade, contratante e falta de autorização. Roderic afasta mão do punho e declara ser mercenário contratado sem intenção de lutar. Intuição identifica cautela de Roderic, nervosismo de Othmar quanto a Ribeira Alta, alegação anterior pouco sincera e indício de Othmar ter mais informação. Othmar admite ter ouvido rumores de aquisição ao comprar provisões em Ribeira Alta, afirma contratação para localizar vestígios de construções anãs, diz existir carta na tenda e contratante intermediário. Roderic manda mostrá-la, nega ter sido contratado para problemas com proprietário. Othmar pede permissão para buscá-la, ainda não se deslocou. Declarações não equivalem a comprovação, carta ainda não exibida. Sem teste adicional, ataque, iniciativa, gasto, alteração mecânica ou descoberta de Thaelion."
+  scene: "Segundo acampamento, encosta superior do Monte Veyra, Dia80"
+  insight_check_pending: false
+  insight_total: 21
+  prior_acquisition_rumors_admitted: true
+  claimed_letter_presented: false
+  othmar_request_to_fetch_letter_pending: true
+  affiliation_confirmed: false
+  assassination_order_confirmed: false
+  initiative_started: false
+  last_saved_turn: 2065
