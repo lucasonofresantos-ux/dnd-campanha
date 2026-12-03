@@ -6754,3 +6754,7 @@ day79_construct_census:
 day79_potion_storage:
   activity: "Conciliação por local: 86 poções comuns no Saber, 24 comuns e 8 maiores na Lança, 10 comuns na bolsa de Eron. Estoque institucional 110 comuns e 8 maiores. Sem nova fabricação ou retirada nesta cena."
   last_saved_turn: 1875
+
+day79_healing_order_and_return:
+  activity: "Meta no Saber: 86 comuns +14 até 100, depois cura maior, ou alternativa curativa viável se necessário. Sem crédito de produção antecipado. Eron ajuda os ferreiros, quatro ferraduras concluídas às 14h e retorno à ferraria com os oito itens disponíveis ao cliente perto de 17h."
+  last_saved_turn: 1877

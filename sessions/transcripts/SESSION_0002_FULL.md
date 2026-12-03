@@ -3222,3 +3222,30 @@ O Sistema consulta o inventário de Baraz-Khaz e a última retirada para a tua B
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Dez poções de cura comuns na bolsa.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1876] JOGADOR
+
+- Termine 100 no saber e depois para cura maior ou outro tipo de cura
+- Vou lá ajudar os dois com as ferraduras se não não saímos daqui hoje
+
+### MESTRE — atualização
+
+O Sistema registra a meta de cem poções comuns em Baraz-Khaz. Da Oficina, Durnak chama: — Eron, já que tu veio, pega o molde mais largo pra mim!
+
+## [1877] MESTRE
+
+— Ordem recebida, Guardião. **Faltam 14 poções comuns para completar as 100 do Saber.** Assim que o centésimo frasco entrar no estoque de Baraz-Khaz, a equipe passa à cura maior. Os alquimistas vão conferir a fórmula e os reagentes enquanto terminam as comuns. Se faltar algo para a cura maior, vão indicar qual outra poção curativa conseguem produzir. As reservas da Lança e os dez frascos da tua bolsa ficam fora dessa contagem.
+
+Na Oficina, tua ajuda libera Durnak para conferir cada ferradura assim que sai da bancada. Gruner cuida de um par contigo enquanto Durnak dá o acabamento ao outro. Na última peça, o martelo novo de Gruner assenta o ferro com duas pancadas curtas. Durnak espera a peça esfriar, encosta o molde e passa o polegar pela curva inteira. — Essa serve. E, antes que teu pai pergunte, eu conferi dos dois lados.
+
+**Por volta das duas da tarde, as quatro ferraduras estão prontas.** Durnak ata cada par ao respectivo molde e guarda os dois embrulhos no alforje do pônei. — As outras quatro tão no gancho lá em casa. Dá tempo de entregar as oito hoje, Eron. — Gruner ergue a caneca numa despedida enquanto vocês saem com Breu e o pônei. A porta do Veyra se fecha atrás de vocês. Perto das cinco, Durnak abre a ferraria de Três Fontes e põe os quatro pares lado a lado no balcão. — Obrigado, meu amigo. Da próxima vez que eu te perguntar pra que levar os moldes numa viagem, pode rir da minha cara.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Ferraria de Durnak, Três Fontes, fim da tarde do dia 79.
+- **NPCs Presentes e Relação** — Durnak, amigo e ferreiro. Breu acompanha Eron.
+- **Linha de Missão Ativa** — Visitar Lina e levar a mercadoria a Harlan. Ed e a equipe são esperados na Alda ao anoitecer.
+- **Eventos Cruciais Ocorridos** — O Saber recebeu a ordem de produzir mais 14 poções comuns e depois mudar a produção. As oito ferraduras estão na ferraria, prontas para o cliente retirar.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Bolsa com as provisões, a mercadoria, 500 PO e dez poções de cura comuns.
+
+**GitHub** — Commit confirmado na sessão 0002.
