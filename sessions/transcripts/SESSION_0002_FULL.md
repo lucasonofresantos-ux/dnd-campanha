@@ -5665,3 +5665,46 @@ Ed guarda o recibo e sorri discretamente.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
 
 *Pagamento debitado do caixa territorial transportado, não do patrimônio pessoal. As amostras ainda não foram entregues. Nenhuma nova rolagem. Correção de auditoria: as seis expressões do turno anterior foram registradas, mas não tiveram execução Python comprovada; os resultados numéricos não são válidos como dados auditados. Preservo as descobertas narrativas já estabelecidas, sem rerrolagem retroativa.*
+
+**GitHub:** transcrição, estado da campanha, cronologia, ficha financeira e auditoria de dados atualizados. Cinco commits confirmados.
+
+## [2018] JOGADOR
+
+- Sem problema e oque mais achou de interessante?
+
+## [2019] MESTRE
+
+Borgan olha para a galeria e chama um dos trabalhadores.
+
+— Ordek, traga a caixa dos achados. Tudo o que separamos desde que chegamos.
+
+O trabalhador retorna carregando uma caixa de madeira. Borgan coloca-a sobre uma pedra e começa a mostrar seu conteúdo.
+
+— Além das amostras metálicas, encontramos algumas coisas que não parecem pertencer a uma mina comum.
+
+| Objeto encontrado | Descrição |
+|---|---|
+| 7 fragmentos metálicos prateados | Semelhantes à amostra que lhe mostrei. |
+| 3 peças de bronze | Placas retangulares com inscrições em anão antigo. |
+| 2 argolas de ferro | Grandes e espessas, provavelmente utilizadas na movimentação de cargas. |
+| 1 fragmento de cerâmica | Possui uma marca semelhante a um selo comercial. |
+| 1 peça metálica ornamentada | Encontrada junto à parede da galeria. Sua função é desconhecida. |
+
+Borgan aponta para o interior da escavação.
+
+— Também encontramos uma canaleta de drenagem sob o piso. E há algo mais: junto ao desmoronamento, existe parte de uma moldura de pedra que parece pertencer a uma porta muito maior. Não conseguimos descobrir o que existe atrás dela.
+
+Ele empurra a caixa em tua direção.
+
+— Tudo seu, senhor River. Foi encontrado em suas terras.
+
+Ed examina as placas de bronze com particular interesse, mas permanece calado.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Antigo armazém mineral, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Borgan, grato e cooperativo; Ed, aliado; Ordek, Garrick e demais trabalhadores; Thaelion na vegetação.
+- **Linha de Missão Ativa:** Investigar e recuperar o armazém.
+- **Eventos Cruciais Ocorridos:** Borgan apresenta os demais achados e oferece sua entrega. Possível acesso interno localizado junto ao desmoronamento.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns. Caixa territorial transportado: 400 PO.
+
+*Achados e relato de Borgan adjudicados pelo Mestre. A caixa está à disposição de Eron, mas ainda não foi recolhida ao inventário. Nenhuma rolagem ou novo pagamento.*
