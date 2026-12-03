@@ -536,3 +536,5 @@
 - [1956–1957] Eron informa Ed sobre Vaeltharion e consulta Thaelion sobre possível lavra irregular. Pai oferece reconhecimento discreto; nenhuma partida. SESSION_0002_FULL.md.
 
 - [1958–1959] Eron elogia Thaelion Vento de Prata; pai recorda aprendizado de infância e pergunta sobre horário de reconhecimento. Sem partida. SESSION_0002_FULL.md.
+
+- [1960–1961] Eron escolhe reconhecimento no Dia80 e ordena reserva no portão. Duas sentinelas presentes, quatro sentinelas e quatro artilharias da escolta designadas. Sem partida ou combate. SESSION_0002_FULL.md.
