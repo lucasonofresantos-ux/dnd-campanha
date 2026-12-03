@@ -7142,3 +7142,17 @@ day80_ed_joins_breakfast:
   dragon_food_dispatched: true
   last_saved_turn: 1997
   transcription_commit: "4b03246098f22f079e877f3d729904fb5e5a7655"
+
+
+day80_expedition_approaches_camp:
+  activity: "Eron autoriza Ed a comer com calma e propõe descer depois, brincando sobre o risco. Ed conclui café. Eron, Ed e Thaelion partem a pé pela antiga estrada, interpretando autorização do jogador, sem mobilizar reserva. Carne entregue a Vaeltharion, consumo não confirmado. Após aproximadamente 1h30 de marcha chegam a uma curva nas proximidades do acampamento, coluna de fumaça visível entre copas. Thaelion propõe definir abordagem; nenhum contato, teste de furtividade, rolagem, combate, despesa ou alteração mecânica. Ed porta documentação. Vaeltharion e 30 militares em prontidão no complexo; nenhuma nova ordem de fechamento do portão. Descanso longo de Eron não concluído. Tempo e detalhes da estrada adjudicados pelo Mestre."
+  scene: "Antiga estrada de carroças da Serra do Veyra, manhã do Dia80, curva antes do acampamento"
+  main_gate_open: true
+  long_rest_completed: false
+  party: [Eron, Ed, Thaelion]
+  reserve_dispatched: false
+  dragon_food_delivery_confirmed: true
+  travel_hours_approx: 1.5
+  camp_contact: false
+  last_saved_turn: 1999
+  transcription_commit: "f362d79cf351bd41e6e2eeb2b14df332e01f3823"
