@@ -4861,3 +4861,39 @@ Vaeltharion ergue a cabeça, satisfeito com a brincadeira.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Reações e chegada do dragão adjudicadas nesta cena. Inspeção da saída ainda não realizada; nenhum sinal de emergência comunicado ou rolagem.*
+
+## [1978] JOGADOR
+
+- Vamos, vamos lá
+- Ed esse cheiro que está emanando não é de tinta, se quiser tem banho quente e roupa limpa e os construtors lavam essa sua, na próxima vai ao banheiro kkkkkkkkkkkkk
+
+## [1979] MESTRE
+
+Ed aponta um dedo na tua direção, tentando conter o riso.
+
+— Vai à merda, Eron! Quero ver qualquer cartógrafo manter a dignidade quando um dragão resolve cheirá-lo!
+
+Vaeltharion solta uma gargalhada que ecoa pelo Salão.
+
+— Tranquiliza-te, Ed. Já causei reações consideravelmente piores.
+
+Vocês seguem pela galeria principal até o portão. Os construtos permanecem em posição enquanto Vaeltharion atravessa a abertura com as asas recolhidas, sem dificuldade. Já do lado de fora, o dragão examina a plataforma, aproxima-se da extremidade e estende parcialmente as asas, avaliando o espaço disponível e a direção do vento.
+
+— Excelente, Eron. Consigo decolar daqui em direção ao vale. Para retornar, precisarei aproximar-me pela frente da plataforma. Recomendo retirar algumas árvores próximas à borda para facilitar os pousos, mas, em uma emergência, consigo utilizar este acesso nas condições atuais.
+
+Vaeltharion observa a luz distante.
+
+— É naquela direção que Vento de Prata está investigando?
+
+O Sistema informa:
+
+— Nenhum sinal de emergência identificado até o momento, Guardião.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Salão dos Seis Caminhos, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed e Vaeltharion, aliados; Sistema; destacamento militar em prontidão. Thaelion em reconhecimento externo.
+- **Linha de Missão Ativa:** Aguardar o relatório de Thaelion e manter capacidade de socorro.
+- **Eventos Cruciais Ocorridos:** Vaeltharion atravessa o portão principal e considera a plataforma utilizável para decolagens e pousos de emergência.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*A avaliação de Vaeltharion foi adjudicada nesta cena. Nenhum voo de teste, corte de árvores, banho de Ed ou rolagem realizado. Portão permanece aberto.*
