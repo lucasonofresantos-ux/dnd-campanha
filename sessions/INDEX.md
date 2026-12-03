@@ -508,3 +508,5 @@
 - [1928–1929] Eron revela herança e relata distâncias extraordinárias dos Caminhos a Ed. Ambos vão ao refeitório; Ed reafirma sigilo. Distâncias ainda não verificadas por Ed. SESSION_0002_FULL.md.
 
 - [1930–1931] Eron e Ed bebem cerveja, visitam o Vale e observam diferenças qualitativas no céu. Chegam ao Saber para futura consulta de mapas antigos do Veyra. SESSION_0002_FULL.md.
+
+- [1932–1933] Sistema localiza quatro conjuntos cartográficos históricos do Veyra mediante pedido de Eron. Sobreposição, cópias e comparação com mapa de Gruner ainda pendentes. SESSION_0002_FULL.md.
