@@ -501,3 +501,6 @@
 - [1920–1921] Ed decide acompanhar Eron para verificar pedreira, propõe partida Dia80 às 06h; direitos anteriores ressalvados. Retificação: nenhuma das onze rolagens anteriores da dose de Lina foi demonstrada; números inválidos, recuperação narrativa e consumo preservados, sem rerrolagem. SESSION_0002_FULL.md.
 
 - [1922–1923] Eron leva Ed ao Veyra para cumprir promessa de visita. Chegada ao sopé após quase três horas, entrada fechada. Auxiliares continuarão levantamento. SESSION_0002_FULL.md.
+
+- [1924–1925] Ed não percebe a porta oculta. Pendência de transcrição anterior recuperada literalmente. SESSION_0002_FULL.md.
+- [1926–1927] Eron abre a entrada com a Marca e recebe Ed no Salão dos Seis Caminhos. Porta exterior fechada novamente. SESSION_0002_FULL.md.
