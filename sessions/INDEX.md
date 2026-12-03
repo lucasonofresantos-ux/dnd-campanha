@@ -512,3 +512,5 @@
 - [1932–1933] Sistema localiza quatro conjuntos cartográficos históricos do Veyra mediante pedido de Eron. Sobreposição, cópias e comparação com mapa de Gruner ainda pendentes. SESSION_0002_FULL.md.
 
 - [1934–1935] Eron entrega planta perimetral e autoriza sobreposição histórica. Sistema identifica duas antigas explorações; correspondência atual por verificar. Cópias em preparação, versão estratégica restrita. SESSION_0002_FULL.md.
+
+- [1936–1937] Sistema apresenta registros históricos de navegação, depósito regional e embarcadouro do Veyra; existência e condições atuais por verificar. SESSION_0002_FULL.md.
