@@ -3569,3 +3569,29 @@ O menino mais novo aproxima-se de ti, olhando fixamente para tua armadura.
 
 **GitHub:** commits confirmados da transcrição, estado, inventário, cronologia, índice e correção da rolagem.
 
+## [1902] JOGADOR
+
+- Não, não sou um cavaleiro, só gosto de uns metais bons e estou tendo sorte, sou no máximo um investigador
+
+## [1903] MESTRE
+
+— Investigador? Então o senhor resolve mistérios e encontra criminosos? — pergunta o pequeno, ainda mais interessado.
+
+O irmão mais velho interrompe:
+
+— É como os homens da Vigília, seu bobo!
+
+Lina ri enquanto se senta do outro lado da mesa.
+
+— Deixem o homem tomar o chá em paz, meninos! — Ela volta a olhar para ti. — Mas confesso que também fiquei curiosa, senhor Eron. O senhor já era investigador antes de chegar a Três Fontes?
+
+**Nota de auditoria:** os dois resultados anteriores da poção não tiveram execução efetiva. O script foi agora executado e seu hash conferido: 2d4+2 → [2, 1] → 2 + 1 + 2 = 5 PV. Ambos os dados mantidos. Os registros anteriores ficam invalidados. A recuperação da mão permanece como adjudicação narrativa de um ferimento simples, sem consumo adicional.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Casa de Lina, Três Fontes, fim da tarde do dia 79.
+- NPCs Presentes e Relação: Lina e seus dois filhos, amistosos.
+- Linha de Missão Ativa: Visita a Lina; encontro com Ed na estalagem.
+- Eventos Cruciais Ocorridos: Eron revelou sua profissão de investigador.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+**GitHub:** transcrição, estado, índice e auditoria da cura registrados; commits confirmados.
