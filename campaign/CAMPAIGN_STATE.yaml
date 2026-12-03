@@ -7408,3 +7408,17 @@ day80_veyra_aerial_recon_proposal:
   military_reserve_ready: 30
   gate_open: true
   last_saved_turn: 2037
+
+
+day80_aerial_recon_upper_veyra:
+  activity: "Eron aceita voo e delega trajeto a Vaeltharion, autoriza Percepção e Orientação e repetição com nova oportunidade. Monta e decolam da plataforma. Três setores examinados com vantagem pelo auxílio do dragão, CD15 encostas: [9,8] mantém índice0 +7=16, Orientação [2] combinado18; CD17 estrada superior: [11,9] mantém índice0 +7=18, Orientação [3] combinado21; CD18 cume: [14,14] mantém índice0 +7=21, Orientação [3] combinado24. Todas primeiras tentativas, execução efetiva container.exec Python /tmp/veyra2039/dice_roller.py hash Git d35af70119bf684ea055619bb10678a1c4b03bbb. Observa Borgan e homens preparando carroças, sem escavação visível. Na encosta superior identifica trecho de estrada histórica parcialmente coberta, arbustos recentemente cortados, clareira com duas possíveis tendas camufladas e movimento humano na segunda passagem; quantidade, identidade, vínculo, autorização e detecção do dragão desconhecidos. Cume com afloramentos e depressão escarpada, sem dragão, fumaça vulcânica ou atividade humana visível; não prova ausência. Vaeltharion oferece aproximação ou observação distante; voo em andamento sobre encosta superior, altitude e tempo exatos não aferidos. Ed encarregado dos mapas, Thaelion permaneceu na plataforma. Imagens ilustrativas, não mapas ou prova. CDs, ajuda e descobertas adjudicados. Nenhum pouso, combate, dano, gasto ou alteração mecânica, Orientação encerrada."
+  scene: "Em voo sobre encosta superior do Monte Veyra, Dia80"
+  flight_started: true
+  flight_ongoing: true
+  upper_camp_possible_tents: 2
+  human_movement_observed: true
+  affiliation_confirmed: false
+  dragon_detection_confirmed: false
+  other_dragon_observed: false
+  guidance_active: false
+  last_saved_turn: 2039
