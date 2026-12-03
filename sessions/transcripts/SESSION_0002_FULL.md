@@ -6271,3 +6271,33 @@ O dragão mantém altitude, afastando-se gradualmente da clareira para não demo
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Sem nova rolagem. A localização da ventilação ainda não foi confirmada. Correção de auditoria: as seis expressões do reconhecimento anterior não tiveram execução Python demonstrada; seus resultados numéricos não são válidos como rolagens auditadas. As descobertas narrativas permanecem estabelecidas, sem rerrolagem retroativa.*
+
+
+## [2042] JOGADOR
+
+- Não mas tem idiotas nesse mundo, daqui a pouco sai um batalhão procurando a honra de matar um dragão, e se fizerem isso vão ter que passar por mim primeiro e a honra deles será uma cova sem nome
+
+## [2043] MESTRE
+
+Vaeltharion vira ligeiramente a cabeça, deixando escapar uma risada grave.
+
+— Então espero que esses aspirantes a heróis tenham o bom senso de permanecer em suas tavernas. Já conheci indivíduos que confundiam coragem com estupidez. Geralmente não viviam o suficiente para aprender a diferença.
+
+O dragão permanece em silêncio por alguns instantes, aproveitando uma corrente de ar ascendente.
+
+— Agradeço tua lealdade, Eron. Poucos humanos defenderiam um dragão sem esperar parte de seu tesouro em troca. Mas não precisas enfrentar um exército sozinho por minha causa. A amizade que me ofereces é recíproca.
+
+Ele estende completamente as asas e volta a planar.
+
+— E, entre nós, seria bastante constrangedor para um dragão precisar ser resgatado por um humano de trinta e poucos anos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Em voo sobre o Monte Veyra, dia 80.
+- **NPCs Presentes e Relação:** Vaeltharion, amigo e aliado; Ed no Saber; Thaelion na plataforma.
+- **Linha de Missão Ativa:** Investigar o segundo acampamento e a possível saída de ventilação.
+- **Eventos Cruciais Ocorridos:** Eron manifesta intenção de proteger Vaeltharion; o dragão reafirma sua amizade.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Diálogo adjudicado pelo Mestre. Nenhuma rolagem, combate ou mudança de recursos. Nenhuma expedição de caçadores de dragões foi identificada.*
