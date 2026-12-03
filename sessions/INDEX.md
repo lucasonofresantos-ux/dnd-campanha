@@ -596,3 +596,5 @@
 - [2058–2059] Thaelion sugere abordagem diplomática sob observação; auditoria dos testes NPC do turno2057. SESSION_0002_FULL.md.
 
 - [2060–2061] Eron e Ed aproximam-se pela trilha, Thaelion oculto; primeiro contato verbal com desconhecidos. SESSION_0002_FULL.md.
+
+- [2062–2063] Eron identifica-se; Roderic e Othmar alegam expedição acadêmica independente. Intuição pendente. SESSION_0002_FULL.md.
