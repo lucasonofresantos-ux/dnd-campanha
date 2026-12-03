@@ -532,3 +532,5 @@
 - [1952–1953] Eron pondera resistência e pergunta por Vento de Prata; designação não identificada, possível referência a Vaeltharion aguardando confirmação. SESSION_0002_FULL.md.
 
 - [1954–1955] Eron esclarece nome Thaelion Vento de Prata; pai adotivo convocado e chega ao portão. Sistema confirma compatibilidade interna para Vaeltharion, sem teste exterior ou convocação do dragão. SESSION_0002_FULL.md.
+
+- [1956–1957] Eron informa Ed sobre Vaeltharion e consulta Thaelion sobre possível lavra irregular. Pai oferece reconhecimento discreto; nenhuma partida. SESSION_0002_FULL.md.
