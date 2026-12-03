@@ -6821,3 +6821,7 @@ day79_lina_professions:
 day79_lina_road_discussion:
   activity: "Eron manifesta intenção de morar na região e construir estrada entre Três Fontes e Ribeira Alta para reduzir viagem e melhorar comércio. Lina pondera preços e oportunidades, deseja que Eron fique; filho pergunta sobre casa na montanha. Nenhuma obra autorizada nesta cena. Auditoria da poção: quatro resultados anteriores sem execução efetiva invalidados; execução real em container nesta interação, arquivo /tmp/eron-dice/skills/dice-roller/dice_roller.py, hash Git d35af70119bf684ea055619bb10678a1c4b03bbb efetivamente conferido, 2d4+2 [4,4] = 10 PV potenciais, ambos mantidos, limitados aos PV perdidos. Recuperação preservada, nenhuma poção adicional. Nove poções carregadas."
   last_saved_turn: 1907
+
+day79_lina_road_priority:
+  activity: "Eron prioriza estrada antes da própria moradia e explica benefícios econômicos esperados. Lina comenta comércio e solidariedade; filhos perguntam se podem ajudar na obra. Nenhum compromisso de contratação ou início de obra. Auditoria definitiva: cinco resultados anteriores da poção inválidos por falta de execução comprovada. Execução real container.exec, hash Git d35af70119bf684ea055619bb10678a1c4b03bbb, 2d4+2 [3,2] total7, índices 0 e 1. Cura limitada aos PV perdidos; recuperação narrativa preservada, nenhuma poção adicional. Nove poções carregadas."
+  last_saved_turn: 1909
