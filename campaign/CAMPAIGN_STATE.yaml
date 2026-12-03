@@ -7044,3 +7044,12 @@ day79_vaeltharion_meets_ed:
   main_gate_open: true
   emergency_signal_detected: false
   last_saved_turn: 1977
+
+
+day79_vaeltharion_main_gate_inspection:
+  activity: "Eron aceita visitar saída principal com Ed e Vaeltharion, brinca sobre cheiro de Ed e oferece banho quente, roupa limpa e lavagem pelos construtos. Ed e dragão reagem com humor. Os três seguem pela galeria até o portão; Vaeltharion atravessa com asas recolhidas sem dificuldade e examina plataforma exterior e vento. Considera possível decolar em direção ao vale e pousar mediante aproximação frontal, recomenda eventual retirada de algumas árvores próximas à borda, sem autorização ou execução. Avaliação adjudicada pelo Mestre, não houve voo de teste; compatibilidade de passagem verificada em cena. Vaeltharion pergunta se luz distante indica região investigada por Thaelion; Sistema informa ausência de sinal de emergência detectado. Eron e Ed junto ao portão, dragão na plataforma exterior, portão aberto, alerta mantido, 30 construtos em prontidão. Thaelion em reconhecimento externo sem resultado confirmado. Nenhum banho ou troca de roupa efetivado, gasto, combate ou rolagem."
+  scene: "Portão principal do Salão dos Seis Caminhos, noite do Dia79"
+  vaeltharion: {location: "Plataforma exterior do portão principal", passage_confirmed: true, takeoff_assessed_feasible: true, test_flight_performed: false}
+  main_gate_open: true
+  emergency_signal_detected: false
+  last_saved_turn: 1979
