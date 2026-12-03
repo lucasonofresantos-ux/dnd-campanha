@@ -481,3 +481,5 @@
 - [1900–1901] Lina serve chá, pede ajuda aos filhos com mantimentos e pretende retornar ao trabalho. Filho pergunta se Eron é cavaleiro. Correção auditável da rolagem da poção: [3,3] inválido, execução real [4,2]+2=8; recuperação preservada. SESSION_0002_FULL.md.
 
 - [1902–1903] Eron se identifica como investigador; Lina pergunta sobre sua profissão anterior. Auditoria definitiva da poção: resultados anteriores inválidos; execução real [2,1]+2=5. Recuperação narrativa mantida. SESSION_0002_FULL.md.
+
+- [1904–1905] Eron relata suas profissões a Lina. Ela pergunta se pretende ficar na região. Auditoria: resultado efetivamente executado da poção [1,4]+2=7, substituindo os três registros não executados. Recuperação mantida. SESSION_0002_FULL.md.
