@@ -6852,3 +6852,8 @@ day79_ed_quarry_consult:
 day79_ed_boundary_plan:
   activity: "Eron reafirma gratificação futura sem valor definido e intenção de conferir a pedreira. Ed oferece cópia do mapa norte com marcos, afluentes e caminhos; pergunta se deve acompanhar. Nenhuma partida, mudança de prioridade da equipe, pagamento ou confirmação de lavra. Auditoria encerrada da dose de Lina: execução observada de container.exec nesta interação, git hash-object retornou d35af70119bf684ea055619bb10678a1c4b03bbb; Python retornou expression 2d4+2, rolls [4,3], kept_indices [0,1], modifier 2, total 9. Todos os dez resultados anteriores da dose ficam invalidados por falta de execução demonstrada. Nenhuma nova dose; recuperação narrativa mantida. Não rerrolar."
   last_saved_turn: 1919
+
+day79_ed_quarry_departure_proposal:
+  activity: "Ed decide acompanhar Eron e propõe partida Dia80 às 06h, aguardando aceite. Planeja deixar quatro auxiliares no levantamento e levar documentos de aquisição e demarcação; nenhuma partida ou mudança efetiva de tarefa ainda. Reafirma concessão anterior de ferro de 90ha e ausência de concessão de Baldren. Pedreira, atividade e localização por verificar. Nenhuma rolagem, pagamento ou ordem de paralisação nesta cena."
+  last_saved_turn: 1921
+  healing_audit_superseding: "Todos os onze resultados numéricos anteriores da dose de Lina, inclusive turno1919, carecem de execução demonstrada e são inválidos. Nenhum novo resultado numérico; recuperação narrativa e consumo de uma dose preservados. Não rerrolar retroativamente. Nove poções carregadas."
