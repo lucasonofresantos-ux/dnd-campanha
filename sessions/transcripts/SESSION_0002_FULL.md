@@ -3468,3 +3468,26 @@ Dois meninos brincam junto à cerca. O mais velho, aparentando oito anos, perceb
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2. Carrega 10 poções de cura, a atadura e provisões para 30 dias.
 
 **GitHub:** transcrição, estado e índice atualizados; commits confirmados.
+
+## [1896] JOGADOR
+
+- Não dona Lina, não preciso no momento, não sei se me conhece ou se já ouviu falar de mim, sou Eron River
+
+## [1897] MESTRE
+
+Lina arqueia as sobrancelhas ao reconhecer teu nome.
+
+— Eron River? O senhor que ajudou a consertar a estrada e resolveu o problema do moinho? Já ouvi falar, sim. A dona Alda fala muito bem do senhor.
+
+Ela ajeita o avental com a mão esquerda e chama os meninos para perto.
+
+— Perdoe a desordem. Com essa mão, ando um pouco atrasada com os afazeres. Mas entre, por favor. Posso lhe oferecer um chá. O que traz o senhor até minha casa?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: À porta da casa de Lina, Três Fontes, fim da tarde do dia 79.
+- NPCs Presentes e Relação: Lina e seus dois filhos; recepção cordial.
+- Linha de Missão Ativa: Auxiliar Lina e encontrar Ed na estalagem.
+- Eventos Cruciais Ocorridos: Eron se apresentou. Lina reconheceu seu nome e o convidou a entrar.
+- Condições do Jogador: 39/39 PV, CA 17, 2/2 espaços de magia, 10 poções de cura, atadura e provisões para 30 dias. Nenhum recurso gasto.
+
+**GitHub:** transcrição, estado e índice atualizados; commits confirmados.
