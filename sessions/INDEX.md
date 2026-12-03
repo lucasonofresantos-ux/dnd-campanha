@@ -598,3 +598,5 @@
 - [2060–2061] Eron e Ed aproximam-se pela trilha, Thaelion oculto; primeiro contato verbal com desconhecidos. SESSION_0002_FULL.md.
 
 - [2062–2063] Eron identifica-se; Roderic e Othmar alegam expedição acadêmica independente. Intuição pendente. SESSION_0002_FULL.md.
+
+- [2064–2065] Intuição 21; Othmar admite rumores de aquisição e oferece buscar carta de contratação. SESSION_0002_FULL.md.
