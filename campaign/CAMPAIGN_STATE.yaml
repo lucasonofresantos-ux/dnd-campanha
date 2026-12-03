@@ -7242,3 +7242,17 @@ day80_borgan_expenses_and_findings:
   temporary_suspension_confirmed: true
   last_saved_turn: 2011
   transcription_commit: "6ca9db48384e041fab6553ede25e2b50962f13c1"
+
+
+day80_borgan_structure_description:
+  activity: "Eron pergunta se estrutura parece depósito. Borgan relata piso aparelhado, paredes regulares, vestígios de entrada larga e aproximadamente 15m desobstruídos até desmoronamento, extensão total desconhecida. Ed associa discretamente indícios à discussão histórica anterior, sem confirmar identidade ou revelar instalações estratégicas. Borgan oferece visita; Eron ainda não aceitou nem entrou. Características relatadas adjudicadas pelo Mestre; depósito, estabilidade e mineralogia não confirmados. Trabalhos suspensos; nenhum pagamento, rolagem, combate, transferência ou alteração de recursos."
+  scene: "Acampamento de prospecção na Serra do Veyra, manhã do Dia80"
+  main_gate_open: true
+  long_rest_completed: false
+  cleared_gallery_length_m_reported: 15
+  gallery_obstruction_reported: true
+  depot_identified: false
+  direct_inspection_completed: false
+  payment_made: false
+  last_saved_turn: 2013
+  transcription_commit: "d9b7a5bed7f918678d082fd5feae654939789d5f"
