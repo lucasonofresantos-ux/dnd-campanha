@@ -5942,3 +5942,100 @@ Borgan retira as duas cartas da pasta e as coloca ao lado do mapa.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns e 400 PO do caixa territorial transportado.
 
 *Depoimento e reações adjudicados pelo Mestre. A existência de outras equipes não foi confirmada. Nenhuma rolagem ou mudança de recursos.*
+
+
+## [2030] JOGADOR
+
+- Deixa eu analisar isso com o Ed e já me dá aqui tudo que ele te deu vamos analisar tudo
+
+Pode rolar com orientação até ter sucesso
+
+## [2031] MESTRE
+
+— Claro, Eron. Depois do que descobrimos, prefiro não ficar com esses documentos — responde Borgan, entregando-te a pasta inteira.
+
+Ed improvisa uma mesa sobre uma das caixas de madeira. Vocês organizam os documentos por finalidade e confrontam as informações contratuais com a cartografia. Thaelion permanece nas proximidades, atento ao movimento dos trabalhadores.
+
+Conjuras **Orientação** antes de cada teste, contando com o auxílio de Ed.
+
+### Testes de Investigação
+
+<card gap={3}>
+  <text weight="medium">Análise da correspondência — CD 15</text>
+  <row align="center">
+    <box border radius="md" size="46px" align="center" justify="center"><title color="secondary" size="xl">1</title></box>
+    <box border radius="md" size="46px" align="center" justify="center"><title size="xl">10</title></box>
+    <text>+ 6 + 3 =</text>
+    <title size="2xl" color="success">19</title>
+  </row>
+  <caption>2d20kh1+6 · Mantido 10, descartado 1 · Orientação 1d4: 3</caption>
+  <text color="success" size="sm"><icon name="check-circle" inline size="sm"/> Sucesso</text>
+  <divider/>
+  <text weight="medium">Confronto documental e cartográfico — CD 17</text>
+  <row align="center">
+    <box border radius="md" size="46px" align="center" justify="center"><title size="xl">13</title></box>
+    <box border radius="md" size="46px" align="center" justify="center"><title color="secondary" size="xl">1</title></box>
+    <text>+ 6 + 3 =</text>
+    <title size="2xl" color="success">22</title>
+  </row>
+  <caption>2d20kh1+6 · Mantido 13, descartado 1 · Orientação 1d4: 3</caption>
+  <text color="success" size="sm"><icon name="check-circle" inline size="sm"/> Sucesso</text>
+</card>
+
+Ambos os testes foram bem-sucedidos na primeira tentativa. A análise demora aproximadamente quarenta minutos.
+
+## Primeira carta — Instruções iniciais
+
+<box border radius="md" padding={4} background="#f0e5cc" theme="light" gap={3}>
+  <title size="md" textAlign="center" color="#59432d">Ao mestre Borgan Pedrafunda</title>
+  <text color="#59432d" italic>Concentre os trabalhos na encosta assinalada no mapa fornecido. Priorize a desobstrução de estruturas antigas e preserve quaisquer inscrições encontradas.</text>
+  <text color="#59432d" italic>Metais incomuns, peças manufaturadas e objetos inscritos deverão ser separados e comunicados exclusivamente a mim.</text>
+  <text color="#59432d" italic>Haverá gratificação adicional pela recuperação desses materiais.</text>
+  <text textAlign="end" color="#59432d" italic weight="medium">Baldren Ferraz</text>
+</box>
+
+## Segunda carta — Após a descoberta do mithral
+
+<box border radius="md" padding={4} background="#f0e5cc" theme="light" gap={3}>
+  <title size="md" textAlign="center" color="#59432d">Ao mestre Borgan Pedrafunda</title>
+  <text color="#59432d" italic>A amostra recebida justifica a continuidade dos trabalhos. Suspenda as demais sondagens e concentre seus homens na abertura da galeria.</text>
+  <text color="#59432d" italic>Não prossiga pela antiga estrada em direção às partes superiores da montanha. Esse setor não integra suas atribuições.</text>
+  <text color="#59432d" italic>Comunique imediatamente a descoberta de portas, compartimentos fechados ou mecanismos antigos.</text>
+  <text textAlign="end" color="#59432d" italic weight="medium">Baldren Ferraz</text>
+</box>
+
+Ed relê a segunda carta e aponta para o trecho referente às partes superiores da montanha.
+
+— Aqui, Eron. É exatamente o que você perguntou. Ele não diz que enviou outra equipe, mas proibiu expressamente Borgan de prosseguir naquela direção.
+
+## Análise conjunta dos documentos
+
+| Documento | Resultado |
+|---|---|
+| Requerimento de prospecção | Protocolo do dia 47, sem autorização definitiva apresentada. |
+| Contrato de Borgan | Contratação para prospecção de ferro. |
+| Planta de prospecção | Área delimitada de 60 hectares. |
+| Mapa de origem anã | Identifica o antigo armazém e parte da estrada histórica. |
+| Primeira carta | Interesse explícito por objetos antigos e metais incomuns. |
+| Segunda carta | Restrição de acesso às partes superiores do Veyra. |
+
+Ao sobrepor a planta de prospecção ao mapa antigo, Ed constata que a estrada histórica prossegue para além dos limites da área contratada. Nenhuma estrutura adicional está identificada nesse trecho do pergaminho.
+
+Thaelion aproxima-se e fala em voz baixa:
+
+— Filho, eu faria um reconhecimento das partes mais altas. Não precisamos esperar que alguém encontre outra coisa primeiro.
+
+Borgan permanece olhando para as cartas.
+
+— Se realmente houver outros homens trabalhando lá em cima, Eron, não são dos meus.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Antigo armazém mineral, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed e Thaelion, aliados; Borgan, amistoso; Garrick e trabalhadores.
+- **Linha de Missão Ativa:** Investigar Baldren e as partes superiores do Veyra.
+- **Eventos Cruciais Ocorridos:** Seis documentos recebidos em custódia; restrição de acesso às partes altas identificada.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas. Orientação encerrada.
+
+*Rolagens executadas em Python com hash do script conferido. CDs, teor das cartas e duração da análise adjudicados pelo Mestre. Não há confirmação de outra equipe. A caixa de achados continua no local; somente os documentos foram recolhidos.*
