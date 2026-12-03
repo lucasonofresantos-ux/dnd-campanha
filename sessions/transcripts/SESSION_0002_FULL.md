@@ -5286,3 +5286,41 @@ Entre as copas das árvores, é possível distinguir uma coluna de fumaça subin
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
 
 *Interpretei sua autorização como partida a pé com Ed e Thaelion, deixando o destacamento em reserva. Tempo de viagem e elementos visíveis adjudicados; nenhuma rolagem ou contato com o acampamento ainda. Descanso longo não concluído.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2000] JOGADOR
+
+- Pai fique na cobertura e se der merda faça o sinal para a entrada principal para vir os reforços, sei que saímos vivos mas quero que o Ed volte também, e nós vamos pela estrada principal como quem não quer nada e encontrou por acaso
+- Vamos ed
+
+## [2001] MESTRE
+
+Thaelion assente e ajusta a aljava.
+
+— Entendido, filho. Vou procurar uma posição de onde consiga observar vocês e sinalizar para o portão. Mas lembra-te: durante o dia, os lampejos da lanterna serão mais difíceis de perceber.
+
+Ele toca teu ombro antes de desaparecer entre a vegetação.
+
+Ed ajeita a bolsa de documentos.
+
+— Fico particularmente satisfeito em saber que minha sobrevivência está entre as prioridades desta expedição.
+
+Vocês seguem normalmente pela estrada. Ao contornar a curva, encontram uma clareira ocupada por duas carroças, três tendas de lona e uma fogueira. Dois homens movimentam sacos junto a uma carroça, enquanto outro manuseia ferramentas próximas a uma pequena escavação na encosta.
+
+Um quarto homem, vestido com armadura de couro e portando uma espada na cintura, percebe a aproximação de vocês. Ele se afasta da fogueira e caminha até a estrada.
+
+— Bom dia, viajantes! Estão perdidos? Faz tempo que não vejo ninguém utilizando esta estrada.
+
+Ele observa Ed e depois volta sua atenção para ti, mantendo as mãos afastadas da espada.
+
+Ed permanece ao teu lado, aguardando que conduzas a conversa.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Entrada do acampamento na Serra do Veyra.
+- **NPCs Presentes e Relação:** Ed, aliado; Thaelion buscando posição de cobertura; quatro desconhecidos visíveis.
+- **Linha de Missão Ativa:** Investigar a ocupação e a possível extração mineral nas terras de Eron.
+- **Eventos Cruciais Ocorridos:** Primeiro contato pacífico com os ocupantes. Vaeltharion e 30 unidades militares permanecem em prontidão no Salão.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
+
+*Descrição do acampamento e reações dos NPCs adjudicadas pelo Mestre. Nenhuma rolagem; a posição de Thaelion e a eficácia do sinal diurno ainda não foram verificadas.*
