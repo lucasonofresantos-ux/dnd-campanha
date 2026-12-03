@@ -460,3 +460,5 @@
 - [1878–1879] Durnak relata retorno de Garrick Voss no dia78. O mercador atribuiu a amostra a um carroceiro chamado Ruivo. Fornecedor de ferramentas viu retirada de entulho no dia75. Extração e localização em relação à divisa não confirmadas. Fornecedor pode indicar o desvio em mapa. SESSION_0002_FULL.md.
 
 - [1880–1881] Eron e Durnak retornam ao interior da ferraria. Eron considera exigir saída condicional à localização da pedreira e à ausência de autorização; nenhuma ordem emitida. Durnak recomenda cotejar anotações da equipe de Ed com informação do fornecedor. SESSION_0002_FULL.md.
+
+- [1882–1883] Eron deixa Durnak e apresenta as 4 cordas de 20m e 2 lonas enceradas 3x4m no depósito. Lessa confere mercadoria. Harlan oferece 2 PO/rolo e 6 PO/lona (20 PO); pagamento ou compensação propostos. Aguardando aceite; adiantamento ainda 46 PO, moedas transportadas 500. SESSION_0002_FULL.md.

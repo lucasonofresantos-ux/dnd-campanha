@@ -3301,3 +3301,27 @@ Ele pega um pedaço de giz e risca no balcão uma estrada com uma bifurcação. 
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. As provisões de Lina e a mercadoria de Harlan seguem na bolsa.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1882] JOGADOR
+
+- Durnak eu vou te deixar em paz e vou no halan agora levar a encomenda dele
+
+### MESTRE — atualização
+
+Durnak apaga o risco de giz com a manga. — Vai lá, Eron. Obrigado pela mão com as ferraduras.
+
+## [1883] MESTRE
+
+Quando tu chega ao depósito, Lessa já está recolhendo os sacos que passaram a tarde junto à porta. Ela abre espaço no balcão para a encomenda. Da Bolsa Porta-Tudo saem **quatro rolos de corda de vinte metros cada e duas lonas enceradas de três por quatro metros**. Harlan segura as pontas da primeira lona enquanto Lessa despeja nela um pouco de água da caneca. A água corre pela dobra e pinga no chão. Lessa passa a palma pelo avesso, encontra o tecido seco e faz um sinal de aprovação.
+
+— Isso resolve meu problema com a farinha — diz ela. Harlan examina a corda e puxa o livro para perto. — E tu conseguiu trazer o lote inteiro até o fim do dia, como disse. **Te ofereço 2 PO por rolo e 6 PO por lona. São 20 PO pelo lote.** Se esse preço te serve, posso te pagar agora ou lançar as vinte contra o meu adiantamento. Nesse caso ficam **26 PO** pra descontar nas próximas vendas. — Ele deixa a pena sobre o livro, à espera da tua palavra.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Depósito de Harlan, Três Fontes, fim da tarde do dia 79.
+- **NPCs Presentes e Relação** — Harlan, comerciante de confiança, e Lessa, responsável pela conferência da carga.
+- **Linha de Missão Ativa** — Acertar o preço da encomenda. A visita a Lina e o encontro com Ed na Alda continuam previstos.
+- **Eventos Cruciais Ocorridos** — Corda e lonas entregues para conferência. Harlan ofereceu 20 PO. A venda aguarda tua decisão.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Na bolsa, 500 PO, dez poções de cura e as provisões de Lina. O adiantamento com Harlan segue em 46 PO.
+
+**GitHub** — Commit confirmado na sessão 0002.
