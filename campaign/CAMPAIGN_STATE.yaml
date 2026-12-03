@@ -7170,3 +7170,17 @@ day80_first_camp_contact:
   visible_people: 4
   last_saved_turn: 2001
   transcription_commit: "18552e476767f8d83c2d8fbbb5a6b4d30474511c"
+
+
+day80_camp_guard_introduction:
+  activity: "Eron declara que visita o interior de suas terras. Homem armado apresenta-se como Garrick, responsável declarado pela segurança, afirma que receberam informação de que terras pertenciam ao condado e foram contratados para procurar minério. Indica maior tenda para conversar com encarregado e pergunta identidade de Eron. Um trabalhador interrompe serviço para observar; outro continua. Ed com bolsa fechada, títulos ainda não exibidos. Declarações de NPC não verificadas; empregador, licença, minério e efetivo total desconhecidos. Garrick e reação adjudicados pelo Mestre. Thaelion na vegetação, posição não verificada; nenhuma rolagem, combate, sinal, reforço ou alteração de recursos."
+  scene: "Entrada do acampamento na Serra do Veyra, manhã do Dia80"
+  main_gate_open: true
+  long_rest_completed: false
+  camp_contact: true
+  guard_name_declared: "Garrick"
+  ownership_declared: true
+  titles_shown: false
+  reserve_dispatched: false
+  last_saved_turn: 2003
+  transcription_commit: "1bdbe70763fb7d3c1aefe86e734f71c29da1aa85"
