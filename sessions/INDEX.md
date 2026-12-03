@@ -504,3 +504,5 @@
 
 - [1924–1925] Ed não percebe a porta oculta. Pendência de transcrição anterior recuperada literalmente. SESSION_0002_FULL.md.
 - [1926–1927] Eron abre a entrada com a Marca e recebe Ed no Salão dos Seis Caminhos. Porta exterior fechada novamente. SESSION_0002_FULL.md.
+
+- [1928–1929] Eron revela herança e relata distâncias extraordinárias dos Caminhos a Ed. Ambos vão ao refeitório; Ed reafirma sigilo. Distâncias ainda não verificadas por Ed. SESSION_0002_FULL.md.
