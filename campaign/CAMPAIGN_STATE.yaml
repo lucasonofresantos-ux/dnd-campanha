@@ -6762,3 +6762,7 @@ day79_healing_order_and_return:
 day79_garrick_quarry_news:
   activity: "Durnak relata retorno de Garrick Voss no dia78. O mercador atribuiu a amostra a um carroceiro chamado Ruivo. Fornecedor de ferramentas viu retirada de entulho no dia75. Extração e localização em relação à divisa não confirmadas. Fornecedor pode indicar o desvio em mapa."
   last_saved_turn: 1879
+
+day79_quarry_boundary:
+  activity: "Eron e Durnak retornam ao interior da ferraria. Eron considera exigir saída condicional à localização da pedreira e à ausência de autorização; nenhuma ordem emitida. Durnak recomenda cotejar anotações da equipe de Ed com informação do fornecedor."
+  last_saved_turn: 1881

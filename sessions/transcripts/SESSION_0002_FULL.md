@@ -3275,3 +3275,29 @@ Durnak baixa a voz. — Agora, se continuam tirando mithral, isso eu não sei. M
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Provisões de Lina e mercadoria de Harlan na bolsa.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1880] JOGADOR
+
+- Bem a serra do Veyra agora é minha e pelo jeito está pedreira é nas minhas terras, agora posso mandar que saiam
+
+Vamos seguindo até a ferraria
+
+### MESTRE — atualização
+
+Durnak segura a porta para Breu passar e volta contigo ao balcão da ferraria.
+
+## [1881] MESTRE
+
+— **Se a pedreira estiver dentro do teu perímetro e eles estiverem trabalhando ali sem autorização, pode mandar parar e sair, sim.** — Durnak encosta o quadril no balcão. — Tu mesmo fez questão de manter as passagens antigas abertas. Uma coisa é o Ruivo passar com a carroça. Outra é alguém abrir uma galeria na tua serra.
+
+Ele pega um pedaço de giz e risca no balcão uma estrada com uma bifurcação. — Meu fornecedor consegue apontar este desvio. — Bate o giz na encruzilhada e deixa o resto da madeira em branco. — Agora, se tu me perguntar onde fica a boca da pedreira, eu já não sei onde riscar. Quando o Ed voltar pra Alda hoje, vale perguntar se a equipe passou por alguma **frente de pedreira antiga perto de um afluente**, no setor norte. Talvez já tenham anotado no levantamento. Isso a gente consegue conferir sem abrir a boca sobre o mithral.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Dentro da ferraria de Durnak, Três Fontes, fim da tarde do dia 79.
+- **NPCs Presentes e Relação** — Durnak, ferreiro e amigo de Eron.
+- **Linha de Missão Ativa** — Localizar a boca da pedreira no levantamento do Veyra.
+- **Eventos Cruciais Ocorridos** — Eron levantou a possibilidade de exigir a saída dos trabalhadores. A posição da galeria e a autorização de quem trabalha nela seguem por verificar. Nenhuma ordem de retirada foi dada.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. As provisões de Lina e a mercadoria de Harlan seguem na bolsa.
+
+**GitHub** — Commit confirmado na sessão 0002.

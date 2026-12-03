@@ -1398,3 +1398,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79. Meta no Saber: 86 comuns +14 até 100, depois cura maior, ou alternativa curativa viável se necessário. Sem crédito de produção antecipado. Eron ajuda os ferreiros, quatro ferraduras concluídas às 14h e retorno à ferraria com os oito itens disponíveis ao cliente perto de 17h.
 
 - Dia79. Durnak relata retorno de Garrick Voss no dia78. O mercador atribuiu a amostra a um carroceiro chamado Ruivo. Fornecedor de ferramentas viu retirada de entulho no dia75. Extração e localização em relação à divisa não confirmadas. Fornecedor pode indicar o desvio em mapa.
+
+- Dia79. Eron e Durnak retornam ao interior da ferraria. Eron considera exigir saída condicional à localização da pedreira e à ausência de autorização; nenhuma ordem emitida. Durnak recomenda cotejar anotações da equipe de Ed com informação do fornecedor.
