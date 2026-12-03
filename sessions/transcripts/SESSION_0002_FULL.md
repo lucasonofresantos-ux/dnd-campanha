@@ -6527,3 +6527,37 @@ O elfo sorri.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Planejamento autorizado, sem instalação ou despesa. Nenhuma partida ou rolagem. As quatro sentinelas designadas para a ventilação ainda aguardam confirmação de chegada ao posto.*
+
+
+## [2054] JOGADOR
+
+- Acho que eles já sabem que sou o dono e vieram mesmo assim, e não duvido que tenham a ordem de me matar lá em cima
+
+## [2055] MESTRE
+
+Thaelion perde o sorriso e assume uma expressão séria.
+
+— Nesse caso, filho, faremos como nas antigas caçadas. Eu observo primeiro. Quero saber quantos são, como estão armados e se possuem vigias. Depois decidimos como nos aproximar.
+
+Ed aperta a alça da bolsa.
+
+— Baldren já perdeu a disputa administrativa pela propriedade. Se realmente estiver por trás desse acampamento, os interesses dele podem ir muito além da exploração mineral. Mas ainda precisamos de provas.
+
+Vaeltharion olha para o elfo.
+
+— Thaelion, se encontrarem uma força maior do que esperavam, não hesitem em pedir meu auxílio.
+
+Teu pai concorda e volta-se para ti.
+
+— Queres que eu faça o reconhecimento enquanto vocês aguardam nas proximidades, ou preferes me acompanhar desta vez?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baraz-Khaz, dia 80.
+- **NPCs Presentes e Relação:** Thaelion e Ed, acompanhantes; Vaeltharion, aliado de prontidão.
+- **Linha de Missão Ativa:** Investigar os ocupantes do segundo acampamento.
+- **Eventos Cruciais Ocorridos:** Eron levanta a hipótese de uma emboscada; Thaelion propõe reconhecimento prévio.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Reações adjudicadas pelo Mestre. A existência de uma ordem para assassinar Eron não está comprovada. Nenhuma partida, rolagem ou alteração de recursos.*
