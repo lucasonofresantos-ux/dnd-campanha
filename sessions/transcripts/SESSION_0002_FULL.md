@@ -4195,3 +4195,37 @@ Ele contempla novamente os mapas.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 **GitHub:** commits confirmados da transcrição, estado, índice e cronologia. Nenhuma rolagem nesta cena.
+
+## [1940] JOGADOR
+
+- sistema as cartas de Thorandin não vão ter nada do Veyra, afinal fica longe para caralho daqui, veja do salão dos 6, se tinha pontos de apoio e logística e eu ainda não fui na saída principal daqui, só conheço a do vestíbulo
+
+## [1941] MESTRE
+
+— Correto, Guardião. As cartas de Thoradin representam outra região geográfica. Consultando os registros administrativos e logísticos do próprio Salão dos Seis Caminhos.
+
+A projeção sobre a mesa muda. Os seis territórios desaparecem, dando lugar a uma representação antiga do Monte Veyra e de seus arredores. O Sistema destaca algumas estruturas:
+
+| Estrutura | Função original |
+|---|---|
+| Entrada do vestíbulo | Acesso secundário, atualmente utilizado pelo Guardião. |
+| Portão principal | Circulação de mercadorias, carroças e habitantes. |
+| Estrada principal | Ligação entre o Salão e a infraestrutura regional. |
+| Depósito fluvial | Armazenamento e transbordo de mercadorias. |
+| Postos de apoio | Abastecimento, descanso e apoio ao transporte terrestre. |
+| Acessos técnicos e de emergência | Manutenção e evacuação. |
+
+— A localização histórica de um dos postos de apoio é compatível, preliminarmente, com a região atualmente ocupada por Três Fontes. A correspondência exata ainda precisa ser verificada. Quanto ao portão principal, o senhor autorizou uma inspeção dos acessos exteriores no dia 50, mas ainda não realizou uma visita pessoal. Posso conduzi-lo até seu acesso interno, mantendo o selamento exterior.
+
+Ed se inclina sobre a mesa, acompanhando com o dedo o traçado da antiga estrada.
+
+— Eron... se parte dessa estrada ainda existir sob a vegetação, talvez os anões já tenham resolvido boa parte do problema que estamos tentando resolver agora. Podemos aproveitar o traçado antigo, desde que o terreno ainda permita.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baraz-Khaz, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, cartógrafo aliado; Sistema.
+- **Linha de Missão Ativa:** Investigar a logística histórica do Veyra e a pedreira.
+- **Eventos Cruciais Ocorridos:** Identificados registros de estrada, portão principal e postos de apoio. Possível correspondência com Três Fontes, ainda não comprovada.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Nota do Mestre: os detalhes logísticos novos são adjudicações narrativas; nenhuma abertura, inspeção presencial ou rolagem ocorreu.*
