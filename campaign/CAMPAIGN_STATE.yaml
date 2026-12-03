@@ -7442,3 +7442,15 @@ day80_vaeltharion_mutual_friendship:
   dragon_hunters_confirmed: false
   ventilation_hypothesis_confirmed: false
   last_saved_turn: 2043
+
+
+day80_return_to_saber_cartographic_comparison:
+  activity: "Eron reafirma amizade sem interesse em tesouro e pede retorno para analisar documentos. Vaeltharion retorna à plataforma e pousa; Eron desmonta e ambos seguem ao Saber, onde Ed e Sistema apresentam comparação preliminar: mapa de Baldren compatível com parte da cartografia histórica, armazém compatível com registros, estrada prossegue às encostas superiores, Salão e instalações estratégicas não identificados na cópia examinada. Vaeltharion informa Ed sobre possível segundo acampamento e hipótese de ventilação. Sistema oferece planta técnica restrita de ventilação e confronto com localização observada; ainda não apresenta nem confirma coincidência. Sem teste novo, despesa, combate, alteração mecânica ou ordem de fechar portão. Duração exata do voo não aferida, pouso concluído. Ed conserva custódia dos documentos; posição atual de Thaelion não atualizada."
+  scene: "Baraz-Khaz, Caminho do Saber, Dia80"
+  flight_ongoing: false
+  archive_comparison_completed: true
+  archive_comparison_scope: "Preliminar, mapa de Baldren versus acervo histórico"
+  ventilation_plan_presented: false
+  ventilation_hypothesis_confirmed: false
+  affiliation_confirmed: false
+  last_saved_turn: 2045
