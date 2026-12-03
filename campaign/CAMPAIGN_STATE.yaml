@@ -7035,3 +7035,12 @@ day79_dragon_takeoff_inspection_offer:
   main_gate_open: true
   emergency_signal_detected: false
   last_saved_turn: 1975
+
+
+day79_vaeltharion_meets_ed:
+  activity: "Eron autoriza Vaeltharion a conhecer a saída principal e brinca que Ed teria gosto de tinta e poeira. Vaeltharion reage com humor e menciona ter comido a ovelha assada; consumo do barril de cerveja não confirmado. Após alguns minutos, atravessa Caminho do Vale com asas recolhidas, chega ao Salão e aproxima-se do refeitório, apresenta-se a Ed e brinca sobre cheiro de tinta; Ed reage com surpresa e humor. Dragão convida ambos a conhecer saída; Eron e Ed permanecem no refeitório, inspeção ainda não realizada. Thaelion em reconhecimento externo sem resultado confirmado, portão principal aberto e sensores ativos, nenhum sinal de emergência comunicado, 30 construtos em prontidão. Sem nova rolagem, voo, combate ou gasto em moedas. Reações e chegada adjudicadas pelo Mestre."
+  scene: "Refeitório do Salão dos Seis Caminhos, noite do Dia79"
+  vaeltharion: {location: "Salão, junto ao refeitório", exterior_takeoff_verified: false}
+  main_gate_open: true
+  emergency_signal_detected: false
+  last_saved_turn: 1977
