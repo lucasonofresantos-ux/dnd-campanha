@@ -6954,3 +6954,9 @@ day79_thaelion_and_dragon_clearance:
   thaelion_full_name: "Thaelion Vento de Prata"
   main_gate_open: true
   last_saved_turn: 1955
+
+
+day79_thaelion_reconnaissance_offer:
+  activity: "Eron informa Ed de que Vaeltharion é dragão amigável que visita o Vale. Mostra a Thaelion luz no setor norte e hipótese de depósito ou veio de mithral, ponderando interromper exploração. Ed reage com surpresa; Thaelion observa luz, recomenda reconhecimento discreto, distinguir trabalhadores de responsáveis e verificar direitos antes de exigir paralisação. Oferece acompanhar Eron, que ainda não aceitou. Fogueira, mineração, mithral, acampamento, guardas e ilegalidade não confirmados; fala de Thaelion é hipótese. Portão principal continua aberto; nenhuma partida, convocação de dragão, confronto, despesa ou rolagem."
+  main_gate_open: true
+  last_saved_turn: 1957
