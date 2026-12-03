@@ -6790,3 +6790,7 @@ day79_lina_potion_consult:
 day79_lina_address_confirmed:
   activity: "Olma confirma a última casa antes da ponte do moinho, com lençol azul servindo de cortina. Atadura gratuita permanece oferecida no balcão; poção não entregue ou usada. Eron ainda na Casa das Ervas."
   last_saved_turn: 1893
+
+day79_lina_house_arrival:
+  activity: "Eron recebe a atadura gratuita de Olma e vai à casa de Lina junto à ponte do moinho, fim da tarde do dia79. Dois filhos presentes, o mais velho aparenta oito anos. Lina aparece à porta com mão direita enfaixada e oferece serviço de lavagem em alguns dias. Atadura, provisões e 10 poções ainda em posse de Eron; nenhuma entrega a Lina, cura, gasto ou rolagem."
+  last_saved_turn: 1895
