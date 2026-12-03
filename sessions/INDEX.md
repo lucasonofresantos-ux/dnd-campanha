@@ -580,3 +580,5 @@
 - [2042–2043] Eron manifesta proteção a Vaeltharion; dragão reafirma amizade recíproca. Voo em curso. SESSION_0002_FULL.md.
 
 - [2044–2045] Retorno aéreo e comparação preliminar do mapa de Baldren no Saber; Sistema oferece planta técnica de ventilação. SESSION_0002_FULL.md.
+
+- [2046–2047] Planta restrita de ventilação confrontada com posição aproximada do acampamento; mesmo setor, sem intenção de invasão comprovada. SESSION_0002_FULL.md.
