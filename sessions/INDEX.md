@@ -588,3 +588,5 @@
 - [2050–2051] Vigilância de ventilação e inspeção autorizadas; Ed e Thaelion disponíveis para expedição, Vaeltharion oferece apoio; placas de divisa propostas. SESSION_0002_FULL.md.
 
 - [2052–2053] Planejamento das placas autorizado; Ed e Thaelion confirmam acompanhamento, Vaeltharion em prontidão. SESSION_0002_FULL.md.
+
+- [2054–2055] Eron suspeita de emboscada; Thaelion propõe reconhecimento prévio, sem partida. SESSION_0002_FULL.md.
