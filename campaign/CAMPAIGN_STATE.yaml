@@ -6778,3 +6778,7 @@ day79_harlan_settlement:
 day79_olma_visit:
   activity: "Harlan combinará futuras encomendas com Eron. Eron chega à Casa das Ervas junto à segunda fonte; Olma o recebe. Nenhuma entrega, transação ou rolagem."
   last_saved_turn: 1887
+
+day79_olma_lina:
+  activity: "Olma viu Lina pela manhã: corte fechando, dor ao apertar a mão, medicamento disponível. Lina busca serviço que possa fazer com uma mão. Olma oferece atadura gratuita ainda no balcão e prevê visita amanhã cedo."
+  last_saved_turn: 1889
