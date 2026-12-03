@@ -466,3 +466,5 @@
 - [1884–1885] Eron aceita abater as 20 PO da encomenda. Saldo do adiantamento: 26 PO. Eron transporta 500 PO. Harlan consultará Eron quando houver procura por carvão ou ferro. SESSION_0002_FULL.md.
 
 - [1886–1887] Harlan combinará futuras encomendas com Eron. Eron chega à Casa das Ervas junto à segunda fonte; Olma o recebe. Nenhuma entrega, transação ou rolagem. SESSION_0002_FULL.md.
+
+- [1888–1889] Olma viu Lina pela manhã: corte fechando, dor ao apertar a mão, medicamento disponível. Lina busca serviço que possa fazer com uma mão. Olma oferece atadura gratuita ainda no balcão e prevê visita amanhã cedo. SESSION_0002_FULL.md.
