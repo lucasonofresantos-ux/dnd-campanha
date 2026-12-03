@@ -562,3 +562,5 @@
 - [1982–1983] Eron consulta Vaeltharion sobre estrelas e distância do Vale; estimativa de 20–30 graus ao norte, longitude e distância total desconhecidas. SESSION_0002_FULL.md.
 
 - [1984–1985] Eron reafirma sigilo geográfico dos Caminhos e relata cinquenta anos de viagem até o mais próximo; distância não confirmada. Ed e Sistema preservam separação da cartografia externa. SESSION_0002_FULL.md.
+
+- [2028–2029] Borgan desconhece outra equipe de Baldren no topo do Veyra; duas cartas disponíveis para exame. SESSION_0002_FULL.md.
