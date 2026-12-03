@@ -6241,3 +6241,33 @@ Vocês continuam em voo.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns, 400 PO territoriais. Orientação encerrada.
 
 *Rolagens efetivamente executadas em Python, com o hash do script conferido. Vantagem pelo auxílio de Vaeltharion; CDs e descobertas adjudicados pelo Mestre. As imagens são ilustrativas. Não foi estabelecido quem ocupa o acampamento, se perceberam o dragão ou se trabalham para Baldren. Nenhum pouso, combate ou gasto de recursos.*
+
+
+## [2040] JOGADOR
+
+- amigo depende de sua fome que se eles verem um dragão aqui voando não podemos deixar que saiam contando, mas já sei onde estão procurando, e acho que é a saída de ventilação
+
+## [2041] MESTRE
+
+Vaeltharion solta uma gargalhada, mantendo o voo planado.
+
+— Eron, tenho apetite, mas não a ponto de começar a devorar pessoas por terem me visto voando. Além disso, um dragão de bronze sobrevoando uma montanha não significa que exista uma fortaleza dentro dela.
+
+Ao ouvir tua suspeita sobre a ventilação, ele volta a observar a encosta.
+
+— Uma saída de ventilação? Então talvez estejam procurando uma passagem que nem sequer foi projetada para servir de entrada. Ainda assim, poderiam obstruí-la ou danificá-la.
+
+O dragão mantém altitude, afastando-se gradualmente da clareira para não demonstrar interesse excessivo pelo acampamento.
+
+— Seria prudente conferir a localização com teu Sistema. Se estiveres certo, podemos descobrir o que esses homens procuram sem lhes revelar aquilo que realmente existe sob a montanha.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Em voo sobre o Monte Veyra, dia 80.
+- **NPCs Presentes e Relação:** Vaeltharion, aliado; Ed no Saber; Thaelion na plataforma.
+- **Linha de Missão Ativa:** Investigar o segundo acampamento e sua possível proximidade com a ventilação do Salão.
+- **Eventos Cruciais Ocorridos:** Eron levanta a hipótese de uma saída de ventilação. Vaeltharion evita chamar mais atenção para a clareira.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Sem nova rolagem. A localização da ventilação ainda não foi confirmada. Correção de auditoria: as seis expressões do reconhecimento anterior não tiveram execução Python demonstrada; seus resultados numéricos não são válidos como rolagens auditadas. As descobertas narrativas permanecem estabelecidas, sem rerrolagem retroativa.*
