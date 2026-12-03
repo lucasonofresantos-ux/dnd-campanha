@@ -1326,3 +1326,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-03,ERON-RIVER-ASTERION-001,day80_second_camp_ed_stealth_turn2057,1,1d20+0,15,"Execução container.exec Python hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice0; CD14; sucesso individual; bônus adjudicado",15,true
 
 2026-12-03,ERON-RIVER-ASTERION-001,audit_turn2057_npc_stealth,1,,,"Invalidar dois resultados NPC do turno2057 por execução Python não demonstrada; preservar dados fornecidos pelo jogador e situação narrativa.",,false
+
+2026-12-03,ERON-RIVER-ASTERION-001,day80_second_camp_eron_insight_turn2065,1,1d20+5,16,"Face natural informada pelo jogador; sucesso, CD reservada",21,true
