@@ -6805,3 +6805,8 @@ day79_lina_healed:
   institutional_common_healing_potions: 110
   institutional_greater_healing_potions: 8
   last_saved_turn: 1899
+day79_lina_tea_and_healing_audit:
+  activity: "Lina serve chá com mel e pão, pede aos filhos que ajudem a guardar mantimentos, pretende procurar Alda amanhã para voltar ao trabalho; filho mais novo pergunta se Eron é cavaleiro. Atadura e mantimentos destinados à família, acomodação em andamento. Auditoria: rolagem anterior 2d4+2 [3,3] não executada, invalidada; execução real posterior do script Git d35af70119bf684ea055619bb10678a1c4b03bbb confirma [4,2]+2=8, mesmo total e recuperação. Sem segunda poção, gasto adicional ou XP."
+  carried_common_healing_potions: 9
+  last_saved_turn: 1901
+
