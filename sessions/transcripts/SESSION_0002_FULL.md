@@ -4503,3 +4503,36 @@ Thaelion olha para ti e sorri discretamente.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *As suspeitas sobre a fogueira e a exploração ainda não foram confirmadas. Nenhuma partida, confronto ou rolagem.*
+
+## [1958] JOGADOR
+
+- Nunca te vi fazer um único barulho em uma perseguição ou exploração, sinceramente você parece um vento ou fantasma, vento de prata realmente não tem nome melhor para você
+
+## [1959] MESTRE
+
+Thaelion solta uma risada baixa e coloca a mão sobre teu ombro.
+
+— E tu, quando eras pequeno, conseguias pisar no único galho seco de uma floresta inteira. Lembras de quantas lebres espantaste antes de aprender a caminhar direito?
+
+O elfo contempla a encosta, com um sorriso nostálgico.
+
+— Mas aprendeste bem, filho. Hoje, provavelmente, terias tanto trabalho para me encontrar quanto eu teria para encontrar-te.
+
+Ed ri.
+
+— Então foi com o senhor que ele aprendeu a desaparecer no meio do mato?
+
+— Em parte. Gruner ensinou-lhe a paciência, Brakka a esperteza e eu ensinei-lhe a observar antes de agir.
+
+Thaelion volta os olhos para a luz distante.
+
+— E então, filho? Queres descobrir o que está acontecendo lá embaixo esta noite ou preferes que saiamos ao amanhecer?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Thaelion Vento de Prata, pai adotivo; Ed, aliado; Sistema; duas sentinelas.
+- **Linha de Missão Ativa:** Investigar a possível exploração irregular no setor norte.
+- **Eventos Cruciais Ocorridos:** Conversa familiar sobre os ensinamentos de Thaelion. Horário da expedição ainda indefinido.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*As lembranças de infância são relatos de Thaelion introduzidos nesta cena. Portão aberto; nenhuma partida ou rolagem.*
