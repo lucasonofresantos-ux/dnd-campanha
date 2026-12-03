@@ -560,3 +560,5 @@
 - [1980–1981] Eron consulta olfato de Vaeltharion e ordena limpeza discreta da plataforma. Seis construtores e um engenheiro iniciam trabalhos; ausência de cheiro de sangue não confirma segurança de Thaelion. SESSION_0002_FULL.md.
 
 - [1982–1983] Eron consulta Vaeltharion sobre estrelas e distância do Vale; estimativa de 20–30 graus ao norte, longitude e distância total desconhecidas. SESSION_0002_FULL.md.
+
+- [1984–1985] Eron reafirma sigilo geográfico dos Caminhos e relata cinquenta anos de viagem até o mais próximo; distância não confirmada. Ed e Sistema preservam separação da cartografia externa. SESSION_0002_FULL.md.
