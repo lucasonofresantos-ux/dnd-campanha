@@ -4984,3 +4984,34 @@ Vaeltharion recolhe as asas e volta a observar a luz distante, permanecendo ao t
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Estimativa astronômica introduzida pelo Mestre, adotando aproximadamente 111 km por grau de latitude. Não é uma medição confirmada nem determina a distância total. Nenhum sinal de emergência comunicado ou rolagem nesta cena.*
+
+## [1984] JOGADOR
+
+- Prefiro manter isso em sigilo, mas deve estar mais, dizem que levava 50 anos de viagem daqui para o caminho mais próximo
+
+## [1985] MESTRE
+
+Ed fecha imediatamente o caderno.
+
+— Compreendo. Essas informações, nas mãos erradas, poderiam despertar interesses de reinos inteiros. Não colocarei a localização dos Caminhos nos mapas destinados ao levantamento da serra.
+
+Vaeltharion inclina a cabeça, pensativo.
+
+— Cinquenta anos de viagem até o território mais próximo? Então a separação longitudinal pode ser muito maior do que conseguimos estimar pelas estrelas. Ou talvez as antigas rotas exigissem atravessar oceanos, cordilheiras e regiões praticamente intransponíveis. Conhecer a diferença de latitude não significa conhecer a distância verdadeira.
+
+O Sistema intervém:
+
+— Guardião, posso manter as informações geográficas dos Seis Caminhos exclusivamente no arquivo restrito, separado da documentação territorial do Veyra. Nenhuma coordenada estratégica será incorporada às plantas destinadas ao exterior.
+
+Vaeltharion contempla novamente o céu.
+
+— Quanto mais conheço este lugar, mais admiro aqueles que o construíram. Unir territórios tão distantes, permitindo atravessá-los em poucos passos... Nem mesmo nós, dragões, possuímos tamanha liberdade de deslocamento.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Plataforma do portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed e Vaeltharion, aliados; Sistema; construtos. Thaelion em reconhecimento.
+- **Linha de Missão Ativa:** Aguardar Thaelion e preservar o sigilo dos Seis Caminhos.
+- **Eventos Cruciais Ocorridos:** Eron reafirma o sigilo geográfico e relata cinquenta anos de viagem até o território mais próximo.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*O relato histórico de cinquenta anos não foi convertido em distância comprovada. Nenhum sinal de emergência comunicado; limpeza em andamento, portão aberto e nenhuma rolagem nesta cena.*
