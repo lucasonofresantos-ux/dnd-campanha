@@ -4616,3 +4616,50 @@ O elfo atravessa o portão e começa a descer pela antiga estrada, desaparecendo
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Interpretei o pedido como reconhecimento ainda nesta noite, antes da expedição de amanhã. O resultado da missão e os testes de Thaelion ainda não foram resolvidos. Portão aberto; nenhuma rolagem nesta cena.*
+
+## [1964] JOGADOR
+
+- Ed ele é modesto, e muito, duvido que alguém consiga ver ele ou se quer escutar, vento de prata é por que ele parece o vento, ou um fantasma ninguém vê chegar.
+- Sistema mantenha alerta se houver o sinal me avise e prepare uma escolta e um destacamento com os de elite por favor
+- Vamos comer a mesa
+
+## [1965] MESTRE
+
+Ed permanece olhando para o caminho por onde Thaelion desapareceu.
+
+— Eu acredito. O homem acabou de entrar naquela floresta e não ouvi sequer uma folha se mexer. Agora entendo de onde vieram algumas de tuas habilidades.
+
+O Sistema responde:
+
+— Ordem recebida, Guardião. Manterei os sensores exteriores ativos e as sentinelas em observação permanente. Caso seja identificado o sinal combinado, você será imediatamente notificado.
+
+— Preparando também sua escolta pessoal e um destacamento adicional de elite.
+
+| Unidade | Defesa do portão | Escolta pessoal | Reforço de elite |
+|---|---:|---:|---:|
+| Sentinelas | 6 | — | — |
+| Artilharia Rúnica | 4 | — | — |
+| Guardiões da Fortaleza | — | 8 | 4 |
+| Bastiões Rúnicos | — | 4 | 4 |
+| **Total** | **10** | **12** | **8** |
+
+— Trinta unidades designadas. Permanecerão em prontidão, aguardando suas ordens.
+
+Tu e Ed retornam ao refeitório. Os construtos servem carne assada, batatas, legumes, pão fresco e duas canecas de cerveja.
+
+Ed senta-se à mesa, deixando seus mapas ao lado.
+
+— Sabe, Eron, quando acordei hoje, minha maior preocupação era terminar de medir uma encosta. Agora estou jantando numa cidade anã de três mil anos, enquanto um elfo investiga uma pedreira e trinta soldados de metal aguardam ordens. Que dia, meu amigo!
+
+Ele ergue a caneca.
+
+— À saúde do Vento de Prata!
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; Thaelion em reconhecimento externo.
+- **Linha de Missão Ativa:** Aguardar informações de Thaelion e preparar a expedição do dia 80.
+- **Eventos Cruciais Ocorridos:** Vigilância mantida; 30 unidades designadas, dez já no portão e vinte em preparação. Jantar servido.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Composição dos reforços definida pelo Mestre, utilizando unidades existentes. Nenhum sinal de emergência identificado até este momento; missão de Thaelion ainda em andamento. Portão aberto, nenhuma rolagem.*
