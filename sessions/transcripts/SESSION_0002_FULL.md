@@ -4332,3 +4332,45 @@ Vocês estão diante da antiga saída principal, com a floresta do Veyra à fren
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *O portão está aberto e o acesso não está oculto enquanto aberto. Características exteriores adjudicadas nesta cena; nenhuma vistoria estrutural, medição de campo ou rolagem realizada.*
+
+## [1948] JOGADOR
+
+Percepção 20 a que altura aproximadamente estou e oque consigo ver daqui, três fontes ribeira alta consigo ver alguma luz talvez a pedreira oque eu vejo e analiso daqui de cima
+
+## [1949] MESTRE
+
+**Sabedoria — Percepção**
+20 + 7 = 27
+20 natural informado pelo jogador.
+
+Permanecendo junto à soleira, observas atentamente a paisagem. Conforme teus olhos se acostumam à escuridão, começas a distinguir os contornos das montanhas, dos vales e dos cursos d'água. A posição da saída principal oferece uma visão muito mais abrangente da região do que a entrada do vestíbulo.
+
+O Sistema informa, consultando a cartografia histórica:
+
+— Altitude aproximada do portão principal: **780 metros acima do nível do mar**, aproximadamente 420 metros acima do fundo do vale principal.
+
+## O que consegues observar
+
+| Região | Observação |
+|---|---|
+| Três Fontes | Pequenos pontos luminosos na direção conhecida do povoado. A posição é compatível com suas construções. |
+| Ribeira Alta | Encoberta pelas demais elevações da serra. Nenhuma luz identificável. |
+| Setor norte | Um ponto luminoso isolado, de tonalidade alaranjada, próximo à região da antiga exploração mineral. |
+| Rio principal | Alguns trechos refletem discretamente a luz do céu. |
+| Antiga estrada | Consegues acompanhar parcialmente seu traçado pela encosta, antes que desapareça sob a mata. |
+| Entorno imediato | Vegetação densa, afloramentos rochosos e nenhuma movimentação humana perceptível. |
+
+O ponto luminoso ao norte chama particularmente tua atenção. Sua intensidade oscila, de maneira compatível com uma fogueira ou outra chama exposta. Não consegues distinguir pessoas, edificações ou equipamentos naquela distância.
+
+Ed acompanha a direção do teu olhar e abre seu mapa.
+
+— Eron, aquela luz fica aproximadamente na direção do caminho de carroças que encontramos durante o levantamento. Não posso garantir que seja a pedreira, mas é justamente o setor que pretendíamos investigar amanhã.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; duas sentinelas.
+- **Linha de Missão Ativa:** Investigar a pedreira e a antiga estrada.
+- **Eventos Cruciais Ocorridos:** Percepção 27; ponto luminoso observado no setor norte. Origem não confirmada. Portão permanece aberto.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Altitudes aproximadas e configuração visual da paisagem estabelecidas pelo Mestre nesta cena. O resultado 20 foi interpretado como face natural, conforme o padrão anterior. A escuridão limita a identificação de detalhes; nenhuma nova rolagem automática.*
