@@ -3933,3 +3933,40 @@ Ele solta uma curta risada, meio incrédula, meio fascinada, e passa a mão pela
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 **GitHub:** pendência de sincronização nesta interação; não consegui confirmar commit agora.
+
+## [1926] JOGADOR
+
+- Não não é na fresta
+
+Desço e abro a porta
+
+- Venha a cerveja daqui é a melhor acredite
+
+## [1927] MESTRE
+
+Tu desmontas de Breu e encostas a Marca da Bigorna Velada no ponto correto. Um breve brilho percorre as runas ocultas, e a imensa porta de pedra recua, revelando a passagem iluminada.
+
+Ed fica imóvel por alguns segundos.
+
+— Mas que porra é essa, Eron?!
+
+Ele aproxima-se da abertura, examinando o encaixe da pedra e a espessura da porta.
+
+— Eu passei por essa região durante a demarcação e não percebi absolutamente nada!
+
+Ele entra contigo, conduzindo sua montaria. A entrada fecha-se atrás de vocês. Ao alcançar o **Salão dos Seis Caminhos**, Ed contempla as enormes colunas, as inscrições anãs, as seis passagens monumentais e os construtos em atividade.
+
+— Pelos deuses... Isso não é uma mina. Nem uma fortaleza comum. É uma cidade inteira debaixo da montanha!
+
+Ele olha para ti, completamente perplexo.
+
+— E tu ainda me fala da cerveja?! Que diabos é este lugar, meu amigo?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Salão dos Seis Caminhos, Thûn-Khazad, noite do dia 79.
+- NPCs Presentes e Relação: Ed, cartógrafo e amigo de confiança; construtos do Salão.
+- Linha de Missão Ativa: Apresentar Thûn-Khazad a Ed; investigar a pedreira no dia 80.
+- Eventos Cruciais Ocorridos: Ed descobriu a entrada e entrou no Salão. Porta exterior fechada novamente.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns. Breu e a montaria de Ed no interior. Nenhum descanso longo ou consumo de cerveja ainda.
+
+**GitHub:** pendência anterior sincronizada; transcrição, estado, índice e cronologia atualizados com commits confirmados.
