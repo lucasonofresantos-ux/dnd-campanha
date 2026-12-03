@@ -450,3 +450,5 @@
 - [1868–1869] Nikka relata rotina tranquila da família e visita ao jardim medicinal. Brakka correlaciona ponta rochosa da costa com carta antiga; banco de areia e destino dos barcos sem confirmação. Comportas fechadas. Segundo dia de ensaio da runa, previsão dia82. Ferraduras em preparo. SESSION_0002_FULL.md.
 
 - [1870–1871] Relatório do Sistema. Manto Élfico em produção, primeira jornada concluída e segunda em curso; dois artesãos, materiais equivalentes a 200 PO reservados, zero desembolso, previsão fim do dia82 condicionada à continuidade. Sem urgência comunicada. Ferraduras ainda por conferir. SESSION_0002_FULL.md.
+
+- [1872–1873] Censo narrativo Dia79: novo lote confirmado nesta cena 24 sentinelas, 4 guardiões, 4 bastiões, todos na Lança; nenhuma outra nova ativação. Total ativo 4007, militares 777 incluindo escolta. Lança 912/1200. SESSION_0002_FULL.md.

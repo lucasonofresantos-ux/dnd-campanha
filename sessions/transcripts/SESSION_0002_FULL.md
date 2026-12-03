@@ -3156,3 +3156,38 @@ A luz passa de um arco ao seguinte enquanto o Sistema apresenta o restante do re
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1872] JOGADOR
+
+- me diz como esta a construção dos construtors e oque temos de força militar
+
+### MESTRE — atualização
+
+O Sistema abre os registros de Khaz-Vardun e de Dun-Khazâr para conferir a produção, o efetivo e os postos de guarda.
+
+## [1873] MESTRE
+
+— Guardião, Dun-Khazâr concluiu a conferência com a Oficina. **Temos 777 construtos no efetivo militar, de um total de 4.007 construtos ativos em Thûn-Khazad.** Os vinte da tua escolta já estão incluídos nessa conta.
+
+| Tipo de unidade | Efetivo no dia 76 | Incorporadas desde então | Efetivo no dia 79 |
+|---|---:|---:|---:|
+| Sentinelas convencionais | 637 | 24 | **661** |
+| Guardiões da fortaleza | 22 | 4 | **26** |
+| Bastiões rúnicos | 38 | 4 | **42** |
+| Peças de artilharia rúnica | 24 | 0 | **24** |
+| Colossos de engenharia militar | 24 | 0 | **24** |
+| **Total militar** | **745** | **32** | **777** |
+
+— **A fabricação militar segue prioritária.** O lote anterior entregou 48 unidades entre os dias 73 e 75. Desde o censo do dia 76, outras **32** terminaram a montagem, passaram pela inspeção e foram incorporadas à Lança. Com os dois lotes, são **80 novas unidades militares** desde a tua ordem. O construtor industrial que tu e Gruner viram ontem continua em teste de bancada e ainda está fora do efetivo ativo.
+
+— A **escolta do Guardião** reúne **8 guardiões da fortaleza, 4 bastiões rúnicos, 4 peças de artilharia rúnica e 4 sentinelas**. As demais unidades militares estão distribuídas entre a Lança e as guarnições dos Caminhos. O censo completo de **Dun-Khazâr**, incluindo manutenção, logística e apoio, chegou a **912 dos 1.200 construtos previstos**. Faltam **288** para essa meta. A Oficina mantém a produção essencial dos demais Caminhos em paralelo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Salão dos Seis Caminhos, início da tarde do dia 79.
+- **NPCs Presentes e Relação** — Nikka e Brakka contigo. O Sistema presta o relatório. Gruner e Durnak seguem na Oficina.
+- **Linha de Missão Ativa** — Acompanhar a produção da fortaleza enquanto as ferraduras são preparadas para o retorno a Três Fontes.
+- **Eventos Cruciais Ocorridos** — Censo atualizado nesta cena com 32 incorporações desde o dia 76. Total de 4.007 construtos ativos, dos quais 777 integram a força militar.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.
