@@ -3620,3 +3620,30 @@ Ela toma um gole de chá e observa a própria mão, ainda admirada com a recuper
 **Auditoria:** as três rolagens anteriores da poção não foram efetivamente executadas. A execução agora verificada do script original produziu 2d4+2 → [1, 4] → 1 + 4 + 2 = 7 PV, ambos mantidos. Os resultados anteriores são inválidos; Lina continua recuperada e nenhuma poção adicional foi usada.
 
 **GitHub:** transcrição, estado, índice e correção do registro de dados com commits confirmados.
+
+## [1906] JOGADOR
+
+- Ainda não sei, mas acho que vou fazer morada na região, quero ver se consigo fazer uma estrada de três fontes a ribeira alta para encurtar o tempo de viagem e melhorar o comércio aqui
+
+## [1907] MESTRE
+
+— Uma estrada até Ribeira Alta? Atravessando a serra? — Lina pergunta, surpresa. — Isso mudaria muita coisa por aqui. O tecido, o sal e tantas outras mercadorias chegam caros por causa da distância. Talvez até apareçam novas oportunidades de trabalho.
+
+Ela completa tua caneca de chá.
+
+— Espero que decida ficar, senhor Eron. Três Fontes é um bom lugar para criar os filhos, apesar das dificuldades. E, se realmente construir essa estrada, espero que não se esqueça das pessoas mais simples daqui.
+
+O menino mais velho, sentado ao teu lado, pergunta:
+
+— E o senhor vai construir uma casa na montanha?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Casa de Lina, Três Fontes, fim da tarde do dia 79.
+- NPCs Presentes e Relação: Lina e seus dois filhos, amistosos.
+- Linha de Missão Ativa: Projeto da estrada Três Fontes–Ribeira Alta; encontro com Ed na estalagem.
+- Eventos Cruciais Ocorridos: Eron compartilhou sua intenção de morar na região e construir a estrada.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+**Correção técnica:** os quatro resultados anteriores da poção não tiveram execução comprovada. Desta vez, executei efetivamente o script Python original, com hash conferido: 2d4+2 → [4, 4] → 4 + 4 + 2 = 10 PV de cura potencial, limitada aos PV perdidos. Ambos os dados mantidos. Os quatro registros anteriores estão invalidados. Lina permanece recuperada, sem consumo adicional.
+
+**GitHub:** transcrição, estado, índice e correção da rolagem com commits confirmados.
