@@ -3491,3 +3491,54 @@ Ela ajeita o avental com a mão esquerda e chama os meninos para perto.
 - Condições do Jogador: 39/39 PV, CA 17, 2/2 espaços de magia, 10 poções de cura, atadura e provisões para 30 dias. Nenhum recurso gasto.
 
 **GitHub:** transcrição, estado e índice atualizados; commits confirmados.
+
+## [1898] JOGADOR
+
+- Pode sim eu tomo um chá e você essa aqui
+
+Entrego uma porção de cura para ela
+
+- E onde posso colocar está atadura que a olma mandou e estes mantimentos?
+
+## [1899] MESTRE
+
+Lina recebe o pequeno frasco e observa o líquido avermelhado contra a luz da janela.
+
+— Uma poção de cura? Mas, senhor Eron... essas coisas custam uma fortuna!
+
+Ela olha para os filhos, depois para ti, e bebe o conteúdo do frasco.
+
+<row align="center" gap={3}>
+  <svg viewBox="0 0 100 52" width="100px" height="52px">
+    {#each [0,1] as i}
+      <g transform={`translate(${i*49},0)`}>
+        <path d="M25 4 L46 45 L4 45 Z" fill="#a1323b" stroke="#78212a" strokeWidth="1.5" strokeLinejoin="round"/>
+        <text x="25" y="35" fontSize="19" textAnchor="middle" fontWeight="bold" fill="#fff">3</text>
+      </g>
+    {/each}
+  </svg>
+  <box gap={1}>
+    **Poção de Cura — 2d4 + 2**
+    <title size="xl" color="success">8 PV de cura</title>
+    <caption>3 + 3 + 2 = 8, ambos os dados mantidos.</caption>
+  </box>
+</row>
+
+Lina retira cuidadosamente a atadura antiga. O corte se fecha sob teus olhos. Ela movimenta os dedos, fecha a mão e torna a abri-la. Depois de alguns instantes, aperta o próprio punho, admirada.
+
+— Não dói mais... Pelos deuses, não dói mais!
+
+O menino mais velho se aproxima para ver a mão da mãe. Lina sorri, com os olhos marejados.
+
+— Pode colocar a atadura sobre a mesa e os mantimentos naquele armário ao lado do fogão. Mas não precisava trazer tanta coisa, senhor. Como é que vou lhe agradecer?
+
+Ela põe a chaleira no fogo, agora utilizando as duas mãos.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Casa de Lina, Três Fontes, fim da tarde do dia 79.
+- NPCs Presentes e Relação: Lina e seus dois filhos, agradecidos.
+- Linha de Missão Ativa: Entregar os mantimentos e encontrar Ed na estalagem.
+- Eventos Cruciais Ocorridos: Lina bebeu a poção. Cura rolada de 8 PV, limitada aos PV perdidos; ferimento recuperado por adjudicação narrativa. Atadura e mantimentos ainda por acomodar.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2. Restam 9 poções comuns. Nenhuma moeda gasta.
+
+**GitHub:** commits confirmados da transcrição, estado, inventário, cronologia, índice e rolagem.
