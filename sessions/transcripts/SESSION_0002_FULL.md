@@ -4433,3 +4433,41 @@ O Sistema responde:
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Nota do Mestre: não encontrei a designação Vento de Prata nos registros consultados. Nenhuma presença hostil confirmada, convocação ou rolagem realizada.*
+
+## [1954] JOGADOR
+
+- Thaelion vento de prata meu pai, ele está? Pode chamá-lo? E vem cá Vaeltharion não consegue chegar aqui sem ficar entalado? Está porta ele passa certeza, com as asas fechadas mas passa, eu acho
+
+## [1955] MESTRE
+
+— Compreendido, Guardião. Thaelion Vento de Prata encontra-se nos aposentos familiares. Encaminhando sua solicitação.
+
+O Sistema prossegue:
+
+— Quanto a Vaeltharion, sua passagem pelos Seis Caminhos já foi confirmada no dia 50. O trajeto até esta câmara também apresenta dimensões compatíveis com seu porte, mantendo as asas recolhidas.
+
+| Estrutura | Largura | Altura |
+|---|---:|---:|
+| Seis Caminhos | 8 m | 9 m |
+| Salão central | 40 m de diâmetro | 15 m |
+| Entrada da Lança | 12 m | 10 m |
+| Portão principal do Veyra | 12 m | 9 m |
+
+— Vaeltharion poderá alcançar esta saída caminhando. A plataforma exterior, entretanto, deverá ser inspecionada antes de servir como área de pouso e decolagem.
+
+Ed vira lentamente a cabeça em tua direção.
+
+— Vaeltharion? Quem é Vaeltharion?
+
+Alguns minutos depois, Thaelion chega pela galeria, carregando seu arco e usando o manto sobre os ombros. O elfo observa o portão aberto, cumprimenta Ed e aproxima-se de ti.
+
+— Chamaste, filho? Encontraram alguma coisa?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Thaelion Vento de Prata, pai adotivo; Ed, aliado; Sistema; duas sentinelas.
+- **Linha de Missão Ativa:** Reconhecer a possível pedreira e avaliar os acessos do Veyra.
+- **Eventos Cruciais Ocorridos:** Thaelion convocado e presente. Compatibilidade dimensional da rota interna para Vaeltharion confirmada pelo Sistema.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Nome completo de Thaelion confirmado pelo jogador. Compatibilidade da nova galeria adjudicada nesta cena; pouso e decolagem ainda não verificados. Vaeltharion não foi convocado. Nenhuma rolagem.*
