@@ -1270,3 +1270,6 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 
 2026-12-02,ERON-RIVER-ASTERION-001,audit_correction_turn1901_lina_healing,1,2d4+2,"4;2","Resultado anterior também não executado; invalidado; preservar histórico",8,false
 2026-12-02,ERON-RIVER-ASTERION-001,day79_lina_healing_potion_actual,1,2d4+2,"2;1","Execução real container.exec Python; git hash-object d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índices mantidos 0 e 1; cura limitada aos PV perdidos; substitui ambos resultados não executados",5,true
+
+2026-12-02,ERON-RIVER-ASTERION-001,audit_correction_turn1903_lina_healing,1,2d4+2,"2;1","Terceiro resultado também não executado; invalidado; histórico preservado",5,false
+2026-12-02,ERON-RIVER-ASTERION-001,day79_lina_healing_potion_executed_turn1905,1,2d4+2,"1;4","Execução efetiva container.exec Python; git hash-object d35af70119bf684ea055619bb10678a1c4b03bbb conferido; índices mantidos 0 e 1; substitui três resultados não executados; cura limitada aos PV perdidos",7,true
