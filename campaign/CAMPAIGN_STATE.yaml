@@ -6897,3 +6897,9 @@ day79_veyra_historical_transport:
 day79_veyra_titles_archive_and_logistic_hypotheses:
   activity: "Eron sugere que o armazém histórico guardava minério de mithral e que Três Fontes poderia ocupar antigo ponto de apoio portuário. Ed considera plausível origem em carga armazenada, sem comprovação. Sistema recebe dois títulos definitivos, arquiva cópias no arquivo restrito do Guardião e devolve originais. Domínio territorial de 4500ha (2300ha Três Fontes, 2200ha Ribeira Alta), respeitados direitos anteriores. Sistema oferece comparar referências geográficas do povoado com registros logísticos históricos de Thoradin; comparação ainda não autorizada nem efetuada. Hipóteses de mithral armazenado, associação entre armazém e pedreira, e ligação logística de Três Fontes com Thoradin permanecem não confirmadas. Nenhuma alteração de posse, despesa, teste, descanso ou medição."
   last_saved_turn: 1939
+
+
+day79_hall_logistics_and_main_gate:
+  activity: "Eron corrige a referência geográfica: Thoradin é distante do Veyra; solicita registros logísticos do Salão e distingue entrada do vestíbulo de portão principal nunca visitado. Sistema apresenta registros históricos de acesso secundário, portão de circulação, estrada, depósito fluvial, postos de apoio e acessos técnicos/emergência. Um posto é preliminarmente compatível com região de Três Fontes, sem confirmação. Inspeção dos acessos autorizada dia50, resultados não estabelecidos nesta cena; Sistema oferece condução interna sem abrir selamento. Ed sugere avaliar aproveitamento da estrada histórica. Detalhes novos adjudicados narrativamente; nenhuma abertura, deslocamento, obra, despesa ou rolagem."
+  scene: "Baraz-Khaz, noite do Dia79"
+  last_saved_turn: 1941
