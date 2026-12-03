@@ -7468,3 +7468,15 @@ day80_ventilation_plan_comparison:
   military_reserve_ready: 30
   gate_open: true
   last_saved_turn: 2047
+
+
+day80_ventilation_security_assessment:
+  activity: "Eron pergunta chances de romper proteção da ventilação. Sistema estima risco qualitativo extremamente baixo com ferramentas convencionais; mineração comum muito baixo, equipamento pesado baixo, explosivos baixo para invasão mas maior risco de dano, magia indeterminada, artefatos sujeitos a permissões, sabotagem possível. Estimativas adjudicadas para infraestrutura fictícia, condicionadas ao diagnóstico operacional, sem probabilidade numérica, inspeção física ou conhecimento dos recursos do acampamento. Ed destaca dano potencial; Sistema recomenda vigilância permanente e monitoramento interno. Nenhuma ordem executada, rolagem, despesa ou alteração mecânica; portão permanece aberto."
+  scene: "Baraz-Khaz, Caminho do Saber, Dia80"
+  conventional_intrusion_risk: "Muito baixo, condicional"
+  sabotage_possible: true
+  specialized_magic_risk: "Indeterminado"
+  physical_inspection_completed: false
+  extra_guard_deployed: false
+  gate_open: true
+  last_saved_turn: 2049
