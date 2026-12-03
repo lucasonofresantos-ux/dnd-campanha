@@ -590,3 +590,5 @@
 - [2052–2053] Planejamento das placas autorizado; Ed e Thaelion confirmam acompanhamento, Vaeltharion em prontidão. SESSION_0002_FULL.md.
 
 - [2054–2055] Eron suspeita de emboscada; Thaelion propõe reconhecimento prévio, sem partida. SESSION_0002_FULL.md.
+
+- [2056–2057] Gruner designado interino; fechamento do portão; Eron, Ed e Thaelion chegam furtivamente ao segundo acampamento. Seis indivíduos visíveis. SESSION_0002_FULL.md.
