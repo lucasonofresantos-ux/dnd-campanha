@@ -3401,3 +3401,26 @@ Olma pega um dos rolinhos de linho e o embrulha em papel.
 - **Condições do Jogador** — 39/39 PV, CA 17, dois espaços de magia de 1º círculo disponíveis. Na bolsa, 500 PO, dez poções de cura e provisões para Lina e os dois filhos por trinta dias.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1890] JOGADOR
+
+- Acha que uma porção de cura resolve a mão dela ?
+
+## [1891] MESTRE
+
+Olma ergue os olhos, interessada.
+
+— Uma poção de cura? Sim, acredito que uma comum seja suficiente. O corte é profundo, mas está cicatrizando bem. Não encontrei sinais de infecção nem de lesão grave nos tendões. A magia pode acelerar a recuperação e devolver o movimento da mão sem dor.
+
+Ela apoia os braços no balcão.
+
+— Eu examinaria a mão depois, para ter certeza de que ela pode voltar ao trabalho. Por acaso tu tens uma dessas poções contigo, Eron? Seria uma bênção para aquela mulher e os dois pequenos.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Casa das Ervas, Três Fontes, fim da tarde do dia 79.
+- NPCs Presentes e Relação: Olma, boticária.
+- Linha de Missão Ativa: Ajudar Lina e encontrar Ed na estalagem.
+- Eventos Cruciais Ocorridos: Olma considera uma poção comum adequada; cura ainda não realizada.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 10 poções de cura comuns e provisões para Lina por 30 dias.
+
+**GitHub:** transcrição da sessão 0002 com commit confirmado.
