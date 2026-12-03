@@ -6960,3 +6960,9 @@ day79_thaelion_reconnaissance_offer:
   activity: "Eron informa Ed de que Vaeltharion é dragão amigável que visita o Vale. Mostra a Thaelion luz no setor norte e hipótese de depósito ou veio de mithral, ponderando interromper exploração. Ed reage com surpresa; Thaelion observa luz, recomenda reconhecimento discreto, distinguir trabalhadores de responsáveis e verificar direitos antes de exigir paralisação. Oferece acompanhar Eron, que ainda não aceitou. Fogueira, mineração, mithral, acampamento, guardas e ilegalidade não confirmados; fala de Thaelion é hipótese. Portão principal continua aberto; nenhuma partida, convocação de dragão, confronto, despesa ou rolagem."
   main_gate_open: true
   last_saved_turn: 1957
+
+
+day79_thaelion_childhood_reminiscence:
+  activity: "Eron elogia a discrição de Thaelion e seu nome Vento de Prata. Thaelion reage afetuosamente, relata lembranças de aprendizado de caça na infância e atribui ensinamentos a Gruner, Brakka e a si próprio. Relatos de NPC introduzidos nesta cena, sem impor reação ou lembrança ao jogador. Ed pergunta sobre aprendizado de furtividade. Thaelion pergunta quando Eron pretende fazer reconhecimento, sem limitar outras ações. Portão principal permanece aberto; nenhuma partida, despesa, combate ou rolagem."
+  main_gate_open: true
+  last_saved_turn: 1959
