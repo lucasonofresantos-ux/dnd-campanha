@@ -1388,3 +1388,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79. Eron brinca sobre os ferreiros; Durnak e Gruner divergem sobre a orientação do primeiro molde e se entendem entre risadas. Trabalho em andamento.
 
 - Dia79. Nikka relata rotina tranquila da família e visita ao jardim medicinal. Brakka correlaciona ponta rochosa da costa com carta antiga; banco de areia e destino dos barcos sem confirmação. Comportas fechadas. Segundo dia de ensaio da runa, previsão dia82. Ferraduras em preparo.
+
+- Dia79. Relatório do Sistema. Manto Élfico em produção, primeira jornada concluída e segunda em curso; dois artesãos, materiais equivalentes a 200 PO reservados, zero desembolso, previsão fim do dia82 condicionada à continuidade. Sem urgência comunicada. Ferraduras ainda por conferir.

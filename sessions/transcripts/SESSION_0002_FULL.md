@@ -3120,3 +3120,39 @@ Brakka segura uma ponta do mapa com a caneca. — No porto eu consegui descobrir
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Bolsa pronta para a viagem.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1870] JOGADOR
+
+- concordo fala nisso
+
+sistema relatório por favor e como anda o manto elfico?
+
+### MESTRE — atualização
+
+As runas do Salão se acendem. O Sistema consulta os registros de Thoradin, da Oficina e da estação onde o manto está sendo tecido.
+
+## [1871] MESTRE
+
+— Guardião, **o Manto Élfico está no segundo dos cinco dias de trabalho. A previsão de entrega é o fim do dia 82.** Os dois artesãos concluíram a primeira jornada ontem. Hoje estão tecendo o capuz e conferindo a continuidade dos fios de encantamento na costura dos ombros. Os materiais previstos, equivalentes a 200 PO, já estavam reservados. A produção segue dentro do prazo, sem desembolso em moedas. Quando receber o manto, será preciso sintonizá-lo antes de usar a magia.
+
+A luz passa de um arco ao seguinte enquanto o Sistema apresenta o restante do relatório do **dia 79, início da tarde**.
+
+| Setor | Situação |
+|---|---|
+| **Oficina e Saber** | A runa de desvio está no segundo dia de ensaio. A meia-armadura continua contigo e será necessária no dia 82, se o ensaio for aprovado. A cimitarra Língua de Fogo, a Adaga de Veneno e a besta de Tiro Repetitivo seguem encomendadas, ainda sem data de entrega confirmada. |
+| **Khaz-Vardun** | Gruner e Durnak trabalham nas quatro ferraduras que faltavam para a entrega de hoje. As quatro ainda precisam passar pela conferência final nos moldes. |
+| **Thoradin** | Comportas fechadas. No último período analisado, os sensores registraram três contatos costeiros e dois fluviais, compatíveis com pequenas embarcações. A ponta rochosa serve de referência para comparar a costa com o mapa antigo. O banco de areia e o local de atracação ainda precisam de verificação. |
+| **Vale, Mina e Lança** | Abastecimento, beneficiamento mineral e produção prioritária de unidades militares seguem as ordens vigentes. Nenhuma ocorrência urgente foi comunicada por esses setores. |
+| **Salão e viagem** | A entrada original voltou a fechar após tua chegada com Durnak. As provisões de Lina e a mercadoria de Harlan estão na tua Bolsa Porta-Tudo, com 500 PO e dez poções de cura comuns. |
+
+— **Nenhuma decisão imediata solicitada, Guardião.** O compromisso com prazo mais próximo é o de Durnak em Três Fontes, no fim do dia.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Salão dos Seis Caminhos, início da tarde do dia 79.
+- **NPCs Presentes e Relação** — Nikka e Brakka contigo. Gruner e Durnak na Oficina.
+- **Linha de Missão Ativa** — Aguardar as ferraduras e retornar a Três Fontes para as entregas.
+- **Eventos Cruciais Ocorridos** — O Sistema confirmou o andamento do Manto Élfico e manteve a previsão para o fim do dia 82, se o trabalho prosseguir sem interrupção.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
+
+**GitHub** — Commit confirmado na sessão 0002.
