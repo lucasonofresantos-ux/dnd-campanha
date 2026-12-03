@@ -7308,3 +7308,15 @@ day80_warehouse_plates_read:
   finds_collected: false
   last_saved_turn: 2021
   transcription_commit: "f1179f33ae57307c26fd2f65281086504f809c50"
+
+
+day80_thaelion_rejoins_and_geography_clarified:
+  activity: "Jogador questiona fora da narrativa a referência a Thoradin por enorme distância. Mestre esclarece inscrição como destino final, não prova rota fluvial direta, meio de transporte interregional desconhecido; geografia canônica preservada, relato de cinquenta anos ao Caminho mais próximo não convertido em distância verificada. Eron apresenta-se também Barba de Cobre, adotado por Gruner, menciona rigor com runas e chama Thaelion dispensando violência. Thaelion ouve e sai da cobertura com arco sem flecha preparada; Garrick reage com surpresa, Ed o apresenta, Borgan amistoso comenta família. Reações e alcance do chamado adjudicados; nenhum reforço ou sinal acionado. Segredo dos Caminhos não revelado. Caixa de achados não recolhida, nenhuma rolagem, despesa ou mudança de recursos."
+  scene: "Antigo armazém mineral, Serra do Veyra, Dia80"
+  party_present: [Eron, Ed, Thaelion]
+  historical_shipping_destination: "Thoradin, destino final; rota interregional desconhecida"
+  direct_fluvial_route_confirmed: false
+  reserve_dispatched: false
+  finds_collected: false
+  last_saved_turn: 2023
+  transcription_commit: "25e76b5c670b3ccdcae48afad066e02411567172"
