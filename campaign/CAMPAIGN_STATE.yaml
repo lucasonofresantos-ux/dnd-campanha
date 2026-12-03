@@ -7019,3 +7019,11 @@ day79_vaeltharion_emergency_air_support:
   main_gate_open: true
   emergency_signal_detected: false
   last_saved_turn: 1971
+
+
+day79_hunting_conversation:
+  activity: "Eron comenta sobre as forças militares disponíveis, recomenda a Ed não acreditar em todas as lendas sobre dragões e elogia as habilidades de caça e furtividade de Thaelion. Ed reage com humor; Vaeltharion manifesta interesse em convidar Thaelion para futura caçada comparativa sem voo, sem agendamento nem aceite de Thaelion. Eron e Ed permanecem no refeitório; Vaeltharion em prontidão junto ao Caminho do Vale; Thaelion em reconhecimento, sem resultado confirmado. Trinta construtos em prontidão conforme ordem anterior; portão principal aberto e alerta exterior mantido; nenhum sinal de emergência comunicado. Sem nova rolagem, combate, gasto ou deslocamento."
+  scene: "Refeitório do Salão dos Seis Caminhos, noite do Dia79"
+  main_gate_open: true
+  emergency_signal_detected: false
+  last_saved_turn: 1973
