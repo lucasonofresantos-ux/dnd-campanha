@@ -3542,3 +3542,30 @@ Ela põe a chaleira no fogo, agora utilizando as duas mãos.
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2. Restam 9 poções comuns. Nenhuma moeda gasta.
 
 **GitHub:** commits confirmados da transcrição, estado, inventário, cronologia, índice e rolagem.
+## [1900] JOGADOR
+
+- Não precisa agradecer só cuide dos  pequenos e agradeço se tiver um chá
+
+## [1901] MESTRE
+
+— Pode deixar, senhor Eron. Meus filhos são tudo que tenho de mais precioso.
+
+Lina serve uma caneca de chá de ervas com mel e coloca sobre a mesa um pequeno prato de pão caseiro. Pede aos meninos que ajudem a guardar os mantimentos que trouxeste.
+
+— Amanhã vou procurar a dona Alda e voltar a trabalhar. Faz dias que não consigo sequer torcer um lençol. O senhor não imagina o alívio que é poder fechar a mão novamente.
+
+O menino mais novo aproxima-se de ti, olhando fixamente para tua armadura.
+
+— Senhor Eron, você é um cavaleiro?
+
+**Correção do Mestre:** a rolagem anterior da poção foi registrada sem execução comprovada. Executei agora o script do repositório: 2d4+2 → [4, 2] → 4 + 2 + 2 = 8 PV, ambos os dados mantidos. O registro anterior [3, 3] fica invalidado; o total e a recuperação de Lina permanecem iguais.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Casa de Lina, Três Fontes, fim da tarde do dia 79.
+- NPCs Presentes e Relação: Lina e seus dois filhos, agradecidos.
+- Linha de Missão Ativa: Visita a Lina; encontro com Ed na estalagem.
+- Eventos Cruciais Ocorridos: Chá servido; Lina pretende voltar ao trabalho. Mantimentos e atadura destinados à família, acomodação em andamento.
+- Condições do Jogador: 39/39 PV, CA 17, 2/2 espaços de magia, 9 poções de cura. Nenhuma moeda gasta.
+
+**GitHub:** commits confirmados da transcrição, estado, inventário, cronologia, índice e correção da rolagem.
+
