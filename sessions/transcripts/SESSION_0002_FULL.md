@@ -5243,3 +5243,46 @@ Thaelion aponta para o prato vazio ao seu lado.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Descanso longo incompleto.
 
 *Passagem de aproximadamente uma hora e chegada de Ed adjudicadas pelo Mestre. Nenhuma rolagem; partida ainda não realizada.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [1998] JOGADOR
+
+- Sim mas come com calma e podemos descer com calma, e coma com toda a calma que está pode ser a última dependendo da reação dos que estão lá em baixo
+
+## [1999] MESTRE
+
+Ed fica imóvel por um instante, com um pedaço de pão a meio caminho da boca.
+
+— Eron... Tu tens um talento extraordinário para estragar o apetite das pessoas.
+
+Thaelion começa a rir.
+
+— Come, Ed. Se acontecer alguma coisa, fica atrás de mim.
+
+— Ótimo. Ontem quase virei aperitivo de dragão e hoje posso morrer defendendo uma escritura. Definitivamente, preciso rever meus honorários.
+
+Ed termina o café, inclusive repetindo os ovos, e vocês seguem até o portão principal. Vaeltharion está acomodado junto à muralha, tendo recebido sua carne.
+
+— Boa viagem, meus amigos. Estarei por aqui caso precisem de mim.
+
+---
+
+**Dia 80 — Manhã | Serra do Veyra**
+
+Vocês iniciam a descida pela antiga estrada de carroças, conduzidos por Thaelion. A luz da manhã revela trechos de pavimentação antiga, canaletas escavadas na rocha e muros de contenção encobertos pela vegetação. Ed observa as estruturas com evidente interesse.
+
+Após aproximadamente uma hora e meia de caminhada, Thaelion indica uma curva adiante e fala em voz baixa:
+
+— O acampamento fica mais à frente. Daqui em diante, convém decidirmos como vamos nos apresentar.
+
+Entre as copas das árvores, é possível distinguir uma coluna de fumaça subindo lentamente.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Antiga estrada de carroças da Serra do Veyra, nas proximidades do acampamento.
+- **NPCs Presentes e Relação:** Thaelion e Ed, aliados.
+- **Linha de Missão Ativa:** Investigar a ocupação e a possível extração mineral na propriedade.
+- **Eventos Cruciais Ocorridos:** Início da expedição. Ed porta a documentação territorial. Vaeltharion e as 30 unidades militares permanecem em prontidão no Salão.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
+
+*Interpretei sua autorização como partida a pé com Ed e Thaelion, deixando o destacamento em reserva. Tempo de viagem e elementos visíveis adjudicados; nenhuma rolagem ou contato com o acampamento ainda. Descanso longo não concluído.*
