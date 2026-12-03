@@ -5522,3 +5522,36 @@ Ed aproxima-se para observar a amostra e depois olha silenciosamente para ti.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
 
 *Valores e descobertas relatadas por Borgan adjudicados pelo Mestre. Nenhum pagamento, transferência da amostra ou teste de identificação realizado.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2012] JOGADOR
+
+- está estrutura parece um depósito isso?
+
+## [2013] MESTRE
+
+Borgan coça a barba e observa a entrada da escavação.
+
+— É uma possibilidade. A galeria possui características pouco comuns para uma mina. Encontramos um piso de pedra aparelhada, paredes relativamente regulares e vestígios de uma entrada larga, aparentemente destinada à passagem de cargas.
+
+Ele aponta para a encosta.
+
+— Desobstruímos aproximadamente quinze metros, mas encontramos um desmoronamento que impede o avanço. Não sabemos o tamanho real da estrutura.
+
+Ed retira uma das plantas da região, observa o relevo e se aproxima de ti, falando discretamente:
+
+— Eron, a antiga estrada, o afluente e os fragmentos metálicos encontrados no entulho... São indícios compatíveis com aquilo que discutimos ontem. Precisamos conferir a localização antes de concluir.
+
+Borgan continua:
+
+— Se quiser, posso mostrar-lhe tudo o que encontramos. Talvez reconheça alguma coisa que passou despercebida por nós.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Acampamento de prospecção, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed, aliado; Borgan, cooperativo; Garrick e trabalhadores; Thaelion na vegetação.
+- **Linha de Missão Ativa:** Investigar a antiga estrutura subterrânea.
+- **Eventos Cruciais Ocorridos:** Identificados indícios arquitetônicos compatíveis com uma estrutura de armazenamento. Galeria parcialmente desobstruída.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
+
+*Características e extensão relatadas por Borgan adjudicadas pelo Mestre. A identificação como depósito permanece uma hipótese. Nenhuma inspeção direta, rolagem ou pagamento.*
