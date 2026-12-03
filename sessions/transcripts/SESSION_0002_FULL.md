@@ -3445,3 +3445,26 @@ Olma sorri e empurra o embrulho com a atadura na tua direção.
 - Condições do Jogador: 39/39 PV, CA 17, 2/2 espaços de magia, 10 poções de cura e provisões para Lina e seus filhos por 30 dias.
 
 **GitHub:** transcrição, estado e índice atualizados; commits confirmados.
+
+## [1894] JOGADOR
+
+- Vou lá minha amiga e levo a atadura para ela
+
+## [1895] MESTRE
+
+— Que os deuses te acompanhem, Eron — responde Olma, entregando o embrulho.
+
+Tu segues pelas ruas de Três Fontes em direção ao moinho. O sol começa a desaparecer atrás das colinas e o som da água movimentando a roda torna-se mais intenso. Na última casa antes da ponte, reconheces o lençol azul na janela. A construção é humilde, mas bem cuidada, com um pequeno canteiro de ervas e algumas roupas estendidas no quintal.
+
+Dois meninos brincam junto à cerca. O mais velho, aparentando oito anos, percebe tua aproximação e chama pela mãe. Lina aparece à porta, com a mão direita enfaixada e um avental remendado.
+
+— Boa tarde, senhor. Está precisando que eu lave alguma roupa? Se puder esperar uns dias, consigo fazer um bom preço.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Casa de Lina, junto à ponte do moinho, fim da tarde do dia 79.
+- NPCs Presentes e Relação: Lina, lavadeira, e seus dois filhos.
+- Linha de Missão Ativa: Auxiliar Lina; encontrar Ed na estalagem.
+- Eventos Cruciais Ocorridos: Eron recebeu a atadura de Olma e chegou à casa de Lina. A entrega dos donativos ainda não ocorreu.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2. Carrega 10 poções de cura, a atadura e provisões para 30 dias.
+
+**GitHub:** transcrição, estado e índice atualizados; commits confirmados.
