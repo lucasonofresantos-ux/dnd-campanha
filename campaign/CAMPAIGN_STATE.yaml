@@ -6876,3 +6876,8 @@ day79_ed_inheritance_revelation:
   activity: "Eron apresenta Salão dos Seis Caminhos como herança adotiva do Guardião, anterior ao reino; relata que em 50m atravessam distância superior a 50 anos de viagem. Ed ouve, não verifica medida, acompanha Eron ao refeitório, reafirma sigilo e pergunta se passagens levam a outros lugares do mundo. Construto aproxima-se para atender; nenhuma cerveja servida ou consumida ainda. Sem teste, gasto, descanso ou nova visita aos Caminhos."
   scene: "Refeitório do Salão dos Seis Caminhos, noite do Dia79"
   last_saved_turn: 1929
+
+day79_ed_valley_and_lore_visit:
+  activity: "Eron propõe cerveja, observação do céu no Vale e consulta ao Saber para mapas de cerca de 3000 anos. Construto serve duas canecas e travessa de queijo, pão e carne defumada. Ambos bebem, sem efeito mecânico de álcool; consumo alimentar não confirmado. Ed visita Barak-Zirak, usa bússola e observa diferenças qualitativas nas posições das constelações, sem determinar coordenadas, distância ou mecanismo. Observações e bússola adjudicadas pelo Mestre. Ambos chegam a Baraz-Khaz; Sistema cumprimenta Eron, Ed se surpreende com fala. Consulta cartográfica ainda não efetuada. Nenhuma rolagem, gasto monetário, descanso longo, abertura de saída exterior ou alteração de inventário transportado."
+  scene: "Baraz-Khaz, noite do Dia79"
+  last_saved_turn: 1931
