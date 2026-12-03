@@ -7333,3 +7333,16 @@ day80_borgan_contract_instructions:
   territorial_cash_gp: 1923.22
   last_saved_turn: 2025
   transcription_commit: "195c85fbef5b04eca389648d089251ae6a82730e"
+
+
+day80_baldren_map_analysis:
+  activity: "Eron pede mapa para avaliar com Ed e autoriza rolagens com Orientação até sucesso. Borgan apresenta pergaminho, Ed usa sua planta. Investigação CD16 com auxílio Ed: 2d20kh1+6 [13,19] mantém índice1 face19 +6=25, Orientação 1d4 [3], combinado28, sucesso primeira tentativa. Execução real container.exec Python com hash Git d35af70119bf684ea055619bb10678a1c4b03bbb verificado antes de executar. Quinze minutos de análise, mapa cópia recente de cartografia antiga, inscrições em anão antigo com anotações em comum, símbolo original de armazenamento, indicação ferro acrescentada com tinta diferente, sem acessos aos Caminhos. Ed conjectura origem cartográfica comum com mapa enviado a Gruner, não identidade de exemplar. Borgan pergunta conhecimento prévio de Baldren. Mapa esquemático apresentado, sem escala nem medição. Conteúdo e CD adjudicados; autor das alterações e intenção de Baldren desconhecidos. Duas cartas não examinadas, mapa e achados não recolhidos, sem despesa, dano ou gasto de espaços; Orientação encerrada."
+  scene: "Antigo armazém mineral, Serra do Veyra, Dia80"
+  map_reviewed: true
+  letters_reviewed: false
+  map_collected: false
+  finds_collected: false
+  guidance_active: false
+  territorial_cash_carried_gp: 400
+  last_saved_turn: 2027
+  transcription_commit: "acdae36968c74e84c1ad3418500d6c14983d6312"
