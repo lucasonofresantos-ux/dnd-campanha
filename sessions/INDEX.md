@@ -542,3 +542,5 @@
 - [1962–1963] Thaelion aceita reconhecimento noturno e parte; três lampejos de emergência combinados. Destacamento completo de dez unidades no portão. Nenhum resultado ou teste resolvido. SESSION_0002_FULL.md.
 
 - [1964–1965] Eron mantém alerta e designa reforços; 30 unidades no total, dez presentes e vinte em preparação. Jantar com Ed no refeitório; Thaelion ainda em reconhecimento. SESSION_0002_FULL.md.
+
+- [1966–1967] Eron consulta presença de Vaeltharion; Sistema confirma dragão repousando no Vale. Ed pergunta seu porte. Reconhecimento de Thaelion em andamento. SESSION_0002_FULL.md.
