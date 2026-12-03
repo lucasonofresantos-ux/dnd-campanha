@@ -6069,3 +6069,48 @@ O anão respira fundo e olha diretamente para ti.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
 
 *Sem nova rolagem. Correção de auditoria: a execução em Python dos dados do turno anterior não foi demonstrada, apesar da afirmação de que havia ocorrido. Os resultados numéricos ficam invalidados como rolagens auditadas; as cartas e descobertas narrativas permanecem estabelecidas, sem rerrolagem retroativa.*
+
+
+## [2034] JOGADOR
+
+- Eu ainda tenho que ver se vale a pena levar isso para o intendente, mas se quiser ficar na Alda em três fontes eu pago a sua estadia e dos seus homens só falar para a Alda que mandei você lá, melhor deixa eu escrever para ela
+
+Alda pode dar pouso e comida a estes homens, e coloque na minha conta que eu pago assim que for aí
+
+Eron River
+
+- Isso vai ser o bastante para ela
+- Pai vamos voltar lá para cima com o ed
+
+## [2035] MESTRE
+
+Borgan recebe a carta, dobra-a cuidadosamente e guarda-a no bolso interno do casaco.
+
+— Já pagou as dívidas dos meus homens e agora ainda nos oferece comida e alojamento? Eron, se algum dia precisar de um mestre mineiro ou de uma equipe de escavação, procure-me. Conheço bons profissionais e sei reconhecer um homem de palavra.
+
+Ele chama Garrick e Ordek, ordenando que recolham as ferramentas e preparem as carroças para seguirem a Três Fontes. A caixa com os achados permanece no armazém, conforme a oferta anterior de Borgan.
+
+— Deixem tudo como está. Ninguém mais toca naquela galeria.
+
+Thaelion ajeita o arco sobre o ombro.
+
+— Vamos, filho.
+
+Vocês três retomam a antiga estrada, subindo em direção ao Salão dos Seis Caminhos. A subida leva aproximadamente duas horas. Durante o percurso, Ed mantém a pasta de documentos protegida dentro de sua bolsa.
+
+Ao se aproximarem da plataforma do portão principal, vocês avistam os construtos que permanecem de prontidão. Vaeltharion também está nas proximidades.
+
+Ed olha para ti.
+
+— Eron, acho que deveríamos comparar o mapa de Baldren com os arquivos do Saber. Se descobrirmos qual era a extensão da cartografia original, talvez consigamos estimar quanto ele sabe e quais lugares poderia estar procurando.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Plataforma exterior do portão principal do Salão dos Seis Caminhos, dia 80.
+- **NPCs Presentes e Relação:** Thaelion, Ed e Vaeltharion, aliados; 30 unidades militares em prontidão no complexo. Borgan e seus homens preparando a partida.
+- **Linha de Missão Ativa:** Investigar Baldren e a origem de seus mapas.
+- **Eventos Cruciais Ocorridos:** Carta entregue a Borgan autorizando hospedagem e alimentação na Alda por conta de Eron. Prospecção suspensa. Retorno à plataforma.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
+
+*Interpretei “voltar lá para cima” como retornar ao portão principal pela estrada conhecida. Duração da subida e reações adjudicadas pelo Mestre. Nenhuma rolagem, despesa efetiva de hospedagem ou chegada dos trabalhadores à estalagem confirmada. Os achados permanecem no armazém.*
