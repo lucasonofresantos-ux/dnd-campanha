@@ -1435,3 +1435,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79, noite. Eron solicita cartografia histórica do Veyra ao Saber. Sistema apresenta quatro conjuntos anteriores ao selamento: topografia regional, planta da montanha, geologia/mineralogia e ligações dos Caminhos. Ed cogita compatibilização com levantamento atual e identificação da pedreira; nenhuma verificação, cópia ou conclusão ainda.
 
 - Dia79, noite. Eron entrega exemplar do perímetro atual ao Saber e autoriza processamento cartográfico. Sistema apresenta sobreposição preliminar e duas áreas históricas de extração no norte, ferro e rocha ornamental com ocorrências metálicas secundárias. Ed solicita cópia para campo; versão integral restrita ao Guardião. Nenhuma nova medição, confirmação de pedreira atual ou rolagem.
+
+- Dia79, noite. Eron consulta navegabilidade e depósito regional. Sistema identifica infraestrutura histórica de transporte mineral, afluentes parcialmente navegáveis, rio principal, armazém dentro do perímetro preliminar e embarcadouro. Condições atuais desconhecidas; Ed sugere vistoria. Sem rolagem ou gasto.
