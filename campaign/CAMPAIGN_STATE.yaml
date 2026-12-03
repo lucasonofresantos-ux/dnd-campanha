@@ -7480,3 +7480,20 @@ day80_ventilation_security_assessment:
   extra_guard_deployed: false
   gate_open: true
   last_saved_turn: 2049
+
+
+day80_ventilation_guard_and_boundary_signs:
+  activity: "Eron autoriza vigilância interna e inspeção da ventilação, manifesta intenção de visitar segundo acampamento, pergunta voluntários e consulta Ed sobre placas nas divisas. Sistema aceita destinar quatro sentinelas existentes das 30 unidades em prontidão e equipe de manutenção; deslocamento e inspeção ainda não concluídos, 26 unidades permanecem destinadas à reserva geral quando destacamento efetivado. Vaeltharion oferece acompanhamento ou prontidão, prefere não prejudicar diálogo. Ed aceita ir com títulos e plantas; Sistema encaminha convite a Thaelion, que confirma disponibilidade. Ed recomenda placas nos acessos, estradas, trilhas e vértices identificados, perímetro aproximado 29,3km já registrado, respeito a direitos de passagem e concessão mineral anterior. Esboço de placa de propriedade particular sem mencionar Salão, proíbe exploração, escavação e retirada sem autorização, ressalvados direitos constituídos. Nenhuma fabricação, instalação, contratação, partida, rolagem ou despesa; portão aberto. Quantidade de sentinelas e reações adjudicadas pelo Mestre."
+  scene: "Baraz-Khaz, Caminho do Saber, Dia80"
+  ventilation_guard_assigned: 4
+  ventilation_guard_arrival_confirmed: false
+  general_reserve_after_assignment: 26
+  maintenance_inspection_authorized: true
+  maintenance_inspection_completed: false
+  expedition_volunteers: [Ed, Thaelion]
+  vaeltharion_support_offered: true
+  expedition_started: false
+  boundary_signs_proposed: true
+  boundary_signs_installed: 0
+  gate_open: true
+  last_saved_turn: 2051
