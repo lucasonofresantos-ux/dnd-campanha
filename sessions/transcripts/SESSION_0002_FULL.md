@@ -4034,3 +4034,51 @@ Ed volta-se imediatamente para ti.
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns. Cerveja servida e consumida; sem condição mecânica de embriaguez.
 
 **GitHub:** commits confirmados da transcrição, estado, índice e cronologia. Nenhuma rolagem nesta cena; observações astronômicas qualitativas adjudicadas pelo Mestre.
+
+## [1932] JOGADOR
+
+- Cara depois de um tempo você só aceita a primeira vez que entrei aqui achei que a Alda tinha colocado cogumelos na comida e eu estava louco, depois eu só aceitei e toquei em frente e fala sim
+- Sistema os mapas do Veyra que tiver da serra e da montanha com altimetria se tiver
+- Quem sabe achamos o original daquele que mandamos para o Gruner e algo que possa ajudar, e talvez minérios ou algo assim
+
+## [1933] MESTRE
+
+Ed ri.
+
+— Cogumelos da Alda! Essa foi boa. Amanhã vou olhar com muita desconfiança para o ensopado dela.
+
+A mesa de consulta do Saber se ilumina após tua solicitação. Algumas inscrições rúnicas percorrem sua superfície.
+
+— **Solicitação recebida, Guardião. Localizei quatro conjuntos de registros cartográficos históricos referentes à região do Veyra.**
+
+O Sistema apresenta os documentos disponíveis.
+
+| Registro histórico | Conteúdo |
+|---|---|
+| Carta topográfica regional | Serras, montanhas, vales, rios e curvas de nível. |
+| Planta do Monte Veyra | Relevo detalhado, acessos antigos e referências de superfície. |
+| Carta geológica e mineral | Afloramentos, formações rochosas, ocorrências minerais e antigas explorações. |
+| Carta de ligação dos Seis Caminhos | Localização e conexões das instalações de Thûn-Khazad. |
+
+— Os registros antecedem o selamento do complexo. Recomendo confrontá-los com medições contemporâneas antes de utilizá-los para obras ou navegação. Não posso garantir que os cursos d'água e as condições do terreno permaneçam inalterados.
+
+Ed aproxima-se da mesa, completamente absorto.
+
+— Eron... olha essas curvas de nível! Se conseguirmos compatibilizar as referências antigas com nossos marcos atuais, podemos orientar o restante do levantamento com muito mais eficiência. E essa carta mineral talvez mostre a pedreira que estamos procurando!
+
+O Sistema acrescenta:
+
+— Posso apresentar as cartas sobrepostas, converter as unidades antigas e produzir cópias físicas. Para identificar o documento que enviou ao senhor Gruner, recomendo comparar diretamente os exemplares.
+
+Ed olha para ti, sorrindo.
+
+— Meu amigo, acho que hoje vai ser difícil me convencer a dormir.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Baraz-Khaz, noite do dia 79.
+- NPCs Presentes e Relação: Ed, cartógrafo aliado; Sistema.
+- Linha de Missão Ativa: Compatibilizar cartografia histórica e atual; localizar a pedreira.
+- Eventos Cruciais Ocorridos: Quatro conjuntos cartográficos históricos encontrados. Original do mapa de Gruner ainda não identificado.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+**GitHub:** transcrição, estado, índice e cronologia com commits confirmados. Acervo histórico introduzido nesta cena pelo Mestre; nenhuma rolagem necessária.
