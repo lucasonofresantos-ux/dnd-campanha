@@ -4723,3 +4723,36 @@ Ed começa a rir.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Capacidade de carga do dragão ainda não determinada. Entrega das provisões em preparação; nenhum sinal de emergência comunicado ou rolagem nesta cena.*
+
+## [1970] JOGADOR
+
+- Infelizmente meu amigo hoje não é só pela companhia, pedi para meu pai Thaelion investigar uma fogueira aqui a baixo, estão extraindo ou roubando um velho depósito de mithral, e fica a uns 3,5 km, se der merda ele vai dar sinal com a lanterna, apesar de eu achar difícil que o vejam, acho que você pode me levar lá bem rápido, claro se não for um incomodo, e tem falado com o vento de prata? Aposto que sobre caça
+
+## [1971] MESTRE
+
+O Sistema transmite tuas palavras. Pouco depois, a voz grave de Vaeltharion ressoa no refeitório.
+
+— Não seria incômodo algum, meu amigo. Se teu pai precisar de auxílio, podes contar comigo. Três quilômetros e meio é uma distância pequena para minhas asas. Apenas precisaremos de espaço suficiente para decolar.
+
+— E sim, tenho conversado bastante com Vento de Prata. É um caçador que compreende a floresta. Falamos sobre os períodos de reprodução dos animais, a escolha das presas e os territórios de caça. É raro encontrar alguém entre os povos de vida curta que compreenda tão bem o equilíbrio entre predador e presa.
+
+O dragão solta uma risada profunda.
+
+— Embora eu suspeite que ele ainda esteja tentando descobrir como me aproximar sem que eu perceba.
+
+O Sistema acrescenta:
+
+— Vaeltharion já se encontra próximo à entrada do Caminho do Vale. As provisões foram entregues. O destacamento militar também concluiu sua preparação. Até o presente momento, nenhum sinal de emergência foi identificado.
+
+Ed toma mais um gole de cerveja.
+
+— Então temos um caçador que ninguém consegue encontrar, trinta construtos militares e um dragão de prontidão. Acho que nunca estive tão bem protegido durante um levantamento de terras.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; Vaeltharion, aliado em prontidão no Vale; Thaelion em reconhecimento.
+- **Linha de Missão Ativa:** Aguardar o relatório de Thaelion e manter capacidade de socorro.
+- **Eventos Cruciais Ocorridos:** Vaeltharion aceita auxiliar no transporte aéreo em emergência. Provisões entregues; 30 construtos preparados.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Conversas entre Thaelion e Vaeltharion estabelecidas pelo Mestre nesta cena. Decolagem pela saída principal ainda depende de avaliação do espaço exterior. Nenhum sinal de emergência, voo ou nova rolagem.*
