@@ -7184,3 +7184,17 @@ day80_camp_guard_introduction:
   reserve_dispatched: false
   last_saved_turn: 2003
   transcription_commit: "1bdbe70763fb7d3c1aefe86e734f71c29da1aa85"
+
+
+day80_camp_foreman_introduction:
+  activity: "Eron identifica-se, declara propriedade de toda serra e montanha, oferece comprovação e solicita encarregado. Garrick retorna com anão Borgan Pedrafunda, que se apresenta como encarregado da prospecção, afirma possuir autorização fornecida pelo contratante e pede exame dos títulos. Ed abre bolsa e prepara documentos, sem entrega ou conferência. Identidade do contratante, validade e origem da autorização e tipo de minério ainda desconhecidos. Cinco pessoas do acampamento agora visíveis, incluindo Borgan. Thaelion permanece na vegetação, posição exata não verificada. Borgan, aparência e declarações adjudicados pelo Mestre. Nenhuma rolagem, combate, sinal ou alteração de recursos."
+  scene: "Acampamento de prospecção na Serra do Veyra, manhã do Dia80"
+  main_gate_open: true
+  long_rest_completed: false
+  foreman_name_declared: "Borgan Pedrafunda"
+  prospecting_authorization_claimed: true
+  prospecting_authorization_verified: false
+  titles_delivered: false
+  reserve_dispatched: false
+  last_saved_turn: 2005
+  transcription_commit: "27459950621f0bcfc92f85e17cd290aa8d31a680"
