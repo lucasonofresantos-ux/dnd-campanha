@@ -6836,3 +6836,11 @@ day79_school_intention_and_ed:
   carried_common_healing_potions: 9
   school_project: "Intenção futura; não iniciada"
   last_saved_turn: 1913
+
+day79_ed_survey_report:
+  activity: "Ed apresenta 580ha de levantamento interno detalhado na parcela Três Fontes, avanço de 270ha desde Dia73; total 4500ha, 3920ha restantes, Ribeira Alta ainda 0ha detalhados. Previsão 87–90 dias adicionais de campo e revisão posterior; dados fictícios adjudicados nesta cena. Duas alternativas preliminares de traçado, vale e encosta; sem seleção. Alda serve duas jarras, preço a acertar. Sem nova rolagem para a conversa. Auditoria de cura antiga: execução observada em container.exec, git hash-object /tmp/eron-audit-real/dice_roller.py retornou d35af70119bf684ea055619bb10678a1c4b03bbb; Python retornou expression 2d4+2, rolls [2,1], kept_indices [0,1], modifier 2, total5. Invalidar oito resultados anteriores não comprovados da mesma dose. Recuperação narrativa mantida, sem novo consumo."
+  surveyed_ha: 580
+  remaining_ha: 3920
+  survey_progress_percent: 12.8888888889
+  carried_common_healing_potions: 9
+  last_saved_turn: 1915
