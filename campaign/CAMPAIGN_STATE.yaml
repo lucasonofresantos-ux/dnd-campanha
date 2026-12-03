@@ -7082,3 +7082,12 @@ day79_geographic_secrecy:
   main_gate_open: true
   emergency_signal_detected: false
   last_saved_turn: 1985
+
+
+day79_platform_conversation_continues:
+  activity: "Eron manifesta admiração pela engenharia dos Caminhos e brinca novamente sobre Ed como aperitivo. Vaeltharion e Ed reagem com humor; dragão reafirma que já comeu a ovelha oferecida, sem novo consumo. Luz distante segue visível. Construtores continuam limpeza seletiva; nenhuma conclusão ou remoção quantificada. Thaelion em reconhecimento sem resultado ou sinal de emergência comunicado; portão aberto e 30 militares em prontidão. Nenhuma rolagem, combate, despesa ou alteração de recursos. Diálogo e reações adjudicados pelo Mestre."
+  scene: "Plataforma do portão principal, noite do Dia79"
+  main_gate_open: true
+  emergency_signal_detected: false
+  last_saved_turn: 1987
+  transcription_commit: "95a3b38b12d26374e000a8c0c5aba2a7d172f97c"
