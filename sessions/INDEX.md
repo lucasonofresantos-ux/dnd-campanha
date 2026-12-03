@@ -470,3 +470,5 @@
 - [1888–1889] Olma viu Lina pela manhã: corte fechando, dor ao apertar a mão, medicamento disponível. Lina busca serviço que possa fazer com uma mão. Olma oferece atadura gratuita ainda no balcão e prevê visita amanhã cedo. SESSION_0002_FULL.md.
 
 - [1890–1891] Olma considera poção de cura comum adequada à mão de Lina; recomenda reexaminar após administração. Nenhuma poção consumida. SESSION_0002_FULL.md.
+
+- [1892–1893] Olma confirma endereço de Lina: última casa antes da ponte do moinho, lençol azul de cortina. Nenhum item entregue ou utilizado. SESSION_0002_FULL.md.
