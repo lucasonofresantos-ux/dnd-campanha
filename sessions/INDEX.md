@@ -516,3 +516,5 @@
 - [1936–1937] Sistema apresenta registros históricos de navegação, depósito regional e embarcadouro do Veyra; existência e condições atuais por verificar. SESSION_0002_FULL.md.
 
 - [1938–1939] Eron entrega títulos para cópia no Saber e recebe originais de volta. Hipóteses sobre mithral em depósito e Três Fontes como ponto de apoio a Thoradin não confirmadas. SESSION_0002_FULL.md.
+
+- [1940–1941] Eron consulta logística histórica do Salão, não de Thoradin. Sistema identifica portão principal, estrada e postos de apoio; possível ligação com Três Fontes não confirmada. Visita interna oferecida, nenhuma abertura. SESSION_0002_FULL.md.
