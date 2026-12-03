@@ -6925,3 +6925,13 @@ day79_main_gate_opening:
   main_gate: {width_m_approx: 12, height_m_approx: 9, sealed: false, open: true, opening_exposed: true, sensors_active: true, humanoids_detected_in_coverage: false, sentinels_present: 2}
   exterior_road_width_m_approx: 8
   last_saved_turn: 1947
+
+
+day79_main_gate_perception:
+  activity: "Eron informa Percepção 20, interpretada como face natural conforme padrão anterior: 1d20+7 [20]=27, fonte jogador, sem Python. Da soleira interna observa luzes compatíveis com Três Fontes, Ribeira Alta ocultada pelo relevo, trechos refletivos do rio principal, traçado parcial da estrada e ausência de movimentação humana perceptível nas imediações. Sistema informa altitudes históricas aproximadas: portão 780m acima do nível do mar, 420m acima do fundo do vale principal (aprox. 360m). Cotas e paisagem adjudicadas pelo Mestre nesta cena, não medidas. Luz alaranjada oscilante isolada no setor norte, compatível com chama; Ed indica direção do antigo caminho de carroças, sem confirmar pedreira, atividade ou pessoas. Escuridão limita detalhes. Portão permanece aberto, sensores ativos. Nenhum deslocamento exterior, gasto ou novo teste."
+  scene: "Soleira interna do portão principal, noite do Dia79"
+  check: {skill: Perception, expression: "1d20+7", face: 20, modifier: 7, total: 27, source: "Jogador"}
+  historical_elevation_m_approx: 780
+  valley_relative_height_m_approx: 420
+  main_gate_open: true
+  last_saved_turn: 1949
