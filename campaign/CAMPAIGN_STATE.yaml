@@ -7320,3 +7320,16 @@ day80_thaelion_rejoins_and_geography_clarified:
   finds_collected: false
   last_saved_turn: 2023
   transcription_commit: "25e76b5c670b3ccdcae48afad066e02411567172"
+
+
+day80_borgan_contract_instructions:
+  activity: "Eron pergunta se o local foi indicado pelo contratante ou descoberto acidentalmente. Borgan afirma que Baldren forneceu mapa aproximado da encosta, mencionou exploração abandonada de ferro e ordenou desobstrução; instruiu separar metais desconhecidos, inscrições e manufaturados para comunicação direta, ofereceu gratificação por outros metais. Relata que Baldren enviou Ruivo para buscar amostra prateada e depois mandou concentrar trabalhos na galeria, abandonando outras áreas. Oferece mostrar mapa e duas cartas, ainda não examinados. Depoimento adjudicado pelo Mestre, não constitui confirmação independente de intenção ou conhecimento prévio do armazém. Nenhuma rolagem, despesa, item recolhido ou alteração de recursos."
+  scene: "Antigo armazém mineral, Serra do Veyra, Dia80"
+  party_present: [Eron, Ed, Thaelion]
+  evidence_offered: {contractor_map: 1, instruction_letters: 2}
+  evidence_reviewed: false
+  finds_collected: false
+  territorial_cash_carried_gp: 400
+  territorial_cash_gp: 1923.22
+  last_saved_turn: 2025
+  transcription_commit: "195c85fbef5b04eca389648d089251ae6a82730e"
