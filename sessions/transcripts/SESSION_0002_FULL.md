@@ -6642,3 +6642,37 @@ Até o momento, nenhum deles demonstra ter percebido a presença de vocês.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Dados de Eron fornecidos pelo jogador como faces naturais. Rolagens de Thaelion e Ed executadas em Python com o hash do script conferido. Modificador de Ed (+0), dificuldade coletiva, duração e descobertas adjudicados pelo Mestre. Os demais acessos controlados devem permanecer selados; a ventilação continua operacional. A recepção pessoal da ordem por Gruner e a chegada das sentinelas ao posto ainda não foram confirmadas. Nenhum combate ou gasto de recursos.*
+
+
+## [2058] JOGADOR
+
+- Porra podiam ter vindo com mais para deixar mais divertido, qual a melhor abordagem que acha?
+
+## [2059] MESTRE
+
+Thaelion reprime uma risada.
+
+— Seis à vista, filho. Não sabemos quantos estão dentro das tendas. Não reclamaria da quantidade antes de terminar a contagem.
+
+O elfo observa novamente os desconhecidos.
+
+— Eu recomendaria que tu e Ed vos apresentásseis como proprietário e cartógrafo. Eu permaneço oculto, observando. Se forem apenas exploradores, poderemos resolver isso conversando. Se tiverem outras intenções, teremos alguma vantagem.
+
+Ed concorda, falando baixinho:
+
+— Quero ver a reação deles quando apresentarmos os títulos. Também gostaria de descobrir quem os contratou e qual justificativa darão para estarem aqui. Não mencionaria a ventilação nem o armazém.
+
+Thaelion sorri discretamente.
+
+— E tente não assustá-los antes de conseguirmos algumas respostas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Vegetação próxima ao segundo acampamento, dia 80.
+- **NPCs Presentes e Relação:** Thaelion e Ed, aliados; seis desconhecidos visíveis.
+- **Linha de Missão Ativa:** Identificar os ocupantes e seu contratante.
+- **Eventos Cruciais Ocorridos:** Thaelion sugere abordagem diplomática com cobertura discreta.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Abordagem proposta, ainda não executada. Nenhuma nova rolagem. Correção de auditoria: os dois dados dos NPCs no turno anterior não tiveram execução Python demonstrada. Seus valores ficam invalidados como rolagens auditadas; os três testes informados pelo jogador e a posição narrativa atual são preservados.*
