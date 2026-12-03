@@ -5429,3 +5429,51 @@ O segurança obedece, sem demonstrar hostilidade.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
 
 *Vínculo com Baldren e reação de Borgan adjudicados pelo Mestre. A autorização alegada ainda não foi examinada; o pedido de Baldren não equivalia a uma concessão de lavra. Nenhuma rolagem.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2008] JOGADOR
+
+- Ah eu adquiri a terra dos dois condados e segui todos os trâmites, e isso por sua vez gerou o arquivamento da autorização de vocês, começamos pela posse provisória e licença para o levantamento topógrafico do perímetro e então compramos primeiro por três fontes e depois em ribeira alta
+- Ed da um olhada na documentação dele por favor
+
+## [2009] MESTRE
+
+— Com certeza — responde Ed.
+
+Garrick retorna com uma pasta de couro e comunica que os trabalhadores interromperam os serviços. Borgan retira três documentos e os entrega ao cartógrafo, que os examina cuidadosamente, comparando datas, selos e referências administrativas.
+
+Depois de alguns minutos, Ed aponta para o primeiro documento.
+
+— Eron, temos aqui uma situação interessante. Veja:
+
+| Documento | Constatação de Ed |
+|---|---|
+| Requerimento de prospecção | Protocolado por Baldren Ferraz no dia 47. |
+| Contrato de prestação de serviços | Firmado entre Baldren e Borgan. |
+| Planta da área pretendida | Delimitação de 60 hectares para prospecção de ferro. |
+| Autorização definitiva | Não consta entre os documentos apresentados. |
+| Concessão de lavra | Não apresentada. |
+
+— Borgan, isto é um comprovante de protocolo, não uma autorização concedida. Conheço esse processo. Estava pendente quando Eron adquiriu as terras, e o Conselho de Ribeira Alta determinou seu arquivamento.
+
+O anão franze a testa e examina novamente o papel.
+
+— Aquele desgraçado... Baldren garantiu que estava tudo regularizado!
+
+Borgan respira profundamente antes de voltar a falar contigo.
+
+— Senhor River, suspenderei os trabalhos. Contudo, tenho homens contratados, salários a pagar e despesas com equipamentos. Preciso resolver isso com Baldren.
+
+Ele cruza os braços.
+
+— Não pretendo criar problemas com o legítimo proprietário. O que deseja que façamos?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Acampamento de prospecção, Serra do Veyra, manhã do dia 80.
+- **NPCs Presentes e Relação:** Ed, aliado; Borgan, cooperativo; Garrick e três trabalhadores; Thaelion na vegetação.
+- **Linha de Missão Ativa:** Regularizar a ocupação e interromper a prospecção não autorizada.
+- **Eventos Cruciais Ocorridos:** Documentação examinada por Ed. Nenhuma autorização definitiva apresentada. Trabalhos suspensos.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns.
+
+*Documentos apresentados e reações dos NPCs adjudicados pelo Mestre, coerentes com o registro anterior do requerimento de Baldren. A execução formal do arquivamento ainda não foi conferida. Nenhuma rolagem.*
