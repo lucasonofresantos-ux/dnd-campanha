@@ -6917,3 +6917,11 @@ day79_main_gate_first_visit:
   scene: "Câmara interna do portão principal do Salão dos Seis Caminhos, noite do Dia79"
   main_gate: {width_m_approx: 12, height_m_approx: 9, sealed: true, camouflage_active: true, sentinels_present: 2}
   last_saved_turn: 1945
+
+
+day79_main_gate_opening:
+  activity: "Eron ordena consulta dos sensores exteriores e abertura condicional se ninguém próximo. Sistema não detecta humanoides na cobertura, detecta pequenos animais; abre portão principal, duas folhas deslizam lateralmente, sentinelas afastam-se. Acesso permanece aberto, selamento suspenso e abertura exposta, sensores ativos. Da soleira interna Eron e Ed avistam plataforma de pedra com terra/vegetação, dois muros de contenção, estrada de largura aproximada 8m no acesso que desaparece na mata, canaletas em rocha parcialmente obstruídas e pequena construção pétrea parcialmente desmoronada. Elementos ambientais adjudicados pelo Mestre; sem confirmação estrutural, inspeção exterior ou medição de campo. Ed propõe avaliar à luz do dia; não cruza soleira. Nenhuma rolagem, despesa, combate ou obra."
+  scene: "Soleira interna do portão principal, Monte Veyra, noite do Dia79"
+  main_gate: {width_m_approx: 12, height_m_approx: 9, sealed: false, open: true, opening_exposed: true, sensors_active: true, humanoids_detected_in_coverage: false, sentinels_present: 2}
+  exterior_road_width_m_approx: 8
+  last_saved_turn: 1947
