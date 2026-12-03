@@ -1386,3 +1386,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79. Eron descarrega os pertences anteriores da Bolsa no Salão; caixa territorial 2023,22 PO dividido em 500 PO transportadas e 1523,22 PO em custódia. Bolsa recebe provisões de Lina e filhos por 30 dias, 4 cordas de 20 m, 2 lonas enceradas 3x4 m e 10 poções comuns. Reserva contabilizada 110 comuns e 8 maiores. Sem venda, consumo ou partida.
 
 - Dia79. Eron brinca sobre os ferreiros; Durnak e Gruner divergem sobre a orientação do primeiro molde e se entendem entre risadas. Trabalho em andamento.
+
+- Dia79. Nikka relata rotina tranquila da família e visita ao jardim medicinal. Brakka correlaciona ponta rochosa da costa com carta antiga; banco de areia e destino dos barcos sem confirmação. Comportas fechadas. Segundo dia de ensaio da runa, previsão dia82. Ferraduras em preparo.

@@ -3094,3 +3094,29 @@ O martelo para. O silêncio dura uma batida de coração. — Ah, porra. Tô mes
 - **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1868] JOGADOR
+
+- ah são dois bons ferreiros, e como estão as coisas aqui?
+
+### MESTRE — atualização
+
+Nikka puxa um banco para perto de ti. Brakka desenrola o mapa de Thoradin sobre a mesa.
+
+## [1869] MESTRE
+
+— Tão bem, filho. Hoje de manhã um dos teus irmãos apareceu com roupa até o joelho de tanto entrar no riacho do Vale. Perguntei o que ele tinha ido buscar. “A outra bota, mãe.” — Nikka ri. — Já secaram as duas. Eu passei o resto da manhã no Saber, conhecendo o jardim medicinal. Tô começando a me achar aqui dentro. Hoje consegui voltar pro refeitório enquanto o pão ainda tava quente.
+
+Brakka segura uma ponta do mapa com a caneca. — No porto eu consegui descobrir até onde vale a pena confiar nessa carta velha. Olha essa ponta de pedra aqui na costa. Ela ainda aparece nas leituras, bem onde o anão desenhou. Já esse banco de areia na boca do rio… eu deixaria a lápis. Em três mil anos, água carrega muita coisa. — Ele passa a unha pela margem. — Os registros mostram movimento de embarcações, mas por enquanto eu não sei onde elas atracam. As comportas continuam fechadas.
+
+— Quanto ao teu peitoral, o Saber tá no segundo dia de ensaio — acrescenta Nikka. — Continua combinado de pedirem a peça no dia 82. — Da Oficina chegam três pancadas de martelo, uma pausa e mais três. Brakka levanta a caneca. — E agora temos dois ferreiros trabalhando no mesmo ritmo. Aqui em casa, eu diria que a tarde tá indo bem.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Salão dos Seis Caminhos, início da tarde do dia 79.
+- **NPCs Presentes e Relação** — Nikka e Brakka contigo. Gruner e Durnak trabalham na Oficina.
+- **Linha de Missão Ativa** — Aguardar as ferraduras e retornar a Três Fontes. Identificar onde atracam as embarcações próximas a Thoradin.
+- **Eventos Cruciais Ocorridos** — Brakka identificou uma referência rochosa comum à carta antiga e às leituras atuais. A posição do banco de areia e o destino das embarcações seguem em aberto.
+- **Condições do Jogador** — 39/39 PV, CA 17, espaços de magia de 1º círculo 2/2. Bolsa pronta para a viagem.
+
+**GitHub** — Commit confirmado na sessão 0002.

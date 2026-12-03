@@ -6736,3 +6736,7 @@ day79_bag_repacked:
 day79_smiths_joke:
   activity: "Eron brinca sobre os ferreiros; Durnak e Gruner divergem sobre a orientação do primeiro molde e se entendem entre risadas. Trabalho em andamento."
   last_saved_turn: 1867
+
+day79_family_and_port_update:
+  activity: "Nikka relata rotina tranquila da família e visita ao jardim medicinal. Brakka correlaciona ponta rochosa da costa com carta antiga; banco de areia e destino dos barcos sem confirmação. Comportas fechadas. Segundo dia de ensaio da runa, previsão dia82. Ferraduras em preparo."
+  last_saved_turn: 1869
