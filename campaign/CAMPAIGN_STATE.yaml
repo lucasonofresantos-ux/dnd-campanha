@@ -7422,3 +7422,14 @@ day80_aerial_recon_upper_veyra:
   other_dragon_observed: false
   guidance_active: false
   last_saved_turn: 2039
+
+
+day80_ventilation_hypothesis:
+  activity: "Eron comenta fome do dragão e preocupação com testemunhas, formula hipótese de que ocupantes buscam saída de ventilação. Vaeltharion recusa devorar pessoas por avistamento e distingue voo de prova de fortaleza, considera possibilidade de dano a ventilação caso hipótese correta, sugere conferência pelo Sistema. Mantém voo planado em altitude e se afasta gradualmente da clareira. Nenhum ataque, pouso, interrogatório, identificação de ocupantes, confirmação de ventilação ou gasto de recursos. Auditoria: execução Python das seis expressões do turno2039 não demonstrada; invalidar resultados numéricos como dados auditados, preservar descobertas narrativas sem rerrolagem retroativa."
+  scene: "Em voo sobre Monte Veyra, Dia80"
+  flight_ongoing: true
+  ventilation_hypothesis_confirmed: false
+  affiliation_confirmed: false
+  dragon_detection_confirmed: false
+  guidance_active: false
+  last_saved_turn: 2041
