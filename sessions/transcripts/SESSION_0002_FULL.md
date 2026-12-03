@@ -3375,3 +3375,29 @@ Na **Casa das Ervas**, junto à segunda fonte, a porta ainda está aberta. Olma 
 - **Condições do Jogador** — 39/39 PV, CA 17, dois espaços de magia de 1º círculo disponíveis. Na bolsa, 500 PO, dez poções de cura e comida para Lina e os dois filhos por trinta dias.
 
 **GitHub** — Commit confirmado na sessão 0002.
+
+## [1888] JOGADOR
+
+- Ah é sobre a Lina ouvi que ela não está muito bem
+
+## MESTRE — atualização
+
+Vou conferir o relato de Alda para manter a conversa com Olma coerente com o atendimento de Lina.
+
+## [1889] MESTRE
+
+— Ah, a Lina. Troquei a atadura dela hoje cedo. O corte na palma tá fechando bem. O que ainda dói é apertar a mão. Ela tentou torcer a ponta do avental aqui mesmo, pra me mostrar que já podia voltar à tina. Teve que largar o pano.
+
+Olma pega um dos rolinhos de linho e o embrulha em papel.
+
+— Pelo que vi de manhã, ela tem o remédio de que precisa. O que preocupa a Lina é ficar mais uns dias sem ganhar pela lavagem. Quando eu disse que queria ver a mão dela amanhã, a primeira coisa que me perguntou foi se eu sabia de algum serviço que desse pra fazer sentada, com uma mão só. — Olma pousa o embrulho no balcão. — Se tu vai passar lá, pode levar essa atadura pra ela? É por minha conta. E diz que amanhã cedo eu mesma passo na casa dela. Poupa a caminhada.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual** — Casa das Ervas, Três Fontes, fim da tarde do dia 79.
+- **NPCs Presentes e Relação** — Olma Ramo, boticária que acompanha a recuperação de Lina.
+- **Linha de Missão Ativa** — Entregar as provisões a Lina. Ed é esperado à noite na estalagem de Alda.
+- **Eventos Cruciais Ocorridos** — Segundo Olma, o corte está fechando, mas Lina ainda sente dor ao torcer roupa. Olma ofereceu uma atadura e fará uma visita amanhã cedo. O embrulho está no balcão.
+- **Condições do Jogador** — 39/39 PV, CA 17, dois espaços de magia de 1º círculo disponíveis. Na bolsa, 500 PO, dez poções de cura e provisões para Lina e os dois filhos por trinta dias.
+
+**GitHub** — Commit confirmado na sessão 0002.
