@@ -1302,3 +1302,8 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 
 2026-12-03,ERON-RIVER-ASTERION-001,day80_baldren_map_turn2027,1,2d20kh1+6,"13;19","Índice1 mantido; CD16; Python executado hash d35af70119bf684ea055619bb10678a1c4b03bbb; combinado28",25,true
 2026-12-03,ERON-RIVER-ASTERION-001,day80_baldren_map_guidance_turn2027,1,1d4,3,"Índice0 mantido; Python executado; combinado28",3,true
+
+2026-12-03,ERON-RIVER-ASTERION-001,day80_baldren_letters_turn2031,1,2d20kh1+6,"1;10","Mantido índice1; CD15; execução container.exec Python hash d35af70119bf684ea055619bb10678a1c4b03bbb; combinado19",16,true
+2026-12-03,ERON-RIVER-ASTERION-001,day80_baldren_letters_guidance_turn2031,1,1d4,3,"Mantido índice0; combinado19",3,true
+2026-12-03,ERON-RIVER-ASTERION-001,day80_baldren_document_comparison_turn2031,1,2d20kh1+6,"13;1","Mantido índice0; CD17; execução container.exec Python hash d35af70119bf684ea055619bb10678a1c4b03bbb; combinado22",19,true
+2026-12-03,ERON-RIVER-ASTERION-001,day80_baldren_document_comparison_guidance_turn2031,1,1d4,3,"Mantido índice0; combinado22",3,true
