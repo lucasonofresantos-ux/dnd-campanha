@@ -574,3 +574,5 @@
 - [2036–2037] Ed aceita confrontar cartografia no Saber; Vaeltharion aceita reconhecimento aéreo do Veyra, aguarda montaria. SESSION_0002_FULL.md.
 
 - [2038–2039] Reconhecimento aéreo com Vaeltharion; três testes reais bem-sucedidos, duas possíveis tendas e movimento humano na encosta superior; voo em curso. SESSION_0002_FULL.md.
+
+- [2040–2041] Hipótese de saída de ventilação; Vaeltharion mantém altitude e sugere conferência; correção de auditoria turno2039. SESSION_0002_FULL.md.
