@@ -7497,3 +7497,15 @@ day80_ventilation_guard_and_boundary_signs:
   boundary_signs_installed: 0
   gate_open: true
   last_saved_turn: 2051
+
+
+day80_boundary_sign_planning_and_companions:
+  activity: "Eron aprova planejamento da implantação das placas e repete pergunta sobre acompanhantes. Ed aceita planejar com auxiliares conforme levantamento, priorizando acessos conhecidos; nenhuma quantidade, fabricação ou instalação definida. Thaelion chega ao Saber equipado e confirma que acompanha Eron, Ed confirma e prepara bolsa de documentos. Vaeltharion fica disponível em prontidão e oferece alternativa de transporte aéreo, não aceita ainda. Reações adjudicadas. Nenhuma partida, rolagem, despesa ou alteração de recursos. Quatro sentinelas designadas aguardam confirmação de chegada ao posto; portão permanece aberto."
+  scene: "Baraz-Khaz, Dia80"
+  boundary_sign_planning_authorized: true
+  boundary_signs_installed: 0
+  expedition_volunteers: [Ed, Thaelion]
+  vaeltharion_standby: true
+  expedition_started: false
+  gate_open: true
+  last_saved_turn: 2053
