@@ -544,3 +544,5 @@
 - [1964–1965] Eron mantém alerta e designa reforços; 30 unidades no total, dez presentes e vinte em preparação. Jantar com Ed no refeitório; Thaelion ainda em reconhecimento. SESSION_0002_FULL.md.
 
 - [1966–1967] Eron consulta presença de Vaeltharion; Sistema confirma dragão repousando no Vale. Ed pergunta seu porte. Reconhecimento de Thaelion em andamento. SESSION_0002_FULL.md.
+
+- [1968–1969] Vaeltharion aceita aguardar próximo ao Caminho do Vale; cerveja e ovelha assada requisitadas. Capacidade de carga desconhecida. SESSION_0002_FULL.md.
