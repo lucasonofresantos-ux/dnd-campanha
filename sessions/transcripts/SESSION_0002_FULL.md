@@ -6114,3 +6114,42 @@ Ed olha para ti.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
 
 *Interpretei “voltar lá para cima” como retornar ao portão principal pela estrada conhecida. Duração da subida e reações adjudicadas pelo Mestre. Nenhuma rolagem, despesa efetiva de hospedagem ou chegada dos trabalhadores à estalagem confirmada. Os achados permanecem no armazém.*
+
+
+## [2036] JOGADOR
+
+- Faça isso eu quero ver uma coisa e é mais rápido ver de cima
+- Meu amigo alado se importa de dar uma volta por cima do Veyra, agora que temos alguns "curiosos" por perto e assim você também já conhece a região, talvez goste do passeio ou achemos mais um parente seu no topo do Veyra, se bem que em vulcões adormecidos costumam ser dragões de fogo
+
+## [2037] MESTRE
+
+Ed acomoda a bolsa sobre o ombro.
+
+— Vou ao Saber e peço ao Sistema que compare os mapas. Quando voltar, espero ter alguma coisa interessante para te mostrar.
+
+Vaeltharion ergue a cabeça e abre parcialmente as asas, soltando uma risada grave.
+
+— Um passeio pelas montanhas? Com prazer! Já estava começando a sentir falta de voar sob um céu diferente daquele do Vale. Quanto aos meus parentes, dragões vermelhos realmente apreciam montanhas vulcânicas. Mas espero que não tenhas adquirido um vulcão com um proprietário anterior ainda adormecido dentro dele.
+
+Thaelion ri.
+
+— Conhecendo meu filho, daqui a pouco estará oferecendo cerveja ao dragão e perguntando se ele sabe administrar alguma coisa.
+
+Vaeltharion aproxima-se da extremidade da plataforma e abaixa o corpo para facilitar tua montaria.
+
+— Podemos contornar toda a serra e observar as encostas, as estradas e o cume. Porém, se houver alguém lá embaixo, também poderá me avistar. Convém mantermos altitude até identificarmos algo interessante.
+
+O dragão vira a cabeça em tua direção.
+
+— Pronto para conhecer tuas terras de uma perspectiva diferente?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Plataforma do portão principal, Monte Veyra, dia 80.
+- **NPCs Presentes e Relação:** Vaeltharion e Thaelion, aliados; Ed encarregado da análise cartográfica.
+- **Linha de Missão Ativa:** Reconhecimento aéreo do Veyra e investigação dos mapas de Baldren.
+- **Eventos Cruciais Ocorridos:** Vaeltharion aceita o voo. Ed aceita comparar os documentos com o acervo do Saber.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
+
+*O voo ainda não começou. Nenhuma rolagem, despesa ou alteração de recursos. A presença de outro dragão no Veyra não foi confirmada.*
