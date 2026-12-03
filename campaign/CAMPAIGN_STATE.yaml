@@ -7454,3 +7454,17 @@ day80_return_to_saber_cartographic_comparison:
   ventilation_hypothesis_confirmed: false
   affiliation_confirmed: false
   last_saved_turn: 2045
+
+
+day80_ventilation_plan_comparison:
+  activity: "Eron autoriza confronto cartográfico restrito e suspeita de equipe de invasão procurando ventilação por impossibilidade de entrar pela porta. Sistema exibe corte vertical do Monte Veyra e condutos; Ed com auxílio de Vaeltharion estima posição da clareira. Sobreposição indica mesmo setor de uma estrutura exterior de ventilação, sem coordenadas ou distância medidas. Sistema informa abertura camuflada em rochas, conduto e barreiras internas operacionais, acesso de manutenção protegido pelo lado interno, nenhuma violação registrada. Características e diagnóstico introduzidos por adjudicação nesta cena; não equivalem a inspeção física atual nem prova de ausência de tentativa. Ed relaciona proibição na carta e possível segundo acampamento; Vaeltharion questiona conhecimento dos ocupantes. Sistema recomenda inspeção interna, vigilância e considerar fechamento do portão; nenhuma ordem executada. Intenção, identidade e vínculo com Baldren não comprovados. Sem rolagem ou mudança de recursos."
+  scene: "Baraz-Khaz, Caminho do Saber, Dia80"
+  ventilation_plan_presented: true
+  camp_same_sector_as_ventilation: true
+  camp_exact_distance_verified: false
+  ventilation_status: "Operacional, nenhuma violação registrada; inspeção física pendente"
+  intrusion_intent_confirmed: false
+  affiliation_confirmed: false
+  military_reserve_ready: 30
+  gate_open: true
+  last_saved_turn: 2047
