@@ -4260,3 +4260,36 @@ Ele olha para a representação do Monte Veyra.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *O prazo de uma semana permanece hipotético, condicionado à vistoria. Nenhuma mobilização, obra ou rolagem realizada.*
+
+## [1944] JOGADOR
+
+- vamos sim, vamos aproveitar e dar um olhada na saída e em relação aos trabalhadores tenho que pensa e muito
+
+## [1945] MESTRE
+
+— Pois é — responde Ed, enrolando seus mapas. — Uma coisa é aparecer com dinheiro para construir uma estrada. Outra é aparecer com um exército de trabalhadores de metal.
+
+O Sistema ilumina o caminho. Vocês atravessam os cinquenta metros do Caminho do Saber, retornam ao Salão e seguem por uma ampla galeria de circulação que não utilizaste anteriormente. O piso é composto por grandes lajes de granito, com canaletas laterais de drenagem e marcas antigas deixadas pelas rodas das carroças.
+
+Após alguns minutos, chegam a uma enorme câmara. Duas sentinelas guardam um portão duplo de pedra reforçado com metal. A abertura possui aproximadamente **12 metros de largura por 9 metros de altura**. Nas laterais existem postos de vigilância, instalações para inspeção de mercadorias e mecanismos rúnicos de fechamento.
+
+— Entrada principal do Salão dos Seis Caminhos, Guardião. Projetada para permitir a circulação simultânea de carroças e unidades pesadas. O portão permanece selado e a camuflagem exterior está ativa. A condição da antiga estrada além do acesso necessita de reconhecimento.
+
+Ed ergue a cabeça para observar toda a estrutura.
+
+— Pelos deuses... Isso não era simplesmente uma fortaleza. Era uma cidade inteira dentro da montanha!
+
+O Sistema prossegue:
+
+— A abertura do portão principal exige sua autorização. Posso também apresentar a topografia histórica da área imediatamente exterior antes de desativarmos o selamento.
+
+Ed olha para ti, aguardando tua decisão.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Câmara interna do portão principal do Salão dos Seis Caminhos, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; duas sentinelas.
+- **Linha de Missão Ativa:** Reconhecer os acessos e a infraestrutura histórica do Veyra.
+- **Eventos Cruciais Ocorridos:** Primeira visita ao portão principal. Acesso permanece selado e camuflado.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Dimensões e características do portão estabelecidas pelo Mestre nesta cena. Nenhuma abertura, mobilização de trabalhadores ou rolagem realizada.*
