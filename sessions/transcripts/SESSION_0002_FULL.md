@@ -4820,3 +4820,44 @@ Vaeltharion acrescenta:
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *As capacidades de combate mencionadas são avaliações de Eron, não garantias mecânicas. Nenhum sinal de emergência, deslocamento do dragão ou rolagem nesta cena.*
+
+## [1976] JOGADOR
+
+- Pode pode sim mas se achar o meu amigo apetitoso já te digo é cartógrafo, vai ter gosto de tinta e poeira e provavelmente vai dá ma digestivo
+
+## [1977] MESTRE
+
+— Tinta e poeira? — responde Vaeltharion, divertido. — Depois daquela excelente ovelha assada, seria uma verdadeira ofensa ao meu paladar.
+
+Ed olha para ti.
+
+— Muito obrigado pela apresentação, Eron. Realmente tranquilizadora!
+
+Alguns minutos depois, um som ritmado de passos pesados anuncia a chegada do dragão ao Salão. Vaeltharion atravessa o Caminho do Vale com as asas recolhidas, aproxima-se do refeitório e abaixa a cabeça para observar Ed.
+
+— Então tu és o cartógrafo? Prazer em conhecê-lo. Sou Vaeltharion.
+
+Ed permanece imóvel por alguns segundos, segurando sua caneca.
+
+— P-prazer... Ed. Apenas Ed.
+
+O dragão aproxima o focinho e inspira discretamente.
+
+— Curioso. Eron estava certo sobre o cheiro de tinta.
+
+Ed olha para ti, completamente sem saber se deve rir.
+
+— Seu desgraçado...
+
+Vaeltharion ergue a cabeça, satisfeito com a brincadeira.
+
+— Vamos conhecer essa saída, meus amigos?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed e Vaeltharion, aliados; Sistema; Thaelion em reconhecimento externo.
+- **Linha de Missão Ativa:** Verificar a saída principal e aguardar o retorno de Thaelion.
+- **Eventos Cruciais Ocorridos:** Vaeltharion chega ao Salão e conhece Ed. Trinta construtos permanecem em prontidão.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Reações e chegada do dragão adjudicadas nesta cena. Inspeção da saída ainda não realizada; nenhum sinal de emergência comunicado ou rolagem.*
