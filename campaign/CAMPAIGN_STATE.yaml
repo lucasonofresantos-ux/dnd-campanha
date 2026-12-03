@@ -7113,3 +7113,12 @@ day80_thaelion_breakfast_report:
   dragon_food_delivery_confirmed: false
   last_saved_turn: 1991
   transcription_commit: "262731a675f373155c3cf6a0e997486af90dc6f5"
+
+
+day80_expedition_companions_discussion:
+  activity: "Eron manifesta intenção de levar Ed para questões documentais e confiança em lidar sozinho com poucos adversários, pergunta se Thaelion ficaria mesmo mediante ordem. Thaelion manifesta intenção de acompanhar e atuar como guia e observador, sem impor decisões ao jogador; sugere deixar Ed descansar mais. Sistema confirma 30 militares em prontidão e Vaeltharion junto ao portão. Eron e Thaelion permanecem no refeitório; nenhum deslocamento para o acampamento, rolagem, combate, despesa ou mudança de recursos. Composição definitiva da expedição pendente."
+  scene: "Refeitório do Salão dos Seis Caminhos, madrugada do Dia80"
+  main_gate_open: true
+  long_rest_completed: false
+  last_saved_turn: 1993
+  transcription_commit: "0fdde7c75362c10042f4e069d30d73d4478095c3"
