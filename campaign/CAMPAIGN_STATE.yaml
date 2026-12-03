@@ -7433,3 +7433,12 @@ day80_ventilation_hypothesis:
   dragon_detection_confirmed: false
   guidance_active: false
   last_saved_turn: 2041
+
+
+day80_vaeltharion_mutual_friendship:
+  activity: "Eron manifesta receio de que avistamento de Vaeltharion atraia caçadores de dragões e declara disposição de defendê-lo. Vaeltharion agradece, reafirma amizade recíproca, aconselha que Eron não enfrente exército sozinho e brinca sobre resgate por humano. Continua voo planado. Nenhuma ameaça concreta de caçadores identificada, nenhuma rolagem, combate, pouso, gasto ou alteração mecânica. Hipótese de ventilação não confirmada."
+  scene: "Em voo sobre Monte Veyra, Dia80"
+  flight_ongoing: true
+  dragon_hunters_confirmed: false
+  ventilation_hypothesis_confirmed: false
+  last_saved_turn: 2043
