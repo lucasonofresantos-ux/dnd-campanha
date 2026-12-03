@@ -5753,3 +5753,46 @@ O anão ergue as sobrancelhas.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
 
 *Inscrições e conteúdo documental adjudicados pelo Mestre. A leitura das partes legíveis dispensa teste pela familiaridade de Eron com a escrita antiga. A existência atual, integridade e conteúdo dos compartimentos permanecem desconhecidos. Nenhum item recolhido.*
+
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2022] JOGADOR
+
+(como Thoradin aparece se Thoradin fica longe para porra)
+
+- Também sou Eron barba de cobre, fui adotado por Gruner barba de cobre, e acredite ele é muito rigoroso com runas a e tava me esquecendo
+- Pai pode vir aqui, não precisamos matar ninguém
+
+## [2023] MESTRE
+
+(Fora da narrativa: você tem razão. Thoradin está extremamente distante do Veyra. A inscrição indica o destino final das cargas, mas não significa que existia uma rota fluvial direta até Thoradin. A maneira como essas mercadorias eram transportadas entre regiões tão distantes ainda precisa ser esclarecida. A geografia dos Seis Caminhos permanece inalterada.)
+
+---
+
+Borgan abre um sorriso.
+
+— Barba de Cobre? Então foste criado entre os nossos! Isso explica muita coisa. Gruner certamente fez um bom trabalho com tua educação.
+
+Ao ouvires tua própria voz ecoar pela clareira, vês Thaelion surgir entre as árvores, com o arco em mãos, mas sem nenhuma flecha preparada.
+
+— Ainda bem, filho. Parecem pessoas razoáveis.
+
+Garrick vira-se rapidamente, surpreso com a presença do elfo.
+
+Ed começa a rir.
+
+— Borgan, permita-me apresentar Thaelion. A nossa garantia de que esta visita não terminaria mal.
+
+Borgan olha para Thaelion, depois para ti.
+
+— Um humano criado por um anão, que chama um elfo de pai... Senhor River, começo a achar que a história da sua família é mais interessante que esta escavação.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Antigo armazém mineral, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Thaelion e Ed, aliados; Borgan, amistoso; Garrick e trabalhadores.
+- **Linha de Missão Ativa:** Investigar e recuperar o armazém mineral.
+- **Eventos Cruciais Ocorridos:** Eron revelou sua origem adotiva. Thaelion deixou a cobertura e reuniu-se ao grupo. Nenhum reforço acionado.
+- **Condições do Jogador:** 39/39 PV, CA 17, magias 2/2, nove poções de cura comuns e 400 PO territoriais transportadas.
+
+*Corrigida a interpretação geográfica da inscrição: Thoradin é o destino final registrado, sem rota fluvial direta estabelecida. Thaelion ouviu o chamado e retornou, por adjudicação do Mestre. Nenhuma rolagem.*
+
