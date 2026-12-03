@@ -485,3 +485,5 @@
 - [1904–1905] Eron relata suas profissões a Lina. Ela pergunta se pretende ficar na região. Auditoria: resultado efetivamente executado da poção [1,4]+2=7, substituindo os três registros não executados. Recuperação mantida. SESSION_0002_FULL.md.
 
 - [1906–1907] Eron compartilha intenção de residir na região e construir estrada para Ribeira Alta. Lina comenta benefícios comerciais; filho pergunta sobre moradia na montanha. Correção auditada da poção: execução real [4,4]+2=10, quatro resultados anteriores invalidados. SESSION_0002_FULL.md.
+
+- [1908–1909] Eron prioriza estrada antes da moradia. Lina comenta benefícios do comércio e filhos perguntam sobre ajudar. Auditoria definitiva da cura: execução real [3,2]+2=7; cinco resultados anteriores inválidos. SESSION_0002_FULL.md.
