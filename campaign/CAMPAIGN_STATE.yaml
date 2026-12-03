@@ -6910,3 +6910,10 @@ day79_road_rehabilitation_colossi:
   scene: "Baraz-Khaz, noite do Dia79"
   engineering_colossi: 24
   last_saved_turn: 1943
+
+
+day79_main_gate_first_visit:
+  activity: "Eron aceita visitar saída principal e pondera emprego dos trabalhadores. Eron e Ed retornam pelo Caminho do Saber ao Salão, atravessam galeria de granito com drenagem e marcas de rodas e chegam à câmara interna do portão principal. Duas sentinelas presentes, portão duplo de pedra reforçado com metal, abertura aproximada 12m largura por 9m altura, postos de vigilância e inspeção de mercadorias, fechamento rúnico. Características adjudicadas pelo Mestre nesta cena. Sistema confirma selamento e camuflagem ativos; condição exterior e estrada não verificadas. Oferece topografia histórica e aguarda autorização de abertura. Nenhuma abertura, mobilização, obra, despesa ou rolagem."
+  scene: "Câmara interna do portão principal do Salão dos Seis Caminhos, noite do Dia79"
+  main_gate: {width_m_approx: 12, height_m_approx: 9, sealed: true, camouflage_active: true, sentinels_present: 2}
+  last_saved_turn: 1945
