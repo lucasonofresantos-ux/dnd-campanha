@@ -1412,3 +1412,4 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79, fim da tarde. Eron visita Lina perto da ponte do moinho, oferece uma poção de cura comum; ela bebe, 2d4+2 [3,3]=8, recupera movimento sem dor. Atadura e mantimentos ainda por acomodar; chá em preparo.
 - Dia79, fim da tarde. Lina serve chá e pão a Eron, pede ajuda aos filhos para guardar os mantimentos e pretende retornar ao trabalho. Filho mais novo pergunta se Eron é cavaleiro. Correção da rolagem da cura: [4,2]+2=8, mesmo total; entrada anterior sem execução invalidada.
 
+- Dia79, fim da tarde. Eron recomenda que os filhos de Lina aprendam a ler e escrever; ela manifesta interesse em ensino acessível. Correção auditada da poção já consumida: 2d4+2 [4,3]=9, única execução demonstrada, substitui seis resultados anteriores inválidos. Recuperação e inventário preservados.
