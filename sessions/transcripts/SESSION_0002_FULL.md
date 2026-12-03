@@ -4374,3 +4374,38 @@ Ed acompanha a direção do teu olhar e abre seu mapa.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Altitudes aproximadas e configuração visual da paisagem estabelecidas pelo Mestre nesta cena. O resultado 20 foi interpretado como face natural, conforme o padrão anterior. A escuridão limita a identificação de detalhes; nenhuma nova rolagem automática.*
+
+## [1950] JOGADOR
+
+- olha já não é dois dias de viagem, daqui lá da quanto tempo será?
+
+## [1951] MESTRE
+
+Ed desenrola o mapa sobre uma das lajes próximas ao portão e compara a direção da luz com os cursos d'água.
+
+— Dois dias saindo de Três Fontes e seguindo pelos caminhos conhecidos. Daqui podemos cortar boa parte desse percurso.
+
+O Sistema utiliza a cartografia histórica para apresentar uma estimativa preliminar, considerando que a luz esteja próxima da antiga pedreira.
+
+| Percurso | Estimativa |
+|---|---:|
+| Distância em linha reta | 3,5 km |
+| Pela antiga estrada | 5 a 6 km |
+| A pé, durante o dia | 1h30 a 2h |
+| A cavalo, se transitável | 45 min a 1h15 |
+| A pé, durante a noite | 2h30 a 3h |
+
+— Ressalva, Guardião: a vegetação e possíveis desmoronamentos poderão aumentar o tempo de deslocamento.
+
+Ed começa a rir.
+
+— Porra, Eron! Se sairmos às seis da manhã, talvez antes das nove já saibamos quem está mexendo naquelas pedras. E ainda podemos verificar o depósito no caminho de volta, dependendo de onde ele estiver.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Monte Veyra, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; duas sentinelas.
+- **Linha de Missão Ativa:** Investigar a possível pedreira no setor norte.
+- **Eventos Cruciais Ocorridos:** Estimativa preliminar de percurso pela estrada histórica. Portão permanece aberto.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Distâncias e tempos adjudicados pelo Mestre como estimativas cartográficas, não medições de campo. Origem da luz ainda desconhecida; nenhuma partida ou rolagem.*
