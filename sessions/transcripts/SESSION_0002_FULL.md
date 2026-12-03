@@ -6301,3 +6301,49 @@ Ele estende completamente as asas e volta a planar.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Diálogo adjudicado pelo Mestre. Nenhuma rolagem, combate ou mudança de recursos. Nenhuma expedição de caçadores de dragões foi identificada.*
+
+
+## [2044] JOGADOR
+
+- Rapaz tesouro particularmente eu não preciso, és um amigo e para chegar a um amigo tem que passar por mim e faz tempo que não entro em uma peleia, mas agora vamos voltar e analisar com os documentos
+
+## [2045] MESTRE
+
+— Então guardaremos a próxima peleia para uma ocasião que realmente mereça nosso esforço — responde Vaeltharion, sorrindo.
+
+O dragão altera o rumo, contorna uma das cristas do Veyra e regressa à plataforma do portão principal. Após pousar, recolhe as asas e abaixa o corpo para que possas desmontar.
+
+Vocês seguem até Baraz-Khaz, o Caminho do Saber, onde Ed trabalha diante de uma grande mesa coberta de documentos. Ao perceber tua chegada, ele ergue a cabeça.
+
+— Eron, encontrei algumas coisas interessantes.
+
+O Sistema apresenta a sobreposição cartográfica.
+
+| Elemento analisado | Resultado |
+|---|---|
+| Mapa de Baldren | Compatível com parte da cartografia histórica do Veyra. |
+| Armazém mineral | Localização compatível com os registros antigos. |
+| Estrada histórica | Prossegue em direção às encostas superiores. |
+| Salão dos Seis Caminhos | Não está identificado na cópia de Baldren. |
+| Instalações estratégicas | Ausentes do mapa apreendido. |
+
+— O que encontraram lá em cima? — pergunta Ed.
+
+Vaeltharion responde:
+
+— Outro acampamento, escondido entre as árvores. Teu amigo suspeita que estejam procurando uma saída de ventilação.
+
+O Sistema intervém imediatamente:
+
+— Guardião, posso apresentar a planta técnica das instalações de ventilação do complexo e confrontá-la com a localização observada durante o voo. Recomendo utilizar a cartografia restrita, para preservar o sigilo das instalações.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baraz-Khaz — Caminho do Saber, dia 80.
+- **NPCs Presentes e Relação:** Ed e Vaeltharion, amigos e aliados; Sistema operacional.
+- **Linha de Missão Ativa:** Identificar o objetivo do segundo acampamento.
+- **Eventos Cruciais Ocorridos:** Retorno do reconhecimento aéreo; comparação preliminar do mapa de Baldren com os arquivos históricos concluída.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Retorno e comparação documental adjudicados pelo Mestre, sem nova rolagem. A planta técnica de ventilação foi oferecida, mas ainda não apresentada; a coincidência entre o acampamento e uma saída de ventilação continua por verificar.*
