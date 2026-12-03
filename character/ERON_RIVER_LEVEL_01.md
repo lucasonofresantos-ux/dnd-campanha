@@ -813,3 +813,6 @@ Dia79, fim da tarde, turno1899: uma poção comum entregue a Lina e consumida (1
 Dia79, turno1901: mantimentos para 30 dias e atadura destinados à família de Lina, acomodação em andamento. Nove poções comuns permanecem com Eron. Correção de auditoria da cura de Lina não altera consumo nem total de cura; sem despesa adicional.
 
 Dia79, turno1913: provisões para Lina e seus dois filhos por 30 dias e atadura de Olma deixadas com a família; retirar do inventário transportado. Restam 9 poções comuns, 500 PO territoriais transportadas; nenhuma despesa adicional. Cura de Lina auditada com execução real: 2d4+2 [3,4]=9 potenciais, sem novo consumo.
+
+
+Dia80, turno2017: Eron paga 100PO voluntariamente a Borgan. Caixa territorial transportado 500→400PO; custódia 1523,22PO; total1923,22PO. Patrimônio pessoal 9PP8PC inalterado. Recibo com Ed. PV39/39 CA17 slots2/2 nove poções comuns. Amostras ainda não entregues.
