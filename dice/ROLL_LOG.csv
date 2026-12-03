@@ -1307,3 +1307,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-03,ERON-RIVER-ASTERION-001,day80_baldren_letters_guidance_turn2031,1,1d4,3,"Mantido índice0; combinado19",3,true
 2026-12-03,ERON-RIVER-ASTERION-001,day80_baldren_document_comparison_turn2031,1,2d20kh1+6,"13;1","Mantido índice0; CD17; execução container.exec Python hash d35af70119bf684ea055619bb10678a1c4b03bbb; combinado22",19,true
 2026-12-03,ERON-RIVER-ASTERION-001,day80_baldren_document_comparison_guidance_turn2031,1,1d4,3,"Mantido índice0; combinado22",3,true
+
+2026-12-03,ERON-RIVER-ASTERION-001,audit_turn2031_baldren_documents,1,,,"Invalidar quatro expressões do turno2031 por execução Python não demonstrada. Preservar descobertas narrativas sem rerrolagem retroativa.",,false
