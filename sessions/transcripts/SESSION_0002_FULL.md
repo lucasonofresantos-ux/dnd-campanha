@@ -4691,3 +4691,35 @@ Ed pousa lentamente a caneca sobre a mesa.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
 
 *Paradeiro atual do dragão adjudicado nesta cena. Nenhuma convocação, sinal de emergência ou rolagem.*
+
+## [1968] JOGADOR
+
+- eu nunca perguntei da capacidade de carga dele mas ele se ofereceu a buscar minha família toda em Valdreon uma vez e acho que não ia fazer em duas viagens, cara é magnífico acredite
+- Sistema pode pedir para o meu amigo alado ficar próximo da entrada do caminho e por favor leve um barril de cerveja para ele em agradecimento e uma ovelha assada inteira
+
+## [1969] MESTRE
+
+Ed arregala os olhos.
+
+— Tua família inteira? Sete pessoas? E ofereceu-se para buscá-las em Valdreon? Pelos deuses, Eron, preciso conhecer esse dragão!
+
+O Sistema responde:
+
+— Solicitação encaminhada a Vaeltharion. Providenciando um barril de cerveja e uma ovelha inteira assada, provenientes das reservas alimentares do Vale.
+
+Alguns minutos depois, enquanto continuam jantando, o Sistema transmite a resposta do dragão:
+
+— *Agradeço a generosidade, meu amigo. Ficarei próximo à entrada do Caminho do Vale. Imagino que não seja apenas a minha companhia que desejas esta noite. Está tudo bem?*
+
+Ed começa a rir.
+
+— Até o dragão já te conhece bem, pelo jeito!
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, noite do dia 79.
+- **NPCs Presentes e Relação:** Ed, aliado; Sistema; Vaeltharion no Vale; Thaelion em reconhecimento.
+- **Linha de Missão Ativa:** Aguardar o reconhecimento de Thaelion.
+- **Eventos Cruciais Ocorridos:** Vaeltharion aceita permanecer próximo ao Caminho do Vale. Um barril de cerveja e uma ovelha assada requisitados para ele.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Capacidade de carga do dragão ainda não determinada. Entrega das provisões em preparação; nenhum sinal de emergência comunicado ou rolagem nesta cena.*
