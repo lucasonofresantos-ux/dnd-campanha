@@ -3910,3 +3910,26 @@ Ele olha para a encosta rochosa e depois para ti.
 - Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns. Breu presente.
 
 **GitHub:** transcrição, estado, índice e cronologia atualizados; commits confirmados. Nenhuma rolagem nesta cena.
+
+## [1924] JOGADOR
+
+- Vai dizer que não está vendo a porta?
+
+## [1925] MESTRE
+
+Ed franze os olhos para a encosta, inclina a cabeça para um lado e depois para o outro, como se procurasse uma fresta entre os veios da pedra.
+
+— Não, Eron. Eu vejo rocha, musgo e uma parede bem escolhida para esconder alguma coisa. Se há uma porta aí, então está disfarçada melhor do que qualquer passagem secreta que já vi.
+
+Ele solta uma curta risada, meio incrédula, meio fascinada, e passa a mão pela barba.
+
+— Pelos deuses... então era verdade. Tu não me trouxe até aqui por curiosidade de cartógrafo. Abre isso, meu amigo. Agora eu preciso ver com meus próprios olhos.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- Localização Atual: Sopé do Monte Veyra, noite do dia 79.
+- NPCs Presentes e Relação: Ed, cartógrafo e aliado de confiança.
+- Linha de Missão Ativa: Apresentar Thûn-Khazad a Ed e investigar a pedreira amanhã.
+- Eventos Cruciais Ocorridos: Ed não consegue perceber a porta oculta e pede que Eron a abra.
+- Condições do Jogador: 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+**GitHub:** pendência de sincronização nesta interação; não consegui confirmar commit agora.
