@@ -6774,3 +6774,7 @@ day79_harlan_goods_offer:
 day79_harlan_settlement:
   activity: "Eron aceita abater as 20 PO da encomenda. Saldo do adiantamento: 26 PO. Eron transporta 500 PO. Harlan consultará Eron quando houver procura por carvão ou ferro."
   last_saved_turn: 1885
+
+day79_olma_visit:
+  activity: "Harlan combinará futuras encomendas com Eron. Eron chega à Casa das Ervas junto à segunda fonte; Olma o recebe. Nenhuma entrega, transação ou rolagem."
+  last_saved_turn: 1887
