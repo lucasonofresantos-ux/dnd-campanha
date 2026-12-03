@@ -570,3 +570,5 @@
 - [2032–2033] Borgan oferece testemunho; conhecimento prévio de Baldren não comprovado. Correção de auditoria dos dados do turno2031. SESSION_0002_FULL.md.
 
 - [2034–2035] Carta de pouso e alimentação para Borgan e homens na Alda; retorno de Eron, Ed e Thaelion ao portão principal. SESSION_0002_FULL.md.
+
+- [2036–2037] Ed aceita confrontar cartografia no Saber; Vaeltharion aceita reconhecimento aéreo do Veyra, aguarda montaria. SESSION_0002_FULL.md.
