@@ -6829,3 +6829,10 @@ day79_lina_road_priority:
 day79_lina_literacy:
   activity: "Eron incentiva os filhos de Lina a aprenderem a ler e escrever antes de trabalhar. Mais velho diz escrever o nome, menor contar até vinte. Lina relata alfabetização limitada e dificuldade de pagar ensino. Nenhum compromisso assumido, nenhum gasto ou teste da conversa. Auditoria: as seis rolagens anteriores de cura da mesma poção não tiveram execução demonstrada; todas inválidas. Nesta interação o container realmente executou o script cujo git hash-object retornou d35af70119bf684ea055619bb10678a1c4b03bbb; 2d4+2 [4,3], índices mantidos 0,1, total9. Cura potencial limitada aos PV perdidos; recuperação narrativa preservada, nenhuma dose adicional. Nove poções carregadas."
   last_saved_turn: 1911
+
+day79_school_intention_and_ed:
+  activity: "Eron inclui escola na lista de projetos futuros, agradece o chá e deixa casa de Lina. Mantimentos de 30 dias e atadura gratuita permanecem com a família, encerrando a entrega. Eron chega à estalagem de Alda ao anoitecer e encontra Ed e quatro auxiliares organizando anotações. Escola sem orçamento, compromisso, aprovação ou início de obra. Auditoria: sete resultados anteriores da mesma poção sem execução efetiva são inválidos. Execução real em container.exec nesta interação; git hash-object /tmp/eron-audit/dice_roller.py retornou d35af70119bf684ea055619bb10678a1c4b03bbb; python /tmp/eron-audit/dice_roller.py 2d4+2 retornou rolls [3,4], kept_indices [0,1], modifier 2, total9. Cura potencial limitada aos PV perdidos, recuperação narrativa preservada e nenhuma dose adicional. Nove poções carregadas."
+  scene: "Estalagem de Alda, anoitecer do Dia79"
+  carried_common_healing_potions: 9
+  school_project: "Intenção futura; não iniciada"
+  last_saved_turn: 1913
