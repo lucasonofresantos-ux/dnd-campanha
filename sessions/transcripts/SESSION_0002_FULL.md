@@ -5796,3 +5796,36 @@ Borgan olha para Thaelion, depois para ti.
 
 *Corrigida a interpretação geográfica da inscrição: Thoradin é o destino final registrado, sem rota fluvial direta estabelecida. Thaelion ouviu o chamado e retornou, por adjudicação do Mestre. Nenhuma rolagem.*
 
+**GitHub:** transcrição integral, estado da campanha e cronologia atualizados. Três commits confirmados.
+
+## [2024] JOGADOR
+
+- Ah a história é longa, mas Borgan me diga quando te mandaram vir para cá mandaram exatamente aqui para este depósito ou achou por acidente oque teu contratante te disse quando te mandou para cá
+
+## [2025] MESTRE
+
+Borgan fica sério e cruza os braços.
+
+— Não foi por acidente, Eron. Baldren entregou-nos um mapa com a localização aproximada desta encosta. Disse que existia uma antiga exploração de ferro abandonada e que deveríamos desobstruir a entrada.
+
+O anão faz uma breve pausa.
+
+— Mas havia uma instrução peculiar. Qualquer metal desconhecido, inscrição antiga ou objeto manufaturado deveria ser separado e comunicado diretamente a ele. Inclusive ofereceu uma gratificação caso encontrássemos metais diferentes do ferro.
+
+Thaelion e Ed trocam olhares.
+
+— Quando encontramos os primeiros fragmentos prateados, Baldren mandou Ruivo buscar uma amostra. Depois recebemos instruções para concentrar os trabalhos na galeria, abandonando as demais áreas de prospecção.
+
+Borgan aponta para a pasta de documentos.
+
+— Tenho o mapa que ele nos entregou e duas cartas com instruções. Posso mostrar-lhe. Agora que sei que nunca tivemos uma autorização válida apresentada, começo a questionar o verdadeiro propósito dessa contratação.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Antigo armazém mineral, Serra do Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed e Thaelion, aliados; Borgan, amistoso; Garrick e trabalhadores.
+- **Linha de Missão Ativa:** Investigar o armazém e os interesses de Baldren Ferraz.
+- **Eventos Cruciais Ocorridos:** Borgan relata que o contratante indicou previamente a encosta e demonstrou interesse por materiais e inscrições antigas.
+- **Condições do Jogador:** 39/39 PV, CA 17, magias 2/2, nove poções comuns e 400 PO territoriais transportadas.
+
+*Depoimento de Borgan adjudicado pelo Mestre. O mapa e as duas cartas ainda não foram examinados. As intenções reais de Baldren permanecem desconhecidas. Nenhuma rolagem.*
+
