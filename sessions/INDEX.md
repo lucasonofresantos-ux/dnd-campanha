@@ -497,3 +497,5 @@
 - [1916–1917] Ed reafirma honorários de 420PO quitados. Identifica possível caminho de carroças no setor norte e oferece priorizar localização da pedreira. Auditoria da poção de Lina: execução efetiva [2,3]+2=7, nove registros anteriores invalidados; não rerrolar. SESSION_0002_FULL.md.
 
 - [1918–1919] Eron reafirma gratificação futura e intenção de conferir a divisa da pedreira. Ed oferece mapa e companhia. Auditoria encerrada: execução real [4,3]+2=9, dez resultados anteriores invalidados; não rerrolar. SESSION_0002_FULL.md.
+
+- [1920–1921] Ed decide acompanhar Eron para verificar pedreira, propõe partida Dia80 às 06h; direitos anteriores ressalvados. Retificação: nenhuma das onze rolagens anteriores da dose de Lina foi demonstrada; números inválidos, recuperação narrativa e consumo preservados, sem rerrolagem. SESSION_0002_FULL.md.
