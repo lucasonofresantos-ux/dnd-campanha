@@ -6999,3 +6999,12 @@ day79_vaeltharion_location_confirmed:
   vaeltharion: {location: "Barak-Zirak, margem do grande reservatório", status: "repousando", summoned: false}
   main_gate_open: true
   last_saved_turn: 1967
+
+
+day79_vaeltharion_standby_request:
+  activity: "Eron relata oferta anterior de Vaeltharion para buscar família em Valdreon, conjectura que caberiam todos em uma viagem sem confirmar capacidade. Pede ao Sistema que solicite ao dragão permanecer próximo à entrada do Caminho do Vale e ofereça um barril de cerveja e uma ovelha inteira assada. Sistema encaminha pedido e inicia preparação das provisões das reservas alimentares, entrega e consumo ainda não confirmados; sem quantificar volume ou peso. Vaeltharion aceita permanecer próximo à entrada e pergunta se tudo está bem; chegada ao ponto não confirmada, autonomia preservada. Ed manifesta interesse em conhecê-lo. Eron e Ed no refeitório, Thaelion em reconhecimento externo, portão principal aberto, alerta mantido, nenhum sinal de emergência comunicado. Nenhum voo, gasto em moedas ou rolagem."
+  scene: "Refeitório do Salão dos Seis Caminhos, noite do Dia79"
+  vaeltharion: {location: "Barak-Zirak", agreed_to_wait_near_path: true, arrival_confirmed: false, carrying_capacity_confirmed: false}
+  provisions: {beer_barrel: 1, whole_roasted_sheep: 1, delivery_confirmed: false}
+  main_gate_open: true
+  last_saved_turn: 1969
