@@ -7271,3 +7271,17 @@ day80_mineral_warehouse_identification:
   guidance_active: false
   last_saved_turn: 2015
   transcription_commit: "e86c9184231e10803bcde0ba5cf106f9c781c1a5"
+
+
+day80_borgan_voluntary_payment:
+  activity: "Eron entrega voluntariamente 100PO a Borgan, 85PO de despesas declaradas mais 15PO. Borgan aceita, conta, guarda, emite recibo de 100PO entregue a Ed, demonstra gratidão, oferece serviços futuros e promete deixar amostras, entrega ainda não realizada. Débito interpretado do caixa territorial transportado 500→400PO; custódia 1523,22PO; total 2023,22→1923,22PO; pessoal 9PP8PC inalterado. Nenhuma contratação adicional, transferência de amostras, combate, rolagem ou mudança de recursos mágicos. Auditoria: seis expressões do turno2015 não têm execução Python comprovada; invalidar resultados numéricos como dados auditados, preservar descobertas narrativas sem rerrolagem retroativa."
+  scene: "Antigo armazém mineral, Serra do Veyra, Dia80"
+  territorial_cash_gp: 1923.22
+  territorial_cash_carried_gp: 400
+  territorial_cash_custody_gp: 1523.22
+  personal_money: {gold: 0, silver: 9, copper: 8}
+  payment_gp: 100
+  receipt_held_by: Ed
+  sample_transferred: false
+  last_saved_turn: 2017
+  transcription_commit: "20c7f5ef887836e33185a427ec1671da49cf896a"
