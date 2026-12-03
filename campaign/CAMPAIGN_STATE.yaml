@@ -6844,3 +6844,7 @@ day79_ed_survey_report:
   survey_progress_percent: 12.8888888889
   carried_common_healing_potions: 9
   last_saved_turn: 1915
+
+day79_ed_quarry_consult:
+  activity: "Eron pergunta sobre honorários e transmite a descrição da pedreira de Durnak. Ed confirma contrato de 420PO quitado e não solicita adicional. Revela anotação de antigo caminho de carroças perto de afluente no setor norte, possível acesso ainda não detalhado nem confirmado; propõe priorizar setor amanhã, aguardando autorização. Localização da galeria e relação com perímetro permanecem desconhecidas. Nenhum avanço de área, pagamento ou teste desta conversa. Auditoria da antiga poção: nove resultados anteriores não executados/invalidados. Nesta interação container.exec efetivamente executou script de hash Git d35af70119bf684ea055619bb10678a1c4b03bbb, retornando 2d4+2 rolls [2,3], kept_indices [0,1], modifier 2, total7. Única execução comprovada para dose de Lina; nenhuma nova dose ou alteração de recuperação; não rerrolar."
+  last_saved_turn: 1917
