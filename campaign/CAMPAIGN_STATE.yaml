@@ -6794,3 +6794,7 @@ day79_lina_address_confirmed:
 day79_lina_house_arrival:
   activity: "Eron recebe a atadura gratuita de Olma e vai à casa de Lina junto à ponte do moinho, fim da tarde do dia79. Dois filhos presentes, o mais velho aparenta oito anos. Lina aparece à porta com mão direita enfaixada e oferece serviço de lavagem em alguns dias. Atadura, provisões e 10 poções ainda em posse de Eron; nenhuma entrega a Lina, cura, gasto ou rolagem."
   last_saved_turn: 1895
+
+day79_lina_introduction:
+  activity: "Eron se apresenta a Lina e informa que não precisa de lavagem no momento. Lina reconhece seu nome pela estrada e moinho, menciona Alda e convida Eron a entrar e tomar chá. Eron ainda não aceitou o convite; nenhum donativo entregue, cura, gasto ou rolagem."
+  last_saved_turn: 1897
