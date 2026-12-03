@@ -7545,3 +7545,16 @@ day80_second_camp_approach_advice:
   observed_individuals: 6
   approach_executed: false
   last_saved_turn: 2059
+
+
+day80_second_camp_first_contact:
+  activity: "Eron menciona Vaeltharion como apoio, expressa intenção condicional de impedir fuga e sobrevivência dos ocupantes caso haja conflito, aceita abordagem sugerida e manda Ed acompanhar pela trilha como exploradores da propriedade. Thaelion manifesta preferência por defesa e preservação de rendidos para interrogatório. Eron e Ed entram na trilha e aproximam-se abertamente; Thaelion permanece oculto. Homem com armadura de couro reforçado percebe dupla e sinaliza; dois companheiros voltam atenção com armas embainhadas. Homem junto à rocha enrola rapidamente pergaminho. Primeiro contato verbal, desconhecido questiona identidade e motivo. Ed aguarda apresentação. Nenhuma iniciativa, ataque, rolagem, despesa, reforço ou alteração mecânica. Identidade, intenções e vínculo com Baldren ainda desconhecidos; detecção de Thaelion não confirmada. Reações adjudicadas."
+  scene: "Trilha junto ao segundo acampamento, Dia80"
+  approach_executed: true
+  party_visible: [Eron, Ed]
+  thaelion_hidden: true
+  thaelion_detection_confirmed: false
+  hostile_action_observed: false
+  initiative_started: false
+  affiliation_confirmed: false
+  last_saved_turn: 2061
