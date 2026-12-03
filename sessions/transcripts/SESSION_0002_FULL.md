@@ -5208,3 +5208,38 @@ Ele volta a comer, com um sorriso de quem acaba de encontrar uma nova diversão.
 - **Linha de Missão Ativa:** Investigar o acampamento no Veyra.
 - **Eventos Cruciais Ocorridos:** Thaelion demonstra interesse em testar sua furtividade contra os sentidos de Vaeltharion.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Descanso longo incompleto.
+
+*Relato de Thaelion introduzido pelo Mestre. Nenhuma rolagem realizada; a competição ainda não foi combinada com Vaeltharion.*
+
+**GitHub:** transcrição, estado da campanha e cronologia salvos. Três commits confirmados.
+
+## [1996] JOGADOR
+
+- Ah isso seria interessante mesmo, agora vamos comer e esperar o Ed acordar
+
+## [1997] MESTRE
+
+— Combinado, filho. Primeiro resolvemos os problemas da serra, depois nos divertimos um pouco — responde Thaelion, servindo-se de mais queijo.
+
+Vocês terminam o café tranquilamente. O Sistema encaminha uma porção generosa de carne para Vaeltharion, que permanece junto ao portão principal.
+
+Cerca de uma hora depois, Ed aparece no refeitório, banhado, com roupas limpas e carregando sua bolsa de documentos.
+
+— Bom dia! Dormi maravilhosamente bem. A cama daqui é melhor que a da minha própria casa.
+
+Ao perceber Thaelion, ele sorri.
+
+— Ah, voltaste! Que bom. Então, Eron, levo os títulos de propriedade dos dois condados, as plantas do perímetro e meu material de campo. Estamos saindo depois do café?
+
+Thaelion aponta para o prato vazio ao seu lado.
+
+— Come primeiro, cartógrafo. Temos tempo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, início da manhã do dia 80.
+- **NPCs Presentes e Relação:** Thaelion, Ed e Sistema; Vaeltharion junto ao portão.
+- **Linha de Missão Ativa:** Investigar o acampamento na Serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Café concluído por Eron e Thaelion. Ed acordou e trouxe a documentação. Trinta unidades militares em prontidão.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Descanso longo incompleto.
+
+*Passagem de aproximadamente uma hora e chegada de Ed adjudicadas pelo Mestre. Nenhuma rolagem; partida ainda não realizada.*
