@@ -6676,3 +6676,36 @@ Thaelion sorri discretamente.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Abordagem proposta, ainda não executada. Nenhuma nova rolagem. Correção de auditoria: os dois dados dos NPCs no turno anterior não tiveram execução Python demonstrada. Seus valores ficam invalidados como rolagens auditadas; os três testes informados pelo jogador e a posição narrativa atual são preservados.*
+
+
+## [2060] JOGADOR
+
+- É e temos um dragão para cobertura, mas se der merda nenhum deles pode fugir ou sair vivo mas vou seguir a sua deixa
+- Ed vamos para a trilha e entrar como se estivéssemos explorando o interior da propriedade vamos lá
+
+## [2061] MESTRE
+
+Thaelion segura teu antebraço por um instante.
+
+— Se nos atacarem, defenderemos nossas vidas. Mas, se alguém se render, prefiro que o mantenhamos vivo. Precisamos descobrir quem está por trás disso.
+
+Ed ajeita a bolsa de documentos e acompanha-te até a antiga trilha. Vocês seguem naturalmente, enquanto Thaelion permanece oculto na vegetação.
+
+Ao se aproximarem do acampamento, um homem vestindo uma armadura de couro reforçado percebe vocês. Ele interrompe a conversa com outro sujeito e ergue a mão, sinalizando aos companheiros. Dois deles voltam a atenção para a trilha, mantendo as armas embainhadas.
+
+— Alto! Quem são vocês? O que fazem nesta parte da montanha?
+
+Um dos homens que examinavam a formação rochosa enrola rapidamente o pergaminho que segurava.
+
+Ed permanece ao teu lado, aguardando que te apresentes.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Trilha junto ao segundo acampamento, encosta superior do Monte Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed ao lado de Eron; Thaelion oculto; seis desconhecidos previamente avistados; Vaeltharion de prontidão no Salão.
+- **Linha de Missão Ativa:** Identificar os ocupantes e seu contratante.
+- **Eventos Cruciais Ocorridos:** Primeiro contato verbal com os ocupantes. Um deles recolheu o pergaminho.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Nenhuma nova rolagem, ataque ou iniciativa. Reações dos NPCs adjudicadas pelo Mestre. A detecção de Thaelion não foi confirmada; nenhum reforço foi acionado.*
