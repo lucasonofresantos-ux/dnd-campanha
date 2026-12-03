@@ -514,3 +514,5 @@
 - [1934–1935] Eron entrega planta perimetral e autoriza sobreposição histórica. Sistema identifica duas antigas explorações; correspondência atual por verificar. Cópias em preparação, versão estratégica restrita. SESSION_0002_FULL.md.
 
 - [1936–1937] Sistema apresenta registros históricos de navegação, depósito regional e embarcadouro do Veyra; existência e condições atuais por verificar. SESSION_0002_FULL.md.
+
+- [1938–1939] Eron entrega títulos para cópia no Saber e recebe originais de volta. Hipóteses sobre mithral em depósito e Três Fontes como ponto de apoio a Thoradin não confirmadas. SESSION_0002_FULL.md.
