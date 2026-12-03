@@ -6749,3 +6749,58 @@ Roderic mantém a mão próxima ao cinturão, mas não desembainha a espada. Os 
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Identidades declaradas e reações adjudicadas pelo Mestre; veracidade ainda não confirmada. Teste de Intuição pendente. Nenhum combate ou gasto de recursos.*
+
+
+## [2064] JOGADOR
+
+Intuição 16
+
+- Amigo um conselho não puxe dessa espada e não minta, já comprei a uns dias estas terras a conversa já rodou e pelas provisões de vocês foram recentemente ao ribeira alta busca Las então quem são vocês sobre ordem de quem estão aqui e me perdoem mas ninguém tem permissão de autorizar pesquisas nas terras de outro homem sem antes o comunicar e pegar sua autorização
+
+## [2065] MESTRE
+
+<row align="center">
+  <box border radius="md" size="48px" align="center" justify="center">
+    <title size="2xl">16</title>
+  </box>
+  <box flex={1} gap=0>
+    **Sabedoria (Intuição)**
+    <caption>16 + 5 = 21</caption>
+  </box>
+  <badge color="success">Sucesso</badge>
+</row>
+
+Roderic afasta lentamente a mão do punho da espada.
+
+— Não tenho intenção de lutar convosco, senhor River. Sou um mercenário cumprindo um contrato.
+
+Com tua experiência como investigador, percebes que Roderic está avaliando a situação, enquanto Othmar demonstra um nervosismo particular quando mencionas Ribeira Alta. A alegação de desconhecimento da propriedade não te parece sincera. Além disso, Roderic olha para Othmar antes de responder sobre o contratante, indicando que o estudioso provavelmente possui mais informações.
+
+— Está bem — responde Othmar, finalmente. — Ouvimos rumores sobre a aquisição das terras quando compramos provisões em Ribeira Alta. Fomos contratados para localizar vestígios de antigas construções anãs nesta montanha.
+
+Ed cruza os braços.
+
+— Contratados por quem?
+
+Othmar hesita.
+
+— Um intermediário. Tenho uma carta de contratação na minha tenda.
+
+Roderic olha para ele, visivelmente contrariado.
+
+— Mostre a maldita carta, Othmar. Não fui contratado para arrumar problemas com o proprietário destas terras.
+
+O estudioso volta-se para ti.
+
+— Permite que eu vá buscá-la, senhor River?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Segundo acampamento, encosta superior do Monte Veyra, dia 80.
+- **NPCs Presentes e Relação:** Ed, aliado; Thaelion oculto; Roderic, Othmar e demais integrantes da expedição.
+- **Linha de Missão Ativa:** Identificar o contratante e o verdadeiro objetivo da expedição.
+- **Eventos Cruciais Ocorridos:** Othmar admite conhecimento prévio de rumores sobre a aquisição e afirma possuir uma carta de contratação.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Intuição 21, com face natural 16 informada pelo jogador. O teste permite interpretar o comportamento, não ler pensamentos. A carta ainda não foi apresentada; nenhuma ligação com Baldren ou ordem de assassinato foi comprovada. Nenhum combate ou gasto de recursos.*
