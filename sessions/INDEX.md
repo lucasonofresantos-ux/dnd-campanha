@@ -506,3 +506,5 @@
 - [1926–1927] Eron abre a entrada com a Marca e recebe Ed no Salão dos Seis Caminhos. Porta exterior fechada novamente. SESSION_0002_FULL.md.
 
 - [1928–1929] Eron revela herança e relata distâncias extraordinárias dos Caminhos a Ed. Ambos vão ao refeitório; Ed reafirma sigilo. Distâncias ainda não verificadas por Ed. SESSION_0002_FULL.md.
+
+- [1930–1931] Eron e Ed bebem cerveja, visitam o Vale e observam diferenças qualitativas no céu. Chegam ao Saber para futura consulta de mapas antigos do Veyra. SESSION_0002_FULL.md.
