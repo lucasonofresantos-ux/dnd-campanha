@@ -6488,3 +6488,42 @@ Ed pega um pedaço de pergaminho e esboça uma sugestão:
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais transportadas.
 
 *As quatro sentinelas serão destacadas das 30 unidades em prontidão, sem fabricação adicional. Chegada ao posto e conclusão da inspeção ainda não confirmadas. Placas apenas propostas, sem fabricação ou instalação. Nenhuma rolagem, despesa ou partida. Portão principal permanece aberto.*
+
+
+## [2052] JOGADOR
+
+- Já serve pode planejar a implantação
+- E repito quem vem comigo?
+
+## [2053] MESTRE
+
+— Deixe o planejamento das placas comigo — responde Ed. — Vou orientar meus auxiliares a identificar os pontos de implantação conforme avançarem com o levantamento. Começaremos pelos acessos conhecidos.
+
+Thaelion chega ao Saber com seu arco e equipamento de viagem.
+
+— Eu vou contigo, filho.
+
+Ed fecha sua bolsa de documentos.
+
+— Eu também.
+
+Vaeltharion ergue a cabeça.
+
+— E eu fico de prontidão. Se precisares de mim, basta chamar. A menos que prefiras chegar ao acampamento montado num dragão.
+
+O elfo sorri.
+
+— Nesse caso, filho, acho que nem precisarás apresentar os títulos de propriedade.
+
+**Ed e Thaelion estão prontos para partir contigo.**
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Baraz-Khaz, dia 80.
+- **NPCs Presentes e Relação:** Ed e Thaelion, acompanhantes voluntários; Vaeltharion, aliado de prontidão.
+- **Linha de Missão Ativa:** Investigar o segundo acampamento.
+- **Eventos Cruciais Ocorridos:** Planejamento da sinalização territorial autorizado e delegado a Ed.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
+
+*Planejamento autorizado, sem instalação ou despesa. Nenhuma partida ou rolagem. As quatro sentinelas designadas para a ventilação ainda aguardam confirmação de chegada ao posto.*
