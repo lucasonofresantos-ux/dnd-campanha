@@ -1425,3 +1425,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79, noite. Ed decide acompanhar Eron para conferir pedreira, propõe partida às 06h do Dia80, ainda não confirmada. Concessão de ferro de 90ha preservada. Retificação dos registros da cura de Lina: nenhum resultado numérico validado, recuperação narrativa e dose consumida mantidas, sem rerrolagem.
 
 - Dia79, noite. Eron e Ed partem da Alda e chegam a cavalo ao sopé do Monte Veyra após quase três horas. Ed orienta seus quatro auxiliares a continuar levantamento; entrada original ainda não aberta. Sem rolagem ou despesa nova.
+
+- Dia79, noite. Ed não percebe a porta original camuflada; Eron abre a entrada e o conduz com as montarias ao Salão dos Seis Caminhos. Entrada exterior volta a fechar. Sem rolagem, gasto ou descanso longo.
