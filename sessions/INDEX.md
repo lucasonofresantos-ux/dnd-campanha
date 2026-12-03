@@ -495,3 +495,5 @@
 - [1914–1915] Ed apresenta 580ha detalhados de 4500ha; restam 3920ha. Duas jarras servidas, preço pendente. Correção auditada da poção antiga: execução real [2,1]+2=5, oito resultados anteriores inválidos. SESSION_0002_FULL.md.
 
 - [1916–1917] Ed reafirma honorários de 420PO quitados. Identifica possível caminho de carroças no setor norte e oferece priorizar localização da pedreira. Auditoria da poção de Lina: execução efetiva [2,3]+2=7, nove registros anteriores invalidados; não rerrolar. SESSION_0002_FULL.md.
+
+- [1918–1919] Eron reafirma gratificação futura e intenção de conferir a divisa da pedreira. Ed oferece mapa e companhia. Auditoria encerrada: execução real [4,3]+2=9, dez resultados anteriores invalidados; não rerrolar. SESSION_0002_FULL.md.
