@@ -474,3 +474,5 @@
 - [1892–1893] Olma confirma endereço de Lina: última casa antes da ponte do moinho, lençol azul de cortina. Nenhum item entregue ou utilizado. SESSION_0002_FULL.md.
 
 - [1894–1895] Eron recebe atadura de Olma e chega à casa de Lina. Encontra a lavadeira e os dois filhos; Lina oferece lavar roupa em alguns dias. Nenhum donativo entregue ainda. SESSION_0002_FULL.md.
+
+- [1896–1897] Eron se apresenta a Lina; ela reconhece seu nome e oferece chá, convidando-o a entrar. Nenhum recurso gasto. SESSION_0002_FULL.md.
