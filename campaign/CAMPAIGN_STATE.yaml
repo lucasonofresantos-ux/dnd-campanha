@@ -6903,3 +6903,10 @@ day79_hall_logistics_and_main_gate:
   activity: "Eron corrige a referência geográfica: Thoradin é distante do Veyra; solicita registros logísticos do Salão e distingue entrada do vestíbulo de portão principal nunca visitado. Sistema apresenta registros históricos de acesso secundário, portão de circulação, estrada, depósito fluvial, postos de apoio e acessos técnicos/emergência. Um posto é preliminarmente compatível com região de Três Fontes, sem confirmação. Inspeção dos acessos autorizada dia50, resultados não estabelecidos nesta cena; Sistema oferece condução interna sem abrir selamento. Ed sugere avaliar aproveitamento da estrada histórica. Detalhes novos adjudicados narrativamente; nenhuma abertura, deslocamento, obra, despesa ou rolagem."
   scene: "Baraz-Khaz, noite do Dia79"
   last_saved_turn: 1941
+
+
+day79_road_rehabilitation_colossi:
+  activity: "Eron cogita recuperação da estrada histórica em uma semana com construtores e colosso de engenharia. Sistema reafirma 24 colossos ativos e descreve uso possível em movimentação pesada, remoção de obstáculos e recuperação de infraestrutura; prazo de uma semana apenas hipótese para determinados trechos, condicionado a vistoria. Ed sugere aproveitar plataforma e estruturas existentes se preservadas, pondera sigilo dos trabalhadores e convida Eron a visitar o portão principal. Nenhuma mobilização, obra, deslocamento, abertura exterior, despesa ou rolagem."
+  scene: "Baraz-Khaz, noite do Dia79"
+  engineering_colossi: 24
+  last_saved_turn: 1943
