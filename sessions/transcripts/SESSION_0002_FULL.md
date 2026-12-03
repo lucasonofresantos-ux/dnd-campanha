@@ -5048,3 +5048,55 @@ Ed suspira aliviado.
 - **Linha de Missão Ativa:** Aguardar o retorno de Thaelion.
 - **Eventos Cruciais Ocorridos:** Limpeza da plataforma em andamento. Trinta unidades militares em prontidão. Nenhum sinal de emergência comunicado.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, 9 poções comuns.
+
+*Diálogos adjudicados pelo Mestre. Nenhuma rolagem ou alteração de recursos.*
+
+**GitHub:** transcrição desta interação e estado da campanha salvos, com ambos os commits confirmados.
+
+## [1988] JOGADOR
+
+- Kkkkkkkkkkkkk, mas a cara dele é ótima quando faço a brincadeira kkkkkkkkkkk
+- Realmente é magnífico, sem dúvidas, mas que bom que achamos um caminho que consiga passar do vale para cá, agora vamos esperar que tudo der certo e dormi, se algo aparecer os sentinelas nos acordam e se sentir cheiro de sangue por favor nos avise
+
+Me acomodo no lado da porta
+
+- Ed o sistema vai te levar para um quarto e vê se dorme
+
+## [1989] MESTRE
+
+Vaeltharion acomoda-se junto à muralha, recolhendo as asas.
+
+— Descansa, meu amigo. Permanecerei atento aos odores e aos movimentos na floresta. Se perceber algo preocupante, acordarei contigo.
+
+Ed boceja e começa a recolher seus pertences.
+
+— Boa noite, Eron. Boa noite, Vaeltharion. E obrigado por não me comer.
+
+— Por enquanto, cartógrafo — responde o dragão, exibindo os dentes.
+
+O Sistema providencia um construtor para acompanhar Ed até um quarto de hóspedes e traz um colchão, uma manta e um travesseiro para junto da porta.
+
+— Guardião, as sentinelas permanecerão em vigilância contínua. Qualquer sinal de emergência ou aproximação de Thaelion será comunicado imediatamente.
+
+---
+
+**Dia 80 — Madrugada**
+
+Após aproximadamente quatro horas e meia de repouso, uma sentinela aproxima-se de ti.
+
+— Guardião, detectamos a aproximação de Thaelion.
+
+Vaeltharion ergue a cabeça e observa a antiga estrada. Pouco depois, teu pai emerge da escuridão, com algumas folhas presas ao manto e barro nas botas. Não apresenta ferimentos aparentes.
+
+— Eron, acorde. Encontrei o acampamento. Vi pelo menos quatro homens e duas carroças. Há um vigia armado, mas não consegui determinar quantos outros estão lá. Ouvi movimentação quando me aproximei e preferi recuar antes de comprometer nossa posição.
+
+Thaelion aproxima-se da porta e retira o capuz.
+
+— Tens água? Precisamos conversar antes de irmos até lá.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portão principal do Monte Veyra.
+- **NPCs Presentes e Relação:** Thaelion, Vaeltharion, Sistema e sentinelas. Ed nos aposentos.
+- **Linha de Missão Ativa:** Investigar o acampamento na Serra do Veyra.
+- **Eventos Cruciais Ocorridos:** Thaelion retornou do reconhecimento com informações parciais. Trinta unidades militares permanecem em prontidão.
+- **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções de cura comuns. Descanso longo ainda não concluído.
