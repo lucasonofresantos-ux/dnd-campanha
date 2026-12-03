@@ -6798,3 +6798,10 @@ day79_lina_house_arrival:
 day79_lina_introduction:
   activity: "Eron se apresenta a Lina e informa que não precisa de lavagem no momento. Lina reconhece seu nome pela estrada e moinho, menciona Alda e convida Eron a entrar e tomar chá. Eron ainda não aceitou o convite; nenhum donativo entregue, cura, gasto ou rolagem."
   last_saved_turn: 1897
+
+day79_lina_healed:
+  activity: "Eron aceita chá e entrega uma poção comum a Lina; ela bebe. Rolagem real 2d4+2 [3,3] total8, cura limitada aos PV perdidos; corte fechado e movimento sem dor, adjudicação narrativa de ferimento simples. Lina indica mesa para atadura e armário ao lado do fogão para provisões, ainda não acomodadas. Chá em preparo. Sem XP, moeda ou espaço de magia gasto."
+  carried_common_healing_potions: 9
+  institutional_common_healing_potions: 110
+  institutional_greater_healing_potions: 8
+  last_saved_turn: 1899
