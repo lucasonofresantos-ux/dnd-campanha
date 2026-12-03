@@ -6935,3 +6935,9 @@ day79_main_gate_perception:
   valley_relative_height_m_approx: 420
   main_gate_open: true
   last_saved_turn: 1949
+
+
+day79_north_sector_travel_estimate:
+  activity: "Eron pergunta tempo de viagem até luz/setor da possível pedreira. Ed compara mapa e direção, contrapõe relato indireto de dois dias a partir de Três Fontes. Sistema estima, condicional à correspondência da luz com setor histórico, 3,5km em linha reta, 5–6km pela estrada antiga, a pé de dia 1h30–2h, montado se transitável 45min–1h15, a pé à noite 2h30–3h. Estimativas adjudicadas, não medidas; obstáculos e relevo podem alterar tempos. Ed sugere saída às 06h do dia80 e possível visita ao depósito, sem ordem ou partida. Portão permanece aberto, sensores ativos. Sem rolagem, despesa ou obra."
+  main_gate_open: true
+  last_saved_turn: 1951
