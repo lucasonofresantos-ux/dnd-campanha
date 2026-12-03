@@ -491,3 +491,5 @@
 - [1910–1911] Eron incentiva alfabetização dos meninos. Lina relata dificuldade de pagar ensino. Auditoria: execução real confirmada do script original, [4,3]+2=9; seis registros de cura anteriores invalidados. Nenhuma nova dose. SESSION_0002_FULL.md.
 
 - [1912–1913] Eron inclui escola nos planos, conclui visita a Lina e encontra Ed e quatro auxiliares na Alda ao anoitecer. Auditoria com execução real do script Python em container e hash conferido, [3,4]+2=9, substitui sete registros não executados da poção. SESSION_0002_FULL.md.
+
+- [1914–1915] Ed apresenta 580ha detalhados de 4500ha; restam 3920ha. Duas jarras servidas, preço pendente. Correção auditada da poção antiga: execução real [2,1]+2=5, oito resultados anteriores inválidos. SESSION_0002_FULL.md.
