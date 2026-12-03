@@ -1419,3 +1419,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia79, noite. Ed apresenta avanço de 270ha desde Dia73, total 580ha de 4500ha detalhados; 3920ha restantes, previsão 87–90 dias de campo. Duas jarras servidas, preço pendente. Auditoria da antiga poção: execução comprovada [2,1]+2=5, oito resultados anteriores invalidados; recuperação narrativa mantida.
 
 - Dia79, noite. Eron consulta Ed sobre pedreira de Durnak. Ed aponta possível caminho antigo perto de afluente, sem localização exata da galeria, e oferece priorizar setor amanhã. Honorários quitados; sem pagamento adicional. Auditoria definitiva da dose de Lina: 2d4+2 [2,3]=7, executada em Python com hash Git conferido; invalida nove resultados anteriores, sem nova dose.
+
+- Dia79, noite. Ed oferece mapa do setor norte e pergunta se Eron deseja companhia para conferir a pedreira. Gratificação futura sem valor. Auditoria encerrada da poção de Lina: execução real [4,3]+2=9, anteriores invalidados, recuperação mantida; não rerrolar.
