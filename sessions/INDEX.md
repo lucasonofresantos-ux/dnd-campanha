@@ -678,3 +678,5 @@
 - [2140–2141] Dia91. Planejamento preliminar da futura proteção territorial de Barak-Zirak. SESSION_0002_FULL.md.
 
 - [2142–2143] Dia91. Autorizado desenvolvimento de transporte de Ssyraeth para Thoradin; prioridade do título de Vhalmor e exploração sustentável reafirmadas. SESSION_0002_FULL.md.
+
+- [2144–2145] Dia91. Projeto de aquário móvel especificado; viagem com Aeltharion aos arredores de Ribeira Alta para buscar Aldric. SESSION_0002_FULL.md.
