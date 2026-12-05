@@ -8537,3 +8537,41 @@ Ao longe, a estrada conduz à entrada da cidade.
 - **Linha de missão ativa:** Verificar a situação de Aldric de Montfort e o andamento da investigação.
 - **Eventos cruciais ocorridos:** Projeto de aquário móvel para Ssyraeth especificado; viagem até Ribeira Alta concluída.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2146] JOGADOR — 2026-12-05
+
+- Se mantenha perto não quero saber de ataques surpresa e eles que se acostumem com a presença de um dragão
+
+Vamos até o ribeira alta caminhando
+
+- Boa tarde alguém viu o lorde protetor ou sabe onde ele está
+
+## [2147] MESTRE — 2026-12-05
+
+— Não sairei do teu lado, irmão — responde Aeltharion.
+
+O dragão de prata acompanha-te pela estrada. À medida que vocês se aproximam de Ribeira Alta, viajantes afastam suas carroças, algumas crianças apontam maravilhadas e os guardas junto ao portão endireitam suas lanças. Nenhum deles toma uma atitude hostil.
+
+Ao ouvires a resposta à tua pergunta, percebes que o guarda não consegue parar de olhar para Aeltharion.
+
+— Boa tarde, senhor. O Lorde-Protetor esteve na intendência hoje. Pelo que me disseram, ainda está por lá, reunido com seus oficiais.
+
+Ele engole em seco.
+
+— Posso mandar alguém avisá-lo da sua chegada. Só peço que mantenha seu... companheiro longe das carroças e dos cavalos, por favor.
+
+Aeltharion recolhe as asas, olhando para o homem com evidente divertimento.
+
+— Não se preocupe. Já almocei.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Entrada de Ribeira Alta — Dia 91, à tarde.
+- **NPCs presentes e relação:** Aeltharion (irmão), guardas locais.
+- **Linha de missão ativa:** Encontrar Aldric de Montfort e verificar o andamento da investigação.
+- **Eventos cruciais ocorridos:** Guarda informa que Aldric esteve na intendência e possivelmente permanece reunido com seus oficiais; oferece anunciar a chegada.
+- **Condições do jogador:** Alimentado, sem condições adversas.
