@@ -10036,3 +10036,34 @@ Nenhum alarme foi ouvido durante tua entrada ou saída.
 - **Linha de missão ativa:** Reconhecimento e planejamento do resgate no Bastião.
 - **Eventos cruciais ocorridos:** Infiltração e retirada bem-sucedidas; funcionamento básico das runas identificado; cópia da planta logística obtida. Três câmaras de contenção identificadas documentalmente, ocupação desconhecida.
 - **Condições do jogador:** Ileso; sem alarme observado.
+
+
+GitHub sincronizado. Seis commits confirmados, incluindo as rolagens e a atualização do inventário.
+
+## [2216] JOGADOR — 2026-12-05
+
+- Ah planta do lugar e vou precisar desativar as runas do portão quando a gente vier, mas agora vamos voltar
+
+## [2217] MESTRE — 2026-12-05
+
+Thaelion examina rapidamente a planta.
+
+— Excelente, filho. Conseguimos muito mais do que esperava sem chamar a atenção deles.
+
+Regressais ao local onde Aeltharion e Kharadrax estão abrigados. Os dois dragões levantam voo, afastando-se do Bastião, e iniciam a viagem de retorno. Após várias horas de voo e paradas para repouso, chegais ao Veyra ao anoitecer do Dia 93.
+
+De volta ao Salão, o Sistema recebe a amostra rochosa, as referências posicionais e a planta das instalações.
+
+— Guardião, estes dados permitirão avançar no projeto da ancoragem. Também solicitarei aos especialistas do Saber que analisem as características da matriz de autenticação que observou na passagem de serviço. Precisamos verificar como desativá-la sem provocar um alarme ou comprometer o acesso aos prisioneiros.
+
+Os engenheiros iniciam a análise da amostra e reproduzem uma cópia da planta para o planejamento da operação. Por enquanto, nenhum Caminho novo foi aberto.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos — Dia 93, ao anoitecer.
+- **NPCs presentes e relação:** Thaelion, Aeltharion, Kharadrax e Sistema, aliados.
+- **Linha de missão ativa:** Preparar a ligação temporária e o resgate no Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Reconhecimento concluído e retorno sem incidentes; amostra e planta entregues aos especialistas. Análise de ancoragem e das runas iniciada.
+- **Condições do jogador:** Ileso; sem condições adversas registradas.
