@@ -862,3 +862,6 @@ Dia94, turno2225: refeição, descanso longo de oito horas sem interrupção e c
 
 
 Dia96, turno2233: dois dias de preparação com alimentação e repouso, descanso longo concluído, recursos recuperáveis restaurados; nove poções comuns permanecem na Bolsa Porta-Tudo segundo última conciliação (nenhuma nova transferência ou consumo nesta espera). Sem gasto pessoal ou alteração mecânica adicional.
+
+
+Dia96, turno2235: Eron recebe em custódia ferramenta rúnica experimental de autenticação do Bastião e chave de ativação vinculada à matriz temporária da Lança, ambas elementos específicos do cenário. Chave verificada localmente, transmissão remota não testada; nenhum uso, valor ou peso aferido. Nenhum gasto ou alteração mecânica. Percepção+7 e Furtividade+9 pendentes.
