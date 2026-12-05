@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2160] JOGADOR — parte com Aldric, Percepção16."
-  last_saved_dm_turn: "[2161] MESTRE — localização da carruagem compatível."
+  last_saved_player_turn: "[2162] JOGADOR — ordena abordagem da carruagem."
+  last_saved_dm_turn: "[2163] MESTRE — Voss identificado e declara rendição."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8108,3 +8108,15 @@ day91_voss_search_carriage_sighting:
   voss_identity_confirmed: false
   perception_roll: {expression: "1d20+7", face: 16, total: 23, source: player, success: true}
   last_saved_turn: 2161
+
+
+day91_voss_carriage_interception:
+  scene: "Posto de descanso da estrada de Valenfort, Dia91 próximo ao anoitecer"
+  activity: "Eron ordena abordagem, dragões pousam respectivamente à frente e retaguarda; Thaelion com dois Guardiões cobre fundos, Brakka e dois Guardiões ficam próximos de Aldric. Cavalos assustam-se, cocheiro tenta acalmá-los, outros dois homens recuam com mãos visíveis. Aldric identifica-se e apresenta mandado, ordena saída dos ocupantes. Marius Voss aparece e é reconhecido por Aldric, declara não resistir e desce com mãos erguidas; dois Guardiões aproximam-se para custódia, contenção e busca corporal ainda não concluídas. Voss diz possuir informações a discutir. Identidade adjudicada por reconhecimento de NPC, nenhuma busca da carruagem, identificação dos acompanhantes, interrogatório, combate, rolagem, dano ou gasto. Ausência de sinais de caçadores observada por Eron não comprova inexistência de ameaças."
+  positions: {Aeltharion: "à frente na estrada", Vaeltharion: "retaguarda", Thaelion: "fundos com dois Guardiões", Aldric: "abordagem com Brakka e dois Guardiões próximos"}
+  voss_identity_confirmed_by: Aldric
+  voss_surrender_declared: true
+  custody_in_progress: true
+  voss_restrained: false
+  carriage_searched: false
+  last_saved_turn: 2163
