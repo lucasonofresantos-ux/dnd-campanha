@@ -8588,3 +8588,9 @@ day96_dragons_reassured_by_allies:
   scene: "Barak-Zirak, Dia96 noite"
   activity: "Eron reafirma liberdade, ausência de juramento/serviço e prioridade recuperação. Nyssareth e Vyranthessa testemunham acolhimento sem exigências; Morvathrax relaxa, Seryndor agradece e deseja boa noite. Ssyraeth oferece água, Lethárien providencia alimento, dragões iniciam repouso. Sem nova cura aferida, compromisso, morada atribuída, rolagem, gasto ou XP."
   last_saved_turn: 2249
+
+
+day96_dragon_whereabouts_report:
+  scene: "Barak-Zirak, Dia96 noite"
+  activity: "Eron pergunta pelos outros dragões. Sistema informa últimas posições confirmadas: Aeltharion/Kharadrax em voo retorno do Bastião pelo Veyra, chegada não confirmada; Vaeltharion/Thalmerion partiram com Aldric para Valenfort Dia92, sem notícia posterior confirmada; Nyssareth, Vyranthessa com três ovos, Morvathrax e Seryndor presentes no Vale. Total oito dragões associados, quatro presentes. Sem nova comunicação externa, chegada, rolagem, gasto ou XP."
+  last_saved_turn: 2251
