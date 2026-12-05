@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2202] JOGADOR — exige caminho temporário e fechamento."
-  last_saved_dm_turn: "[2203] MESTRE — requisitos de desativação incorporados."
+  last_saved_player_turn: "[2204] JOGADOR — Aldric à capital, Eron assume Bastião."
+  last_saved_dm_turn: "[2205] MESTRE — Aldric parte com dois dragões."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8341,3 +8341,14 @@ day92_bastion_path_temporary_requirement:
   activity: "Eron determina Caminho temporário e desativação completa após uso para prevenir retorno hostil. Sistema registra critérios: matriz independente, autorização Guardião, fechamento emergencial Lança, recolher ancoragens/componentes recuperáveis após evacuação e desativar/selar completamente sem passagem funcional no Bastião; testar impossibilidade de reativação externa após encerramento. Thaelion concorda. São requisitos de projeto ainda não verificados; nenhuma alteração física, abertura, construção, gasto, rolagem ou transferência."
   new_path_project: {destination: "Bastião de Cinzas", stage: "estudo prioritário", temporary_only: true, emergency_closure_required: true, complete_decommission_required: true, external_reactivation_prevention_test_required: true, opening_requires_guardian: true, opened: false}
   last_saved_turn: 2203
+
+
+day92_aldric_valenfort_departure:
+  scene: "Salão dos Seis Caminhos, Dia92 manhã"
+  activity: "Eron pede Aldric obter carona voluntária e conduzir Valenfort, enquanto Eron cuida do Bastião. Aldric concorda, distingue operação fora de seu nome de garantia contra acusações. Cópias do dossiê autenticadas retiradas por Aldric, originais em custódia Salão. Vaeltharion aceita transporte e Thalmerion escolta voluntária, Aeltharion permanece com Eron; saem pelo Veyra em direção à capital, acesso exterior selado após saída, chegada pendente. Aldric investigará Merrow, escritório Balança Dourada e antiga casa registros, promete encaminhar achados. Estudo do Caminho continua, relatório pendente. Sem prisão, apreensão nova, incursão, teste, gasto ou descanso."
+  aldric_departed_for_valenfort: true
+  dragon_escort: [Vaeltharion, Thalmerion]
+  aldric_arrived: false
+  dossier_originals_custody: "Salão dos Seis Caminhos"
+  aldric_has_authenticated_copies: true
+  last_saved_turn: 2205
