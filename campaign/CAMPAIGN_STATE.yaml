@@ -7939,3 +7939,16 @@ day91_family_adaptation_and_dragon_status:
   actual_diet_quantified: false
   feeding_plan_authorized: false
   last_saved_turn: 2131
+
+day91_dragon_hunting_safety_protocol:
+  scene: "Barak-Zirak, Dia91"
+  activity: "Eron autoriza caça individual no Vale sob orientação dos administradores para equilíbrio de herbívoros, carnívoros e peixes. Fora dos limites, incluindo Veyra e Thoradin, exige grupos de pelo menos três dragões, um descendo e restantes em cobertura aérea; em perigo pelo menos um retorna por reforços, preferencialmente dois, sobretudo no Veyra. Vaeltharion e Aeltharion concordam, sugerem quatro quando possível; Tharandor e Thaelion aprovam, Ssyraeth oferece estudo de áreas pesqueiras, Lethárien recomenda alimentar Vyranthessa junto ao ninho e repouso de Nyssareth. Respeito a reprodução, fauna, rebanhos e terras alheias. Vaeltharion pretende comunicar demais dragões, ainda não confirmado. Nenhuma partida, caça, alimentação adicional, quota, abertura de portão, gasto ou rolagem."
+  valley_hunting: "Individual permitida, condicionada aos administradores."
+  external_hunting_minimum_group: 3
+  external_hunting_preferred_group: 4
+  airborne_cover: true
+  emergency_messengers_minimum: 1
+  emergency_messengers_preferred: 2
+  actual_hunt_started: false
+  other_dragons_notified: false
+  last_saved_turn: 2133
