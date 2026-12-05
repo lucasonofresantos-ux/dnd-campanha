@@ -1620,3 +1620,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, refeitório. Eron termina refeição, determina aguardar título definitivo para abertura de Thoradin e organizar capacidade produtiva. Gruner e Brakka discutem qualidade e logística; Sistema inicia preparação/inventário. Sem produção adicional quantificada, abertura, venda, gasto ou teste. Turnos2116–2117.
 
 - Dia91, Karak-Mith. Eron redireciona fabricação de novas Sentinelas para Guardiões, Bastiões, Artilharia Rúnica e Colossos, mantendo manutenção e serviços essenciais. Eron e Gruner visitam mina; Thar’Gorun confirma estabilidade qualitativa dos veios e oferece balanço. Sem novos efetivos contabilizados, aumento de extração, gasto ou teste. Turnos2118–2119.
+
+- Dia91, Karak-Mith. Administradores estimam extração diária bruta de2963kg e regeneração de49150kg (~6% de utilização). Gruner recomenda conferir beneficiamento; nenhum aumento autorizado, platina permanece em estudo, formação principal de mithral preservada. Sem alteração efetiva de extração, estoques, gastos ou testes. Turnos2120–2121.
