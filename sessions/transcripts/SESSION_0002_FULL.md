@@ -8943,3 +8943,64 @@ Aldric concorda com a sugestão.
 - **Linha de missão ativa:** Interrogatório de Voss e investigação da rede na capital.
 - **Eventos cruciais ocorridos:** Aldric aceita a proposta de custódia protegida nas celas de Dun-Khazâr; revista e transferência ainda pendentes.
 - **Condições do jogador:** Sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2168] JOGADOR — 2026-12-05
+
+- Concordo e nesse tempo decido se ele vai pendurado ou no estimado de um dos meus irmãos alados, vamos amarrar eles e revistar tudo
+- Por acaso você guardou algo aqui?
+
+Intuição 18
+
+Investigação 17 para revistar os 3 o voss e a carruagem
+
+## [2169] MESTRE — 2026-12-05
+
+Aeltharion solta uma risada grave.
+
+— No meu estômago, irmão? Não, obrigado. Esse aí certamente tem gosto de problema.
+
+Os Guardiões contêm os três acompanhantes, que não oferecem resistência. Voss observa a carruagem quando lhe perguntas sobre objetos escondidos.
+
+— Há documentos. Debaixo do assento, no fundo falso. Eu os trouxe como garantia.
+
+**Testes — dados informados pelo jogador**
+
+- Intuição: `1d20+5` → [18] + 5 = **23 — Sucesso.**
+- Investigação: `1d20+6` → [17] + 6 = **23 — Sucesso.**
+
+Tens a impressão de que Voss está sinceramente preocupado com sua sobrevivência, mas a entrega dos documentos também parece uma tentativa calculada de ganhar proteção.
+
+Com o auxílio dos demais, revistais os quatro homens e toda a carruagem.
+
+| Local | Objetos encontrados |
+|---|---|
+| Marius Voss | Adaga, bolsa de moedas, anel de sinete pessoal e chave pequena. |
+| Cocheiro | Documento de viagem e bolsa de pagamento. |
+| Dois escoltas | Duas espadas curtas, duas adagas e contratos de escolta. |
+| Carruagem | Bagagens, provisões de viagem e um compartimento oculto sob o assento. |
+
+A chave de Voss abre o compartimento. Dentro dele há uma pasta de couro contendo:
+
+- Um livro menor de pagamentos, com referências a intermediários de Valenfort.
+- Três correspondências lacradas com o símbolo da coroa partida sobre três chamas.
+- Uma lista de encontros na capital, contendo datas, locais e iniciais, mas não os nomes completos.
+
+Aldric examina os objetos sem romper os lacres.
+
+— Isto pode nos dar uma linha de investigação dentro da capital. Vamos preservar tudo como prova.
+
+Voss observa o Lorde-Protetor.
+
+— Agora entendes por que não posso voltar diretamente para Valenfort?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Posto de descanso da estrada de Valenfort — Dia 91, ao anoitecer.
+- **NPCs presentes e relação:** Aldric, Thaelion, Brakka, Aeltharion, Vaeltharion e quatro Guardiões; Voss e três acompanhantes contidos.
+- **Linha de missão ativa:** Identificar o Regente e seus agentes em Valenfort.
+- **Eventos cruciais ocorridos:** Revistas concluídas; documentos ocultos recuperados e preservados como provas a examinar.
+- **Condições do jogador:** Sem condições adversas.
