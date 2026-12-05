@@ -7919,3 +7919,12 @@ day91_elemental_visitors_authorized:
   invitation_transmitted: false
   new_elementals_arrived: 0
   last_saved_turn: 2127
+
+day91_gruner_industrial_delegation_and_valley_visit:
+  scene: "Barak-Zirak, Dia91"
+  activity: "Eron delega a Gruner a organização da capacidade de beneficiamento, classificação mineral e atividades correlatas. Gruner aceita, pretende levantar capacidades e verificar ligas em colaboração com elementais e engenheiros, Gharum aceita respeitando regeneração. Autonomia civil da Mina mantida; nenhuma extração adicional ou capacidade quantificada. Eron chega ao Vale e encontra Vaeltharion, Aeltharion, Thaelion, Lethárien, Tharandor e Ssyraeth perto do reservatório. Lethárien relata plantações saudáveis, reprodução dos rebanhos e avanço dos cultivos aquáticos. Tharandor propõe discutir dieta dos dragões com atenção à reprodução e sazonalidade das presas. Posições e relatos qualitativos adjudicados nesta cena. Nenhum novo censo, consumo, gasto, teste ou ordem alimentar."
+  beneficiation_delegate: Gruner
+  beneficiation_capacity_report: pending
+  valley_participants: [Eron, Vaeltharion, Aeltharion, Thaelion, Lethárien, Tharandor, Ssyraeth]
+  dragon_feeding_discussion_pending: true
+  last_saved_turn: 2129
