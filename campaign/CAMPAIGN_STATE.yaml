@@ -7864,3 +7864,13 @@ day91_ed_licenses_and_trade_discussion:
   trade_contract_signed: false
   current_mine_regeneration_quantified: false
   last_saved_turn: 2115
+
+
+day91_thoradin_commercial_preparation:
+  activity: "Eron consome refeição, agradece e determina aguardar título definitivo antes de abertura comercial de Thoradin, organizar capacidade produtiva enquanto isso. Gruner oferece conferir ligas, pureza e lotes de aço; Brakka propõe preparar mercadorias, armazéns, embarcações e transporte. Sistema inicia planejamento/inventário de estanho, ferro, carvão, extração sustentável, aço, consumo interno, armazenamento/transportes. Sem aumento quantitativo de produção definido, contrato, venda, abertura externa, gasto ou rolagem. Valores atuais de inventário e capacidade pendentes; não inferir do passado."
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia91"
+  meal_consumed: true
+  commercial_preparation_started: true
+  thoradin_commercial_opening_condition: "Título definitivo de Vhalmor"
+  thoradin_commercial_open: false
+  last_saved_turn: 2117
