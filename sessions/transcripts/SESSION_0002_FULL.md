@@ -9571,3 +9571,38 @@ Thaelion permanece diante do mapa oriental.
 - **Linha de missão ativa:** Investigar Cassian Merrow e preparar operações em Valenfort e no Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Documentos analisados e dossiê organizado, com elementos que sustentam pedido de prisão preventiva e busca contra Merrow. Gemas avaliadas em 8.000 PO. Apreensões totais estimadas em 59.260 PO.
 - **Condições do jogador:** Sem condições adversas registradas; descanso ainda não realizado.
+
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2194] JOGADOR — 2026-12-05
+
+- Mas o bastião é um problema e grande, afinal fica fora das terras livres de Avenhar, lá estamos por conta, e temos que ter ciência que lá será bem mais difícil que o solar
+
+## [2195] MESTRE — 2026-12-05
+
+Aldric concorda, apoiando as mãos sobre a mesa.
+
+— Exatamente. Em Avenhar, posso emitir mandados, mobilizar a guarda e exigir cooperação das autoridades locais. Fora das nossas fronteiras, meu título não me concede esses poderes. Se entrarmos no Bastião com uma força armada, poderemos inclusive criar um incidente com quem governa aquela região.
+
+Thaelion aponta para o mapa.
+
+— E o Solar era uma propriedade rural. O Bastião é uma fortificação nas montanhas, a aproximadamente 380 quilômetros do Solar. Não conhecemos o efetivo da guarnição, suas defesas rúnicas ou quantas armas contra dragões possuem. Precisamos descobrir essas coisas antes de arriscar nossos amigos alados.
+
+Brakka acrescenta:
+
+— Temos capacidade para fabricar um exército. O problema é transportar esse exército, abastecê-lo e trazer todo mundo de volta, principalmente os dragões que libertarmos.
+
+Aldric cruza os braços.
+
+— Recuperemos as informações que faltam na capital. Talvez Merrow possua registros mais recentes do Bastião. Enquanto isso, podemos preparar uma operação de reconhecimento. Nosso objetivo deve ser libertar os prisioneiros, não conquistar uma fortaleza em território estrangeiro.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos — Dia 92, manhã.
+- **NPCs presentes e relação:** Aldric, Thaelion e Brakka, aliados.
+- **Linha de missão ativa:** Investigação de Merrow e planejamento do resgate no Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Reconhecidas as limitações de jurisdição, inteligência e logística para uma operação fora de Avenhar. Nenhuma incursão autorizada ou iniciada.
+- **Condições do jogador:** Sem condições adversas registradas.
