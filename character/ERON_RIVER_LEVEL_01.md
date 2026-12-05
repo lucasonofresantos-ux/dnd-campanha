@@ -874,3 +874,6 @@ Dia96, turno2239: batalha do Bastião concluída, Eron iniciativa26, ataque arco
 
 
 Dia96, turno2241: Investigação20+6=26 (dado jogador), inspeção do Bastião e registro de provas/bens sob custódia separada, sem incorporar valores pessoais. XP+100 total provisório4450/6500. PV39/39, slots2/2, nenhuma poção pessoal consumida. Eron permanece Bastião com 24 unidades de segurança.
+
+
+Dia96, turno2243: Eron retorna ao Salão e depois Barak-Zirak. Chave de ativação temporária do Bastião invalidada pelo Sistema; sem função ligada à matriz desativada. Nenhum gasto, dano, alteração de PV, espaços ou XP.
