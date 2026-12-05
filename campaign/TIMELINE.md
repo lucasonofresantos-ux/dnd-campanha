@@ -1720,3 +1720,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia93, manhã–anoitecer. Eron planeja futura desativação rúnica e retorna do Bastião com aliados, sem incidentes. Amostra, referências e planta entregues ao Sistema, cópia técnica e análise da ancoragem e runas iniciadas. Nenhuma abertura ou teste, gasto ou combate. Turnos2216–2217.
 
 - Dia93, anoitecer. Sistema fornece novo censo militar 921 (745 Sentinelas/52 Guardiões/64 Bastiões/32 Artilharia/28 Colossos), 64 destacados e 857 no complexo incluindo guarnições, produção média reorganizada 20/dia (0/8/6/4/2). Meta32/dia não atingida. Ensaios amostra previstos noite, nenhuma mobilização, abertura, gasto ou teste. Turnos2218–2219.
+
+- Dia93, noite. Thaelion recorda remessa prevista Dia94 (partida não confirmada) e Morvathrax. Sistema informa leitura mineral inicial promissora, precisão/estabilidade pendentes e sistema de encerramento em estudo; propõe organizar expedição preservando guarnições, aguarda ordens. Sem mobilização, abertura, gasto ou teste. Turnos2220–2221.
