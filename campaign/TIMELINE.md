@@ -1716,3 +1716,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia93, manhã, terraço lateral. Eron tenta interpretar runas: Arcanismo5+6=11, Orientação3, total14 falha Python verificado. Observa guarda conferir marcas dos trabalhadores. Enganação+4 pendente para tentativa de passagem, Prestidigitação18 jogador reservada para mapa (não aplicada). Nenhuma entrada, detecção observada, mapa ou gasto. Turnos2212–2213.
 
 - Dia93, manhã. Nova observação ativação rúnica, Arcanismo17+6=23; Enganação19+4=23; Prestidigitação18+7=25 reservada, três sucessos jogador. Eron entra com trabalhadores, observa dependências e recolhe cópia planta logística com 3 níveis e 3 câmaras inferiores, ocupação desconhecida. Retorna ao ponto de observação sem alarme ouvido. Sem combate/abertura/gasto. Turnos2214–2215.
+
+- Dia93, manhã–anoitecer. Eron planeja futura desativação rúnica e retorna do Bastião com aliados, sem incidentes. Amostra, referências e planta entregues ao Sistema, cópia técnica e análise da ancoragem e runas iniciadas. Nenhuma abertura ou teste, gasto ou combate. Turnos2216–2217.
