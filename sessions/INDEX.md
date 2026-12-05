@@ -752,3 +752,5 @@
 - [2214–2215] Dia93. Arcanismo23, Enganação23, Prestidigitação25; infiltração e retirada concluídas, planta logística obtida. SESSION_0002_FULL.md.
 
 - [2216–2217] Dia93. Retorno do reconhecimento, amostra e planta entregues ao Sistema; análises iniciadas. SESSION_0002_FULL.md.
+
+- [2218–2219] Dia93. Censo militar atualizado 921, produção média reorganizada 20/dia, 64 destacadas. Estudo prioritário. SESSION_0002_FULL.md.
