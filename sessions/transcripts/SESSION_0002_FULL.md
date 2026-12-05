@@ -9335,3 +9335,56 @@ Thaelion observa as ruas próximas, enquanto Brakka ajeita a bolsa que trouxe pa
 - **Linha de missão ativa:** Apreender os recursos do Projeto Herança e recuperar a correspondência de Elyndra.
 - **Eventos cruciais ocorridos:** Vigilância de Voss reforçada, acordo sobre o espólio reafirmado e grupo retorna a Ribeira Alta.
 - **Condições do jogador:** Sem condições adversas.
+
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2186] JOGADOR — 2026-12-05
+
+- Vamos lá, vamos revistar toda a casa
+
+Investigação 17
+
+## [2187] MESTRE — 2026-12-05
+
+A residência de Voss fica numa rua de casas abastadas, próxima ao centro comercial. Aldric apresenta o mandado ao criado que abre a porta e solicita que os funcionários permaneçam na sala enquanto a revista é realizada. Ninguém oferece resistência.
+
+**Teste de Investigação:** `1d20+6` → [17] + 6 = **23 — Sucesso.** Dado informado pelo jogador.
+
+Enquanto Thaelion verifica os acessos e os cômodos superiores, Brakka examina o escritório contigo. Atrás do retrato da esposa de Voss, encontras o compartimento descrito por ele. A chave está numa gaveta da escrivaninha; a palavra rúnica Âmbar abre o cofre.
+
+Após cerca de cinquenta minutos de revista, encontrais:
+
+| Material encontrado | Quantidade |
+|---|---:|
+| Cartas particulares entre Voss e Elyndra | 19 |
+| Livros contábeis particulares | 2 |
+| Recibos de transferências comerciais | 14 |
+| Mapas de rotas de transporte | 3 |
+| Peças de ouro | 8.750 |
+| Peças de platina | 340 |
+| Gemas não avaliadas | 9 |
+
+**Total em moeda: 12.150 PO**, além das gemas.
+
+A revista também revela um segundo esconderijo, sob uma tábua do assoalho do escritório: uma pequena caixa contendo cópias de três ordens de transporte. Uma delas identifica o Bastião de Cinzas como destino de uma remessa de suprimentos. A data prevista para a próxima remessa é o **Dia 94**.
+
+Brakka coloca os livros contábeis sobre a mesa.
+
+— Filho, vamos conseguir rastrear boa parte desse dinheiro. Preciso confrontar esses registros com os do depósito comercial para separar as reservas da operação de eventuais valores de terceiros.
+
+Aldric recolhe as cartas e as ordens como provas, enquanto os Guardiões acondicionam e registram o dinheiro e as gemas.
+
+— Voss não mentiu sobre esta casa. Agora precisamos examinar as cartas.
+
+Não foram encontrados outros prisioneiros, instalações experimentais ou sinais de resistência na residência.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Residência de Marius Voss, Ribeira Alta — Dia 91, noite.
+- **NPCs presentes e relação:** Aldric, Brakka, Thaelion e Guardiões; dragões nas proximidades.
+- **Linha de missão ativa:** Interromper o financiamento do Projeto Herança e preparar o resgate dos dragões.
+- **Eventos cruciais ocorridos:** Residência revistada; 19 cartas particulares, registros financeiros e ordens de transporte recuperados. Apreendidos 12.150 PO em moeda e nove gemas, sob conferência antes da incorporação ao espólio. Próxima remessa registrada para o Dia 94.
+- **Condições do jogador:** Sem condições adversas.
