@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2188] JOGADOR — revista Balança Dourada, Investigação16."
-  last_saved_dm_turn: "[2189] MESTRE — revista do depósito concluída."
+  last_saved_player_turn: "[2190] JOGADOR — prioriza entreposto, Investigação19."
+  last_saved_dm_turn: "[2191] MESTRE — entreposto revistado e rota encontrada."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8278,3 +8278,17 @@ day91_balanca_dourada_depot_search:
   pending_locations: ["Entreposto estrada oriental", "Escritório Valenfort"]
   current_location: "Depósito da Balança Dourada, Ribeira Alta"
   last_saved_turn: 2189
+
+
+day92_balanca_eastern_outpost_search:
+  scene: "Entreposto Balança Dourada, estrada oriental, Dia92 madrugada"
+  activity: "Eron prioriza entreposto, Aldric ressalva comunicação mágica possível sem afirmar uso. Depósito mantido vigiado, grupo parte com Aeltharion e Vaeltharion, chega madrugada Dia92. Mandado apresentado, responsável entrega chaves sem resistência. Investigação19+6=25 sucesso, dado jogador. Cofre aberto com combinação fornecida, gaveta oculta revelada. 9460 PO, 525 PP, 11 gemas, 3 livros, 8 cartas, 12 ordens de pagamento, 2 mapas, 2 lançadores desmontados; ordem de carregamento correspondente à remessa Dia94 ao Bastião, origem entreposto, suprimentos/componentes/material de contenção, mapa pontos de parada planejados. Bens/provas registrados sob custódia, entreposto vigiado, sem incorporação ao espólio. Total operação 36410 PO+1485 PP=51260 PO e 36 gemas. Escritório Valenfort pendente; sem confirmação de inocência/culpa dos funcionários, combate, gasto, alteração de saldo ou leitura integral das cartas."
+  outpost_search_complete: true
+  investigation_roll: {expression: "1d20+6", face: 19, total: 25, source: player, success: true}
+  outpost_assets_under_review: {gp: 9460, pp: 525, gp_equivalent: 14710, gems_unappraised: 11, incorporated_into_loot: false}
+  cumulative_operation_assets_under_review: {gp: 36410, pp: 1485, gp_equivalent: 51260, gems_unappraised: 36}
+  outpost_evidence: {ledgers: 3, logistics_letters: 8, payment_orders: 12, route_maps: 2, disassembled_harpoon_launchers: 2, hidden_loading_order: 1}
+  shipment_lead: {origin: "Entreposto oriental", destination: "Bastião de Cinzas", scheduled_day: 94, route_map_found: true, movement_confirmed: false}
+  pending_locations: ["Escritório Valenfort"]
+  current_location: "Entreposto Balança Dourada, estrada oriental"
+  last_saved_turn: 2191
