@@ -622,3 +622,5 @@
 - [2084–2085] Dia90, Salmara. Hospedagem recusada; duas ovelhas encomendadas, conta de 10PO5PP pendente. SESSION_0002_FULL.md.
 
 - [2086–2087] Dia90, Salmara. Conta 10PO5PP quitada; Vaeltharion retorna e entrega pedras de valor 30000PO. SESSION_0002_FULL.md.
+
+- [2088–2089] Dia90, Salmara. Pedras de 30000PO guardadas na Bolsa Porta-Tudo; Vaeltharion come uma ovelha e fica pronto; audiência com Alaric pretendida. SESSION_0002_FULL.md.
