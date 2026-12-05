@@ -7967,3 +7967,74 @@ Thar’Gorun indica as galerias e os depósitos.
 - **Linha de missão ativa:** Preparação industrial, expansão militar e futura abertura comercial de Thoradin.
 - **Eventos cruciais ocorridos:** Redirecionamento da produção militar e visita à mina.
 - **Condições do jogador:** Alimentado, sem novas condições adversas.
+
+**GitHub:** transcrição, estado da campanha, cronologia e índice atualizados, com commits confirmados.
+
+## [2120] JOGADOR — 2026-12-05
+
+- Pai veja isso
+- meus amigos espero que estejam bem, e gostaria de saber como anda a extração e em quantos porcento estamos, visto que a mina se regenerou e descansou por 3 milenios, e acredito que estamos tirando menos que o mínimo da capacidade visto oque era extraído respeitando a regeneração
+
+## [2121] MESTRE — 2026-12-05
+
+Gharum aproxima-se, fazendo o chão vibrar levemente.
+
+— Estamos bem, Guardião. A mina também. Os três milênios de repouso permitiram uma recuperação extraordinária dos veios minerais. Atualmente, retiramos muito menos do que a terra consegue repor.
+
+Thar’Gorun solicita ao Sistema os registros de extração e os compara com as estimativas de regeneração dos elementais.
+
+## Karak-Mith — Relatório de extração
+
+<badge color="success">Veios estáveis</badge> <badge color="success">Regeneração superior à extração</badge>
+
+| Recurso bruto | Extração diária estimada | Regeneração diária estimada | Utilização |
+|---|---:|---:|---:|
+| Minério de ferro | 1.000 kg | 18.000 kg | 5,6% |
+| Carvão | 1.500 kg | 24.000 kg | 6,3% |
+| Minério de cobre | 250 kg | 4.000 kg | 6,3% |
+| Minério de estanho | 120 kg | 2.000 kg | 6% |
+| Minério de prata | 50 kg | 600 kg | 8,3% |
+| Minério de ouro | 30 kg | 400 kg | 7,5% |
+| Mithral bruto | 4 kg | 40 kg | 10% |
+| Adamantina bruta | 1 kg | 10 kg | 10% |
+| Cristais rúnicos | 8 kg | 100 kg | 8% |
+| **Total** | **2.963 kg** | **49.150 kg** | **6%** |
+
+<card gap={2}>
+  <caption>Utilização estimada da capacidade de regeneração</caption>
+  <row align="center">
+    <title size="2xl" color="success" tabularNums={true}>6%</title>
+    <spacer/>
+    <text color="secondary">94% de margem</text>
+  </row>
+  <box direction="row" height={14} radius="full" clip={true} background="surface-tertiary">
+    <box background="#16a34a" width="6%"/>
+    <box background="#a7d7b5" width="94%"/>
+  </box>
+  <caption>Margem de regeneração estimada, não capacidade industrial instalada.</caption>
+</card>
+
+Gharum esclarece:
+
+— Esses valores são nossas estimativas atuais. A platina ainda está em estudo. E não contabilizamos a formação principal de mithral, pois desejamos preservá-la.
+
+Gruner encara a tabela, passa a mão pela barba e começa a rir.
+
+— Pelos deuses da forja, filho! Estamos praticamente trabalhando com a mina em repouso!
+
+— Temos uma margem enorme para ampliar a produção de ferro, estanho e aço sem comprometer a regeneração. Precisamos conferir quanto a Oficina consegue beneficiar por dia.
+
+Thar’Gorun concorda.
+
+— Podemos aumentar gradualmente a extração, acompanhar a resposta dos veios e interromper qualquer setor que apresente desequilíbrio. Não precisamos consumir as reservas acumuladas durante esses três milênios.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Karak-Mith — Dia 91.
+- **NPCs presentes e relação:** Gruner, Gharum, Thar’Gorun e Sistema.
+- **Linha de missão ativa:** Expansão industrial e preparação comercial de Thoradin.
+- **Eventos cruciais ocorridos:** Capacidade de regeneração estimada; extração atual equivalente a aproximadamente 6% da regeneração total.
+- **Condições do jogador:** Alimentado, sem novas condições adversas.
+- **Extração:** Mantida nos níveis atuais, sem autorização de aumento.
