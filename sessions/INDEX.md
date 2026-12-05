@@ -764,3 +764,5 @@
 - [2226–2227] Dia94, manhã. Avaliação dimensional, proposta Caminho8x6m e capacidade expedicionária potencial260; ensaio aguarda autorização. SESSION_0002_FULL.md.
 
 - [2228–2229] Dia94, manhã. Funções expedicionárias definidas; neutralização lançadores prioritária, ensaio de alinhamento pendente. SESSION_0002_FULL.md.
+
+- [2230–2231] Dia94 manhã. Meta10min fase resgate e ensaio fechado concluído localmente, sem abertura; ativação real pendente. SESSION_0002_FULL.md.
