@@ -8498,3 +8498,42 @@ Ssyraeth deixa escapar uma risada, como água correndo sobre pedras.
 - **Linha de missão ativa:** Aquisição definitiva de Vhalmor e preparação de Thoradin.
 - **Eventos cruciais ocorridos:** Autorizado o desenvolvimento de transporte aquático para Ssyraeth entre os Caminhos; estabelecida a conservação dos recursos pesqueiros e de caça como prioridade.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2144] JOGADOR — 2026-12-05
+
+- Primeiro o meio de transporte, acho que um aquário móvel pode ser o necessário, assim os sentinelas ou outros construtors podem te levar de um lugar ao outro
+- Meu irmão se importa de me levar a ribeira alta quero ver como o Aldric está
+
+## [2145] MESTRE — 2026-12-05
+
+Ssyraeth concorda prontamente.
+
+— Um reservatório móvel parece uma excelente solução, Eron. Assim poderei visitar os outros Caminhos também.
+
+**Sistema:**
+
+— Diretriz incorporada ao projeto, Guardião. Os engenheiros desenvolverão um aquário móvel reforçado, transportável pelos construtores, com circulação de água e proteção contra vazamentos. Ssyraeth participará dos testes antes da primeira viagem.
+
+Aeltharion abaixa o corpo e estende uma das asas.
+
+— Claro, irmão. Vamos pelo Veyra. Quero saber também como andam as coisas em Ribeira Alta.
+
+**Dia 91 — Ribeira Alta**
+
+Vocês atravessam os Caminhos até o Monte Veyra. Após a saída, o Sistema volta a selar e camuflar o acesso. Aeltharion leva-te pelos céus até as proximidades de Ribeira Alta, pousando numa área afastada das muralhas para não alarmar desnecessariamente a população.
+
+— Chegamos, irmão. Espero que Aldric tenha boas notícias para nós.
+
+Ao longe, a estrada conduz à entrada da cidade.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Arredores de Ribeira Alta — Dia 91.
+- **NPCs presentes e relação:** Aeltharion, teu irmão.
+- **Linha de missão ativa:** Verificar a situação de Aldric de Montfort e o andamento da investigação.
+- **Eventos cruciais ocorridos:** Projeto de aquário móvel para Ssyraeth especificado; viagem até Ribeira Alta concluída.
+- **Condições do jogador:** Alimentado, sem condições adversas.
