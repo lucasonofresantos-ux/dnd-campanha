@@ -776,3 +776,5 @@
 - [2238–2239] Dia96. Batalha Bastião concluída, dois dragões e sete reféns vivos resgatados, forte tomado, evacuação14:12; dados reais, baixas, cura e XP registrados. Caminho aberto para retirada final. SESSION_0002_FULL.md.
 
 - [2240–2241] Dia96 noite. Investigação26, varredura e revista, 85 detidos transferidos, provas e bens catalogados, 236 unidades retornadas, 24 em segurança de Eron; Caminho aberto. SESSION_0002_FULL.md.
+
+- [2242–2243] Dia96 noite. Retirada integral dos260, Caminho temporário encerrado definitivamente, resgatados levados ao Vale; conversa iniciada. SESSION_0002_FULL.md.
