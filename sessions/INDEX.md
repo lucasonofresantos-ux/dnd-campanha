@@ -706,3 +706,5 @@
 - [2168–2169] Dia91. Contenção e revistas; Intuição23 e Investigação23, recuperação de documentos ocultos de Voss. SESSION_0002_FULL.md.
 
 - [2170–2171] Dia91. Voss relata equipes de caça e último registro conhecido de Morvathrax vivo no Bastião de Cinzas. SESSION_0002_FULL.md.
+
+- [2172–2173] Dia91. Voss transferido às celas da Lança; quatro Guardiões escoltam carruagem e três detidos para Ribeira Alta. SESSION_0002_FULL.md.
