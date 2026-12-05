@@ -604,3 +604,5 @@
 - [2066–2067] Dia90, Porto de Salmara: negociação de metais e capacidade estimada de fornecimento de animais. **Lacuna explícita após [2065] (Dia80): interações intermediárias não recuperadas integralmente; numeração continua como sequência do arquivo, não a origem.** SESSION_0002_FULL.md. Estado mecânico do intervalo pendente de conciliação.
 
 - [2068–2069] Dia90, Salmara. Eron menciona amigos alados e embarcações próprias; Odran propõe apresentação a criadores no Dia91 e fornecimento mensal em metais. Sem contrato. SESSION_0002_FULL.md.
+
+- [2070–2071] Dia90, Salmara. Negócios adiados, frota não divulgada; brinde e pergunta de Garran a Vaeltharion sobre ovelhas. SESSION_0002_FULL.md.
