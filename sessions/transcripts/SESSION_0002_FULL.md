@@ -9685,3 +9685,41 @@ Thaelion pondera:
 - **Linha de missão ativa:** Desenvolvimento de um novo Caminho espacial para o Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Confirmada a possibilidade técnica de novas ligações; estudo preliminar autorizado pela intenção expressa do Guardião. Ancoragem, alcance, energia e capacidade ainda precisam ser aferidos.
 - **Condições do jogador:** Alimentado; sem condições adversas registradas.
+
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2200] JOGADOR — 2026-12-05
+
+- sistema levante as informações necessárias o quanto antes
+- Se der certo vamos meter um exército de aço e pedra nas costas deles aí estaremos tranquilos
+
+## [2201] MESTRE — 2026-12-05
+
+— Ordem recebida, Guardião. **Projeto prioritário.** — responde o Sistema.
+
+— Mobilizarei os engenheiros rúnicos do Saber e os especialistas da Oficina. Cruzaremos os mapas apreendidos com as referências geográficas disponíveis, identificaremos materiais provenientes do Bastião e recuperaremos os projetos originais de novas ancoragens. Estimo apresentar o primeiro relatório em duas horas, sem interromper a produção militar.
+
+Brakka solta uma gargalhada.
+
+— Imagina a cara daqueles desgraçados quando começarem a sair Guardiões, Bastiões Rúnicos e Colossos de uma passagem que nem sabiam que existia!
+
+Thaelion sorri discretamente.
+
+— Se funcionar, poderemos levar reforços e retirar os feridos pelo mesmo Caminho. Essa é a parte que mais me interessa.
+
+O Sistema complementa:
+
+— Incluirei no estudo uma matriz independente na Lança, capaz de ser isolada e selada sem afetar os seis Caminhos originais. A abertura permanecerá condicionada à confirmação de um destino seguro e à sua autorização, Guardião.
+
+Os trabalhos são iniciados imediatamente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 92, manhã.
+- **NPCs presentes e relação:** Aldric, Brakka, Thaelion e Sistema, aliados.
+- **Linha de missão ativa:** Desenvolvimento do Caminho para o Bastião de Cinzas e investigação em Valenfort.
+- **Eventos cruciais ocorridos:** Estudo de viabilidade elevado à prioridade, com primeiro relatório estimado em duas horas. Produção militar mantida; nenhuma passagem aberta.
+- **Condições do jogador:** Alimentado; sem condições adversas registradas.
