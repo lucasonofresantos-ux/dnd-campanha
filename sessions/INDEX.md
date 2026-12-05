@@ -812,3 +812,5 @@
 - [2274–2275] Dia96 noite. Brincadeiras sobre as sentinelas na celebração. SESSION_0002_FULL.md.
 
 - [2276–2277] Dia96 noite. Celebração descontraída. SESSION_0002_FULL.md.
+
+- [2278–2279] Dia96 noite. Encaminhamento do fim da celebração. SESSION_0002_FULL.md.
