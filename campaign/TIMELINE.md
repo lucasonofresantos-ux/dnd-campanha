@@ -1578,3 +1578,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia90, Salmara. Eron sugere caça e pesca para aliviar consumo de rebanhos e cogita urso-coruja. Vaeltharion aceita a ideia; Garran relata perdas de animais nas encostas orientais de Vhalmor, predador não confirmado. Nenhuma partida, teste ou alteração de recursos. Turnos2074–2075.
 
 - Dia90, Salmara. Eron pede Vaeltharion avisar família e trazer pedras no valor de 30000PO; dragão decola, entrega e aviso pendentes. Odran informa cinco conjuntos de documentos territoriais, quatro disponíveis em cópia no porto, e possibilidade de reconhecimento de direitos anteriores ao reino mediante prova. Sem entrega documental, aquisição, despesa ou teste. Turnos2076–2077.
+
+- Dia90, Salmara. Garran traz quatro volumes após cerca de 20 minutos; Eron consulta aquisição territorial, direitos distintos e reconhecimento de titularidade anterior à fundação (Carta arts.7–10). Anexos históricos ausentes; Vhalmor ainda sem vínculo comprovado. Odran pergunta razão do interesse. Sem protocolo, aquisição, despesa, teste ou alteração mecânica. Turnos2078–2079.
