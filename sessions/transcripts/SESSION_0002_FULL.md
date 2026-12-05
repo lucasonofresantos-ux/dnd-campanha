@@ -7628,3 +7628,40 @@ Vaeltharion, repousando ao sol da manhã, comenta:
 - **Eventos Cruciais Ocorridos:** Posse provisória e licença de levantamento concedidas. Certidão preliminar recebida.
 - **Condições do Jogador:** Descanso longo concluído. 5.000 PO em pedras preciosas e crédito aquisitivo de 24.600 PO. Hospedagem cortesia do conde.
 
+**GitHub:** documentos, descanso e estado da campanha registrados com commits confirmados.
+
+## [2104] JOGADOR — 2026-12-05
+
+- agradeço a hospitalidade mas agora tenho que ir pedir a meu cartógrafo que comece os levantamentos, e que sejamos bons vizinhos e parceiros comerciais... E mais uma coisa avise o rei que se um dia aparecer um louco montado em um dragão e mais um dragão de companhia não são inimigos, isso evitaria muitos problemas futuros
+
+## [2105] MESTRE — 2026-12-05
+
+O secretário sorri.
+
+— Transmitirei vossa mensagem ao conde, senhor River. Recomendo que ele encaminhe à Sua Majestade Cedric IV um comunicado oficial identificando vós e vossos companheiros como visitantes pacíficos. Isso certamente evitará alguns mal-entendidos, embora as guarnições ainda precisem cumprir seus procedimentos de segurança.
+
+Ele se despede com uma reverência.
+
+— Que sejamos bons vizinhos e prósperos parceiros comerciais.
+
+Vaeltharion estende as asas e olha para Aeltharion.
+
+— Ouviste, irmão? Talvez um dia possamos visitar uma cidade sem que metade da população corra para os porões.
+
+Aeltharion ri.
+
+— Acho que estás sendo otimista.
+
+Vaeltharion volta-se para ti.
+
+— Antes de buscarmos Ed, não te esqueças dos mapas que Odran prometeu entregar hoje.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Pavilhão do conde Alaric — Dia 91, manhã.
+- **NPCs Presentes e Relação:** Aeltharion, Vaeltharion e secretário provincial.
+- **Linha de Missão Ativa:** Levantamento territorial de Vhalmor.
+- **Eventos Cruciais Ocorridos:** Solicitado comunicado diplomático ao rei Cedric IV sobre a presença pacífica dos dois dragões. Encaminhamento ainda pendente.
+- **Condições do Jogador:** Descansado, posse provisória deferida, licença de levantamento válida por 120 dias. Crédito de 24.600 PO e pedras preciosas de 5.000 PO.
+
