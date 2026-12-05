@@ -64,3 +64,5 @@ ERON-S0002-SEALING-CROSSCHECK-001,ERON-RIVER-ASTERION-001,SESSION_0002,50,12:20,
 ERON-S0002-BERRIC-NOTEBOOK-001,ERON-RIVER-ASTERION-001,SESSION_0002,51,09:28,Eron River,noncombat_investigation,"Identificação de pagamentos antecipados e padrão de monitoramento de cargas no caderno",25,1,25,3950,4,"Investigação19 CD16 com Orientação; Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; descoberta distinta; base provisória3925"
 
 ERON-S0002-BASTION-RESCUE-001,ERON-RIVER-ASTERION-001,SESSION_0002,96,anoitecer,Eron River,combat_and_rescue,"Contribuição pessoal na infiltração sabotagem e interrupção da extração; resolução do resgate e tomada do Bastião",400,1,400,4350,4,"Prêmio único adjudicado sem duplicação individual por baixas; saldo anterior histórico3950 provisório; auditoria pendente; Python canônico verificado"
+
+ERON-S0002-BASTION-EVIDENCE-001,ERON-RIVER-ASTERION-001,SESSION_0002,96,noite,Eron River,noncombat_investigation,"Revista e recuperação de registros operacionais e Projeto Herança no Bastião após resgate",100,1,100,4450,4,"Investigação20 natural+6=26; prova distinta da operação de resgate; saldo provisório"
