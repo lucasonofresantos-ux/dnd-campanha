@@ -708,3 +708,5 @@
 - [2170–2171] Dia91. Voss relata equipes de caça e último registro conhecido de Morvathrax vivo no Bastião de Cinzas. SESSION_0002_FULL.md.
 
 - [2172–2173] Dia91. Voss transferido às celas da Lança; quatro Guardiões escoltam carruagem e três detidos para Ribeira Alta. SESSION_0002_FULL.md.
+
+- [2174–2175] Dia91. Confirmado retorno da equipe das ravinas; Voss indica Cassian Merrow como contato na capital. SESSION_0002_FULL.md.
