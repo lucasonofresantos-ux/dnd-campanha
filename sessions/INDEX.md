@@ -632,3 +632,5 @@
 - [2094–2095] Dia90. Carta de apresentação entregue; conde Alaric concede audiência no exterior e pergunta propriedades de interesse. SESSION_0002_FULL.md.
 
 - [2096–2097] Dia90. Eron apresenta extensão e quatro direitos pretendidos em Vhalmor; Alaric oferece protocolo no mesmo dia, ainda não efetivado. SESSION_0002_FULL.md.
+
+- [2098–2099] Dia90. Eron informa finalidade e pede posse e licença; Alaric informa 400PO taxas e estimativa 9000–23000PO, formalização pendente. SESSION_0002_FULL.md.
