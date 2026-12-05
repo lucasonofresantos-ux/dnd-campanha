@@ -768,3 +768,5 @@
 - [2230–2231] Dia94 manhã. Meta10min fase resgate e ensaio fechado concluído localmente, sem abertura; ativação real pendente. SESSION_0002_FULL.md.
 
 - [2232–2233] Dias94–96. Dois dias de preparação, efetivo961 (+40), reserva124 comuns/20 maiores, descanso, Caminho fechado. SESSION_0002_FULL.md.
+
+- [2234–2235] Dia96. Prontidão312, ferramenta e chave entregues, viagem aos arredores Bastião; Percepção/Furtividade pendentes, Caminho fechado. SESSION_0002_FULL.md.
