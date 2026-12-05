@@ -10980,3 +10980,45 @@ Ssyraeth aproxima água fresca da nascente, enquanto Lethárien providencia alim
 - **Linha de missão ativa:** Recuperação dos dragões.
 - **Eventos cruciais ocorridos:** Liberdade reafirmada e testemunho das dragonessas acolhidas. Resgatados iniciam repouso.
 - **Condições do jogador:** Ileso.
+
+
+## [2250] JOGADOR — 2026-12-05
+
+- Cadê os outros fala nisso?
+
+## [2251] MESTRE — 2026-12-05
+
+Nyssareth olha para o céu.
+
+— Os dois que foram contigo ainda não chegaram. Imagino que estejam a caminho.
+
+O Sistema complementa:
+
+— Guardião, a última situação registrada dos nossos amigos alados é a seguinte:
+
+| Dragão | Localização ou situação |
+|---|---|
+| Aeltharion | Retornando do Bastião pelo Veyra |
+| Kharadrax | Acompanhando Aeltharion |
+| Vaeltharion | Partiu com Aldric para Valenfort |
+| Thalmerion | Escolta de Vaeltharion e Aldric |
+| Nyssareth | Aqui no Vale |
+| Vyranthessa | Aqui no Vale, junto aos três ovos |
+| Morvathrax | Aqui, em recuperação |
+| Seryndor | Aqui, em recuperação |
+
+— Ainda não recebemos confirmação da chegada dos dois primeiros, nem novas notícias de Aldric na capital.
+
+Nyssareth sorri.
+
+— Quando todos voltarem, Eron, seremos oito. O Vale está ficando bem povoado de dragões.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 96, noite.
+- **NPCs presentes e relação:** Nyssareth, Vyranthessa, Morvathrax e Seryndor.
+- **Linha de missão ativa:** Recuperação dos resgatados e acompanhamento dos aliados ausentes.
+- **Eventos cruciais ocorridos:** Situação dos oito dragões esclarecida. Retorno de quatro aliados ainda pendente de confirmação.
+- **Condições do jogador:** Ileso.
