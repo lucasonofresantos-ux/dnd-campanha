@@ -676,3 +676,5 @@
 - [2138–2139] Dia91. Discussão hipotética sobre defesas naturais e sigilo de Barak-Zirak. SESSION_0002_FULL.md.
 
 - [2140–2141] Dia91. Planejamento preliminar da futura proteção territorial de Barak-Zirak. SESSION_0002_FULL.md.
+
+- [2142–2143] Dia91. Autorizado desenvolvimento de transporte de Ssyraeth para Thoradin; prioridade do título de Vhalmor e exploração sustentável reafirmadas. SESSION_0002_FULL.md.
