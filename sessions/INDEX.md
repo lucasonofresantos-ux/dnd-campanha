@@ -750,3 +750,5 @@
 - [2212–2213] Dia93. Arcanismo com Orientação14 falha; controle de acesso identificado, Enganação pendente, Prestidigitação18 reservada. SESSION_0002_FULL.md.
 
 - [2214–2215] Dia93. Arcanismo23, Enganação23, Prestidigitação25; infiltração e retirada concluídas, planta logística obtida. SESSION_0002_FULL.md.
+
+- [2216–2217] Dia93. Retorno do reconhecimento, amostra e planta entregues ao Sistema; análises iniciadas. SESSION_0002_FULL.md.
