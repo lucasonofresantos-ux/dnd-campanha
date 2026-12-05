@@ -7894,3 +7894,9 @@ day91_karak_mith_regeneration_estimate:
   industrial_capacity_quantified: false
   extraction_increase_authorized: false
   last_saved_turn: 2121
+
+day91_gemstone_reserve_report:
+  scene: "Karak-Mith, Dia91"
+  activity: "Eron concorda com cautela dos administradores e pergunta sobre pedras preciosas. Sistema apresenta balanço contábil estimado com retirada de30000PO da reserva anteriormente catalogada de134600PO e conclusão da avaliação ordenada de73 gemas, fixada narrativamente nesta cena em8600PO. Reserva catalogada no complexo113200PO, pedras pessoais5000PO, total disponível118200PO. Novas pedras em classificação não avaliadas, sem contagem atual por tipo ou peso; crédito de Vhalmor não incluído. Gharum informa extração incidental de gemas; Gruner propõe lapidação e joalheria; Thar’Gorun propõe estudar regeneração específica. Nenhuma ampliação de extração, ordem de fabricação, gasto, venda ou rolagem."
+  gemstones: {previous_catalogue_gp: 134600, transferred_to_eron_gp: 30000, newly_appraised_count: 73, newly_appraised_gp: 8600, catalogue_reserve_gp: 113200, personal_gems_gp: 5000, total_available_catalogued_gp: 118200, new_unclassified_count: null, current_count_by_type: null, dedicated_regeneration_quantified: false}
+  last_saved_turn: 2123
