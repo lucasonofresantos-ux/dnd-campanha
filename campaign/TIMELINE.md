@@ -1774,3 +1774,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite. Aeltharion e Kharadrax aceitam convite e juntam-se à celebração no Salão. Dois barris trazidos das reservas. Turnos2270–2271.
 
 - Dia96 noite. Aeltharion e Kharadrax comentam operação durante jantar e consideram conversar com resgatados no dia seguinte. Turnos2272–2273.
+
+- Dia96 noite. Conversa sobre surpresa da guarnição durante celebração com dragões. Turnos2274–2275.
