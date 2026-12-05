@@ -792,3 +792,5 @@
 - [2254–2255] Dia96 noite. Retorno ao Salão para jantar e celebrar vitória. SESSION_0002_FULL.md.
 
 - [2256–2257] Dia96 noite. Brinde à vitória e jantar servido. SESSION_0002_FULL.md.
+
+- [2258–2259] Dia96 noite. Conversa sobre ataque surpresa durante jantar. SESSION_0002_FULL.md.
