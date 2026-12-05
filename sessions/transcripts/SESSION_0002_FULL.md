@@ -7173,3 +7173,36 @@ Odran ergue a caneca.
 - **Eventos Cruciais Ocorridos:** Definido o interesse aquisitivo sobre superfície, subsolo, direitos fluviais e costeiros.
 - **Condições do Jogador:** Inalteradas. Requerimento ainda não protocolado.
 
+**GitHub:** commits confirmados. Lacuna histórica dos dias 80–90 permanece pendente.
+
+## [2082] JOGADOR — 2026-12-05
+
+- ah sim... Um porto... Um belo porto... Ah sermos bons vizinhos e parceiros comerciais
+
+## [2083] MESTRE — 2026-12-05
+
+Odran bate sua caneca contra a tua.
+
+— Aos bons vizinhos e parceiros comerciais!
+
+Garran observa o horizonte, por onde Vaeltharion desapareceu.
+
+— Francamente, Odran, ainda estou tentando compreender como um estrangeiro chega montado num dragão, pretende comprar uma montanha inteira e fala de trinta mil peças de ouro como se estivesse comprando um cavalo.
+
+Odran gargalha.
+
+— E ainda teve a decência de pagar uma cerveja antes de começar a negociar!
+
+Ele se acomoda novamente na cadeira.
+
+— Diga-me, Eron, precisas de hospedagem enquanto aguardas teu amigo? Conheço uma excelente estalagem aqui no porto. Posso também providenciar um espaço reservado para estudarem os mapas amanhã.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran e Garran, amistosos; irmão de Eron presente.
+- **Linha de Missão Ativa:** Aquisição de Vhalmor e estabelecimento de relações comerciais.
+- **Eventos Cruciais Ocorridos:** Brinde à futura parceria. Oferta de hospedagem e espaço para análise cartográfica.
+- **Condições do Jogador:** Inalteradas. Vaeltharion em viagem.
+
