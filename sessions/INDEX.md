@@ -718,3 +718,5 @@
 - [2180–2181] Dia91. Voss admite ter financiado experimentos sabendo das mortes e de prisioneiros não voluntários; pista de cartas privadas com Elyndra. SESSION_0002_FULL.md.
 
 - [2182–2183] Dia91. Voss fornece pistas escritas sobre cartas privadas e quatro cofres; nenhuma apreensão executada. SESSION_0002_FULL.md.
+
+- [2184–2185] Dia91. Voss sob vigilância reforçada; acordo sobre espólio reafirmado; grupo retorna a Ribeira Alta para buscas. SESSION_0002_FULL.md.
