@@ -9128,3 +9128,37 @@ Aldric abre a lista e procura a referência indicada.
 - **Linha de missão ativa:** Identificação do Regente e seus colaboradores na capital.
 - **Eventos cruciais ocorridos:** Confirmado o retorno da equipe de recuperação das ravinas; Voss indica Cassian Merrow como contato na capital, declaração ainda sujeita à verificação.
 - **Condições do jogador:** Sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2176] JOGADOR — 2026-12-05
+
+- Aldric me diz por favor que não foi ele que ficou responsável quando tu veio para cá
+
+## [2177] MESTRE — 2026-12-05
+
+Aldric ergue imediatamente os olhos dos documentos.
+
+— Não, Eron. Quando deixei Valenfort, confiei a administração temporária a dois de meus oficiais e a um secretário de confiança. Registrei minha ausência como uma inspeção territorial extraordinária. Merrow não ficou responsável pelo governo.
+
+Ele faz uma pausa, franzindo a testa.
+
+— Mas, por ocupar uma posição na chancelaria, pode ter acesso a correspondências e informações administrativas. E isso já é suficientemente preocupante.
+
+Brakka cruza os braços.
+
+— Então não precisamos avisar a capital de que pegamos Voss. Pelo menos não antes de sabermos em quem podemos confiar.
+
+Aldric concorda.
+
+— Exatamente. Precisamos ser muito cuidadosos daqui em diante.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Dun-Khazâr, sala de interrogatórios — Dia 91, à noite.
+- **NPCs presentes e relação:** Aldric, Brakka, Guardiões e Marius Voss.
+- **Linha de missão ativa:** Investigar Cassian Merrow e identificar o Regente.
+- **Eventos cruciais ocorridos:** Confirmado que Merrow não recebeu o comando interino de Valenfort durante a ausência de Aldric.
+- **Condições do jogador:** Sem condições adversas.
