@@ -7660,3 +7660,11 @@ day90_salmara_acquisition_scope:
   prior_claim_deferred: true
   acquisition_application_filed: false
   last_saved_turn: 2081
+
+
+day90_salmara_toast_and_lodging_offer:
+  activity: "Eron brinda à vizinhança e parceria; Odran e Garran reagem amistosamente, Odran oferece indicação de estalagem e espaço reservado para analisar mapas no Dia91. Nenhuma hospedagem contratada, preço, aquisição, gasto, teste ou alteração de recursos. Vaeltharion permanece em viagem."
+  scene: "Porto de Salmara, Dia90"
+  lodging_offered: true
+  lodging_accepted: false
+  last_saved_turn: 2083
