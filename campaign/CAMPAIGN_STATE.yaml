@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2156] JOGADOR — solicita reforços para busca de Voss."
-  last_saved_dm_turn: "[2157] MESTRE — Aeltharion parte para buscar reforços."
+  last_saved_player_turn: "[2158] JOGADOR — aguarda reforços e discute Regente."
+  last_saved_dm_turn: "[2159] MESTRE — descrição, documentos e chegada dos reforços."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8082,3 +8082,17 @@ day91_voss_search_reinforcements_requested:
   carriage_guard_summons_ordered: true
   aerial_search_started: false
   last_saved_turn: 2157
+
+
+day91_voss_search_party_ready:
+  scene: "Ribeira Alta, Dia91, final da tarde"
+  recovered_context_not_literal: "Busca de contexto histórico: Regente de identidade desconhecida coordena rede associada a Projeto Herança; Marius Voss financia/transmite ordens. Aldric reconhece símbolo de coroa partida e mencionou investigação antiga encerrada pelo Alto Conselho, dois investigadores desaparecidos. Não é transcrição literal da lacuna histórica; informação já conhecida por Eron/Aldric."
+  activity: "Eron aceita aguardar reforços e discutir captura de Voss para esclarecer Regente e contatos da capital. Aldric concorda, lembra investigação encerrada e desaparecimentos. Guarda relata carruagem de madeira escura, lona cinzenta, dois cavalos castanhos, roda traseira esquerda mais clara, sem brasão visível, destino declarado Valenfort, passageiros não observados. Descrição adjudicada nesta cena como testemunho, não identificação independente. Aldric entrega a Eron cópias autenticadas do mandado de prisão e registro de passagem. Aeltharion e Vaeltharion retornam aos arredores da cidade com Thaelion, Brakka e quatro Guardiões da Fortaleza (interpretação dos quatro reforços solicitados, adicionais aos 60 destacados com Aldric); pouso e reunião concluídos, tempo exato não aferido. Nenhuma busca aérea iniciada, captura, gasto ou rolagem."
+  carriage_description: {body: "madeira escura", cover: "lona cinzenta", horses: "dois castanhos", rear_left_wheel: "madeira mais clara", visible_coat_of_arms: none, declared_destination: Valenfort}
+  warrant_copy_received: true
+  transit_record_copy_received: true
+  reinforcements_arrived: true
+  search_party: [Eron, Aeltharion, Vaeltharion, Thaelion, Brakka, quatro Guardiões da Fortaleza]
+  aerial_search_started: false
+  regent_identity_confirmed: false
+  last_saved_turn: 2159
