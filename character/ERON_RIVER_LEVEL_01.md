@@ -823,3 +823,6 @@ Dia80, turno2035: carta de autorização de pouso e comida entregue a Borgan, co
 
 
 Dia90, turno2087: paga 10PO5PP de conta no Porto de Salmara; saldo monetário pós-lacuna Dia80–90 não conciliado. Recebe de Vaeltharion uma bolsa de couro reforçado com pedras preciosas avaliadas em 30000PO (transferência de reserva, não ganho adicional; ainda não convertidas). Tipos, quantidade e peso não aferidos. Nenhuma alteração mecânica ou teste. Irmão ainda sem retorno confirmado.
+
+
+Dia90, turno2089: bolsa de couro com pedras preciosas avaliadas em 30000PO guardada na Bolsa Porta-Tudo, sem conversão ou despesa adicional. Peso, tipos e quantidade não aferidos; carga interna total pendente de conciliação. Sem alteração mecânica.
