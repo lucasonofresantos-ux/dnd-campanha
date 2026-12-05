@@ -744,3 +744,5 @@
 - [2206–2207] Dia92–93. Descanso longo, relatório preliminar de Caminho e chegada aos arredores do Bastião; Percepção pendente. SESSION_0002_FULL.md.
 
 - [2208–2209] Dia93. Percepção com Orientação18 (sucesso, Python); guarnição visível, lançadores e possível terraço de ancoragem. SESSION_0002_FULL.md.
+
+- [2210–2211] Dia93. Furtividade29, Percepção26 e Prestidigitação23; amostra externa do terraço e referências coletadas. SESSION_0002_FULL.md.
