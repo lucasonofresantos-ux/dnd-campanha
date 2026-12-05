@@ -11276,3 +11276,32 @@ Gruner olha para a travessa de carne e resmunga, divertido:
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** Confirmada a aproximação dos dois dragões que auxiliaram no assalto. Vaeltharion e Thalmerion continuam sem notícias confirmadas.
 - **Condições do jogador:** Ileso, jantando e bebendo cerveja. Descanso longo ainda não iniciado.
+
+
+## [2268] JOGADOR — 2026-12-05
+
+- E de mais uns barris de cerveja, achei que eles tinham entrado no caminho kkkkkkkk
+
+## [2269] MESTRE — 2026-12-05
+
+Gruner dá uma gargalhada.
+
+— Uns barris?! Conhecendo aqueles dois, é melhor trazer uma carroça inteira!
+
+O Sistema esclarece:
+
+— Guardião, Aeltharion e Kharadrax permaneceram do lado de fora do Bastião e retornaram voando pelo Veyra. Eles não utilizaram o Caminho temporário. Ambos acabam de concluir o ingresso pelo acesso habitual, que foi novamente selado.
+
+Nikka sorri.
+
+— Então manda perguntar se querem comer e beber alguma coisa. Afinal, eles também merecem comemorar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 96, noite.
+- **NPCs presentes e relação:** Gruner, Nikka e Sistema; Aeltharion e Kharadrax de volta ao complexo.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** Retorno dos dois aliados alados confirmado; acesso externo do Veyra novamente selado.
+- **Condições do jogador:** Ileso, jantando. Descanso longo ainda não iniciado.
