@@ -798,3 +798,5 @@
 - [2260–2261] Dia96 noite. Brincadeiras durante celebração familiar. SESSION_0002_FULL.md.
 
 - [2262–2263] Dia96 noite. Jantar; Gruner pergunta sobre os colossos. SESSION_0002_FULL.md.
+
+- [2264–2265] Dia96 noite. Conversa sobre força dos construtos e celebração. SESSION_0002_FULL.md.
