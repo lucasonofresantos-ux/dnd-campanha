@@ -11022,3 +11022,34 @@ Nyssareth sorri.
 - **Linha de missão ativa:** Recuperação dos resgatados e acompanhamento dos aliados ausentes.
 - **Eventos cruciais ocorridos:** Situação dos oito dragões esclarecida. Retorno de quatro aliados ainda pendente de confirmação.
 - **Condições do jogador:** Ileso.
+
+
+## [2252] JOGADOR — 2026-12-05
+
+- Verdade... Mas é bom passou muito tempo vazio e agora já ganhou mais vida e está ainda mais bonito
+
+## [2253] MESTRE — 2026-12-05
+
+Nyssareth ergue a cabeça, contemplando o Vale. O som da água corrente se mistura ao canto dos insetos noturnos, enquanto pequenas luzes brilham entre as árvores.
+
+— E pensar que tudo isso permaneceu esquecido por três milênios... Agora temos famílias, crianças, dragões e até ovos esperando para eclodir.
+
+Vyranthessa acomoda uma asa junto aos três ovos e responde, satisfeita:
+
+— E ainda temos espaço para muitos outros, desde que respeitem o equilíbrio deste lugar.
+
+Seryndor observa o céu estrelado por alguns instantes.
+
+— Depois de tanto tempo acorrentado, até o vento parece diferente aqui.
+
+Morvathrax permanece deitado, com os olhos semicerrados, aproveitando a tranquilidade.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 96, noite.
+- **NPCs presentes e relação:** Nyssareth e Vyranthessa, amigas; Morvathrax e Seryndor, acolhidos.
+- **Linha de missão ativa:** Recuperação dos resgatados e acompanhamento dos aliados ausentes.
+- **Eventos cruciais ocorridos:** Conversa sobre o renascimento do Vale e seus novos habitantes.
+- **Condições do jogador:** Ileso.
