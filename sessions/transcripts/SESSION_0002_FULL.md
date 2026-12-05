@@ -11470,3 +11470,38 @@ Nikka olha para ti, sorrindo.
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** A celebração aproxima-se do fim.
 - **Condições do jogador:** Ileso, alimentado. Descanso longo ainda não iniciado.
+
+
+## [2280] JOGADOR — 2026-12-05
+
+Como bebo festejo e vou dormir
+
+## [2281] MESTRE — 2026-12-05
+
+A festa termina entre gargalhadas e os últimos brindes. Gruner e Nikka recolhem-se aos aposentos, enquanto Aeltharion e Kharadrax seguem para o Vale.
+
+Depois de comer, beber e comemorar, vais para teu quarto. Os construtos mantêm a vigilância durante a noite, e teu sono transcorre sem interrupções.
+
+## Dia 97 — Manhã
+
+Após oito horas de repouso, acordas em teus aposentos. O Salão começa a retomar sua rotina, e o cheiro de pão fresco anuncia o café da manhã.
+
+<badge color="success">Descanso longo concluído</badge>
+
+| Recurso | Situação |
+|---|---:|
+| Pontos de vida | 39/39 |
+| Espaços de magia de 1º círculo | 2/2 |
+| Dados de vida | 4d8 disponíveis |
+| Magia de Funileiro | 4/4 |
+| Exaustão | 0 |
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Aposentos de Eron, Salão dos Seis Caminhos — Dia 97, manhã.
+- **NPCs presentes e relação:** Sistema disponível; familiares e dragões no complexo, exceto os aliados ainda em viagem.
+- **Linha de missão ativa:** Recuperação dos resgatados, investigação do Bastião e notícias de Valenfort.
+- **Eventos cruciais ocorridos:** Celebração encerrada e descanso longo concluído sem interrupções.
+- **Condições do jogador:** Ileso, descansado e com recursos recuperáveis pelo descanso longo completos.
