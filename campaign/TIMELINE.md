@@ -1614,3 +1614,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, Salão. Eron solicita Ed e pais para refeição; Nikka, Gruner, Thaelion, Brakka e Ed chegam. Reunião iniciada, sem ordem de levantamento, gasto ou teste. Turnos2110–2111.
 
 - Dia91, refeitório. Eron incumbe Ed do levantamento perimetral Vhalmor, entrega mapas; prazo120 dias, estimativa preliminar14 dias condicionada a cartografia/equipe, sem prejudicar Veyra. Ed solicita cópia da licença e Brakka pergunta demanda mercantil. Título definitivo pendente. Sem partida, contratação, gasto ou dado. Turnos2112–2113.
+
+- Dia91, refeitório. Eron apresenta licenças a Ed, relata demanda de estanho, ferro e possível aço. Ed confere e pretende copiar e mobilizar equipe; Brakka sugere lotes pequenos e Gruner oferece inspeção de qualidade. Sistema recomenda inventário e consulta aos administradores da Mina; sem venda, nova ordem industrial, teste ou gasto. Turnos2114–2115.
