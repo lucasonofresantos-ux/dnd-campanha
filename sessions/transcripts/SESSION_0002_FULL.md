@@ -11437,3 +11437,36 @@ Gruner ergue a caneca.
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** A celebração prossegue em clima descontraído.
 - **Condições do jogador:** Ileso, jantando. Descanso longo ainda não iniciado.
+
+
+## [2278] JOGADOR — 2026-12-05
+
+- Vamos beber e comemorar que hoje a gente merece e precisamos de um bom sono também kkkkkkkkk
+
+## [2279] MESTRE — 2026-12-05
+
+— A isso eu não me oponho! — responde Kharadrax, aproximando novamente o focinho do barril.
+
+Gruner ergue a caneca.
+
+— À vitória, à liberdade e a uma noite sem ninguém nos acordar para resolver alguma desgraça!
+
+A comemoração prossegue entre histórias, risadas, carne assada e cerveja. Aos poucos, as famílias começam a recolher-se aos aposentos, enquanto os construtos cuidam das mesas.
+
+Aeltharion estica o pescoço e boceja.
+
+— Acho que uma boa noite de sono no Vale será muito bem-vinda.
+
+Nikka olha para ti, sorrindo.
+
+— E tu também vais descansar, meu filho. Amanhã há tempo para resolver o resto do mundo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos, junto ao refeitório — Dia 96, noite.
+- **NPCs presentes e relação:** Aeltharion, Kharadrax, Gruner e Nikka.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** A celebração aproxima-se do fim.
+- **Condições do jogador:** Ileso, alimentado. Descanso longo ainda não iniciado.
