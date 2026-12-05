@@ -1592,3 +1592,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia90, Salmara. Eron guarda pedras de 30000PO na Bolsa Porta-Tudo; após 15min uma ovelha é servida e consumida por Vaeltharion, outra permanece reservada. Dragão pronto; visita ao conde Alaric pretendida ainda hoje, audiência não confirmada. Sem partida, teste ou gasto adicional. Turnos2088–2089.
 
 - Dia90. Aeltharion retorna e consome ovelha reservada; Eron e dois dragões voam à residência fortificada de Alaric, pousam a cerca de 1km e avançam a pé. Guarnição alerta, portão fechado e oficial pede identificação e intenções. Sem ataque, ingresso, audiência, gasto ou teste. Turnos2090–2091.
+
+- Dia90, portões da residência de Alaric. Eron apresenta a si e dragões, declara paz e pede audiência. Oficial manda baixar arcos e sai acompanhado de dois guardas, pede carta e assunto. Dragões aguardam fora, sem ingresso, audiência, teste ou gasto. Turnos2092–2093.
