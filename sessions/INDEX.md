@@ -634,3 +634,5 @@
 - [2096–2097] Dia90. Eron apresenta extensão e quatro direitos pretendidos em Vhalmor; Alaric oferece protocolo no mesmo dia, ainda não efetivado. SESSION_0002_FULL.md.
 
 - [2098–2099] Dia90. Eron informa finalidade e pede posse e licença; Alaric informa 400PO taxas e estimativa 9000–23000PO, formalização pendente. SESSION_0002_FULL.md.
+
+- [2100–2101] Dia90. Protocolo de Vhalmor e depósito de 25000PO em pedras; 400PO taxas, crédito 24600PO, 5000PO pedras restantes. Posse/licença pendentes. SESSION_0002_FULL.md.
