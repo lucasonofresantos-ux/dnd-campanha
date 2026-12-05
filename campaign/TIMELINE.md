@@ -1634,3 +1634,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, Barak-Zirak. Famílias acolhidas em adaptação; Vyranthessa em recuperação avançada e três ovos estáveis, Nyssareth voando sem dor e repousando. Seis dragões acolhidos identificados por contexto recuperado da lacuna, não transcrição literal. Referência alimentar hipotética180 ovelhas equivalentes/30dias, caça/pesca e rotação propostas. Nenhuma quota ou ordem efetiva, gasto ou teste. Turnos2130–2131.
 
 - Dia91, Barak-Zirak. Eron autoriza caça individual no Vale sob controle ambiental e estabelece grupos mínimos de três dragões nas áreas externas, Veyra e Thoradin; preferência por quatro, apoio aéreo e mensageiros em emergências. Dragões presentes concordam, demais serão informados. Nenhuma partida, quota, gasto ou teste. Turnos2132–2133.
+
+- Dia91, Barak-Zirak. Eron autoriza alimentação assistida e prioridade na caça permitida no Vale para Vyranthessa e Nyssareth durante recuperação; Vyranthessa pode permanecer junto aos três ovos. Administradores aceitam; Vaeltharion pretende comunicar decisão. Sem entrega efetiva de alimento, caça, gasto ou teste. Turnos2134–2135.
