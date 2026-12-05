@@ -7640,3 +7640,14 @@ day90_salmara_gem_request_and_legal_documents:
   legal_copies_offered: 4
   legal_copies_received: false
   last_saved_turn: 2077
+
+
+day90_salmara_territorial_law_reading:
+  activity: "Garran traz quatro cópias oficiais para consulta no porto após cerca de vinte minutos. Eron lê Código Territorial arts. 12 e 23, Ordenações da Coroa, Carta de Fundação arts. 7–10 e Tratados de Unificação. Procedimento de aquisição inclui consulta, posse provisória quando cabível, levantamento, publicação e oposição de 30 dias, avaliação, pagamento, título e registro. Preferência pelo protocolo respeita direitos prévios. Conde aliena terras ordinárias, estratégicas exigem autorização real, múltiplas províncias exigem manifestações respectivas. Direitos de superfície, subsolo, fluvial e costeiro distintos. Direitos anteriores à fundação podem ser reconhecidos mediante prova, sucessão e identificação territorial, sem valor aquisitivo mas possíveis taxas; ruína ou ausência de ocupação não bastam para provar abandono. Tratados distinguem soberanos, ancestrais particulares, comunitários, enclaves/autônomos e sem titular reconhecido. Anexos cartográficos ausentes; Vhalmor não identificado historicamente. Leis fictícias introduzidas como cenário nesta cena; nenhuma reivindicação, título, despesa ou rolagem. Odran pergunta razão do interesse de Eron. Vaeltharion em viagem; pedras não recebidas."
+  scene: "Porto de Salmara, Dia90"
+  legal_copies_consulted: 4
+  legal_copies_owned_by_eron: false
+  historical_vhalmor_title_confirmed: false
+  prior_claim_filed: false
+  opposition_period_days: 30
+  last_saved_turn: 2079
