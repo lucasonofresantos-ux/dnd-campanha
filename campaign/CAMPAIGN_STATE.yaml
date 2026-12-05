@@ -8575,3 +8575,10 @@ day96_rescued_dragons_refuge_offer:
   rescued_silver_dragon_name: Seryndor
   refuge_offer: {voluntary: true, seryndor_temporary_preference: true, morvathrax_decision_pending: true}
   last_saved_turn: 2245
+
+
+day96_rescued_dragons_accept_refuge:
+  scene: "Barak-Zirak, Dia96 noite"
+  activity: "Eron não exige serviço ou juramento, apenas respeito às regras e administradores; acolhe voluntariamente. Morvathrax decide permanecer, Seryndor aceita regras, Lethárien oferece futura escolha de cavernas/áreas adequadas após recuperação e respeito territórios, Vyranthessa recomenda repouso. Nenhuma morada atribuída, compromisso irrevogável, cura adicional, gasto, rolagem ou XP."
+  refuge_accepted: {Morvathrax: true, Seryndor: true, voluntary: true, residences_assigned: false}
+  last_saved_turn: 2247
