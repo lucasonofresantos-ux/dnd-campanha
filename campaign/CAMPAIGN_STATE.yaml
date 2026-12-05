@@ -7628,3 +7628,15 @@ day90_salmara_hunting_and_fishing:
   owlbear_presence_confirmed: false
   hunt_started: false
   last_saved_turn: 2075
+
+
+day90_salmara_gem_request_and_legal_documents:
+  activity: "Eron declara interesse na montanha e vale para alimentação dos dragões, pede Vaeltharion avisar família e solicitar separação de pedras preciosas avaliadas em 30000PO, aguarda no porto antes de visitar conde. Vaeltharion aceita e decola em direção ao mar. Odran e Garran ouvem valor. Odran informa existência de Código Territorial, Ordenações da Coroa, Carta de Fundação, Tratados de Unificação (cópias no arquivo portuário) e Registros de Antigas Possessões sob custódia provincial. Alega possibilidade de requerer reconhecimento de direito anterior ao reino mediante prova; conteúdo legal não examinado, regra de cenário adjudicada, sem decisão administrativa. Oferece buscar quatro cópias, ainda não entregue. Nenhuma retirada ou transferência de pedras confirmada, rolagem, despesa ou deslocamento de Eron."
+  scene: "Porto de Salmara, Dia90"
+  gemstone_value_requested_gp: 30000
+  gemstones_received: false
+  vaeltharion_departed: true
+  family_notified_confirmed: false
+  legal_copies_offered: 4
+  legal_copies_received: false
+  last_saved_turn: 2077
