@@ -10908,3 +10908,40 @@ Morvathrax observa Vyranthessa junto aos ovos e depois volta os olhos para ti.
 - **Linha de missão ativa:** Acolhimento e recuperação dos dragões.
 - **Eventos cruciais ocorridos:** Regras de convivência apresentadas. Seryndor manifesta desejo de permanecer durante a recuperação; Morvathrax considera ficar.
 - **Condições do jogador:** Ileso.
+
+
+## [2246] JOGADOR — 2026-12-05
+
+- Espero nada só que respeite as regras e os administradores e são bem vindos, acredito que é possível achar lugares para vocês
+
+## [2247] MESTRE — 2026-12-05
+
+Morvathrax permanece olhando para ti por alguns segundos.
+
+— Nenhum serviço? Nenhum juramento? — pergunta, incrédulo. — Nesse caso, gostaria de ficar.
+
+Seryndor relaxa as asas junto ao corpo.
+
+— Também aceitarei as regras. Há muito tempo não descanso sob o céu aberto.
+
+Lethárien aproxima-se.
+
+— Há cavernas naturais nas encostas e áreas mais isoladas junto aos cursos de água. Quando estiverem recuperados, podemos acompanhá-los para que escolham lugares adequados, sem interferir nos territórios dos demais habitantes.
+
+Vyranthessa fala do seu ninho:
+
+— Primeiro descansem. Vocês já sofreram o suficiente.
+
+Morvathrax inclina a cabeça em tua direção.
+
+— Obrigado, Eron.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak, o Vale — Dia 96, noite.
+- **NPCs presentes e relação:** Morvathrax, Seryndor, Nyssareth, Vyranthessa e Lethárien.
+- **Linha de missão ativa:** Recuperação e integração dos dragões.
+- **Eventos cruciais ocorridos:** Ambos aceitaram as regras e o acolhimento voluntário. Escolha de moradas após recuperação, ainda pendente.
+- **Condições do jogador:** Ileso.
