@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2146] JOGADOR — entrada de Ribeira Alta e busca por Aldric."
-  last_saved_dm_turn: "[2147] MESTRE — guarda indica possível localização de Aldric."
+  last_saved_player_turn: "[2148] JOGADOR — ingresso acompanhado de Aeltharion."
+  last_saved_dm_turn: "[2149] MESTRE — reencontro com Aldric."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8022,3 +8022,14 @@ day91_ribeira_alta_gate_aldric_inquiry:
   aldric_current_location_confirmed: false
   message_to_aldric_sent: false
   last_saved_turn: 2147
+
+
+day91_ribeira_alta_aldric_reunion:
+  scene: "Praça da intendência de Ribeira Alta, Dia91, tarde"
+  activity: "Eron insiste em entrar acompanhado de Aeltharion, assegurando intenção pacífica. Guarda permite passagem pela rua principal e envia mensageiro à frente; ingresso e caminhada até praça concluídos sem incidente. População manifesta curiosidade/cautela, Aeltharion permanece próximo com asas recolhidas. Soldados e oficiais circulam na intendência. Aldric aparece acompanhado de dois oficiais, cansado mas sem ferimentos aparentes, cumprimenta ambos e indica ter assuntos para conversar. Localização e reencontro confirmados; situação dos mandados, presos e investigação ainda não informada. Nenhum combate, gasto, rolagem ou alteração mecânica."
+  party_present: [Eron, Aeltharion, Aldric, dois oficiais]
+  aldric_current_location_confirmed: true
+  aldric_contacted: true
+  message_to_aldric_sent: true
+  investigation_outcome_confirmed: false
+  last_saved_turn: 2149
