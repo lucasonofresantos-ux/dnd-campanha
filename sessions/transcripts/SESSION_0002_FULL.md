@@ -7555,3 +7555,76 @@ Alaric entrega-te o recibo e a cópia do requerimento protocolado, abrangendo su
 - **Eventos Cruciais Ocorridos:** Requerimento protocolado e taxas quitadas. Posse provisória e licença de levantamento em análise.
 - **Condições do Jogador:** 5.000 PO em pedras preciosas na Bolsa Porta-Tudo e crédito de 24.600 PO na tesouraria provincial.
 
+**GitHub:** protocolo, depósito, crédito e inventário registrados com commits confirmados.
+
+## [2102] JOGADOR — 2026-12-05
+
+- só peço que ninguém incomode meu irmão e meu amigo e um lugar próximo deles para dormir e aguardo a documentação amanhã, e realmente não vim para discutir a possibilidade meu interesse é legítimo e é melhor mostrar que falo sério
+
+## [2103] MESTRE — 2026-12-05
+
+Alaric assente respeitosamente.
+
+— A seriedade de vossa proposta está demonstrada. Quanto aos vossos companheiros, darei ordens expressas para que não sejam importunados.
+
+O conde disponibiliza um pequeno pavilhão de caça próximo às muralhas, cercado por uma ampla campina onde ambos os dragões podem repousar. Também providencia jantar, água e acomodação, por sua conta.
+
+A noite transcorre tranquilamente.
+
+## Dia 91 — 08h00
+
+O secretário do conde chega ao pavilhão trazendo três documentos selados.
+
+— Senhor River, concluímos a consulta preliminar aos registros provinciais.
+
+<card gap={3}>
+  <row align="center">
+    <icon name="file-check" size="2xl" color="success"/>
+    <box flex={1} gap=0>
+      **Termo de posse provisória**
+      <caption>Monte Vhalmor, serra e vale</caption>
+    </box>
+    <badge color="success">Deferido</badge>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="file-check" size="2xl" color="success"/>
+    <box flex={1} gap=0>
+      **Licença de levantamento territorial**
+      <caption>Prazo de 120 dias</caption>
+    </box>
+    <badge color="success">Deferida</badge>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="file-text" size="2xl"/>
+    <box flex={1} gap=0>
+      **Certidão preliminar de situação territorial**
+      <caption>Direitos e restrições registrados</caption>
+    </box>
+  </row>
+</card>
+
+A certidão informa que:
+
+- Não foram encontradas concessões minerais vigentes sobre a área pretendida nos registros provinciais consultados.
+- Os dois rios possuem direitos de navegação pública, que deverão ser preservados.
+- Não foram identificados pedidos aquisitivos concorrentes anteriores ao teu protocolo nessa consulta preliminar.
+- A situação das propriedades ancestrais permanece sujeita à conferência dos registros históricos.
+- A utilização econômica da costa e do subsolo dependerá da aquisição definitiva dos respectivos direitos.
+
+— Agora podeis iniciar o levantamento — explica o secretário. — Após a apresentação da planta e do memorial territorial, procederemos à avaliação e à publicação para oposição de terceiros.
+
+Vaeltharion, repousando ao sol da manhã, comenta:
+
+— Parece que teremos novos vizinhos, afinal.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Pavilhão de caça do conde Alaric — Dia 91, 08h00.
+- **NPCs Presentes e Relação:** Aeltharion, Vaeltharion e secretário provincial.
+- **Linha de Missão Ativa:** Aquisição definitiva de Vhalmor.
+- **Eventos Cruciais Ocorridos:** Posse provisória e licença de levantamento concedidas. Certidão preliminar recebida.
+- **Condições do Jogador:** Descanso longo concluído. 5.000 PO em pedras preciosas e crédito aquisitivo de 24.600 PO. Hospedagem cortesia do conde.
+
