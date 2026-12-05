@@ -11340,3 +11340,38 @@ Aeltharion solta uma risada grave.
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** Os dois dragões retornaram e juntaram-se à comemoração. Dois barris foram trazidos das reservas.
 - **Condições do jogador:** Ileso, jantando. Descanso longo ainda não iniciado.
+
+
+## [2272] JOGADOR — 2026-12-05
+
+- Fracos mas estão no vale achando que vou dar um serviço a eles e cobrar um juramento kkkkkkkkkkk, já falei que são livres mas acho que não acreditaram KKKKKKKKK agora bebam e comam e oque acharam da operação
+
+## [2273] MESTRE — 2026-12-05
+
+Aeltharion aproxima o focinho do barril.
+
+— Depois do que sofreram, talvez precisem de algum tempo para acreditar que a liberdade não tem preço. Amanhã conversaremos com eles.
+
+Kharadrax bebe uma boa quantidade de cerveja antes de responder.
+
+— Quanto à operação... impressionante. Do lado de fora, pudemos perceber a confusão no Bastião, mas não víamos tudo o que acontecia lá dentro. Quando soubemos que os dois dragões estavam livres, já valia a pena toda aquela preparação.
+
+Aeltharion concorda.
+
+— E pensar que pretendiam extrair poder de criaturas como nós. Gostei especialmente de saber que destruímos a capacidade de continuarem fazendo isso naquele lugar.
+
+Kharadrax olha para Gruner, divertido.
+
+— Mas preciso admitir uma coisa: aqueles colossos seriam companhia interessante numa caçada. Só não sei se conseguiriam andar sem assustar todos os animais da floresta!
+
+Gruner cai na gargalhada, enquanto os construtores servem a carne.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos, junto ao refeitório — Dia 96, noite.
+- **NPCs presentes e relação:** Aeltharion, Kharadrax, Gruner e Nikka, aliados e familiares.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** Aliados celebram o resgate e comentam a operação; Aeltharion pretende conversar com os dragões resgatados amanhã.
+- **Condições do jogador:** Ileso, jantando. Descanso longo ainda não iniciado.
