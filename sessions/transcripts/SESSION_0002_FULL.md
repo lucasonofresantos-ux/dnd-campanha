@@ -6804,3 +6804,54 @@ O estudioso volta-se para ti.
 - **Condições do Jogador:** 39/39 PV, CA 17, espaços de magia 2/2, nove poções comuns e 400 PO territoriais.
 
 *Intuição 21, com face natural 16 informada pelo jogador. O teste permite interpretar o comportamento, não ler pensamentos. A carta ainda não foi apresentada; nenhuma ligação com Baldren ou ordem de assassinato foi comprovada. Nenhum combate ou gasto de recursos.*
+
+
+> Lacuna de sincronização: o último turno íntegro disponível no GitHub é [2065], Dia 80. Há interações intermediárias até o Dia 90 no Porto de Salmara não recuperadas integralmente. A numeração a seguir é a sequência do arquivo, não o número original das mensagens ausentes. Não se trata de reconstrução literal dos turnos perdidos.
+
+## [2066] JOGADOR — 2026-12-05
+
+- estanho, ferro beneficiado é fácil e aço de qualidade tenho que dá um olhada como está a produção... Mas vamos começar por aí e qual a capacidade de vocês para fornecer animais?
+
+## [2067] MESTRE — 2026-12-05
+
+### Dia 90 — Porto de Salmara, Reino de Elyndor
+
+Odran Marés apoia a caneca sobre a mesa, visivelmente interessado.
+
+— Estanho e ferro beneficiado? Se conseguires fornecer regularmente, encontrar compradores não será problema. Quanto ao aço, os estaleiros e os ferreiros daqui pagam bem por material de qualidade.
+
+Ele bebe mais um gole antes de responder sobre os animais.
+
+— Nossa província possui excelentes criadores. Posso reunir comerciantes e negociar diretamente com eles. Em princípio, conseguiríamos fornecer estas quantidades:
+
+| Animais | Em até 15 dias | Em até 60 dias |
+|---|---:|---:|
+| Bovinos | 40 | 200 |
+| Ovelhas | 150 | 600 |
+| Cabras | 100 | 400 |
+| Suínos | 60 | 250 |
+| Galinhas | 300 | 1.200 |
+| Patos e gansos | 100 | 400 |
+| Cavalos | 15 | 60 |
+| Mulas | 20 | 80 |
+
+— São estimativas, naturalmente. Se quiseres matrizes e reprodutores selecionados, precisaremos visitar os criadores. Também temos bons cavalos de tração e algumas linhagens leiteiras bastante produtivas.
+
+Garran Velmont intervém, sorrindo:
+
+— Pela quantidade de metal que pareces disposto a negociar, estou começando a desconfiar que tens uma propriedade consideravelmente maior do que nos contaste.
+
+Odran ri.
+
+— Mas diga-me, Eron: pretendes comprar animais para reprodução, trabalho ou abate? E tens embarcações próprias para transportá-los?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Porto de Salmara, província de Maré Alta, Reino de Elyndor — Dia 90.
+- **NPCs Presentes e Relação:** Odran Marés e Garran Velmont, contatos amistosos; irmão de Eron e Vaeltharion, aliados.
+- **Linha de Missão Ativa:** Aquisição territorial e estabelecimento de relações comerciais com Elyndor.
+- **Eventos Cruciais Ocorridos:** Início das negociações para troca de metais por animais.
+- **Condições do Jogador:** Nenhuma alteração de recursos nesta interação.
+
