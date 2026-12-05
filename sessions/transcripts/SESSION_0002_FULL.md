@@ -10325,3 +10325,44 @@ O Sistema aguarda tua autorização para realizar o ensaio de alinhamento da lig
 - **Linha de missão ativa:** Planejamento da expedição ao Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Dimensionamento preliminar de 8 × 6 m para a abertura; capacidade expedicionária potencial de 260 unidades do outro lado, mantendo 12 Guardiões na Lança. Ensaio de alinhamento pendente.
 - **Condições do jogador:** Descansado e ileso.
+
+
+## [2228] JOGADOR — 2026-12-05
+
+- Os bastiões rúnicos vão direto atrás dos reféns e dragões, artilharia vai garantir o avanço e os guardiões vão garantir que não entrem e também vão seguir conforme a nossa posição para garantir o avanço e os colossos a quebrar portas maiores... As sentinelas serão a infantaria, temos força para enfrentar 1000 homens, e tenho que desativar os lançadores e balistras
+
+## [2229] MESTRE — 2026-12-05
+
+O Sistema reorganiza a distribuição das unidades na mesa de planejamento.
+
+— Compreendido, Guardião. A prioridade dos Bastiões Rúnicos passa a ser o resgate, não a ocupação da fortificação.
+
+| Unidade | Quantidade | Ordem operacional |
+|---|---:|---|
+| Sentinelas | 200 | Infantaria e segurança das áreas liberadas |
+| Bastiões Rúnicos | 24 | Localização, proteção e retirada dos reféns e dragões |
+| Guardiões da Fortaleza | 24 | Segurança do Caminho e proteção do avanço |
+| Artilharia Rúnica | 12 | Apoio ao avanço das unidades |
+| Colossos | 12 | Abertura de grandes portas e remoção de obstáculos |
+
+— Manteremos os 12 Guardiões do nosso lado. Os outros acompanharão a expedição, sem deixar a extremidade externa desprotegida. A capacidade de enfrentar mil homens é uma estimativa, não uma garantia: desconhecemos a composição e os recursos da guarnição inimiga.
+
+Thaelion aponta para as muralhas do Bastião.
+
+— Concordo quanto aos lançadores, filho. Enquanto estiverem operacionais, nossos amigos alados correm perigo. Viste três durante o reconhecimento, mas não sabemos se existem outros.
+
+Um engenheiro aproxima-se trazendo a ferramenta rúnica experimental preparada durante a noite.
+
+— Guardião, este dispositivo destina-se às runas de autenticação da passagem de serviço. Os lançadores e as balistas precisarão ser examinados separadamente. Ainda não conhecemos seus mecanismos.
+
+— Estamos prontos para o ensaio de alinhamento do Caminho — informa o Sistema.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Dun-Khazâr — Dia 94, manhã.
+- **NPCs presentes e relação:** Thaelion, Sistema e engenheiros, aliados.
+- **Linha de missão ativa:** Preparação do resgate no Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Funções das 272 unidades definidas. Desativação dos lançadores e balistas estabelecida como prioridade. Ensaio de alinhamento ainda pendente.
+- **Condições do jogador:** Descansado e ileso.
