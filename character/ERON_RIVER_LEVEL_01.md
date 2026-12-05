@@ -838,3 +838,6 @@ Dia91, turno2107: recebe mapas de Odran (cartografia provincial, litoral, cursos
 
 
 Dia91, turno2113: mapas de Odran entregues à custódia de Ed Harren para levantamento de Vhalmor; Eron conserva documentação legal, cópia da licença ainda solicitada por Ed. Sem nova despesa, conversão ou alteração mecânica.
+
+
+Dia91, turno2115: termo de posse, licença de levantamento e certidão apresentados a Ed para conferência e cópias; custódia temporária de Ed, devolução dos originais e emissão de cópias ainda não narradas. Nenhuma alteração patrimonial adicional.
