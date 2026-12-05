@@ -8624,3 +8624,9 @@ day96_victory_dinner_jokes:
   scene: "Refeitório do Salão dos Seis Caminhos, Dia96 noite"
   activity: "Eron brinca sobre a surpresa inimiga; Gruner imagina um relatório do comandante, em tom de brincadeira, e elogia o resgate. Sem nova informação sobre inimigos, teste, gasto ou descanso longo."
   last_saved_turn: 2261
+
+
+day96_victory_dinner_colossus_question:
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia96 noite"
+  activity: "Eron come, bebe cerveja e comenta sua estimativa de reação inimiga em vinte minutos. Nikka repreende brincando; Gruner pergunta sobre desempenho e articulações dos colossos. Sem alteração de PV, teste ou descanso longo."
+  last_saved_turn: 2263
