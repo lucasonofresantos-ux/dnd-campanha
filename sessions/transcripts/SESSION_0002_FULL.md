@@ -7783,3 +7783,42 @@ Todos voltam a atenção para ti.
 - **Eventos Cruciais Ocorridos:** Reunião familiar e encontro com Ed.
 - **Condições do Jogador:** Descansado, sem alterações mecânicas.
 
+**GitHub:** commits confirmados.
+
+## [2112] JOGADOR — 2026-12-05
+
+- Comprei uma montanha a serra e o vale, subsolo, direito marítimo e costeiro, Ed tu tens trabalho para o levantamento do perímetro e tens 120 dias para isso mas acho que em duas semanas consegue já que os limites laterais é os rios o mar e uma área plana
+- Pai sim tem comércio e um bom comercio e pelo jeito com vários países
+- Aqui os mapas que comprei
+
+## [2113] MESTRE — 2026-12-05
+
+Gruner bate a mão na mesa, gargalhando.
+
+— Eu sabia! Esse filho meu saiu daqui e voltou com outra montanha!
+
+Ed abre os mapas sobre a mesa e começa a examinar os limites naturais.
+
+— Dois rios, o litoral e um trecho de terreno plano... Isso facilita bastante. Se os mapas forem razoavelmente precisos, duas semanas para o perímetro preliminar é uma estimativa plausível. Precisarei organizar outra equipe para não interromper os trabalhos do Veyra.
+
+Ele aponta para a faixa costeira.
+
+— Também precisarei de uma cópia da licença de levantamento. Quero conferir especialmente onde terminam os direitos públicos de navegação e começam os limites da propriedade. Por enquanto, tens a posse provisória; o título definitivo virá depois da demarcação.
+
+Brakka se aproxima, muito interessado.
+
+— Comércio com vários reinos, dizes? E quais mercadorias estão procurando por lá? Dependendo da demanda, podemos começar a organizar nossas primeiras rotas comerciais.
+
+Gruner olha para ele e resmunga:
+
+— Deixa o rapaz terminar de comer antes de fundares uma companhia mercante!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos — Dia 91.
+- **NPCs Presentes e Relação:** Família, Ed, Vaeltharion e Aeltharion.
+- **Linha de Missão Ativa:** Demarcação de Vhalmor e desenvolvimento comercial de Thoradin.
+- **Eventos Cruciais Ocorridos:** Mapas entregues a Ed. Levantamento preliminar estimado em duas semanas, sujeito à conferência cartográfica e mobilização da equipe.
+- **Condições do Jogador:** Inalteradas.
+
