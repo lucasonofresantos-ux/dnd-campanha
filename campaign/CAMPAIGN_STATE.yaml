@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[1292] JOGADOR — brinde e pedido de comida e bebidas."
-  last_saved_dm_turn: "[1293] MESTRE — celebração e compromisso amistoso."
+  last_saved_player_turn: "[2134] JOGADOR — prioridade de alimentação e caça para as duas dragonessas."
+  last_saved_dm_turn: "[2135] MESTRE — administradores aceitam cuidado prioritário das dragonessas."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -7952,3 +7952,16 @@ day91_dragon_hunting_safety_protocol:
   actual_hunt_started: false
   other_dragons_notified: false
   last_saved_turn: 2133
+
+
+day91_dragoness_recovery_feeding_priority:
+  scene: "Barak-Zirak, Dia91"
+  activity: "Eron autoriza provisionar alimentação para Vyranthessa e Nyssareth e conceder-lhes prioridade na caça permitida pelos administradores do Vale, para recuperação segura e permanência de Vyranthessa junto aos ovos. Lethárien aceita organizar carne fresca próxima ao ninho e alimentação de Nyssareth enquanto se recupera; Tharandor preservará equilíbrio das populações. Vaeltharion pretende transmitir decisão aos demais. Nenhuma entrega efetiva, caça, consumo quantificado, alteração do estado de saúde, gasto ou rolagem nesta interação."
+  dragoness_feeding_priority: [Vyranthessa, Nyssareth]
+  valley_hunting_priority: true
+  valley_administrators_control: true
+  feeding_near_nest_authorized: true
+  actual_food_delivery_confirmed: false
+  eggs_count: 3
+  other_dragons_notification_confirmed: false
+  last_saved_turn: 2135
