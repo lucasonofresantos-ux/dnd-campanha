@@ -6887,3 +6887,38 @@ Garran quase se engasga com a cerveja. Odran, ainda rindo, retoma a negociação
 - **Eventos Cruciais Ocorridos:** Proposta de fornecimento mensal de animais mediante pagamento em metais.
 - **Condições do Jogador:** Inalteradas nesta interação.
 
+**GitHub:** interação registrada e commits confirmados. Permanece a lacuna histórica entre os dias 80 e 90.
+
+## [2070] JOGADOR — 2026-12-05
+
+- primeiro deixa eu ver quantos animais realmente preciso e como anda a alimentação deles... E em relação aos barcos... Vamos beber é melhor
+
+## [2071] MESTRE — 2026-12-05
+
+Odran solta uma gargalhada e ergue a caneca.
+
+— Está bem! Já percebi que quanto mais perguntas faço, mais misterioso esse desgraçado fica!
+
+Garran acompanha o brinde, enquanto Vaeltharion aproxima o focinho do barril.
+
+— Finalmente, uma decisão sensata, Eron. Negócios amanhã, cerveja hoje.
+
+Odran serve mais uma rodada.
+
+— Aos amigos misteriosos, aos bons negócios e aos dragões que, felizmente, preferem nossas ovelhas aos nossos marinheiros!
+
+O som das gargalhadas mistura-se ao das ondas batendo contra o cais. Os trabalhadores do porto ainda observam Vaeltharion com uma mistura de fascínio e incredulidade.
+
+Garran olha para o dragão e pergunta:
+
+— Por curiosidade, senhor Vaeltharion... de quantas ovelhas estamos falando para um bom jantar?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran, Garran, Vaeltharion e irmão de Eron.
+- **Linha de Missão Ativa:** Aquisição territorial e relações comerciais.
+- **Eventos Cruciais Ocorridos:** Negociações adiadas até avaliação das necessidades do rebanho. Tamanho da frota mantido em sigilo.
+- **Condições do Jogador:** Sem alterações mecânicas.
+
