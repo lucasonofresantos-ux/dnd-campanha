@@ -826,3 +826,6 @@ Dia90, turno2087: paga 10PO5PP de conta no Porto de Salmara; saldo monetário p�
 
 
 Dia90, turno2089: bolsa de couro com pedras preciosas avaliadas em 30000PO guardada na Bolsa Porta-Tudo, sem conversão ou despesa adicional. Peso, tipos e quantidade não aferidos; carga interna total pendente de conciliação. Sem alteração mecânica.
+
+
+Dia90, turno2101: entrega 25000PO em pedras preciosas da reserva de 30000PO à tesouraria de Maré Alta; avaliação confirmada. Taxas administrativas de 400PO quitadas, crédito aquisitivo de 24600PO, restam 5000PO em pedras na Bolsa Porta-Tudo. Recebe recibo e cópia do requerimento territorial protocolado. Não contar o depósito integral como despesa consumada: crédito de 24600PO é ativo pendente de liquidação. Saldo em moedas pós-lacuna ainda não conciliado. Sem rolagem ou alteração mecânica.
