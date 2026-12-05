@@ -7821,3 +7821,14 @@ day91_return_to_thun_khazad_with_maps:
   immediate_emergency_reported: false
   quantitative_report_pending: true
   last_saved_turn: 2107
+
+
+day91_meal_ed_and_aldric_status:
+  activity: "Eron pede refeição e situação de Ed e Aldric. Sistema informa Ed bem no Saber revisando levantamentos do Veyra, posição atual adjudicada sem números de progresso. Oferece convocá-lo, ainda não convocado. Aldric de Montfort, Lorde-Protetor de Avenhar, sem retorno registrado ou confirmação oficial de cumprimento de mandados contra Marius Voss, Alaric de Ribeira Alta, Aldren Marwick e Selene Dareth; contexto anterior recuperado de conversa, não transcrição literal dos Dias80–90. Não confundir Alaric de Ribeira Alta com conde Alaric de Maré Alta. Operação e resultados externos não estabelecidos. Construtores servem refeição, consumo não narrado; sem despesa externa, teste ou alteração mecânica."
+  scene: "Salão dos Seis Caminhos, Dia91"
+  ed_location: "Baraz-Khaz, Caminho do Saber"
+  ed_summoned: false
+  aldric_return_confirmed: false
+  ribeira_alta_operation_outcome_confirmed: false
+  meal_served: true
+  last_saved_turn: 2109
