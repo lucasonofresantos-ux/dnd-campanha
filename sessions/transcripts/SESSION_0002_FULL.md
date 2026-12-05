@@ -7206,3 +7206,43 @@ Ele se acomoda novamente na cadeira.
 - **Eventos Cruciais Ocorridos:** Brinde à futura parceria. Oferta de hospedagem e espaço para análise cartográfica.
 - **Condições do Jogador:** Inalteradas. Vaeltharion em viagem.
 
+**GitHub:** commits confirmados. Lacuna histórica dos dias 80–90 permanece pendente.
+
+## [2084] JOGADOR — 2026-12-05
+
+- não daqui a pouco ele volta e não conheço estalagem que acomode meu amigo ali e se conseguirem uma ovelha assada inteira para ele e deixar uma separada para quando meu irmão voltar agradeço e tenho que pagar a cerveja e as ovelhas, quanto estou devendo no momento?
+
+## [2085] MESTRE — 2026-12-05
+
+Odran olha para o espaço que Vaeltharion ocupava no cais e ri.
+
+— Realmente, não conheço nenhuma estalagem com quartos daquele tamanho!
+
+Ele chama um dos funcionários do porto e encomenda duas ovelhas inteiras, assadas lentamente na brasa.
+
+— Uma para teu amigo e outra ficará reservada para teu irmão quando retornar.
+
+Garran confere a conta.
+
+| Descrição | Valor |
+|---|---:|
+| Dois barris de cerveja | 4 PO |
+| Jarra e demais rodadas | 5 PP |
+| Duas ovelhas inteiras assadas | 6 PO |
+| **Total** | **10 PO e 5 PP** |
+
+— Os documentos e a nossa companhia são cortesia da casa — acrescenta Odran, sorrindo.
+
+— E, se teu amigo demorar, podemos trazer mais cerveja. Não estamos com pressa!
+
+As ovelhas deverão estar prontas em aproximadamente duas horas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran e Garran, amistosos. Vaeltharion em viagem; retorno do irmão aguardado.
+- **Linha de Missão Ativa:** Aquisição territorial de Vhalmor.
+- **Eventos Cruciais Ocorridos:** Duas ovelhas assadas encomendadas.
+- **Condições do Jogador:** Inalteradas. Conta pendente de **10 PO e 5 PP**.
+
