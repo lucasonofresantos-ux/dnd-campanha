@@ -762,3 +762,5 @@
 - [2224–2225] Dia93 noite–Dia94 manhã. Preparação de 272 unidades, descanso longo8h, progresso técnico do Caminho/runas e vistoria preliminar de Ed em Vhalmor. SESSION_0002_FULL.md.
 
 - [2226–2227] Dia94, manhã. Avaliação dimensional, proposta Caminho8x6m e capacidade expedicionária potencial260; ensaio aguarda autorização. SESSION_0002_FULL.md.
+
+- [2228–2229] Dia94, manhã. Funções expedicionárias definidas; neutralização lançadores prioritária, ensaio de alinhamento pendente. SESSION_0002_FULL.md.
