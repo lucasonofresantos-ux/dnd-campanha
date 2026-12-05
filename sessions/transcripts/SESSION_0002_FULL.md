@@ -7711,3 +7711,34 @@ Vaeltharion abre um sorriso.
 - **Eventos Cruciais Ocorridos:** Mapas recebidos e retorno ao Salão concluído.
 - **Condições do Jogador:** Descansado. Documentação territorial em posse. Crédito de 24.600 PO em Maré Alta e 5.000 PO em pedras preciosas.
 
+**GitHub:** commits confirmados. Inventários quantitativos dos Caminhos ainda pendentes de conciliação com os registros anteriores.
+
+## [2108] JOGADOR — 2026-12-05
+
+- muito bom, vamos comer agora e quero saber como o Ed está e se o Aldric voltou e se deu tudo certo ou não
+
+## [2109] MESTRE — 2026-12-05
+
+Enquanto os construtores preparam a refeição, o Sistema responde:
+
+— Guardião, Ed Harren está bem. Encontra-se no Caminho do Saber, revisando os levantamentos do Veyra e organizando o material cartográfico de sua equipe. Posso convidá-lo para se juntar à refeição.
+
+— Quanto ao Lorde-Protetor Aldric de Montfort, seu retorno ainda não foi registrado. Também não recebemos confirmação oficial do cumprimento dos mandados contra Marius Voss, Alaric, Aldren Marwick e Selene Dareth, em Ribeira Alta.
+
+Vaeltharion comenta:
+
+— Aldric parece um homem competente. Entretanto, prender autoridades e apreender documentos exige mais cuidado do que simplesmente enfrentar mercenários.
+
+Pouco depois, os construtores servem carne assada, pão fresco, queijo, frutas e cerveja.
+
+— Solicita que eu convoque Ed, Guardião?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos — Dia 91.
+- **NPCs Presentes e Relação:** Vaeltharion, Aeltharion e Sistema Central.
+- **Linha de Missão Ativa:** Levantamento de Vhalmor e investigação de Ribeira Alta.
+- **Eventos Cruciais Ocorridos:** Ed encontra-se no Saber. Resultado da operação conduzida por Aldric ainda não confirmado.
+- **Condições do Jogador:** Descansado e com refeição servida.
+
