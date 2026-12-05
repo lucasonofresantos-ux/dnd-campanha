@@ -7729,3 +7729,13 @@ day90_alaric_gate_identification:
   audience_confirmed: false
   letter_presented: false
   last_saved_turn: 2093
+
+
+day90_alaric_audience_granted:
+  activity: "Eron declara assunto aquisição de propriedade e parceria comercial, entrega carta de Odran e aguarda junto a Aeltharion e Vaeltharion no exterior. Oficial encaminha carta; após cerca de 20min conde Alaric de Maré Alta sai com quatro guardas e secretário, agradece precaução e menciona recomendação de Odran. Estende mão e pergunta quais propriedades Eron deseja. Audiência concedida no exterior, carta não devolvida nesta cena. Nenhuma negociação de preço, protocolo, ingresso, despesa, teste ou alteração mecânica. Aparência e reação adjudicadas."
+  scene: "Exterior da residência do conde Alaric, Dia90"
+  audience_confirmed: true
+  letter_presented: true
+  letter_returned: false
+  acquisition_application_filed: false
+  last_saved_turn: 2095
