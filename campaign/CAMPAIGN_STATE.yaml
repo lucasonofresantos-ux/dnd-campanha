@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2150] JOGADOR — pergunta pelo efetivo e operação."
-  last_saved_dm_turn: "[2151] MESTRE — relato de Aldric sobre operação."
+  last_saved_player_turn: "[2152] JOGADOR — aceita examinar documentação."
+  last_saved_dm_turn: "[2153] MESTRE — apresentação de documentos e pista da carruagem."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8047,3 +8047,14 @@ day91_aldric_operation_report:
   documents_review: ongoing
   private_discussion_offered: true
   last_saved_turn: 2151
+
+
+day91_aldric_seized_documents_presentation:
+  scene: "Sala reservada da intendência de Ribeira Alta, Dia91, tarde"
+  recovered_context_not_literal: "Contexto histórico recuperado via busca de conversa: dossiê de Eron incluía pagamentos/ordens de Marius Voss, corrupção de Alaric, pagamentos de Aldren Marwick, pagamentos/autorizações de Selene Dareth, correspondências e registros de mercenários. Valenfort é capital de Avenhar. Isto não constitui transcrição literal nem confirmação independente de todas as alegações."
+  activity: "Eron aceita examinar documentos e deixar Aeltharion na praça por incompatibilidade de tamanho com porta. Aldric conduz Eron à sala reservada e apresenta documentos apreendidos: livros com pagamentos a intermediários recorrentes em registros de Aldren, autorizações de Selene algumas sem justificativa registrada, ordens de Alaric de restrição a registros e encaminhamento de cópias a intermediários. Mostra registro de saída de carruagem coberta Dia90 final da tarde antes da chegada da força, autorização de escritório ligado a Voss, destino DECLARADO Valenfort. Ocupantes, trajeto real e paradeiro de Voss não confirmados. Documentos/pista novos adjudicados nesta cena; análise pelo jogador não realizada, sem teste, gasto, confisco pessoal ou nova ordem."
+  aldric_documents_presented: true
+  aeltharion_location: "Praça da intendência"
+  carriage_lead: {day: 90, time: "final da tarde", declared_destination: Valenfort, linked_to: "escritório ligado a Marius Voss", passengers_confirmed: false, actual_destination_confirmed: false}
+  player_document_analysis_completed: false
+  last_saved_turn: 2153
