@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2182] JOGADOR — pede localização de cartas, cofres e senhas."
-  last_saved_dm_turn: "[2183] MESTRE — Voss entrega informações financeiras."
+  last_saved_player_turn: "[2184] JOGADOR — ordena vigilância e partida com aliados."
+  last_saved_dm_turn: "[2185] MESTRE — acordo e retorno a Ribeira Alta."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8244,3 +8244,12 @@ day91_voss_financial_leads:
   written_leads_custody: Aldric
   seizure_executed: false
   last_saved_turn: 2183
+
+
+day91_financial_search_departure:
+  scene: "Ribeira Alta, praça da intendência, Dia91 noite"
+  recovered_context_not_literal: "Contexto recuperado: Eron determinou que bens retirados dos envolvidos virassem espólio destinado à alimentação e resgate de dragões, total histórico narrado 37.662 PO nas operações Freixo Negro e ravinas, provas separadas. Não é transcrição literal nem alteração de saldo. Acordo reafirmado por Aldric nesta cena, preservação de prova e direitos legítimos de terceiros."
+  activity: "Eron ordena vigilância reforçada de Voss e segue com Aldric, Brakka, Thaelion; Gruner permanece no Salão trabalhando. Aldric reafirma acordo de espólio com salvaguardas e prepara mandados; Voss volta à cela individual com Guardiões reforçados, isolado dos demais. Brakka pretende conferir contabilidade. Aeltharion e Vaeltharion transportam grupo a Ribeira Alta, chegada praça da intendência no mesmo Dia91 noite. Aldric sugere começar pela residência. Não há ingresso em propriedade, apreensão, teste, gasto ou transferência de espólio."
+  voss_reinforced_guard: true
+  current_location: "Ribeira Alta, praça da intendência"
+  last_saved_turn: 2185
