@@ -847,3 +847,6 @@ Dia91, turno2159: recebe de Aldric de Montfort duas cópias autenticadas (mandad
 
 
 Dia92, turno2207: descanso longo de oito horas concluído sem interrupção, benefícios de descanso longo conforme ficha/estado vigente; PV, Dados de Vida e recursos recuperáveis restaurados. Sem consumo de itens, gasto monetário novo ou rolagem. Dia93 amanhecer nos arredores do Bastião; Percepção+7 pendente.
+
+
+Dia93, turno2211: Eron recolhe um fragmento rochoso do afloramento no terraço lateral externo do Bastião de Cinzas e registra referências posicionais relativas. Amostra em custódia pessoal, peso/valor não aferidos, destinada à análise de ancoragem. Nenhum gasto ou alteração mecânica.
