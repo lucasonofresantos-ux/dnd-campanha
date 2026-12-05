@@ -8870,3 +8870,43 @@ Ele desce da carruagem lentamente, mantendo as mãos erguidas. Os dois Guardiõe
 - **Linha de missão ativa:** Prisão de Marius Voss e investigação do Regente.
 - **Eventos cruciais ocorridos:** Carruagem interceptada; Aldric identificou Voss, que declarou não oferecer resistência.
 - **Condições do jogador:** Sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2164] JOGADOR — 2026-12-05
+
+- Muita confiança para quem fugiu com o rabo no meio das pernas, mas por favor estamos ouvindo
+
+Role intuição
+
+## [2165] MESTRE — 2026-12-05
+
+Voss volta o rosto para ti. Os Guardiões imobilizam seus pulsos, sem encontrar resistência.
+
+— Eron River... naturalmente. Deveria ter imaginado.
+
+**Teste de Intuição:** `1d20+5` → [4] + 5 = **9.** Rolagem realizada em Python.
+
+A expressão dele é difícil de interpretar. Não consegues distinguir se sua aparente tranquilidade esconde medo genuíno ou se está tentando manipular a situação.
+
+Voss dirige-se a Aldric.
+
+— Não estava fugindo apenas de ti. Quando souberem que fui preso, tentarão me silenciar. E, se me levares diretamente à capital, talvez eu nem chegue vivo à minha cela.
+
+Aldric estreita os olhos.
+
+— Estás falando do Regente?
+
+— Estou falando de pessoas às quais até mesmo tu confias informações, Aldric. Posso contar o que sei, mas não diante destes homens.
+
+Voss olha de relance para os três acompanhantes da carruagem. Aldric permanece atento, aguardando.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Posto de descanso da estrada de Valenfort — Dia 91, próximo ao anoitecer.
+- **NPCs presentes e relação:** Aldric, Thaelion, Brakka, os dois dragões, quatro Guardiões, Marius Voss e três acompanhantes.
+- **Linha de missão ativa:** Interrogar Marius Voss e identificar o Regente.
+- **Eventos cruciais ocorridos:** Voss contido sem resistência; afirma temer ser silenciado e solicita conversa reservada.
+- **Condições do jogador:** Sem condições adversas.
