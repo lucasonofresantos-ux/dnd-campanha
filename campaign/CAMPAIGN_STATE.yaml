@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2206] JOGADOR — descansar, café e reconhecimento."
-  last_saved_dm_turn: "[2207] MESTRE — repouso concluído e chegada aos arredores do Bastião."
+  last_saved_player_turn: "[2208] JOGADOR — autoriza Percepção com Orientação."
+  last_saved_dm_turn: "[2209] MESTRE — reconhecimento visual bem-sucedido."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8364,3 +8364,15 @@ day92_93_rest_and_bastion_recon_arrival:
   new_path_project: {stage: "relatório preliminar entregue", temporary_only: true, historical_schematics_recovered: true, anchor_reference_confirmed: false, energy_estimate: pending, material_sample_required: true, opened: false}
   pending_check: {skill: Percepção, modifier: 7, source: player, rolled: false}
   last_saved_turn: 2207
+
+
+day93_bastion_visual_recon:
+  scene: "Arredores Bastião de Cinzas, Dia93 amanhecer"
+  activity: "Eron autoriza Percepção com Orientação até sucesso. Executado rolador Python canônico hash d35af70119bf684ea055619bb10678a1c4b03bbb, verificação git hash-object, tentativa1: 1d20+7 [10]+7=17, 1d4 [1], total18 sucesso CD reservada. Nenhuma repetição necessária. Observação alguns minutos: portão com duas torres, muralhas escuras, pátio com carroças e soldados, três lançadores arpões visíveis, 12 homens identificados (não efetivo total), fortificação penetra encosta e instalações subterrâneas não observadas. Terraço rochoso lateral parcialmente protegido candidato a ancoragem, necessita aproximação e avaliação. Aliados abrigados; nenhum sinal de detecção observado, prisioneiros e guarnição total desconhecidos. Sem coleta, avanço, combate, gasto ou abertura."
+  perception_roll: {expression: "1d20+7 + 1d4", face_d20: 10, guidance_d4: 1, total: 18, source: python, success: true, attempts: 1}
+  visible_harpoon_launchers: 3
+  soldiers_observed: 12
+  total_garrison: unknown
+  possible_anchor_site: "Terraço rochoso junto à muralha lateral; não examinado, não certificado"
+  pending_check: null
+  last_saved_turn: 2209
