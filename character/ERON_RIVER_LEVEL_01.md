@@ -841,3 +841,6 @@ Dia91, turno2113: mapas de Odran entregues à custódia de Ed Harren para levant
 
 
 Dia91, turno2115: termo de posse, licença de levantamento e certidão apresentados a Ed para conferência e cópias; custódia temporária de Ed, devolução dos originais e emissão de cópias ainda não narradas. Nenhuma alteração patrimonial adicional.
+
+
+Dia91, turno2159: recebe de Aldric de Montfort duas cópias autenticadas (mandado de prisão de Marius Voss e registro de passagem da carruagem). Custódia de Eron, sem valor monetário ou peso relevante aferido. Nenhum gasto ou alteração mecânica.
