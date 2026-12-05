@@ -8682,3 +8682,33 @@ Ele empurra os documentos em tua direção.
 - **Linha de missão ativa:** Investigação da rede de corrupção e localização de Marius Voss.
 - **Eventos cruciais ocorridos:** Apresentados documentos apreendidos e uma pista ainda não confirmada de transporte ligado a Voss com destino declarado a Valenfort.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2154] JOGADOR — 2026-12-05
+
+- Aqui não conheço ninguém mas uma carruagem fechada é fácil de achar de cima, se saíram ontem da de pegar hoje tranquilamente voando, seria prudente termos mais um amigo de asas para isso
+
+## [2155] MESTRE — 2026-12-05
+
+Aldric concorda.
+
+— Tens razão. Referia-me ao que descobriste durante tua investigação, não a conheceres pessoalmente os moradores daqui. E uma carruagem dificilmente conseguirá competir com a velocidade de um dragão, mesmo tendo partido ontem.
+
+Ele examina novamente o registro.
+
+— Posso providenciar uma cópia do mandado de prisão de Voss e deste registro de passagem. Pedirei também ao guarda que registrou a saída uma descrição mais precisa da carruagem. Não quero que confundamos viajantes inocentes com o nosso procurado.
+
+Aldric olha pela janela, na direção de Aeltharion.
+
+— Levar Vaeltharion parece-me prudente. Enquanto um de vocês observa a estrada, o outro poderá manter a cobertura. Se Voss estiver mesmo naquela carruagem, prefiro capturá-lo vivo. Temos muitas perguntas a fazer àquele desgraçado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Intendência de Ribeira Alta — Dia 91, à tarde.
+- **NPCs presentes e relação:** Aldric de Montfort (aliado); Aeltharion permanece na praça.
+- **Linha de missão ativa:** Localizar Marius Voss.
+- **Eventos cruciais ocorridos:** Discutida a busca aérea com dois dragões e a identificação da carruagem; Aldric oferece documentação para a operação.
+- **Condições do jogador:** Alimentado, sem condições adversas.
