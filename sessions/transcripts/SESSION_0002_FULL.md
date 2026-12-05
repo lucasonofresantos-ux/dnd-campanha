@@ -10945,3 +10945,38 @@ Morvathrax inclina a cabeça em tua direção.
 - **Linha de missão ativa:** Recuperação e integração dos dragões.
 - **Eventos cruciais ocorridos:** Ambos aceitaram as regras e o acolhimento voluntário. Escolha de moradas após recuperação, ainda pendente.
 - **Condições do jogador:** Ileso.
+
+
+## [2248] JOGADOR — 2026-12-05
+
+- Que juramento ou serviço, são livres e fiquem a vontade, e podem confirmar com os outros amigos alados, só melhorem
+
+## [2249] MESTRE — 2026-12-05
+
+Nyssareth acomoda-se junto aos recém-chegados.
+
+— Ele está falando a verdade. Também fui acolhida aqui. Nunca me exigiu juramento algum.
+
+Vyranthessa acrescenta:
+
+— Nem a mim. Meus ovos estão seguros, e pude recuperar minhas forças sem que ninguém me cobrasse coisa alguma.
+
+Morvathrax observa as duas por um instante. Então repousa a cabeça sobre as patas dianteiras, finalmente relaxando.
+
+— Talvez ainda existam pessoas dignas de confiança neste mundo.
+
+Seryndor inclina a cabeça em agradecimento.
+
+— Que tenhas uma boa noite, Eron River.
+
+Ssyraeth aproxima água fresca da nascente, enquanto Lethárien providencia alimento para os dois. Pela primeira vez desde o resgate, ambos parecem dispostos a descansar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 96, noite.
+- **NPCs presentes e relação:** Morvathrax, Seryndor, Nyssareth, Vyranthessa, Lethárien e Ssyraeth.
+- **Linha de missão ativa:** Recuperação dos dragões.
+- **Eventos cruciais ocorridos:** Liberdade reafirmada e testemunho das dragonessas acolhidas. Resgatados iniciam repouso.
+- **Condições do jogador:** Ileso.
