@@ -11305,3 +11305,38 @@ Nikka sorri.
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** Retorno dos dois aliados alados confirmado; acesso externo do Veyra novamente selado.
 - **Condições do jogador:** Ileso, jantando. Descanso longo ainda não iniciado.
+
+
+## [2270] JOGADOR — 2026-12-05
+
+- Manda eles virem aqui comemorar com a gente
+
+## [2271] MESTRE — 2026-12-05
+
+— Convite transmitido, Guardião. Ambos aceitaram.
+
+Poucos minutos depois, o ruído das garras sobre o piso de pedra anuncia a chegada dos dois dragões. Aeltharion e Kharadrax acomodam-se no espaço amplo do Salão, junto ao refeitório, mantendo as asas recolhidas.
+
+— Ouvi dizer que estão comemorando sem nós! — brinca Aeltharion.
+
+Kharadrax ergue a cabeça, farejando o ar.
+
+— Espero que tenham guardado alguma cerveja.
+
+Gruner aponta para os construtores, que trazem dois barris e começam a preparar porções generosas de carne para os convidados.
+
+— Venham, seus lagartos beberrões! Hoje a casa paga!
+
+Aeltharion solta uma risada grave.
+
+— Eron, como estão os dois que libertamos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos, junto ao refeitório — Dia 96, noite.
+- **NPCs presentes e relação:** Gruner, Nikka, Aeltharion e Kharadrax, familiares e aliados.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** Os dois dragões retornaram e juntaram-se à comemoração. Dois barris foram trazidos das reservas.
+- **Condições do jogador:** Ileso, jantando. Descanso longo ainda não iniciado.
