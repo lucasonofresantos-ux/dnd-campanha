@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2212] JOGADOR — análise rúnica e infiltração condicional."
-  last_saved_dm_turn: "[2213] MESTRE — falha em Arcanismo, Enganação pendente."
+  last_saved_player_turn: "[2214] JOGADOR — Enganação19, runas17."
+  last_saved_dm_turn: "[2215] MESTRE — infiltração, planta e retirada."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8395,3 +8395,14 @@ day93_bastion_rune_analysis_and_infiltration:
   pending_check: {skill: Enganação, modifier: 4, rolled: false}
   reserved_player_die: {skill: Prestidigitação, face: 18, modifier: 7, applied: false, purpose: "obter cópia mapa se alcançar"}
   last_saved_turn: 2213
+
+
+day93_bastion_infiltration_map:
+  scene: "Ponto de observação arredores Bastião, Dia93 manhã"
+  activity: "Eron observa matriz operando durante travessia de outro grupo, nova evidência permite nova tentativa arcanismo17+6=23, Enganação19+4=23, dados jogador, sucessos; sem Orientação nova. Matriz reconhece selo rúnico de responsável do grupo e mantém passagem aberta, sem aparente identificação individual; descrição limitada ao observável. Eron mistura-se trabalhadores de suprimentos, guarda permite entrada. Observa pátio distribuição, alojamentos, armazéns, oficina, corredor descendente com dois guardas e sala administrativa junto armazém. Prestidigitação reservada face18+7=25 sucesso, coleta discretamente cópia da planta logística (3 níveis; piso superior, armazenamento subterrâneo, inferior 3 câmaras de contenção; ocupação e defesas não aferidas). Sai com trabalhadores e regressa ao ponto de observação Thaelion, sem alarme ouvido ou detecção observada. Planta e rocha consigo, nenhum combate, dano, gasto, abertura de Caminho ou conhecimento do total das tropas."
+  pending_check: null
+  reserved_player_die: {skill: Prestidigitação, face: 18, modifier: 7, applied: true, total: 25, success: true}
+  recon_rolls: [{skill: Arcanismo, face: 17, modifier: 6, total: 23, success: true}, {skill: Enganação, face: 19, modifier: 4, total: 23, success: true}, {skill: Prestidigitação, face: 18, modifier: 7, total: 25, success: true}]
+  acquired_plan: {item: "Cópia planta logística Bastião de Cinzas", custody: Eron, levels: 3, containment_chambers_marked: 3, occupancy: unknown, independently_validated: false}
+  current_location: "Ponto de observação nos arredores Bastião de Cinzas"
+  last_saved_turn: 2215
