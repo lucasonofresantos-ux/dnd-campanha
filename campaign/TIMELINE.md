@@ -1594,3 +1594,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia90. Aeltharion retorna e consome ovelha reservada; Eron e dois dragões voam à residência fortificada de Alaric, pousam a cerca de 1km e avançam a pé. Guarnição alerta, portão fechado e oficial pede identificação e intenções. Sem ataque, ingresso, audiência, gasto ou teste. Turnos2090–2091.
 
 - Dia90, portões da residência de Alaric. Eron apresenta a si e dragões, declara paz e pede audiência. Oficial manda baixar arcos e sai acompanhado de dois guardas, pede carta e assunto. Dragões aguardam fora, sem ingresso, audiência, teste ou gasto. Turnos2092–2093.
+
+- Dia90, residência de Alaric. Eron apresenta carta e assunto aquisição/parceria, aguarda com dragões. Após ~20min conde concede audiência no exterior acompanhado de secretário e quatro guardas; pergunta quais propriedades deseja. Sem protocolo, ingresso, gasto ou teste. Turnos2094–2095.
