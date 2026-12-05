@@ -9251,3 +9251,49 @@ Aldric volta a escrever, agora com o maxilar contraído.
 - **Linha de missão ativa:** Investigar o Projeto Herança, identificar o Regente e resgatar os dragões cativos.
 - **Eventos cruciais ocorridos:** Voss admite ter mantido o financiamento mesmo após saber das mortes e revela a existência de correspondência particular com Elyndra. Depoimento ainda sujeito à verificação.
 - **Condições do jogador:** Sem condições adversas.
+
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2182] JOGADOR — 2026-12-05
+
+- Onde estão as cartas? E onde ficam os seus cofres e as senhas também, tirar fundos é algo essencial para parar isso
+
+## [2183] MESTRE — 2026-12-05
+
+Voss solicita uma folha de papel. Aldric a coloca diante dele, junto de uma pena.
+
+— As cartas estão em minha residência particular, em Ribeira Alta. No escritório, atrás do retrato da minha esposa, existe um compartimento embutido na parede. Ali guardo a correspondência com Elyndra.
+
+Ele começa a escrever.
+
+— A Casa Mercantil Balança Dourada possui três estabelecimentos sob minha administração. Os recursos que controlo estão distribuídos entre eles.
+
+| Local | Conteúdo declarado | Acesso |
+|---|---|---|
+| Residência particular, Ribeira Alta | Correspondência e reserva pessoal | Chave no escritório; palavra rúnica **Âmbar** |
+| Depósito comercial, Ribeira Alta | Pagamentos de mercenários e fornecedores | Cofre de ferro; combinação **7–3–9–2** |
+| Escritório comercial, Valenfort | Reservas da operação e registros de transferências | Cofre rúnico; palavra **Balança** |
+| Entreposto da Balança Dourada, estrada oriental | Fundos destinados às expedições e registros de transporte | Cofre mecânico; combinação **4–8–1–6** |
+
+— Não sei quanto resta em cada um. Parte do dinheiro já foi encaminhada ao Bastião de Cinzas. E há recursos pertencentes ao Regente aos quais nunca tive acesso.
+
+Voss acrescenta os endereços e as instruções de acesso à folha, entregando-a a Aldric.
+
+Brakka examina o papel.
+
+— O dinheiro é o que mantém mercenários, suprimentos e transportes funcionando. Cortar esse fluxo vai dificultar bastante a vida deles.
+
+Aldric concorda.
+
+— Podemos apreender os bens ligados aos crimes e preservar os livros contábeis. Mas precisamos agir antes que os cúmplices percebam o desaparecimento de Voss. E separar os recursos da conspiração dos bens pertencentes a terceiros.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Dun-Khazâr, sala de interrogatórios — Dia 91, noite.
+- **NPCs presentes e relação:** Aldric, Brakka, Guardiões e Marius Voss sob custódia.
+- **Linha de missão ativa:** Desarticular o financiamento do Projeto Herança e localizar os dragões cativos.
+- **Eventos cruciais ocorridos:** Voss entrega a localização declarada das cartas e de quatro cofres, com instruções de acesso. Informações pendentes de verificação; nenhuma apreensão executada.
+- **Condições do jogador:** Sem condições adversas.
