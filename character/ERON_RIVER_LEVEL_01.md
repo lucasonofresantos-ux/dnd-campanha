@@ -820,3 +820,6 @@ Dia80, turno2017: Eron paga 100PO voluntariamente a Borgan. Caixa territorial tr
 Dia80, turno2031: Eron recebe em custódia pasta de Borgan com seis documentos (protocolo Dia47, contrato, planta de 60ha, mapa antigo copiado e duas cartas de Baldren). Peso não aferido. Caixa de achados ainda no local. PV39/39 CA17 espaços2/2 nove poções comuns; 400PO territoriais transportadas. Orientação encerrada.
 
 Dia80, turno2035: carta de autorização de pouso e comida entregue a Borgan, compromisso de pagamento na Alda sem valor definido ou débito realizado. Seis documentos sob custódia de Ed em nome de Eron. Retorno à plataforma exterior do portão principal. PV39/39 CA17 espaços2/2 nove poções comuns; 400PO territoriais transportadas, total1923,22PO. Sem rolagem.
+
+
+Dia90, turno2087: paga 10PO5PP de conta no Porto de Salmara; saldo monetário pós-lacuna Dia80–90 não conciliado. Recebe de Vaeltharion uma bolsa de couro reforçado com pedras preciosas avaliadas em 30000PO (transferência de reserva, não ganho adicional; ainda não convertidas). Tipos, quantidade e peso não aferidos. Nenhuma alteração mecânica ou teste. Irmão ainda sem retorno confirmado.
