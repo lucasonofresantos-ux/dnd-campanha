@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2216] JOGADOR — ordena retorno e considera desativação rúnica."
-  last_saved_dm_turn: "[2217] MESTRE — retorno e entrega ao Sistema."
+  last_saved_player_turn: "[2218] JOGADOR — pede urgência e censo militar."
+  last_saved_dm_turn: "[2219] MESTRE — censo militar Dia93."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8416,3 +8416,12 @@ day93_bastion_recon_return:
   acquired_plan: {custody: "Sistema, cópia técnica produzida", original_retained: true}
   new_path_project: {stage: "análise de amostra, referências e planta iniciada", temporary_only: true, anchored: false, opened: false}
   last_saved_turn: 2217
+
+
+day93_military_census_and_production:
+  scene: "Salão dos Seis Caminhos, Dia93 anoitecer"
+  recovered_context_not_literal: "Dia89 histórico recuperado: 721 Sentinelas,32 Guardiões,48 Bastiões,24 Artilharia,24 Colossos engenharia militar=849. Produção média12/2/2/0/0=16/dia. Dia90 865 militares incluindo destacamento60, 4095 construtos gerais, 3230 civis/técnicos; categorias Dia90 inferidas 733/34/50/24/24 pela taxa registrada, não transcrição. Dia91 suspensão Sentinelas e redirecionamento, censo intermediário não recuperado. Dia93 novo censo narrativo consistente, não números antigos retroativamente comprovados."
+  activity: "Eron prioriza urgência e solicita censo militar/produção. Sistema fornece novo censo 745 Sentinelas,52 Guardiões,64 Bastiões,32 Artilharia,28 Colossos de engenharia militar, total921 incluindo escolta e destacamentos; mais56 desde Dia90 distribuídos12/18/14/8/4, últimas12 Sentinelas antes de suspensão Dia91. Produção pós reorganização 8 Guardiões/6 Bastiões/4 Artilharia/2 Colossos =20/dia, 32/dia projetado não atingido. 60 cedidas Ribeira Alta mais4 Guardiões adicionais ainda destacados (situação atual confirmada pelo Sistema), 857 em Thûn-Khazad incluindo guarnições, não livres integralmente. Nenhuma mobilização, transferência, novo teste ou gasto. Trabalho de ancoragem prioritário, ensaios previstos esta noite. Números são adjudicação nova do censo Dia93 após período transcorrido, não reconstrução literal lacuna."
+  military_census: {sentinels: 745, fortress_guardians: 52, runic_bastions: 64, runic_artillery: 32, military_engineering_colossi: 28, total: 921, detached_original: 60, detached_additional_guardians: 4, onsite_total_including_garrisons: 857}
+  production_daily: {sentinels: 0, fortress_guardians: 8, runic_bastions: 6, runic_artillery: 4, military_engineering_colossi: 2, total: 20, projected_capacity: 32}
+  last_saved_turn: 2219
