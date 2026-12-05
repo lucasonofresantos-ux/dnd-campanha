@@ -1335,3 +1335,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 
 2026-12-05,ERON-RIVER-ASTERION-001,day91_voss_search_eron_insight_turn2169,1,1d20+5,18,"Face natural informada pelo jogador; sucesso, CD reservada",23,true
 2026-12-05,ERON-RIVER-ASTERION-001,day91_voss_search_eron_investigation_turn2169,1,1d20+6,17,"Face natural informada pelo jogador; sucesso, CD reservada; revista coletiva dos quatro e carruagem",23,true
+
+2026-12-05,ERON-RIVER-ASTERION-001,day91_voss_cooperation_eron_insight_turn2179,1,1d20+5,18,"Face natural informada pelo jogador; sucesso, CD reservada",23,true
