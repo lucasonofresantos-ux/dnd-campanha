@@ -6992,3 +6992,48 @@ Odran ergue a caneca novamente.
 - **Eventos Cruciais Ocorridos:** Proposta de complementar a alimentação dos dragões com caça e pesca. Relatos não confirmados de predadores nas encostas de Vhalmor.
 - **Condições do Jogador:** Inalteradas.
 
+**GitHub:** commits desta interação confirmados. Lacuna histórica dos dias 80–90 ainda pendente.
+
+## [2076] JOGADOR — 2026-12-05
+
+- ah montanha e o vale deve suprir a alimentação deles tranquilamente, esse é um dos meus interesses...
+- meu amigo se importa de avisar os nossos que estou bem e pedir que separem uns 30k em pedras preciosas por favor para trazer junto, te espero aqui antes de ir ao conde
+- me digam vocês tem cópias das leis de terras e territórios principalmente sobre as que existam antes do reino?
+
+## [2077] MESTRE — 2026-12-05
+
+Vaeltharion termina de beber e se levanta, estendendo as asas.
+
+— Claro, meu amigo. Avisarei à família que estás bem e pedirei que separem as pedras preciosas no valor de trinta mil peças de ouro. Voltarei assim que puder.
+
+Odran e Garran trocam olhares ao ouvirem o valor. O dragão despede-se dos presentes e decola em direção ao mar, levantando uma rajada de vento sobre o cais.
+
+— Trinta mil... — murmura Garran, olhando para sua caneca.
+
+Odran volta-se para ti.
+
+— Sobre as leis, sim. Temos algumas cópias no arquivo portuário. Particularmente interessantes para o teu caso seriam estas:
+
+| Documento | Conteúdo |
+|---|---|
+| Código Territorial de Elyndor | Aquisição, demarcação e registro de propriedades. |
+| Ordenações da Coroa | Direitos minerais, fluviais, costeiros e concessões. |
+| Carta de Fundação do Reino | Reconhecimento de direitos territoriais anteriores à fundação de Elyndor. |
+| Tratados de Unificação | Incorporação dos antigos territórios e preservação de direitos preexistentes. |
+| Registros de Antigas Possessões | Documentação histórica de propriedades anteriores à Coroa. |
+
+Odran baixa um pouco a voz.
+
+— A Carta de Fundação possui disposições interessantes. Se alguém conseguir demonstrar um direito legítimo de propriedade anterior à constituição do reino, poderá requerer seu reconhecimento, em vez de simplesmente comprar as terras da Coroa. Naturalmente, precisará apresentar provas.
+
+— Tenho cópias dos quatro primeiros documentos. Os registros históricos mais antigos estão sob custódia do arquivo provincial. Posso mandar buscar as cópias que temos aqui agora, se quiseres.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran, Garran e irmão de Eron. Vaeltharion em viagem.
+- **Linha de Missão Ativa:** Aquisição do Monte Vhalmor e investigação de direitos territoriais anteriores ao reino.
+- **Eventos Cruciais Ocorridos:** Solicitada reserva de 30.000 PO em pedras preciosas. Identificada possível fundamentação jurídica para reconhecimento de propriedades antigas.
+- **Condições do Jogador:** Inalteradas. Pedras preciosas ainda não recebidas.
+
