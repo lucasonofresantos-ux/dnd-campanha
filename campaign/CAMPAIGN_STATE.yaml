@@ -72,7 +72,7 @@ character:
     bright_light_ft: 30
     additional_dim_light_ft: 30
   underground_sleep:
-    last_long_rest_finished: "Dia35 06h00 — Salão dos Seis Caminhos"
+    last_long_rest_finished: "Dia92 fim da tarde — Salão dos Seis Caminhos"
     sleep_started: "Dia23 após 19h29"
     sleep_finished: "Dia24 04h00"
     new_long_rest_benefits: true
@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2204] JOGADOR — Aldric à capital, Eron assume Bastião."
-  last_saved_dm_turn: "[2205] MESTRE — Aldric parte com dois dragões."
+  last_saved_player_turn: "[2206] JOGADOR — descansar, café e reconhecimento."
+  last_saved_dm_turn: "[2207] MESTRE — repouso concluído e chegada aos arredores do Bastião."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8352,3 +8352,15 @@ day92_aldric_valenfort_departure:
   dossier_originals_custody: "Salão dos Seis Caminhos"
   aldric_has_authenticated_copies: true
   last_saved_turn: 2205
+
+
+day92_93_rest_and_bastion_recon_arrival:
+  scene: "Arredores do Bastião de Cinzas, Dia93 amanhecer"
+  activity: "Eron recolhe-se e dorme oito horas sem interrupção Dia92, descanso longo após intervalo suficiente desde último registrado Dia91. Café fim da tarde. Sistema apresenta primeiro relatório: esquemas históricos recuperados, viabilidade teórica temporária, referência cartográfica regional insuficiente para ligação, nenhuma amostra de origem comprovada; recomenda amostra rocha ponto de saída e posição. Thaelion oferece companhia, Aeltharion e Kharadrax consentem transporte/escolta; viagem pelo Veyra com paradas, chega arredores ao amanhecer Dia93. Fortificação de pedra escura incrustada em encosta, estrada estreita, torres/muralhas/construções exteriores avistadas. Pouso abrigado e afastado, sem incursão, confirmação de guarnição/armas, coleta de amostra, ancoragem, encontro/combate ou gasto. Teste Percepção+7 solicitado e aguardado, não rolado. Aldric destino ainda não comunicado a Eron. Horário de viagem adjudicado qualitativamente, não distância/velocidade exatas."
+  long_rest_completed: true
+  mechanical_rest_recovery: "PV e dados de vida ao máximo, espaços de magia e recursos recuperáveis de descanso longo conforme ficha; nenhum gasto novo registrado"
+  current_location: "Arredores Bastião de Cinzas, além fronteira oriental Avenhar"
+  companions: [Thaelion, Aeltharion, Kharadrax]
+  new_path_project: {stage: "relatório preliminar entregue", temporary_only: true, historical_schematics_recovered: true, anchor_reference_confirmed: false, energy_estimate: pending, material_sample_required: true, opened: false}
+  pending_check: {skill: Percepção, modifier: 7, source: player, rolled: false}
+  last_saved_turn: 2207
