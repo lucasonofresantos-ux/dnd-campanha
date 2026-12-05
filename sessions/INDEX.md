@@ -740,3 +740,5 @@
 - [2202–2203] Dia92. Caminho Bastião definido como temporário, com desativação integral após uso. SESSION_0002_FULL.md.
 
 - [2204–2205] Dia92. Aldric parte para Valenfort com dossiê e dois dragões voluntários; Eron permanece com planejamento do Bastião. SESSION_0002_FULL.md.
+
+- [2206–2207] Dia92–93. Descanso longo, relatório preliminar de Caminho e chegada aos arredores do Bastião; Percepção pendente. SESSION_0002_FULL.md.
