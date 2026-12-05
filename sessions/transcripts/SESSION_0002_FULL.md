@@ -10129,3 +10129,32 @@ Thaelion olha para a planta do Bastião.
 - **Linha de missão ativa:** Desenvolvimento do Caminho temporário para o Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Censo atualizado: 921 unidades militares operacionais. Produção reorganizada em 20 unidades diárias; preparação da ancoragem continua prioritária.
 - **Condições do jogador:** Ileso; sem condições adversas.
+
+
+## [2220] JOGADOR — 2026-12-05
+
+Continue
+
+## [2221] MESTRE — 2026-12-05
+
+### Dia 93 — Noite | Salão dos Seis Caminhos, Thûn-Khazad
+
+Thaelion estende a planta do Bastião sobre a mesa. Seu dedo percorre o corredor descendente até as três câmaras de contenção.
+
+— Filho, não podemos esquecer que a remessa de suprimentos estava prevista para amanhã. Não sabemos se conseguiram reorganizá-la depois das apreensões. E Morvathrax ainda é nossa maior preocupação.
+
+Algum tempo depois, o Sistema anuncia:
+
+— Guardião, obtivemos a primeira leitura da assinatura mineral da amostra. Ela é promissora para estabelecer uma referência espacial. Ainda precisamos confirmar a precisão da ancoragem e a estabilidade da passagem antes de autorizar a travessia. Os engenheiros trabalham simultaneamente no mecanismo de fechamento definitivo.
+
+— Enquanto isso, podemos preparar uma força de expedição na Lança, sem comprometer as guarnições permanentes. Aguardo suas ordens quanto à composição do destacamento.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos — Dia 93, noite.
+- **NPCs presentes e relação:** Thaelion e Sistema, aliados; Aeltharion e Kharadrax retornaram ao complexo.
+- **Linha de missão ativa:** Resgatar Morvathrax e possíveis outros prisioneiros do Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Primeira leitura da amostra promissora; ancoragem ainda não certificada. Efetivo militar permanece em 921 unidades. Remessa prevista para o Dia 94, sem confirmação de partida.
+- **Condições do jogador:** Ileso; nenhuma condição adversa.
