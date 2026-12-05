@@ -7853,3 +7853,14 @@ day91_ed_vhalmor_survey_assignment:
   maps_custody: Ed Harren
   survey_started: false
   last_saved_turn: 2113
+
+
+day91_ed_licenses_and_trade_discussion:
+  activity: "Eron apresenta licenças a Ed, informa depósito com sobra, necessidade de comer e demanda em Elyndor por estanho, ferro beneficiado e possível aço de qualidade. Argumenta baixa extração relativa à regeneração e capacidade histórica para 30000 habitantes e comércio. Ed confere documentos e pretende providenciar cópias e equipe; custódia temporária para conferência, cópias ainda não confirmadas. Nikka serve mais comida. Brakka propõe lotes menores, pesquisa de preços e contratos recorrentes sem inundar mercado; Gruner oferece conferir qualidade da Oficina. Sistema confirma capacidade histórica qualitativa e recomenda inventário/consulta administradores antes de volume regular; taxa atual de regeneração e extração ainda não quantificadas. Nenhuma venda, produção adicional autorizada, equipe contratada, saída, rolagem ou despesa."
+  scene: "Refeitório, Dia91"
+  survey_licenses_presented_to_ed: true
+  survey_license_copy_completed: false
+  priority_trade_goods: [estanho, ferro beneficiado, aço de qualidade sujeito a verificação]
+  trade_contract_signed: false
+  current_mine_regeneration_quantified: false
+  last_saved_turn: 2115
