@@ -736,3 +736,5 @@
 - [2198–2199] Dia92. Proposta de Caminho espacial ao Bastião; estudo de viabilidade técnica iniciado, nenhuma abertura. SESSION_0002_FULL.md.
 
 - [2200–2201] Dia92. Estudo Caminho ao Bastião priorizado; primeiro relatório estimado em duas horas. SESSION_0002_FULL.md.
+
+- [2202–2203] Dia92. Caminho Bastião definido como temporário, com desativação integral após uso. SESSION_0002_FULL.md.
