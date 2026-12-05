@@ -1700,3 +1700,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia92, manhã. Eron assume planejamento do Bastião, Aldric aceita concentrar-se em Valenfort; grupo segue ao refeitório e conclui refeição. Nenhum projeto ou incursão iniciados, teste, descanso longo ou gasto. Turnos2196–2197.
 
 - Dia92, manhã, refeitório. Eron propõe novo Caminho para Bastião. Sistema confirma viabilidade teórica condicional por matrizes e ancoragens, sem validar energia/distância exatas, inicia estudo preliminar com Saber e Oficina. Nenhuma abertura, construção, mobilização, teste ou gasto. Turnos2198–2199.
+
+- Dia92, manhã, refeitório. Eron ordena prioridade ao estudo do novo Caminho. Sistema mobiliza especialistas e estima relatório inicial em duas horas, inclui avaliação de matriz isolada na Lança, mantém produção militar. Nenhuma construção, ligação, transferência, gasto ou teste. Turnos2200–2201.
