@@ -8324,3 +8324,36 @@ Vaeltharion aproxima a cabeça de ti.
 - **Linha de missão ativa:** Segurança dos dragões e alimentação sustentável.
 - **Eventos cruciais ocorridos:** Estabelecido protocolo de caça, vigilância aérea e solicitação de reforços em emergências.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+
+## [2134] JOGADOR — 2026-12-05
+
+- sim e quanto as duas podem receber comida e tem prioridade na caça no vale, assim não correm perigo e a mãe não se afasta dos ovos, e podem se recuperar com calma, estava preocupado com isso
+
+## [2135] MESTRE — 2026-12-05
+
+Lethárien sorri, olhando na direção da nascente.
+
+— Assim faremos, Guardião. Vyranthessa receberá carne fresca nas proximidades do ninho, sem precisar deixar os três ovos desprotegidos. Nyssareth também receberá alimento enquanto estiver se recuperando. Se quiserem caçar por conta própria, terão prioridade nas áreas do Vale que liberarmos.
+
+Tharandor inclina seus galhos.
+
+— Cuidaremos para que não lhes falte alimento, respeitando o equilíbrio das populações animais.
+
+Vaeltharion aproxima a cabeça de ti, enquanto Aeltharion recolhe as asas.
+
+— Sossega, meu amigo. As duas estão melhorando. Vou transmitir pessoalmente tua decisão aos demais. Depois de tudo que sofreram, elas merecem descansar sem medo.
+
+Thaelion pousa a mão sobre teu ombro.
+
+— Fizeste bem, filho. Elas precisam de tempo, não de provar que conseguem sobreviver sozinhas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 91.
+- **NPCs presentes e relação:** Thaelion (pai), Aeltharion (irmão), Vaeltharion (amigo) e os administradores Lethárien, Tharandor e Ssyraeth (aliados).
+- **Linha de missão ativa:** Segurança, recuperação e alimentação sustentável dos dragões.
+- **Eventos cruciais ocorridos:** Vyranthessa e Nyssareth recebem prioridade de alimentação e caça autorizada dentro do Vale; Vyranthessa pode permanecer junto aos três ovos.
+- **Condições do jogador:** Alimentado, sem condições adversas.
