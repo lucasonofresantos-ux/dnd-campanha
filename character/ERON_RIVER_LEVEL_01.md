@@ -868,3 +868,6 @@ Dia96, turno2235: Eron recebe em custódia ferramenta rúnica experimental de au
 
 
 Dia96, turno2237: dados do jogador aplicados à infiltração, neutralização de três lançadores, ferramenta rúnica experimental e chave de ativação usadas com sucesso; ambas permanecem em custódia de Eron, sem consumo estabelecido. Caminho aberto, quatro Guardiões atravessaram, alarme verbal, cronômetro 0/600s. Nenhum dano, gasto de magia/poção ou alteração patrimonial. Iniciativa+7 pendente.
+
+
+Dia96, turno2239: batalha do Bastião concluída, Eron iniciativa26, ataque arco curto24/dano13; uma flecha utilizada (saldo absoluto atual pendente conciliação), HP39/39 CA17, slots2/2, nove poções comuns pessoais, nenhuma magia/poção pessoal consumida. XP+400, saldo provisório4350/6500 com base no último XP_LOG3950, auditoria histórica pendente. Ferramenta/chave permanecem consigo. Forte tomado, Caminho aberto, retirada final pendente.
