@@ -7749,3 +7749,16 @@ day90_alaric_acquisition_request_scope:
   acquisition_application_filed: false
   survey_authorized: false
   last_saved_turn: 2097
+
+
+day90_alaric_acquisition_fees_and_purpose:
+  activity: "Eron declara finalidade comércio marítimo e caça para alimentar dragões sem desequilíbrio, nega mineração e agricultura a princípio, quer subsolo para prevenir ingresso e conflitos, afirma respeito a caminhos/direitos públicos e solicita posse provisória/licença de levantamento e custos. Alaric oferece tramitação conjunta condicionada à consulta preliminar. Taxas apresentadas 50PO protocolo, 100PO pesquisa, 150PO requerimento posse, 100PO licença, total400PO; aquisição estimativa superfície 5000–12000, subsolo3000–8000, fluvial e costeiro1000–3000, total9000–23000PO, sujeito a demarcação e direitos, levantamento por conta de Eron. Tesoureiro pode avaliar pedras para pagamento definitivo. Valores de cenário adjudicados, não preço final. Conde pergunta se deseja formalizar. Nenhum protocolo, pagamento, levantamento autorizado, posse concedida, teste ou gasto."
+  scene: "Exterior da residência do conde Alaric, Dia90"
+  acquisition_admin_fee_gp: 400
+  acquisition_estimate_min_gp: 9000
+  acquisition_estimate_max_gp: 23000
+  acquisition_application_filed: false
+  possession_provisional_granted: false
+  survey_authorized: false
+  gemstones_payment_accepted_subject_to_appraisal: true
+  last_saved_turn: 2099
