@@ -7422,3 +7422,38 @@ O conde estende a mão.
 - **Eventos Cruciais Ocorridos:** Carta de apresentação entregue. Audiência concedida pessoalmente pelo conde.
 - **Condições do Jogador:** Inalteradas. 30.000 PO em pedras preciosas na Bolsa Porta-Tudo.
 
+**GitHub:** commits desta interação confirmados.
+
+## [2096] JOGADOR — 2026-12-05
+
+- o monte (o nome dele) a serra e o vale até os dois rios laterias, quero o direito sobre a superfície, subsolo, fluvial e costeiro. Bem por experiência descobri que pousar dentro de uma cidade com dragões pode não ser bem visto kkkkkkkk
+
+## [2097] MESTRE — 2026-12-05
+
+Alaric gargalha.
+
+— Imagino! Meus homens teriam envelhecido dez anos se vós tivésseis pousado diretamente no pátio!
+
+O conde volta-se para o secretário.
+
+— Monte Vhalmor, a serra adjacente e o vale delimitado pelos dois rios laterais. Anote também os quatro direitos solicitados.
+
+O secretário começa a escrever, enquanto Alaric adota uma expressão mais séria.
+
+— Trata-se de uma extensão territorial considerável, senhor River. Precisaremos verificar as concessões existentes, as divisas provinciais e a situação jurídica da faixa costeira. Não vejo impedimento imediato para receber vosso requerimento, mas ainda não posso assegurar a disponibilidade integral dessas terras.
+
+Ele continua:
+
+— Posso determinar que seja protocolado **ainda hoje**, incluindo os quatro direitos, e autorizar o levantamento após a consulta preliminar aos registros. A delimitação definitiva poderá ser apresentada posteriormente.
+
+— Dizei-me, senhor River, qual atividade econômica pretendeis desenvolver nessas propriedades? Agricultura, mineração, comércio marítimo ou todas elas?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência do conde Alaric — Dia 90.
+- **NPCs Presentes e Relação:** Alaric, receptivo; secretário, guardas, Aeltharion e Vaeltharion.
+- **Linha de Missão Ativa:** Aquisição do Monte Vhalmor, serra e vale.
+- **Eventos Cruciais Ocorridos:** Pretensão territorial apresentada ao conde. Possibilidade de protocolar o requerimento ainda hoje.
+- **Condições do Jogador:** Inalteradas. Requerimento ainda não formalizado.
+
