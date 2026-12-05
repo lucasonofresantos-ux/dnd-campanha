@@ -1722,3 +1722,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia93, anoitecer. Sistema fornece novo censo militar 921 (745 Sentinelas/52 Guardiões/64 Bastiões/32 Artilharia/28 Colossos), 64 destacados e 857 no complexo incluindo guarnições, produção média reorganizada 20/dia (0/8/6/4/2). Meta32/dia não atingida. Ensaios amostra previstos noite, nenhuma mobilização, abertura, gasto ou teste. Turnos2218–2219.
 
 - Dia93, noite. Thaelion recorda remessa prevista Dia94 (partida não confirmada) e Morvathrax. Sistema informa leitura mineral inicial promissora, precisão/estabilidade pendentes e sistema de encerramento em estudo; propõe organizar expedição preservando guarnições, aguarda ordens. Sem mobilização, abertura, gasto ou teste. Turnos2220–2221.
+
+- Dia93, noite. Sistema detalha efetivo vigente 921: 857 no complexo (697/40/60/32/28) e 64 destacados Ribeira Alta (48 Sentinelas, 12 Guardiões, 4 Bastiões). Produção 20/dia. Nenhuma mobilização, abertura, teste ou gasto. Turnos2222–2223.
