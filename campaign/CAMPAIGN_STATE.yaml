@@ -7910,3 +7910,12 @@ day91_elemental_passage_status:
   detected_interference: none
   potential_new_visitors: "Interesse relatado; número não especificado, convite ainda não autorizado."
   last_saved_turn: 2125
+
+day91_elemental_visitors_authorized:
+  scene: "Karak-Mith, Dia91"
+  activity: "Eron autoriza recepção de conterrâneos de Gharum e Thar’Gorun, reconhecendo-os como parte da população. Administradores agradecem, comprometem-se a transmitir convite e preservar Karak-Mith. Alguns possíveis visitantes interessados em estudo mineral ou conhecer outro mundo. Gruner brinca sobre diversidade do complexo. Nenhum convite transmitido ou novo ingresso confirmado ainda; número de visitantes e efetivo futuro desconhecidos. Sem gasto, teste ou deslocamento."
+  allied_elementals_current: 6
+  elemental_visitors_authorized: true
+  invitation_transmitted: false
+  new_elementals_arrived: 0
+  last_saved_turn: 2127
