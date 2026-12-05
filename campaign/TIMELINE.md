@@ -1574,3 +1574,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia90, Salmara. Eron adia decisão sobre animais até avaliar necessidades e não informa tamanho da frota. Odran aceita e brinda; Garran pergunta a Vaeltharion sobre quantidade de ovelhas em um jantar. Nenhum contrato, dado ou alteração mecânica. Turnos2070–2071.
 
 - Dia90, Salmara. Eron estima consumo de uma ovelha por dia por dragão. Garran estima 360 por ano; Odran pergunta quantos dragões conhece. Vaeltharion menciona alimentos alternativos. Nenhum número confirmado, contrato, despesa ou teste. Turnos2072–2073.
+
+- Dia90, Salmara. Eron sugere caça e pesca para aliviar consumo de rebanhos e cogita urso-coruja. Vaeltharion aceita a ideia; Garran relata perdas de animais nas encostas orientais de Vhalmor, predador não confirmado. Nenhuma partida, teste ou alteração de recursos. Turnos2074–2075.
