@@ -788,3 +788,5 @@
 - [2250–2251] Dia96 noite. Relatório da última situação conhecida dos oito dragões. SESSION_0002_FULL.md.
 
 - [2252–2253] Dia96 noite. Conversa sobre o renascimento do Vale. SESSION_0002_FULL.md.
+
+- [2254–2255] Dia96 noite. Retorno ao Salão para jantar e celebrar vitória. SESSION_0002_FULL.md.
