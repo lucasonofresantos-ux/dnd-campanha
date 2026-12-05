@@ -6922,3 +6922,40 @@ Garran olha para o dragão e pergunta:
 - **Eventos Cruciais Ocorridos:** Negociações adiadas até avaliação das necessidades do rebanho. Tamanho da frota mantido em sigilo.
 - **Condições do Jogador:** Sem alterações mecânicas.
 
+**GitHub:** commits desta interação confirmados. Lacuna anterior dos dias 80–90 ainda pendente.
+
+## [2072] JOGADOR — 2026-12-05
+
+- ele come algo perto de 1 ovelha por dia, cada um no caso
+
+## [2073] MESTRE — 2026-12-05
+
+Garran fica alguns segundos em silêncio, fazendo as contas.
+
+— Uma por dia... São trezentas e sessenta ovelhas por ano!
+
+Então percebe a última parte da tua frase.
+
+— Espera aí... **Cada um?!**
+
+Odran abaixa lentamente a caneca.
+
+— Quantos dragões, pelos deuses, tu conheces?
+
+Vaeltharion solta uma risada grave, fazendo vibrar as tábuas do cais.
+
+— Em minha defesa, também aprecio peixe, javali e, naturalmente, uma boa cerveja. Não sou tão exigente quanto pareço.
+
+Odran olha para Garran e comenta:
+
+— Esqueça os pequenos criadores. Acho que nosso amigo precisará negociar com propriedades inteiras!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran, Garran, Vaeltharion e irmão de Eron.
+- **Linha de Missão Ativa:** Aquisição territorial e relações comerciais.
+- **Eventos Cruciais Ocorridos:** Consumo estimado de uma ovelha por dia por dragão revelado aos presentes.
+- **Condições do Jogador:** Inalteradas.
+
