@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2154] JOGADOR — propõe busca aérea com segundo dragão."
-  last_saved_dm_turn: "[2155] MESTRE — Aldric concorda e oferece documentos."
+  last_saved_player_turn: "[2156] JOGADOR — solicita reforços para busca de Voss."
+  last_saved_dm_turn: "[2157] MESTRE — Aeltharion parte para buscar reforços."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8068,3 +8068,17 @@ day91_voss_aerial_search_proposal:
   carriage_description_requested_from_guard: false
   aerial_search_started: false
   last_saved_turn: 2155
+
+
+day91_voss_search_reinforcements_requested:
+  scene: "Intendência de Ribeira Alta, Dia91, tarde"
+  activity: "Eron solicita Aeltharion buscar outro irmão alado (interpretado como Vaeltharion, sugerido na interação anterior), Thaelion, Brakka e quatro integrantes adicionais não especificados. Aeltharion aceita e decola rumo ao Veyra; chegada ao Salão, aceite e composição dos quatro, retorno e transporte ainda não confirmados. Aldric manda preparar cópias autenticadas do mandado de prisão de Voss e registro da carruagem e manda oficial localizar guarda responsável. Documentos e descrição ainda não entregues. Sem partida de Eron para busca, teste, gasto ou alteração de recursos. Vínculos fraternos tratados conforme fala atual de Eron."
+  reinforcement_requested: [Vaeltharion, Thaelion, Brakka]
+  additional_reinforcements_requested: 4
+  additional_reinforcements_identity: pending
+  aeltharion_location: "Em voo rumo ao Veyra"
+  reinforcements_arrived: false
+  warrant_copy_preparation_ordered: true
+  carriage_guard_summons_ordered: true
+  aerial_search_started: false
+  last_saved_turn: 2157
