@@ -802,3 +802,5 @@
 - [2264–2265] Dia96 noite. Conversa sobre força dos construtos e celebração. SESSION_0002_FULL.md.
 
 - [2266–2267] Dia96 noite. Detectada aproximação de Aeltharion e Kharadrax ao Veyra. SESSION_0002_FULL.md.
+
+- [2268–2269] Dia96 noite. Retorno dos dois dragões confirmado. SESSION_0002_FULL.md.
