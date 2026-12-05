@@ -7900,3 +7900,13 @@ day91_gemstone_reserve_report:
   activity: "Eron concorda com cautela dos administradores e pergunta sobre pedras preciosas. Sistema apresenta balanço contábil estimado com retirada de30000PO da reserva anteriormente catalogada de134600PO e conclusão da avaliação ordenada de73 gemas, fixada narrativamente nesta cena em8600PO. Reserva catalogada no complexo113200PO, pedras pessoais5000PO, total disponível118200PO. Novas pedras em classificação não avaliadas, sem contagem atual por tipo ou peso; crédito de Vhalmor não incluído. Gharum informa extração incidental de gemas; Gruner propõe lapidação e joalheria; Thar’Gorun propõe estudar regeneração específica. Nenhuma ampliação de extração, ordem de fabricação, gasto, venda ou rolagem."
   gemstones: {previous_catalogue_gp: 134600, transferred_to_eron_gp: 30000, newly_appraised_count: 73, newly_appraised_gp: 8600, catalogue_reserve_gp: 113200, personal_gems_gp: 5000, total_available_catalogued_gp: 118200, new_unclassified_count: null, current_count_by_type: null, dedicated_regeneration_quantified: false}
   last_saved_turn: 2123
+
+day91_elemental_passage_status:
+  scene: "Karak-Mith, Dia91"
+  activity: "Eron pergunta pelos conterrâneos dos elementais e passagem planar. Gharum e Thar’Gorun relatam seis aliados bem, outros quatro trabalhando nas galerias profundas, trânsito livre, ausência de retorno da dor após correção das matrizes. Sistema informa estabilidade, sincronização normal, nenhuma interferência detectada. Gharum relata interesse de conterrâneos em conhecer Thûn-Khazad, deseja discutir convite com Eron primeiro. Nenhum novo visitante convidado ou admitido, nenhuma ordem, gasto ou rolagem. Relatos e interesse adjudicados nesta cena."
+  allied_elementals: 6
+  planar_passage_status: operational_stable
+  pain_recurrence_reported: false
+  detected_interference: none
+  potential_new_visitors: "Interesse relatado; número não especificado, convite ainda não autorizado."
+  last_saved_turn: 2125
