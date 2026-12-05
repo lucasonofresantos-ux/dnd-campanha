@@ -7651,3 +7651,12 @@ day90_salmara_territorial_law_reading:
   prior_claim_filed: false
   opposition_period_days: 30
   last_saved_turn: 2079
+
+
+day90_salmara_acquisition_scope:
+  activity: "Eron define como prioridade a aquisição dos quatro direitos: superfície, subsolo, fluvial e costeiro; estima suficiência de 30000PO, adia reconhecimento ancestral. Odran considera reserva provavelmente suficiente segundo estimativas, ressalvadas concessões e restrições; Garran recomenda protocolo conjunto para prioridade de pedido válido sobre posteriores, preservados direitos preexistentes. Odran oferece possibilidade futura de parceria comercial e brinda. Nenhum preço definitivo, protocolo, título, compromisso, gasto, entrega de pedras, teste ou alteração mecânica."
+  scene: "Porto de Salmara, Dia90"
+  acquisition_scope: [superficie, subsolo, fluvial, costeiro]
+  prior_claim_deferred: true
+  acquisition_application_filed: false
+  last_saved_turn: 2081
