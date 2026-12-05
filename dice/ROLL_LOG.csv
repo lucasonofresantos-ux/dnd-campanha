@@ -1353,3 +1353,7 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 
 2026-12-05,ERON-RIVER-ASTERION-001,day93_bastion_runes_arcana_turn2213,1,1d20+6,5,"Execução Python /tmp/eron2213/dice_roller.py; hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice0; subtotal11; Orientação3; total14 falha CD reservada",11,true
 2026-12-05,ERON-RIVER-ASTERION-001,day93_bastion_runes_guidance_turn2213,1,1d4,3,"Execução Python /tmp/eron2213/dice_roller.py; hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice0; combinado14 falha",3,true
+
+2026-12-05,ERON-RIVER-ASTERION-001,day93_bastion_runes_retry_turn2215,1,1d20+6,17,"Face natural informada pelo jogador; nova evidência observada; sucesso, CD reservada",23,true
+2026-12-05,ERON-RIVER-ASTERION-001,day93_bastion_entry_deception_turn2215,1,1d20+4,19,"Face natural informada pelo jogador; sucesso, CD reservada",23,true
+2026-12-05,ERON-RIVER-ASTERION-001,day93_bastion_plan_sleight_turn2215,1,1d20+7,18,"Face natural informada no turno2212 e reservada; aplicada agora; sucesso, CD reservada",25,true
