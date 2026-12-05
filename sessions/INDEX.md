@@ -664,3 +664,5 @@
 - [2126–2127] Dia91. Autorizada recepção de novos elementais; efetivo atual inalterado. SESSION_0002_FULL.md.
 
 - [2128–2129] Dia91. Gruner recebe atribuições industriais; Eron chega ao Vale e reencontra dragões e administradores. SESSION_0002_FULL.md.
+
+- [2130–2131] Dia91. Relatos de adaptação familiar e saúde dos dragões, três ovos estáveis, discussão de caça e pesca sustentáveis. SESSION_0002_FULL.md.
