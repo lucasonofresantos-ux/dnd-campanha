@@ -1588,3 +1588,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia90, Salmara. Eron recusa hospedagem e encomenda duas ovelhas assadas, prontas em cerca de 2h; conta de 10PO5PP informada, não paga. Aguardados Vaeltharion e irmão, sem localização deste último estabelecida. Sem rolagem ou desembolso. Turnos2084–2085.
 
 - Dia90, Salmara. Eron paga 10PO5PP; Vaeltharion retorna ~15 minutos antes do término da preparação das ovelhas, confirma família avisada e entrega bolsa de pedras avaliadas em 30000PO. Transferência interna, não conversão. Saldo monetário pendente de conciliação. Sem rolagem. Turnos2086–2087.
+
+- Dia90, Salmara. Eron guarda pedras de 30000PO na Bolsa Porta-Tudo; após 15min uma ovelha é servida e consumida por Vaeltharion, outra permanece reservada. Dragão pronto; visita ao conde Alaric pretendida ainda hoje, audiência não confirmada. Sem partida, teste ou gasto adicional. Turnos2088–2089.
