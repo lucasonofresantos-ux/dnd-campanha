@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2152] JOGADOR — aceita examinar documentação."
-  last_saved_dm_turn: "[2153] MESTRE — apresentação de documentos e pista da carruagem."
+  last_saved_player_turn: "[2154] JOGADOR — propõe busca aérea com segundo dragão."
+  last_saved_dm_turn: "[2155] MESTRE — Aldric concorda e oferece documentos."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8058,3 +8058,13 @@ day91_aldric_seized_documents_presentation:
   carriage_lead: {day: 90, time: "final da tarde", declared_destination: Valenfort, linked_to: "escritório ligado a Marius Voss", passengers_confirmed: false, actual_destination_confirmed: false}
   player_document_analysis_completed: false
   last_saved_turn: 2153
+
+
+day91_voss_aerial_search_proposal:
+  scene: "Sala reservada da intendência de Ribeira Alta, Dia91, tarde"
+  activity: "Eron esclarece que não conhece pessoalmente ninguém em Ribeira Alta, considera busca aérea por carruagem coberta saída Dia90 e prudente segundo dragão. Aldric esclarece referência à investigação, concorda, oferece cópia mandado de prisão de Voss e registro de passagem e pretende solicitar descrição ao guarda que registrou saída; sugere Vaeltharion e captura viva de Voss. Nenhuma cópia entregue, guarda ouvido, dragão convocado, partida, busca ou captura ainda. Velocidade aérea vantajosa não garante localização, identidade de ocupantes ou trajeto; sem teste/gasto."
+  proposed_second_dragon: Vaeltharion
+  arrest_warrant_copy_offered: true
+  carriage_description_requested_from_guard: false
+  aerial_search_started: false
+  last_saved_turn: 2155
