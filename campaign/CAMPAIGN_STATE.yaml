@@ -7874,3 +7874,13 @@ day91_thoradin_commercial_preparation:
   thoradin_commercial_opening_condition: "Título definitivo de Vhalmor"
   thoradin_commercial_open: false
   last_saved_turn: 2117
+
+day91_military_reallocation_and_mine_visit:
+  activity: "Eron ordena suspensão da fabricação de novas sentinelas e redirecionamento para demais unidades militares e colossos. Sistema mantém efetivo existente e manutenção, eleva prioridade de Guardiões e Bastiões, amplia programação de Artilharia Rúnica e Colossos, preservando capacidade industrial dos outros Caminhos. Eron e Gruner chegam a Karak-Mith; Thar’Gorun confirma extração abaixo da regeneração, veios estáveis e oferece relatório de estoques, produção e regeneração por minério. Gruner deseja conferir qualidade de ferro e capacidade de beneficiamento antes de elevar a extração. Nenhuma unidade adicional contabilizada, aumento de extração, gasto ou teste."
+  scene: "Karak-Mith, Dia91"
+  new_sentinel_production: suspended
+  sentinel_maintenance: maintained
+  military_production_priorities: [Guardiões, Bastiões, Artilharia Rúnica, Colossos]
+  new_units_completed: null
+  mine_regeneration_quantified: false
+  last_saved_turn: 2119
