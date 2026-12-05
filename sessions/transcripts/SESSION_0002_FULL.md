@@ -9210,3 +9210,44 @@ Aldric começa a anotar cada declaração.
 - **Linha de missão ativa:** Identificar o Regente, desmantelar sua rede e resgatar os dragões cativos.
 - **Eventos cruciais ocorridos:** Voss demonstra medo genuíno de retornar à capital e fornece novas pistas sobre uma propriedade utilizada para reuniões e sobre as cartas apreendidas.
 - **Condições do jogador:** Sem condições adversas.
+
+
+GitHub sincronizado. Cinco arquivos atualizados e verificados, incluindo o registro da rolagem.
+
+## [2180] JOGADOR — 2026-12-05
+
+- Sobre os experimentos está escolhendo palavras voss, por que oque esconde?
+
+## [2181] MESTRE — 2026-12-05
+
+Voss baixa os olhos para as mãos.
+
+— Elyndra é minha filha, Eron. Não estava apenas tentando diminuir minha responsabilidade. Estava tentando diminuir a dela.
+
+Aldric pousa a pena sobre a mesa.
+
+— Continue, Voss.
+
+— O Projeto Herança buscava extrair essência dracônica para alimentar dispositivos arcanos continuamente. Skarveth e Azhar morreram durante os experimentos. Eu recebi os relatórios, soube das mortes e, mesmo assim, autorizei a continuidade do financiamento.
+
+Brakka perde o sorriso.
+
+— E os prisioneiros? — pergunta Aldric.
+
+— Também eram utilizados nos experimentos. Queriam descobrir se um humanoide poderia suportar a essência extraída dos dragões. Eu sabia que não eram voluntários. Não conheço todos os procedimentos de Elyndra, mas autorizei a compra dos materiais e o transporte dos prisioneiros.
+
+Voss ergue lentamente a cabeça.
+
+— Há uma coisa que não consta no livro de pagamentos. Eu mantinha correspondência particular com minha filha. Algumas cartas descrevem os resultados dos experimentos. Posso dizer onde ficaram guardadas.
+
+Aldric volta a escrever, agora com o maxilar contraído.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Dun-Khazâr, sala de interrogatórios — Dia 91, noite.
+- **NPCs presentes e relação:** Aldric, Brakka, Guardiões e Marius Voss sob custódia.
+- **Linha de missão ativa:** Investigar o Projeto Herança, identificar o Regente e resgatar os dragões cativos.
+- **Eventos cruciais ocorridos:** Voss admite ter mantido o financiamento mesmo após saber das mortes e revela a existência de correspondência particular com Elyndra. Depoimento ainda sujeito à verificação.
+- **Condições do jogador:** Sem condições adversas.
