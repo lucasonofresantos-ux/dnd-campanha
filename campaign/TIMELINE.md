@@ -1754,3 +1754,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite, Vale. Eron consulta situação dos demais dragões; Aeltharion/Kharadrax em retorno, Vaeltharion/Thalmerion última notícia viagem Valenfort com Aldric, quatro presentes Vale. Sem confirmação de chegada ou nova notícia. Turnos2250–2251.
 
 - Dia96 noite, Vale. Eron e as dragonessas conversam sobre a vida renovada do Vale; resgatados desfrutam da tranquilidade. Turnos2252–2253.
+
+- Dia96 noite. Eron retorna ao refeitório para jantar e celebrar a vitória no Bastião; Nikka e Gruner o recebem. Turnos2254–2255.
