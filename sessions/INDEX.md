@@ -756,3 +756,5 @@
 - [2218–2219] Dia93. Censo militar atualizado 921, produção média reorganizada 20/dia, 64 destacadas. Estudo prioritário. SESSION_0002_FULL.md.
 
 - [2220–2221] Dia93, noite. Primeira leitura mineral promissora, ancoragem não certificada; Sistema aguarda composição de expedição. SESSION_0002_FULL.md.
+
+- [2222–2223] Dia93, noite. Relatório militar detalha distribuição 857 no complexo e 64 destacados; aguarda composição expedicionária. SESSION_0002_FULL.md.
