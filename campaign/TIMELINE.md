@@ -1668,3 +1668,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, posto de descanso. Voss contido sem resistência, alega risco de silenciamento na capital e envolvimento de pessoas de confiança de Aldric, requer conversa reservada. Intuição1d20+5 [4]+5=9, execução Python confirmada, falha; motivação incerta. Revista e interrogatório reservado pendentes. Turnos2164–2165.
 
 - Dia91, posto de descanso. Eron propõe custódia de Voss nas celas de Dun-Khazâr; Aldric concorda discretamente, destaca necessidade probatória. Brakka sugere revista e identificação dos acompanhantes, aceite de Aldric. Transferência e revista ainda pendentes. Turnos2166–2167.
+
+- Dia91, ao anoitecer, posto de descanso. Eron ordena contenção dos três acompanhantes e revista dos quatro homens/carruagem. Intuição18+5=23 e Investigação17+6=23, dados do jogador, sucessos. Voss indica fundo falso; pasta com livro de pagamentos, três cartas lacradas e lista de encontros recuperada, demais objetos registrados; provas sob autoridade de Aldric, sem saque pessoal, análise integral ou transferência. Turnos2168–2169.
