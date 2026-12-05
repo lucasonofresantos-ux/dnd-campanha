@@ -772,3 +772,5 @@
 - [2234–2235] Dia96. Prontidão312, ferramenta e chave entregues, viagem aos arredores Bastião; Percepção/Furtividade pendentes, Caminho fechado. SESSION_0002_FULL.md.
 
 - [2236–2237] Dia96 anoitecer. Sete testes jogador, três lançadores neutralizados, passagem de serviço aberta, Caminho ativado, quatro Guardiões atravessam; alarme verbal, cronômetro iniciado, iniciativa pendente. SESSION_0002_FULL.md.
+
+- [2238–2239] Dia96. Batalha Bastião concluída, dois dragões e sete reféns vivos resgatados, forte tomado, evacuação14:12; dados reais, baixas, cura e XP registrados. Caminho aberto para retirada final. SESSION_0002_FULL.md.
