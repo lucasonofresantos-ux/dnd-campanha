@@ -10727,3 +10727,110 @@ O forte está tomado. A resistência organizada terminou.
 - **Linha de missão ativa:** Resgate concluído; custódia, inspeção do forte e retirada final pendentes.
 - **Eventos cruciais ocorridos:** Dois dragões e sete reféns resgatados vivos. Forte tomado. Extração interrompida. Nove construtos incapacitados e 15 danificados. Caminho ainda operacional.
 - **Condições do jogador:** Ileso, PV39/39, espaços de magia2/2.
+
+
+## [2240] JOGADOR — 2026-12-05
+
+- sistrma faça rondas internas e verifique todos os caminhos e lugares se alguém conseguiu entrar, recolha os danificados e qualquer construtor é militar e peças que possam ter ficado conforme for fazendo, prisioneiros as selas, reféns e criaturas a tratamento e onde couber sobre vigilância, eu vou investigar este lugar e revistar todos os prisioneiros e corpos e também o bastião
+
+Investigação 20
+
+## [2241] MESTRE — 2026-12-05
+
+— Ordem recebida, Guardião. Iniciarei imediatamente a inspeção de segurança de Thûn-Khazad. Todos os detidos serão revistados antes de atravessar o Caminho.
+
+### Dia 96 — Noite | Bastião de Cinzas
+
+**Investigação: 1d20 [20] + 6 = 26 — Sucesso.**
+
+Durante aproximadamente três horas, percorres os três níveis do Bastião, acompanhado por unidades de segurança. São revistados os alojamentos, armazéns, escritórios, câmaras de contenção, detidos e corpos.
+
+## 1. Segurança de Thûn-Khazad
+
+O Sistema transmite seu relatório:
+
+| Local | Resultado da varredura |
+|---|---|
+| Salão dos Seis Caminhos | Nenhum intruso detectado |
+| Barak-Zirak — Vale | Nenhum intruso detectado |
+| Karak-Mith — Mina | Nenhum intruso detectado |
+| Khaz-Vardun — Oficina | Nenhum intruso detectado |
+| Baraz-Khaz — Saber | Nenhum intruso detectado |
+| Thoradin — Porto | Nenhum intruso detectado |
+| Dun-Khazâr — Lança | Acessos controlados |
+
+— Não encontramos sinais de ingresso não autorizado. A extremidade do Caminho permanece sob vigilância constante.
+
+Os nove construtos incapacitados e os quinze danificados são recolhidos à Oficina. As unidades de recuperação também recolhem peças e fragmentos encontrados durante as rondas no Bastião. Nenhuma unidade inteira permanece desaparecida.
+
+## 2. Detidos e resgatados
+
+Durante a revista, encontras um dos dois combatentes não localizados escondido em um depósito técnico. Ele se entrega. Do segundo, encontras indícios de passagem por uma saída secundária, mas não consegues confirmar seu paradeiro.
+
+| Custódia | Quantidade |
+|---|---:|
+| Combatentes detidos | 75 |
+| Técnicos detidos | 10 |
+| **Total nas instalações de detenção da Lança** | **85** |
+| Combatente não localizado | 1 |
+
+Os feridos recebem atendimento, e os responsáveis pelo comando são mantidos separados dos demais detidos.
+
+Os sete reféns vivos e os dois dragões continuam sob cuidados médicos e vigilância protetiva, sem serem tratados como prisioneiros. O corpo do refém morto também é recolhido para identificação.
+
+## 3. Achados da investigação
+
+### Escritório do comandante
+
+- Um livro de registros da guarnição.
+- Dois livros contábeis.
+- Onze cartas de correspondência operacional.
+- Um envelope lacrado destinado a Cassian Merrow.
+- Um mapa regional com rotas de abastecimento e locais de parada.
+- Quatro chaves das instalações.
+
+### Laboratório de extração
+
+- Três registros de procedimentos experimentais, identificados com o nome **Projeto Herança**.
+- Dois livros contendo datas de entrada, acompanhamento e condições das criaturas.
+- Um conjunto de esquemas das matrizes de extração e contenção.
+- Registros das doses e substâncias administradas aos prisioneiros.
+
+Os registros confirmam que o Bastião integrava a rede investigada, mas ainda precisam ser examinados detalhadamente.
+
+### Tesouraria e armazéns
+
+<box background="surface-secondary" radius="lg" padding={3}>
+  <caption>Moeda encontrada</caption>
+  <title size="2xl">10.520 PO</title>
+  <caption>Valor equivalente, excluindo gemas e equipamentos.</caption>
+</box>
+
+| Bem | Quantidade |
+|---|---:|
+| Moedas de ouro | 8.420 PO |
+| Moedas de platina | 210 PP |
+| Gemas não avaliadas | 15 |
+| Lançadores de arpões neutralizados | 3 |
+| Equipamentos de contenção e extração | Inventariados, avaliação pendente |
+| Armas e armaduras | Recolhidas e separadas para contagem |
+
+Toda a documentação, as moedas e as gemas são mantidas sob custódia, separadas das reservas de Thûn-Khazad. Nenhum valor foi ainda incorporado ao patrimônio pessoal.
+
+## 4. Retirada das unidades
+
+A retirada prossegue conforme as áreas são liberadas. Das 260 unidades expedicionárias que atravessaram, 236 retornaram, incluindo as danificadas. Restam 24 unidades intactas no Bastião para tua segurança durante a inspeção final.
+
+— Guardião, os detidos e os resgatados estão do nosso lado. O Caminho permanece aberto enquanto o senhor e a última força de segurança estiverem no Bastião.
+
+**Experiência:** +100 XP pela investigação e recuperação de provas distintas do resgate; total provisório de 4.450/6.500 XP.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Bastião de Cinzas — Dia 96, noite.
+- **NPCs presentes e relação:** 24 unidades de segurança aliadas; Sistema em comunicação.
+- **Linha de missão ativa:** Análise das provas, recolhimento final e encerramento do Caminho.
+- **Eventos cruciais ocorridos:** 85 detidos transferidos; dois dragões e sete reféns em tratamento; nove construtos incapacitados e quinze danificados recuperados. Um combatente ainda não localizado. Documentos, 10.520 PO equivalentes e 15 gemas encontrados.
+- **Condições do jogador:** PV39/39, espaços de magia2/2, ileso.
