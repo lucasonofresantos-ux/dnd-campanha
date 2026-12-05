@@ -9944,3 +9944,42 @@ Não percebes sinais de que tenhas sido descoberto. Permaneces protegido pela ro
 - **Linha de missão ativa:** Reconhecimento e desenvolvimento do Caminho temporário.
 - **Eventos cruciais ocorridos:** Amostra de rocha coletada, referências locais registradas, passagem de serviço e indícios de instalações internas identificados.
 - **Condições do jogador:** Sem condições adversas; nenhum sinal de detecção.
+
+
+GitHub sincronizado. Seis commits confirmados, incluindo as rolagens e a atualização do inventário.
+
+## [2212] JOGADOR — 2026-12-05
+
+Vou avaliar as runas
+Role com orientação e se der vou tentar me misturar com o pessoal do bastião para avaliar por dentro e sair e se der pegar uma cópia do mapa das instalações
+Prestidigitacao 18
+
+## [2213] MESTRE — 2026-12-05
+
+Aproximas-te o suficiente para examinar as inscrições e conjuras Orientação enquanto permaneces protegido pela rocha.
+
+**Teste de Arcanismo com Orientação:**
+
+- `1d20+6` → [5] + 6 = **11**
+- `1d4` → [3]
+- **Resultado: 14 — Falha.**
+
+Reconheces alguns símbolos associados à proteção e à autenticação, mas a composição completa é desconhecida. Não consegues determinar se a matriz apenas controla a abertura da porta ou se também possui algum mecanismo de alarme.
+
+Observando os trabalhadores, percebes que eles entram pela passagem de serviço em pequenos grupos. Um guarda confere as marcas de identificação que trazem consigo. Há funcionários que retornam ao exterior para buscar novas cargas.
+
+Existe uma oportunidade de tentar misturar-te ao próximo grupo, mas não tens uma identificação e ainda não sabes o que a matriz rúnica verifica.
+
+**Faça um teste de Enganação (+4)** se pretendes passar pelo guarda como trabalhador.
+
+A Prestidigitação 18 que informaste fica reservada para a tentativa de obter o mapa, caso consigas chegar até ele.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Terraço lateral do Bastião de Cinzas — Dia 93, manhã.
+- **NPCs presentes e relação:** Trabalhadores e guarda da passagem; Thaelion e os dragões permanecem nas proximidades.
+- **Linha de missão ativa:** Reconhecimento interno e obtenção de uma planta das instalações.
+- **Eventos cruciais ocorridos:** Análise rúnica inconclusiva. Identificado controle de acesso dos trabalhadores; entrada e tentativa de obter o mapa ainda pendentes.
+- **Condições do jogador:** Sem condições adversas; nenhum sinal de detecção.
