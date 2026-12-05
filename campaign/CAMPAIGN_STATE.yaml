@@ -8600,3 +8600,9 @@ day96_valley_renewed_life:
   scene: "Barak-Zirak, Dia96 noite"
   activity: "Eron comenta sobre a vida renovada e beleza do Vale. Nyssareth e Vyranthessa concordam; Seryndor aprecia a liberdade e Morvathrax repousa. Três ovos permanecem com Vyranthessa. Sem teste, gasto, XP ou mudança de paradeiro."
   last_saved_turn: 2253
+
+
+day96_victory_dinner:
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia96 noite"
+  activity: "Eron despede-se dos dragões e retorna ao Salão para jantar e comemorar. Nikka indica lugar à mesa; Gruner oferece cerveja e propõe brinde aos resgatados. Descanso longo não iniciado, sem teste, dano ou gasto registrado."
+  last_saved_turn: 2255
