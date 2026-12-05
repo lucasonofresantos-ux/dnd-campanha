@@ -9798,3 +9798,48 @@ Com os preparativos concluídos, os dois dragões partem pelo Veyra levando Aldr
 - **Linha de missão ativa:** Investigações independentes em Valenfort e preparação do resgate no Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Aldric parte para Valenfort com o dossiê autenticado; os originais permanecem no Salão. Operação do Bastião sob responsabilidade de Eron, sem incursão iniciada.
 - **Condições do jogador:** Alimentado; sem condições adversas registradas.
+
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2206] JOGADOR — 2026-12-05
+
+- Eu vou aproveitar para dormir e quando acordar vamos tomar um café e vou para o bastião para avaliar o local
+
+## [2207] MESTRE — 2026-12-05
+
+Depois de uma noite inteira em atividade, recolhes-te aos teus aposentos. O sono transcorre sem interrupções e, no fim da tarde do Dia 92, acordas após oito horas de repouso.
+
+<badge color="success">Descanso longo concluído</badge> Pontos de vida, Dados de Vida e recursos recuperáveis restaurados.
+
+No refeitório, enquanto tomas café, o Sistema apresenta o relatório preliminar prometido.
+
+— Guardião, recuperamos os esquemas históricos de ancoragens. A criação de um Caminho temporário é viável em princípio. Os mapas permitem delimitar a região do destino, mas ainda não oferecem uma referência espacial suficientemente precisa para estabelecer a ligação. Também não encontramos material cuja procedência do Bastião esteja comprovada.
+
+— Recomendo trazer uma amostra de rocha do ponto escolhido para a saída e registrar sua posição. Isso permitirá prosseguir com os estudos de ressonância sem abrir a passagem.
+
+Thaelion oferece-se para acompanhar-te. Aeltharion aceita levar-te, e Kharadrax, consultado antes da partida, concorda em acompanhá-los.
+
+Após o café, partis pelo Veyra, com os mapas de abastecimento. A viagem exige várias horas, com paradas para repouso dos dragões.
+
+## Dia 93 — Amanhecer, arredores do Bastião de Cinzas
+
+Entre as cristas montanhosas, finalmente avistais uma fortificação de pedra escura, parcialmente incrustada na encosta. Uma estrada estreita serpenteia pela montanha até o portão principal. Há torres, muralhas e algumas construções exteriores.
+
+Aeltharion pousa num local abrigado, suficientemente distante da fortificação para permitir a aproximação a pé. Kharadrax permanece próximo.
+
+Thaelion estuda a paisagem.
+
+— Encontramos o lugar, filho. Agora precisamos descobrir o que realmente existe lá dentro, sem anunciar nossa chegada.
+
+**Faça um teste de Percepção (+7)** para avaliar a fortificação, os movimentos da guarnição e as defesas visíveis a partir daqui.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Arredores do Bastião de Cinzas, além da fronteira oriental de Avenhar — Dia 93, amanhecer.
+- **NPCs presentes e relação:** Thaelion, Aeltharion e Kharadrax, aliados.
+- **Linha de missão ativa:** Reconhecimento do Bastião e identificação de um ponto de ancoragem.
+- **Eventos cruciais ocorridos:** Descanso longo e café concluídos; relatório preliminar do Sistema recebido. Bastião localizado externamente; levantamento detalhado pendente.
+- **Condições do jogador:** Descansado, alimentado e com recursos recuperados.
