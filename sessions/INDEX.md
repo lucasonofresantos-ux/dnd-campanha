@@ -618,3 +618,5 @@
 - [2080–2081] Dia90, Salmara. Eron define quatro direitos como escopo de aquisição, adia questão ancestral; Odran estima viabilidade condicional e Garran recomenda protocolo conjunto. SESSION_0002_FULL.md.
 
 - [2082–2083] Dia90, Salmara. Brinde à parceria e oferta de hospedagem e espaço para mapas. SESSION_0002_FULL.md.
+
+- [2084–2085] Dia90, Salmara. Hospedagem recusada; duas ovelhas encomendadas, conta de 10PO5PP pendente. SESSION_0002_FULL.md.
