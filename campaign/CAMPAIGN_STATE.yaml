@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2184] JOGADOR — ordena vigilância e partida com aliados."
-  last_saved_dm_turn: "[2185] MESTRE — acordo e retorno a Ribeira Alta."
+  last_saved_player_turn: "[2186] JOGADOR — revista residência, Investigação17."
+  last_saved_dm_turn: "[2187] MESTRE — revista concluída e provas apreendidas."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8253,3 +8253,15 @@ day91_financial_search_departure:
   voss_reinforced_guard: true
   current_location: "Ribeira Alta, praça da intendência"
   last_saved_turn: 2185
+
+
+day91_voss_residence_search:
+  scene: "Residência de Marius Voss, Ribeira Alta, Dia91 noite"
+  activity: "Eron e aliados executam mandado e revista integral por cerca de 50 minutos, funcionários sem resistência, Thaelion verifica acessos e piso superior. Investigação natural17+6=23 sucesso, dado jogador. Local indicado confirmado e cofre aberto por chave/Âmbar. Encontradas 19 cartas privadas, 2 livros contábeis, 14 recibos, 3 mapas, 8750 PO, 340 PP, 9 gemas não avaliadas; esconderijo adicional sob tábua com três cópias de ordens de transporte, uma indica remessa prevista Dia94 ao Bastião de Cinzas. Aldric recolhe documentos como prova, Guardiões registram dinheiro/gemas sob conferência de direitos de terceiros, não creditados ao espólio. Brakka pretende cruzar dados com depósito. Cartas ainda não examinadas, informação da remessa não comprovada. Sem prisioneiros ou instalações encontrados, sem combate, gasto ou alteração de saldo."
+  residential_search_complete: true
+  investigation_roll: {expression: "1d20+6", face: 17, total: 23, source: player, success: true}
+  evidence_seized: {private_letters: 19, ledgers: 2, receipts: 14, maps: 3, transport_orders: 3, custody: Aldric}
+  assets_under_review: {gp: 8750, pp: 340, gp_equivalent: 12150, gems_unappraised: 9, incorporated_into_loot: false}
+  shipment_lead: {destination: "Bastião de Cinzas", scheduled_day: 94, verified: false}
+  current_location: "Residência de Marius Voss, Ribeira Alta"
+  last_saved_turn: 2187
