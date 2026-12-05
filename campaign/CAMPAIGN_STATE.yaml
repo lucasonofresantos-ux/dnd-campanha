@@ -8660,3 +8660,9 @@ day96_dragon_celebration_assessment:
   scene: "Salão dos Seis Caminhos, junto ao refeitório, Dia96 noite"
   activity: "Eron relata estado debilitado e desconfiança dos resgatados, reafirma liberdade e convida aliados a comer e beber, pergunta opinião sobre operação. Aeltharion pretende conversar com resgatados amanhã; ambos avaliam positivamente resgate, reconhecendo visibilidade externa limitada. Kharadrax bebe cerveja e brinca com colossos. Carne servida, consumo exato não aferido. Sem teste, nova informação operacional confirmada ou descanso longo."
   last_saved_turn: 2273
+
+
+day96_dragon_celebration_sentinels:
+  scene: "Salão dos Seis Caminhos, junto ao refeitório, Dia96 noite"
+  activity: "Eron pergunta se dragões viram as expressões da guarnição quando sentinelas surgiram. Kharadrax esclarece distância e visibilidade limitada; Aeltharion e Gruner brincam sobre o efeito surpresa. Celebração prossegue. Sem nova ação militar, teste ou descanso longo."
+  last_saved_turn: 2275
