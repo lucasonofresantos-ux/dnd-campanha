@@ -1598,3 +1598,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia90, residência de Alaric. Eron apresenta carta e assunto aquisição/parceria, aguarda com dragões. Após ~20min conde concede audiência no exterior acompanhado de secretário e quatro guardas; pergunta quais propriedades deseja. Sem protocolo, ingresso, gasto ou teste. Turnos2094–2095.
 
 - Dia90, audiência com Alaric. Eron declara interesse em Vhalmor, serra e vale até dois rios, com quatro direitos; secretário anota, conde oferece protocolo no Dia90 e levantamento condicionado à consulta. Pergunta atividade econômica. Sem protocolo efetivo, título, teste ou gasto. Turnos2096–2097.
+
+- Dia90, audiência com Alaric. Eron informa finalidade comercial marítima, caça e proteção do subsolo, respeito aos direitos públicos. Alaric apresenta taxas iniciais 400PO, estimativa de aquisição 9000–23000PO sujeita à demarcação e pesquisa, e tramitação conjunta para posse e levantamento condicionada à consulta; admite pedras após avaliação. Nenhuma formalização, pagamento ou teste. Turnos2098–2099.
