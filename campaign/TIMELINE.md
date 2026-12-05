@@ -1568,3 +1568,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 
 - **Lacuna de sincronização:** registros intermediários entre o último turno íntegro [2065] (Dia80) e a cena recuperada no Dia90 não estão disponíveis integralmente; eventos, ficha e recursos desse intervalo exigem conciliação. Não foram reconstruídos como transcrição literal.
 - Dia90 — Porto de Salmara, Maré Alta, Reino de Elyndor. Eron negocia fornecimento de estanho e ferro beneficiado (aço sujeito a verificação) com Odran Marés. Estimativas de animais em 15/60 dias apresentadas; Odran pergunta finalidade e transporte. Garran Velmont presente, além do irmão de Eron e Vaeltharion. Nenhum contrato, preço, transferência de mercadoria, gasto ou teste. Turnos de arquivo [2066–2067].
+
+- Dia90, Salmara. Eron menciona consumo de animais por amigos alados e algumas embarcações. Odran sugere apresentar criadores Dia91 e fornecimento mensal pago em metais; pergunta porte da frota. Sem acordo, despesa, transferência ou dado. Turnos2068–2069.
