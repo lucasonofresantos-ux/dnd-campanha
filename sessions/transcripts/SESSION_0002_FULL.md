@@ -9004,3 +9004,48 @@ Voss observa o Lorde-Protetor.
 - **Linha de missão ativa:** Identificar o Regente e seus agentes em Valenfort.
 - **Eventos cruciais ocorridos:** Revistas concluídas; documentos ocultos recuperados e preservados como provas a examinar.
 - **Condições do jogador:** Sem condições adversas.
+
+GitHub sincronizado. Cinco commits confirmados, incluindo os registros das duas rolagens.
+
+## [2170] JOGADOR — 2026-12-05
+
+- E oque me interessa também são os caçadores de dragões e quantos dragões ainda vivos vocês tem, quantos grupos caçando existem e onde estão e os dragões tem mais alguns capturados?
+
+## [2171] MESTRE — 2026-12-05
+
+O semblante de Voss muda quando mencionas os dragões. Vaeltharion abaixa a cabeça, acompanhando cada palavra.
+
+— Eu financiava as expedições, Eron. Não recebia relatórios de todos os dias. Posso dizer-te o que constava nos últimos registros que recebi.
+
+**Equipes de caça conhecidas por Voss:**
+
+| Região | Alvo | Efetivo registrado | Última mobilização |
+|---|---|---|---|
+| Montanhas do Norte | Dragão de prata | 18 homens e 3 lançadores | Dia 86 |
+| Floresta do Sudeste | Dragão verde | 24 homens e 4 lançadores | Dia 87 |
+
+— Ambas dispunham de conjuradores e equipamento rúnico. Não recebi confirmação de novas capturas por essas duas equipes. Também havia a expedição das ravinas ocidentais, mas imagino que saibas mais sobre o destino daqueles homens do que eu.
+
+Aeltharion permanece em silêncio, encarando-o.
+
+— E os cativos? — pergunta Aldric.
+
+— Morvathrax, um dragão negro jovem, estava vivo no **Bastião de Cinzas**, uma fortificação montanhosa além da fronteira oriental de Avenhar, a aproximadamente 380 quilômetros do Solar de Freixo Negro. O último relatório de sobrevivência que conheço tem cerca de dez dias. Há outras duas câmaras grandes naquele complexo, mas não posso afirmar se estão ocupadas.
+
+Voss respira fundo.
+
+— Se procuras outros dragões vivos, o Bastião é o primeiro lugar que eu investigaria. Os registros de transporte que encontraste anteriormente devem ajudar a localizar a fortificação.
+
+Vaeltharion olha para ti.
+
+— Eron, precisamos verificar isso.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Posto de descanso da estrada de Valenfort — Dia 91, ao anoitecer.
+- **NPCs presentes e relação:** Aldric, Thaelion, Brakka, dois dragões aliados, quatro Guardiões e os quatro detidos.
+- **Linha de missão ativa:** Investigação do Regente e resgate de dragões capturados.
+- **Eventos cruciais ocorridos:** Voss relata duas equipes de caça com situação atual desconhecida e confirma o último registro conhecido de Morvathrax vivo no Bastião de Cinzas. Duas outras câmaras têm ocupação desconhecida.
+- **Condições do jogador:** Sem condições adversas.
