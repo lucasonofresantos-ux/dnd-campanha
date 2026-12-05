@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2178] JOGADOR — exige depoimento integral, Intuição18."
-  last_saved_dm_turn: "[2179] MESTRE — Voss fornece pistas adicionais."
+  last_saved_player_turn: "[2180] JOGADOR — questiona omissões sobre experimentos."
+  last_saved_dm_turn: "[2181] MESTRE — Voss admite ciência e aponta correspondência."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8223,3 +8223,13 @@ day91_voss_cooperation_under_release_threat:
   voss_testimony_verified: false
   insight_roll: {expression: "1d20+5", face: 18, total: 23, source: player, success: true}
   last_saved_turn: 2179
+
+
+day91_voss_admits_knowing_experiments:
+  scene: "Dun-Khazâr, sala de interrogatórios, Dia91 noite"
+  recovered_context_not_literal: "Contexto histórico recuperado: Projeto Herança procurava extração de essência dracônica para energia contínua, reprodução de tecnologia arcana e acesso a estruturas protegidas por credenciais hereditárias; Skarveth e Azhar morreram em experimentos, Morvathrax transferido vivo ao Bastião, seis reféns humanoides sofreram cárcere e experimentação. Não é transcrição literal da lacuna histórica."
+  activity: "Questionado sobre escolha de palavras, Voss admite tentar proteger a filha Elyndra, declara que soube da morte de Skarveth e Azhar e autorizou continuidade do financiamento, conhecia caráter involuntário dos prisioneiros e autorizou materiais/transporte. Alega objetivo experimental de avaliar tolerância humanoide à essência dracônica, desconhecimento de todos os procedimentos e existência de correspondência particular com Elyndra que descreve resultados; localização ainda não revelada. Declarações não corroboradas. Aldric registra; sem teste, gasto ou deslocamento."
+  voss_admitted_prior_knowledge_of_deaths: true
+  voss_admitted_involuntary_prisoners: true
+  private_correspondence_lead: "Cartas particulares Voss-Elyndra, localização pendente, existência não verificada"
+  last_saved_turn: 2181
