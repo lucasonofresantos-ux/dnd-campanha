@@ -9983,3 +9983,56 @@ A Prestidigitação 18 que informaste fica reservada para a tentativa de obter o
 - **Linha de missão ativa:** Reconhecimento interno e obtenção de uma planta das instalações.
 - **Eventos cruciais ocorridos:** Análise rúnica inconclusiva. Identificado controle de acesso dos trabalhadores; entrada e tentativa de obter o mapa ainda pendentes.
 - **Condições do jogador:** Sem condições adversas; nenhum sinal de detecção.
+
+
+GitHub sincronizado. Cinco commits confirmados.
+
+## [2214] JOGADOR — 2026-12-05
+
+Enganação 19 
+Para as runas 17
+
+## [2215] MESTRE — 2026-12-05
+
+Ao observar a passagem de outro grupo de trabalhadores, consegues ver as runas em funcionamento. Isso fornece a informação que faltava na primeira análise.
+
+| Teste | Rolagem | Total | Resultado |
+|---|---|---:|---|
+| Arcanismo | 1d20 [17] + 6 | 23 | Sucesso |
+| Enganação | 1d20 [19] + 4 | 23 | Sucesso |
+| Prestidigitação | 1d20 [18] + 7 | 25 | Sucesso |
+
+Dados informados pelo jogador. A Prestidigitação é a rolagem reservada anteriormente.
+
+Descobres que a matriz da porta reconhece o selo rúnico utilizado pelo responsável de cada grupo de trabalhadores, mantendo a passagem aberta durante a travessia. Não parece identificar individualmente todos os que atravessam.
+
+Consegues misturar-te a um grupo encarregado de descarregar suprimentos. O guarda aceita tua presença e permite a passagem.
+
+## Interior do Bastião
+
+Durante a movimentação das cargas, observas:
+
+- Um pátio central de distribuição.
+- Alojamentos, armazéns e uma oficina de manutenção de armas.
+- Um corredor descendente, escavado na montanha, protegido por dois guardas.
+- Uma sala administrativa próxima ao armazém, onde estão alguns documentos de carga.
+
+Entre os papéis da sala administrativa, encontras uma cópia da planta logística da fortificação. Aproveitas a movimentação dos funcionários para recolhê-la discretamente.
+
+A planta apresenta **três níveis**, incluindo o piso superior, um nível subterrâneo de armazenamento e um nível inferior com três câmaras de contenção. Não informa se estão ocupadas nem detalha todas as defesas.
+
+Misturando-te novamente aos trabalhadores que retornam ao exterior, consegues sair pela passagem de serviço e regressar ao ponto de observação onde Thaelion te espera.
+
+— Conseguiste alguma coisa, filho?
+
+Nenhum alarme foi ouvido durante tua entrada ou saída.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Ponto de observação nos arredores do Bastião de Cinzas — Dia 93, manhã.
+- **NPCs presentes e relação:** Thaelion, Aeltharion e Kharadrax, aliados.
+- **Linha de missão ativa:** Reconhecimento e planejamento do resgate no Bastião.
+- **Eventos cruciais ocorridos:** Infiltração e retirada bem-sucedidas; funcionamento básico das runas identificado; cópia da planta logística obtida. Três câmaras de contenção identificadas documentalmente, ocupação desconhecida.
+- **Condições do jogador:** Ileso; sem alarme observado.
