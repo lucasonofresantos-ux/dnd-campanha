@@ -1750,3 +1750,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite, Vale. Eron acolhe sem prestação exigida, somente regras e administradores; Morvathrax e Seryndor aceitam, Lethárien oferece futura escolha de moradas. Sem cura adicional, rolagem ou gasto. Turnos2246–2247.
 
 - Dia96 noite, Vale. Eron reafirma liberdade; Nyssareth e Vyranthessa corroboram, Morvathrax e Seryndor iniciam repouso. Sem nova cura, teste ou gasto. Turnos2248–2249.
+
+- Dia96 noite, Vale. Eron consulta situação dos demais dragões; Aeltharion/Kharadrax em retorno, Vaeltharion/Thalmerion última notícia viagem Valenfort com Aldric, quatro presentes Vale. Sem confirmação de chegada ou nova notícia. Turnos2250–2251.
