@@ -724,3 +724,5 @@
 - [2186–2187] Dia91. Investigação23; residência de Voss revistada, provas e moeda apreendidas sob conferência. Remessa Dia94 indicada. SESSION_0002_FULL.md.
 
 - [2188–2189] Dia91. Investigação22; depósito Balança Dourada revistado, moedas, gemas, evidência e oito caixas de equipamento apreendidas. SESSION_0002_FULL.md.
+
+- [2190–2191] Dia92. Investigação25; entreposto oriental revistado, bens e mapa de remessa Dia94 apreendidos; falta escritório Valenfort. SESSION_0002_FULL.md.
