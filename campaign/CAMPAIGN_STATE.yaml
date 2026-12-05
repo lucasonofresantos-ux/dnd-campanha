@@ -72,7 +72,7 @@ character:
     bright_light_ft: 30
     additional_dim_light_ft: 30
   underground_sleep:
-    last_long_rest_finished: "Dia92 fim da tarde — Salão dos Seis Caminhos"
+    last_long_rest_finished: "Dia94 06h00 — Salão dos Seis Caminhos"
     sleep_started: "Dia23 após 19h29"
     sleep_finished: "Dia24 04h00"
     new_long_rest_benefits: true
@@ -8440,3 +8440,14 @@ day93_military_distribution_report:
   activity: "Eron solicita relatório de unidades militares. Sistema detalha censo vigente, sem produção nova aferida: 921 totais, 64 destacados (48 Sentinelas, 12 Guardiões, 4 Bastiões), 857 no complexo (697 Sentinelas, 40 Guardiões, 60 Bastiões, 32 Artilharia, 28 Colossos), incluindo guarnições e escolta. Distribuição calculada do destacamento Dia90 e quatro Guardiões adicionais. Produção 20/dia, meta32 não atingida. Thaelion ressalta evacuação dos prisioneiros. Composição expedicionária ainda aguardada; sem nova mobilização, abertura, rolagem, gasto ou alteração mecânica."
   military_distribution: {onsite: {sentinels: 697, fortress_guardians: 40, runic_bastions: 60, runic_artillery: 32, military_engineering_colossi: 28, total: 857}, detached: {sentinels: 48, fortress_guardians: 12, runic_bastions: 4, total: 64}, total: 921}
   last_saved_turn: 2223
+
+
+day93_94_expedition_preparation_rest_and_engineering:
+  scene: "Salão dos Seis Caminhos, noite Dia93 e Dia94 06h00"
+  activity: "Eron ordena organização militar, Guardiões proteção do Caminho, Colossos abertura de portas, refeição e sono. Sistema organiza preparação 272 unidades de todas as categorias sem remover guarnições permanentes, 12 Guardiões em cada extremidade planejada, nenhuma travessia autorizada. Jantar e sono8h sem interrupção, no Dia94 06h café e descanso longo concluído (intervalo suficiente desde Dia92 fim da tarde); recursos recuperáveis restaurados. Sistema informa ensaio experimental local responde à assinatura mineral, projeto terraço externo30x18m, abertura dimensionada em projeto para Colossos e evacuação de grandes criaturas, matriz independente com fechamento Lança, componentes encerramento preparados, precisão de destino e estabilidade sob carga não certificadas; não houve abertura ou ancoragem remota. Especialistas prepararam ferramenta rúnica experimental com base em observações de Eron, alarme não excluído, exame no local necessário. Ed copia licença e organiza equipe separada do Veyra; vistoria preliminar proximidades Thoradin, planeja apoio e limites naturais, nenhum trecho sistemático concluído, prazo120 dias mantido. Progresso NPC e estudos são adjudicação atual, sem nova rolagem do jogador, nova contagem militar, gasto monetário, combate, ingresso no Bastião, título definitivo de Vhalmor ou informação nova de Aldric."
+  expedition_preparation: {sentinels: 200, fortress_guardians: 24, runic_bastions: 24, runic_artillery: 12, military_engineering_colossi: 12, total: 272, guardians_home_side: 12, guardians_bastion_side: 12, status: "em preparação na Lança", deployed: false}
+  new_path_project: {stage: "ensaio experimental local responde à amostra; validação de alinhamento e estabilidade pendentes", temporary_only: true, closure_components_prepared: true, anchored: false, opened: false}
+  rune_tool: {stage: "experimental", prepared: true, tested_on_target: false, alarm_risk_unknown: true}
+  vhalmor_survey: {ed_team_separate: true, license_copied: true, preliminary_site_visit: true, systematic_perimeter_measured: false, legal_deadline_days: 120, definitive_title: false}
+  long_rest_completed: true
+  last_saved_turn: 2225
