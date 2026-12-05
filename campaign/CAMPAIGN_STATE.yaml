@@ -8612,3 +8612,9 @@ day96_victory_toast:
   scene: "Refeitório do Salão dos Seis Caminhos, Dia96 noite"
   activity: "Eron celebra mais uma vitória contra os inimigos; Gruner brinda aos resgatados e construtos, Nikka serve jantar. Sem teste, gasto ou descanso longo iniciado."
   last_saved_turn: 2257
+
+
+day96_victory_dinner_surprise:
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia96 noite"
+  activity: "Eron comemora o efeito surpresa do assalto; Gruner e Nikka brincam sobre a engenharia anã. Sem teste, gasto ou descanso longo iniciado."
+  last_saved_turn: 2259
