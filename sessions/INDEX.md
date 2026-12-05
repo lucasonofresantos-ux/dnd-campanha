@@ -808,3 +808,5 @@
 - [2270–2271] Dia96 noite. Aeltharion e Kharadrax juntam-se à celebração. SESSION_0002_FULL.md.
 
 - [2272–2273] Dia96 noite. Avaliação da operação pelos aliados alados durante celebração. SESSION_0002_FULL.md.
+
+- [2274–2275] Dia96 noite. Brincadeiras sobre as sentinelas na celebração. SESSION_0002_FULL.md.
