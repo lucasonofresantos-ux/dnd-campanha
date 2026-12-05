@@ -7612,3 +7612,11 @@ day90_salmara_trade_deferred:
   fleet_size_disclosed: false
   trade_contract_signed: false
   last_saved_turn: 2071
+
+
+day90_salmara_dragon_food_estimate:
+  activity: "Eron informa consumo aproximado de uma ovelha ao dia por indivíduo. Garran estima grosseiramente 360 por ano; Odran pergunta quantos dragões Eron conhece. Vaeltharion menciona peixe, javali e cerveja. Nenhum número de dragões revelado, contrato, compra, teste ou alteração de recursos. Consumo informado pelo jogador é estimativa, não obrigação mecânica."
+  scene: "Porto de Salmara, Dia90"
+  approximate_sheep_per_dragon_per_day: 1
+  dragon_count_disclosed: false
+  last_saved_turn: 2073
