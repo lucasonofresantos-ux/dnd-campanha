@@ -1642,3 +1642,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, Barak-Zirak. Eron e aliados discutem vantagens defensivas da cadeia montanhosa, acessos selados/camuflados, vigilância aérea e sigilo; hipótese sem ameaça concreta ou nova ordem. Turnos2138–2139.
 
 - Dia91, Barak-Zirak. Eron considera próxima aquisição territorial após Thoradin/Vhalmor, inclinado ao Vale; Thaelion e Lethárien apoiam preservação e Vaeltharion oferece reconhecimento. Nenhum novo procedimento, deslocamento, gasto ou teste. Turnos2140–2141.
+
+- Dia91, Barak-Zirak. Eron reafirma prioridade do título de Vhalmor e autoriza projeto de transporte aquático de Ssyraeth até Thoradin, preservando acessos externos. Ssyraeth aceita e oferece apoio à pesca; protocolo de segurança e exploração abaixo da renovação reafirmados, capacidade não aferida. Sem transporte concluído, viagem, gasto ou teste. Turnos2142–2143.
