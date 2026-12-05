@@ -10158,3 +10158,45 @@ Algum tempo depois, o Sistema anuncia:
 - **Linha de missão ativa:** Resgatar Morvathrax e possíveis outros prisioneiros do Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Primeira leitura da amostra promissora; ancoragem ainda não certificada. Efetivo militar permanece em 921 unidades. Remessa prevista para o Dia 94, sem confirmação de partida.
 - **Condições do jogador:** Ileso; nenhuma condição adversa.
+
+
+## [2222] JOGADOR — 2026-12-05
+
+- Sim e o relatório das unidades como esta
+
+## [2223] MESTRE — 2026-12-05
+
+— Certamente, Guardião. Eis o relatório consolidado das unidades militares, incluindo os destacamentos externos.
+
+### Efetivo militar — Dia 93, noite
+
+| Unidade | Total | No complexo | Destacadas | Produção diária |
+|---|---:|---:|---:|---:|
+| Sentinelas | 745 | 697 | 48 | Suspensa |
+| Guardiões da Fortaleza | 52 | 40 | 12 | 8 |
+| Bastiões Rúnicos | 64 | 60 | 4 | 6 |
+| Artilharia Rúnica | 32 | 32 | 0 | 4 |
+| Colossos de Engenharia Militar | 28 | 28 | 0 | 2 |
+| **Total** | **921** | **857** | **64** | **20** |
+
+— As 64 unidades destacadas encontram-se na região de Ribeira Alta. As 857 restantes incluem as guarnições permanentes e a sua escolta pessoal.
+
+— Desde a reorganização da produção, estamos concentrando a fabricação nas unidades mais pesadas. A meta de 32 unidades por dia ainda não foi alcançada.
+
+Thaelion observa o relatório.
+
+— Temos bastante força, filho. Mas precisamos considerar a retirada dos prisioneiros, principalmente se encontrarmos Morvathrax ferido.
+
+O Sistema acrescenta:
+
+— Guardião, aguardo a definição do efetivo expedicionário. Posso organizar as unidades na Lança enquanto concluímos os ensaios do Caminho.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos — Dia 93, noite.
+- **NPCs presentes e relação:** Thaelion e Sistema, aliados.
+- **Linha de missão ativa:** Preparação do resgate no Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Efetivo militar detalhado; 857 unidades no complexo e 64 destacadas, sem nova mobilização.
+- **Condições do jogador:** Ileso.
