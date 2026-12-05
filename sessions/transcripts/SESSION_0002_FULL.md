@@ -11404,3 +11404,36 @@ Gruner acaricia a barba, orgulhoso.
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** Celebração e conversa sobre a surpresa da guarnição inimiga.
 - **Condições do jogador:** Ileso, jantando. Descanso longo ainda não iniciado.
+
+
+## [2276] JOGADOR — 2026-12-05
+
+- Até eu fiquei com pena, tavam mais perdido que cigarro na boca de banguela kkkkkkkk
+
+## [2277] MESTRE — 2026-12-05
+
+Gruner explode numa gargalhada, chegando a bater os pés no chão.
+
+— Por Moradin, essa foi boa!
+
+Kharadrax inclina a cabeça.
+
+— Eron, essas expressões dos humanos são tão estranhas... Mas acho que entendi!
+
+Aeltharion solta uma risada e continua comendo. Nikka, também rindo, olha para os dois dragões e depois para Gruner.
+
+— Quatro marmanjos, dois deles com escamas, e nenhum sabe se comportar à mesa!
+
+Gruner ergue a caneca.
+
+— Então estamos todos em excelente companhia!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos, junto ao refeitório — Dia 96, noite.
+- **NPCs presentes e relação:** Aeltharion, Kharadrax, Gruner e Nikka.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** A celebração prossegue em clima descontraído.
+- **Condições do jogador:** Ileso, jantando. Descanso longo ainda não iniciado.
