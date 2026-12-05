@@ -8910,3 +8910,36 @@ Voss olha de relance para os três acompanhantes da carruagem. Aldric permanece 
 - **Linha de missão ativa:** Interrogar Marius Voss e identificar o Regente.
 - **Eventos cruciais ocorridos:** Voss contido sem resistência; afirma temer ser silenciado e solicita conversa reservada.
 - **Condições do jogador:** Sem condições adversas.
+
+GitHub sincronizado. Cinco commits confirmados, incluindo a rolagem.
+
+## [2166] JOGADOR — 2026-12-05
+
+- Acho que o lugar mais seguro para ele ainda é nas minhas selas...
+- Aldric acho que vamos ter muito trabalho para limpar isso
+
+## [2167] MESTRE — 2026-12-05
+
+Aldric concorda discretamente, evitando mencionar a localização de tuas celas diante dos acompanhantes de Voss.
+
+— Creio que sim. Sob tua proteção, e com a custódia formalmente autorizada por mim, teremos condições de interrogá-lo sem que a notícia de seu paradeiro circule pela capital.
+
+Ele observa o prisioneiro e suspira.
+
+— Três detenções em Ribeira Alta e agora Voss. Ainda assim, tenho a impressão de que estamos apenas começando. Se houver membros do Alto Conselho envolvidos, precisaremos de provas incontestáveis.
+
+Brakka aproxima-se.
+
+— Antes de irmos, sugiro revistarmos a carruagem, o prisioneiro e identificarmos esses três sujeitos. Seria uma pena deixarmos alguma prova para trás.
+
+Aldric concorda com a sugestão.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Posto de descanso da estrada de Valenfort — Dia 91, próximo ao anoitecer.
+- **NPCs presentes e relação:** Aldric, Thaelion, Brakka, Vaeltharion, Aeltharion e quatro Guardiões; Voss sob custódia.
+- **Linha de missão ativa:** Interrogatório de Voss e investigação da rede na capital.
+- **Eventos cruciais ocorridos:** Aldric aceita a proposta de custódia protegida nas celas de Dun-Khazâr; revista e transferência ainda pendentes.
+- **Condições do jogador:** Sem condições adversas.
