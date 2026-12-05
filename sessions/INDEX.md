@@ -628,3 +628,5 @@
 - [2090–2091] Dia90. Aeltharion retorna, come ovelha; Eron e dois dragões aproximam-se a pé da residência de Alaric após pouso a 1km, guarnição solicita identificação. SESSION_0002_FULL.md.
 
 - [2092–2093] Dia90. Eron identifica grupo, declara paz e pede audiência; oficial solicita carta e assunto. SESSION_0002_FULL.md.
+
+- [2094–2095] Dia90. Carta de apresentação entregue; conde Alaric concede audiência no exterior e pergunta propriedades de interesse. SESSION_0002_FULL.md.
