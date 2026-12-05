@@ -690,3 +690,5 @@
 - [2152–2153] Dia91. Aldric apresenta documentação apreendida e pista de carruagem relacionada a Voss; Aeltharion permanece na praça. SESSION_0002_FULL.md.
 
 - [2154–2155] Dia91. Proposta de busca aérea por Voss e documentação oferecida por Aldric. SESSION_0002_FULL.md.
+
+- [2156–2157] Dia91. Aeltharion parte para buscar Vaeltharion, Thaelion, Brakka e quatro reforços solicitados; Aldric prepara documentação. SESSION_0002_FULL.md.
