@@ -6959,3 +6959,36 @@ Odran olha para Garran e comenta:
 - **Eventos Cruciais Ocorridos:** Consumo estimado de uma ovelha por dia por dragão revelado aos presentes.
 - **Condições do Jogador:** Inalteradas.
 
+**GitHub:** commits confirmados. Lacuna histórica dos dias 80–90 ainda pendente.
+
+## [2074] JOGADOR — 2026-12-05
+
+- então... Dava para colocar vocês para caçar e pescar, eu também preciso caçar alguma coisa quem sabe um urso coruja... Isso aliviaria muito os rebanhos e não acabaria com o estoque de ovelhas de um reino
+
+## [2075] MESTRE — 2026-12-05
+
+Vaeltharion inclina a cabeça, interessado.
+
+— Uma caçada? Finalmente! Já estava começando a pensar que minha função era transportar-te entre reuniões de negócios e beber cerveja enquanto negocias terras.
+
+Odran ri, enquanto Garran se manifesta:
+
+— Urso-coruja? Há relatos de criadores que perderam animais nas florestas das encostas orientais do Monte Vhalmor. Não sei se era um urso-coruja, mas as carcaças foram encontradas bastante mutiladas.
+
+Vaeltharion volta-se para ti.
+
+— Podemos alternar entre pesca marítima e caça. O oceano oferece uma quantidade considerável de alimento. E, francamente, meu amigo, seria agradável caçarmos juntos sem precisarmos resgatar alguém ou perseguir assassinos.
+
+Odran ergue a caneca novamente.
+
+— Porra, Eron, agora entendo por que queres comprar uma montanha inteira!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran, Garran, Vaeltharion e irmão de Eron.
+- **Linha de Missão Ativa:** Aquisição territorial e relações comerciais.
+- **Eventos Cruciais Ocorridos:** Proposta de complementar a alimentação dos dragões com caça e pesca. Relatos não confirmados de predadores nas encostas de Vhalmor.
+- **Condições do Jogador:** Inalteradas.
+
