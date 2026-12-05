@@ -1770,3 +1770,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite. Sistema detecta Aeltharion e Kharadrax em aproximação ao acesso do Veyra durante jantar de Eron. Turnos2266–2267.
 
 - Dia96 noite. Aeltharion e Kharadrax retornam ao complexo pelo Veyra; acesso novamente selado. Turnos2268–2269.
+
+- Dia96 noite. Aeltharion e Kharadrax aceitam convite e juntam-se à celebração no Salão. Dois barris trazidos das reservas. Turnos2270–2271.
