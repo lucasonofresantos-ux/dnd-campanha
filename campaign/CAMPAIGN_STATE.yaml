@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2168] JOGADOR — contenção, revista e dois dados."
-  last_saved_dm_turn: "[2169] MESTRE — documentos ocultos recuperados."
+  last_saved_player_turn: "[2170] JOGADOR — interroga Voss sobre caçadores e cativos."
+  last_saved_dm_turn: "[2171] MESTRE — Voss relata equipes e Morvathrax."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8158,3 +8158,15 @@ day91_voss_carriage_search_and_evidence:
   evidence_documents: ["livro menor de pagamentos", "três cartas lacradas", "lista de encontros em Valenfort", "contratos escolta", "documento de viagem"]
   rolls: [{skill: "Intuição", expression: "1d20+5", face: 18, total: 23, source: player, success: true}, {skill: "Investigação", expression: "1d20+6", face: 17, total: 23, source: player, success: true}]
   last_saved_turn: 2169
+
+
+day91_voss_dragon_hunters_testimony:
+  scene: "Posto de descanso da estrada de Valenfort, Dia91 ao anoitecer"
+  recovered_context_not_literal: "Busca de contexto histórico recupera equipes: prateado Montanhas do Norte (~180km relatados, referência exata não recuperada) 18 homens/3 lançadores Dia86; verde Floresta do Sudeste (~240km, referência não recuperada) 24 homens/4 lançadores Dia87, ambas conjuradores/equipamento rúnico, capturas sem confirmação à época. Ravinas ocidentais neutralizada por Eron: 13 inimigos, 5 mortos, 5 rendidos, 3 paralisados, sem fugitivos; Morvathrax negro jovem, último relatório vivo cerca de9 dias antes de Dia90, Bastião de Cinzas além fronteira oriental de Avenhar a ~380km do Solar de Freixo Negro, outras duas câmaras grandes ocupação desconhecida; mapas/rotas de transporte anteriores. Não é transcrição literal dos Dias80–90."
+  activity: "Eron pergunta a Voss sobre caçadores, equipes, lugares e dragões ainda vivos capturados. Voss alega financiar expedições e não receber atualizações diárias; relata duas equipes conforme registros históricos e expedição das ravinas, sem confirmar capturas recentes ou estado atual de equipes. Relata Morvathrax vivo no último relatório de cerca de10 dias atrás, Bastião de Cinzas a ~380km de Freixo Negro além fronteira oriental, duas câmaras de ocupação desconhecida. Recomenda investigar fortificação e consultar registros de transporte existentes. Vaeltharion manifesta urgência. Declarações não verificadas independentemente; quantidade de cativos vivos atual, situação das equipes e ocupação permanecem desconhecidas. Nenhum novo desaparecimento, resgate, partida, interrogatório reservado, gasto ou teste."
+  dragon_hunter_report: {northern_mountains: {target: "prata", men: 18, launchers: 3, mobilized_day: 86, current_status: unknown}, southeastern_forest: {target: "verde", men: 24, launchers: 4, mobilized_day: 87, current_status: unknown}}
+  morvathrax: {species_description: "dragão negro jovem", last_known_alive_report_age_days_approx: 10, site: "Bastião de Cinzas", location: "Além da fronteira oriental de Avenhar, aproximadamente 380km do Solar de Freixo Negro", current_status: unknown}
+  other_large_chambers: 2
+  other_large_chambers_occupancy: unknown
+  current_live_captive_count: unknown
+  last_saved_turn: 2171
