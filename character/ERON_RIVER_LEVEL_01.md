@@ -865,3 +865,6 @@ Dia96, turno2233: dois dias de preparação com alimentação e repouso, descans
 
 
 Dia96, turno2235: Eron recebe em custódia ferramenta rúnica experimental de autenticação do Bastião e chave de ativação vinculada à matriz temporária da Lança, ambas elementos específicos do cenário. Chave verificada localmente, transmissão remota não testada; nenhum uso, valor ou peso aferido. Nenhum gasto ou alteração mecânica. Percepção+7 e Furtividade+9 pendentes.
+
+
+Dia96, turno2237: dados do jogador aplicados à infiltração, neutralização de três lançadores, ferramenta rúnica experimental e chave de ativação usadas com sucesso; ambas permanecem em custódia de Eron, sem consumo estabelecido. Caminho aberto, quatro Guardiões atravessaram, alarme verbal, cronômetro 0/600s. Nenhum dano, gasto de magia/poção ou alteração patrimonial. Iniciativa+7 pendente.
