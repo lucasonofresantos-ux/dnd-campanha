@@ -8741,3 +8741,49 @@ Aldric, enquanto isso, manda preparar as cópias autenticadas do mandado de pris
 - **Linha de missão ativa:** Busca e captura de Marius Voss.
 - **Eventos cruciais ocorridos:** Solicitados Vaeltharion, Thaelion, Brakka e quatro integrantes adicionais para a operação; Aeltharion partiu para buscá-los.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2158] JOGADOR — 2026-12-05
+
+- Vamos ver isso e esperar eles chegarem, se alguém sabe quem é este regente e quem da capital está envolvido é ele
+
+## [2159] MESTRE — 2026-12-05
+
+Aldric concorda, com uma expressão séria.
+
+— Também acredito nisso. Voss financiava as operações e transmitia ordens. E não me esqueci daquela investigação sobre a coroa partida que o Alto Conselho encerrou, nem dos dois investigadores que desapareceram. Se ele conhece a identidade do Regente, precisamos ouvi-lo antes que alguém o silencie.
+
+O guarda chega pouco depois e descreve o veículo que registrou ontem.
+
+**Descrição da carruagem:**
+
+- Madeira escura e cobertura de lona cinzenta;
+- Dois cavalos castanhos;
+- Roda traseira esquerda de madeira mais clara que as demais;
+- Nenhum brasão visível;
+- Destino declarado: Valenfort.
+
+— Não consegui ver os passageiros, senhor. O cocheiro apresentou a autorização e seguiu viagem.
+
+Aldric entrega-te as cópias autenticadas do mandado de prisão e do registro de passagem.
+
+Mais tarde, o bater de asas anuncia o retorno de Aeltharion e Vaeltharion. Os dois pousam nos arredores da cidade, trazendo Thaelion, Brakka e quatro Guardiões da Fortaleza.
+
+Thaelion aproxima-se de ti.
+
+— Então, filho, temos alguém para encontrar?
+
+Brakka sorri.
+
+— Espero que esse desgraçado tenha escolhido uma carruagem confortável. Porque a viagem de volta provavelmente não será.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Ribeira Alta — Dia 91, final da tarde.
+- **NPCs presentes e relação:** Aldric, Thaelion, Brakka, Aeltharion, Vaeltharion e quatro Guardiões da Fortaleza.
+- **Linha de missão ativa:** Localizar e capturar Marius Voss vivo para investigar o Regente e seus contatos na capital.
+- **Eventos cruciais ocorridos:** Obtida descrição da carruagem, cópias autenticadas dos documentos e chegada dos reforços.
+- **Condições do jogador:** Alimentado, sem condições adversas.
