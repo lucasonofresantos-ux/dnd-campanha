@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2158] JOGADOR — aguarda reforços e discute Regente."
-  last_saved_dm_turn: "[2159] MESTRE — descrição, documentos e chegada dos reforços."
+  last_saved_player_turn: "[2160] JOGADOR — parte com Aldric, Percepção16."
+  last_saved_dm_turn: "[2161] MESTRE — localização da carruagem compatível."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8096,3 +8096,15 @@ day91_voss_search_party_ready:
   aerial_search_started: false
   regent_identity_confirmed: false
   last_saved_turn: 2159
+
+
+day91_voss_search_carriage_sighting:
+  scene: "Estrada de Valenfort, em voo, Dia91 próximo ao anoitecer"
+  activity: "Eron convida Aldric e ordena partida. Aldric aceita, delega continuidade local à coordenação de Iria e grupo parte distribuído entre Aeltharion e Vaeltharion. Jogador informa face natural Percepção16; ficha +7, total23, sucesso, CD reservada; dado do jogador, não executado em Python. Busca localiza carruagem parada junto a posto de descanso, madeira escura, lona cinza, dois cavalos castanhos e roda traseira esquerda mais clara; três pessoas visíveis fora, um junto cavalos, dois junto carruagem. Ocupantes, identidade de Voss e reação à presença dos dragões desconhecidos. Grupo permanece no ar e distância, sem abordagem, desembarque, combate, gasto ou mudança mecânica. Avistamento e tempo qualitativo adjudicados."
+  search_party: [Eron, Aldric, Aeltharion, Vaeltharion, Thaelion, Brakka, quatro Guardiões da Fortaleza]
+  aerial_search_started: true
+  carriage_matching_description_located: true
+  visible_people_count: 3
+  voss_identity_confirmed: false
+  perception_roll: {expression: "1d20+7", face: 16, total: 23, source: player, success: true}
+  last_saved_turn: 2161
