@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2180] JOGADOR — questiona omissões sobre experimentos."
-  last_saved_dm_turn: "[2181] MESTRE — Voss admite ciência e aponta correspondência."
+  last_saved_player_turn: "[2182] JOGADOR — pede localização de cartas, cofres e senhas."
+  last_saved_dm_turn: "[2183] MESTRE — Voss entrega informações financeiras."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8233,3 +8233,14 @@ day91_voss_admits_knowing_experiments:
   voss_admitted_involuntary_prisoners: true
   private_correspondence_lead: "Cartas particulares Voss-Elyndra, localização pendente, existência não verificada"
   last_saved_turn: 2181
+
+
+day91_voss_financial_leads:
+  scene: "Dun-Khazâr, sala de interrogatórios, Dia91 noite"
+  recovered_context_not_literal: "Voss ligado à Casa Mercantil Balança Dourada, três propriedades comerciais sem identificação individual recuperada. Solar de Freixo Negro já teve três cofres examinados e bens apreendidos, distintos das novas pistas declaradas. Não é transcrição literal."
+  activity: "Eron pede cartas, localização dos cofres e senhas para interromper financiamento. Voss escreve endereços e instruções e entrega a Aldric: residência particular Ribeira Alta escritório atrás do retrato da esposa, correspondência, chave no escritório, palavra Âmbar; depósito comercial Ribeira Alta cofre de ferro 7–3–9–2; escritório Valenfort cofre rúnico Balança; entreposto Balança Dourada estrada oriental 4–8–1–6. Três estabelecimentos comerciais e residência, todos leads novos declarados, não conferidos. Voss alega saldo desconhecido, parte transferida ao Bastião e fundos do Regente inacessíveis. Aldric manifesta possibilidade de apreensão legal de bens criminosos e preservação contábil, distinguir terceiros; não emite mandado nem ordem de missão nesta cena. Nenhum cofre aberto, patrimônio, gasto, teste ou deslocamento."
+  private_letters_location_claim: "Residência particular em Ribeira Alta, compartimento atrás do retrato da esposa no escritório"
+  financial_leads_verified: false
+  written_leads_custody: Aldric
+  seizure_executed: false
+  last_saved_turn: 2183
