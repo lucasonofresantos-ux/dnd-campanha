@@ -794,3 +794,5 @@
 - [2256–2257] Dia96 noite. Brinde à vitória e jantar servido. SESSION_0002_FULL.md.
 
 - [2258–2259] Dia96 noite. Conversa sobre ataque surpresa durante jantar. SESSION_0002_FULL.md.
+
+- [2260–2261] Dia96 noite. Brincadeiras durante celebração familiar. SESSION_0002_FULL.md.
