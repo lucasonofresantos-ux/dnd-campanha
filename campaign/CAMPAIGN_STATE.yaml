@@ -7668,3 +7668,14 @@ day90_salmara_toast_and_lodging_offer:
   lodging_offered: true
   lodging_accepted: false
   last_saved_turn: 2083
+
+
+day90_salmara_food_order_and_bill:
+  activity: "Eron recusa hospedagem, pede duas ovelhas assadas, uma para amigo e outra reservada ao irmão quando retornar, solicita conta. Odran encomenda, prazo estimado 2h; Garran informa 4PO dois barris, 5PP jarra e rodadas, 6PO duas ovelhas; total 10PO5PP pendente, sem pagamento nesta interação. Consulta documental cortesia. Irmão aguardado conforme fala do jogador; localização e partida não especificadas. Vaeltharion em viagem. Valores adjudicados; não inferir saldo de caixa atual."
+  scene: "Porto de Salmara, Dia90"
+  bill_due_gp: 10.5
+  bill_paid: false
+  sheep_ordered: 2
+  sheep_delivered: false
+  lodging_accepted: false
+  last_saved_turn: 2085
