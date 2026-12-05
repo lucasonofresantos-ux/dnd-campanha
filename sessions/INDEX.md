@@ -704,3 +704,5 @@
 - [2166–2167] Dia91. Aldric concorda com proposta de custódia protegida de Voss; revista e transferência pendentes. SESSION_0002_FULL.md.
 
 - [2168–2169] Dia91. Contenção e revistas; Intuição23 e Investigação23, recuperação de documentos ocultos de Voss. SESSION_0002_FULL.md.
+
+- [2170–2171] Dia91. Voss relata equipes de caça e último registro conhecido de Morvathrax vivo no Bastião de Cinzas. SESSION_0002_FULL.md.
