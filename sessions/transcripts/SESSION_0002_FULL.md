@@ -7742,3 +7742,44 @@ Pouco depois, os construtores servem carne assada, pão fresco, queijo, frutas e
 - **Eventos Cruciais Ocorridos:** Ed encontra-se no Saber. Resultado da operação conduzida por Aldric ainda não confirmado.
 - **Condições do Jogador:** Descansado e com refeição servida.
 
+**GitHub:** commits confirmados.
+
+## [2110] JOGADOR — 2026-12-05
+
+- Por favor se o Ed puder vir agradeço e os meus pais também
+
+## [2111] MESTRE — 2026-12-05
+
+— Enviando os convites, Guardião — responde o Sistema.
+
+Poucos minutos depois, Nikka chega ao refeitório acompanhada de Gruner, Thaelion e Brakka. Tua mãe aproxima-se e te abraça.
+
+— Finalmente voltou! Espero que tenha se alimentado direito nesses últimos dias.
+
+Gruner observa os dois dragões.
+
+— Conhecendo esse rapaz, deve ter encontrado outra montanha para comprar.
+
+Brakka gargalha.
+
+— Desde que tenha um bom mercado por perto, não vejo problema!
+
+Ed chega logo depois, carregando seu inseparável tubo de mapas. Senta-se à mesa e aceita uma caneca de cerveja.
+
+— Bom te ver, Eron. Tenho a impressão de que estás prestes a me arranjar mais trabalho...
+
+Thaelion sorri.
+
+— Pela expressão dos nossos amigos alados, diria que ele encontrou alguma coisa interessante.
+
+Todos voltam a atenção para ti.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos — Dia 91.
+- **NPCs Presentes e Relação:** Nikka, Gruner, Thaelion, Brakka, Ed, Vaeltharion e Aeltharion.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad e levantamento de Vhalmor.
+- **Eventos Cruciais Ocorridos:** Reunião familiar e encontro com Ed.
+- **Condições do Jogador:** Descansado, sem alterações mecânicas.
+
