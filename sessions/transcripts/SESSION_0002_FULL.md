@@ -9758,3 +9758,43 @@ Thaelion concorda.
 - **Linha de missão ativa:** Projeto de ligação espacial temporária ao Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Determinado que a passagem seja desativada por completo após a operação. Requisitos de segurança incorporados ao estudo; viabilidade ainda em avaliação.
 - **Condições do jogador:** Alimentado; sem condições adversas registradas.
+
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2204] JOGADOR — 2026-12-05
+
+- Exato
+- Aldric peça se alguma dos nossos amigos alados pode te dar uma carona na capital e tu cuida de lá, a gente cuida do bastião e assim não podem acusar Avenhar de nada
+
+## [2205] MESTRE — 2026-12-05
+
+Aldric concorda.
+
+— Assim faremos. Eu assumo a investigação na capital e realizarei as prisões sob a autoridade de Avenhar. A operação no Bastião não será conduzida em meu nome, embora isso não impeça que alguém tente nos acusar posteriormente.
+
+Ele reúne as cópias autenticadas do dossiê, deixando os documentos originais sob custódia no Salão.
+
+Ao consultar os dragões, Vaeltharion aceita transportá-lo até Valenfort, e Thalmerion oferece-se para acompanhá-los durante o trajeto. Aeltharion permanece contigo.
+
+— Investigarei Merrow, a Balança Dourada e a antiga casa de registros — diz Aldric, despedindo-se. — Se encontrar informações sobre os prisioneiros ou as defesas do Bastião, farei com que cheguem a ti.
+
+Brakka aperta-lhe a mão.
+
+— E não te esqueças dos livros e dos cofres!
+
+Aldric sorri.
+
+— Não me esquecerei, Brakka.
+
+Com os preparativos concluídos, os dois dragões partem pelo Veyra levando Aldric em direção à capital. O acesso exterior é novamente selado. Enquanto isso, o Sistema prossegue com o estudo do Caminho temporário.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos — Dia 92, manhã.
+- **NPCs presentes e relação:** Brakka, Thaelion, Aeltharion e Sistema; Aldric, Vaeltharion e Thalmerion em viagem.
+- **Linha de missão ativa:** Investigações independentes em Valenfort e preparação do resgate no Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Aldric parte para Valenfort com o dossiê autenticado; os originais permanecem no Salão. Operação do Bastião sob responsabilidade de Eron, sem incursão iniciada.
+- **Condições do jogador:** Alimentado; sem condições adversas registradas.
