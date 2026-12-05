@@ -7913,3 +7913,57 @@ Brakka ergue a caneca.
 - **Eventos Cruciais Ocorridos:** Organização da capacidade produtiva iniciada. Abertura comercial condicionada ao título definitivo.
 - **Condições do Jogador:** Descansado e alimentado.
 
+
+**GitHub:** diretrizes comerciais e industriais registradas com commits confirmados.
+
+## [2118] JOGADOR — 2026-12-05
+
+- Finalmente&#x20;
+- Sistema no momento mude a produção de sentinelas para as outras unidades militares, por favor, temos muitas sentinelas mas poucas das outras, e vamos precisar delas e de colossos também
+- Pai vamos ver a mina como está
+
+## [2119] MESTRE — 2026-12-05
+
+**Sistema:**
+
+— Ordem recebida, Guardião. Suspenderei a fabricação de novas sentinelas, mantendo as unidades existentes plenamente operacionais e suas linhas de manutenção disponíveis. A capacidade de fabricação será redirecionada.
+
+| Unidade | Diretriz de produção |
+|---|---|
+| Sentinelas | Fabricação suspensa |
+| Guardiões | Prioridade elevada |
+| Bastiões | Prioridade elevada |
+| Artilharia rúnica | Produção ampliada |
+| Colossos | Ampliação da produção |
+
+— Preservarei a capacidade industrial necessária aos demais Caminhos.
+
+Gruner termina sua cerveja e se levanta.
+
+— Vamos, filho. Quero ver a qualidade do ferro que estamos tirando e conversar com os elementais. Se conseguirmos manter a pureza do minério entre os lotes, produzir aço de qualidade será relativamente simples.
+
+## Karak-Mith — Caminho da Mina
+
+Ao chegarem, vocês encontram os construtores transportando minério pelas galerias. O som ritmado dos mecanismos de beneficiamento ecoa pelas paredes, entre veios metálicos e cristais naturais.
+
+Thar’Gorun aproxima-se de vocês.
+
+— Guardião. Gruner. A extração permanece abaixo da capacidade de regeneração da mina. Os veios estão estáveis e não observamos sinais de esgotamento.
+
+Gruner observa as estruturas de beneficiamento.
+
+— Filho, antes de aumentarmos a extração, quero descobrir quanto conseguimos produzir somente com o minério que já estamos retirando. Não adianta extrair mais se o gargalo estiver nos fornos.
+
+Thar’Gorun indica as galerias e os depósitos.
+
+— Podemos apresentar os estoques, a produção atual e a capacidade de regeneração de cada minério.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Karak-Mith, complexo Thûn-Khazad.
+- **NPCs presentes e relação:** Gruner, pai adotivo; elementais da terra, aliados e administradores da mina.
+- **Linha de missão ativa:** Preparação industrial, expansão militar e futura abertura comercial de Thoradin.
+- **Eventos cruciais ocorridos:** Redirecionamento da produção militar e visita à mina.
+- **Condições do jogador:** Alimentado, sem novas condições adversas.
