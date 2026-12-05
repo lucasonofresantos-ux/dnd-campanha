@@ -8830,3 +8830,43 @@ Os dois dragões permanecem no ar, mantendo distância do posto de descanso.
 - **Linha de missão ativa:** Localizar e capturar Marius Voss.
 - **Eventos cruciais ocorridos:** Carruagem compatível com a descrição localizada; identidade dos passageiros ainda não confirmada.
 - **Condições do jogador:** Sem condições adversas.
+
+GitHub sincronizado. Cinco commits confirmados, incluindo o registro da rolagem.
+
+## [2162] JOGADOR — 2026-12-05
+
+- Não vejo sinal de caçadores ou algo que possa ferir os dragões, então vamos abordar eles, um pousa na frente e outro atrás pai Thaelion fique nos fundos do posto de descanso com dois para caso tentem fugir pelos fundos, vamos deixar o Aldric abordar, vamos lá
+
+## [2163] MESTRE — 2026-12-05
+
+Aeltharion pousa na estrada à frente da carruagem, enquanto Vaeltharion envolve a retaguarda com sua presença imponente. Thaelion posiciona-se nos fundos do posto de descanso com dois Guardiões. Brakka e os outros dois permanecem próximos de Aldric.
+
+Os cavalos relincham assustados. O cocheiro tenta acalmá-los, enquanto os outros dois homens recuam, mantendo as mãos visíveis.
+
+Aldric avança com o mandado.
+
+— Sou Aldric de Montfort, Lorde-Protetor de Avenhar. Ninguém precisa se ferir. Quero que os ocupantes da carruagem saiam, um de cada vez, com as mãos visíveis.
+
+Por alguns instantes, ninguém responde. Então a lona se afasta e um homem de roupas nobres, com expressão abatida, aparece na abertura.
+
+Aldric reconhece-o imediatamente.
+
+— Marius Voss. Estás sob prisão por ordem do Lorde-Protetor.
+
+Voss olha para Aldric, para os dragões e para os Guardiões.
+
+— Então encontraste-me. Muito bem. Não vou resistir.
+
+Ele desce da carruagem lentamente, mantendo as mãos erguidas. Os dois Guardiões próximos de Aldric avançam para colocá-lo sob custódia.
+
+— Mas precisamos conversar, Aldric. Há coisas que não sabes.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Posto de descanso da estrada de Valenfort — Dia 91, próximo ao anoitecer.
+- **NPCs presentes e relação:** Aldric, Thaelion, Brakka, Aeltharion, Vaeltharion, quatro Guardiões, Marius Voss e três acompanhantes não identificados.
+- **Linha de missão ativa:** Prisão de Marius Voss e investigação do Regente.
+- **Eventos cruciais ocorridos:** Carruagem interceptada; Aldric identificou Voss, que declarou não oferecer resistência.
+- **Condições do jogador:** Sem condições adversas.
