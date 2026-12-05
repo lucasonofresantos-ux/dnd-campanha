@@ -11146,3 +11146,32 @@ A discussão arranca gargalhadas das mesas próximas.
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** Celebração e conversa sobre o ataque surpresa.
 - **Condições do jogador:** Ileso. Descanso longo ainda não iniciado.
+
+
+## [2260] JOGADOR — 2026-12-05
+
+- Eles ainda não entenderam oque aconteceu kkkkkkkkk
+
+## [2261] MESTRE — 2026-12-05
+
+Gruner enxuga os olhos de tanto rir.
+
+— Imagino o comandante tentando escrever o relatório: «Fomos atacados por um exército anão. Não havia anões no exército. Não sabemos de onde vieram e muito menos para onde foram!»
+
+Nikka dá uma cotovelada de leve no marido.
+
+— Deixa o menino comer, Gruner!
+
+O velho anão toma outro gole, ainda sorrindo.
+
+— Mas falando sério, filho, conseguir libertar todos aqueles prisioneiros vivos em menos de dez minutos... Estou orgulhoso de ti.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 96, noite.
+- **NPCs presentes e relação:** Gruner, Nikka e famílias residentes.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** Continuação da celebração familiar.
+- **Condições do jogador:** Ileso. Descanso longo ainda não iniciado.
