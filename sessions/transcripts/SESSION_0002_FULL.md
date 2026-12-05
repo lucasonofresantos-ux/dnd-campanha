@@ -7509,3 +7509,49 @@ Alaric acrescenta:
 - **Eventos Cruciais Ocorridos:** Taxas administrativas de 400 PO apresentadas. Aquisição estimada entre 9.000 e 23.000 PO.
 - **Condições do Jogador:** Inalteradas. Nenhum pagamento realizado nesta negociação.
 
+**GitHub:** proposta, valores e transcrição registrados com commits confirmados.
+
+## [2100] JOGADOR — 2026-12-05
+
+- sim por favor e aqui 25k em pedras preciosas deve cobrir com folga
+
+## [2101] MESTRE — 2026-12-05
+
+Alaric observa as pedras preciosas que lhe apresentas e ergue as sobrancelhas.
+
+— Vejo que não viestes apenas discutir possibilidades, senhor River.
+
+O conde ordena que seu tesoureiro seja chamado e que o secretário prepare o requerimento formal. Após a conferência e avaliação das pedras, o tesoureiro confirma o valor de **25.000 PO** e emite um recibo oficial em teu nome.
+
+<card gap={2}>
+  <caption>TESOURARIA PROVINCIAL DE MARÉ ALTA</caption>
+  <title size="lg">Recibo de depósito aquisitivo</title>
+  **Titular:** Eron River
+
+  **Data:** Dia 90
+  <divider/>
+  | Descrição | Valor |
+  |---|---:|
+  | Pedras preciosas recebidas | 25.000 PO |
+  | Taxas administrativas quitadas | −400 PO |
+  | Crédito para aquisição | **24.600 PO** |
+  <divider/>
+  <badge color="success">Depósito confirmado</badge>
+  <caption>O crédito excedente será restituído após a liquidação definitiva do processo.</caption>
+</card>
+
+Alaric entrega-te o recibo e a cópia do requerimento protocolado, abrangendo superfície, subsolo, direitos fluviais e costeiros do Monte Vhalmor, da serra e do vale entre os dois rios.
+
+— A partir deste momento, vosso requerimento possui prioridade sobre solicitações posteriores concorrentes, respeitados os direitos preexistentes. Ordenarei imediatamente a pesquisa dos registros para decidir sobre a posse provisória e a licença de levantamento.
+
+— Creio que poderemos ter uma resposta preliminar amanhã, senhor River.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência do conde Alaric — Dia 90.
+- **NPCs Presentes e Relação:** Alaric, secretário, tesoureiro, guardas, Aeltharion e Vaeltharion.
+- **Linha de Missão Ativa:** Aquisição territorial de Vhalmor.
+- **Eventos Cruciais Ocorridos:** Requerimento protocolado e taxas quitadas. Posse provisória e licença de levantamento em análise.
+- **Condições do Jogador:** 5.000 PO em pedras preciosas na Bolsa Porta-Tudo e crédito de 24.600 PO na tesouraria provincial.
+
