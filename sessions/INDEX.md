@@ -662,3 +662,5 @@
 - [2124–2125] Dia91. Bem-estar dos elementais e funcionamento da passagem confirmados; possível visita de conterrâneos ainda não autorizada. SESSION_0002_FULL.md.
 
 - [2126–2127] Dia91. Autorizada recepção de novos elementais; efetivo atual inalterado. SESSION_0002_FULL.md.
+
+- [2128–2129] Dia91. Gruner recebe atribuições industriais; Eron chega ao Vale e reencontra dragões e administradores. SESSION_0002_FULL.md.
