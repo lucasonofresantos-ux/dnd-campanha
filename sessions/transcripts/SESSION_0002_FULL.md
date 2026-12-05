@@ -11208,3 +11208,36 @@ O interesse do ferreiro é evidente. Nikka revira os olhos.
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** Jantar e celebração; Gruner pergunta pelo desempenho dos colossos.
 - **Condições do jogador:** Ileso, alimentando-se. Descanso longo ainda não iniciado.
+
+
+## [2264] JOGADOR — 2026-12-05
+
+- Com este mesmo destacamento da de tomar qualquer cidade ou fortaleza, os colossos poderiam destruir as muralhas facilmente, o engraçado foi gente que quando passou o choque perceber que já estavam rendidos teve um que ficou paralisado kkkkkkkkkk
+
+## [2265] MESTRE — 2026-12-05
+
+Gruner bate a mão na mesa, gargalhando.
+
+— Hahahaha! O coitado deve ter pensado que os deuses finalmente vieram cobrar alguma dívida!
+
+O anão olha para a própria caneca, satisfeito.
+
+— Os colossos fizeram jus ao trabalho dos nossos engenheiros, então. Mas cuidado com essa história de qualquer fortaleza, filho. Ainda não sabemos o que as outras cidades têm para se defender. Não gostaria de descobrir os limites dessas máquinas da pior maneira.
+
+Nikka enche novamente tua caneca.
+
+— Hoje vocês ganharam. Amanhã podem discutir fortalezas, muralhas e toda essa confusão. Hoje é dia de comemorar!
+
+Gruner concorda, erguendo a cerveja com um sorriso.
+
+— Justo! À saúde daqueles nove que trouxemos de volta!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 96, noite.
+- **NPCs presentes e relação:** Gruner, Nikka e famílias residentes.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** Conversa sobre a força dos construtos e celebração do resgate.
+- **Condições do jogador:** Ileso, alimentando-se. Descanso longo ainda não iniciado.
