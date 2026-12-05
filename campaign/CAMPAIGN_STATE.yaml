@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2200] JOGADOR — prioriza informações do novo Caminho."
-  last_saved_dm_turn: "[2201] MESTRE — estudo prioritário iniciado."
+  last_saved_player_turn: "[2202] JOGADOR — exige caminho temporário e fechamento."
+  last_saved_dm_turn: "[2203] MESTRE — requisitos de desativação incorporados."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8334,3 +8334,10 @@ day92_bastion_path_study_priority:
   activity: "Eron ordena acelerar levantamento para novo Caminho; Sistema eleva estudo a prioritário, mobiliza especialistas Saber/Oficina, cruza mapas/referências, busca materiais originários Bastião e projetos de ancoragem. Primeiro relatório estimado duas horas a partir da ordem, sem interrupção de produção militar. Sistema inclui proposta de matriz independente na Lança com isolamento/selamento; abertura condicionada a referência segura e autorização do Guardião. Brakka/Thaelion reagem à possibilidade de transporte e evacuação. Nenhuma construção, abertura, confirmação de amostra, transferência, gasto, rolagem ou alteração de efetivo."
   new_path_project: {destination: "Bastião de Cinzas", stage: "estudo prioritário iniciado", preliminary_report_eta_hours: 2, manufacturing_continues: true, proposed_origin: "Lança — matriz independente", anchor_reference_confirmed: false, constructed: false, opened: false}
   last_saved_turn: 2201
+
+
+day92_bastion_path_temporary_requirement:
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia92 manhã"
+  activity: "Eron determina Caminho temporário e desativação completa após uso para prevenir retorno hostil. Sistema registra critérios: matriz independente, autorização Guardião, fechamento emergencial Lança, recolher ancoragens/componentes recuperáveis após evacuação e desativar/selar completamente sem passagem funcional no Bastião; testar impossibilidade de reativação externa após encerramento. Thaelion concorda. São requisitos de projeto ainda não verificados; nenhuma alteração física, abertura, construção, gasto, rolagem ou transferência."
+  new_path_project: {destination: "Bastião de Cinzas", stage: "estudo prioritário", temporary_only: true, emergency_closure_required: true, complete_decommission_required: true, external_reactivation_prevention_test_required: true, opening_requires_guardian: true, opened: false}
+  last_saved_turn: 2203
