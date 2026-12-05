@@ -806,3 +806,5 @@
 - [2268–2269] Dia96 noite. Retorno dos dois dragões confirmado. SESSION_0002_FULL.md.
 
 - [2270–2271] Dia96 noite. Aeltharion e Kharadrax juntam-se à celebração. SESSION_0002_FULL.md.
+
+- [2272–2273] Dia96 noite. Avaliação da operação pelos aliados alados durante celebração. SESSION_0002_FULL.md.
