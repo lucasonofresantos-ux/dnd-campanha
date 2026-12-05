@@ -630,3 +630,5 @@
 - [2092–2093] Dia90. Eron identifica grupo, declara paz e pede audiência; oficial solicita carta e assunto. SESSION_0002_FULL.md.
 
 - [2094–2095] Dia90. Carta de apresentação entregue; conde Alaric concede audiência no exterior e pergunta propriedades de interesse. SESSION_0002_FULL.md.
+
+- [2096–2097] Dia90. Eron apresenta extensão e quatro direitos pretendidos em Vhalmor; Alaric oferece protocolo no mesmo dia, ainda não efetivado. SESSION_0002_FULL.md.
