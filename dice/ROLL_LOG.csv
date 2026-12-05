@@ -1357,3 +1357,11 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-05,ERON-RIVER-ASTERION-001,day93_bastion_runes_retry_turn2215,1,1d20+6,17,"Face natural informada pelo jogador; nova evidência observada; sucesso, CD reservada",23,true
 2026-12-05,ERON-RIVER-ASTERION-001,day93_bastion_entry_deception_turn2215,1,1d20+4,19,"Face natural informada pelo jogador; sucesso, CD reservada",23,true
 2026-12-05,ERON-RIVER-ASTERION-001,day93_bastion_plan_sleight_turn2215,1,1d20+7,18,"Face natural informada no turno2212 e reservada; aplicada agora; sucesso, CD reservada",25,true
+
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_stealth_turn2237,1,1d20+9,20,"Face natural informada pelo jogador; sucesso, CD reservada",29,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_perception_turn2237,1,1d20+7,19,"Face natural informada pelo jogador; sucesso, CD reservada",26,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_launcher_1_turn2237,1,1d20+7,16,"Face natural informada pelo jogador; sucesso, CD reservada",23,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_launcher_2_turn2237,1,1d20+7,14,"Face natural informada pelo jogador; sucesso, CD reservada",21,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_launcher_3_turn2237,1,1d20+7,18,"Face natural informada pelo jogador; sucesso, CD reservada",25,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_service_runes_turn2237,1,1d20+6,17,"Face natural informada pelo jogador; sucesso, CD reservada",23,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_activation_key_turn2237,1,1d20+6,20,"Face natural informada pelo jogador; sucesso, CD reservada",26,true
