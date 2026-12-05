@@ -616,3 +616,5 @@
 - [2078–2079] Dia90, Salmara. Consulta aos quatro volumes legais: aquisição e reconhecimento de títulos ancestrais; Vhalmor não identificado nos documentos disponíveis. SESSION_0002_FULL.md.
 
 - [2080–2081] Dia90, Salmara. Eron define quatro direitos como escopo de aquisição, adia questão ancestral; Odran estima viabilidade condicional e Garran recomenda protocolo conjunto. SESSION_0002_FULL.md.
+
+- [2082–2083] Dia90, Salmara. Brinde à parceria e oferta de hospedagem e espaço para mapas. SESSION_0002_FULL.md.
