@@ -1582,3 +1582,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia90, Salmara. Garran traz quatro volumes após cerca de 20 minutos; Eron consulta aquisição territorial, direitos distintos e reconhecimento de titularidade anterior à fundação (Carta arts.7–10). Anexos históricos ausentes; Vhalmor ainda sem vínculo comprovado. Odran pergunta razão do interesse. Sem protocolo, aquisição, despesa, teste ou alteração mecânica. Turnos2078–2079.
 
 - Dia90, Salmara. Eron prioriza aquisição de superfície, subsolo, fluvial e costeiro com reserva pretendida de 30000PO; Odran e Garran aconselham protocolo conjunto e discutem possível parceria. Sem protocolo, preço definitivo, aquisição, despesa ou teste. Turnos2080–2081.
+
+- Dia90, Salmara. Eron brinda à futura vizinhança e parceria; Odran oferece indicação de estalagem e espaço reservado para mapas Dia91. Sem aceitação, contrato, despesa ou teste. Turnos2082–2083.
