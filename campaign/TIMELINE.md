@@ -1676,3 +1676,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, noite. Eron determina divisão da escolta: quatro Guardiões seguem por terra para Ribeira Alta com carruagem, três detidos e bens apreendidos, entrega pendente; Aldric retém pasta documental. Voss transportado via Veyra e encarcerado em cela individual de Dun-Khazâr. Interrogatório e planejamento do Bastião pendentes. Sem teste, gasto ou combate. Turnos2172–2173.
 
 - Dia91, noite, Dun-Khazâr. Sistema confirma oito caçadores recebidos Dia89 18h40 (contexto recuperado não literal) e retorno da equipe de seis com espólio sob conferência. Interrogatório reservado iniciado, Voss acusa Cassian Merrow de intermediar ordens e indica iniciais C.M.; alegação pendente de verificação. Sem ameaça de soltura executada, teste ou gasto. Turnos2174–2175.
+
+- Dia91, noite, Dun-Khazâr. Aldric esclarece que administração interina de Valenfort permaneceu com dois oficiais e secretário de confiança, não Merrow (contexto histórico recuperado não literal). Brakka sugere sigilo temporário da captura, Aldric concorda. Nenhuma notificação, teste ou gasto. Turnos2176–2177.
