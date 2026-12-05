@@ -7739,3 +7739,13 @@ day90_alaric_audience_granted:
   letter_returned: false
   acquisition_application_filed: false
   last_saved_turn: 2095
+
+
+day90_alaric_acquisition_request_scope:
+  activity: "Eron declara interesse no Monte Vhalmor, serra e vale até dois rios laterais, com direitos de superfície, subsolo, fluvial e costeiro. Alaric manda secretário anotar, alerta necessidade de verificar concessões, limites provinciais e faixa costeira. Oferece protocolo ainda hoje e autorização de levantamento após consulta preliminar; delimitação definitiva posterior. Pergunta atividade econômica pretendida. Anotação não é protocolo; nenhuma área precisa, disponibilidade, preço, posse provisória ou título confirmados. Sem gasto ou rolagem."
+  scene: "Exterior da residência do conde Alaric, Dia90"
+  acquisition_scope: [superficie, subsolo, fluvial, costeiro]
+  territory_requested: "Monte Vhalmor, serra adjacente e vale até os dois rios laterais"
+  acquisition_application_filed: false
+  survey_authorized: false
+  last_saved_turn: 2097
