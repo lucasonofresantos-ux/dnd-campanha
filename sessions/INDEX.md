@@ -692,3 +692,5 @@
 - [2154–2155] Dia91. Proposta de busca aérea por Voss e documentação oferecida por Aldric. SESSION_0002_FULL.md.
 
 - [2156–2157] Dia91. Aeltharion parte para buscar Vaeltharion, Thaelion, Brakka e quatro reforços solicitados; Aldric prepara documentação. SESSION_0002_FULL.md.
+
+- [2158–2159] Dia91. Descrição da carruagem, entrega de cópias e chegada dos reforços para busca de Voss. SESSION_0002_FULL.md.
