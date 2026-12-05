@@ -11175,3 +11175,36 @@ O velho anão toma outro gole, ainda sorrindo.
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** Continuação da celebração familiar.
 - **Condições do jogador:** Ileso. Descanso longo ainda não iniciado.
+
+
+## [2262] JOGADOR — 2026-12-05
+
+- Era o tempo que precisava, em 20 minutos eles iam conseguir se organizar KKKKKKKKK (falo de boca cheia e bebo mais um gole de cerveja)
+
+## [2263] MESTRE — 2026-12-05
+
+Nikka aponta o garfo para ti.
+
+— Engole primeiro, Eron! Não escapaste de um exército inteiro para morrer engasgado na minha mesa!
+
+Gruner cai na gargalhada.
+
+— Vinte minutos? Pelos deuses, rapaz, mal tiveram tempo para tocar o alarme direito!
+
+Ele parte um pedaço de pão e completa:
+
+— E então, conta para teu velho pai: como se saíram os colossos? As articulações resistiram bem?
+
+O interesse do ferreiro é evidente. Nikka revira os olhos.
+
+— Pronto. Agora vão passar o jantar inteiro falando de runas e engrenagens.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 96, noite.
+- **NPCs presentes e relação:** Gruner, Nikka e famílias residentes.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** Jantar e celebração; Gruner pergunta pelo desempenho dos colossos.
+- **Condições do jogador:** Ileso, alimentando-se. Descanso longo ainda não iniciado.
