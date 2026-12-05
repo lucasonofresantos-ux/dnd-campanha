@@ -7865,3 +7865,51 @@ Brakka ergue a caneca.
 - **Eventos Cruciais Ocorridos:** Licenças apresentadas a Ed. Identificados estanho, ferro beneficiado e aço de qualidade como mercadorias prioritárias.
 - **Condições do Jogador:** Descansado, alimentando-se. Nenhum gasto adicional.
 
+**GitHub:** commits confirmados.
+
+## [2116] JOGADOR — 2026-12-05
+
+Como tudo
+
+- Obrigado pela comida, estava ótima
+- Sim finalmente vamos poder abrir este porto só vamos esperar o título por garantia até lá vamos organizar nossa capacidade de produção e aço de qualidade creio que não será problema para nós, temos ferro e carvão, será fácil o benefíciamento e processamento em aço de alta qualidade
+
+## [2117] MESTRE — 2026-12-05
+
+Nikka sorri, satisfeita ao ver teu prato vazio.
+
+— Pelo menos uma coisa fizeste direito hoje: comer!
+
+Gruner concorda contigo.
+
+— Temos ferro, carvão, fornalhas e equipamentos excelentes. Produzir aço de qualidade não deverá ser difícil. Vou conferir as ligas, a pureza do material e a consistência dos lotes.
+
+Brakka apoia os braços sobre a mesa.
+
+— Enquanto aguardamos o título, podemos preparar as mercadorias, organizar os armazéns, conferir as embarcações e calcular nossa capacidade de transporte. Quando Thoradin abrir oficialmente, estaremos preparados.
+
+O Sistema intervém:
+
+— Diretriz compreendida, Guardião. Iniciarei a organização da capacidade comercial e industrial, considerando:
+
+- Estoques de estanho, ferro e carvão.
+- Capacidade sustentável de extração e beneficiamento.
+- Produção de aço e controle de qualidade.
+- Reservas necessárias ao consumo interno.
+- Capacidade de armazenamento e transporte marítimo.
+
+— A abertura comercial de Thoradin permanecerá suspensa até a confirmação do título definitivo.
+
+Brakka ergue a caneca.
+
+— Aos negócios! Finalmente teremos trabalho de verdade!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos — Dia 91.
+- **NPCs Presentes e Relação:** Família, Ed, Vaeltharion e Aeltharion.
+- **Linha de Missão Ativa:** Regularização de Vhalmor e preparação comercial de Thoradin.
+- **Eventos Cruciais Ocorridos:** Organização da capacidade produtiva iniciada. Abertura comercial condicionada ao título definitivo.
+- **Condições do Jogador:** Descansado e alimentado.
+
