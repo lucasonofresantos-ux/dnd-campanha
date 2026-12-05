@@ -11053,3 +11053,34 @@ Morvathrax permanece deitado, com os olhos semicerrados, aproveitando a tranquil
 - **Linha de missão ativa:** Recuperação dos resgatados e acompanhamento dos aliados ausentes.
 - **Eventos cruciais ocorridos:** Conversa sobre o renascimento do Vale e seus novos habitantes.
 - **Condições do jogador:** Ileso.
+
+
+## [2254] JOGADOR — 2026-12-05
+
+- Se cuidem, eu vou para o salão jantar e comemorar a vitória
+
+## [2255] MESTRE — 2026-12-05
+
+— Boa celebração, Eron! — responde Nyssareth. — Nós cuidaremos uns dos outros por aqui.
+
+Ao retornardes ao Salão dos Seis Caminhos, encontras o refeitório iluminado e o cheiro de carne assada, pão fresco e cerveja. Algumas famílias ainda estão reunidas às mesas. Nikka, ao perceber tua chegada, imediatamente aponta para um lugar à mesa.
+
+— Até que enfim! Senta, criatura. Aposto que nem lembra quando comeu pela última vez.
+
+Gruner aproxima-se com duas canecas de cerveja, colocando uma diante de ti.
+
+— Dois dragões e sete pessoas arrancados daquele inferno, meu filho. Isso merece um brinde.
+
+Ele ergue a própria caneca.
+
+— Aos que voltaram para casa e aos que finalmente encontraram uma!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 96, noite.
+- **NPCs presentes e relação:** Nikka e Gruner, pais adotivos; famílias residentes.
+- **Linha de missão ativa:** Recuperação dos resgatados, investigação do Bastião e acompanhamento dos aliados ausentes.
+- **Eventos cruciais ocorridos:** Retorno ao Salão para jantar e celebrar a vitória.
+- **Condições do jogador:** Ileso. Descanso longo ainda não iniciado.
