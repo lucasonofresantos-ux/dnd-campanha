@@ -720,3 +720,5 @@
 - [2182–2183] Dia91. Voss fornece pistas escritas sobre cartas privadas e quatro cofres; nenhuma apreensão executada. SESSION_0002_FULL.md.
 
 - [2184–2185] Dia91. Voss sob vigilância reforçada; acordo sobre espólio reafirmado; grupo retorna a Ribeira Alta para buscas. SESSION_0002_FULL.md.
+
+- [2186–2187] Dia91. Investigação23; residência de Voss revistada, provas e moeda apreendidas sob conferência. Remessa Dia94 indicada. SESSION_0002_FULL.md.
