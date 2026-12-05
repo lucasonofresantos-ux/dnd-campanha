@@ -856,3 +856,6 @@ Dia93, turno2215: Eron obtém uma cópia da planta logística do Bastião de Cin
 
 
 Dia93, turno2217: amostra rochosa, referências e cópia da planta logística do Bastião transferidas da custódia pessoal de Eron ao Sistema para análise técnica. Cópia de trabalho produzida, material preservado sob custódia. Sem gasto ou alteração mecânica.
+
+
+Dia94, turno2225: refeição, descanso longo de oito horas sem interrupção e café; recursos recuperáveis de descanso longo restaurados, sem gasto novo de itens ou moeda, nenhuma condição adversa. Ferramenta rúnica experimental preparada pelo Saber, ainda não entregue ao personagem nem testada no Bastião.
