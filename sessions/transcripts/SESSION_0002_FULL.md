@@ -8391,3 +8391,37 @@ Tharandor murmura, com sua voz profunda:
 - **Linha de missão ativa:** Segurança e preservação do Vale.
 - **Eventos cruciais ocorridos:** Conversa sobre a capacidade defensiva de Barak-Zirak e a importância de preservar seu sigilo.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2138] JOGADOR — 2026-12-05
+
+- Eu concordo, e a cadeia de montanhas que protegem o vale é praticamente intransponível se não for voando, não dá de trazer exército nenhum por ali, e os acessos estão selados e camuflados é só uma hipótese não quero transformar isso em um campo de batalha nunca mas que seria um suicídio tentar atacar por aqui seria
+
+## [2139] MESTRE — 2026-12-05
+
+Vaeltharion ergue a cabeça na direção dos imensos paredões rochosos que cercam Barak-Zirak.
+
+— Tens razão. Para nós, aquelas montanhas são apenas parte do caminho. Para um exército terrestre, seriam um pesadelo. Transportar homens, cavalos, provisões e máquinas de cerco por ali seria extremamente difícil. E ainda teriam de encontrar o Vale.
+
+Thaelion observa as encostas distantes.
+
+— Com os acessos selados e camuflados, um invasor convencional teria pouquíssimas chances. Ainda devemos vigiar o céu e manter nosso sigilo, mas concordo contigo.
+
+Aeltharion abre um sorriso.
+
+— Então que continuem sem saber que existimos, irmão. Prefiro passar minhas tardes pescando e comendo ovelhas assadas a ter de enfrentar um maldito exército.
+
+Lethárien ri baixinho.
+
+— Desde que respeites a quantidade de ovelhas que permitirmos, naturalmente.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 91.
+- **NPCs presentes e relação:** Thaelion (pai), Aeltharion (irmão), Vaeltharion (amigo), Lethárien, Tharandor e Ssyraeth (aliados).
+- **Linha de missão ativa:** Preservação e segurança do Vale.
+- **Eventos cruciais ocorridos:** Reconhecidas as vantagens defensivas naturais das montanhas e dos acessos selados e camuflados.
+- **Condições do jogador:** Alimentado, sem condições adversas.
