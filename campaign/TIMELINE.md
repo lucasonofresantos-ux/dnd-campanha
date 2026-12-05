@@ -1748,3 +1748,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite, Vale. Eron reafirma liberdade e oferece refúgio voluntário; Nyssareth explica regras. Prateado identifica-se Seryndor e deseja permanecer durante recuperação; Morvathrax considera ficar, pergunta expectativas. Sem compromisso definitivo, cura, rolagem ou gasto. Turnos2244–2245.
 
 - Dia96 noite, Vale. Eron acolhe sem prestação exigida, somente regras e administradores; Morvathrax e Seryndor aceitam, Lethárien oferece futura escolha de moradas. Sem cura adicional, rolagem ou gasto. Turnos2246–2247.
+
+- Dia96 noite, Vale. Eron reafirma liberdade; Nyssareth e Vyranthessa corroboram, Morvathrax e Seryndor iniciam repouso. Sem nova cura, teste ou gasto. Turnos2248–2249.
