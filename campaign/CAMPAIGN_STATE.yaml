@@ -7928,3 +7928,14 @@ day91_gruner_industrial_delegation_and_valley_visit:
   valley_participants: [Eron, Vaeltharion, Aeltharion, Thaelion, Lethárien, Tharandor, Ssyraeth]
   dragon_feeding_discussion_pending: true
   last_saved_turn: 2129
+
+day91_family_adaptation_and_dragon_status:
+  scene: "Barak-Zirak, Dia91"
+  context_recovered_not_literal: "Contexto de conversas anteriores na lacuna Dia80–90: seis dragões acolhidos Vaeltharion, Aeltharion, Kharadrax, Thalmerion, Vyranthessa e Nyssareth; Vyranthessa é verde adulta resgatada do Solar de Freixo Negro com três ovos, perto da nascente; Nyssareth é outra verde, sem ovos, ferida por arpões e corrente, recuperação de voo após tratamento. Não constitui transcrição histórica."
+  activity: "Eron pergunta adaptação familiar, rotina alimentar e estado dos dragões e ovos. Lethárien e Thaelion relatam adaptação das famílias acolhidas, Roderic e demais mais tranquilos. Ssyraeth relata Vyranthessa em recuperação avançada junto à nascente, três ovos estáveis; Vaeltharion relata Nyssareth voando sem dor e ainda precisando de repouso. Não há problemas recentes comunicados de Kharadrax e Thalmerion; Vaeltharion e Aeltharion saudáveis. Tharandor estima referência hipotética de seis ovelhas equivalentes por dia,180/30dias se todos consumissem uma, consumo individual não medido. Dragões concordam com caça/pesca; Thaelion sugere rotação e reprodução. Nenhuma ordem ou quota efetiva, nova alimentação, censo, gasto ou rolagem."
+  dragon_status: {Vaeltharion: saudável, Aeltharion: saudável, Kharadrax: sem problema recente comunicado, Thalmerion: sem problema recente comunicado, Vyranthessa: recuperação avançada, Nyssareth: recuperação com voo restabelecido}
+  vyranthessa_eggs: {count: 3, reported_stable: true, hatch_date: null}
+  diet_reference_sheep_equivalents_month_30d: 180
+  actual_diet_quantified: false
+  feeding_plan_authorized: false
+  last_saved_turn: 2131
