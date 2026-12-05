@@ -656,3 +656,5 @@
 - [2118–2119] Dia91. Produção de novas Sentinelas suspensa e capacidade redirecionada às demais unidades e colossos; visita à Mina com Gruner. SESSION_0002_FULL.md.
 
 - [2120–2121] Dia91. Estimativa de extração e regeneração de Karak-Mith apresentada (~6%); nenhuma ampliação efetiva. SESSION_0002_FULL.md.
+
+- [2122–2123] Dia91. Balanço estimado de gemas, proposta de lapidação e estudo de regeneração específica. SESSION_0002_FULL.md.
