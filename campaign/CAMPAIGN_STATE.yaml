@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2190] JOGADOR — prioriza entreposto, Investigação19."
-  last_saved_dm_turn: "[2191] MESTRE — entreposto revistado e rota encontrada."
+  last_saved_player_turn: "[2192] JOGADOR — retorno, análise e dossiê; avaliação gemas."
+  last_saved_dm_turn: "[2193] MESTRE — dossiê e avaliação concluídos."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8292,3 +8292,16 @@ day92_balanca_eastern_outpost_search:
   pending_locations: ["Escritório Valenfort"]
   current_location: "Entreposto Balança Dourada, estrada oriental"
   last_saved_turn: 2191
+
+
+day92_merrow_dossier_and_gem_appraisal:
+  scene: "Salão dos Seis Caminhos, Thûn-Khazad, Dia92 manhã"
+  recovered_context_not_literal: "Histórico recuperado: Solar Freixo Negro tomado Dia87, Investigação26, arquivos Elyndra, registros criaturas, correspondências, caderno extração, relatórios Veyra, ordens coroa partida, mapas e contabilidade ligados a Voss, Alaric, Marwick, Selene, Severin e Elyndra. Originais preservados no Santuário. Cofre do Regente 17 cartas, contabilidade, mapa, livro agentes, pasta Projeto Herança e objetos. Não é transcrição literal. Tramas antigas não fundidas à conspiração."
+  activity: "Eron retorna com Aldric, Brakka, Thaelion e provas/bens sob Guardiões; Sistema encaminha 36 gemas à Oficina separadas das reservas. Conferência e organização de dossiê ao longo da manhã, análise documental acessível sem rolagem adicional. Três cartas carruagem abertas (financiamento, instruções capital, terceira confirma recebimento de relatórios nome/sinete Merrow); 19 privadas confirmam continuidade experimentos após mortes Skarveth/Azhar, duas nomeiam Merrow destinatário; lista reuniões C.M. compatível com correspondência; Brakka identifica quatro pagamentos correspondentes associados a Merrow; Solar corrobora rede, manifestos confirmam planejamento remessa Dia94. Autenticidade independente do sinete, Regente, casa de registros, dragões atuais não confirmados. Aldric considera fundamentada busca e prisão preventiva, pretende cópias autenticadas, mandados e partida ainda não executados. Avaliação administrativa 12x50+14x100+8x500+2x1000=8000 PO, total 36 gemas, soma moeda 51260+8000=59260 PO, equipamentos excluídos, sem venda ou transferência de titularidade. Sem teste, gasto, descanso ou alteração mecânica."
+  current_location: "Salão dos Seis Caminhos"
+  dossier_prepared: true
+  dossier_evidence_status: "Fundamentação consistente para busca/prisão preventiva, não condenação; autenticação independente pendente"
+  gems_appraised: {count: 36, gp_estimate: 8000, categories: [{count: 12, unit_gp: 50}, {count: 14, unit_gp: 100}, {count: 8, unit_gp: 500}, {count: 2, unit_gp: 1000}]}
+  cumulative_operation_assets_under_review: {gp: 36410, pp: 1485, coin_gp_equivalent: 51260, gem_estimated_gp: 8000, total_estimated_gp: 59260, incorporated_into_loot: false}
+  pending_locations: ["Escritório Balança Dourada Valenfort", "Local de reunião antigo Valenfort", "Escritório Merrow — busca proposta"]
+  last_saved_turn: 2193
