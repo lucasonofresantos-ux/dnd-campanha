@@ -1780,3 +1780,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite. Brincadeiras entre Eron, família e dragões durante jantar. Turnos2276–2277.
 
 - Dia96 noite. Celebração aproxima-se do fim; aliados manifestam intenção de descansar. Turnos2278–2279.
+
+- Dia96 noite–Dia97 manhã. Festa encerrada; Eron completa oito horas de descanso longo sem interrupções. Turnos2280–2281.
