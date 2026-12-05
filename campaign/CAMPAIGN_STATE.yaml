@@ -7,7 +7,7 @@ homebrew:
 advancement:
   method: experience_points
   milestones_do_not_grant_levels: true
-  current_total_xp: 4350
+  current_total_xp: 4450
   next_level_xp: 6500
   level_up_pending: false
   level_up_note: "Dia33: Ladino2/Artífice2 escolhido; XP narrativo provisório, auditoria pendente."
@@ -21,7 +21,7 @@ character:
     Ladino: 2
     Artífice: 2
   character_level: 4
-  xp_total: 4350
+  xp_total: 4450
   xp_next_level: 6500
   hp_current: 39
   hp_max: 39
@@ -8543,3 +8543,17 @@ day96_bastion_battle_resolved:
   xp_awarded: 400
   xp_provisional_total: 4350
   last_saved_turn: 2239
+
+
+day96_bastion_search_and_prisoner_transfer:
+  scene: "Bastião de Cinzas, Dia96 noite, cerca de3h após batalha"
+  activity: "Eron ordena rondas internas, recuperação construtos e peças, detidos às celas, tratamento/vigilância e revista integral. Investigação20+6=26 sucesso dado jogador, sem Python; varredura três níveis com segurança cerca3h. Sistema inspeciona Salão e seis Caminhos, nenhum sinal detectado de ingresso não autorizado (não garantia absoluta). Nove incapacitados e15 danificados retornam Oficina, fragmentos recolhidos contagem não aferida, nenhuma unidade desaparecida. Um dos2 combatentes ausentes encontrado em depósito e rende-se, outro indícios saída secundária não confirmação fuga. 75 combatentes (12 feridos anteriores) e10 técnicos=85 transferidos às instalações detenção Lança, comando separado, feridos atendidos. 7 reféns e2 dragões em cuidado/vigilância protetiva, corpo refém recolhido. Achados escritório1 livro guarnição,2 contábeis,11 cartas,1 envelope lacrado destinatário Cassian Merrow ainda não aberto,1 mapa,4 chaves; laboratório3 registros Projeto Herança,2 livros acompanhamento,1 conjunto esquemas, registros de substâncias/doses, conteúdo detalhado pendente. Tesouraria8420PO+210PP=10520PO equivalentes,15 gemas não avaliadas,3 lançadores neutralizados, equipamentos contenção/extração e armas/armaduras ainda sem contagem final. Documentos/moeda/gemas separados sob custódia, não incorporados ao patrimônio. 260 expedicionárias atravessaram;236 retornaram incluindo9 incapacitados e15 danificados,24 intactas permanecem no Bastião com Eron (segurança, não fechamento). Nenhuma nova luta, dano, gasto pessoal ou poção contabilizada. XP100 prova distinta, saldo provisório4450/6500. Caminho ainda aberto até retirada final."
+  investigation_roll: {face: 20, modifier: 6, total: 26, source: player, success: true}
+  internal_sweep: {all_six_paths_and_hall_checked: true, detected_unauthorized_entry: false}
+  detainees: {combatants: 75, wounded_subset: 12, technicians: 10, total: 85, transferred_to_lance: true, missing_combatant: 1}
+  recovered_constructs: {disabled: 9, damaged_operational: 15, fragments_recovered: true, whole_units_missing: 0, in_workshop: true}
+  expedition: {crossed_total: 260, returned_total: 236, remaining_bastion: 24, home_guardians: 12, reinforcement_reserve: 40}
+  seized_assets_pending_disposition: {gp: 8420, pp: 210, gp_equivalent: 10520, gems_unappraised: 15, launchers: 3, weapons_armor_count_pending: true, personal_wealth_added: false}
+  evidence: {garrison_ledger: 1, accounting_ledgers: 2, operational_letters: 11, sealed_merrow_envelope: 1, route_map: 1, keys: 4, heritage_experiment_records: 3, creature_followup_books: 2, matrix_schematics_set: 1, dose_substance_records: true}
+  xp_provisional_total: 4450
+  last_saved_turn: 2241
