@@ -10259,3 +10259,69 @@ Thaelion termina seu café.
 - **Linha de missão ativa:** Resgate no Bastião de Cinzas e regularização territorial de Vhalmor.
 - **Eventos cruciais ocorridos:** Preparação de força de 272 unidades; ensaios noturnos da matriz e preparação de ferramenta rúnica experimental. Ed realizou vistoria preliminar.
 - **Condições do jogador:** Alimentado, descanso longo concluído, recursos recuperados.
+
+
+## [2226] JOGADOR — 2026-12-05
+
+- Vamos avaliar as dimensões e capacidade nossa de um assalto bem efetivo
+
+## [2227] MESTRE — 2026-12-05
+
+### Dia 94 — Manhã | Dun-Khazâr, Caminho da Lança
+
+Os engenheiros projetam a planta do Bastião sobre uma mesa de planejamento. Atrás deles, as unidades destinadas à expedição começam a ser organizadas.
+
+— Guardião, precisamos dimensionar a operação considerando três limitações distintas: a abertura do Caminho, o espaço disponível no terraço e as dimensões internas da fortificação.
+
+## 1. Dimensionamento do Caminho
+
+| Parâmetro | Avaliação |
+|---|---|
+| Terraço de chegada | Aproximadamente 30 × 18 m |
+| Área bruta do terraço | 540 m² |
+| Largura livre proposta para o Caminho | 8 m |
+| Altura livre proposta | 6 m |
+| Travessia dos Colossos | Prevista no dimensionamento, ainda não testada |
+| Evacuação de Morvathrax | Prevista, mas depende de seu tamanho e condição física atuais |
+| Estabilidade e capacidade de trânsito | Aguardando validação |
+
+— A abertura proposta é consideravelmente maior que a necessária às Sentinelas. Queremos evitar que o tamanho dos Colossos ou dos dragões resgatados se transforme em um impedimento à retirada.
+
+## 2. Avaliação da fortificação
+
+| Nível | Estruturas identificadas | Limitações conhecidas |
+|---|---|---|
+| Superior | Pátio, muralhas, alojamentos, oficinas e armazéns | Três lançadores de arpões observados |
+| Subterrâneo | Armazenamento e corredores | Larguras e alturas ainda não verificadas |
+| Inferior | Três câmaras de contenção | Ocupação, acessos e defesas desconhecidos |
+
+— A planta logística não permite certificar todas as dimensões internas. Os Colossos poderão auxiliar na abertura de acessos compatíveis, mas não devemos presumir que conseguirão circular pelas galerias inferiores.
+
+## 3. Capacidade expedicionária
+
+Das 272 unidades em preparação, 12 Guardiões permanecerão na extremidade da Lança. Portanto, temos potencial para deslocar até **260 unidades** pelo Caminho, sem contar aliados voluntários.
+
+O Sistema propõe organizar a operação em etapas:
+
+- **Estabelecimento da passagem:** confirmar a chegada ao terraço e proteger a ligação.
+- **Expedição:** deslocar as unidades gradualmente, sem congestionar o terraço.
+- **Resgate:** localizar e libertar os prisioneiros, empregando os Colossos onde houver espaço e condições estruturais.
+- **Retirada:** evacuar os resgatados e recolher as unidades antes de encerrar definitivamente o Caminho.
+
+— Não consigo estimar a duração ou a probabilidade de sucesso enquanto desconhecermos o efetivo inimigo, a estabilidade da ligação e as condições das câmaras.
+
+Thaelion cruza os braços.
+
+— Temos força para uma operação de respeito, filho. Mas quero sair de lá com os prisioneiros vivos, não apenas com uma fortaleza conquistada.
+
+O Sistema aguarda tua autorização para realizar o ensaio de alinhamento da ligação, sem iniciar a travessia das tropas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Dun-Khazâr, Caminho da Lança — Dia 94, manhã.
+- **NPCs presentes e relação:** Thaelion, Sistema e engenheiros, aliados.
+- **Linha de missão ativa:** Planejamento da expedição ao Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Dimensionamento preliminar de 8 × 6 m para a abertura; capacidade expedicionária potencial de 260 unidades do outro lado, mantendo 12 Guardiões na Lança. Ensaio de alinhamento pendente.
+- **Condições do jogador:** Descansado e ileso.
