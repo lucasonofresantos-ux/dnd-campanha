@@ -668,3 +668,5 @@
 - [2130–2131] Dia91. Relatos de adaptação familiar e saúde dos dragões, três ovos estáveis, discussão de caça e pesca sustentáveis. SESSION_0002_FULL.md.
 
 - [2132–2133] Dia91. Protocolo de caça sustentável e segurança dos dragões estabelecido. SESSION_0002_FULL.md.
+
+- [2134–2135] Dia91. Prioridade de alimentação e caça controlada no Vale para Vyranthessa e Nyssareth, permitindo recuperação e proteção dos três ovos. SESSION_0002_FULL.md.
