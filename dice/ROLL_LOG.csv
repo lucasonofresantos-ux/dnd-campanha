@@ -1365,3 +1365,44 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_launcher_3_turn2237,1,1d20+7,18,"Face natural informada pelo jogador; sucesso, CD reservada",25,true
 2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_service_runes_turn2237,1,1d20+6,17,"Face natural informada pelo jogador; sucesso, CD reservada",23,true
 2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_activation_key_turn2237,1,1d20+6,20,"Face natural informada pelo jogador; sucesso, CD reservada",26,true
+
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_eron_initiative_turn2239,1,1d20+7,19,"Face natural informada pelo jogador",26,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_1_turn2239,1,1d20+2,"5","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Iniciativa Guardiões",7,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_2_turn2239,1,1d20+1,"15","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Iniciativa Bastiões",16,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_3_turn2239,1,1d20+1,"4","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Iniciativa Infantaria",5,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_4_turn2239,1,1d20+1,"1","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Iniciativa Guarnição",2,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_5_turn2239,1,1d20,"14","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Iniciativa Colossos",14,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_6_turn2239,1,1d20,"1","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Iniciativa Artilharia",1,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_7_turn2239,1,1d20+7,"17","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Eron rodada 1 arco curto; sucesso",24,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_8_turn2239,1,2d6+5,"2,6","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Eron rodada 1 arco curto dano",13,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_9_turn2239,1,1d20+3,"1","Python real; vigia agiu fora da ordem; rolagem desconsiderada, sem efeito",4,false
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_10_turn2239,1,1d20+6,"20","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Guardião rodada 1; sucesso",26,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_11_turn2239,1,2d8+4,"5,7","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Guardião rodada 1 dano",16,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_12_turn2239,1,1d20+8,"10","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Guardiões estabilizam terraço; sucesso",18,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_13_turn2239,1,1d20+7,"7","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Sentinelas protegem acesso; falha",14,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_14_turn2239,1,1d20+7,"9","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Artilharia protege avanço; sucesso",16,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_15_turn2239,1,1d20+7,"2","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Bastiões alcançam nível inferior; falha",9,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_16_turn2239,1,1d20+8,"10","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Colossos liberam acesso pesado; sucesso",18,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_17_turn2239,1,1d20+6,"20","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Eron identifica matriz de extração; sucesso",26,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_18_turn2239,1,1d20+6,"19","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Eron desativa alimentação rúnica; sucesso",25,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_19_turn2239,1,1d20+7,"10","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Bastiões libertam Morvathrax; sucesso",17,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_20_turn2239,1,4d4+4,"2,4,3,2","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Cura maior Morvathrax 1",15,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_21_turn2239,1,4d4+4,"3,2,4,3","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Cura maior Morvathrax 2",16,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_22_turn2239,1,1d20+7,"5","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Bastiões libertam Dragão prateado; falha",12,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_23_turn2239,1,1d20+8,"12","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Colossos auxiliam Dragão prateado; sucesso",20,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_24_turn2239,1,4d4+4,"1,3,2,3","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Cura maior Dragão prateado 1",13,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_25_turn2239,1,4d4+4,"1,3,3,3","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Cura maior Dragão prateado 2",14,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_26_turn2239,1,1d20+7,"2","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Bastiões libertam reféns; falha",9,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_27_turn2239,1,1d20+8,"14","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Guardiões auxiliam reféns; sucesso",22,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_28_turn2239,1,2d4+2,"4,3","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Cura comum refém 1",9,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_29_turn2239,1,2d4+2,"3,2","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Cura comum refém 2",7,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_30_turn2239,1,2d4+2,"2,4","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Cura comum refém 3",8,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_31_turn2239,1,1d20+8,"6","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Evacuação pelo Caminho; falha",14,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_32_turn2239,1,1d20+8,"3","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Evacuação com auxílio de Colossos; falha",11,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_33_turn2239,1,1d20+8,"12","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Sentinelas e Guardiões tomam pátio; sucesso",20,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_34_turn2239,1,1d20+8,"10","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Bastiões isolam guarnição remanescente; sucesso",18,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_35_turn2239,1,1d20+8,"16","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Comando da guarnição cede; sucesso",24,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_36_turn2239,1,1d20+9,"7","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Evacuação após rendição",16,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_37_turn2239,1,2d6,"5,1","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Baixas fatais adicionais guarnição",6,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_38_turn2239,1,3d6,"5,6,1","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Feridos inimigos",12,true
+2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_39_turn2239,1,1d6,"2","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Ausentes na conferência",2,true
