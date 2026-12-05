@@ -686,3 +686,5 @@
 - [2148–2149] Dia91. Eron e Aeltharion ingressam pacificamente em Ribeira Alta e reencontram Aldric na intendência. SESSION_0002_FULL.md.
 
 - [2150–2151] Dia91. Aldric relata efetivo destacado, detenções e busca pendente por Voss; oferece conversa reservada. SESSION_0002_FULL.md.
+
+- [2152–2153] Dia91. Aldric apresenta documentação apreendida e pista de carruagem relacionada a Voss; Aeltharion permanece na praça. SESSION_0002_FULL.md.
