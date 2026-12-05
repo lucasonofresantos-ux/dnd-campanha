@@ -742,3 +742,5 @@
 - [2204–2205] Dia92. Aldric parte para Valenfort com dossiê e dois dragões voluntários; Eron permanece com planejamento do Bastião. SESSION_0002_FULL.md.
 
 - [2206–2207] Dia92–93. Descanso longo, relatório preliminar de Caminho e chegada aos arredores do Bastião; Percepção pendente. SESSION_0002_FULL.md.
+
+- [2208–2209] Dia93. Percepção com Orientação18 (sucesso, Python); guarnição visível, lançadores e possível terraço de ancoragem. SESSION_0002_FULL.md.
