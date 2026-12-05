@@ -8610,3 +8610,33 @@ Ele desce os degraus para cumprimentá-los.
 - **Linha de missão ativa:** Verificar o andamento da investigação e dos mandados.
 - **Eventos cruciais ocorridos:** Eron e Aeltharion ingressaram pacificamente em Ribeira Alta e reencontraram Aldric.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2150] JOGADOR — 2026-12-05
+
+- Ja estava preocupado e as sentinelas e os demais que não vejo estão aonde? E está conseguindo limpar este lugar?
+
+## [2151] MESTRE — 2026-12-05
+
+Aldric aperta tua mão e baixa um pouco a voz.
+
+— Estão trabalhando, Eron. Iria está coordenando as patrulhas com o intendente. As sessenta unidades que me emprestaste estão distribuídas pela cidade: as 48 Sentinelas vigiam os acessos e patrulham as ruas; os oito Guardiões da Fortaleza auxiliam nas prisões e na custódia dos detidos; os quatro Bastiões Rúnicos protegem os pontos mais sensíveis. Não recebi notícia de nenhuma unidade perdida.
+
+O Lorde-Protetor suspira.
+
+— Quanto à limpeza, estamos avançando. Alaric e Aldren Marwick estão detidos. Selene Dareth também está sob custódia, aguardando interrogatório. Marius Voss, entretanto, não foi encontrado. Estamos examinando documentos apreendidos e verificando quem mais pode estar envolvido. Não vou prender inocentes simplesmente porque serviram a esses homens.
+
+Aldric indica o edifício da intendência.
+
+— A operação ainda não terminou, mas já conseguimos recuperar o controle de boa parte da administração local. Tuas unidades fizeram uma enorme diferença. Gostaria de te mostrar os documentos e conversar sobre Voss em um lugar mais reservado.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Praça da intendência de Ribeira Alta — Dia 91, à tarde.
+- **NPCs presentes e relação:** Aeltharion (irmão), Aldric de Montfort (aliado), oficiais e guardas.
+- **Linha de missão ativa:** Desmantelar a rede de corrupção de Ribeira Alta e localizar Marius Voss.
+- **Eventos cruciais ocorridos:** Aldric relata a distribuição das 60 unidades, três detenções e buscas em andamento por Voss.
+- **Condições do jogador:** Alimentado, sem condições adversas.
