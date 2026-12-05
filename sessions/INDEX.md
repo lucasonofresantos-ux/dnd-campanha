@@ -600,3 +600,5 @@
 - [2062–2063] Eron identifica-se; Roderic e Othmar alegam expedição acadêmica independente. Intuição pendente. SESSION_0002_FULL.md.
 
 - [2064–2065] Intuição 21; Othmar admite rumores de aquisição e oferece buscar carta de contratação. SESSION_0002_FULL.md.
+
+- [2066–2067] Dia90, Porto de Salmara: negociação de metais e capacidade estimada de fornecimento de animais. **Lacuna explícita após [2065] (Dia80): interações intermediárias não recuperadas integralmente; numeração continua como sequência do arquivo, não a origem.** SESSION_0002_FULL.md. Estado mecânico do intervalo pendente de conciliação.
