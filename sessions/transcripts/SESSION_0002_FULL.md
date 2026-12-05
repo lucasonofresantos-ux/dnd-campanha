@@ -7822,3 +7822,46 @@ Gruner olha para ele e resmunga:
 - **Eventos Cruciais Ocorridos:** Mapas entregues a Ed. Levantamento preliminar estimado em duas semanas, sujeito à conferência cartográfica e mobilização da equipe.
 - **Condições do Jogador:** Inalteradas.
 
+**GitHub:** commits confirmados, incluindo a atribuição do levantamento a Ed e a entrega dos mapas.
+
+## [2114] JOGADOR — 2026-12-05
+
+- Aqui as licenças que consegui e já paguei com sobra, se tudo ocorrer bem fica no preço mínimo se não já está pago e ainda temos troco
+- Realmente preciso comer
+- Pai eles no país precisam de (a lista que me passaram), acho que de imediato estanho, ferro beneficiado e talvez aço de qualidade, afinal a mina está extraindo no mínimo e bem, bem abaixo da capacidade de regeneração, visto que antes mantinha o comércio e 30000 habitantes com folga
+
+## [2115] MESTRE — 2026-12-05
+
+Ed recebe a documentação, confere os selos e assente.
+
+— Tudo em ordem, Eron. Posse provisória, licença de levantamento e certidão territorial. Vou providenciar as cópias e organizar a equipe. Com os limites naturais, acredito que conseguiremos avançar rapidamente.
+
+Nikka coloca mais comida no teu prato.
+
+— Agora chega de documentos por alguns minutos. Coma!
+
+Brakka, entretanto, permanece interessado na questão comercial.
+
+— Estanho, ferro beneficiado e aço de qualidade... Excelente! São mercadorias com demanda constante. Podemos negociar lotes menores inicialmente, conhecer os preços locais e estabelecer contratos regulares sem inundar o mercado.
+
+Gruner concorda.
+
+— Quanto ao aço, posso verificar pessoalmente a qualidade da produção da Oficina. Não quero vender material medíocre com nosso nome associado a ele.
+
+O Sistema complementa:
+
+— Guardião, a capacidade histórica de Thûn-Khazad era suficiente para sustentar sua população de aproximadamente 30.000 habitantes e manter comércio externo. Recomendo verificar os estoques disponíveis e consultar os administradores da Mina antes de estabelecer volumes regulares de exportação.
+
+Brakka ergue a caneca.
+
+— Finalmente, meu filho, teremos um porto fazendo aquilo para que foi construído!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos — Dia 91.
+- **NPCs Presentes e Relação:** Família, Ed, Vaeltharion e Aeltharion.
+- **Linha de Missão Ativa:** Levantamento de Vhalmor e comércio marítimo.
+- **Eventos Cruciais Ocorridos:** Licenças apresentadas a Ed. Identificados estanho, ferro beneficiado e aço de qualidade como mercadorias prioritárias.
+- **Condições do Jogador:** Descansado, alimentando-se. Nenhum gasto adicional.
+
