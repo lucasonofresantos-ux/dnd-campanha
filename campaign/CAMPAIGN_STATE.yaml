@@ -8636,3 +8636,9 @@ day96_victory_dinner_military_assessment:
   scene: "Refeitório do Salão dos Seis Caminhos, Dia96 noite"
   activity: "Eron relata a surpresa dos inimigos e expressa sua avaliação da capacidade militar do destacamento. Gruner celebra o desempenho e adverte que outras defesas são desconhecidas. Nikka oferece mais cerveja. Sem confirmação de capacidade universal, nova ação militar, teste ou descanso longo."
   last_saved_turn: 2265
+
+
+day96_dragon_return_approach:
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia96 noite"
+  activity: "Eron bebe mais uma caneca e comenta demora dos aliados alados. Sistema confirma identificação pelos sensores externos do Veyra de Aeltharion e Kharadrax aproximando-se do acesso conhecido; ingresso e chegada ao Vale ainda não concluídos. Vaeltharion e Thalmerion sem nova notícia. Sem teste, mudança de PV ou descanso longo."
+  last_saved_turn: 2267
