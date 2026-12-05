@@ -10834,3 +10834,44 @@ A retirada prossegue conforme as áreas são liberadas. Das 260 unidades expedic
 - **Linha de missão ativa:** Análise das provas, recolhimento final e encerramento do Caminho.
 - **Eventos cruciais ocorridos:** 85 detidos transferidos; dois dragões e sete reféns em tratamento; nove construtos incapacitados e quinze danificados recuperados. Um combatente ainda não localizado. Documentos, 10.520 PO equivalentes e 15 gemas encontrados.
 - **Condições do jogador:** PV39/39, espaços de magia2/2, ileso.
+
+
+## [2242] JOGADOR — 2026-12-05
+
+- Agora vou voltar e feche este caminho para que não seja usado contra nós, e leve os dois dragões ao vale, quero falar com eles juntos dos dragões que estão lá
+
+## [2243] MESTRE — 2026-12-05
+
+### Dia 96 — Noite | Dun-Khazâr
+
+As últimas 24 unidades acompanham-te pelo Caminho. Aeltharion e Kharadrax, avisados da conclusão da operação, iniciam o voo de retorno pelo Veyra.
+
+Assim que atravessas, o Sistema confirma:
+
+— Guardião, todas as 260 unidades expedicionárias foram recuperadas. Iniciando encerramento definitivo.
+
+A passagem encolhe até desaparecer. Os engenheiros isolam a matriz temporária, retiram seus componentes de ancoragem e invalidam a chave de ativação.
+
+— **Encerramento concluído. Não permanece uma ligação funcional com o Bastião.** Os seis Caminhos originais continuam operacionais e o ensaio local não permite reativar a ligação anterior. Nenhuma unidade nossa ficou para trás.
+
+### Barak-Zirak — O Vale
+
+Com a autorização dos curadores e a concordância das duas criaturas, Morvathrax e o jovem dragão prateado são transportados até uma área tranquila próxima à nascente, onde poderão continuar recebendo tratamento.
+
+Nyssareth aproxima-se lentamente. Vyranthessa observa os recém-chegados de perto do ninho, sem abandonar seus ovos. Lethárien e Ssyraeth permanecem disponíveis para auxiliar os curadores.
+
+Morvathrax repousa sobre a vegetação macia. Ainda debilitado, ergue a cabeça quando te vê.
+
+— Tu... foste aquele que nos libertou?
+
+O dragão prateado permanece deitado ao seu lado, observando-te atentamente. Ambos aguardam tua resposta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak, o Vale — Dia 96, noite.
+- **NPCs presentes e relação:** Morvathrax, dragão prateado resgatado, Nyssareth, Vyranthessa, Lethárien e Ssyraeth.
+- **Linha de missão ativa:** Recuperação dos dragões e investigação do Projeto Herança.
+- **Eventos cruciais ocorridos:** Todas as 260 unidades expedicionárias retornaram. Caminho temporário desativado integralmente. Os dois dragões foram levados ao Vale para recuperação.
+- **Condições do jogador:** Ileso.
