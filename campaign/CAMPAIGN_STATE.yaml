@@ -7,7 +7,7 @@ homebrew:
 advancement:
   method: experience_points
   milestones_do_not_grant_levels: true
-  current_total_xp: 3300
+  current_total_xp: 4350
   next_level_xp: 6500
   level_up_pending: false
   level_up_note: "Dia33: Ladino2/Artífice2 escolhido; XP narrativo provisório, auditoria pendente."
@@ -21,7 +21,7 @@ character:
     Ladino: 2
     Artífice: 2
   character_level: 4
-  xp_total: 3300
+  xp_total: 4350
   xp_next_level: 6500
   hp_current: 39
   hp_max: 39
@@ -8527,3 +8527,19 @@ day96_bastion_infiltration_and_opening:
   pending_check: {skill: Iniciativa, modifier: 7, rolled: false}
   current_location: "Terraço lateral externo Bastião de Cinzas"
   last_saved_turn: 2237
+
+
+day96_bastion_battle_resolved:
+  scene: "Bastião de Cinzas, Dia96 anoitecer"
+  activity: "Eron informa iniciativa19+7=26, autoriza rolagens e uso de recursos até fim. Combate coletivo adjudicado por destacamentos com testes e tempo definidos antes dos sorteios; combate pessoal individual. Rolador Python canônico executado em /tmp/eron2239, hash d35af70119bf684ea055619bb10678a1c4b03bbb verificado; 39 expressões executadas, mais dado jogador. Vigia2 ataque fora de ordem desconsiderado (falhou e não afetou HP). Eron derruba primeiro vigia arco curto13 dano com furtivo, Guardião crítico16 derruba segundo; uma flecha gasta. 260 unidades expedicionárias potencialmente atravessam em etapas,12 Guardiões na Lança,40 reforços em reserva; nenhuma unidade extra despachada. Falhas causam atraso e 9 construtos incapacitados (3 Sentinelas,4 Bastiões,1 Guardião,1 Colosso),15 danificados ainda operacionais, nenhuma perda permanente confirmada. Extração desativada05:24; Morvathrax libertado05:54 (14PV iniciais +15+16=45); dragão prateado libertado07:24 (11+13+14=38);7 reféns vivos libertados08:54,1 morto antes da chegada; terceira câmara vazia. 4 maiores e3 comuns institucionais consumidas, curas maiores31/27, comuns9/7/8. Duas evacuações falham, resistência organizada cessa13:24, nova evacuação após rendição sucesso16 CD12, final14:12; resgatados em Thûn-Khazad, curadores. Census NPC adjudicado: guarnição84 combatentes; oito mortos,74 rendidos (12 feridos),2 ausentes não confirmação fuga;10 técnicos detidos separados. Forte controlado, retirada final/inspeção/decisão sobre detidos pendentes, Caminho aberto e guardado. Eron HP39/39,slots2/2,9 comuns pessoais, sem gasto monetário. XP +400 pela contribuição pessoal e resolução do desafio (não individualmente por mortos), base último diário XP3950, total4350 provisório, divergências antigas a auditar."
+  battle: {status: "resistência organizada encerrada", initiative_eron: 26, rescue_free_elapsed_seconds: 534, resistance_end_seconds: 804, evacuation_end_seconds: 852, rounds_total: 142, target_rescue_seconds: 600, target_liberation_met: true, evacuation_exceeded_target: true}
+  rescued_dragons: [{name: Morvathrax, type: "negro jovem", hp: 45, alive: true, custody: "curadores Thûn-Khazad"},{name: "não identificado", type: "prateado jovem", hp: 38, alive: true, custody: "curadores Thûn-Khazad"}]
+  prisoners: {rescued_alive: 7, found_dead: 1, enemy_combatants_surrendered: 74, enemy_wounded_subset: 12, enemy_dead: 8, enemy_unaccounted: 2, technicians_detained: 10}
+  military_casualties: {disabled_total: 9, disabled_by_type: {sentinels: 3, bastions: 4, guardians: 1, colossi: 1}, damaged_operational: 15, permanent_loss_confirmed: 0, effective_operational_total: 952}
+  potion_census: {institutional_common: 121, institutional_greater: 16, personal_common: 9, common_used: 3, greater_used: 4}
+  new_path_opened: true
+  fortress_controlled: true
+  pending: ["inspeção do Bastião", "custódia dos detidos", "retirada de todas as unidades", "encerramento integral do Caminho"]
+  xp_awarded: 400
+  xp_provisional_total: 4350
+  last_saved_turn: 2239
