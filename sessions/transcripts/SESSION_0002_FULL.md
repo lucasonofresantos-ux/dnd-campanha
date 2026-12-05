@@ -8457,3 +8457,44 @@ Lethárien volta-se para ti.
 - **Linha de missão ativa:** Regularização territorial de Vhalmor e planejamento da proteção territorial dos demais Caminhos.
 - **Eventos cruciais ocorridos:** Barak-Zirak considerado como possível próxima prioridade de aquisição territorial; Vaeltharion oferece auxílio no reconhecimento.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2142] JOGADOR — 2026-12-05
+
+- Primeiro quero garantir o título de Thorandin, lá teremos bastante área para caça e pesca e seria bom que o nosso amigo aquático consegui se chegar lá...
+- Sistema crie uma maneira de transportar nosso amigo até lá por favor
+- O mar e a região fluvial seria ótimo para ele também&#x20;
+- Lá já supri tranquilamente e com sobra nossos amigos alados, então melhor trabalhar abaixo da capacidade que acima, isso fora o vale e o Veyra, mas lá não tem indícios de caçadores de dragão pelo que vi
+
+## [2143] MESTRE — 2026-12-05
+
+Ssyraeth emerge parcialmente do reservatório, formando uma silhueta de água cristalina.
+
+— O mar, Eron? Lembro-me de quando conversamos sobre isso. Ficaria muito feliz em conhecer Thoradin, seus rios e as águas costeiras. E poderei ajudar nossos amigos alados a localizar cardumes sem comprometer sua reprodução.
+
+**Sistema:**
+
+— Ordem recebida, Guardião. Encaminharei aos engenheiros o desenvolvimento de uma câmara aquática de transporte, com circulação de água e dimensões compatíveis com Ssyraeth. Serão verificadas as passagens internas entre Barak-Zirak e Thoradin. O projeto será desenvolvido em colaboração com o próprio Ssyraeth, permitindo viagens de ida e volta sem comprometer o selamento dos acessos exteriores.
+
+Vaeltharion concorda.
+
+— A região que visitamos parece promissora. Não vimos indícios de caçadores de dragões por lá, mas manteremos nosso protocolo de segurança. Quanto maior a variedade de territórios de caça, menor a pressão sobre cada um deles.
+
+Tharandor acrescenta:
+
+— E, antes de estabelecer uma rotina de pesca, poderemos conhecer as populações locais. Trabalhar abaixo da capacidade de renovação de cada ambiente é uma excelente escolha.
+
+Ssyraeth deixa escapar uma risada, como água correndo sobre pedras.
+
+— Finalmente conhecerei o mar contigo, meu amigo!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 91.
+- **NPCs presentes e relação:** Thaelion, Aeltharion, Vaeltharion, Lethárien, Tharandor e Ssyraeth.
+- **Linha de missão ativa:** Aquisição definitiva de Vhalmor e preparação de Thoradin.
+- **Eventos cruciais ocorridos:** Autorizado o desenvolvimento de transporte aquático para Ssyraeth entre os Caminhos; estabelecida a conservação dos recursos pesqueiros e de caça como prioridade.
+- **Condições do jogador:** Alimentado, sem condições adversas.
