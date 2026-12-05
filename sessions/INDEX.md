@@ -638,3 +638,5 @@
 - [2100–2101] Dia90. Protocolo de Vhalmor e depósito de 25000PO em pedras; 400PO taxas, crédito 24600PO, 5000PO pedras restantes. Posse/licença pendentes. SESSION_0002_FULL.md.
 
 - [2102–2103] Dia91 08h00. Descanso longo junto aos dragões, cortesia de Alaric; posse provisória e licença de levantamento 120 dias concedidas, certidão preliminar entregue. SESSION_0002_FULL.md.
+
+- [2104–2105] Dia91. Despedida e solicitação de comunicado diplomático ao rei sobre dragões; mapas de Odran pendentes. SESSION_0002_FULL.md.
