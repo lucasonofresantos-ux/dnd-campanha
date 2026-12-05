@@ -7809,3 +7809,15 @@ day91_alaric_farewell_and_diplomatic_notice:
   maps_collected: false
   survey_started: false
   last_saved_turn: 2105
+
+
+day91_return_to_thun_khazad_with_maps:
+  activity: "Eron autoriza buscar mapas e retornar ao Salão. Odran entrega cartografia provincial, litoral, rios, cadeias montanhosas e caminhos comerciais; sem cobrança estabelecida. Eron, Vaeltharion e Aeltharion retornam discretamente ao Salão por rota conhecida dos dragões, sem detalhamento ou hora exata. Sistema recebe Guardião e reporta qualitativamente seis Caminhos operacionais, sem emergência imediata, atividades anteriores em continuidade. Novas contagens, estoques, frota, posições familiares/Ed e pendências detalhadas não aferidos; não regredir nem inferir valores do Dia80. Relato qualitativo adjudicado para cena atual. Imagem ilustrativa. Nenhum levantamento de Vhalmor iniciado, contato com Ed, nova despesa, dado ou alteração mecânica."
+  scene: "Salão dos Seis Caminhos, Dia91"
+  party_present: [Eron, Aeltharion, Vaeltharion]
+  maps_collected: true
+  survey_started: false
+  six_paths_operational: true
+  immediate_emergency_reported: false
+  quantitative_report_pending: true
+  last_saved_turn: 2107
