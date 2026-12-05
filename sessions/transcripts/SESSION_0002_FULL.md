@@ -8425,3 +8425,35 @@ Lethárien ri baixinho.
 - **Linha de missão ativa:** Preservação e segurança do Vale.
 - **Eventos cruciais ocorridos:** Reconhecidas as vantagens defensivas naturais das montanhas e dos acessos selados e camuflados.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+[Imagens ilustrativas exibidas no turno 2139: duas buscas visuais de vales montanhosos isolados de fantasia; resultados específicos não preservados.]
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2140] JOGADOR — 2026-12-05
+
+- Uma coisa a menos para me preocupar, e depois de ajeitar Thoradin, ter os títulos acho que o próximo será aqui ou a lança ou a mina mas estou bom de começar por aqui
+
+## [2141] MESTRE — 2026-12-05
+
+Thaelion olha para as montanhas, pensativo.
+
+— Se pretendes adquirir também as terras que cercam Barak-Zirak, acho sensato começares por aqui, filho. Na Lança e na Mina temos instalações protegidas, mas o Vale abriga nossas famílias, nossos alimentos e agora os ninhos dos dragões.
+
+Vaeltharion concorda.
+
+— Posso ajudar-te a reconhecer o território além das montanhas. Conheço parte da região, embora não saiba a quem pertencem todas aquelas terras. Precisaremos descobrir isso antes de procurar alguma autoridade.
+
+Lethárien volta-se para ti.
+
+— Desde que a aquisição sirva para preservar o Vale e suas montanhas, terás nosso apoio. Pretendes conhecer primeiro as terras que nos cercam ou descobrir sob qual reino ou jurisdição estamos?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 91.
+- **NPCs presentes e relação:** Thaelion, Aeltharion, Vaeltharion e os três administradores do Vale.
+- **Linha de missão ativa:** Regularização territorial de Vhalmor e planejamento da proteção territorial dos demais Caminhos.
+- **Eventos cruciais ocorridos:** Barak-Zirak considerado como possível próxima prioridade de aquisição territorial; Vaeltharion oferece auxílio no reconhecimento.
+- **Condições do jogador:** Alimentado, sem condições adversas.
