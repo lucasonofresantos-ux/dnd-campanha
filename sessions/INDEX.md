@@ -688,3 +688,5 @@
 - [2150–2151] Dia91. Aldric relata efetivo destacado, detenções e busca pendente por Voss; oferece conversa reservada. SESSION_0002_FULL.md.
 
 - [2152–2153] Dia91. Aldric apresenta documentação apreendida e pista de carruagem relacionada a Voss; Aeltharion permanece na praça. SESSION_0002_FULL.md.
+
+- [2154–2155] Dia91. Proposta de busca aérea por Voss e documentação oferecida por Aldric. SESSION_0002_FULL.md.
