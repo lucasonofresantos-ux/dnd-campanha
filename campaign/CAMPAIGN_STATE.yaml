@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2138] JOGADOR — defesas naturais do Vale."
-  last_saved_dm_turn: "[2139] MESTRE — aliados reconhecem obstáculos naturais e importância do sigilo."
+  last_saved_player_turn: "[2140] JOGADOR — possível próxima prioridade territorial."
+  last_saved_dm_turn: "[2141] MESTRE — aliados discutem proteção territorial do Vale."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -7977,3 +7977,12 @@ day91_valley_natural_defenses_discussion:
   scene: "Barak-Zirak, Dia91"
   activity: "Eron destaca cadeia montanhosa praticamente intransponível para exército terrestre, acessos selados e camuflados, e ausência de intenção de transformar Vale em campo de batalha. Vaeltharion e Thaelion reconhecem obstáculos logísticos ao ataque convencional, sem presumir invulnerabilidade; mantêm importância de vigilância aérea e sigilo. Aeltharion e Lethárien brincam a respeito de alimentação. Discussão hipotética, sem ataque, alerta, obra, nova ordem, teste ou gasto."
   last_saved_turn: 2139
+
+
+day91_next_territorial_acquisition_discussion:
+  scene: "Barak-Zirak, Dia91"
+  activity: "Eron considera, após ajeitar Thoradin e obter títulos, tratar do Vale, Lança ou Mina, inclinado a começar pelo Vale. Thaelion considera proteção territorial do Vale sensata; Vaeltharion oferece reconhecimento da região adjacente, sem conhecer todos os proprietários; Lethárien manifesta apoio condicionado à preservação e pergunta sobre reconhecimento ou jurisdição. Intenção preliminar interpretada como possível aquisição territorial, sem decisão executiva. Título definitivo de Vhalmor continua pendente, nenhum novo requerimento, levantamento, deslocamento, gasto ou teste."
+  potential_next_territorial_priority: "Barak-Zirak; Dun-Khazâr e Karak-Mith também considerados."
+  jurisdiction_identified: false
+  reconnaissance_started: false
+  last_saved_turn: 2141
