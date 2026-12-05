@@ -8038,3 +8038,50 @@ Thar’Gorun concorda.
 - **Eventos cruciais ocorridos:** Capacidade de regeneração estimada; extração atual equivalente a aproximadamente 6% da regeneração total.
 - **Condições do jogador:** Alimentado, sem novas condições adversas.
 - **Extração:** Mantida nos níveis atuais, sem autorização de aumento.
+
+**GitHub:** transcrição e relatório de extração registrados, com todos os commits confirmados.
+
+## [2122] JOGADOR — 2026-12-05
+
+- concordo plenamente, e pedras preciosas como estamos?
+
+## [2123] MESTRE — 2026-12-05
+
+Gharum indica a câmara de classificação mineral, onde os construtos separam as pedras brutas por tamanho, pureza e qualidade.
+
+— Também estamos encontrando novas pedras preciosas durante a extração dos demais minérios, Guardião. E não estamos explorando especificamente os veios de gemas.
+
+O Sistema apresenta o balanço das reservas.
+
+## Pedras preciosas — Dia 91
+
+| Descrição | Valor estimado |
+|---|---:|
+| Reserva anteriormente catalogada | 134.600 PO |
+| Retirada para aquisição de Vhalmor | −30.000 PO |
+| Avaliação das 73 novas gemas | +8.600 PO |
+| **Reserva catalogada no complexo** | **113.200 PO** |
+| Pedras na sua Bolsa Porta-Tudo | 5.000 PO |
+| **Patrimônio disponível em gemas catalogadas** | **118.200 PO** |
+
+O valor não inclui novas pedras ainda em classificação, cristais rúnicos ou o crédito depositado com o conde.
+
+— Possuímos diamantes, rubis, safiras, esmeraldas, topázios, águas-marinhas, granadas, ametistas, ônix, ágatas, jaspes e quartzos.
+
+Gruner pega uma pedra bruta e examina sua transparência contra a iluminação rúnica.
+
+— Filho, temos outra oportunidade comercial aqui. Podemos lapidar essas pedras na Oficina e fabricar joias. Não precisamos vender apenas matéria-prima.
+
+Thar’Gorun acrescenta:
+
+— Podemos também estudar a regeneração específica dos veios de pedras preciosas. Até agora, sua extração tem sido principalmente incidental. Não estabelecemos uma capacidade sustentável exclusiva para elas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Karak-Mith — Dia 91.
+- **NPCs presentes:** Gruner, Gharum, Thar’Gorun e Sistema.
+- **Linha de missão ativa:** Expansão industrial e comercial de Thûn-Khazad.
+- **Eventos cruciais ocorridos:** Atualização da avaliação das reservas de gemas.
+- **Condições do jogador:** Alimentado, sem novas condições adversas.
