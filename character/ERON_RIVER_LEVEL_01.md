@@ -859,3 +859,6 @@ Dia93, turno2217: amostra rochosa, referências e cópia da planta logística do
 
 
 Dia94, turno2225: refeição, descanso longo de oito horas sem interrupção e café; recursos recuperáveis de descanso longo restaurados, sem gasto novo de itens ou moeda, nenhuma condição adversa. Ferramenta rúnica experimental preparada pelo Saber, ainda não entregue ao personagem nem testada no Bastião.
+
+
+Dia96, turno2233: dois dias de preparação com alimentação e repouso, descanso longo concluído, recursos recuperáveis restaurados; nove poções comuns permanecem na Bolsa Porta-Tudo segundo última conciliação (nenhuma nova transferência ou consumo nesta espera). Sem gasto pessoal ou alteração mecânica adicional.
