@@ -9087,3 +9087,44 @@ O Lorde-Protetor observa a porta da cela fechar-se.
 - **Linha de missão ativa:** Interrogatório de Voss e planejamento do resgate no Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Voss encarcerado em cela individual; quatro Guardiões seguem com a carruagem e os três detidos para Ribeira Alta.
 - **Condições do jogador:** Sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2174] JOGADOR — 2026-12-05
+
+- Concordo, e o grupo que vinha com os caçadores que nos derrotamos quando resgatamos o bronze já chegaram?
+- Vamos ver oque o voss tem, qualquer coisa ameaçamos ele com a liberdade
+
+## [2175] MESTRE — 2026-12-05
+
+**Sistema:**
+
+— Sim, Guardião. Os oito caçadores capturados nas ravinas ocidentais chegaram no Dia 89, às 18h40. A equipe de seis unidades enviada por Gruner para recuperar as carroças, os cavalos e os equipamentos também retornou. O material está sob custódia para conferência e catalogação.
+
+Brakka ri ao ouvir tua última observação.
+
+— Ameaçar o sujeito com a liberdade... Essa é nova. Mas, considerando quem o procura, talvez funcione mesmo.
+
+Na sala de interrogatórios, Voss é colocado diante de ti e de Aldric, sob vigilância dos Guardiões. O Lorde-Protetor deposita a pasta de documentos sobre a mesa.
+
+— Comecemos pelo Regente, Voss. Quem transmite suas ordens na capital?
+
+Voss demora alguns segundos antes de responder.
+
+— Cassian Merrow. É um conselheiro de Valenfort, ligado à chancelaria. Entregava-me instruções e recebia os relatórios que precisavam chegar ao Regente. Não posso afirmar que seja o próprio Regente, mas era meu contato direto.
+
+Ele indica a pasta.
+
+— Procurem as iniciais C.M. na lista de encontros. Não estou pedindo absolvição, Aldric. Estou pedindo para continuar vivo.
+
+Aldric abre a lista e procura a referência indicada.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Sala de interrogatórios de Dun-Khazâr — Dia 91, à noite.
+- **NPCs presentes e relação:** Aldric, Brakka e Guardiões; Marius Voss sob custódia.
+- **Linha de missão ativa:** Identificação do Regente e seus colaboradores na capital.
+- **Eventos cruciais ocorridos:** Confirmado o retorno da equipe de recuperação das ravinas; Voss indica Cassian Merrow como contato na capital, declaração ainda sujeita à verificação.
+- **Condições do jogador:** Sem condições adversas.
