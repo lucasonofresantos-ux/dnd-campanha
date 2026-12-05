@@ -8493,3 +8493,18 @@ day94_96_two_day_preparation_and_production:
   rescue_clock_started: false
   long_rest_completed: true
   last_saved_turn: 2233
+
+
+day96_bastion_advance_recon_and_conditional_activation:
+  scene: "Dun-Khazâr manhã; arredores Bastião Dia96 final da tarde"
+  activity: "Eron ordena prontidão destacamento e reforços, carona voluntária, incursão prévia para desativar disparadores e abrir portão, conexão estabilizada mas fechada, autoriza abertura condicionada à identificação no ponto. Sistema mantém272+40=312 prontidão, outras forças mobilizáveis preservando guarnições. Engenheiro entrega ferramenta rúnica experimental e chave de ativação vinculada à matriz (artefato específico de cenário, não item oficial), verificação local, transmissão remota ainda não testada; sem ligação fechada não detecta presença diretamente, chave aciona sinal quando Eron pronto no terraço, abertura condicionada reconhecimento alinhamento/autorização. Thaelion permanece Lança. Aeltharion aceita transporte, Kharadrax escolta voluntária, viagem pelo Veyra com pouso seguro usado no reconhecimento anterior, chegada qualitativa final da tarde. Nenhum ingresso Bastião, desativação, abertura, identificação remota, transferência de tropa, combate, gasto ou novo teste rolado. Percepção+7 e Furtividade+9 solicitadas, aguardadas."
+  readiness: {expedition_original: 272, reinforcements_ready: 40, initial_ready_total: 312, other_onsite_total_including_garrisons: 585, detached: 64}
+  activation_key: {custody: Eron, local_verified: true, remote_tested: false, used: false, opens_only_on_authorization_and_alignment: true}
+  rune_tool: {custody: Eron, experimental: true, tested_on_target: false}
+  conditional_activation_authorized: true
+  new_path_opened: false
+  rescue_clock_started: false
+  current_location: "Arredores Bastião de Cinzas, antigo ponto abrigado"
+  companions: [Aeltharion, Kharadrax]
+  pending_checks: [{skill: Percepção, modifier: 7, rolled: false}, {skill: Furtividade, modifier: 9, rolled: false}]
+  last_saved_turn: 2235
