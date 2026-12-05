@@ -728,3 +728,5 @@
 - [2190–2191] Dia92. Investigação25; entreposto oriental revistado, bens e mapa de remessa Dia94 apreendidos; falta escritório Valenfort. SESSION_0002_FULL.md.
 
 - [2192–2193] Dia92. Retorno e análise documental; dossiê Merrow produzido; avaliação de 36 gemas em 8000 PO, sem incorporação de bens. SESSION_0002_FULL.md.
+
+- [2194–2195] Dia92. Discussão sobre limitações políticas e logísticas do Bastião de Cinzas; nenhuma incursão iniciada. SESSION_0002_FULL.md.
