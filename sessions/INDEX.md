@@ -606,3 +606,5 @@
 - [2068–2069] Dia90, Salmara. Eron menciona amigos alados e embarcações próprias; Odran propõe apresentação a criadores no Dia91 e fornecimento mensal em metais. Sem contrato. SESSION_0002_FULL.md.
 
 - [2070–2071] Dia90, Salmara. Negócios adiados, frota não divulgada; brinde e pergunta de Garran a Vaeltharion sobre ovelhas. SESSION_0002_FULL.md.
+
+- [2072–2073] Dia90, Salmara. Eron informa consumo aproximado de uma ovelha por dragão ao dia; Odran pergunta quantos dragões conhece. SESSION_0002_FULL.md.
