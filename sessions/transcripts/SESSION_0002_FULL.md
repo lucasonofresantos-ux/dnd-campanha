@@ -8640,3 +8640,45 @@ Aldric indica o edifício da intendência.
 - **Linha de missão ativa:** Desmantelar a rede de corrupção de Ribeira Alta e localizar Marius Voss.
 - **Eventos cruciais ocorridos:** Aldric relata a distribuição das 60 unidades, três detenções e buscas em andamento por Voss.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2152] JOGADOR — 2026-12-05
+
+- Então vamos e me apresente oque tem, meu irmão consegue ficar um tempo sozinho, acho que você não passa na porta
+
+## [2153] MESTRE — 2026-12-05
+
+Aeltharion olha para a porta da intendência, depois para as próprias asas.
+
+— É, irmão. Acho que a porta perderia essa discussão. Vou ficar na praça. Não demores.
+
+Aldric conduz-te a uma sala reservada da intendência. Sobre uma grande mesa de carvalho estão livros contábeis, correspondências, registros de passagem e documentos apreendidos durante as buscas.
+
+— Confrontamos parte disso com o dossiê que me entregaste. Olha.
+
+Ele abre três conjuntos de documentos.
+
+| Documento apreendido | Informação encontrada |
+|---|---|
+| Livros contábeis | Pagamentos a intermediários que também aparecem nos documentos de Aldren Marwick. |
+| Autorizações administrativas | Liberações de mercadorias e despesas assinadas por Selene Dareth, algumas sem justificativa registrada. |
+| Correspondência da intendência | Ordens de Alaric para restringir o acesso a determinados registros e encaminhar cópias a intermediários. |
+
+Aldric separa então uma folha dobrada.
+
+— Mas isto me preocupa mais. Encontramos um registro de saída de uma carruagem coberta no final da tarde de ontem, antes de chegarmos. O transporte foi autorizado por um escritório ligado a Voss. O destino declarado era Valenfort, mas não conseguimos confirmar quem estava dentro nem se a carruagem seguiu realmente para a capital.
+
+Ele empurra os documentos em tua direção.
+
+— Quero tua opinião. Conheces essa gente e os documentos originais melhor do que meus oficiais.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Sala reservada da intendência de Ribeira Alta — Dia 91, à tarde.
+- **NPCs presentes e relação:** Aldric de Montfort (aliado); Aeltharion permanece na praça.
+- **Linha de missão ativa:** Investigação da rede de corrupção e localização de Marius Voss.
+- **Eventos cruciais ocorridos:** Apresentados documentos apreendidos e uma pista ainda não confirmada de transporte ligado a Voss com destino declarado a Valenfort.
+- **Condições do jogador:** Alimentado, sem condições adversas.
