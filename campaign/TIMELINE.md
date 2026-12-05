@@ -1638,3 +1638,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, Barak-Zirak. Eron autoriza alimentação assistida e prioridade na caça permitida no Vale para Vyranthessa e Nyssareth durante recuperação; Vyranthessa pode permanecer junto aos três ovos. Administradores aceitam; Vaeltharion pretende comunicar decisão. Sem entrega efetiva de alimento, caça, gasto ou teste. Turnos2134–2135.
 
 - Dia91, Barak-Zirak. Eron manifesta confiança nas defesas do Vale; Aeltharion, Vaeltharion, Thaelion e Tharandor comentam força, sigilo e preservação do lar. Nenhuma ordem adicional, teste, gasto ou alteração de efetivos. Turnos2136–2137.
+
+- Dia91, Barak-Zirak. Eron e aliados discutem vantagens defensivas da cadeia montanhosa, acessos selados/camuflados, vigilância aérea e sigilo; hipótese sem ameaça concreta ou nova ordem. Turnos2138–2139.
