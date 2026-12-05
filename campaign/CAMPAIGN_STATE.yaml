@@ -72,7 +72,7 @@ character:
     bright_light_ft: 30
     additional_dim_light_ft: 30
   underground_sleep:
-    last_long_rest_finished: "Dia94 06h00 — Salão dos Seis Caminhos"
+    last_long_rest_finished: "Dia96 manhã — Thûn-Khazad"
     sleep_started: "Dia23 após 19h29"
     sleep_finished: "Dia24 04h00"
     new_long_rest_benefits: true
@@ -8482,3 +8482,14 @@ day94_closed_alignment_test_and_rescue_window:
   alignment_test_authorization_pending: false
   actual_activation_authorization_pending: true
   last_saved_turn: 2231
+
+
+day94_96_two_day_preparation_and_production:
+  scene: "Thûn-Khazad, Dia94 manhã–Dia96 manhã, Dun-Khazâr"
+  activity: "Eron autoriza aguardar dois dias para produção e preparação. Rotina alimentação/repouso, descanso longo final Dia96 manhã, sem atividade específica de risco nem rolagem. Sistema atualiza censo a961 (745 Sentinelas,68 Guardiões,76 Bastiões,40 Artilharia,32 Colossos) com 40 concluídas desde último censo Dia93 (0/16/12/8/4), média20/dia respeitada, 64 destacadas em Ribeira Alta, 897 no complexo incluindo novas40, destacamento original272 mantido, reforços disponíveis não incorporados. Estoque medicinal conciliado: último inventário Dia79 86 comuns Saber,24 Lança,8 maiores Lança,9 comuns Eron após Lina. Concluídas14 comuns para meta100 Saber, 12 maiores novos no Saber (6 no intervalo Dia94–96), compatível com seis especialistas, dois ciclos de cinco dias de trabalho após verificação da fórmula/ingredientes; contabilização nova do Mestre, não recuperação literal lacunas. Insumos institucionais equivalentes350PO comuns e1200PO maiores desde Dia79, sem compra externa ou débito pessoal, não dupla contagem das reservas já existentes. Fonte consultada D&D Beyond Basic Rules 2024 Magic Items, criação incomum 10 dias/200PO, consumível metade: https://www.dndbeyond.com/sources/dnd/br-2024/magic-items ; alíquota comum específica já registrada. Outros lotes não contados. Equipes médicas prontas, matriz e ferramenta experimental preparadas, simulações locais, nenhuma ligação aberta. Vigilância Ribeira Alta informa carga Dia94 não saiu do entreposto apreendido, eventual rota alternativa desconhecida. Sem novo resultado de Aldric, combate, abertura, passagem, gasto pessoal ou rolagem. Prazo de resgate10min ainda não iniciado."
+  military_census: {sentinels: 745, fortress_guardians: 68, runic_bastions: 76, runic_artillery: 40, military_engineering_colossi: 32, total: 961, detached: 64, onsite_total: 897, newly_completed: 40, original_expedition: 272, reinforcements_available: 40}
+  potion_census: {saber_common: 100, saber_greater: 12, lance_common: 24, lance_greater: 8, institutional_common: 124, institutional_greater: 20, personal_common: 9, personal_greater: 0, greater_completed_during_wait: 6, ingredient_gp_equivalent_consumed_since_day79: 1550, external_coin_cost: 0}
+  new_path_opened: false
+  rescue_clock_started: false
+  long_rest_completed: true
+  last_saved_turn: 2233
