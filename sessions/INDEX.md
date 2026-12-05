@@ -730,3 +730,5 @@
 - [2192–2193] Dia92. Retorno e análise documental; dossiê Merrow produzido; avaliação de 36 gemas em 8000 PO, sem incorporação de bens. SESSION_0002_FULL.md.
 
 - [2194–2195] Dia92. Discussão sobre limitações políticas e logísticas do Bastião de Cinzas; nenhuma incursão iniciada. SESSION_0002_FULL.md.
+
+- [2196–2197] Dia92. Refeição e atribuição do planejamento do Bastião a Eron; Valenfort a Aldric. SESSION_0002_FULL.md.
