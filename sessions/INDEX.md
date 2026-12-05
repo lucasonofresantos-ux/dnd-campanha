@@ -710,3 +710,5 @@
 - [2172–2173] Dia91. Voss transferido às celas da Lança; quatro Guardiões escoltam carruagem e três detidos para Ribeira Alta. SESSION_0002_FULL.md.
 
 - [2174–2175] Dia91. Confirmado retorno da equipe das ravinas; Voss indica Cassian Merrow como contato na capital. SESSION_0002_FULL.md.
+
+- [2176–2177] Dia91. Aldric esclarece delegação interina da capital; Merrow não é responsável pelo governo. SESSION_0002_FULL.md.
