@@ -7584,3 +7584,14 @@ day80_second_camp_insight_and_letter_offer:
   assassination_order_confirmed: false
   initiative_started: false
   last_saved_turn: 2065
+
+
+# Retomada após lacuna de sincronização: não inferir recursos atuais a partir do Dia80.
+day90_salmara_trade_negotiations:
+  scene: "Porto de Salmara, Maré Alta, Reino de Elyndor, Dia90"
+  participants: [Eron, Odran Marés, Garran Velmont, "irmão de Eron", Vaeltharion]
+  context_source: "Contexto recente recuperado; transcrição intermediária indisponível após [2065]."
+  state_reconciliation_pending: true
+  activity: "Eron afirma disponibilidade de estanho e ferro beneficiado, aço de qualidade sujeito a conferência. Odran estima fornecimento em 15/60 dias: bovinos 40/200, ovelhas 150/600, cabras 100/400, suínos 60/250, galinhas 300/1200, patos e gansos 100/400, cavalos 15/60, mulas 20/80. Quantidades estimativas narrativas, não contratos. Odran pergunta finalidade dos animais e disponibilidade de embarcações. Nenhum preço acertado, transação, rolagem ou mudança de recurso nesta interação."
+  trade_contract_signed: false
+  last_saved_turn: 2067
