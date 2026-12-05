@@ -1696,3 +1696,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia92, manhã, Thûn-Khazad. Retorno com provas/bens; análise de cartas, pagamentos, listas, arquivos Solar e manifestos produz dossiê contra Merrow, fundamento de busca/prisão preventiva segundo Aldric; autenticação independente sinete e identidade Regente pendentes. 36 gemas classificadas em 8000 PO, total estimado apreensões 59260 PO excluindo equipamento, sob conferência. Próximos mandados/viagem pendentes; sem teste, gasto ou descanso. Turnos2192–2193.
 
 - Dia92, manhã, Salão. Eron alerta para dificuldade e situação extraterritorial do Bastião; Aldric, Thaelion e Brakka discutem jurisdição, inteligência, transporte, abastecimento e evacuação, sugerem reconhecimento e mais provas na capital. Nenhuma operação iniciada, teste ou gasto. Turnos2194–2195.
+
+- Dia92, manhã. Eron assume planejamento do Bastião, Aldric aceita concentrar-se em Valenfort; grupo segue ao refeitório e conclui refeição. Nenhum projeto ou incursão iniciados, teste, descanso longo ou gasto. Turnos2196–2197.
