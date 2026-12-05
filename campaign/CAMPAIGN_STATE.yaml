@@ -7604,3 +7604,11 @@ day90_salmara_recurring_livestock_offer:
   fleet_size_disclosed: false
   breeder_introduction_offered_day: 91
   last_saved_turn: 2069
+
+
+day90_salmara_trade_deferred:
+  activity: "Eron adia negociação de animais até avaliar necessidade e alimentação, não divulga tamanho da frota e propõe beber. Odran aceita, serve outra rodada e brinda; Vaeltharion concorda. Garran pergunta ao dragão quantas ovelhas costuma comer em um jantar. Resposta ainda não dada. Nenhum contrato, preço, compra, teste ou alteração mecânica; custo adicional de bebida não estabelecido."
+  scene: "Porto de Salmara, Dia90"
+  fleet_size_disclosed: false
+  trade_contract_signed: false
+  last_saved_turn: 2071
