@@ -7695,3 +7695,14 @@ day90_salmara_payment_and_gems_arrive:
   sheep_delivered: false
   sheep_ready_in_approx_minutes: 15
   last_saved_turn: 2087
+
+
+day90_salmara_gems_stowed_dragon_fed:
+  activity: "Eron guarda bolsa de pedras no valor de 30000PO dentro da Bolsa Porta-Tudo e pede Vaeltharion comer antes da audiência pretendida hoje. Após 15 minutos, uma ovelha assada entregue e consumida por Vaeltharion; segunda reservada ao irmão. Odran alerta que disponibilidade do conde Alaric não garantida, carta de apresentação pode ajudar. Vaeltharion pronto para partir, Eron ainda no cais. Sem despesa adicional ou rolagem. Peso e conteúdo completo da Bolsa Porta-Tudo não aferidos; bolsa de pedras compacta acomodada narrativamente."
+  scene: "Porto de Salmara, Dia90"
+  gemstones_storage: "Bolsa Porta-Tudo"
+  gemstones_value_gp: 30000
+  sheep_consumed_by_vaeltharion: 1
+  sheep_reserved_for_brother: 1
+  audience_confirmed: false
+  last_saved_turn: 2089
