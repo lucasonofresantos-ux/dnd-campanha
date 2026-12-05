@@ -1332,3 +1332,6 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-05,ERON-RIVER-ASTERION-001,day91_voss_carriage_aerial_search_eron_perception_turn2161,1,1d20+7,16,"Face natural informada pelo jogador; sucesso, CD reservada",23,true
 
 2026-12-05,ERON-RIVER-ASTERION-001,day91_voss_first_statement_eron_insight_turn2165,1,1d20+5,4,"Execução efetiva Python /tmp/eron2165/dice_roller.py; hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice0; falha, CD reservada",9,true
+
+2026-12-05,ERON-RIVER-ASTERION-001,day91_voss_search_eron_insight_turn2169,1,1d20+5,18,"Face natural informada pelo jogador; sucesso, CD reservada",23,true
+2026-12-05,ERON-RIVER-ASTERION-001,day91_voss_search_eron_investigation_turn2169,1,1d20+6,17,"Face natural informada pelo jogador; sucesso, CD reservada; revista coletiva dos quatro e carruagem",23,true
