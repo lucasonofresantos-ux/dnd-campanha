@@ -758,3 +758,5 @@
 - [2220–2221] Dia93, noite. Primeira leitura mineral promissora, ancoragem não certificada; Sistema aguarda composição de expedição. SESSION_0002_FULL.md.
 
 - [2222–2223] Dia93, noite. Relatório militar detalha distribuição 857 no complexo e 64 destacados; aguarda composição expedicionária. SESSION_0002_FULL.md.
+
+- [2224–2225] Dia93 noite–Dia94 manhã. Preparação de 272 unidades, descanso longo8h, progresso técnico do Caminho/runas e vistoria preliminar de Ed em Vhalmor. SESSION_0002_FULL.md.
