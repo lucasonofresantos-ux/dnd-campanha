@@ -1758,3 +1758,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite. Eron retorna ao refeitório para jantar e celebrar a vitória no Bastião; Nikka e Gruner o recebem. Turnos2254–2255.
 
 - Dia96 noite. Brinde à vitória no refeitório com Gruner, Nikka e residentes. Turnos2256–2257.
+
+- Dia96 noite. Conversa familiar sobre o ataque surpresa durante a celebração. Turnos2258–2259.
