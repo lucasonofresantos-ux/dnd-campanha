@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2208] JOGADOR — autoriza Percepção com Orientação."
-  last_saved_dm_turn: "[2209] MESTRE — reconhecimento visual bem-sucedido."
+  last_saved_player_turn: "[2210] JOGADOR — aproximação e coleta, três testes."
+  last_saved_dm_turn: "[2211] MESTRE — amostra e reconhecimento do terraço."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8376,3 +8376,12 @@ day93_bastion_visual_recon:
   possible_anchor_site: "Terraço rochoso junto à muralha lateral; não examinado, não certificado"
   pending_check: null
   last_saved_turn: 2209
+
+
+day93_bastion_terrace_recon_sample:
+  scene: "Terraço rochoso lateral Bastião de Cinzas, Dia93 manhã"
+  activity: "Eron aproxima-se sozinho, Thaelion em observação, dragões abrigados. Furtividade natural20+9=29, Percepção19+7=26, Prestidigitação16+7=23, três dados jogador, sucessos, sem Python. Retira fragmento de afloramento por fratura natural, registra referências relativas muralha/estrada/acidentes, amostra consigo. Terraço externo aprox30x18m relativamente plano, encosta parcialmente cobre, passagem de serviço com trabalhadores e porta reforçada rúnica de função desconhecida, aberturas de ventilação indiciam instalações internas. Local promissor mas não certificado, fora muralha. Nenhum sinal de detecção observado, Eron protegido junto coleta, sem ingresso, retorno, abertura, gasto, dano ou combate. Amostra e referências pendentes de análise de viabilidade pelo Sistema."
+  recon_rolls: [{skill: Furtividade, face: 20, modifier: 9, total: 29, success: true}, {skill: Percepção, face: 19, modifier: 7, total: 26, success: true}, {skill: Prestidigitação, face: 16, modifier: 7, total: 23, success: true}]
+  anchor_sample: {source: "Afloramento do terraço lateral externo Bastião", quantity: 1, custody: Eron, analysed: false, dimensions_m_estimated: [30, 18], relative_references_recorded: true}
+  current_location: "Terraço rochoso lateral Bastião de Cinzas"
+  last_saved_turn: 2211
