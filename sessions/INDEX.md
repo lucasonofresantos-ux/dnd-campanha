@@ -658,3 +658,5 @@
 - [2120–2121] Dia91. Estimativa de extração e regeneração de Karak-Mith apresentada (~6%); nenhuma ampliação efetiva. SESSION_0002_FULL.md.
 
 - [2122–2123] Dia91. Balanço estimado de gemas, proposta de lapidação e estudo de regeneração específica. SESSION_0002_FULL.md.
+
+- [2124–2125] Dia91. Bem-estar dos elementais e funcionamento da passagem confirmados; possível visita de conterrâneos ainda não autorizada. SESSION_0002_FULL.md.
