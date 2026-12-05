@@ -8130,3 +8130,37 @@ Gharum volta-se para ti.
 - **Linha de missão ativa:** Desenvolvimento de Thûn-Khazad.
 - **Eventos cruciais ocorridos:** Confirmada a estabilidade da passagem elemental e o bem-estar dos seis elementais aliados.
 - **Condições do jogador:** Alimentado, sem novas condições adversas.
+
+**GitHub:** transcrição e estado da campanha atualizados, com todos os commits confirmados.
+
+## [2126] JOGADOR — 2026-12-05
+
+- Não vejo problema são parte de nossas população
+
+## [2127] MESTRE — 2026-12-05
+
+Gharum inclina a enorme cabeça de pedra em agradecimento.
+
+— É bom ouvir isso, Eron. Há uma grande diferença entre sermos tolerados em um território e pertencermos a ele.
+
+Thar’Gorun responde com satisfação:
+
+— Transmitiremos o convite aos nossos conterrâneos. Alguns desejam estudar as formações minerais daqui, outros simplesmente conhecer um mundo diferente do nosso.
+
+Gruner cruza os braços, sorrindo.
+
+— Anões, goblins, elfos, humanos, dragões, elementais, uma dríade e um ente... Filho, estou começando a achar que somos nós os habitantes mais comuns deste lugar.
+
+Gharum solta uma gargalhada que faz vibrar o piso.
+
+— E continuaremos preservando Karak-Mith. Tens nossa palavra, Guardião.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Karak-Mith — Dia 91.
+- **NPCs presentes:** Gruner, Gharum e Thar’Gorun.
+- **Linha de missão ativa:** Desenvolvimento e repovoamento de Thûn-Khazad.
+- **Eventos cruciais ocorridos:** Autorizada a recepção de novos elementais da terra, reconhecidos como integrantes da população.
+- **Condições do jogador:** Alimentado, sem condições adversas.
