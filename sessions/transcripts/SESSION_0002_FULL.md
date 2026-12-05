@@ -7141,3 +7141,35 @@ Odran, percebendo teu interesse pela Carta de Fundação, pergunta:
 - **Eventos Cruciais Ocorridos:** Consulta aos quatro documentos legais de Elyndor. Identificada a possibilidade de reconhecimento de direitos ancestrais sem pagamento do valor aquisitivo, mediante comprovação.
 - **Condições do Jogador:** Inalteradas. A titularidade histórica de Vhalmor permanece desconhecida.
 
+**GitHub:** legislação fictícia e interação registradas; commits confirmados. Lacuna histórica dos dias 80–90 permanece pendente.
+
+## [2080] JOGADOR — 2026-12-05
+
+- no momento meu interesse é a aquisição da superfície, subsolo, fluvial e costeiro, depois vejo o resto, mas acho que 30k cobre tudo e sobra mesmo com algum litigio ou entrave...
+- acho que seremos vizinhos
+
+## [2081] MESTRE — 2026-12-05
+
+Odran sorri e estende a mão para ti.
+
+— Então espero que sejamos bons vizinhos, Eron River! Trinta mil peças de ouro constituem uma reserva respeitável. Pelas estimativas que te apresentei, provavelmente serão suficientes, desde que não encontremos concessões valiosas ou restrições impostas pela Coroa.
+
+Garran observa os documentos sobre a mesa.
+
+— Recomendo que protocole os quatro direitos conjuntamente. Assim, ninguém poderá aproveitar a tramitação do teu pedido para tentar obter uma nova concessão mineral ou costeira sobre as mesmas terras, desde que teu requerimento seja válido e anterior.
+
+Odran ergue a caneca.
+
+— E se realmente estabeleceres um porto naquela montanha, podemos nos tornar parceiros comerciais. Seria excelente para Salmara.
+
+— Aos futuros vizinhos!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran, Garran e irmão de Eron. Vaeltharion em viagem.
+- **Linha de Missão Ativa:** Aquisição territorial de Vhalmor.
+- **Eventos Cruciais Ocorridos:** Definido o interesse aquisitivo sobre superfície, subsolo, direitos fluviais e costeiros.
+- **Condições do Jogador:** Inalteradas. Requerimento ainda não protocolado.
+
