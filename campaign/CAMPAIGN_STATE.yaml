@@ -8672,3 +8672,9 @@ day96_dragon_celebration_humor:
   scene: "Salão dos Seis Caminhos, junto ao refeitório, Dia96 noite"
   activity: "Eron brinca sobre desorientação inimiga; Gruner e dragões riem, Nikka brinca sobre modos à mesa. Sem novos fatos operacionais, teste ou descanso longo."
   last_saved_turn: 2277
+
+
+day96_celebration_winding_down:
+  scene: "Salão dos Seis Caminhos, junto ao refeitório, Dia96 noite"
+  activity: "Eron propõe continuar celebração e menciona necessidade de bom sono. Famílias começam a recolher-se; Aeltharion manifesta intenção de descansar no Vale, Nikka incentiva Eron a descansar. Celebração caminha para encerramento. Sem início de descanso longo, teste ou mudança mecânica."
+  last_saved_turn: 2279
