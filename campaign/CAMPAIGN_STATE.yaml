@@ -8594,3 +8594,9 @@ day96_dragon_whereabouts_report:
   scene: "Barak-Zirak, Dia96 noite"
   activity: "Eron pergunta pelos outros dragões. Sistema informa últimas posições confirmadas: Aeltharion/Kharadrax em voo retorno do Bastião pelo Veyra, chegada não confirmada; Vaeltharion/Thalmerion partiram com Aldric para Valenfort Dia92, sem notícia posterior confirmada; Nyssareth, Vyranthessa com três ovos, Morvathrax e Seryndor presentes no Vale. Total oito dragões associados, quatro presentes. Sem nova comunicação externa, chegada, rolagem, gasto ou XP."
   last_saved_turn: 2251
+
+
+day96_valley_renewed_life:
+  scene: "Barak-Zirak, Dia96 noite"
+  activity: "Eron comenta sobre a vida renovada e beleza do Vale. Nyssareth e Vyranthessa concordam; Seryndor aprecia a liberdade e Morvathrax repousa. Três ovos permanecem com Vyranthessa. Sem teste, gasto, XP ou mudança de paradeiro."
+  last_saved_turn: 2253
