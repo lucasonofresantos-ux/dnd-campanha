@@ -696,3 +696,5 @@
 - [2158–2159] Dia91. Descrição da carruagem, entrega de cópias e chegada dos reforços para busca de Voss. SESSION_0002_FULL.md.
 
 - [2160–2161] Dia91. Busca aérea com Aldric; Percepção23 localiza carruagem compatível, ocupantes ainda desconhecidos. SESSION_0002_FULL.md.
+
+- [2162–2163] Dia91. Carruagem interceptada; Aldric identifica Voss, que declara rendição. SESSION_0002_FULL.md.
