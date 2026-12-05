@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2176] JOGADOR — pergunta se Merrow recebeu governo interino."
-  last_saved_dm_turn: "[2177] MESTRE — Aldric esclarece delegação da capital."
+  last_saved_player_turn: "[2178] JOGADOR — exige depoimento integral, Intuição18."
+  last_saved_dm_turn: "[2179] MESTRE — Voss fornece pistas adicionais."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8209,3 +8209,17 @@ day91_aldric_valenfort_delegation_clarification:
   interim_government: "Dois oficiais e um secretário de confiança de Aldric"
   capital_notice_of_voss_capture_sent: false
   last_saved_turn: 2177
+
+
+day91_voss_cooperation_under_release_threat:
+  scene: "Sala de interrogatórios de Dun-Khazâr, Dia91 à noite"
+  activity: "Eron condiciona manutenção em custódia à cooperação integral e ameaça libertar Voss na capital se mentir/omitir/enganar. Voss manifesta medo genuíno conforme Intuição face natural18+5=23, sucesso, jogador, sem Python. Voss declara financiar operações, mercenários e transportes, atribui intermediação a Cassian Merrow, experimentos a Elyndra, logística/contratação a Severin e facilitação regional a Alaric, Marwick e Selene (papéis já recuperados do contexto histórico não literal). Alega lista de encontros indicar Merrow e cartas tratar de transferências ao Bastião e ordens da capital; propriedade em Valenfort antiga casa de registros fechada ao público usada para reuniões, localização exata ainda não fornecida; afirma ter ouvido voz de pessoa chamada Regente por Merrow sem ver rosto. Eron nota cautela especialmente sobre experimentos, não comprova mentira específica nem completude. Aldric anota depoimento; sem carta aberta, soltura realizada, novo mandado, localização verificada ou gasto. Novas alegações introduzidas nesta cena, não retroativamente confirmadas."
+  voss_release_threat_made: true
+  voss_remains_in_custody: true
+  voss_claims_regent_voice_heard: true
+  voss_claims_regent_face_unseen: true
+  valenfort_meeting_property_lead: "Antiga casa de registros, fechada ao público; endereço pendente"
+  voss_claimed_letter_topics: ["transferência de recursos ao Bastião de Cinzas", "ordens da capital"]
+  voss_testimony_verified: false
+  insight_roll: {expression: "1d20+5", face: 18, total: 23, source: player, success: true}
+  last_saved_turn: 2179
