@@ -612,3 +612,5 @@
 - [2074–2075] Dia90, Salmara. Proposta de caça e pesca; relato não confirmado de predador em Vhalmor. SESSION_0002_FULL.md.
 
 - [2076–2077] Dia90, Salmara. Vaeltharion parte para avisar família e solicitar 30000PO em pedras; Eron consulta legislação territorial e Odran oferece quatro cópias. Entregas pendentes. SESSION_0002_FULL.md.
+
+- [2078–2079] Dia90, Salmara. Consulta aos quatro volumes legais: aquisição e reconhecimento de títulos ancestrais; Vhalmor não identificado nos documentos disponíveis. SESSION_0002_FULL.md.
