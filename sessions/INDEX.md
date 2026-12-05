@@ -770,3 +770,5 @@
 - [2232–2233] Dias94–96. Dois dias de preparação, efetivo961 (+40), reserva124 comuns/20 maiores, descanso, Caminho fechado. SESSION_0002_FULL.md.
 
 - [2234–2235] Dia96. Prontidão312, ferramenta e chave entregues, viagem aos arredores Bastião; Percepção/Furtividade pendentes, Caminho fechado. SESSION_0002_FULL.md.
+
+- [2236–2237] Dia96 anoitecer. Sete testes jogador, três lançadores neutralizados, passagem de serviço aberta, Caminho ativado, quatro Guardiões atravessam; alarme verbal, cronômetro iniciado, iniciativa pendente. SESSION_0002_FULL.md.
