@@ -8273,3 +8273,54 @@ Thaelion ri.
 - **Linha de missão ativa:** Integração das famílias e alimentação sustentável dos dragões.
 - **Eventos cruciais ocorridos:** Confirmada a adaptação das famílias, recuperação das dragonessas verdes e estabilidade dos três ovos.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+**GitHub:** transcrição e estado dos seis dragões atualizados, com todos os commits confirmados. A lacuna histórica dos dias 80–90 permanece sinalizada.
+
+## [2132] JOGADOR — 2026-12-05
+
+- Concordo, podem caçar aqui no vale para ajudar na manutenção da população dos herbívoros e dos demais, sejam carnívoros ou peixes de acordo com oque os administradores permitirem, aqui podem caçar sozinhos, e também podem caçar ao redor do vale além dos limites, tem o Veyra e Thoradin também, mas além dos limites do vale, no Veyra e em Thoradin não vão caçar sozinhos, sempre em 3 ou mais, enquanto um desce para abater os outros se mantém no alto e se aparecer problema pelo menos um volta e busca reforços o bom seriam dois, principalmente no Veyra, não quero correr o risco de meus amigos alados ou meu irmão sejam pegos sozinhos, assim teremos tempo hábil para retalhar e libertar
+
+## [2133] MESTRE — 2026-12-05
+
+Vaeltharion fica sério ao ouvir tuas últimas palavras.
+
+— Concordo, meu amigo. Depois do que aconteceu com Nyssareth e Vyranthessa, seria imprudente ignorar essa possibilidade. Não subestimaremos novamente os caçadores de dragões.
+
+Aeltharion concorda.
+
+— Três será o mínimo, irmão. Preferencialmente quatro. Assim, se um de nós estiver em perigo, outro poderá prestar auxílio enquanto dois retornam para buscar reforços.
+
+Tharandor e Thaelion aprovam a proposta.
+
+**Protocolo de caça e segurança dos dragões**
+
+| Região | Procedimento |
+|---|---|
+| Barak-Zirak | Caça individual permitida, conforme orientação dos administradores. |
+| Arredores do Vale | Grupos de pelo menos três dragões. |
+| Veyra | Mínimo de três, preferencialmente quatro. Vigilância aérea permanente. |
+| Thoradin | Mínimo de três, incluindo atividades de pesca costeira. |
+
+- Um dragão desce para caçar enquanto os demais permanecem no ar.
+- Em caso de perigo, pelo menos um retorna imediatamente para buscar reforços, preferencialmente dois quando o grupo permitir.
+- Respeitar os períodos de reprodução, as populações animais, os rebanhos domésticos e os territórios alheios.
+
+Ssyraeth oferece sua colaboração na identificação das áreas adequadas à pesca.
+
+Lethárien acrescenta:
+
+— Vyranthessa poderá permanecer junto aos ovos e receber alimento enquanto necessitar. Nyssareth também não deverá ser pressionada a caçar antes de estar plenamente recuperada.
+
+Vaeltharion aproxima a cabeça de ti.
+
+— Cuidaremos uns dos outros, Eron. E avisaremos os demais sobre o que acabamos de estabelecer.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 91.
+- **NPCs presentes:** Vaeltharion, Aeltharion, Thaelion, Lethárien, Tharandor e Ssyraeth.
+- **Linha de missão ativa:** Segurança dos dragões e alimentação sustentável.
+- **Eventos cruciais ocorridos:** Estabelecido protocolo de caça, vigilância aérea e solicitação de reforços em emergências.
+- **Condições do jogador:** Alimentado, sem condições adversas.
