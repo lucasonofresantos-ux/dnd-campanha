@@ -716,3 +716,5 @@
 - [2178–2179] Dia91. Eron ameaça soltar Voss na capital; Intuição23, novas declarações e pista de local de reuniões. SESSION_0002_FULL.md.
 
 - [2180–2181] Dia91. Voss admite ter financiado experimentos sabendo das mortes e de prisioneiros não voluntários; pista de cartas privadas com Elyndra. SESSION_0002_FULL.md.
+
+- [2182–2183] Dia91. Voss fornece pistas escritas sobre cartas privadas e quatro cofres; nenhuma apreensão executada. SESSION_0002_FULL.md.
