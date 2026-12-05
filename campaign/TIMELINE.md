@@ -1628,3 +1628,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, Karak-Mith. Seis elementais aliados bem, passagem planar e matrizes estáveis; nenhum indício de retorno da dor ou interferência. Gharum consulta Guardião sobre possíveis visitantes do plano elemental antes de convidá-los. Sem ingresso, gasto ou teste. Turnos2124–2125.
 
 - Dia91, Karak-Mith. Eron autoriza recepção de conterrâneos dos elementais como integrantes da população de Thûn-Khazad; administradores pretendem transmitir convite. Nenhum ingresso confirmado, gasto ou teste. Turnos2126–2127.
+
+- Dia91, Karak-Mith a Barak-Zirak. Eron delega beneficiamento e classificação mineral a Gruner; colaboração com administradores e engenheiros aceita, relatório pendente. Eron visita Vale, encontra dragões, Thaelion e três administradores. Cultivos e rebanhos qualitativamente saudáveis; discussão de alimentação sustentável proposta. Sem novo censo, gasto ou teste. Turnos2128–2129.
