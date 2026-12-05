@@ -8787,3 +8787,46 @@ Brakka sorri.
 - **Linha de missão ativa:** Localizar e capturar Marius Voss vivo para investigar o Regente e seus contatos na capital.
 - **Eventos cruciais ocorridos:** Obtida descrição da carruagem, cópias autenticadas dos documentos e chegada dos reforços.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Cinco commits confirmados.
+
+## [2160] JOGADOR — 2026-12-05
+
+- Temos sim, um rato que derrepente perdeu a coragem, Aldric venha com a gente
+- Vamos buscar este merda
+
+Percepção 16
+
+## [2161] MESTRE — 2026-12-05
+
+Aldric chama um dos oficiais e transmite instruções para que a operação continue sob a coordenação de Iria durante sua ausência.
+
+— Vamos. Quero estar presente quando encontrarmos Voss.
+
+O grupo distribui-se entre os dois dragões, que decolam em direção à estrada de Valenfort. Thaelion observa as trilhas secundárias, enquanto Brakka examina os veículos que passam abaixo.
+
+**Teste de Percepção:** `1d20+7` → [16] + 7 = **23 — Sucesso.** Dado informado pelo jogador.
+
+O sol já está baixo quando avistas uma carruagem parada junto a um pequeno posto de descanso da estrada. A cobertura é cinzenta, a madeira escura e os dois cavalos são castanhos. Ao sobrevoarem o local, identificas o detalhe decisivo: a roda traseira esquerda é mais clara que as outras.
+
+Há três pessoas visíveis do lado de fora: um homem junto aos cavalos e outros dois próximos à carruagem. A cobertura permanece fechada; não consegues ver seu interior.
+
+Thaelion aponta para o veículo.
+
+— É compatível com a descrição, filho.
+
+Aldric observa atentamente.
+
+— Precisamos verificar quem está lá dentro.
+
+Os dois dragões permanecem no ar, mantendo distância do posto de descanso.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Em voo sobre a estrada de Valenfort — Dia 91, próximo ao anoitecer.
+- **NPCs presentes e relação:** Aldric, Thaelion, Brakka, Aeltharion, Vaeltharion e quatro Guardiões da Fortaleza.
+- **Linha de missão ativa:** Localizar e capturar Marius Voss.
+- **Eventos cruciais ocorridos:** Carruagem compatível com a descrição localizada; identidade dos passageiros ainda não confirmada.
+- **Condições do jogador:** Sem condições adversas.
