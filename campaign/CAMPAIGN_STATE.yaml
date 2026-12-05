@@ -8471,3 +8471,14 @@ day94_bastion_expedition_role_assignment:
   anti_dragon_launchers_neutralization_intended: true
   alignment_test_authorization_pending: true
   last_saved_turn: 2229
+
+
+day94_closed_alignment_test_and_rescue_window:
+  scene: "Dun-Khazâr, Dia94 manhã"
+  activity: "Eron fixa meta de 10min para alcançar criaturas, interromper extração, retirar arpões/correntes e chegar aos prisioneiros, após isto tomar forte; autoriza ensaio sem abertura ou detecção. Sistema executa ensaio de bancada isolado em cerca de20min com amostra e referências: compatibilidade confirmada em bancada, alinhamento simulado estável, mecanismo encerramento funciona localmente. Nenhuma emissão direcionada ao destino, ligação, abertura ou ancoragem efetiva. Travessia real e estabilidade ainda não verificadas. Resultado de diagnóstico local adjudicado narrativamente, sem sorteio/rolagem, não garante segurança ou sucesso futuro. Aguarda autorização ativação real; cronômetro resgate não iniciado, nenhuma unidade transferida, combate, gasto monetário ou alteração mecânica."
+  closed_alignment_test: {completed: true, duration_minutes_approx: 20, local_only: true, remote_emission: false, opened: false, simulated_alignment_stable: true, local_closure_working: true, actual_traversal_certified: false}
+  rescue_window_minutes_target: 10
+  rescue_clock_started: false
+  alignment_test_authorization_pending: false
+  actual_activation_authorization_pending: true
+  last_saved_turn: 2231
