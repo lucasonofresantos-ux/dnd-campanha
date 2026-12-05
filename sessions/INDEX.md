@@ -636,3 +636,5 @@
 - [2098–2099] Dia90. Eron informa finalidade e pede posse e licença; Alaric informa 400PO taxas e estimativa 9000–23000PO, formalização pendente. SESSION_0002_FULL.md.
 
 - [2100–2101] Dia90. Protocolo de Vhalmor e depósito de 25000PO em pedras; 400PO taxas, crédito 24600PO, 5000PO pedras restantes. Posse/licença pendentes. SESSION_0002_FULL.md.
+
+- [2102–2103] Dia91 08h00. Descanso longo junto aos dragões, cortesia de Alaric; posse provisória e licença de levantamento 120 dias concedidas, certidão preliminar entregue. SESSION_0002_FULL.md.
