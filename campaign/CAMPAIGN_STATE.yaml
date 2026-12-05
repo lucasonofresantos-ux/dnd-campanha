@@ -7679,3 +7679,19 @@ day90_salmara_food_order_and_bill:
   sheep_delivered: false
   lodging_accepted: false
   last_saved_turn: 2085
+
+
+day90_salmara_payment_and_gems_arrive:
+  activity: "Eron paga conta integral de 10PO5PP; Garran confirma quitação. A espera decorre até cerca de quinze minutos antes de as ovelhas ficarem prontas, quando Vaeltharion retorna, pousa e entrega bolsa de couro reforçado com pedras avaliadas em 30000PO. Confirma à Eron que família foi avisada. Transferência de reserva para custódia de Eron, não criação de riqueza ou conversão em moeda; saldo monetário atual não conciliado após lacuna Dia80–90. Pedras ainda não discriminadas por tipo, peso ou quantidade. Irmão ainda sem retorno confirmado. Tempo de voo aproximado adjudicado conforme distância referida pelo jogador; sem teste ou combate."
+  scene: "Porto de Salmara, Dia90"
+  bill_paid: true
+  bill_paid_gp: 10.5
+  bill_due_gp: 0
+  vaeltharion_returned: true
+  family_notified_confirmed: true
+  gemstones_received: true
+  gemstones_value_gp: 30000
+  gemstones_converted_to_coins: false
+  sheep_delivered: false
+  sheep_ready_in_approx_minutes: 15
+  last_saved_turn: 2087
