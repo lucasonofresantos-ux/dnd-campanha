@@ -10067,3 +10067,65 @@ Os engenheiros iniciam a análise da amostra e reproduzem uma cópia da planta p
 - **Linha de missão ativa:** Preparar a ligação temporária e o resgate no Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Reconhecimento concluído e retorno sem incidentes; amostra e planta entregues aos especialistas. Análise de ancoragem e das runas iniciada.
 - **Condições do jogador:** Ileso; sem condições adversas registradas.
+
+
+GitHub sincronizado. Cinco commits confirmados.
+
+## [2218] JOGADOR — 2026-12-05
+
+- Precisamos disso o quanto antes e como está a produção das unidades militares e quantas unidades temos no total
+
+## [2219] MESTRE — 2026-12-05
+
+— Compreendido, Guardião. A análise da ancoragem e das runas permanece prioritária. Os primeiros ensaios com a amostra serão realizados durante esta noite — informa o Sistema.
+
+— Quanto à capacidade militar, concluí a atualização do censo.
+
+## Efetivo militar — Dia 93
+
+| Unidade | Ativas | Produzidas desde o Dia 90 |
+|---|---:|---:|
+| Sentinelas | 745 | 12 |
+| Guardiões da Fortaleza | 52 | 18 |
+| Bastiões Rúnicos | 64 | 14 |
+| Artilharia Rúnica | 32 | 8 |
+| Colossos de Engenharia Militar | 28 | 4 |
+| **Total militar** | **921** | **56** |
+
+As últimas 12 Sentinelas foram concluídas antes da suspensão de sua fabricação, no Dia 91. Desde então, toda a produção militar nova foi direcionada às demais categorias, conforme sua ordem.
+
+## Produção após a reorganização
+
+| Unidade | Produção média diária atual |
+|---|---:|
+| Sentinelas | Suspensa |
+| Guardiões da Fortaleza | 8 |
+| Bastiões Rúnicos | 6 |
+| Artilharia Rúnica | 4 |
+| Colossos | 2 |
+| **Total** | **20 unidades/dia** |
+
+— A capacidade projetada de 32 unidades diárias permanece uma meta de ampliação, ainda não atingida de forma sustentada.
+
+## Distribuição das forças
+
+- **921 unidades militares operacionais**, incluindo a escolta pessoal e os destacamentos.
+- **60 unidades** originalmente cedidas para a operação de Ribeira Alta.
+- **4 Guardiões adicionais** continuam destacados naquela região.
+- **857 unidades** permanecem em Thûn-Khazad, incluindo as responsáveis pela defesa dos Caminhos e demais instalações.
+
+— Não recomendo considerar todas as 857 unidades imediatamente disponíveis para expedição. Precisamos preservar as guarnições permanentes e verificar quais Colossos poderão transitar pela nova ligação.
+
+Thaelion olha para a planta do Bastião.
+
+— Temos força suficiente para organizar uma expedição considerável, filho. Agora precisamos garantir que a passagem funcione e que possamos retirar os prisioneiros.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos — Dia 93, ao anoitecer.
+- **NPCs presentes e relação:** Sistema e Thaelion, aliados.
+- **Linha de missão ativa:** Desenvolvimento do Caminho temporário para o Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Censo atualizado: 921 unidades militares operacionais. Produção reorganizada em 20 unidades diárias; preparação da ancoragem continua prioritária.
+- **Condições do jogador:** Ileso; sem condições adversas.
