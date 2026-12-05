@@ -1630,3 +1630,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, Karak-Mith. Eron autoriza recepção de conterrâneos dos elementais como integrantes da população de Thûn-Khazad; administradores pretendem transmitir convite. Nenhum ingresso confirmado, gasto ou teste. Turnos2126–2127.
 
 - Dia91, Karak-Mith a Barak-Zirak. Eron delega beneficiamento e classificação mineral a Gruner; colaboração com administradores e engenheiros aceita, relatório pendente. Eron visita Vale, encontra dragões, Thaelion e três administradores. Cultivos e rebanhos qualitativamente saudáveis; discussão de alimentação sustentável proposta. Sem novo censo, gasto ou teste. Turnos2128–2129.
+
+- Dia91, Barak-Zirak. Famílias acolhidas em adaptação; Vyranthessa em recuperação avançada e três ovos estáveis, Nyssareth voando sem dor e repousando. Seis dragões acolhidos identificados por contexto recuperado da lacuna, não transcrição literal. Referência alimentar hipotética180 ovelhas equivalentes/30dias, caça/pesca e rotação propostas. Nenhuma quota ou ordem efetiva, gasto ou teste. Turnos2130–2131.
