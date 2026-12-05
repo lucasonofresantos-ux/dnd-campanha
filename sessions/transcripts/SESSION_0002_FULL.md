@@ -8164,3 +8164,51 @@ Gharum solta uma gargalhada que faz vibrar o piso.
 - **Linha de missão ativa:** Desenvolvimento e repovoamento de Thûn-Khazad.
 - **Eventos cruciais ocorridos:** Autorizada a recepção de novos elementais da terra, reconhecidos como integrantes da população.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+**GitHub:** decisão e transcrição registradas, com todos os commits confirmados.
+
+## [2128] JOGADOR — 2026-12-05
+
+- Agradeço meu amigo, pai deixo a capacidade de beneficiamento, classificação e oque mais precisar referente a isso com o senhor, eu vou ao vale ver como está as coisas por lá e da uma palavra com os dragões e os administradores de lá
+
+## [2129] MESTRE — 2026-12-05
+
+Gruner coloca a mão em teu ombro.
+
+— Deixa comigo, filho. Vou trabalhar com os elementais e os engenheiros da Oficina. Quero levantar nossa capacidade de beneficiamento, verificar a qualidade das ligas e organizar a classificação mineral. Quando terminar, apresento-te os números.
+
+Gharum concorda.
+
+— Trabalharemos juntos, sem comprometer a regeneração.
+
+## Barak-Zirak — Caminho do Vale
+
+Ao atravessares a passagem, o ar fresco e o cheiro da vegetação substituem o calor das galerias da mina. Os canais de irrigação fluem normalmente, os pomares estão carregados e os rebanhos pastam nas áreas destinadas à pecuária.
+
+Encontras Vaeltharion e Aeltharion descansando próximos ao reservatório, na companhia de Thaelion.
+
+Vaeltharion ergue a cabeça.
+
+— Finalmente! Já compraste outra montanha ou terminaste por hoje?
+
+Aeltharion solta uma risada.
+
+Lethárien, Tharandor e Ssyraeth também se aproximam para receber-te.
+
+— Bem-vindo novamente, Guardião — diz a dríade. — As plantações estão saudáveis, os rebanhos estão se reproduzindo e os cultivos subaquáticos continuam se desenvolvendo.
+
+Tharandor acrescenta:
+
+— Precisamos conversar sobre a alimentação dos nossos amigos alados. Podemos complementar sua dieta com os recursos do Vale, mas devemos considerar também a reprodução da fauna e a disponibilidade de presas ao longo das estações.
+
+Os dois dragões voltam a atenção para ti.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 91.
+- **NPCs presentes:** Vaeltharion, Aeltharion, Thaelion, Lethárien, Tharandor e Ssyraeth.
+- **Linha de missão ativa:** Desenvolvimento industrial, sustentabilidade do Vale e alimentação dos dragões.
+- **Eventos cruciais ocorridos:** Gruner assume a organização do beneficiamento e da classificação mineral, em colaboração com os administradores da mina.
+- **Condições do jogador:** Alimentado, sem condições adversas.
