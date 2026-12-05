@@ -7283,3 +7283,34 @@ Odran começa a rir.
 - **Eventos Cruciais Ocorridos:** Vaeltharion retornou, família avisada e pedras preciosas entregues.
 - **Condições do Jogador:** Despesa de 10 PO e 5 PP quitada. Recebidas pedras preciosas avaliadas em **30.000 PO**, ainda sem conversão em moedas.
 
+**GitHub:** transcrição, estado, cronologia, inventário e índice atualizados com commits confirmados. Saldo anterior em moedas ainda pendente de conciliação.
+
+## [2088] JOGADOR — 2026-12-05
+
+- deixa eu guardar isso na bolsa porta tudo e vai comer que temos que conversar com um conde ainda hoje
+
+## [2089] MESTRE — 2026-12-05
+
+Guardas a bolsa com as pedras preciosas dentro da Bolsa Porta-Tudo. Vaeltharion acomoda-se no cais, aguardando impacientemente.
+
+— Um conde? Espero que seja mais agradável que os últimos nobres com quem tiveste de lidar.
+
+Quinze minutos depois, os funcionários trazem a ovelha assada sobre uma grande travessa de madeira. Vaeltharion começa a comer com evidente satisfação. A segunda ovelha fica reservada, conforme combinaste.
+
+Odran se dirige a ti:
+
+— Se pretendes falar com o conde Alaric ainda hoje, convém não demorarmos muito. A carta de apresentação deverá facilitar tua audiência, embora eu não possa garantir que ele esteja disponível.
+
+Vaeltharion termina sua refeição e lambe o focinho.
+
+— Magnífica ovelha! Estou pronto, meu amigo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran, Garran e Vaeltharion.
+- **Linha de Missão Ativa:** Audiência com o conde Alaric para aquisição territorial.
+- **Eventos Cruciais Ocorridos:** Vaeltharion alimentado. Segunda ovelha reservada.
+- **Condições do Jogador:** Pedras preciosas no valor de **30.000 PO** guardadas na Bolsa Porta-Tudo. Nenhuma despesa adicional.
+
