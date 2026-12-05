@@ -10473,3 +10473,48 @@ Thaelion olha para ti.
 - **Linha de missão ativa:** Resgate no Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** 40 novas unidades militares concluídas; efetivo total de 961. Reserva institucional de 124 poções comuns e 20 maiores. Caminho permanece fechado.
 - **Condições do jogador:** Alimentado, descansado e ileso.
+
+
+## [2234] JOGADOR — 2026-12-05
+
+- Sistema esteja preparado mantenha os destacamento completo disponível além dos que planejamos, caso necessário
+- Peça para alguém me dar carona até lá, vou na frente desativar os disparadores e abrir o portão, sistema deixe o caminho estabilizado mas não abra, assim que eu chegar no local da abertura do caminho que você me identificar abra e vamos com tudo
+
+## [2235] MESTRE — 2026-12-05
+
+— Ordem recebida, Guardião. Manterei as 272 unidades da expedição em prontidão, juntamente com os 40 reforços recém-concluídos. As demais unidades permanecerão disponíveis para mobilização adicional, respeitando a defesa permanente dos Seis Caminhos.
+
+Um engenheiro entrega-te a ferramenta rúnica experimental e uma pequena chave de ativação vinculada à matriz da Lança.
+
+— O ponto designado é o terraço lateral de onde recolheste a amostra. Como a ligação permanecerá fechada, não conseguiremos detectar tua chegada diretamente. Aciona esta chave quando estiveres no ponto correto e pronto para receber as tropas. Ela transmitirá o sinal de autorização; a abertura ocorrerá somente se a matriz reconhecer o alinhamento. O dispositivo foi verificado localmente, mas a transmissão à distância ainda não foi testada.
+
+Thaelion permanece na Lança para acompanhar a mobilização.
+
+— Cuidado, filho. Estaremos esperando teu sinal.
+
+Aeltharion aceita levar-te, e Kharadrax oferece-se para acompanhá-lo. Os dois levantam voo pelo Veyra.
+
+### Dia 96 — Final da tarde | Arredores do Bastião de Cinzas
+
+Após várias horas de viagem, os dragões pousam no mesmo local abrigado utilizado no reconhecimento anterior. Ao longe, avistas as muralhas escuras da fortificação.
+
+Aeltharion fala em voz baixa:
+
+— Ficaremos fora do alcance dos lançadores até que tenhas condições de nos chamar, irmão.
+
+O Caminho continua fechado. Antes de te aproximares novamente do Bastião, precisas verificar se a vigilância sofreu alterações durante os últimos três dias.
+
+**Faça os testes de:**
+
+- **Percepção (+7)** — avaliar a situação atual da fortificação.
+- **Furtividade (+9)** — aproximar-se sem chamar a atenção.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Arredores do Bastião de Cinzas — Dia 96, final da tarde.
+- **NPCs presentes e relação:** Aeltharion e Kharadrax, aliados; Thaelion permanece na Lança.
+- **Linha de missão ativa:** Infiltração preliminar, desativação dos lançadores e preparação da abertura do Caminho.
+- **Eventos cruciais ocorridos:** 312 unidades em prontidão inicial; demais forças em reserva. Ferramenta rúnica e chave de ativação entregues a Eron. Nenhuma passagem aberta.
+- **Condições do jogador:** Ileso. Percepção e Furtividade pendentes.
