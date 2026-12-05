@@ -7457,3 +7457,55 @@ Ele continua:
 - **Eventos Cruciais Ocorridos:** Pretensão territorial apresentada ao conde. Possibilidade de protocolar o requerimento ainda hoje.
 - **Condições do Jogador:** Inalteradas. Requerimento ainda não formalizado.
 
+**GitHub:** commits desta interação confirmados.
+
+## [2098] JOGADOR — 2026-12-05
+
+Mineração não, nem agricultura a princípio, seria comércio marítimo e o vale é por que meus amigos tem uma fome deveras grande e lá parece ter bastante caça, acredito que deva suprilos com folga sem causar desequilíbrio, mas o subsolo é para evitar problemas com visinhos e gente estranha entrando nas terras sem avisar, claro caminhos e direitos públicos serão respeitados e se possível a posse provisória junto da licença de levantamento, e quanto isso me custaria
+
+## [2099] MESTRE — 2026-12-05
+
+Alaric olha para os dois dragões e sorri.
+
+— Compreendo perfeitamente vossa preocupação com a alimentação. Quanto ao subsolo, considero legítimo o interesse em evitar concessões minerais conflitantes com a propriedade.
+
+O conde consulta brevemente seu secretário.
+
+— Podemos tramitar conjuntamente o pedido de aquisição, a posse provisória e a autorização de levantamento. A concessão destes dois últimos dependerá da consulta preliminar aos registros.
+
+O secretário apresenta os valores administrativos iniciais:
+
+| Procedimento | Valor |
+|---|---:|
+| Protocolo de aquisição dos quatro direitos | 50 PO |
+| Pesquisa de registros, concessões e restrições | 100 PO |
+| Requerimento de posse provisória | 150 PO |
+| Licença de levantamento territorial | 100 PO |
+| **Total inicial** | **400 PO** |
+
+### Estimativa preliminar da aquisição definitiva
+
+| Direitos | Valor estimado |
+|---|---:|
+| Superfície | 5.000–12.000 PO |
+| Subsolo | 3.000–8.000 PO |
+| Fluvial e costeiro | 1.000–3.000 PO |
+| **Total estimado** | **9.000–23.000 PO** |
+
+— Esses valores poderão variar conforme a extensão efetivamente demarcada e os direitos já constituídos. O levantamento, se executado por profissionais contratados por vós, será de vossa responsabilidade.
+
+Alaric acrescenta:
+
+— Posso ordenar a consulta aos registros imediatamente e, caso não encontremos impedimentos, expedir a posse provisória e a licença de levantamento. Também podemos receber o pagamento definitivo em pedras preciosas, mediante avaliação pelo tesoureiro provincial.
+
+— Desejais formalizar o requerimento agora?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Residência do conde Alaric — Dia 90.
+- **NPCs Presentes e Relação:** Alaric, secretário, guardas, Aeltharion e Vaeltharion.
+- **Linha de Missão Ativa:** Aquisição integral de Vhalmor, serra e vale.
+- **Eventos Cruciais Ocorridos:** Taxas administrativas de 400 PO apresentadas. Aquisição estimada entre 9.000 e 23.000 PO.
+- **Condições do Jogador:** Inalteradas. Nenhum pagamento realizado nesta negociação.
+
