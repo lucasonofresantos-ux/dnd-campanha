@@ -778,3 +778,5 @@
 - [2240–2241] Dia96 noite. Investigação26, varredura e revista, 85 detidos transferidos, provas e bens catalogados, 236 unidades retornadas, 24 em segurança de Eron; Caminho aberto. SESSION_0002_FULL.md.
 
 - [2242–2243] Dia96 noite. Retirada integral dos260, Caminho temporário encerrado definitivamente, resgatados levados ao Vale; conversa iniciada. SESSION_0002_FULL.md.
+
+- [2244–2245] Dia96 noite. Oferta de refúgio voluntário, regras apresentadas, prateado identificado Seryndor. SESSION_0002_FULL.md.
