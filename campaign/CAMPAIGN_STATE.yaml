@@ -7762,3 +7762,20 @@ day90_alaric_acquisition_fees_and_purpose:
   survey_authorized: false
   gemstones_payment_accepted_subject_to_appraisal: true
   last_saved_turn: 2099
+
+
+day90_vhalmor_application_and_deposit:
+  activity: "Eron aceita formalizar e entrega pedras cujo valor tesoureiro confirma em 25000PO; recibo oficial e cópia do requerimento entregues a Eron. Taxas 400PO quitadas do depósito, crédito 24600PO em tesouraria, excedente restituível após liquidação. Restam pedras 5000PO na Bolsa Porta-Tudo. Protocolo no Dia90 para superfície, subsolo, fluvial e costeiro de Vhalmor, serra e vale entre dois rios; prioridade apenas sobre posteriores concorrentes, direitos preexistentes ressalvados. Pesquisa ordenada, conclusão preliminar estimada Dia91. Posse provisória e licença pendentes. Sem título definitivo, preço final ou teste. Avaliação e procedimentos adjudicados."
+  scene: "Residência do conde Alaric, Dia90"
+  acquisition_application_filed: true
+  application_priority_day: 90
+  gemstone_deposit_gp: 25000
+  administrative_fees_paid_gp: 400
+  acquisition_credit_gp: 24600
+  gemstones_remaining_gp: 5000
+  receipt_received: true
+  application_copy_received: true
+  possession_provisional_granted: false
+  survey_authorized: false
+  preliminary_response_expected_day: 91
+  last_saved_turn: 2101
