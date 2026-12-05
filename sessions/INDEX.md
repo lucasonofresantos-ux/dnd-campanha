@@ -722,3 +722,5 @@
 - [2184–2185] Dia91. Voss sob vigilância reforçada; acordo sobre espólio reafirmado; grupo retorna a Ribeira Alta para buscas. SESSION_0002_FULL.md.
 
 - [2186–2187] Dia91. Investigação23; residência de Voss revistada, provas e moeda apreendidas sob conferência. Remessa Dia94 indicada. SESSION_0002_FULL.md.
+
+- [2188–2189] Dia91. Investigação22; depósito Balança Dourada revistado, moedas, gemas, evidência e oito caixas de equipamento apreendidas. SESSION_0002_FULL.md.
