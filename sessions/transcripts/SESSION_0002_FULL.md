@@ -9297,3 +9297,41 @@ Aldric concorda.
 - **Linha de missão ativa:** Desarticular o financiamento do Projeto Herança e localizar os dragões cativos.
 - **Eventos cruciais ocorridos:** Voss entrega a localização declarada das cartas e de quatro cofres, com instruções de acesso. Informações pendentes de verificação; nenhuma apreensão executada.
 - **Condições do jogador:** Sem condições adversas.
+
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2184] JOGADOR — 2026-12-05
+
+- Temos que ir logo, voss fica na sela sobre forte vigilância
+- Vamos lá Aldric pai Brakka sua presença é muito interessante assim como do pai Thaelion, o pai grunner está com muito trabalho aqui... Muito mesmo, e Aldric vale lembrar que o espólio é meu
+
+## [2185] MESTRE — 2026-12-05
+
+Aldric guarda a folha entregue por Voss.
+
+— Lembro-me do nosso acordo, Eron. O espólio das nossas operações contra essas pessoas fica contigo. Sei que estás usando esses recursos para manter os dragões e financiar os resgates. Só precisamos preservar as provas e resguardar os bens de terceiros que tenham direito legítimo sobre eles.
+
+Brakka levanta-se.
+
+— Deixa os livros comerciais comigo, filho. Quero descobrir para onde esse dinheiro estava indo.
+
+Thaelion aceita acompanhar-vos assim que é chamado. Voss é reconduzido à cela individual, sob vigilância reforçada dos Guardiões da Fortaleza, sem acesso aos demais prisioneiros. Gruner permanece no Salão, cuidando dos trabalhos em andamento.
+
+Pouco depois, Aeltharion e Vaeltharion levam-vos de volta a Ribeira Alta. Aldric prepara os mandados de busca e apreensão durante os preparativos da partida.
+
+Já é noite quando chegais à praça. A intendência permanece iluminada e as patrulhas continuam circulando pelas ruas.
+
+— Comecemos pela residência de Voss — sugere Aldric, conferindo o endereço. — As cartas podem nos revelar muito mais do que o ouro.
+
+Thaelion observa as ruas próximas, enquanto Brakka ajeita a bolsa que trouxe para guardar a documentação.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Ribeira Alta, praça da intendência — Dia 91, noite.
+- **NPCs presentes e relação:** Aldric, Brakka, Thaelion, Aeltharion e Vaeltharion; Voss permanece preso em Dun-Khazâr.
+- **Linha de missão ativa:** Apreender os recursos do Projeto Herança e recuperar a correspondência de Elyndra.
+- **Eventos cruciais ocorridos:** Vigilância de Voss reforçada, acordo sobre o espólio reafirmado e grupo retorna a Ribeira Alta.
+- **Condições do jogador:** Sem condições adversas.
