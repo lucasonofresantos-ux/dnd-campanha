@@ -9162,3 +9162,51 @@ Aldric concorda.
 - **Linha de missão ativa:** Investigar Cassian Merrow e identificar o Regente.
 - **Eventos cruciais ocorridos:** Confirmado que Merrow não recebeu o comando interino de Valenfort durante a ausência de Aldric.
 - **Condições do jogador:** Sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2178] JOGADOR — 2026-12-05
+
+- Voss que tal falar tudo e te mantenho na sela, mas se mentir, omitir ou tentar me enganar eu te solto direto na capital
+
+Intuição 18
+
+## [2179] MESTRE — 2026-12-05
+
+O rosto de Voss perde a cor.
+
+— Não. Não me soltes na capital.
+
+Brakka inclina-se na cadeira, contendo um sorriso. Aldric permanece sério.
+
+**Teste de Intuição:** `1d20+5` → [18] + 5 = **23 — Sucesso.** Dado informado pelo jogador.
+
+Percebes que a perspectiva de ser devolvido à capital o assusta genuinamente. Ele não parece estar apenas fingindo medo para conseguir melhores condições de prisão.
+
+Voss começa a falar.
+
+— Cassian Merrow era meu intermediário junto ao Regente. Eu financiava as operações, os mercenários e os transportes. Elyndra coordenava os experimentos, enquanto Severin cuidava da contratação de pessoal e da logística. Alaric, Marwick e Selene facilitavam as operações em Ribeira Alta.
+
+Ele aponta para os documentos.
+
+— Na lista de encontros estão as datas e os lugares onde me reunia com Merrow. Uma das cartas lacradas trata da transferência de recursos para o Bastião de Cinzas. Outra trata de ordens que recebi da capital. Podereis confrontar tudo com os livros de pagamentos.
+
+Voss hesita antes de continuar.
+
+— Há ainda uma propriedade em Valenfort utilizada para reuniões. Uma antiga casa de registros, hoje fechada ao público. Posso indicar sua localização. Foi lá que ouvi a voz de alguém a quem Merrow se dirigiu como Regente, mas nunca vi seu rosto.
+
+Tua experiência como investigador permite perceber que Voss está disposto a colaborar, embora ainda escolha suas palavras cuidadosamente, sobretudo quando menciona os experimentos realizados com os prisioneiros. Não tens como garantir que tenha revelado tudo.
+
+Aldric começa a anotar cada declaração.
+
+— Muito bem, Voss. Continuaremos verificando cada palavra tua.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Dun-Khazâr, sala de interrogatórios — Dia 91, à noite.
+- **NPCs presentes e relação:** Aldric, Brakka, Guardiões e Marius Voss.
+- **Linha de missão ativa:** Identificar o Regente, desmantelar sua rede e resgatar os dragões cativos.
+- **Eventos cruciais ocorridos:** Voss demonstra medo genuíno de retornar à capital e fornece novas pistas sobre uma propriedade utilizada para reuniões e sobre as cartas apreendidas.
+- **Condições do jogador:** Sem condições adversas.
