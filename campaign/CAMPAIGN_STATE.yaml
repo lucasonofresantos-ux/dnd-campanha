@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2140] JOGADOR — possível próxima prioridade territorial."
-  last_saved_dm_turn: "[2141] MESTRE — aliados discutem proteção territorial do Vale."
+  last_saved_player_turn: "[2142] JOGADOR — transporte de Ssyraeth e prioridade de Thoradin."
+  last_saved_dm_turn: "[2143] MESTRE — projeto aquático e exploração sustentável."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -7986,3 +7986,17 @@ day91_next_territorial_acquisition_discussion:
   jurisdiction_identified: false
   reconnaissance_started: false
   last_saved_turn: 2141
+
+
+day91_ssyraeth_transport_and_thoradin_hunting:
+  scene: "Barak-Zirak, Dia91"
+  activity: "Eron reafirma prioridade de título definitivo de Vhalmor para Thoradin, propõe caça e pesca diversificadas e autoriza Sistema desenvolver transporte de Ssyraeth até Thoradin. Sistema encaminhará projeto de câmara aquática com circulação e dimensões adequadas, avaliação de passagens internas e colaboração com Ssyraeth, sem violar selamento exterior. Ssyraeth aceita e oferece apoio ecológico à pesca. Vaeltharion confirma ausência de indícios observados de caçadores na visita, sem garantia de inexistência; protocolo externo preservado. Tharandor recomenda aferir populações e manter aproveitamento abaixo da renovação. Capacidade sustentável de caça/pesca ainda não aferida; avaliação favorável de Eron não é estoque confirmado. Nenhum transporte construído ou testado, viagem, abertura, novo censo, gasto ou rolagem."
+  territorial_priority: Vhalmor
+  title_definitive_granted: false
+  ssyraeth_transport_project_authorized: true
+  ssyraeth_transport_project_status: "Desenvolvimento autorizado; engenharia e verificação de passagens pendentes."
+  ssyraeth_transport_completed: false
+  external_access_policy: sealed_camouflaged
+  observed_dragon_hunter_indications_at_vhalmor: none_reported
+  sustainable_hunting_fishing_capacity_quantified: false
+  last_saved_turn: 2143
