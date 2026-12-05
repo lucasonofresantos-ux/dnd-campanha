@@ -8654,3 +8654,9 @@ day96_dragons_join_celebration:
   scene: "Salão dos Seis Caminhos, junto ao refeitório, Dia96 noite"
   activity: "Sistema transmite convite de Eron; Aeltharion e Kharadrax aceitam e acomodam-se no espaço amplo junto ao refeitório. Construtores trazem dois barris das reservas e preparam carne, quantidade de carne e consumo não aferidos. Aeltharion pergunta sobre os resgatados. Nenhuma nova notícia de Vaeltharion/Thalmerion, teste ou descanso longo."
   last_saved_turn: 2271
+
+
+day96_dragon_celebration_assessment:
+  scene: "Salão dos Seis Caminhos, junto ao refeitório, Dia96 noite"
+  activity: "Eron relata estado debilitado e desconfiança dos resgatados, reafirma liberdade e convida aliados a comer e beber, pergunta opinião sobre operação. Aeltharion pretende conversar com resgatados amanhã; ambos avaliam positivamente resgate, reconhecendo visibilidade externa limitada. Kharadrax bebe cerveja e brinca com colossos. Carne servida, consumo exato não aferido. Sem teste, nova informação operacional confirmada ou descanso longo."
+  last_saved_turn: 2273
