@@ -8357,3 +8357,37 @@ Thaelion pousa a mão sobre teu ombro.
 - **Linha de missão ativa:** Segurança, recuperação e alimentação sustentável dos dragões.
 - **Eventos cruciais ocorridos:** Vyranthessa e Nyssareth recebem prioridade de alimentação e caça autorizada dentro do Vale; Vyranthessa pode permanecer junto aos três ovos.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Transcrição, estado, cronologia e índice atualizados. Quatro commits confirmados.
+
+## [2136] JOGADOR — 2026-12-05
+
+- Sim e acredito que o vale é a menos das nossas preocupações, apesar de ser aberto tem 6 dragões aqui e mais nossa capacidade militar e a gente, não é uma boa ideia tentar se meter aqui, está muito bem protegido
+
+## [2137] MESTRE — 2026-12-05
+
+Aeltharion solta uma gargalhada, fazendo a água do reservatório ondular com seu focinho.
+
+— Se alguém resolver invadir nossa casa, irmão, espero que tenha trazido um exército. E um bom motivo para morrer.
+
+Vaeltharion ri, mas depois observa o céu acima do Vale.
+
+— Temos uma defesa formidável, Eron. Os seis dragões, as unidades da Lança e os próprios habitantes de Barak-Zirak. Mas é melhor que ninguém lá fora descubra o que temos aqui. Prefiro que nossas amigas nunca precisem defender seus ninhos.
+
+Thaelion concorda.
+
+— Nossa vantagem não é apenas a força, filho. É o fato de que podemos viver aqui sem precisar demonstrá-la.
+
+Tharandor murmura, com sua voz profunda:
+
+— E que continue assim. O Vale é nosso lar, não um campo de batalha.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 91.
+- **NPCs presentes e relação:** Thaelion (pai), Aeltharion (irmão), Vaeltharion (amigo), Lethárien, Tharandor e Ssyraeth (aliados).
+- **Linha de missão ativa:** Segurança e preservação do Vale.
+- **Eventos cruciais ocorridos:** Conversa sobre a capacidade defensiva de Barak-Zirak e a importância de preservar seu sigilo.
+- **Condições do jogador:** Alimentado, sem condições adversas.
