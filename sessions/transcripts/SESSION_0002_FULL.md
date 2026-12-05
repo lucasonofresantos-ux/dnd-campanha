@@ -9723,3 +9723,38 @@ Os trabalhos são iniciados imediatamente.
 - **Linha de missão ativa:** Desenvolvimento do Caminho para o Bastião de Cinzas e investigação em Valenfort.
 - **Eventos cruciais ocorridos:** Estudo de viabilidade elevado à prioridade, com primeiro relatório estimado em duas horas. Produção militar mantida; nenhuma passagem aberta.
 - **Condições do jogador:** Alimentado; sem condições adversas registradas.
+
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2202] JOGADOR — 2026-12-05
+
+- Será um caminho temporada após usado vamos fechar por completo para que não se vire como nós
+
+## [2203] MESTRE — 2026-12-05
+
+— Entendido, Guardião. **A ligação terá caráter estritamente temporário.**
+
+O Sistema acrescenta essa exigência ao projeto:
+
+- Matriz independente dos seis Caminhos originais.
+- Abertura exclusivamente mediante autorização do Guardião.
+- Possibilidade de fechamento emergencial a partir da Lança.
+- Recolhimento das ancoragens e dos componentes recuperáveis após a evacuação das nossas forças.
+- Desativação e selamento completos da ligação, sem deixar uma passagem funcional no Bastião.
+
+— Incluirei nos testes a impossibilidade de reativação pela extremidade externa após o encerramento da operação.
+
+Thaelion concorda.
+
+— Uma porta de entrada e de retirada, filho. Não uma porta permanente para nossa casa.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 92, manhã.
+- **NPCs presentes e relação:** Aldric, Brakka, Thaelion e Sistema.
+- **Linha de missão ativa:** Projeto de ligação espacial temporária ao Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Determinado que a passagem seja desativada por completo após a operação. Requisitos de segurança incorporados ao estudo; viabilidade ainda em avaliação.
+- **Condições do jogador:** Alimentado; sem condições adversas registradas.
