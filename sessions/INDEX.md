@@ -640,3 +640,5 @@
 - [2102–2103] Dia91 08h00. Descanso longo junto aos dragões, cortesia de Alaric; posse provisória e licença de levantamento 120 dias concedidas, certidão preliminar entregue. SESSION_0002_FULL.md.
 
 - [2104–2105] Dia91. Despedida e solicitação de comunicado diplomático ao rei sobre dragões; mapas de Odran pendentes. SESSION_0002_FULL.md.
+
+- [2106–2107] Dia91. Mapas de Salmara recebidos; Eron e dragões retornam ao Salão, Sistema informa seis Caminhos operacionais, balanço detalhado pendente. SESSION_0002_FULL.md.
