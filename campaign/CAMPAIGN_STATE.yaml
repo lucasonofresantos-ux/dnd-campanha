@@ -8642,3 +8642,9 @@ day96_dragon_return_approach:
   scene: "Refeitório do Salão dos Seis Caminhos, Dia96 noite"
   activity: "Eron bebe mais uma caneca e comenta demora dos aliados alados. Sistema confirma identificação pelos sensores externos do Veyra de Aeltharion e Kharadrax aproximando-se do acesso conhecido; ingresso e chegada ao Vale ainda não concluídos. Vaeltharion e Thalmerion sem nova notícia. Sem teste, mudança de PV ou descanso longo."
   last_saved_turn: 2267
+
+
+day96_dragon_return_confirmed:
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia96 noite"
+  activity: "Eron brinca sobre barris de cerveja e supõe uso do Caminho temporário pelos aliados. Sistema esclarece que Aeltharion/Kharadrax retornaram por voo via Veyra, confirma ingresso no complexo pelo acesso habitual e novo selamento exterior. Nikka sugere oferecer jantar; sem transporte de comida ou barris ainda. Vaeltharion/Thalmerion sem nova notícia. Sem teste ou descanso longo."
+  last_saved_turn: 2269
