@@ -626,3 +626,5 @@
 - [2088–2089] Dia90, Salmara. Pedras de 30000PO guardadas na Bolsa Porta-Tudo; Vaeltharion come uma ovelha e fica pronto; audiência com Alaric pretendida. SESSION_0002_FULL.md.
 
 - [2090–2091] Dia90. Aeltharion retorna, come ovelha; Eron e dois dragões aproximam-se a pé da residência de Alaric após pouso a 1km, guarnição solicita identificação. SESSION_0002_FULL.md.
+
+- [2092–2093] Dia90. Eron identifica grupo, declara paz e pede audiência; oficial solicita carta e assunto. SESSION_0002_FULL.md.
