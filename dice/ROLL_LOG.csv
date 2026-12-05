@@ -1341,3 +1341,5 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-05,ERON-RIVER-ASTERION-001,day91_voss_residence_eron_investigation_turn2187,1,1d20+6,17,"Face natural informada pelo jogador; sucesso, CD reservada; revista da residência",23,true
 
 2026-12-05,ERON-RIVER-ASTERION-001,day91_balanca_depot_eron_investigation_turn2189,1,1d20+6,16,"Face natural informada pelo jogador; sucesso, CD reservada; revista do depósito",22,true
+
+2026-12-05,ERON-RIVER-ASTERION-001,day92_eastern_outpost_eron_investigation_turn2191,1,1d20+6,19,"Face natural informada pelo jogador; sucesso, CD reservada; revista do entreposto",25,true
