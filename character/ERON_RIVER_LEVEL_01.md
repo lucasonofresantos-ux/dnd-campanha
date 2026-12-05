@@ -871,3 +871,6 @@ Dia96, turno2237: dados do jogador aplicados à infiltração, neutralização d
 
 
 Dia96, turno2239: batalha do Bastião concluída, Eron iniciativa26, ataque arco curto24/dano13; uma flecha utilizada (saldo absoluto atual pendente conciliação), HP39/39 CA17, slots2/2, nove poções comuns pessoais, nenhuma magia/poção pessoal consumida. XP+400, saldo provisório4350/6500 com base no último XP_LOG3950, auditoria histórica pendente. Ferramenta/chave permanecem consigo. Forte tomado, Caminho aberto, retirada final pendente.
+
+
+Dia96, turno2241: Investigação20+6=26 (dado jogador), inspeção do Bastião e registro de provas/bens sob custódia separada, sem incorporar valores pessoais. XP+100 total provisório4450/6500. PV39/39, slots2/2, nenhuma poção pessoal consumida. Eron permanece Bastião com 24 unidades de segurança.
