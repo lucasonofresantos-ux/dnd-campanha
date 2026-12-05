@@ -9843,3 +9843,51 @@ Thaelion estuda a paisagem.
 - **Linha de missão ativa:** Reconhecimento do Bastião e identificação de um ponto de ancoragem.
 - **Eventos cruciais ocorridos:** Descanso longo e café concluídos; relatório preliminar do Sistema recebido. Bastião localizado externamente; levantamento detalhado pendente.
 - **Condições do jogador:** Descansado, alimentado e com recursos recuperados.
+
+
+GitHub sincronizado. Cinco commits confirmados, incluindo a atualização da ficha.
+
+## [2208] JOGADOR — 2026-12-05
+
+Role percepção com orientação até ter sucesso
+
+## [2209] MESTRE — 2026-12-05
+
+Abrigado entre as rochas, conjuras Orientação e observas atentamente a fortificação.
+
+**Teste de Percepção com Orientação — primeira tentativa**
+
+- `1d20+7` → [10] + 7 = **17**
+- `1d4` (Orientação) → [1]
+- **Resultado: 18 — Sucesso.**
+
+Após alguns minutos de observação, consegues distinguir melhor a estrutura do Bastião.
+
+| Estrutura | O que consegues observar |
+|---|---|
+| Portão principal | Duas torres e uma entrada reforçada, voltada para a estrada. |
+| Muralhas | Pedra escura, construída parcialmente sobre a própria encosta. |
+| Pátio interno | Espaço aberto onde há carroças e movimentação de soldados. |
+| Armamento | Três lançadores de arpões visíveis nas plataformas superiores. |
+| Guarnição | Doze homens identificados durante a observação; o efetivo total permanece desconhecido. |
+| Parte posterior | A fortificação avança para dentro da montanha, ocultando grande parte de suas instalações. |
+
+Também notas um terraço rochoso junto à muralha lateral, parcialmente protegido pela encosta. Parece haver espaço suficiente para reunir construtos, embora seja necessário examiná-lo de perto para determinar se serviria como ponto de ancoragem.
+
+Thaelion acompanha a direção do teu olhar.
+
+— Aquele terraço merece uma olhada. E os lançadores confirmam que eles estão preparados para enfrentar dragões.
+
+Aeltharion e Kharadrax permanecem abrigados. Nenhum sinal indica que a guarnição tenha percebido vossa presença.
+
+Ainda não consegues visualizar os prisioneiros ou determinar a disposição das instalações subterrâneas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Arredores do Bastião de Cinzas — Dia 93, amanhecer.
+- **NPCs presentes e relação:** Thaelion, Aeltharion e Kharadrax, aliados.
+- **Linha de missão ativa:** Reconhecimento e determinação do ponto de ancoragem temporária.
+- **Eventos cruciais ocorridos:** Percepção com Orientação bem-sucedida; identificados três lançadores de arpões, doze soldados visíveis e um possível local para ancoragem. Efetivo total e situação dos prisioneiros desconhecidos.
+- **Condições do jogador:** Descansado e sem condições adversas.
