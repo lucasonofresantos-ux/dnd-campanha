@@ -1704,3 +1704,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia92, manhã, refeitório. Eron ordena prioridade ao estudo do novo Caminho. Sistema mobiliza especialistas e estima relatório inicial em duas horas, inclui avaliação de matriz isolada na Lança, mantém produção militar. Nenhuma construção, ligação, transferência, gasto ou teste. Turnos2200–2201.
 
 - Dia92, manhã, refeitório. Eron impõe caráter temporário do Caminho ao Bastião e encerramento completo após operação. Sistema incorpora desativação, isolamento e teste contra reativação externa; critérios ainda não verificados. Sem construção, abertura, transferência, teste ou gasto. Turnos2202–2203.
+
+- Dia92, manhã. Eron divide operações: Aldric segue à capital com cópias autenticadas do dossiê, Vaeltharion transporta e Thalmerion escolta voluntariamente, saída exterior selada; chegada ainda pendente. Aldric ressalva risco de acusações apesar de operação do Bastião independente. Eron permanece Salão com aliados, estudo em andamento. Sem teste ou gasto. Turnos2204–2205.
