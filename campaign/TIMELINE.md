@@ -1584,3 +1584,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia90, Salmara. Eron prioriza aquisição de superfície, subsolo, fluvial e costeiro com reserva pretendida de 30000PO; Odran e Garran aconselham protocolo conjunto e discutem possível parceria. Sem protocolo, preço definitivo, aquisição, despesa ou teste. Turnos2080–2081.
 
 - Dia90, Salmara. Eron brinda à futura vizinhança e parceria; Odran oferece indicação de estalagem e espaço reservado para mapas Dia91. Sem aceitação, contrato, despesa ou teste. Turnos2082–2083.
+
+- Dia90, Salmara. Eron recusa hospedagem e encomenda duas ovelhas assadas, prontas em cerca de 2h; conta de 10PO5PP informada, não paga. Aguardados Vaeltharion e irmão, sem localização deste último estabelecida. Sem rolagem ou desembolso. Turnos2084–2085.
