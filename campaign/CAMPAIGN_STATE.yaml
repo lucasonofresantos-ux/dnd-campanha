@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2164] JOGADOR — ouve Voss e pede Intuição."
-  last_saved_dm_turn: "[2165] MESTRE — custódia, primeiras alegações e Intuição9."
+  last_saved_player_turn: "[2166] JOGADOR — propõe celas protegidas."
+  last_saved_dm_turn: "[2167] MESTRE — Aldric concorda com custódia protegida."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8133,3 +8133,13 @@ day91_voss_first_statement:
   private_interrogation_requested: true
   insight_roll: {expression: "1d20+5", face: 4, modifier: 5, total: 9, kept_indices: [0], success: false, python_verified: true}
   last_saved_turn: 2165
+
+
+day91_voss_protected_custody_proposal:
+  scene: "Posto de descanso da estrada de Valenfort, Dia91 próximo ao anoitecer"
+  activity: "Eron propõe celas próprias (interpretação contextual de 'selas') para proteção de Voss, comenta trabalho necessário. Aldric concorda em custódia protegida formalmente autorizada, sem divulgar localização aos acompanhantes, destaca necessidade de provas contra eventual participação do Alto Conselho (hipótese, não confirmação). Brakka recomenda revista da carruagem e prisioneiro e identificação dos acompanhantes; Aldric concorda. Nenhuma revista, transferência, comunicação externa, documento de custódia adicional, teste, gasto ou interrogatório executado nesta interação."
+  protected_custody_destination_proposed: "Dun-Khazâr"
+  aldric_agrees_protected_custody: true
+  voss_transferred: false
+  carriage_search_completed: false
+  last_saved_turn: 2167
