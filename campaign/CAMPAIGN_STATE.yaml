@@ -8425,3 +8425,11 @@ day93_military_census_and_production:
   military_census: {sentinels: 745, fortress_guardians: 52, runic_bastions: 64, runic_artillery: 32, military_engineering_colossi: 28, total: 921, detached_original: 60, detached_additional_guardians: 4, onsite_total_including_garrisons: 857}
   production_daily: {sentinels: 0, fortress_guardians: 8, runic_bastions: 6, runic_artillery: 4, military_engineering_colossi: 2, total: 20, projected_capacity: 32}
   last_saved_turn: 2219
+
+
+day93_bastion_preliminary_sample_reading:
+  scene: "Salão dos Seis Caminhos, Dia93 noite"
+  activity: "Continuação autorizada sem ação específica do personagem. Thaelion recorda remessa prevista Dia94, movimento não confirmado, e preocupação com Morvathrax. Sistema informa primeira leitura mineral promissora como referência espacial, mas precisão e estabilidade ainda não certificadas; mecanismo de fechamento definitivo em estudo simultâneo. Sistema oferece preparar força expedicionária na Lança preservando guarnições, aguarda composição por Eron. Nenhuma mobilização, abertura de passagem, combate, gasto, teste, mudança mecânica ou censo novo."
+  new_path_project: {stage: "primeira leitura mineral promissora; precisão e estabilidade pendentes", temporary_only: true, anchored: false, opened: false}
+  military_total_unchanged: 921
+  last_saved_turn: 2221
