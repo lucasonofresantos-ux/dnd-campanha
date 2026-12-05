@@ -6855,3 +6855,35 @@ Odran ri.
 - **Eventos Cruciais Ocorridos:** Início das negociações para troca de metais por animais.
 - **Condições do Jogador:** Nenhuma alteração de recursos nesta interação.
 
+**GitHub:** commits confirmados para esta interação, estado, cronologia e índice. Permanece pendente a recuperação das transcrições intermediárias entre os dias 80 e 90.
+
+## [2068] JOGADOR — 2026-12-05
+
+- tenho amigos alados que tem uma capacidade de me gerar um bom desfalque em animais em alguns dias, e embarcações tenho umas poucas
+
+## [2069] MESTRE — 2026-12-05
+
+Odran olha lentamente para Vaeltharion, depois para ti, e começa a gargalhar.
+
+— Pelos deuses! Aqui os criadores costumam perder algumas ovelhas para os lobos. Tu deves perder rebanhos inteiros quando teus amigos resolvem fazer um aperitivo!
+
+Vaeltharion ergue a cabeça, fingindo indignação.
+
+— Tenho hábitos alimentares perfeitamente moderados. Eron, por outro lado, parece determinado a me acostumar mal.
+
+Garran quase se engasga com a cerveja. Odran, ainda rindo, retoma a negociação:
+
+— Amanhã, quando vieres buscar os mapas, posso apresentar-te alguns criadores. Podemos estabelecer fornecimento mensal e pagamento em metal. Conseguirei preços melhores se comprarmos diretamente das propriedades.
+
+— Agora, fiquei curioso. Quando dizes que tens umas poucas embarcações, estamos falando de três barcos de pesca ou de uma maldita frota mercante?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran, Garran, Vaeltharion e irmão de Eron.
+- **Linha de Missão Ativa:** Aquisição territorial e abertura de rotas comerciais.
+- **Eventos Cruciais Ocorridos:** Proposta de fornecimento mensal de animais mediante pagamento em metais.
+- **Condições do Jogador:** Inalteradas nesta interação.
+
