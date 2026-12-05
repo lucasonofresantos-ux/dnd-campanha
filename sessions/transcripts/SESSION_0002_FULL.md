@@ -8575,3 +8575,38 @@ Aeltharion recolhe as asas, olhando para o homem com evidente divertimento.
 - **Linha de missão ativa:** Encontrar Aldric de Montfort e verificar o andamento da investigação.
 - **Eventos cruciais ocorridos:** Guarda informa que Aldric esteve na intendência e possivelmente permanece reunido com seus oficiais; oferece anunciar a chegada.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2148] JOGADOR — 2026-12-05
+
+- Ele entra comigo não se preocupe se ninguém atacar não terá problema algum
+- Vamos ver como o Aldric esta
+
+## [2149] MESTRE — 2026-12-05
+
+O guarda olha novamente para Aeltharion e faz sinal para que as carroças abram espaço.
+
+— Muito bem, senhor. Pela rua principal até a intendência, por favor.
+
+Um mensageiro segue à frente. Vocês atravessam Ribeira Alta sob olhares curiosos e assustados. Aeltharion caminha calmamente ao teu lado, mantendo as asas recolhidas.
+
+Ao chegarem à praça da intendência, encontram vários soldados e oficiais entrando e saindo do edifício. Pouco depois, Aldric de Montfort aparece à porta, acompanhado por dois oficiais. Está visivelmente cansado, mas não apresenta ferimentos aparentes.
+
+Ao reconhecer-te, abre um sorriso.
+
+— Eron River! E trouxeste teu irmão, pelo visto. Boa tarde aos dois.
+
+Ele desce os degraus para cumprimentá-los.
+
+— Chegaste em boa hora, meu amigo. Temos bastante coisa para conversar.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Praça da intendência de Ribeira Alta — Dia 91, à tarde.
+- **NPCs presentes e relação:** Aeltharion (irmão), Aldric de Montfort (Lorde-Protetor e aliado), dois oficiais e guardas.
+- **Linha de missão ativa:** Verificar o andamento da investigação e dos mandados.
+- **Eventos cruciais ocorridos:** Eron e Aeltharion ingressaram pacificamente em Ribeira Alta e reencontraram Aldric.
+- **Condições do jogador:** Alimentado, sem condições adversas.
