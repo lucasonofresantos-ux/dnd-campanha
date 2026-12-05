@@ -7779,3 +7779,23 @@ day90_vhalmor_application_and_deposit:
   survey_authorized: false
   preliminary_response_expected_day: 91
   last_saved_turn: 2101
+
+
+day91_vhalmor_provisional_possession_and_survey:
+  activity: "Eron solicita que os dragões não sejam incomodados, repouso próximo e aguarda documentos amanhã. Alaric disponibiliza pavilhão de caça e campina próximos às muralhas, jantar, água e alojamento cortesia, promete ordem para não importunar. Noite tranquila e descanso longo concluído. Dia91 08h00 secretário entrega termo de posse provisória, licença levantamento por 120 dias e certidão preliminar. Consulta provincial não encontra concessões minerais vigentes ou pedidos concorrentes anteriores na área consultada, ressalva navegação pública nos dois rios e pesquisa histórica pendente. Uso econômico costeiro e mineral depende de aquisição definitiva. Planta e memorial precedem avaliação e publicação para oposição; prazo de oposição 30 dias ainda não iniciado. Documentos em custódia de Eron. Resultados administrativos e cenário adjudicados, sem rolagens. Nenhum gasto adicional, título definitivo ou alteração patrimonial além de documentos; 5000PO em pedras, crédito24600PO. Descanso longo concluído, recursos mecânicos exatos ainda sujeitos à conciliação histórica."
+  scene: "Pavilhão de caça do conde Alaric, Dia91 08h00"
+  acquisition_application_filed: true
+  possession_provisional_granted: true
+  survey_authorized: true
+  survey_term_days: 120
+  preliminary_certificate_received: true
+  prior_competing_applications_found: false
+  prior_mining_concessions_found: false
+  public_navigation_rights_preserved: true
+  ancestral_records_pending: true
+  opposition_period_started: false
+  title_definitive_granted: false
+  long_rest_completed: true
+  acquisition_credit_gp: 24600
+  gemstones_remaining_gp: 5000
+  last_saved_turn: 2103
