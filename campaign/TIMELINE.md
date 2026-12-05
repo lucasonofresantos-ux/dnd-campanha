@@ -1626,3 +1626,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, Karak-Mith. Sistema apresenta balanço estimado de gemas:113200PO catalogadas no complexo,5000PO pessoais e avaliação de73 novas gemas por8600PO incluída na reserva. Gruner propõe lapidação; elementais sugerem estudo da regeneração específica. Sem nova ordem de extração/fabricação, venda ou gasto. Turnos2122–2123.
 
 - Dia91, Karak-Mith. Seis elementais aliados bem, passagem planar e matrizes estáveis; nenhum indício de retorno da dor ou interferência. Gharum consulta Guardião sobre possíveis visitantes do plano elemental antes de convidá-los. Sem ingresso, gasto ou teste. Turnos2124–2125.
+
+- Dia91, Karak-Mith. Eron autoriza recepção de conterrâneos dos elementais como integrantes da população de Thûn-Khazad; administradores pretendem transmitir convite. Nenhum ingresso confirmado, gasto ou teste. Turnos2126–2127.
