@@ -8712,3 +8712,32 @@ Aldric olha pela janela, na direção de Aeltharion.
 - **Linha de missão ativa:** Localizar Marius Voss.
 - **Eventos cruciais ocorridos:** Discutida a busca aérea com dois dragões e a identificação da carruagem; Aldric oferece documentação para a operação.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2156] JOGADOR — 2026-12-05
+
+- Sim e vou pedir a meu pai Thaelion e ao pai Brakka que nos acompanhe, e claro mais uns 4 também
+- Irmão pode buscar meu outro irmão alado por favor temos uma carruagem para buscar e peça ao pai Thaelion e Brakka que venham junto e mais 4 por favor
+
+## [2157] MESTRE — 2026-12-05
+
+Aeltharion ergue-se assim que ouve teu pedido.
+
+— Pode deixar, irmão. Vou buscar Vaeltharion, os nossos pais e mais quatro para nos prestar apoio. Voltaremos assim que possível.
+
+Ele afasta-se das construções antes de abrir as asas e decolar em direção ao Veyra.
+
+Aldric, enquanto isso, manda preparar as cópias autenticadas do mandado de prisão e do registro da carruagem. Um dos oficiais sai para localizar o guarda responsável pela passagem do veículo.
+
+— Enquanto esperamos teu irmão, vamos conseguir uma descrição melhor dessa carruagem. Se conseguirmos identificar o veículo correto, pouparemos bastante tempo na busca.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Intendência de Ribeira Alta — Dia 91, à tarde.
+- **NPCs presentes e relação:** Aldric de Montfort e seus oficiais; Aeltharion em viagem para buscar reforços.
+- **Linha de missão ativa:** Busca e captura de Marius Voss.
+- **Eventos cruciais ocorridos:** Solicitados Vaeltharion, Thaelion, Brakka e quatro integrantes adicionais para a operação; Aeltharion partiu para buscá-los.
+- **Condições do jogador:** Alimentado, sem condições adversas.
