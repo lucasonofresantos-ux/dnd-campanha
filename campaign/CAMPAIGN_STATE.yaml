@@ -7706,3 +7706,16 @@ day90_salmara_gems_stowed_dragon_fed:
   sheep_reserved_for_brother: 1
   audience_confirmed: false
   last_saved_turn: 2089
+
+
+day90_alaric_fortification_approach:
+  activity: "Eron menciona Aldric e hospitalidade de Odran, propõe aproximação pacífica com dois dragões, sem ingressarem nas muralhas, pousando a 1km. Aeltharion (dragão de prata, identidade recuperada do contexto anterior não integralmente transcrito) retorna e consome ovelha reservada. Eron, Aeltharion e Vaeltharion voam à residência fortificada de Alaric indicada por Odran, pousam a aproximadamente 1km e caminham. Guarnição soa corneta, reforça posições, portão fechado; oficial pede identificação e intenções. Sem ataque, iniciativa, teste, gasto, ingresso ou audiência confirmada. Deslocamento e reações adjudicados; imagem ilustrativa, não mapa. Não inferir identidade de Aldric além do nome citado."
+  scene: "Exterior da residência fortificada do conde Alaric, Dia90"
+  party_present: [Eron, Vaeltharion, Aeltharion]
+  aeltharion_species: "Dragão de prata"
+  sheep_consumed_by_aeltharion: 1
+  landing_distance_from_walls_km: 1
+  guards_alerted: true
+  gate_open: false
+  audience_confirmed: false
+  last_saved_turn: 2091
