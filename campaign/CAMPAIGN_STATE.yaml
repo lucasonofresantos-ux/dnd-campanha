@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2142] JOGADOR — transporte de Ssyraeth e prioridade de Thoradin."
-  last_saved_dm_turn: "[2143] MESTRE — projeto aquático e exploração sustentável."
+  last_saved_player_turn: "[2144] JOGADOR — aquário móvel e viagem a Ribeira Alta."
+  last_saved_dm_turn: "[2145] MESTRE — projeto especificado e chegada aos arredores de Ribeira Alta."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8000,3 +8000,15 @@ day91_ssyraeth_transport_and_thoradin_hunting:
   observed_dragon_hunter_indications_at_vhalmor: none_reported
   sustainable_hunting_fishing_capacity_quantified: false
   last_saved_turn: 2143
+
+
+day91_mobile_aquarium_and_ribeira_alta_visit:
+  scene: "Arredores de Ribeira Alta, Dia91"
+  activity: "Eron especifica aquário móvel para transporte de Ssyraeth por construtos e solicita carona de Aeltharion a Ribeira Alta para verificar Aldric. Ssyraeth consente, Sistema incorpora reservatório móvel reforçado com circulação de água e proteção contra vazamentos, participação de Ssyraeth em testes; construção e testes pendentes. Aeltharion aceita, atravessam Caminhos até Veyra, acesso exterior novamente selado/camuflado após saída, viagem aérea e pouso afastado das muralhas de Ribeira Alta concluídos sem incidente observado. Tempo exato não aferido. Aldric não localizado ou contatado ainda, resultados dos mandados não confirmados. Sem gasto, teste, abertura comercial ou alteração mecânica."
+  ssyraeth_mobile_aquarium_project: authorized_design
+  ssyraeth_transport_completed: false
+  current_location: "Arredores de Ribeira Alta"
+  party_present: [Eron, Aeltharion]
+  external_access_policy: sealed_camouflaged
+  aldric_contacted: false
+  last_saved_turn: 2145
