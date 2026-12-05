@@ -10875,3 +10875,36 @@ O dragão prateado permanece deitado ao seu lado, observando-te atentamente. Amb
 - **Linha de missão ativa:** Recuperação dos dragões e investigação do Projeto Herança.
 - **Eventos cruciais ocorridos:** Todas as 260 unidades expedicionárias retornaram. Caminho temporário desativado integralmente. Os dois dragões foram levados ao Vale para recuperação.
 - **Condições do jogador:** Ileso.
+
+
+## [2244] JOGADOR — 2026-12-05
+
+- Fui quem liderou o resgate mas lamento pelo que passaram, mas estão livres agora e se quiserem ficar meus amigos podem te passar as regras
+
+## [2245] MESTRE — 2026-12-05
+
+Morvathrax baixa a cabeça. Por alguns instantes, permanece em silêncio, como se estivesse tentando compreender tuas palavras.
+
+— Livres... Fazia muito tempo que não ouvia essa palavra dirigida a mim.
+
+Nyssareth aproxima-se dos dois.
+
+— Aqui respeitamos os habitantes do Vale e as orientações de seus administradores. Podemos caçar, desde que preservemos o equilíbrio da fauna. Fora daqui, nunca caçamos sozinhos: saímos em grupos de pelo menos três. E respeitamos os ninhos e o descanso uns dos outros.
+
+O dragão prateado ergue ligeiramente a cabeça.
+
+— Meu nome é Seryndor. Agradeço por me teres tirado daquele lugar. Gostaria de permanecer aqui, pelo menos até recuperar minhas forças.
+
+Morvathrax observa Vyranthessa junto aos ovos e depois volta os olhos para ti.
+
+— E se eu também decidir ficar? Não tenho para onde voltar... O que esperas de mim?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak, o Vale — Dia 96, noite.
+- **NPCs presentes e relação:** Morvathrax e Seryndor, resgatados; Nyssareth e Vyranthessa, aliadas.
+- **Linha de missão ativa:** Acolhimento e recuperação dos dragões.
+- **Eventos cruciais ocorridos:** Regras de convivência apresentadas. Seryndor manifesta desejo de permanecer durante a recuperação; Morvathrax considera ficar.
+- **Condições do jogador:** Ileso.
