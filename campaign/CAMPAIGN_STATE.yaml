@@ -7595,3 +7595,12 @@ day90_salmara_trade_negotiations:
   activity: "Eron afirma disponibilidade de estanho e ferro beneficiado, aço de qualidade sujeito a conferência. Odran estima fornecimento em 15/60 dias: bovinos 40/200, ovelhas 150/600, cabras 100/400, suínos 60/250, galinhas 300/1200, patos e gansos 100/400, cavalos 15/60, mulas 20/80. Quantidades estimativas narrativas, não contratos. Odran pergunta finalidade dos animais e disponibilidade de embarcações. Nenhum preço acertado, transação, rolagem ou mudança de recurso nesta interação."
   trade_contract_signed: false
   last_saved_turn: 2067
+
+
+day90_salmara_recurring_livestock_offer:
+  activity: "Eron informa necessidade de animais para amigos alados e que possui algumas embarcações, sem especificar quantidade. Odran oferece apresentar criadores amanhã, quando Eron for buscar mapas, e sugere fornecimento mensal em troca de metais. Pergunta tamanho da frota. Nenhum compromisso firmado, preço, animais adquiridos ou recursos gastos. Vaeltharion e Garran brincam; sem rolagem."
+  scene: "Porto de Salmara, Dia90"
+  trade_contract_signed: false
+  fleet_size_disclosed: false
+  breeder_introduction_offered_day: 91
+  last_saved_turn: 2069
