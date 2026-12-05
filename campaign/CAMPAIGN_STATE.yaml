@@ -8462,3 +8462,12 @@ day94_bastion_dimension_and_expedition_evaluation:
   home_side_guardians: 12
   alignment_test_authorization_pending: true
   last_saved_turn: 2227
+
+
+day94_bastion_expedition_role_assignment:
+  scene: "Dun-Khazâr, Dia94 manhã"
+  activity: "Eron determina funções: Bastiões resgate reféns/dragões; Artilharia apoio ao avanço; Guardiões proteção do Caminho e avanço; Colossos grandes portas; Sentinelas infantaria; declara capacidade estimada enfrentar1000 homens e intenção desativar lançadores/balistas. Sistema aceita atribuições, mantém12 Guardiões lado Lança e 12 lado expedição sem desproteger extremidade, ressalva estimativa não garantia e guarnição desconhecida. Thaelion lembra três lançadores observados, outros desconhecidos. Engenheiro apresenta ferramenta rúnica experimental destinada à autenticação da passagem, não aos lançadores; mecanismos destes ainda não examinados. Nenhuma entrega de ferramenta à custódia de Eron, abertura, autorização/execução do ensaio, atravessamento, combate, rolagem, gasto ou alteração mecânica."
+  expedition_roles_confirmed: true
+  anti_dragon_launchers_neutralization_intended: true
+  alignment_test_authorization_pending: true
+  last_saved_turn: 2229
