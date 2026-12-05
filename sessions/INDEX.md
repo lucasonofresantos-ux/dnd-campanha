@@ -698,3 +698,5 @@
 - [2160–2161] Dia91. Busca aérea com Aldric; Percepção23 localiza carruagem compatível, ocupantes ainda desconhecidos. SESSION_0002_FULL.md.
 
 - [2162–2163] Dia91. Carruagem interceptada; Aldric identifica Voss, que declara rendição. SESSION_0002_FULL.md.
+
+- [2164–2165] Dia91. Voss contido, alega risco de silenciamento e pede conversa reservada; Intuição9, falha. SESSION_0002_FULL.md.
