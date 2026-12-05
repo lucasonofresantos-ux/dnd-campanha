@@ -642,3 +642,5 @@
 - [2104–2105] Dia91. Despedida e solicitação de comunicado diplomático ao rei sobre dragões; mapas de Odran pendentes. SESSION_0002_FULL.md.
 
 - [2106–2107] Dia91. Mapas de Salmara recebidos; Eron e dragões retornam ao Salão, Sistema informa seis Caminhos operacionais, balanço detalhado pendente. SESSION_0002_FULL.md.
+
+- [2108–2109] Dia91. Refeição servida; Ed localizado no Saber, retorno de Aldric e resultado dos mandados ainda não confirmados. SESSION_0002_FULL.md.
