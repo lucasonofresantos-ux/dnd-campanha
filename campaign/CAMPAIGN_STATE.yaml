@@ -72,11 +72,11 @@ character:
     bright_light_ft: 30
     additional_dim_light_ft: 30
   underground_sleep:
-    last_long_rest_finished: "Dia96 manhã — Thûn-Khazad"
-    sleep_started: "Dia23 após 19h29"
-    sleep_finished: "Dia24 04h00"
+    last_long_rest_finished: "Dia97 manhã — Thûn-Khazad"
+    sleep_started: "Dia96 noite — horário exato não aferido"
+    sleep_finished: "Dia97 manhã — oito horas depois"
     new_long_rest_benefits: true
-    next_long_rest_earliest_start: "Dia24 após 19h29"
+    next_long_rest_earliest_start: "Dia97 noite — 16 horas após o fim do último descanso longo"
   waterskin: "Dia7 ~06h05–06h20: bebeu água; volume restante não aferido."
   carrying_all_owned_equipment: false
   carrying_weight_lb_recorded: 103.88
@@ -8678,3 +8678,9 @@ day96_celebration_winding_down:
   scene: "Salão dos Seis Caminhos, junto ao refeitório, Dia96 noite"
   activity: "Eron propõe continuar celebração e menciona necessidade de bom sono. Famílias começam a recolher-se; Aeltharion manifesta intenção de descansar no Vale, Nikka incentiva Eron a descansar. Celebração caminha para encerramento. Sem início de descanso longo, teste ou mudança mecânica."
   last_saved_turn: 2279
+
+
+day97_morning_long_rest:
+  scene: "Aposentos de Eron, Salão dos Seis Caminhos, Dia97 manhã"
+  activity: "Eron conclui jantar e celebração, recolhe-se aos aposentos e completa oito horas de descanso longo sem interrupções. Gruner/Nikka recolhem-se, Aeltharion/Kharadrax seguem Vale. Vigilância preservada. PV39/39, slots2/2, dados de vida4d8, Magia de Funileiro4/4, exaustão0. Sem novo teste, XP, inventário produzido ou informação confirmada de Valenfort nesta cena."
+  last_saved_turn: 2281
