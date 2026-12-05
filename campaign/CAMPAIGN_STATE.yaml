@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2172] JOGADOR — determina prisão e escolta separada."
-  last_saved_dm_turn: "[2173] MESTRE — Voss encarcerado em Dun-Khazâr."
+  last_saved_player_turn: "[2174] JOGADOR — pergunta pela equipe e inicia interrogatório."
+  last_saved_dm_turn: "[2175] MESTRE — retorno confirmado, Voss indica contato."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8183,3 +8183,19 @@ day91_voss_transfer_to_dun_khazar:
   veyra_external_access: sealed_camouflaged
   bastion_rescue_plan: pending
   last_saved_turn: 2173
+
+
+day91_ravines_recovery_and_voss_interrogation:
+  scene: "Sala de interrogatórios de Dun-Khazâr, Dia91 à noite"
+  recovered_context_not_literal: "Busca de contexto histórico Dia89: oito caçadores resgatados/capturados nas ravinas ocidentais transportados por três dragões a Thûn-Khazad, chegada18h40; Iria/sentinelas receberam; Gruner enviou seis unidades para recuperação terrestre de carroças, cavalos e equipamentos. Não constitui transcrição literal da lacuna."
+  activity: "Eron pergunta pela equipe das ravinas e quer interrogar Voss, brinca sobre ameaçar com liberdade. Sistema confirma chegada histórica dos oito e retorno da equipe de seis com material sob conferência/catalogação (retorno atual adjudicado, contagens específicas não aferidas). Brakka brinca. Aldric e Eron iniciam interrogatório de Voss em sala protegida. Voss alega que Cassian Merrow, conselheiro de Valenfort ligado à chancelaria, transmitia instruções e recebia relatórios ao Regente; não afirma identidade do Regente, indica iniciais C.M. na lista e pede sobreviver, não absolvição. Cassian Merrow é NPC homebrew introduzido nesta cena como alegação de Voss, vínculos e identidade ainda não corroborados. Aldric começa a examinar lista, resultado pendente. Nenhuma ameaça de soltura executada, abertura de carta, nova prisão, teste, gasto ou alteração mecânica."
+  ravines_prisoners_arrived: 8
+  ravines_prisoners_arrival: "Dia89 18h40, contexto recuperado"
+  ravines_recovery_units_returned: 6
+  recovered_material_inventory: pending
+  private_interrogation_started: true
+  voss_named_contact: Cassian Merrow
+  voss_named_contact_initials: "C.M."
+  voss_named_contact_claim_verified: false
+  regent_identity_confirmed: false
+  last_saved_turn: 2175
