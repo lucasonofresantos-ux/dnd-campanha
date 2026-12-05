@@ -11115,3 +11115,34 @@ Algumas pessoas nas mesas vizinhas erguem suas canecas e acompanham o brinde.
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** Celebração da vitória com a família.
 - **Condições do jogador:** Ileso. Descanso longo ainda não iniciado.
+
+
+## [2258] JOGADOR — 2026-12-05
+
+- Ah eles realmente não esperavam por essa kkkkkkkkkk, quando viram já tinha entrado kkkkkkkk
+
+## [2259] MESTRE — 2026-12-05
+
+Gruner quase engasga com a cerveja de tanto rir.
+
+— Hahahaha! Imagina passar a vida inteira construindo muralhas e fortificando portões, para então descobrir que um Barba de Cobre trouxe um exército pelo meio da tua fortaleza!
+
+Nikka balança a cabeça, rindo enquanto corta um pedaço de carne.
+
+— Três mil anos de engenharia anã e meu filho usa tudo isso para dar sustos em mercenários.
+
+Gruner bate orgulhosamente no próprio peito.
+
+— Sustos?! Mulher, isso foi uma demonstração de engenharia!
+
+A discussão arranca gargalhadas das mesas próximas.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 96, noite.
+- **NPCs presentes e relação:** Gruner, Nikka e famílias residentes.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** Celebração e conversa sobre o ataque surpresa.
+- **Condições do jogador:** Ileso. Descanso longo ainda não iniciado.
