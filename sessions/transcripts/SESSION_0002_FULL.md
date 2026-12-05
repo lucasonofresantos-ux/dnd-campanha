@@ -11084,3 +11084,34 @@ Ele ergue a própria caneca.
 - **Linha de missão ativa:** Recuperação dos resgatados, investigação do Bastião e acompanhamento dos aliados ausentes.
 - **Eventos cruciais ocorridos:** Retorno ao Salão para jantar e celebrar a vitória.
 - **Condições do jogador:** Ileso. Descanso longo ainda não iniciado.
+
+
+## [2256] JOGADOR — 2026-12-05
+
+- Ah isso e a mais uma vitória e um belo golpe naqueles desgraçados!
+
+## [2257] MESTRE — 2026-12-05
+
+Gruner solta uma gargalhada e bate a caneca contra a mesa.
+
+— E que golpe, por Moradin! Imagino a cara daqueles desgraçados quando viram os primeiros colossos!
+
+Nikka coloca uma travessa de carne assada, batatas e legumes diante de ti.
+
+— E o melhor é que trouxeste gente viva para casa. Agora come, antes que resolvas conquistar outra fortaleza de estômago vazio!
+
+Gruner ri novamente e ergue a cerveja.
+
+— À vitória, ao meu filho e aos magníficos construtos de Thûn-Khazad!
+
+Algumas pessoas nas mesas vizinhas erguem suas canecas e acompanham o brinde.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 96, noite.
+- **NPCs presentes e relação:** Gruner, Nikka e famílias residentes.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** Celebração da vitória com a família.
+- **Condições do jogador:** Ileso. Descanso longo ainda não iniciado.
