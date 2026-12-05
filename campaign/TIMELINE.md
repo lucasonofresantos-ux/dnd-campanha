@@ -1608,3 +1608,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91 manhã. Eron agradece hospitalidade, pretende incumbir Ed do levantamento e pede aviso de intenções pacíficas ao rei Cedric IV. Secretário promete comunicar ao conde, encaminhamento pendente; Vaeltharion lembra mapas de Odran. Sem partida, contato com Ed, teste ou gasto. Turnos2104–2105.
 
 - Dia91. Eron e dragões buscam mapas de Odran em Salmara e retornam discretamente a Thûn-Khazad. Sistema apresenta continuidade qualitativa dos seis Caminhos sem emergência imediata; inventário quantitativo não aferido. Sem levantamento, contato com Ed, gasto ou teste. Turnos2106–2107.
+
+- Dia91, Salão. Eron pede refeição, notícias de Ed e Aldric. Ed localizado no Saber revisando cartografia, convocação oferecida; Aldric sem retorno registrado ou notícia oficial de cumprimento dos mandados contra Marius Voss, Alaric, Aldren Marwick e Selene Dareth. Refeição servida, sem teste ou gasto. Turnos2108–2109.
