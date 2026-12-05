@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2170] JOGADOR — interroga Voss sobre caçadores e cativos."
-  last_saved_dm_turn: "[2171] MESTRE — Voss relata equipes e Morvathrax."
+  last_saved_player_turn: "[2172] JOGADOR — determina prisão e escolta separada."
+  last_saved_dm_turn: "[2173] MESTRE — Voss encarcerado em Dun-Khazâr."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8170,3 +8170,16 @@ day91_voss_dragon_hunters_testimony:
   other_large_chambers_occupancy: unknown
   current_live_captive_count: unknown
   last_saved_turn: 2171
+
+
+day91_voss_transfer_to_dun_khazar:
+  scene: "Dun-Khazâr, Caminho da Lança, Dia91 à noite"
+  activity: "Eron pondera necessidade de força militar suficiente para Bastião de Cinzas e ordena levar Voss à prisão e quatro Guardiões com carruagem/três acompanhantes. Aldric instrui quatro Guardiões a conduzir carruagem, três detidos e bens apreendidos a Ribeira Alta, entregar a Iria; viagem terrestre iniciada, entrega ainda não confirmada. Aldric conserva pasta documental do fundo falso. Eron e companheiros transportam Voss por via aérea ao Veyra, venda antes de acesso oculto, entrada novamente selada, prisão individual em Dun-Khazâr sob custódia autorizada por Aldric, sem incidente observado. Aldric sugere interrogatório e estudo de mapas/transportes. Nenhum interrogatório reservado iniciado, plano militar aprovado, novo resgate, gasto, teste ou alteração mecânica. Horário qualitativo adjudicado."
+  voss_transferred: true
+  voss_custody_location: "Cela individual em Dun-Khazâr"
+  evidence_folder_custody: Aldric de Montfort
+  four_guardians_assignment: "Escolta terrestre de carruagem e três detidos para Iria, Ribeira Alta"
+  escort_delivery_confirmed: false
+  veyra_external_access: sealed_camouflaged
+  bastion_rescue_plan: pending
+  last_saved_turn: 2173
