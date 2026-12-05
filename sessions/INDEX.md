@@ -684,3 +684,5 @@
 - [2146–2147] Dia91. Eron e Aeltharion chegam à entrada de Ribeira Alta; guarda indica intendência como possível paradeiro de Aldric. SESSION_0002_FULL.md.
 
 - [2148–2149] Dia91. Eron e Aeltharion ingressam pacificamente em Ribeira Alta e reencontram Aldric na intendência. SESSION_0002_FULL.md.
+
+- [2150–2151] Dia91. Aldric relata efetivo destacado, detenções e busca pendente por Voss; oferece conversa reservada. SESSION_0002_FULL.md.
