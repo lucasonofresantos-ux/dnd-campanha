@@ -608,3 +608,5 @@
 - [2070–2071] Dia90, Salmara. Negócios adiados, frota não divulgada; brinde e pergunta de Garran a Vaeltharion sobre ovelhas. SESSION_0002_FULL.md.
 
 - [2072–2073] Dia90, Salmara. Eron informa consumo aproximado de uma ovelha por dragão ao dia; Odran pergunta quantos dragões conhece. SESSION_0002_FULL.md.
+
+- [2074–2075] Dia90, Salmara. Proposta de caça e pesca; relato não confirmado de predador em Vhalmor. SESSION_0002_FULL.md.
