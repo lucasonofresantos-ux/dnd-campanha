@@ -850,3 +850,6 @@ Dia92, turno2207: descanso longo de oito horas concluído sem interrupção, ben
 
 
 Dia93, turno2211: Eron recolhe um fragmento rochoso do afloramento no terraço lateral externo do Bastião de Cinzas e registra referências posicionais relativas. Amostra em custódia pessoal, peso/valor não aferidos, destinada à análise de ancoragem. Nenhum gasto ou alteração mecânica.
+
+
+Dia93, turno2215: Eron obtém uma cópia da planta logística do Bastião de Cinzas (três níveis, três câmaras de contenção marcadas, informações não verificadas integralmente), custódia pessoal. Peso e valor não aferidos. Amostra rochosa continua consigo. Sem gasto ou alteração mecânica.
