@@ -10200,3 +10200,62 @@ O Sistema acrescenta:
 - **Linha de missão ativa:** Preparação do resgate no Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Efetivo militar detalhado; 857 unidades no complexo e 64 destacadas, sem nova mobilização.
 - **Condições do jogador:** Ileso.
+
+
+## [2224] JOGADOR — 2026-12-05
+
+- Organize por favor os guardiões vão garantir que ninguém entre pelo caminho para o nosso lado mas vamos precisar de mais e todos serão necessários, os colossos podememos usar para arrebentar as portas, e com certeza vamos precisar de ter força militar
+- Vamos comer e dormir agora precisamos de detalhes para os caminhos e para as runas e o Ed já foi ver para começar o levantamento de Thoradin?
+
+## [2225] MESTRE — 2026-12-05
+
+— Ordem recebida, Guardião. Utilizarei todas as categorias de unidades militares, preservando as guarnições dos Seis Caminhos.
+
+### Força expedicionária em preparação — Dun-Khazâr
+
+| Unidade | Quantidade | Função |
+|---|---:|---|
+| Sentinelas | 200 | Segurança e ocupação das áreas liberadas |
+| Guardiões da Fortaleza | 24 | Proteção das duas extremidades do Caminho |
+| Bastiões Rúnicos | 24 | Defesa e cobertura das unidades |
+| Artilharia Rúnica | 12 | Apoio externo, longe dos prisioneiros |
+| Colossos de Engenharia Militar | 12 | Remoção de obstáculos, abertura de portas e auxílio na evacuação |
+| **Total** | **272** | |
+
+— Destinarei 12 Guardiões à extremidade do nosso lado e outros 12 à extremidade do Bastião. A produção militar continuará durante a noite. Nenhuma unidade atravessará sem sua autorização.
+
+Nikka providencia o jantar. Após a refeição, recolhes-te aos teus aposentos e dormes durante oito horas, sem interrupções.
+
+### Dia 94 — 06h00 | Salão dos Seis Caminhos
+
+Durante o café da manhã, o Sistema apresenta os resultados do trabalho noturno.
+
+**Caminho temporário ao Bastião de Cinzas**
+
+- A matriz experimental respondeu à assinatura mineral da amostra recolhida.
+- O ponto pretendido continua sendo o terraço externo de aproximadamente 30 × 18 metros.
+- O projeto prevê abertura dimensionada para os Colossos e para a evacuação de criaturas de grande porte.
+- A matriz será independente, com fechamento controlado exclusivamente a partir da Lança.
+- Os componentes de encerramento foram preparados. Falta validar o alinhamento com o destino e a estabilidade sob carga antes de certificar a travessia.
+
+**Runas do Bastião**
+
+— Os especialistas identificaram a lógica de autenticação da passagem de serviço com base nas suas observações. Prepararam uma ferramenta rúnica experimental para interferir nessa autenticação. Entretanto, ainda não podemos garantir que a desativação não dispare algum mecanismo de alarme. Será necessário examinar a matriz no próprio local.
+
+**Levantamento de Thoradin — Monte Vhalmor**
+
+— Quanto a Ed Harren, Guardião, ele já providenciou as cópias da licença e organizou uma equipe independente daquela que trabalha no Veyra. Realizou uma primeira vistoria nas proximidades de Thoradin e está preparando os pontos de apoio e a identificação dos limites naturais. A medição sistemática do perímetro ainda não foi concluída em nenhum trecho. O prazo legal continua sendo de 120 dias.
+
+Thaelion termina seu café.
+
+— Agora vamos ver essa passagem, filho. Quero saber se conseguimos trazer Morvathrax inteiro por ela.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 94, manhã.
+- **NPCs presentes e relação:** Thaelion, Sistema e Nikka, aliados.
+- **Linha de missão ativa:** Resgate no Bastião de Cinzas e regularização territorial de Vhalmor.
+- **Eventos cruciais ocorridos:** Preparação de força de 272 unidades; ensaios noturnos da matriz e preparação de ferramenta rúnica experimental. Ed realizou vistoria preliminar.
+- **Condições do jogador:** Alimentado, descanso longo concluído, recursos recuperados.
