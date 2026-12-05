@@ -674,3 +674,5 @@
 - [2136–2137] Dia91. Conversa sobre proteção militar e sigilo de Barak-Zirak. SESSION_0002_FULL.md.
 
 - [2138–2139] Dia91. Discussão hipotética sobre defesas naturais e sigilo de Barak-Zirak. SESSION_0002_FULL.md.
+
+- [2140–2141] Dia91. Planejamento preliminar da futura proteção territorial de Barak-Zirak. SESSION_0002_FULL.md.
