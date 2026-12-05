@@ -654,3 +654,5 @@
 - [2116–2117] Dia91. Refeição concluída; preparação comercial/industrial iniciada, abertura de Thoradin condicionada ao título definitivo. SESSION_0002_FULL.md.
 
 - [2118–2119] Dia91. Produção de novas Sentinelas suspensa e capacidade redirecionada às demais unidades e colossos; visita à Mina com Gruner. SESSION_0002_FULL.md.
+
+- [2120–2121] Dia91. Estimativa de extração e regeneração de Karak-Mith apresentada (~6%); nenhuma ampliação efetiva. SESSION_0002_FULL.md.
