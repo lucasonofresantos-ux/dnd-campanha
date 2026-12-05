@@ -7314,3 +7314,41 @@ Vaeltharion termina sua refeição e lambe o focinho.
 - **Eventos Cruciais Ocorridos:** Vaeltharion alimentado. Segunda ovelha reservada.
 - **Condições do Jogador:** Pedras preciosas no valor de **30.000 PO** guardadas na Bolsa Porta-Tudo. Nenhuma despesa adicional.
 
+**GitHub:** commits confirmados, incluindo atualização do inventário. Saldo monetário anterior pendente de conciliação.
+
+## [2090] JOGADOR — 2026-12-05
+
+- ah o último foi o Aldric e foi gente boa, o mestre do porto foi hospitaleiro
+- acho que dois dragões no portão dele vai fazer ele ter tempo, não vou entrar nas muralhas com eles mas vamos pousar longe a 1 km e nos aproximar andando para mostrar que não viemos atacar
+
+## [2091] MESTRE — 2026-12-05
+
+Vaeltharion concorda.
+
+— Justo. Aldric foi razoável, e Odran certamente sabe receber visitas. Quanto ao conde, pousar longe das muralhas será uma cortesia.
+
+Pouco depois, Aeltharion retorna ao porto. Após consumir a ovelha que deixaste reservada, o dragão de prata acompanha vocês na viagem. Odran indica a residência fortificada do conde Alaric e deseja boa sorte.
+
+<AsyncImage query="medieval fantasy coastal hilltop castle stone walls two metallic dragons bronze and silver landed far away on grassy coastal hills medieval road cinematic landscape" aspectRatio="16:9"/>
+
+Vocês pousam em uma campina a aproximadamente um quilômetro das muralhas e seguem pela estrada, a pé. Os dois dragões mantêm as asas recolhidas, acompanhando-te tranquilamente.
+
+A aproximação, contudo, não passa despercebida. Uma corneta soa nas muralhas e os guardas reforçam suas posições. O portão permanece fechado, mas nenhum disparo é efetuado.
+
+Quando estão próximos, um oficial grita do alto da muralha:
+
+— Identificai-vos e declarai vossas intenções!
+
+Vaeltharion murmura em voz baixa:
+
+— Bem, pelo menos conseguimos a atenção deles.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Exterior da residência fortificada do conde Alaric — Dia 90.
+- **NPCs Presentes e Relação:** Vaeltharion e Aeltharion, aliados; guarnição do conde, em alerta.
+- **Linha de Missão Ativa:** Solicitar audiência e aquisição territorial de Vhalmor.
+- **Eventos Cruciais Ocorridos:** Aproximação terrestre pacífica após pouso a um quilômetro das muralhas.
+- **Condições do Jogador:** Inalteradas. 30.000 PO em pedras preciosas na Bolsa Porta-Tudo.
+
