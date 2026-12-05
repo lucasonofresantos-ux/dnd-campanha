@@ -7037,3 +7037,107 @@ Odran baixa um pouco a voz.
 - **Eventos Cruciais Ocorridos:** Solicitada reserva de 30.000 PO em pedras preciosas. Identificada possível fundamentação jurídica para reconhecimento de propriedades antigas.
 - **Condições do Jogador:** Inalteradas. Pedras preciosas ainda não recebidas.
 
+**GitHub:** commits confirmados. Lacuna histórica entre os dias 80 e 90 permanece pendente.
+
+## [2078] JOGADOR — 2026-12-05
+
+Por favor quero dar uma lida nos procedimentos de comprar e nos territórios definidos antes do reino
+
+## [2079] MESTRE — 2026-12-05
+
+Odran pede a Garran que busque os documentos. Cerca de vinte minutos depois, o cabo retorna com quatro volumes encadernados em couro, trazendo também uma lamparina para melhorar a iluminação.
+
+— Podes estudar à vontade, Eron. São cópias oficiais.
+
+## I — Código Territorial de Elyndor
+
+### Art. 12 — Aquisição de terras da Coroa
+
+Qualquer pessoa livre, súdito ou estrangeiro, poderá requerer a aquisição de terras pertencentes à Coroa, desde que não estejam submetidas a restrições militares, religiosas ou territoriais.
+
+O procedimento compreende:
+
+1. Requerimento de aquisição perante a autoridade provincial.
+2. Consulta aos registros de propriedade e concessões existentes.
+3. Concessão de posse provisória, quando cabível.
+4. Autorização para levantamento territorial e demarcação.
+5. Publicação do requerimento e prazo de 30 dias para oposição de terceiros.
+6. Avaliação territorial e definição do valor aquisitivo.
+7. Pagamento e expedição do título definitivo.
+8. Registro perante a autoridade provincial.
+
+O requerimento inicial regularmente protocolado estabelece preferência sobre pedidos posteriores concorrentes, sem prejudicar direitos anteriormente constituídos.
+
+### Art. 23 — Competência territorial
+
+- O conde pode autorizar a alienação de terras ordinárias da Coroa dentro de sua província.
+- Territórios considerados estratégicos dependem de autorização real.
+- Propriedades situadas em duas ou mais províncias exigem manifestação das respectivas autoridades.
+
+## II — Ordenações da Coroa
+
+Verificas que Elyndor distingue juridicamente quatro modalidades de direitos:
+
+| Direito | Abrangência |
+|---|---|
+| Superfície | Terras, construções, agricultura e florestas. |
+| Subsolo | Minérios, galerias e depósitos subterrâneos. |
+| Fluvial | Uso econômico dos cursos de água. |
+| Costeiro | Embarcadouros, instalações portuárias e exploração da costa. |
+
+A aquisição integral desses direitos é possível quando disponíveis, mas deve constar expressamente no título. Direitos de navegação pública e servidões legítimas permanecem preservados.
+
+## III — Carta de Fundação do Reino
+
+Aqui encontras disposições particularmente interessantes.
+
+<box border radius="lg" padding={4} gap={2}>
+  <caption>Transcrição do documento dentro da campanha</caption>
+  **Art. 7 — Da anterioridade territorial**
+
+  A constituição do Reino de Elyndor não extingue, por si só, os direitos legítimos de propriedade estabelecidos antes de sua fundação.
+
+  **Art. 8 — Da sucessão**
+
+  Os direitos reconhecidos poderão ser transmitidos aos sucessores legítimos, conforme os instrumentos de constituição e transmissão da propriedade original.
+
+  **Art. 9 — Dos territórios sem ocupação aparente**
+
+  A ausência prolongada de habitantes, a ruína das edificações ou a interrupção das atividades econômicas não constituem, isoladamente, prova de abandono jurídico.
+
+  **Art. 10 — Do reconhecimento**
+
+  O reconhecimento de propriedade anterior à Coroa dependerá de prova documental ou material suficiente, identificação territorial e demonstração da legitimidade do requerente.
+</box>
+
+O procedimento de reconhecimento não exige o pagamento do valor aquisitivo da terra, mas pode envolver taxas administrativas, levantamento e autenticação documental.
+
+## IV — Tratados de Unificação
+
+Os tratados fazem distinção entre territórios que existiam antes da formação de Elyndor:
+
+| Categoria territorial | Situação jurídica |
+|---|---|
+| Antigos domínios soberanos | Submetidos aos respectivos tratados de incorporação. |
+| Propriedades particulares ancestrais | Preservadas quando demonstrada sua legitimidade. |
+| Domínios comunitários | Protegidos conforme os acordos originais. |
+| Enclaves e territórios autônomos | Sujeitos a instrumentos específicos. |
+| Terras sem titular reconhecido | Administradas pela Coroa, ressalvadas reivindicações legítimas. |
+
+Os volumes mencionam anexos cartográficos e registros históricos que não acompanham as cópias portuárias.
+
+**Não consegues determinar ainda se o Monte Vhalmor integrava algum desses territórios.** Para isso, precisarás consultar os registros de antigas possessões e confrontá-los com eventuais documentos originais.
+
+Odran, percebendo teu interesse pela Carta de Fundação, pergunta:
+
+— Eron, por acaso tens alguma razão para acreditar que essas terras já pertenceram a alguém antes da existência do reino?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran, Garran e irmão de Eron. Vaeltharion em viagem.
+- **Linha de Missão Ativa:** Aquisição ou reconhecimento de propriedade sobre o Monte Vhalmor.
+- **Eventos Cruciais Ocorridos:** Consulta aos quatro documentos legais de Elyndor. Identificada a possibilidade de reconhecimento de direitos ancestrais sem pagamento do valor aquisitivo, mediante comprovação.
+- **Condições do Jogador:** Inalteradas. A titularidade histórica de Vhalmor permanece desconhecida.
+
