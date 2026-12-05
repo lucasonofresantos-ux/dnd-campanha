@@ -1654,3 +1654,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, tarde, Ribeira Alta. Aldric relata distribuição das 60 unidades destacadas (48 Sentinelas, 8 Guardiões, 4 Bastiões; composição recuperada do contexto Dia90, não transcrição literal), nenhuma perda comunicada, três alvos detidos (Alaric, Aldren, Selene), Voss não encontrado, análise documental em curso. Oferece conversa reservada. Resultados atuais narrados como relato de NPC, não confirmação independente. Turnos2150–2151.
 
 - Dia91, tarde, Ribeira Alta. Eron deixa Aeltharion na praça e entra com Aldric na sala reservada; apresentados livros, autorizações, correspondência apreendidos e registro de carruagem Dia90 ligada a escritório de Voss com destino declarado Valenfort. Ocupantes e destino real não confirmados; análise pelo jogador pendente. Sem gasto ou teste. Turnos2152–2153.
+
+- Dia91, tarde, Ribeira Alta. Eron propõe busca aérea pela carruagem e segundo dragão; Aldric concorda, sugere Vaeltharion, oferece cópias do mandado e registro e pretende obter descrição do guarda. Busca não iniciada; sem gasto ou teste. Turnos2154–2155.
