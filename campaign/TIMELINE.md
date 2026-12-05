@@ -1590,3 +1590,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia90, Salmara. Eron paga 10PO5PP; Vaeltharion retorna ~15 minutos antes do término da preparação das ovelhas, confirma família avisada e entrega bolsa de pedras avaliadas em 30000PO. Transferência interna, não conversão. Saldo monetário pendente de conciliação. Sem rolagem. Turnos2086–2087.
 
 - Dia90, Salmara. Eron guarda pedras de 30000PO na Bolsa Porta-Tudo; após 15min uma ovelha é servida e consumida por Vaeltharion, outra permanece reservada. Dragão pronto; visita ao conde Alaric pretendida ainda hoje, audiência não confirmada. Sem partida, teste ou gasto adicional. Turnos2088–2089.
+
+- Dia90. Aeltharion retorna e consome ovelha reservada; Eron e dois dragões voam à residência fortificada de Alaric, pousam a cerca de 1km e avançam a pé. Guarnição alerta, portão fechado e oficial pede identificação e intenções. Sem ataque, ingresso, audiência, gasto ou teste. Turnos2090–2091.
