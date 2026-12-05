@@ -7385,3 +7385,40 @@ Uma pequena porta lateral se abre, e o oficial sai acompanhado de dois guardas, 
 - **Eventos Cruciais Ocorridos:** Identificação apresentada e intenções pacíficas comunicadas.
 - **Condições do Jogador:** Inalteradas.
 
+**GitHub:** commits desta interação confirmados.
+
+## [2094] JOGADOR — 2026-12-05
+
+- aquisição de propriedade e parceria comercial aqui a carta de apresentação e vou aguardar junto do meu irmão e do meu amigo
+
+## [2095] MESTRE — 2026-12-05
+
+O oficial recebe a carta, examina o selo de Odran Marés e assente.
+
+— Certamente, senhor River. Peço alguns minutos.
+
+Ele retorna ao interior das muralhas. Vaeltharion acomoda-se na relva, enquanto Aeltharion observa a arquitetura da fortificação.
+
+Cerca de vinte minutos depois, os portões se abrem. Um homem de aproximadamente cinquenta anos, vestindo um manto azul-escuro com bordados prateados, sai acompanhado de quatro guardas e um secretário.
+
+Ele observa os dois dragões antes de dirigir-se a ti.
+
+— Sou Alaric, conde de Maré Alta. Confesso que, em todos os meus anos de administração, jamais recebi um requerente de terras acompanhado por dois dragões.
+
+Ele sorri discretamente.
+
+— Odran recomenda-vos em sua carta. Agradeço também a consideração demonstrada para com minha guarnição.
+
+O conde estende a mão.
+
+— Sejais bem-vindo, senhor River. Sobre quais propriedades desejais negociar?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Exterior da residência do conde Alaric — Dia 90.
+- **NPCs Presentes e Relação:** Conde Alaric, receptivo; secretário, quatro guardas, Aeltharion e Vaeltharion.
+- **Linha de Missão Ativa:** Aquisição territorial e parceria comercial.
+- **Eventos Cruciais Ocorridos:** Carta de apresentação entregue. Audiência concedida pessoalmente pelo conde.
+- **Condições do Jogador:** Inalteradas. 30.000 PO em pedras preciosas na Bolsa Porta-Tudo.
+
