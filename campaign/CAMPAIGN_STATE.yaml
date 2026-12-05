@@ -8666,3 +8666,9 @@ day96_dragon_celebration_sentinels:
   scene: "Salão dos Seis Caminhos, junto ao refeitório, Dia96 noite"
   activity: "Eron pergunta se dragões viram as expressões da guarnição quando sentinelas surgiram. Kharadrax esclarece distância e visibilidade limitada; Aeltharion e Gruner brincam sobre o efeito surpresa. Celebração prossegue. Sem nova ação militar, teste ou descanso longo."
   last_saved_turn: 2275
+
+
+day96_dragon_celebration_humor:
+  scene: "Salão dos Seis Caminhos, junto ao refeitório, Dia96 noite"
+  activity: "Eron brinca sobre desorientação inimiga; Gruner e dragões riem, Nikka brinca sobre modos à mesa. Sem novos fatos operacionais, teste ou descanso longo."
+  last_saved_turn: 2277
