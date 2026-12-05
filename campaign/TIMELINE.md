@@ -1646,3 +1646,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, Barak-Zirak. Eron reafirma prioridade do título de Vhalmor e autoriza projeto de transporte aquático de Ssyraeth até Thoradin, preservando acessos externos. Ssyraeth aceita e oferece apoio à pesca; protocolo de segurança e exploração abaixo da renovação reafirmados, capacidade não aferida. Sem transporte concluído, viagem, gasto ou teste. Turnos2142–2143.
 
 - Dia91, Barak-Zirak a Ribeira Alta. Eron especifica aquário móvel para Ssyraeth, construção/testes pendentes; Aeltharion leva Eron via Veyra até arredores de Ribeira Alta, acesso selado após saída. Busca por Aldric ainda não iniciada na cidade. Sem gasto, teste ou contato com Aldric. Turnos2144–2145.
+
+- Dia91, tarde, entrada de Ribeira Alta. Eron e Aeltharion chegam caminhando; guarda relata presença de Aldric na intendência durante o dia e possível reunião atual, oferece anúncio. Informação não confirmada por contato direto; sem ingresso, audiência, gasto ou teste. Turnos2146–2147.
