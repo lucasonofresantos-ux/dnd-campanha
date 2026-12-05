@@ -9606,3 +9606,36 @@ Aldric cruza os braços.
 - **Linha de missão ativa:** Investigação de Merrow e planejamento do resgate no Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Reconhecidas as limitações de jurisdição, inteligência e logística para uma operação fora de Avenhar. Nenhuma incursão autorizada ou iniciada.
 - **Condições do jogador:** Sem condições adversas registradas.
+
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2196] JOGADOR — 2026-12-05
+
+- Vamos comer, deixe o bastião conosco, vou bolar um jeito de levar nossas forças até lá
+
+## [2197] MESTRE — 2026-12-05
+
+— De acordo, Eron — responde Aldric. — O Bastião fica a teu cargo. Eu vou concentrar meus esforços em Valenfort e na identificação dos envolvidos.
+
+Brakka espreguiça-se.
+
+— Finalmente! Estou desde ontem olhando para números, cofres e papéis. Agora quero olhar para um prato.
+
+Seguis até o refeitório. Os construtos servem pão fresco, ovos, queijo, carne assada, frutas e bebidas quentes. O aroma da comida e o calor do ambiente são especialmente agradáveis depois de uma noite inteira de buscas.
+
+Thaelion acomoda-se ao teu lado.
+
+— Quando tiveres uma ideia para transportar nossas forças, quero ouvi-la, filho. Mas primeiro vamos comer.
+
+O grupo termina a refeição tranquilamente. Aldric ainda pretende preparar os mandados e as cópias autenticadas antes da viagem à capital.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 92, manhã.
+- **NPCs presentes e relação:** Aldric, Brakka e Thaelion, aliados.
+- **Linha de missão ativa:** Operação em Valenfort e planejamento do transporte militar para o Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Aldric aceita deixar o planejamento do Bastião a cargo de Eron. Refeição concluída.
+- **Condições do jogador:** Alimentado; sem condições adversas registradas. Nenhum descanso longo realizado.
