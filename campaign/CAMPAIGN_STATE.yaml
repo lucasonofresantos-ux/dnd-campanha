@@ -7799,3 +7799,13 @@ day91_vhalmor_provisional_possession_and_survey:
   acquisition_credit_gp: 24600
   gemstones_remaining_gp: 5000
   last_saved_turn: 2103
+
+
+day91_alaric_farewell_and_diplomatic_notice:
+  activity: "Eron agradece hospitalidade, manifesta intenção de pedir Ed iniciar levantamentos, deseja boa vizinhança e comércio, solicita aviso ao rei Cedric IV de que ele e dois dragões são pacíficos. Secretário promete transmitir pedido ao conde e recomenda comunicado oficial; não é autorização de trânsito, garantia de imunidade ou aviso já encaminhado. Vaeltharion lembra mapas prometidos por Odran no Dia91; dragões prontos, Eron permanece no pavilhão. Nenhuma partida, contato com Ed, levantamento, rolagem, gasto ou alteração mecânica."
+  scene: "Pavilhão de caça de Alaric, Dia91 manhã"
+  diplomatic_notice_requested: true
+  diplomatic_notice_sent: false
+  maps_collected: false
+  survey_started: false
+  last_saved_turn: 2105
