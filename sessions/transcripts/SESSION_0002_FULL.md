@@ -10366,3 +10366,46 @@ Um engenheiro aproxima-se trazendo a ferramenta rúnica experimental preparada d
 - **Linha de missão ativa:** Preparação do resgate no Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Funções das 272 unidades definidas. Desativação dos lançadores e balistas estabelecida como prioridade. Ensaio de alinhamento ainda pendente.
 - **Condições do jogador:** Descansado e ileso.
+
+
+## [2230] JOGADOR — 2026-12-05
+
+- Vamos ter 10 minutos para chegar às criaturas desativar a alimentação que estão fazendo e tirar arpões e correntes, e também a chegar a prisioneiros, depois disso é tomar o forte
+- Faça o ensaio mas não abra nada e que eles não percebam
+
+## [2231] MESTRE — 2026-12-05
+
+— Compreendido, Guardião. A primeira fase terá uma janela operacional de dez minutos. A prioridade será interromper a extração de essência, libertar as criaturas dos arpões e correntes e alcançar os demais prisioneiros. Somente depois iniciaremos a tomada da fortificação.
+
+Os engenheiros fecham o compartimento da matriz experimental e isolam suas conexões externas. Durante cerca de vinte minutos, submetem os componentes a uma simulação de alinhamento utilizando a amostra rochosa e as referências que trouxeste do Bastião.
+
+As inscrições brilham em sequência, até se estabilizarem.
+
+### Resultado do ensaio
+
+| Verificação | Resultado |
+|---|---|
+| Compatibilidade com a amostra | Confirmada em bancada |
+| Alinhamento simulado | Estável |
+| Matriz de encerramento | Funcionamento local confirmado |
+| Abertura de passagem | Não realizada |
+| Emissão de energia no destino | Não realizada |
+| Estabilidade da travessia real | Ainda não verificada |
+
+— Guardião, o ensaio foi concluído inteiramente deste lado. Nenhuma ligação foi estabelecida com o Bastião. Não emitimos energia em direção ao destino.
+
+— A próxima etapa será a ativação efetiva, mediante sua autorização. A estabilidade do Caminho real somente poderá ser confirmada nessa etapa.
+
+Thaelion observa a matriz.
+
+— Dez minutos, filho. Entendido. Vamos fazer tudo que pudermos para que sejam suficientes.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Dun-Khazâr — Dia 94, manhã.
+- **NPCs presentes e relação:** Thaelion, Sistema e engenheiros, aliados.
+- **Linha de missão ativa:** Resgate e tomada do Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Ensaio local concluído sem abertura nem emissão no destino. Janela de dez minutos definida para a fase de resgate; contagem ainda não iniciada.
+- **Condições do jogador:** Descansado e ileso.
