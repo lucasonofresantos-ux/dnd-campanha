@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2198] JOGADOR — propõe novo Caminho ao Bastião."
-  last_saved_dm_turn: "[2199] MESTRE — estudo preliminar de viabilidade."
+  last_saved_player_turn: "[2200] JOGADOR — prioriza informações do novo Caminho."
+  last_saved_dm_turn: "[2201] MESTRE — estudo prioritário iniciado."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8327,3 +8327,10 @@ day92_bastion_new_path_feasibility:
   activity: "Eron propõe criar Caminho espacial para inserir força militar no Bastião, supõe baixo custo pela distância. Sistema confirma possibilidade técnica condicional, não custo: precisa distância Veyra-Bastião (380km é Solar-Bastião), referência precisa/amostra, ancoragem inicial e estabilização, passagem dimensionada para unidades/evacuação, isolamento e fechamento. Brakka e Thaelion ponderam vantagem e necessidade de reconhecimento. Sistema inicia estudo preliminar com Baraz-Khaz e Khaz-Vardun, usando mapas e materiais apreendidos, sem abertura, construção, consumo energético de ligação, transferência militar, gasto, teste ou alteração mecânica. Não há nova ancoragem instalada ou certeza de destino interno."
   new_path_project: {destination: "Bastião de Cinzas", stage: "estudo preliminar", anchor_reference_confirmed: false, energy_estimate: pending, aperture_dimensions: pending, constructed: false, opened: false}
   last_saved_turn: 2199
+
+
+day92_bastion_path_study_priority:
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia92 manhã"
+  activity: "Eron ordena acelerar levantamento para novo Caminho; Sistema eleva estudo a prioritário, mobiliza especialistas Saber/Oficina, cruza mapas/referências, busca materiais originários Bastião e projetos de ancoragem. Primeiro relatório estimado duas horas a partir da ordem, sem interrupção de produção militar. Sistema inclui proposta de matriz independente na Lança com isolamento/selamento; abertura condicionada a referência segura e autorização do Guardião. Brakka/Thaelion reagem à possibilidade de transporte e evacuação. Nenhuma construção, abertura, confirmação de amostra, transferência, gasto, rolagem ou alteração de efetivo."
+  new_path_project: {destination: "Bastião de Cinzas", stage: "estudo prioritário iniciado", preliminary_report_eta_hours: 2, manufacturing_continues: true, proposed_origin: "Lança — matriz independente", anchor_reference_confirmed: false, constructed: false, opened: false}
+  last_saved_turn: 2201
