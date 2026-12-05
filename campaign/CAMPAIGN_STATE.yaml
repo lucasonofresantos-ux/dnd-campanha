@@ -8582,3 +8582,9 @@ day96_rescued_dragons_accept_refuge:
   activity: "Eron não exige serviço ou juramento, apenas respeito às regras e administradores; acolhe voluntariamente. Morvathrax decide permanecer, Seryndor aceita regras, Lethárien oferece futura escolha de cavernas/áreas adequadas após recuperação e respeito territórios, Vyranthessa recomenda repouso. Nenhuma morada atribuída, compromisso irrevogável, cura adicional, gasto, rolagem ou XP."
   refuge_accepted: {Morvathrax: true, Seryndor: true, voluntary: true, residences_assigned: false}
   last_saved_turn: 2247
+
+
+day96_dragons_reassured_by_allies:
+  scene: "Barak-Zirak, Dia96 noite"
+  activity: "Eron reafirma liberdade, ausência de juramento/serviço e prioridade recuperação. Nyssareth e Vyranthessa testemunham acolhimento sem exigências; Morvathrax relaxa, Seryndor agradece e deseja boa noite. Ssyraeth oferece água, Lethárien providencia alimento, dragões iniciam repouso. Sem nova cura aferida, compromisso, morada atribuída, rolagem, gasto ou XP."
+  last_saved_turn: 2249
