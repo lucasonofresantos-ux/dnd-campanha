@@ -1778,3 +1778,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite. Conversa sobre surpresa da guarnição durante celebração com dragões. Turnos2274–2275.
 
 - Dia96 noite. Brincadeiras entre Eron, família e dragões durante jantar. Turnos2276–2277.
+
+- Dia96 noite. Celebração aproxima-se do fim; aliados manifestam intenção de descansar. Turnos2278–2279.
