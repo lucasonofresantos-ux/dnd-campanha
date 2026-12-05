@@ -760,3 +760,5 @@
 - [2222–2223] Dia93, noite. Relatório militar detalha distribuição 857 no complexo e 64 destacados; aguarda composição expedicionária. SESSION_0002_FULL.md.
 
 - [2224–2225] Dia93 noite–Dia94 manhã. Preparação de 272 unidades, descanso longo8h, progresso técnico do Caminho/runas e vistoria preliminar de Ed em Vhalmor. SESSION_0002_FULL.md.
+
+- [2226–2227] Dia94, manhã. Avaliação dimensional, proposta Caminho8x6m e capacidade expedicionária potencial260; ensaio aguarda autorização. SESSION_0002_FULL.md.
