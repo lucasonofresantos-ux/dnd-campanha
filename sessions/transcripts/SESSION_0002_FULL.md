@@ -7665,3 +7665,49 @@ Vaeltharion volta-se para ti.
 - **Eventos Cruciais Ocorridos:** Solicitado comunicado diplomático ao rei Cedric IV sobre a presença pacífica dos dois dragões. Encaminhamento ainda pendente.
 - **Condições do Jogador:** Descansado, posse provisória deferida, licença de levantamento válida por 120 dias. Crédito de 24.600 PO e pedras preciosas de 5.000 PO.
 
+**GitHub:** interação registrada com commits confirmados.
+
+## [2106] JOGADOR — 2026-12-05
+
+- bem lembrado vamos pegar os mapas e voltar para o salão quero saber como as coisas estão lá
+
+## [2107] MESTRE — 2026-12-05
+
+Vocês retornam ao Porto de Salmara. Odran recebe a notícia da posse provisória com entusiasmo e entrega os mapas prometidos: cartografia provincial, litoral, cursos dos rios, cadeias montanhosas e antigos caminhos comerciais.
+
+— Boa sorte com a demarcação, vizinho!
+
+Após a despedida, vocês decolam e retornam discretamente a Thûn-Khazad pela rota conhecida pelos dragões.
+
+## Dia 91 — Salão dos Seis Caminhos
+
+<AsyncImage query="vast ancient dwarven underground hall six monumental carved stone gateways illuminated by glowing blue runes majestic pillars fantasy fortress interior" aspectRatio="16:9"/>
+
+Assim que ingressas no complexo, o Sistema reconhece tua presença.
+
+— Bem-vindo de volta, Guardião. Os seis Caminhos permanecem operacionais. Nenhuma emergência exige sua intervenção imediata.
+
+| Caminho | Situação atual |
+|---|---|
+| Barak-Zirak — Vale | <badge color="success">Operacional</badge> Agricultura, pecuária e manutenção ambiental. |
+| Karak-Mith — Mina | <badge color="success">Operacional</badge> Extração e beneficiamento. |
+| Khaz-Vardun — Oficina | <badge color="success">Operacional</badge> Produção industrial e de construtos. |
+| Baraz-Khaz — Saber | <badge color="success">Operacional</badge> Pesquisa e produção alquímica. |
+| Dun-Khazâr — Lança | <badge color="success">Operacional</badge> Vigilância e defesa. |
+| Thoradin — Porto | <badge color="success">Operacional</badge> Serviços de manutenção naval e logística. |
+
+— As atividades autorizadas prosseguiram durante sua ausência, Guardião. Posso apresentar os inventários detalhados de cada Caminho.
+
+Vaeltharion abre um sorriso.
+
+— É bom estar em casa.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Salão dos Seis Caminhos — Dia 91.
+- **NPCs Presentes e Relação:** Aeltharion, Vaeltharion e Sistema Central.
+- **Linha de Missão Ativa:** Administração de Thûn-Khazad e levantamento de Vhalmor.
+- **Eventos Cruciais Ocorridos:** Mapas recebidos e retorno ao Salão concluído.
+- **Condições do Jogador:** Descansado. Documentação territorial em posse. Crédito de 24.600 PO em Maré Alta e 5.000 PO em pedras preciosas.
+
