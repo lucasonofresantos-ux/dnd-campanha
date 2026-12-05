@@ -652,3 +652,5 @@
 - [2114–2115] Dia91. Licenças conferidas por Ed; debate comercial sobre estanho, ferro e aço, inventário e qualidade pendentes. SESSION_0002_FULL.md.
 
 - [2116–2117] Dia91. Refeição concluída; preparação comercial/industrial iniciada, abertura de Thoradin condicionada ao título definitivo. SESSION_0002_FULL.md.
+
+- [2118–2119] Dia91. Produção de novas Sentinelas suspensa e capacidade redirecionada às demais unidades e colossos; visita à Mina com Gruner. SESSION_0002_FULL.md.
