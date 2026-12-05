@@ -1764,3 +1764,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite. Celebração familiar prossegue, sem novos fatos militares. Turnos2260–2261.
 
 - Dia96 noite. Durante jantar, Eron comenta janela de reação inimiga; Gruner pergunta sobre colossos. Turnos2262–2263.
+
+- Dia96 noite. Eron comenta força dos colossos e surpresa inimiga; Gruner ressalta incerteza sobre outras fortificações. Turnos2264–2265.
