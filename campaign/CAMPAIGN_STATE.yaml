@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2136] JOGADOR — confiança na defesa do Vale."
-  last_saved_dm_turn: "[2137] MESTRE — aliados discutem força defensiva e sigilo."
+  last_saved_player_turn: "[2138] JOGADOR — defesas naturais do Vale."
+  last_saved_dm_turn: "[2139] MESTRE — aliados reconhecem obstáculos naturais e importância do sigilo."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -7971,3 +7971,9 @@ day91_valley_defensive_confidence:
   scene: "Barak-Zirak, Dia91"
   activity: "Eron manifesta confiança na proteção do Vale devido aos seis dragões, forças militares e habitantes. Aeltharion concorda com humor; Vaeltharion reconhece capacidade defensiva e recomenda sigilo e evitar expor dragonessas e ninhos a combate; Thaelion e Tharandor valorizam discrição e preservação do lar. Nenhuma ameaça detectada, nova ordem, mudança de efetivo, prontidão aferida, teste ou gasto nesta conversa."
   last_saved_turn: 2137
+
+
+day91_valley_natural_defenses_discussion:
+  scene: "Barak-Zirak, Dia91"
+  activity: "Eron destaca cadeia montanhosa praticamente intransponível para exército terrestre, acessos selados e camuflados, e ausência de intenção de transformar Vale em campo de batalha. Vaeltharion e Thaelion reconhecem obstáculos logísticos ao ataque convencional, sem presumir invulnerabilidade; mantêm importância de vigilância aérea e sigilo. Aeltharion e Lethárien brincam a respeito de alimentação. Discussão hipotética, sem ataque, alerta, obra, nova ordem, teste ou gasto."
+  last_saved_turn: 2139
