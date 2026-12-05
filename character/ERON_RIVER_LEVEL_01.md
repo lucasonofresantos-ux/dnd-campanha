@@ -877,3 +877,6 @@ Dia96, turno2241: Investigação20+6=26 (dado jogador), inspeção do Bastião e
 
 
 Dia96, turno2243: Eron retorna ao Salão e depois Barak-Zirak. Chave de ativação temporária do Bastião invalidada pelo Sistema; sem função ligada à matriz desativada. Nenhum gasto, dano, alteração de PV, espaços ou XP.
+
+
+Dia97, turno2281: descanso longo de oito horas concluído sem interrupção nos aposentos de Thûn-Khazad. PV39/39, espaços de magia2/2, dados de vida4d8 disponíveis, Magia de Funileiro4/4, exaustão0. Sem XP ou gasto de recursos pessoais registrado.
