@@ -9049,3 +9049,41 @@ Vaeltharion olha para ti.
 - **Linha de missão ativa:** Investigação do Regente e resgate de dragões capturados.
 - **Eventos cruciais ocorridos:** Voss relata duas equipes de caça com situação atual desconhecida e confirma o último registro conhecido de Morvathrax vivo no Bastião de Cinzas. Duas outras câmaras têm ocupação desconhecida.
 - **Condições do jogador:** Sem condições adversas.
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2172] JOGADOR — 2026-12-05
+
+- Eu sei mas a questão é como vamos chegar lá com força militar suficiente, mas agora temos que levar o voss para prisão e os guardiões podem levar a carruagem e os 3
+
+## [2173] MESTRE — 2026-12-05
+
+Vaeltharion concorda, ainda inquieto com a situação de Morvathrax.
+
+— Sim, Eron. Dois dragões podem chegar ao Bastião, mas não sabemos que defesas encontraremos. Teremos de planejar o transporte das nossas forças.
+
+Aldric transmite as instruções aos quatro Guardiões.
+
+— Conduzam a carruagem e os três detidos até Ribeira Alta. Entreguem-nos à custódia de Iria e preservem os bens apreendidos.
+
+Voss é acomodado para a viagem aérea sob vigilância. Aldric conserva consigo a pasta de documentos recuperada do compartimento oculto.
+
+**Dia 91 — Noite, Dun-Khazâr**
+
+O grupo retorna pelo Veyra. Antes de atravessarem o acesso oculto, Voss é vendado para não descobrir sua localização. A entrada é novamente selada após a passagem.
+
+Na Lança, os construtos recebem o prisioneiro e o conduzem a uma cela individual, sob custódia autorizada por Aldric.
+
+O Lorde-Protetor observa a porta da cela fechar-se.
+
+— Agora podemos interrogá-lo sem interferências externas. E, quanto ao Bastião de Cinzas, precisamos estudar os mapas e descobrir como chegar lá com força suficiente para libertar os cativos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Dun-Khazâr, Caminho da Lança — Dia 91, à noite.
+- **NPCs presentes e relação:** Aldric, Thaelion, Brakka, Aeltharion e Vaeltharion; Marius Voss sob custódia.
+- **Linha de missão ativa:** Interrogatório de Voss e planejamento do resgate no Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Voss encarcerado em cela individual; quatro Guardiões seguem com a carruagem e os três detidos para Ribeira Alta.
+- **Condições do jogador:** Sem condições adversas.
