@@ -8557,3 +8557,13 @@ day96_bastion_search_and_prisoner_transfer:
   evidence: {garrison_ledger: 1, accounting_ledgers: 2, operational_letters: 11, sealed_merrow_envelope: 1, route_map: 1, keys: 4, heritage_experiment_records: 3, creature_followup_books: 2, matrix_schematics_set: 1, dose_substance_records: true}
   xp_provisional_total: 4450
   last_saved_turn: 2241
+
+
+day96_bastion_final_withdrawal_path_closure_and_valley:
+  scene: "Dun-Khazâr e Barak-Zirak, Dia96 noite"
+  activity: "Eron autoriza retorno e encerramento integral, pede transferência dos resgatados ao Vale para conversar com dragões residentes. Últimas24 unidades atravessam com Eron, total260 retornadas incluindo9 incapacitados/15 danificados, nenhuma unidade deixada. Aeltharion/Kharadrax avisados e retornam voluntariamente por voo Veyra, chegada não confirmada; não dependem ligação. Sistema fecha matriz temporária, isola e desmonta componentes de ancoragem recuperáveis, invalida chave; ensaio local não reativa ligação anterior, nenhuma ligação funcional ao Bastião e seis caminhos originais operacionais. Não prova impossibilidade universal de construir ligação nova no futuro. Bastião sem guarnição Thûn-Khazad; nenhum controle permanente garantido. Com autorização curadores e consentimento, Morvathrax e prateado são transportados perto nascente Vale, tratamento continua, PV anteriores sem nova cura aferida. Nyssareth aproxima, Vyranthessa junto aos3 ovos, Lethárien/Ssyraeth disponíveis. Morvathrax pergunta se Eron os libertou; dragão prateado observa, nome não informado. Sem nova rolagem, gasto, ataque, alteração mecânica ou XP."
+  expedition: {crossed_total: 260, returned_total: 260, remaining_bastion: 0}
+  temporary_path: {opened: false, fully_decommissioned: true, activation_key_valid: false, local_reactivation_test_failed_as_intended: true, original_six_paths_operational: true}
+  rescued_dragons_location: "Barak-Zirak, perto da nascente, tratamento em andamento"
+  current_location: "Barak-Zirak, Vale"
+  last_saved_turn: 2243
