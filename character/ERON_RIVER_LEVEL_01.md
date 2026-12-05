@@ -844,3 +844,6 @@ Dia91, turno2115: termo de posse, licença de levantamento e certidão apresenta
 
 
 Dia91, turno2159: recebe de Aldric de Montfort duas cópias autenticadas (mandado de prisão de Marius Voss e registro de passagem da carruagem). Custódia de Eron, sem valor monetário ou peso relevante aferido. Nenhum gasto ou alteração mecânica.
+
+
+Dia92, turno2207: descanso longo de oito horas concluído sem interrupção, benefícios de descanso longo conforme ficha/estado vigente; PV, Dados de Vida e recursos recuperáveis restaurados. Sem consumo de itens, gasto monetário novo ou rolagem. Dia93 amanhecer nos arredores do Bastião; Percepção+7 pendente.
