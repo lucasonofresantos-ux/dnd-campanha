@@ -1650,3 +1650,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, tarde, entrada de Ribeira Alta. Eron e Aeltharion chegam caminhando; guarda relata presença de Aldric na intendência durante o dia e possível reunião atual, oferece anúncio. Informação não confirmada por contato direto; sem ingresso, audiência, gasto ou teste. Turnos2146–2147.
 
 - Dia91, tarde, Ribeira Alta. Guarda permite ingresso pacífico de Eron acompanhado de Aeltharion; mensageiro segue à frente. Reencontro confirmado com Aldric na praça da intendência, cansado sem ferimentos aparentes, acompanhado de oficiais. Resultado dos mandados ainda não comunicado. Turnos2148–2149.
+
+- Dia91, tarde, Ribeira Alta. Aldric relata distribuição das 60 unidades destacadas (48 Sentinelas, 8 Guardiões, 4 Bastiões; composição recuperada do contexto Dia90, não transcrição literal), nenhuma perda comunicada, três alvos detidos (Alaric, Aldren, Selene), Voss não encontrado, análise documental em curso. Oferece conversa reservada. Resultados atuais narrados como relato de NPC, não confirmação independente. Turnos2150–2151.
