@@ -646,3 +646,5 @@
 - [2108–2109] Dia91. Refeição servida; Ed localizado no Saber, retorno de Aldric e resultado dos mandados ainda não confirmados. SESSION_0002_FULL.md.
 
 - [2110–2111] Dia91. Convocação de Ed e família para refeição; todos reunidos no Salão. SESSION_0002_FULL.md.
+
+- [2112–2113] Dia91. Mapas entregues a Ed, levantamento Vhalmor atribuído e prazo preliminar estimado em14 dias sujeito a conferência. Brakka indaga comércio. SESSION_0002_FULL.md.
