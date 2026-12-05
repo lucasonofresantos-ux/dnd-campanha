@@ -714,3 +714,5 @@
 - [2176–2177] Dia91. Aldric esclarece delegação interina da capital; Merrow não é responsável pelo governo. SESSION_0002_FULL.md.
 
 - [2178–2179] Dia91. Eron ameaça soltar Voss na capital; Intuição23, novas declarações e pista de local de reuniões. SESSION_0002_FULL.md.
+
+- [2180–2181] Dia91. Voss admite ter financiado experimentos sabendo das mortes e de prisioneiros não voluntários; pista de cartas privadas com Elyndra. SESSION_0002_FULL.md.
