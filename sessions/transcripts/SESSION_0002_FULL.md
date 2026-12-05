@@ -10585,3 +10585,145 @@ Faça um teste de iniciativa (+7).
 - **Linha de missão ativa:** Resgatar as criaturas e os reféns dentro da janela de dez minutos.
 - **Eventos cruciais ocorridos:** Três lançadores neutralizados; passagem de serviço aberta; Caminho funcional sob carga inicial; quatro Guardiões atravessaram. Alarme verbal iniciado.
 - **Condições do jogador:** Ileso; iniciativa pendente.
+
+
+## [2238] JOGADOR — 2026-12-05
+
+Iniciativa 19
+
+- Agora!!! Que estes merdas descubram oque é o medo sobre nossos pés!!!
+
+Role e use tudo até o fim se precisar de porções magia pode rolar e usar e porções para os dragões que estiverem vivos
+
+## [2239] MESTRE — 2026-12-05
+
+### Dia 96 — Anoitecer | A Batalha do Bastião de Cinzas
+
+— Agora!!! — tua voz ecoa pelo terraço.
+
+Os Guardiões avançam. Atrás deles, o chão começa a estremecer sob o peso das Sentinelas, dos Bastiões Rúnicos e dos Colossos que atravessam o Caminho.
+
+**Iniciativa de Eron: 1d20 [19] + 7 = 26.**
+
+A resolução da batalha utiliza destacamentos para representar o combate simultâneo das centenas de construtos. Os combates pessoais de Eron são resolvidos individualmente.
+
+### Primeira fase — Invasão e resgate
+
+A primeira flecha derruba um dos vigias. O outro é atingido violentamente por um Guardião. As Sentinelas avançam, mas encontram resistência no acesso de serviço. A Artilharia Rúnica garante a cobertura, enquanto os Colossos removem os obstáculos.
+
+As tropas alcançam as câmaras inferiores. Há duas criaturas vivas: Morvathrax, o jovem dragão negro, e um jovem dragão prateado. A terceira câmara está vazia.
+
+| Tempo transcorrido | Acontecimento |
+|---|---|
+| 00:06 | Dois vigias neutralizados |
+| 00:36 | Terraço protegido |
+| 04:36 | Acesso às instalações inferiores liberado |
+| 05:24 | Eron interrompe a alimentação rúnica do sistema de extração |
+| 05:54 | Morvathrax libertado |
+| 07:24 | Dragão prateado libertado |
+| 08:54 | Sete reféns vivos libertados |
+| 09:00 | Atendimento emergencial aos reféns |
+
+Na primeira câmara, Morvathrax está tão debilitado que mal consegue erguer a cabeça. Os Bastiões retiram os dispositivos de contenção, e duas poções de cura maior recuperam parte de suas forças.
+
+A segunda criatura oferece maior dificuldade: a contenção não cede à primeira tentativa. Os Colossos auxiliam os Bastiões, permitindo enfim libertar o dragão prateado. Ele também recebe duas poções de cura maior.
+
+Entre os reféns, sete estão vivos. Um oitavo já estava morto quando chegais.
+
+**A fase de libertação foi concluída dentro dos dez minutos.** Contudo, duas tentativas de evacuação falham devido aos obstáculos nas galerias e à resistência remanescente. Os resgatados permanecem protegidos pelos Bastiões.
+
+### Segunda fase — Tomada do forte
+
+As Sentinelas e os Guardiões dominam o pátio. O comandante, percebendo que perdeu o acesso às câmaras e que as unidades continuam avançando, ordena a rendição.
+
+Aos 13 minutos e 24 segundos, a resistência organizada termina. Com o forte sob controle, os Colossos conseguem liberar a rota de retirada, e os resgatados atravessam o Caminho.
+
+**Tempo total da operação até a evacuação: 14 minutos e 12 segundos.**
+
+## Resultado da batalha
+
+| Resultado | Quantidade |
+|---|---:|
+| Dragões resgatados vivos | 2 |
+| Reféns humanos e humanoides resgatados vivos | 7 |
+| Refém encontrado morto | 1 |
+| Combatentes inimigos rendidos | 74 |
+| Inimigos mortos | 8 |
+| Combatentes não localizados | 2 |
+| Técnicos detidos | 10 |
+| Construtos incapacitados, recuperáveis para avaliação | 9 |
+| Construtos danificados, ainda operacionais | 15 |
+
+Dos 74 combatentes rendidos, 12 estão feridos. A contagem dos dois ausentes não confirma que tenham escapado.
+
+### Atendimento médico
+
+| Resgatado | Cura aplicada | PV após atendimento |
+|---|---:|---:|
+| Morvathrax | 31 PV (duas poções maiores) | 45 |
+| Dragão prateado | 27 PV (duas poções maiores) | 38 |
+| Três reféns feridos | 9, 7 e 8 PV de cura comum | Atendimento iniciado |
+
+Ambos os dragões são encaminhados aos curadores de Thûn-Khazad. A cura não elimina automaticamente todas as consequências do cativeiro.
+
+### Registro das rolagens
+
+Dados executados em Python pelo rolador canônico; as faces de iniciativa de Eron foram informadas pelo jogador. Os testes de destacamento abaixo são uma adjudicação de combate coletivo desta batalha.
+
+**Iniciativas:** Guardiões 1d20 [5]+2=7; Bastiões 1d20 [15]+1=16; Infantaria 1d20 [4]+1=5; Guarnição 1d20 [1]+1=2; Colossos 1d20 [14]=14; Artilharia 1d20 [1]=1.
+
+**Primeira rodada:** Eron ataque 1d20 [17]+7=24, dano 2d6 [2,6]+5=13; Guardião ataque 1d20 [20]+6=26, crítico, dano 2d8 [5,7]+4=16. Vigia 1d20 [1]+3=4 foi rolado fora da ordem de iniciativa e desconsiderado; nenhum dano a Eron.
+
+| Teste coletivo ou individual | Dado e modificador | Resultado |
+|---|---|---|
+| Defender terraço | [10]+8=18 | Sucesso |
+| Proteger acesso | [7]+7=14 | Falha |
+| Cobertura da artilharia | [9]+7=16 | Sucesso |
+| Alcançar nível inferior | [2]+7=9 | Falha |
+| Colossos liberam acesso | [10]+8=18 | Sucesso |
+| Identificar matriz de extração | [20]+6=26 | Sucesso |
+| Desativar alimentação | [19]+6=25 | Sucesso |
+| Libertar Morvathrax | [10]+7=17 | Sucesso |
+| Libertar dragão prateado | [5]+7=12 | Falha |
+| Auxílio dos Colossos | [12]+8=20 | Sucesso |
+| Libertar reféns | [2]+7=9 | Falha |
+| Auxílio dos Guardiões | [14]+8=22 | Sucesso |
+| Evacuação inicial | [6]+8=14 | Falha |
+| Evacuação com Colossos | [3]+8=11 | Falha |
+| Tomar pátio | [12]+8=20 | Sucesso |
+| Isolar guarnição | [10]+8=18 | Sucesso |
+| Rendição do comando | [16]+8=24 | Sucesso |
+| Evacuação após rendição | [7]+9=16 | Sucesso |
+
+Todos os testes dessa tabela utilizam 1d20.
+
+**Curas maiores:** 4d4 [2,4,3,2]+4=15; 4d4 [3,2,4,3]+4=16; 4d4 [1,3,2,3]+4=13; 4d4 [1,3,3,3]+4=14.
+
+**Curas comuns:** 2d4 [4,3]+2=9; 2d4 [3,2]+2=7; 2d4 [2,4]+2=8.
+
+**Conferência das baixas:** mortes adicionais 2d6 [5,1]=6; feridos inimigos 3d6 [5,6,1]=12; ausentes 1d6 [2]=2.
+
+## Situação de Eron e Thûn-Khazad
+
+- PV: **39/39**.
+- Espaços de magia: **2/2**.
+- Poções comuns pessoais: **9**.
+- Poções institucionais restantes: **121 comuns e 16 maiores**.
+- Uma flecha utilizada.
+- XP: **+400**, total provisório de 4.350/6.500, conforme o último saldo registrado no diário de XP.
+
+O Sistema comunica:
+
+— Guardião, os resgatados estão do nosso lado. O Bastião encontra-se sob nosso controle. O Caminho permanece aberto para a retirada final das unidades, dos detidos e de quaisquer materiais que determine recolher. Não iniciarei o encerramento enquanto houver pessoal nosso do outro lado.
+
+O forte está tomado. A resistência organizada terminou.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Bastião de Cinzas — Dia 96, anoitecer.
+- **NPCs presentes e relação:** Unidades de Thûn-Khazad, aliados; guarnição rendida. Morvathrax e o dragão prateado sob cuidados no Salão.
+- **Linha de missão ativa:** Resgate concluído; custódia, inspeção do forte e retirada final pendentes.
+- **Eventos cruciais ocorridos:** Dois dragões e sete reféns resgatados vivos. Forte tomado. Extração interrompida. Nove construtos incapacitados e 15 danificados. Caminho ainda operacional.
+- **Condições do jogador:** Ileso, PV39/39, espaços de magia2/2.
