@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2214] JOGADOR — Enganação19, runas17."
-  last_saved_dm_turn: "[2215] MESTRE — infiltração, planta e retirada."
+  last_saved_player_turn: "[2216] JOGADOR — ordena retorno e considera desativação rúnica."
+  last_saved_dm_turn: "[2217] MESTRE — retorno e entrega ao Sistema."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8406,3 +8406,13 @@ day93_bastion_infiltration_map:
   acquired_plan: {item: "Cópia planta logística Bastião de Cinzas", custody: Eron, levels: 3, containment_chambers_marked: 3, occupancy: unknown, independently_validated: false}
   current_location: "Ponto de observação nos arredores Bastião de Cinzas"
   last_saved_turn: 2215
+
+
+day93_bastion_recon_return:
+  scene: "Salão dos Seis Caminhos, Dia93 anoitecer"
+  activity: "Eron informa planta e intenção futura de desativar runas, ordena voltar. Thaelion examina planta brevemente; grupo retorna com Aeltharion e Kharadrax, voo com paradas, chega Veyra ao anoitecer Dia93 e retorna Salão. Amostra, referências e planta entregues ao Sistema para análise, especialistas copiam planta e estudam ancoragem e matriz de autenticação serviço, sem desativação executada. Nenhuma abertura, construção certificada, prisioneiro resgatado, combate, gasto, teste ou alteração mecânica. Horário qualitativo; Aldric sem atualização nesta cena."
+  current_location: "Salão dos Seis Caminhos"
+  anchor_sample: {custody: "Sistema/Baraz-Khaz e Khaz-Vardun", analysed: false}
+  acquired_plan: {custody: "Sistema, cópia técnica produzida", original_retained: true}
+  new_path_project: {stage: "análise de amostra, referências e planta iniciada", temporary_only: true, anchored: false, opened: false}
+  last_saved_turn: 2217
