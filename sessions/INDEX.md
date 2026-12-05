@@ -780,3 +780,5 @@
 - [2242–2243] Dia96 noite. Retirada integral dos260, Caminho temporário encerrado definitivamente, resgatados levados ao Vale; conversa iniciada. SESSION_0002_FULL.md.
 
 - [2244–2245] Dia96 noite. Oferta de refúgio voluntário, regras apresentadas, prateado identificado Seryndor. SESSION_0002_FULL.md.
+
+- [2246–2247] Dia96 noite. Morvathrax e Seryndor aceitam acolhimento voluntário e regras; moradas pendentes. SESSION_0002_FULL.md.
