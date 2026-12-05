@@ -672,3 +672,5 @@
 - [2134–2135] Dia91. Prioridade de alimentação e caça controlada no Vale para Vyranthessa e Nyssareth, permitindo recuperação e proteção dos três ovos. SESSION_0002_FULL.md.
 
 - [2136–2137] Dia91. Conversa sobre proteção militar e sigilo de Barak-Zirak. SESSION_0002_FULL.md.
+
+- [2138–2139] Dia91. Discussão hipotética sobre defesas naturais e sigilo de Barak-Zirak. SESSION_0002_FULL.md.
