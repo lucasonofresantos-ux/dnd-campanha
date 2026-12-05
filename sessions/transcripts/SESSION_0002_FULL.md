@@ -11375,3 +11375,32 @@ Gruner cai na gargalhada, enquanto os construtores servem a carne.
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** Aliados celebram o resgate e comentam a operação; Aeltharion pretende conversar com os dragões resgatados amanhã.
 - **Condições do jogador:** Ileso, jantando. Descanso longo ainda não iniciado.
+
+
+## [2274] JOGADOR — 2026-12-05
+
+- Rapaz vocês viram a cara deles a hora que as sentinelas saíram na porta deles kkkkkkkkk
+
+## [2275] MESTRE — 2026-12-05
+
+Kharadrax solta uma gargalhada tão grave que algumas crianças olham em sua direção.
+
+— As caras, não. Estávamos longe demais para enxergar as expressões deles. Mas a agitação que tomou conta daquele forte foi difícil de ignorar!
+
+Aeltharion mergulha o focinho no barril e bebe antes de responder:
+
+— Imagino o desespero. Prepararam aquelas armas para enfrentar dragões e acabaram enfrentando um exército de pedra e metal!
+
+Gruner acaricia a barba, orgulhoso.
+
+— E pensar que essas mesmas sentinelas passam boa parte do tempo vigiando corredores aqui dentro!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos, junto ao refeitório — Dia 96, noite.
+- **NPCs presentes e relação:** Aeltharion, Kharadrax, Gruner e Nikka.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** Celebração e conversa sobre a surpresa da guarnição inimiga.
+- **Condições do jogador:** Ileso, jantando. Descanso longo ainda não iniciado.
