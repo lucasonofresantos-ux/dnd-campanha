@@ -1658,3 +1658,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, tarde, Ribeira Alta. Eron propõe busca aérea pela carruagem e segundo dragão; Aldric concorda, sugere Vaeltharion, oferece cópias do mandado e registro e pretende obter descrição do guarda. Busca não iniciada; sem gasto ou teste. Turnos2154–2155.
 
 - Dia91, tarde, Ribeira Alta. Eron solicita Vaeltharion, Thaelion, Brakka e quatro integrantes adicionais; Aeltharion parte para buscá-los via Veyra. Aldric manda preparar cópias e localizar guarda que registrou carruagem. Retorno, composição, documentos e descrição pendentes. Sem teste ou gasto. Turnos2156–2157.
+
+- Dia91, final da tarde, Ribeira Alta. Eron espera reforços; Aldric lembra investigação antiga do símbolo da coroa, guarda descreve carruagem, duas cópias autenticadas entregues. Aeltharion retorna com Vaeltharion, Thaelion, Brakka e quatro Guardiões adicionais. Busca ainda não iniciada; sem teste, captura ou gasto. Turnos2158–2159.
