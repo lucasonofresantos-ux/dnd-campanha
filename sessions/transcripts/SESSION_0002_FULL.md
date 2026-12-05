@@ -8085,3 +8085,48 @@ Thar’Gorun acrescenta:
 - **Linha de missão ativa:** Expansão industrial e comercial de Thûn-Khazad.
 - **Eventos cruciais ocorridos:** Atualização da avaliação das reservas de gemas.
 - **Condições do jogador:** Alimentado, sem novas condições adversas.
+
+**GitHub:** balanço patrimonial e transcrição registrados, com commits confirmados.
+
+## [2124] JOGADOR — 2026-12-05
+
+- Cara temos muita capacidade sem se quer chegar perto da capacidade de regeneração... Isso é ótimo, e como estão seus conterrâneos a passagem funciona bem?
+
+## [2125] MESTRE — 2026-12-05
+
+Gharum emite um som grave, semelhante ao de duas rochas se movendo lentamente. O Sistema traduz sua risada.
+
+— Estamos todos bem, meu amigo. Os outros quatro continuam trabalhando nas galerias profundas. A passagem para nosso plano funciona perfeitamente, e podemos ir e voltar livremente.
+
+Thar’Gorun complementa:
+
+— Desde que corrigiste a sincronização das matrizes rúnicas, não voltamos a sentir aquela dor. O fluxo de energia permanece estável. Nossos conterrâneos também estão satisfeitos com o acordo que estabelecemos.
+
+**Sistema — Diagnóstico da passagem elemental:**
+
+| Parâmetro | Situação |
+|---|---|
+| Estabilidade planar | <badge color="success">Estável</badge> |
+| Sincronização rúnica | <badge color="success">Normal</badge> |
+| Trânsito entre planos | <badge color="success">Operacional</badge> |
+| Elementais aliados | 6 |
+| Interferências detectadas | Nenhuma |
+| Regeneração mineral | Superior à extração |
+
+Gruner contempla as galerias profundas.
+
+— Uma mina que se regenera, administrada por elementais da terra... Conheço anões que passariam séculos sonhando com algo assim.
+
+Gharum volta-se para ti.
+
+— Alguns de nossos conterrâneos demonstraram curiosidade em conhecer Thûn-Khazad. Naturalmente, antes de convidá-los, gostaríamos de conversar contigo.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Karak-Mith — Dia 91.
+- **NPCs presentes e relação:** Gruner, Gharum e Thar’Gorun; familiares e aliados.
+- **Linha de missão ativa:** Desenvolvimento de Thûn-Khazad.
+- **Eventos cruciais ocorridos:** Confirmada a estabilidade da passagem elemental e o bem-estar dos seis elementais aliados.
+- **Condições do jogador:** Alimentado, sem novas condições adversas.
