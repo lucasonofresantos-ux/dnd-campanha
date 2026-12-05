@@ -8451,3 +8451,14 @@ day93_94_expedition_preparation_rest_and_engineering:
   vhalmor_survey: {ed_team_separate: true, license_copied: true, preliminary_site_visit: true, systematic_perimeter_measured: false, legal_deadline_days: 120, definitive_title: false}
   long_rest_completed: true
   last_saved_turn: 2225
+
+
+day94_bastion_dimension_and_expedition_evaluation:
+  scene: "Dun-Khazâr, Lança, Dia94 manhã"
+  activity: "Eron solicita avaliação dimensional e capacidade de assalto. Sistema/engenheiros apresentam proposta de abertura livre8m largura x6m altura (dimensionamento preliminar novo, não certificação), terraço externo30x18m=540m2 bruto; Colossos e evacuação dragão previstos mas não testados. Planta logística 3 níveis, três lançadores observados, dimensões internas não verificadas; ocupação das três câmaras e efetivo inimigo desconhecidos. 272 em preparação, 12 Guardiões lado Lança, potencial260 atravessarem, não efetivo já transferido. Proposta de operação faseada estabelecimento da passagem, expedição, resgate e retirada. Sistema aguarda autorização de ensaio de alinhamento sem travessia militar. Nenhuma abertura ou ensaio novo, deslocamento externo, ataque, rolagem, gasto, alteração mecânica ou novo censo."
+  proposed_path_clear_dimensions_m: {width: 8, height: 6, certified: false}
+  target_terrace_area_gross_m2: 540
+  expedition_max_potential_crossing: 260
+  home_side_guardians: 12
+  alignment_test_authorization_pending: true
+  last_saved_turn: 2227
