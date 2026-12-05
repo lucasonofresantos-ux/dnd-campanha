@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2148] JOGADOR — ingresso acompanhado de Aeltharion."
-  last_saved_dm_turn: "[2149] MESTRE — reencontro com Aldric."
+  last_saved_player_turn: "[2150] JOGADOR — pergunta pelo efetivo e operação."
+  last_saved_dm_turn: "[2151] MESTRE — relato de Aldric sobre operação."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8033,3 +8033,17 @@ day91_ribeira_alta_aldric_reunion:
   message_to_aldric_sent: true
   investigation_outcome_confirmed: false
   last_saved_turn: 2149
+
+
+day91_aldric_operation_report:
+  scene: "Praça da intendência de Ribeira Alta, Dia91, tarde"
+  recovered_context_not_literal: "Consulta ao contexto da conversa histórica Dia90: Aldric partiu às19h00 com Iria e o intendente e 60 unidades (48 Sentinelas, 8 Guardiões da Fortaleza, 4 Bastiões Rúnicos); autorizações para mandados de prisão preventiva, busca/apreensão e afastamento cautelar. Isto não preenche a lacuna de transcrição literal."
+  activity: "Eron pergunta pelo efetivo e progresso. Aldric relata Iria e intendente coordenando patrulhas, 48 Sentinelas em acessos e patrulhas, 8 Guardiões apoiando detenções/custódia e 4 Bastiões protegendo pontos sensíveis. Nenhuma perda comunicada ao Lorde-Protetor. Relata Alaric de Ribeira Alta e Aldren Marwick detidos, Selene Dareth sob custódia aguardando interrogatório, Marius Voss não encontrado. Documentos apreendidos sob exame, administração local parcialmente retomada; Aldric oferece conversa reservada e documentos. Resultados atuais adjudicados como relato de NPC ao jogador, não reconstrução de turnos perdidos; sem inspeção independente, interrogatório, novo mandado, gasto, teste ou alteração dos recursos pessoais."
+  deployed_units: {sentinels: 48, fortress_guardians: 8, runic_bastions: 4, total: 60}
+  reported_unit_losses: 0
+  reported_unit_losses_independently_verified: false
+  reported_detainees: [Alaric de Ribeira Alta, Aldren Marwick, Selene Dareth]
+  marius_voss_reported_status: not_found
+  documents_review: ongoing
+  private_discussion_offered: true
+  last_saved_turn: 2151
