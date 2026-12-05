@@ -1766,3 +1766,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite. Durante jantar, Eron comenta janela de reação inimiga; Gruner pergunta sobre colossos. Turnos2262–2263.
 
 - Dia96 noite. Eron comenta força dos colossos e surpresa inimiga; Gruner ressalta incerteza sobre outras fortificações. Turnos2264–2265.
+
+- Dia96 noite. Sistema detecta Aeltharion e Kharadrax em aproximação ao acesso do Veyra durante jantar de Eron. Turnos2266–2267.
