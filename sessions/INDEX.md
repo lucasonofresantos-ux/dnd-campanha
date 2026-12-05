@@ -800,3 +800,5 @@
 - [2262–2263] Dia96 noite. Jantar; Gruner pergunta sobre os colossos. SESSION_0002_FULL.md.
 
 - [2264–2265] Dia96 noite. Conversa sobre força dos construtos e celebração. SESSION_0002_FULL.md.
+
+- [2266–2267] Dia96 noite. Detectada aproximação de Aeltharion e Kharadrax ao Veyra. SESSION_0002_FULL.md.
