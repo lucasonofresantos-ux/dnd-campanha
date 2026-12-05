@@ -8508,3 +8508,22 @@ day96_bastion_advance_recon_and_conditional_activation:
   companions: [Aeltharion, Kharadrax]
   pending_checks: [{skill: Percepção, modifier: 7, rolled: false}, {skill: Furtividade, modifier: 9, rolled: false}]
   last_saved_turn: 2235
+
+
+day96_bastion_infiltration_and_opening:
+  scene: "Terraço lateral Bastião de Cinzas, Dia96 anoitecer"
+  activity: "Eron informa sete faces naturais. Sucesso Furtividade20+9=29, Percepção19+7=26, três sabotagens DES/ferramentas artesão16/14/18+7=23/21/25, runas INT/Arcanismo17+6=23, chave INT/Funileiro20+6=26; dados do jogador, sem Python, CDs reservadas, 20 natural não êxito automático. Vigilância reforçada, três lançadores conhecidos neutralizados sem disparo, nenhum adicional identificado; autenticação da passagem de serviço desativada com ferramenta experimental, porta reforçada aberta, nenhum alarme rúnico ouvido; portão principal fechado. Eron retorna ao terraço e aciona chave, reconhecimento/alinhamento real estabelecidos, Caminho abre; quatro Guardiões inicialmente atravessam, estabilidade sob essa carga confirmada, demais massas não verificadas. Vigia nas proximidades avista clarão da abertura e grita alarme verbal. Cronômetro fase resgate inicia00:00 de10:00; iniciativa+7 de Eron solicitada, aguardada, combate não resolvido. Dragões permanecem abrigados. Nenhum dano, gasto de moeda, magia, ataque ou XP concedido nesta etapa; XP desafio pendente de resolução da operação."
+  checks: [{skill: Furtividade, face: 20, mod: 9, total: 29, success: true},{skill: Percepção, face: 19, mod: 7, total: 26, success: true},{skill: "DES/Ferramentas", face: 16, mod: 7, total: 23, success: true},{skill: "DES/Ferramentas", face: 14, mod: 7, total: 21, success: true},{skill: "DES/Ferramentas", face: 18, mod: 7, total: 25, success: true},{skill: Arcanismo, face: 17, mod: 6, total: 23, success: true},{skill: "INT/Funileiro", face: 20, mod: 6, total: 26, success: true}]
+  anti_dragon_launchers_neutralized: 3
+  service_gate_open: true
+  main_gate_open: false
+  rune_tool_used: true
+  activation_key_used: true
+  new_path_opened: true
+  initial_crossed_guardians: 4
+  readiness_units_remaining_initial: 308
+  alarm: "vigia gritou alerta ao ver clarão abertura"
+  rescue_clock: {started: true, elapsed_seconds: 0, target_seconds: 600}
+  pending_check: {skill: Iniciativa, modifier: 7, rolled: false}
+  current_location: "Terraço lateral externo Bastião de Cinzas"
+  last_saved_turn: 2237
