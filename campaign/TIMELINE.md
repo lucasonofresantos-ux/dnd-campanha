@@ -1666,3 +1666,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, perto do anoitecer. Eron coordena cerco da carruagem com dois dragões e Thaelion/Guardiões nos fundos. Aldric aborda com mandado, reconhece Marius Voss, que sai com mãos erguidas e declara não resistir; custódia em andamento, sem revista ou interrogatório. Nenhum combate, teste, dano ou gasto. Turnos2162–2163.
 
 - Dia91, posto de descanso. Voss contido sem resistência, alega risco de silenciamento na capital e envolvimento de pessoas de confiança de Aldric, requer conversa reservada. Intuição1d20+5 [4]+5=9, execução Python confirmada, falha; motivação incerta. Revista e interrogatório reservado pendentes. Turnos2164–2165.
+
+- Dia91, posto de descanso. Eron propõe custódia de Voss nas celas de Dun-Khazâr; Aldric concorda discretamente, destaca necessidade probatória. Brakka sugere revista e identificação dos acompanhantes, aceite de Aldric. Transferência e revista ainda pendentes. Turnos2166–2167.
