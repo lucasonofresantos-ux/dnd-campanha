@@ -9441,3 +9441,69 @@ Brakka aponta para os endereços fornecidos por Voss.
 - **Linha de missão ativa:** Interromper o financiamento do Projeto Herança e localizar os dragões cativos.
 - **Eventos cruciais ocorridos:** Depósito revistado; apreendidos 24.400 PO em moeda, 16 gemas e documentação, além de equipamentos de caça. Somadas as apreensões desta noite, há 36.550 PO em moeda e 25 gemas sob conferência. Faltam dois estabelecimentos.
 - **Condições do jogador:** Sem condições adversas.
+
+
+GitHub sincronizado. Cinco commits confirmados, incluindo o registro da rolagem.
+
+## [2190] JOGADOR — 2026-12-05
+
+- O entrepostos primeiro valenfort levaria uns dias para qualquer notícia chegar lá
+- Investigação 19
+
+## [2191] MESTRE — 2026-12-05
+
+— Por estrada, sim — concorda Aldric. — Só não podemos descartar a possibilidade de utilizarem algum meio mágico de comunicação.
+
+Deixais o depósito sob vigilância e partis com Aeltharion e Vaeltharion para o entreposto da estrada oriental. Na madrugada do Dia 92, chegais a uma propriedade murada, com estábulos, galpões e um edifício administrativo. Aldric apresenta o mandado ao responsável pelo estabelecimento, que entrega as chaves sem resistência.
+
+**Teste de Investigação:** `1d20+6` → [19] + 6 = **25 — Sucesso.** Dado informado pelo jogador.
+
+A combinação de Voss funciona. Além do cofre, localizas uma gaveta oculta sob a mesa do responsável pelo entreposto.
+
+| Bens e documentos encontrados | Quantidade |
+|---|---:|
+| Peças de ouro | 9.460 |
+| Peças de platina | 525 |
+| Gemas não avaliadas | 11 |
+| Livros de movimentação de cargas | 3 |
+| Cartas de instruções logísticas | 8 |
+| Ordens de pagamento | 12 |
+| Mapas de rotas de abastecimento | 2 |
+| Lançadores de arpões desmontados | 2 |
+
+**Total em moeda: 14.710 PO**, além das gemas e equipamentos.
+
+O achado mais importante está na gaveta oculta: uma ordem de carregamento que corresponde à remessa prevista para o Dia 94. O entreposto deveria reunir alimentos, componentes arcanos e material de contenção antes de enviá-los ao Bastião de Cinzas. Um dos mapas indica os pontos de parada planejados para o comboio.
+
+Thaelion examina o trajeto.
+
+— Isto pode nos ajudar a chegar ao Bastião sem depender exclusivamente da palavra de Voss.
+
+Brakka sorri ao conferir os documentos.
+
+— E este lugar não vai enviar mais nada enquanto estiver sob nossa vigilância.
+
+**Apreensões da operação até agora**
+
+| Local | Valor em moeda |
+|---|---:|
+| Residência de Voss | 12.150 PO |
+| Depósito de Ribeira Alta | 24.400 PO |
+| Entreposto oriental | 14.710 PO |
+| **Total** | **51.260 PO** |
+
+Além de 36 gemas não avaliadas, equipamentos e documentação. Valores ainda sob conferência.
+
+Aldric determina que os bens sejam registrados e preservados.
+
+— Falta apenas o escritório de Valenfort.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Entreposto da Balança Dourada, estrada oriental — Dia 92, madrugada.
+- **NPCs presentes e relação:** Aldric, Brakka, Thaelion, Guardiões, responsável pelo entreposto e os dois dragões nas proximidades.
+- **Linha de missão ativa:** Desarticular o financiamento e abastecimento do Projeto Herança.
+- **Eventos cruciais ocorridos:** Entreposto revistado; apreensões totalizam 51.260 PO em moeda e 36 gemas. Documentos ligam o entreposto à remessa do Dia 94 e indicam rota planejada de abastecimento. Escritório de Valenfort ainda pendente.
+- **Condições do jogador:** Sem condições adversas.
