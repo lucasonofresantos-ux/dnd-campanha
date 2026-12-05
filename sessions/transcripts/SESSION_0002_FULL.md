@@ -10518,3 +10518,70 @@ O Caminho continua fechado. Antes de te aproximares novamente do Bastião, preci
 - **Linha de missão ativa:** Infiltração preliminar, desativação dos lançadores e preparação da abertura do Caminho.
 - **Eventos cruciais ocorridos:** 312 unidades em prontidão inicial; demais forças em reserva. Ferramenta rúnica e chave de ativação entregues a Eron. Nenhuma passagem aberta.
 - **Condições do jogador:** Ileso. Percepção e Furtividade pendentes.
+
+
+## [2236] JOGADOR — 2026-12-05
+
+Furtividade 20 
+Percepção 19
+Ferramentas para sabotar os lançadores
+16,14,18
+Para desativar as runas do portão
+17
+Para acionar as tropas 20
+
+## [2237] MESTRE — 2026-12-05
+
+### Dia 96 — Anoitecer | Bastião de Cinzas
+
+Aceito os valores como faces naturais dos dados informados por ti.
+
+| Teste | Rolagem | Total | Resultado |
+|---|---|---:|---|
+| Furtividade | 1d20 [20] + 9 | 29 | Sucesso |
+| Percepção | 1d20 [19] + 7 | 26 | Sucesso |
+| Sabotagem do lançador I | 1d20 [16] + 7 | 23 | Sucesso |
+| Sabotagem do lançador II | 1d20 [14] + 7 | 21 | Sucesso |
+| Sabotagem do lançador III | 1d20 [18] + 7 | 25 | Sucesso |
+| Desativação das runas | 1d20 [17] + 6 | 23 | Sucesso |
+| Ativação da chave rúnica | 1d20 [20] + 6 | 26 | Sucesso |
+
+A sabotagem utiliza Destreza com ferramentas de artesão proficientes. As duas intervenções rúnicas utilizam Inteligência com as proficiências pertinentes.
+
+## A infiltração
+
+A vigilância foi reforçada junto aos acessos da fortificação, mas consegues avançar sem ser identificado. Os três lançadores que observaste anteriormente continuam em suas posições.
+
+Aproveitando as sombras do anoitecer, neutralizas os três mecanismos sem provocar disparos. Nenhum outro lançador é identificado durante a aproximação.
+
+Na passagem de serviço, empregas a ferramenta experimental. As runas de autenticação apagam-se, e consegues abrir a porta reforçada. Nenhum alarme rúnico é ouvido. O portão principal, entretanto, permanece fechado.
+
+## A abertura do Caminho
+
+Regressas ao terraço e acionas a chave.
+
+Por um instante, nada acontece.
+
+Então, linhas douradas surgem no ar. A pedra vibra sob teus pés e a abertura rúnica toma forma, revelando o interior de Dun-Khazâr.
+
+— **Guardião identificado. Alinhamento estabelecido. Iniciando deslocamento das unidades.**
+
+Os primeiros quatro Guardiões da Fortaleza atravessam. A passagem permanece estável sob essa carga inicial.
+
+Um vigia nas proximidades avista o clarão e grita em direção ao pátio:
+
+— ALARME! INTRUSOS!
+
+**O cronômetro da operação começa agora: 00:00 de 10:00.**
+
+Faça um teste de iniciativa (+7).
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Terraço lateral do Bastião de Cinzas — Dia 96, anoitecer.
+- **NPCs presentes e relação:** Quatro Guardiões aliados; Aeltharion e Kharadrax aguardam nas proximidades; vigia hostil.
+- **Linha de missão ativa:** Resgatar as criaturas e os reféns dentro da janela de dez minutos.
+- **Eventos cruciais ocorridos:** Três lançadores neutralizados; passagem de serviço aberta; Caminho funcional sob carga inicial; quatro Guardiões atravessaram. Alarme verbal iniciado.
+- **Condições do jogador:** Ileso; iniciativa pendente.
