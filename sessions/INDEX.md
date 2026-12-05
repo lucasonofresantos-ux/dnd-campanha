@@ -782,3 +782,5 @@
 - [2244–2245] Dia96 noite. Oferta de refúgio voluntário, regras apresentadas, prateado identificado Seryndor. SESSION_0002_FULL.md.
 
 - [2246–2247] Dia96 noite. Morvathrax e Seryndor aceitam acolhimento voluntário e regras; moradas pendentes. SESSION_0002_FULL.md.
+
+- [2248–2249] Dia96 noite. Liberdade dos resgatados reafirmada com testemunho das dragonessas; repouso iniciado. SESSION_0002_FULL.md.
