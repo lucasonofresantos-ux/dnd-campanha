@@ -7884,3 +7884,13 @@ day91_military_reallocation_and_mine_visit:
   new_units_completed: null
   mine_regeneration_quantified: false
   last_saved_turn: 2119
+
+day91_karak_mith_regeneration_estimate:
+  scene: "Karak-Mith, Dia91"
+  activity: "Eron consulta Gharum, Thar’Gorun e Sistema sobre extração e regeneração. Relatório estimado dos administradores apresentado, parâmetros narrativos homebrew estabelecidos nesta cena, não dados anteriores recuperados. Gruner propõe conferir capacidade de beneficiamento da Oficina. Elementais propõem aumentos graduais monitorados, sem autorização ou aumento efetivo. Formação principal de mithral preservada; platina em estudo. Sem gasto, teste, novos estoques certificados ou alteração de recursos pessoais."
+  estimated_extraction_raw_kg_day: {iron_ore: 1000, coal: 1500, copper_ore: 250, tin_ore: 120, silver_ore: 50, gold_ore: 30, mithral: 4, adamantine: 1, runic_crystals: 8, total: 2963}
+  estimated_regeneration_raw_kg_day: {iron_ore: 18000, coal: 24000, copper_ore: 4000, tin_ore: 2000, silver_ore: 600, gold_ore: 400, mithral: 40, adamantine: 10, runic_crystals: 100, total: 49150}
+  regeneration_utilization_pct_approx: 6
+  industrial_capacity_quantified: false
+  extraction_increase_authorized: false
+  last_saved_turn: 2121
