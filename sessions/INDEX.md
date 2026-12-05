@@ -660,3 +660,5 @@
 - [2122–2123] Dia91. Balanço estimado de gemas, proposta de lapidação e estudo de regeneração específica. SESSION_0002_FULL.md.
 
 - [2124–2125] Dia91. Bem-estar dos elementais e funcionamento da passagem confirmados; possível visita de conterrâneos ainda não autorizada. SESSION_0002_FULL.md.
+
+- [2126–2127] Dia91. Autorizada recepção de novos elementais; efetivo atual inalterado. SESSION_0002_FULL.md.
