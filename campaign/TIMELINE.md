@@ -1572,3 +1572,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia90, Salmara. Eron menciona consumo de animais por amigos alados e algumas embarcações. Odran sugere apresentar criadores Dia91 e fornecimento mensal pago em metais; pergunta porte da frota. Sem acordo, despesa, transferência ou dado. Turnos2068–2069.
 
 - Dia90, Salmara. Eron adia decisão sobre animais até avaliar necessidades e não informa tamanho da frota. Odran aceita e brinda; Garran pergunta a Vaeltharion sobre quantidade de ovelhas em um jantar. Nenhum contrato, dado ou alteração mecânica. Turnos2070–2071.
+
+- Dia90, Salmara. Eron estima consumo de uma ovelha por dia por dragão. Garran estima 360 por ano; Odran pergunta quantos dragões conhece. Vaeltharion menciona alimentos alternativos. Nenhum número confirmado, contrato, despesa ou teste. Turnos2072–2073.
