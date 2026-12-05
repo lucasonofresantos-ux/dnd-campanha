@@ -7832,3 +7832,12 @@ day91_meal_ed_and_aldric_status:
   ribeira_alta_operation_outcome_confirmed: false
   meal_served: true
   last_saved_turn: 2109
+
+
+day91_family_and_ed_meal_meeting:
+  activity: "Eron solicita convite a Ed e pais. Sistema encaminha convites; Nikka, Gruner, Thaelion e Brakka chegam ao refeitório, Ed chega depois com tubo de mapas e aceita cerveja. Reunião familiar e cartográfica iniciada. Nenhuma ordem para novo levantamento ainda, teste, despesa ou alteração mecânica; resultado de Aldric pendente."
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia91"
+  party_present: [Eron, Nikka, Gruner, Thaelion, Brakka, Ed, Vaeltharion, Aeltharion]
+  ed_summoned: true
+  family_gathered: true
+  last_saved_turn: 2111
