@@ -294,8 +294,8 @@ world:
 transcription:
   character_creation_history: sessions/transcripts/SESSION_0001_FULL.md
   narrative_session: sessions/transcripts/SESSION_0002_FULL.md
-  last_saved_player_turn: "[2186] JOGADOR — revista residência, Investigação17."
-  last_saved_dm_turn: "[2187] MESTRE — revista concluída e provas apreendidas."
+  last_saved_player_turn: "[2188] JOGADOR — revista Balança Dourada, Investigação16."
+  last_saved_dm_turn: "[2189] MESTRE — revista do depósito concluída."
 notes:
   - "Primeira resposta de cena será salva literalmente e sem revelar preparativos de dm."
   - "Nunca tratar a aprovação da ficha como XP, nem mudar recursos automaticamente."
@@ -8265,3 +8265,16 @@ day91_voss_residence_search:
   shipment_lead: {destination: "Bastião de Cinzas", scheduled_day: 94, verified: false}
   current_location: "Residência de Marius Voss, Ribeira Alta"
   last_saved_turn: 2187
+
+
+day91_balanca_dourada_depot_search:
+  scene: "Depósito da Balança Dourada, Ribeira Alta, Dia91 noite"
+  activity: "Eron deixa leitura de cartas para retorno e segue imediatamente ao depósito. Mandado apresentado, dois funcionários organizavam caixas/documentos, carroça vazia no portão, finalidade não comprovada. Thaelion vigia acessos e Guardiões impedem retirada. Investigação natural16+6=22 sucesso, dado jogador. Cofre aberto com combinação Voss. Apreendidos 18200 PO, 620 PP, 16 gemas, 5 livros contábeis, 11 contratos mercenários, 7 registros expedições, 23 manifestos, mais um livro separado com pagamentos a caçadores e transferências ao Bastião; oito caixas de correntes, arpões, componentes rúnicos e peças de contenção sob inventário, sem contagem individual. Brakka pretende confrontar livros, Aldric custodia provas, sem incorporação de recursos ao espólio ou alteração de saldo. Somadas residência e depósito: 26950 PO+960 PP=36550 PO e 25 gemas. Entreposto oriental e escritório Valenfort pendentes. Sem combate, gastos, interrogation de funcionários ou deslocamento adicional."
+  depot_search_complete: true
+  investigation_roll: {expression: "1d20+6", face: 16, total: 22, source: player, success: true}
+  depot_assets_under_review: {gp: 18200, pp: 620, gp_equivalent: 24400, gems_unappraised: 16, incorporated_into_loot: false}
+  cumulative_night_assets_under_review: {gp: 26950, pp: 960, gp_equivalent: 36550, gems_unappraised: 25}
+  depot_evidence: {ledgers: 5, separate_payment_ledger: 1, mercenary_contracts: 11, hunting_expedition_records: 7, manifests: 23, hunting_equipment_crates: 8}
+  pending_locations: ["Entreposto estrada oriental", "Escritório Valenfort"]
+  current_location: "Depósito da Balança Dourada, Ribeira Alta"
+  last_saved_turn: 2189
