@@ -7719,3 +7719,13 @@ day90_alaric_fortification_approach:
   gate_open: false
   audience_confirmed: false
   last_saved_turn: 2091
+
+
+day90_alaric_gate_identification:
+  activity: "Eron identifica-se e apresenta irmão Aeltharion e amigo Vaeltharion, declara intenções pacíficas e pede audiência. Oficial reconhece precaução, manda baixar arcos mas mantém guarnição nos postos; solicita dragões fora, Aeltharion concorda. Oficial e dois guardas saem por porta lateral e perguntam carta e assunto. Nenhuma carta entregue, ingresso, audiência confirmada, ataque, teste, despesa ou alteração mecânica."
+  scene: "Portões da residência fortificada do conde Alaric, Dia90"
+  official_contact: true
+  dragons_remain_outside: true
+  audience_confirmed: false
+  letter_presented: false
+  last_saved_turn: 2093
