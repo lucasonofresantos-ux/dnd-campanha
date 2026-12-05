@@ -9853,7 +9853,7 @@ Role percepção com orientação até ter sucesso
 
 ## [2209] MESTRE — 2026-12-05
 
-Abrigado entre as rochas, conjuras Orientação e observas atentamente a fortificação.
+Ab rigado entre as rochas, conjuras Orientação e observas atentamente a fortificação.
 
 **Teste de Percepção com Orientação — primeira tentativa**
 
@@ -9891,3 +9891,56 @@ Ainda não consegues visualizar os prisioneiros ou determinar a disposição das
 - **Linha de missão ativa:** Reconhecimento e determinação do ponto de ancoragem temporária.
 - **Eventos cruciais ocorridos:** Percepção com Orientação bem-sucedida; identificados três lançadores de arpões, doze soldados visíveis e um possível local para ancoragem. Efetivo total e situação dos prisioneiros desconhecidos.
 - **Condições do jogador:** Descansado e sem condições adversas.
+
+
+GitHub sincronizado. Cinco commits confirmados, incluindo as rolagens executadas em Python.
+
+## [2210] JOGADOR — 2026-12-05
+
+- Eu vou lá recolher uma amostra da pedra e dar mais uma averiguada na situação toda
+
+Furtividade 20&#x20;
+
+Percepção 19
+
+Prestidigitacao ou outro que precisa para retirar uma amostra 16
+
+## [2211] MESTRE — 2026-12-05
+
+Deixas os dragões abrigados e aproximas-te sozinho, enquanto Thaelion permanece num ponto de observação.
+
+**Testes realizados:**
+
+| Teste | Rolagem | Total | Resultado |
+|---|---|---:|---|
+| Furtividade | 1d20 [20] + 9 | 29 | Sucesso |
+| Percepção | 1d20 [19] + 7 | 26 | Sucesso |
+| Prestidigitação | 1d20 [16] + 7 | 23 | Sucesso |
+
+Dados informados pelo jogador.
+
+Avanças entre as formações rochosas até alcançar o terraço lateral. Aproveitando uma fratura natural da rocha, retiras discretamente um fragmento do próprio afloramento, sem precisar golpear a pedra.
+
+De perto, consegues avaliar melhor o local:
+
+- O terraço possui aproximadamente **30 metros de comprimento por 18 de largura**, com superfície relativamente plana.
+- A encosta oferece cobertura parcial contra a observação das torres.
+- Existe uma passagem de serviço na muralha lateral, utilizada por trabalhadores carregando caixas.
+- Junto à passagem, observas uma porta reforçada com inscrições rúnicas, mas não consegues determinar sua função apenas visualmente.
+- Há ventilação proveniente de aberturas na rocha acima da fortificação, indicando instalações internas mais extensas do que aquelas visíveis externamente.
+
+Registras a posição do terraço em relação à muralha, à estrada e aos acidentes naturais próximos. A amostra e essas referências poderão ser examinadas pelos engenheiros do Sistema.
+
+O local parece promissor para uma ancoragem, mas está **fora da muralha**, e a porta de serviço permanece um obstáculo para o acesso ao interior.
+
+Não percebes sinais de que tenhas sido descoberto. Permaneces protegido pela rocha, próximo ao ponto de coleta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Terraço rochoso lateral, Bastião de Cinzas — Dia 93, manhã.
+- **NPCs presentes e relação:** Thaelion em observação; Aeltharion e Kharadrax abrigados nas proximidades.
+- **Linha de missão ativa:** Reconhecimento e desenvolvimento do Caminho temporário.
+- **Eventos cruciais ocorridos:** Amostra de rocha coletada, referências locais registradas, passagem de serviço e indícios de instalações internas identificados.
+- **Condições do jogador:** Sem condições adversas; nenhum sinal de detecção.
