@@ -9388,3 +9388,56 @@ Não foram encontrados outros prisioneiros, instalações experimentais ou sinai
 - **Linha de missão ativa:** Interromper o financiamento do Projeto Herança e preparar o resgate dos dragões.
 - **Eventos cruciais ocorridos:** Residência revistada; 19 cartas particulares, registros financeiros e ordens de transporte recuperados. Apreendidos 12.150 PO em moeda e nove gemas, sob conferência antes da incorporação ao espólio. Próxima remessa registrada para o Dia 94.
 - **Condições do jogador:** Sem condições adversas.
+
+
+GitHub sincronizado. Cinco commits confirmados, incluindo o registro da rolagem.
+
+## [2188] JOGADOR — 2026-12-05
+
+- Olhamos as cartas quando voltarmos agora temos a balança e os cofres e passar um pente fino lá, antes que alguém limpe aquele lugar
+
+Investigação 16
+
+## [2189] MESTRE — 2026-12-05
+
+Aldric concorda e entrega as cartas aos Guardiões para que sejam mantidas sob custódia. Seguis diretamente para o depósito da Casa Mercantil Balança Dourada, em Ribeira Alta.
+
+Apesar do horário, há luz no interior. Uma carroça vazia está estacionada junto ao portão de carga. Dois funcionários estão organizando caixotes e documentos quando Aldric apresenta o mandado. Thaelion permanece atento aos acessos enquanto os Guardiões impedem a retirada de mercadorias.
+
+**Teste de Investigação:** `1d20+6` → [16] + 6 = **22 — Sucesso.** Dado informado pelo jogador.
+
+A combinação fornecida por Voss abre o cofre de ferro. A revista das dependências, incluindo o escritório, o armazém e o porão, revela:
+
+| Bens e documentos encontrados | Quantidade |
+|---|---:|
+| Peças de ouro | 18.200 |
+| Peças de platina | 620 |
+| Gemas não avaliadas | 16 |
+| Livros contábeis | 5 |
+| Contratos de mercenários | 11 |
+| Registros de expedições de caça | 7 |
+| Manifestos de carga e transporte | 23 |
+
+**Total em moeda no estabelecimento: 24.400 PO**, além das gemas.
+
+Brakka encontra também um livro separado das contas comerciais ordinárias, com pagamentos aos caçadores de dragões e transferências para o Bastião de Cinzas. Ele guarda o documento para cruzar posteriormente com os registros da residência.
+
+No porão, atrás de uma divisória de madeira, descobres oito caixas de material destinado às expedições: correntes reforçadas, arpões, componentes rúnicos e peças de mecanismos de contenção. Os Guardiões mantêm tudo sob custódia para inventário.
+
+Aldric olha para a carroça estacionada.
+
+— Ainda bem que viemos esta noite. Não sabemos se estavam preparando uma transferência comum ou tentando retirar provas. Vamos esclarecer isso depois.
+
+Brakka aponta para os endereços fornecidos por Voss.
+
+— Ainda temos o entreposto da estrada oriental e o escritório de Valenfort. Precisamos chegar aos dois antes que recebam notícias daqui.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Depósito da Balança Dourada, Ribeira Alta — Dia 91, noite.
+- **NPCs presentes e relação:** Aldric, Brakka, Thaelion, Guardiões e dois funcionários do depósito.
+- **Linha de missão ativa:** Interromper o financiamento do Projeto Herança e localizar os dragões cativos.
+- **Eventos cruciais ocorridos:** Depósito revistado; apreendidos 24.400 PO em moeda, 16 gemas e documentação, além de equipamentos de caça. Somadas as apreensões desta noite, há 36.550 PO em moeda e 25 gemas sob conferência. Faltam dois estabelecimentos.
+- **Condições do jogador:** Sem condições adversas.
