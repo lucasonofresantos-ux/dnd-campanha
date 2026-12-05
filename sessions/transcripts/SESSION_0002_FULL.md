@@ -9507,3 +9507,67 @@ Aldric determina que os bens sejam registrados e preservados.
 - **Linha de missão ativa:** Desarticular o financiamento e abastecimento do Projeto Herança.
 - **Eventos cruciais ocorridos:** Entreposto revistado; apreensões totalizam 51.260 PO em moeda e 36 gemas. Documentos ligam o entreposto à remessa do Dia 94 e indicam rota planejada de abastecimento. Escritório de Valenfort ainda pendente.
 - **Condições do jogador:** Sem condições adversas.
+
+
+GitHub sincronizado. Cinco commits confirmados, incluindo o registro da rolagem.
+
+## [2192] JOGADOR — 2026-12-05
+
+- Vamos voltar agora analisar os documentos pedir que avaliem e classificam as jóias e nós vamos fazer um dossiê e avaliar todos os documentos para ir a capital temos que ter provas para pegar o conselheiro
+
+## [2193] MESTRE — 2026-12-05
+
+— Concordo — responde Aldric. — Não quero chegar à capital apenas com acusações de Voss. Quero documentos que sustentem cada uma delas.
+
+Regressais a Thûn-Khazad, levando as provas e os bens apreendidos sob custódia dos Guardiões. O Sistema encaminha as 36 gemas aos especialistas de Khaz-Vardun para identificação, classificação e avaliação, mantendo-as separadas das reservas da Oficina. No Salão, Brakka, Thaelion e Aldric trabalham contigo na conferência dos documentos, incluindo os originais anteriormente recuperados no Solar de Freixo Negro.
+
+Ao longo da manhã do Dia 92, organizais as provas por data, autoria, procedência e correspondência entre os registros.
+
+## Dossiê — Cassian Merrow e o Projeto Herança
+
+| Prova | Resultado da análise |
+|---|---|
+| Três cartas apreendidas na carruagem | Uma trata do financiamento do Bastião, outra transmite instruções da capital e a terceira confirma o recebimento de relatórios por Cassian Merrow, trazendo seu nome e sinete. |
+| 19 cartas particulares de Elyndra e Voss | Confirmam a continuidade dos experimentos após as mortes de Skarveth e Azhar. Duas mencionam Merrow como destinatário dos relatórios. |
+| Lista de reuniões de Voss | Contém datas e locais de encontros atribuídos a C.M., compatíveis com correspondências datadas. |
+| Livros contábeis e recibos | Brakka identifica quatro pagamentos registrados em ambos os conjuntos de documentos, associados ao nome de Merrow e às operações do projeto. |
+| Arquivos do Solar de Freixo Negro | Corroboram a existência do Projeto Herança, as atividades de Elyndra e Severin e a rede de financiamento de Voss. |
+| Ordens e manifestos de transporte | Confirmam o planejamento da remessa do Dia 94 ao Bastião de Cinzas, com rota e pontos de parada. |
+
+**O que ainda não está comprovado:** a identidade do Regente, a autenticidade independente do sinete de Merrow e a situação atual dos dragões no Bastião. A antiga casa de registros em Valenfort permanece uma pista a verificar.
+
+Aldric lê a conclusão do dossiê.
+
+— Temos um conjunto consistente de provas para fundamentar uma busca no escritório de Merrow e sua prisão preventiva. Não precisamos depender exclusivamente do depoimento de Voss. Mas quero preservar os originais e levar cópias autenticadas para a capital.
+
+## Avaliação das gemas apreendidas
+
+O Sistema apresenta o resultado da classificação dos especialistas:
+
+| Classe de avaliação | Quantidade | Valor unitário | Total |
+|---|---:|---:|---:|
+| Comum | 12 | 50 PO | 600 PO |
+| Intermediária | 14 | 100 PO | 1.400 PO |
+| Superior | 8 | 500 PO | 4.000 PO |
+| Excepcional | 2 | 1.000 PO | 2.000 PO |
+| **Total** | **36** | | **8.000 PO** |
+
+Somando as moedas e as gemas, as apreensões desta operação representam **59.260 PO** em valor estimado, sem incluir equipamentos. O material continua contabilizado separadamente até a conferência da titularidade; não houve venda nem incorporação ao caixa.
+
+Brakka fecha um dos livros.
+
+— Agora temos como acompanhar o dinheiro. E quando abrirmos o escritório da Balança Dourada na capital, poderemos confrontar o outro lado das transferências.
+
+Thaelion permanece diante do mapa oriental.
+
+— Não esqueçamos Morvathrax. A remessa do Dia 94 não partirá daqui, mas isso não significa que o Bastião deixará de tentar abastecer-se por outros caminhos.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Salão dos Seis Caminhos, Thûn-Khazad — Dia 92, manhã.
+- **NPCs presentes e relação:** Aldric, Brakka, Thaelion e Sistema; Voss permanece sob vigilância reforçada.
+- **Linha de missão ativa:** Investigar Cassian Merrow e preparar operações em Valenfort e no Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Documentos analisados e dossiê organizado, com elementos que sustentam pedido de prisão preventiva e busca contra Merrow. Gemas avaliadas em 8.000 PO. Apreensões totais estimadas em 59.260 PO.
+- **Condições do jogador:** Sem condições adversas registradas; descanso ainda não realizado.
