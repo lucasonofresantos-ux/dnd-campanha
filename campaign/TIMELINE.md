@@ -1624,3 +1624,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, Karak-Mith. Administradores estimam extração diária bruta de2963kg e regeneração de49150kg (~6% de utilização). Gruner recomenda conferir beneficiamento; nenhum aumento autorizado, platina permanece em estudo, formação principal de mithral preservada. Sem alteração efetiva de extração, estoques, gastos ou testes. Turnos2120–2121.
 
 - Dia91, Karak-Mith. Sistema apresenta balanço estimado de gemas:113200PO catalogadas no complexo,5000PO pessoais e avaliação de73 novas gemas por8600PO incluída na reserva. Gruner propõe lapidação; elementais sugerem estudo da regeneração específica. Sem nova ordem de extração/fabricação, venda ou gasto. Turnos2122–2123.
+
+- Dia91, Karak-Mith. Seis elementais aliados bem, passagem planar e matrizes estáveis; nenhum indício de retorno da dor ou interferência. Gharum consulta Guardião sobre possíveis visitantes do plano elemental antes de convidá-los. Sem ingresso, gasto ou teste. Turnos2124–2125.
