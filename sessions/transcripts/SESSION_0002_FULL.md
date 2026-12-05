@@ -9639,3 +9639,49 @@ O grupo termina a refeição tranquilamente. Aldric ainda pretende preparar os m
 - **Linha de missão ativa:** Operação em Valenfort e planejamento do transporte militar para o Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Aldric aceita deixar o planejamento do Bastião a cargo de Eron. Refeição concluída.
 - **Condições do jogador:** Alimentado; sem condições adversas registradas. Nenhum descanso longo realizado.
+
+
+GitHub sincronizado. Quatro commits confirmados.
+
+## [2198] JOGADOR — 2026-12-05
+
+- Quero abrir um caminho até lá, pela distância não deve exigir muita energia, seria muito interessante isso, e dava para colocar toda nossa força militar direto na fortaleza
+
+## [2199] MESTRE — 2026-12-05
+
+Thaelion para de beber e olha para ti.
+
+— Um novo Caminho? Filho, isso resolveria praticamente todo o nosso problema de transporte.
+
+O Sistema manifesta-se:
+
+— **Guardião, a criação de novas ligações espaciais é tecnicamente possível.** Os seis Caminhos existentes utilizam matrizes estabilizadas e ancoragens em ambas as extremidades. Entretanto, não basta fornecer um destino à matriz central.
+
+— Considerando a distância regional conhecida, a demanda energética pode ser inferior à dos Caminhos originais. Para confirmá-la, precisamos determinar a localização do Bastião em relação ao Veyra e as condições de estabilização da passagem.
+
+O Sistema apresenta os requisitos:
+
+- **Referência do destino:** localização precisa e, preferencialmente, uma amostra material comprovadamente originária do Bastião.
+- **Ancoragem:** matriz temporária para estabelecer a ligação inicial e estrutura estabilizadora para consolidá-la no destino.
+- **Capacidade de trânsito:** dimensionamento da passagem para Guardiões, Bastiões Rúnicos, Colossos e eventual evacuação dos dragões libertados.
+- **Segurança:** isolamento da ligação em relação aos seis Caminhos existentes, permitindo seu fechamento emergencial.
+
+Brakka abre um sorriso.
+
+— E não precisaríamos marchar com milhares de construtos pelas terras de outros povos.
+
+Thaelion pondera:
+
+— Se conseguirmos estabelecer a ancoragem dentro da fortaleza, teremos uma vantagem enorme. Mas precisamos conhecer o lugar primeiro. Não quero descobrir que a saída fica dentro de uma câmara selada ou sobre um precipício.
+
+— **Iniciarei o levantamento de viabilidade técnica com Baraz-Khaz e Khaz-Vardun** — informa o Sistema. — Podemos começar examinando os mapas e os materiais apreendidos, sem consumir energia de abertura ou comprometer os Caminhos existentes.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 92, manhã.
+- **NPCs presentes e relação:** Aldric, Brakka, Thaelion e Sistema, aliados.
+- **Linha de missão ativa:** Desenvolvimento de um novo Caminho espacial para o Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** Confirmada a possibilidade técnica de novas ligações; estudo preliminar autorizado pela intenção expressa do Guardião. Ancoragem, alcance, energia e capacidade ainda precisam ser aferidos.
+- **Condições do jogador:** Alimentado; sem condições adversas registradas.
