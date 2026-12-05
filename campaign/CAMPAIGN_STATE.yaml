@@ -7841,3 +7841,15 @@ day91_family_and_ed_meal_meeting:
   ed_summoned: true
   family_gathered: true
   last_saved_turn: 2111
+
+
+day91_ed_vhalmor_survey_assignment:
+  activity: "Eron informa família sobre aquisição pretendida e posse de Vhalmor, entrega mapas a Ed, incumbe levantamento perimetral com prazo legal120 dias e estimativa pessoal2 semanas pelos limites naturais rios, mar e trecho plano. Ed considera 2 semanas plausíveis para perímetro preliminar, condicionado a mapas e equipe separada para não interromper Veyra; solicita cópia da licença ainda não entregue. Brakka pergunta demanda de mercadorias e cogita rotas; nenhuma decisão comercial. Eron afirmou compra, mas juridicamente posse provisória apenas, título e direitos definitivos pendentes. Mapas em custódia de Ed. Nenhum levantamento de campo iniciado, contratação, gasto, rolagem ou alteração mecânica."
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia91"
+  survey_assigned_to: Ed Harren
+  survey_legal_term_days: 120
+  preliminary_perimeter_estimate_days: 14
+  survey_license_copy_delivered_to_ed: false
+  maps_custody: Ed Harren
+  survey_started: false
+  last_saved_turn: 2113
