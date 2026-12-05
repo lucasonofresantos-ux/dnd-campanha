@@ -746,3 +746,5 @@
 - [2208–2209] Dia93. Percepção com Orientação18 (sucesso, Python); guarnição visível, lançadores e possível terraço de ancoragem. SESSION_0002_FULL.md.
 
 - [2210–2211] Dia93. Furtividade29, Percepção26 e Prestidigitação23; amostra externa do terraço e referências coletadas. SESSION_0002_FULL.md.
+
+- [2212–2213] Dia93. Arcanismo com Orientação14 falha; controle de acesso identificado, Enganação pendente, Prestidigitação18 reservada. SESSION_0002_FULL.md.
