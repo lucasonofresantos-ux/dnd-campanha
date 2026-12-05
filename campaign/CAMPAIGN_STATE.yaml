@@ -8567,3 +8567,11 @@ day96_bastion_final_withdrawal_path_closure_and_valley:
   rescued_dragons_location: "Barak-Zirak, perto da nascente, tratamento em andamento"
   current_location: "Barak-Zirak, Vale"
   last_saved_turn: 2243
+
+
+day96_rescued_dragons_refuge_offer:
+  scene: "Barak-Zirak, nascente, Dia96 noite"
+  activity: "Eron identifica-se líder do resgate, lamenta sofrimento, reafirma liberdade e oferece permanência voluntária com regras explicadas por aliados. Morvathrax reage emocionalmente, Nyssareth explica preservação fauna, orientação administradores, caça externa em grupos3+, respeito ninhos/descanso. Dragão prateado identifica-se como Seryndor (novo nome declarado por NPC), agradece, quer ficar durante recuperação; Morvathrax considera permanecer, declara não ter para onde voltar e pergunta expectativa de Eron. Nenhum juramento, obrigação, permanência definitiva, transferência, cura adicional, rolagem, gasto ou XP."
+  rescued_silver_dragon_name: Seryndor
+  refuge_offer: {voluntary: true, seryndor_temporary_preference: true, morvathrax_decision_pending: true}
+  last_saved_turn: 2245
