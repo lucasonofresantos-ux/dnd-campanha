@@ -1648,3 +1648,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia91, Barak-Zirak a Ribeira Alta. Eron especifica aquário móvel para Ssyraeth, construção/testes pendentes; Aeltharion leva Eron via Veyra até arredores de Ribeira Alta, acesso selado após saída. Busca por Aldric ainda não iniciada na cidade. Sem gasto, teste ou contato com Aldric. Turnos2144–2145.
 
 - Dia91, tarde, entrada de Ribeira Alta. Eron e Aeltharion chegam caminhando; guarda relata presença de Aldric na intendência durante o dia e possível reunião atual, oferece anúncio. Informação não confirmada por contato direto; sem ingresso, audiência, gasto ou teste. Turnos2146–2147.
+
+- Dia91, tarde, Ribeira Alta. Guarda permite ingresso pacífico de Eron acompanhado de Aeltharion; mensageiro segue à frente. Reencontro confirmado com Aldric na praça da intendência, cansado sem ferimentos aparentes, acompanhado de oficiais. Resultado dos mandados ainda não comunicado. Turnos2148–2149.
