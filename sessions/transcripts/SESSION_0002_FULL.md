@@ -7352,3 +7352,36 @@ Vaeltharion murmura em voz baixa:
 - **Eventos Cruciais Ocorridos:** Aproximação terrestre pacífica após pouso a um quilômetro das muralhas.
 - **Condições do Jogador:** Inalteradas. 30.000 PO em pedras preciosas na Bolsa Porta-Tudo.
 
+**GitHub:** commits desta interação confirmados.
+
+## [2092] JOGADOR — 2026-12-05
+
+- ola sou Eron River este é meu irmão (o nome dele) e este meu amigo (o nome dele) não viemos atacar, viemos de maneira pacífica e tentamos demonstrar isso parando longe dos portões, gostaria de falar com o conde
+
+## [2093] MESTRE — 2026-12-05
+
+O oficial observa atentamente Aeltharion e Vaeltharion. Alguns soldados murmuram entre si ao ouvirem que consideras um dos dragões teu irmão.
+
+— Compreendo, senhor River. Agradecemos a precaução de pousarem longe das muralhas.
+
+Ele faz um sinal aos arqueiros para baixarem os arcos, embora permaneçam em seus postos.
+
+— Avisarei imediatamente o conde Alaric. Peço apenas que vossos companheiros aguardem do lado de fora.
+
+Aeltharion inclina respeitosamente a cabeça.
+
+— Não temos intenção de entrar em vossa fortaleza.
+
+Uma pequena porta lateral se abre, e o oficial sai acompanhado de dois guardas, aproximando-se de ti.
+
+— Possuis alguma carta de apresentação? E qual assunto devo anunciar ao conde?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Portões da residência do conde Alaric — Dia 90.
+- **NPCs Presentes e Relação:** Aeltharion e Vaeltharion, aliados; oficial e guardas, cautelosos, mas receptivos.
+- **Linha de Missão Ativa:** Audiência para aquisição territorial de Vhalmor.
+- **Eventos Cruciais Ocorridos:** Identificação apresentada e intenções pacíficas comunicadas.
+- **Condições do Jogador:** Inalteradas.
+
