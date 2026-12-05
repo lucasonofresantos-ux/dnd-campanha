@@ -10409,3 +10409,67 @@ Thaelion observa a matriz.
 - **Linha de missão ativa:** Resgate e tomada do Bastião de Cinzas.
 - **Eventos cruciais ocorridos:** Ensaio local concluído sem abertura nem emissão no destino. Janela de dez minutos definida para a fase de resgate; contagem ainda não iniciada.
 - **Condições do jogador:** Descansado e ileso.
+
+
+## [2232] JOGADOR — 2026-12-05
+
+- Vamos aguentar dois dias para produção de mais unidades e porções de cura maior, até lá vamos nos preparar
+
+## [2233] MESTRE — 2026-12-05
+
+### Dias 94 e 95 — Preparativos em Thûn-Khazad
+
+Durante dois dias, a Oficina mantém a produção militar, enquanto os engenheiros da Lança realizam simulações de passagem e evacuação. Os especialistas do Saber trabalham nas poções de cura maior.
+
+Thaelion acompanha os preparativos. O Caminho permanece completamente fechado.
+
+### Dia 96 — Manhã | Relatório do Sistema
+
+— Guardião, concluí a atualização dos estoques e do efetivo.
+
+## 1. Força militar
+
+| Unidade | Dia 93 | Novas | Total atual |
+|---|---:|---:|---:|
+| Sentinelas | 745 | 0 | 745 |
+| Guardiões da Fortaleza | 52 | 16 | 68 |
+| Bastiões Rúnicos | 64 | 12 | 76 |
+| Artilharia Rúnica | 32 | 8 | 40 |
+| Colossos | 28 | 4 | 32 |
+| **Total** | **921** | **40** | **961** |
+
+— As 40 unidades recém-concluídas estão disponíveis para reforçar o destacamento de 272 unidades. As 64 destacadas em Ribeira Alta permanecem fora do complexo.
+
+## 2. Reserva medicinal
+
+| Local | Cura comum | Cura maior |
+|---|---:|---:|
+| Baraz-Khaz — Saber | 100 | 12 |
+| Dun-Khazâr — Lança | 24 | 8 |
+| **Reserva do complexo** | **124** | **20** |
+| Bolsa de Eron | 9 | 0 |
+
+— O objetivo das cem poções comuns no Saber foi concluído. Desde a mudança de produção, terminamos doze poções de cura maior, seis delas durante estes dois dias. Outros lotes estão em fabricação.
+
+## 3. Preparação da operação
+
+- Destacamento original organizado e 40 reforços disponíveis.
+- Ferramenta rúnica experimental pronta para utilização.
+- Matriz de abertura e encerramento preparada, sem estabelecer ligação.
+- Equipes de atendimento aos resgatados em prontidão.
+
+— Recebemos também informação da vigilância de Ribeira Alta: a remessa prevista para o Dia 94 não saiu do entreposto apreendido. Não temos confirmação de que outra remessa não tenha sido enviada por uma rota diferente.
+
+Thaelion olha para ti.
+
+— Filho, estamos mais bem preparados. Mas já se passaram dois dias e ainda não sabemos como estão os prisioneiros. Acho que chegou a hora.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Dun-Khazâr — Dia 96, manhã.
+- **NPCs presentes e relação:** Thaelion, Sistema e engenheiros, aliados.
+- **Linha de missão ativa:** Resgate no Bastião de Cinzas.
+- **Eventos cruciais ocorridos:** 40 novas unidades militares concluídas; efetivo total de 961. Reserva institucional de 124 poções comuns e 20 maiores. Caminho permanece fechado.
+- **Condições do jogador:** Alimentado, descansado e ileso.
