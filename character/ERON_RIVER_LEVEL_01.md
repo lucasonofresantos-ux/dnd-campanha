@@ -835,3 +835,6 @@ Dia91 08h00, turno2103: descanso longo concluído no pavilhão de Alaric, hosped
 
 
 Dia91, turno2107: recebe mapas de Odran (cartografia provincial, litoral, cursos fluviais, cadeias montanhosas, antigos caminhos comerciais); peso e quantidade de folhas não aferidos. Regresso ao Salão dos Seis Caminhos concluído. Nenhuma nova despesa ou alteração mecânica; 5000PO em pedras e crédito aquisitivo 24600PO mantidos.
+
+
+Dia91, turno2113: mapas de Odran entregues à custódia de Ed Harren para levantamento de Vhalmor; Eron conserva documentação legal, cópia da licença ainda solicitada por Ed. Sem nova despesa, conversão ou alteração mecânica.
