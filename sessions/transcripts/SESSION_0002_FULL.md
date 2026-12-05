@@ -8212,3 +8212,64 @@ Os dois dragões voltam a atenção para ti.
 - **Linha de missão ativa:** Desenvolvimento industrial, sustentabilidade do Vale e alimentação dos dragões.
 - **Eventos cruciais ocorridos:** Gruner assume a organização do beneficiamento e da classificação mineral, em colaboração com os administradores da mina.
 - **Condições do jogador:** Alimentado, sem condições adversas.
+
+**GitHub:** delegação industrial, deslocamento e transcrição registrados, com commits confirmados.
+
+## [2130] JOGADOR — 2026-12-05
+
+- Que bom que tudo está bem e as famílias tem se adaptado bem?
+- Sim queria falar sobre isso também, sobre a rotina alimentar dos nossos amigos alados, e como estão todos, estão bem? A verde e os ovos estão bem? Ela se recuperou bem?
+
+## [2131] MESTRE — 2026-12-05
+
+Lethárien sorri.
+
+— As famílias estão se adaptando bem. As crianças parecem ter se acostumado mais rapidamente que os adultos. Alguns já demonstraram interesse em trabalhar nas plantações e aprender sobre nossos cultivos. Outros ainda estão se familiarizando com o funcionamento do complexo.
+
+Thaelion complementa:
+
+— Roderic e os demais estão mais tranquilos com suas famílias em segurança. Ainda estão descobrindo como será a vida aqui, mas já não precisam viver constantemente olhando por cima do ombro.
+
+Ssyraeth ergue a cabeça acima da superfície do reservatório.
+
+— Vyranthessa está muito melhor. Voltou a caminhar e voar, recuperou boa parte de suas forças e permanece próxima à nascente, cuidando dos três ovos. Todos apresentam sinais de estabilidade.
+
+— Nyssareth também está se recuperando bem — acrescenta Vaeltharion. — Já consegue voar sem dor, embora ainda precise de algum repouso.
+
+## Situação dos dragões
+
+| Dragão | Condição relatada |
+|---|---|
+| Vaeltharion | Saudável |
+| Aeltharion | Saudável |
+| Kharadrax | Sem problemas recentes comunicados |
+| Thalmerion | Sem problemas recentes comunicados |
+| Vyranthessa | Recuperação avançada |
+| Nyssareth | Em recuperação, voo restabelecido |
+| Três ovos de Vyranthessa | Estáveis |
+
+Tharandor volta ao assunto da alimentação.
+
+— Considerando seis dragões e tomando uma ovelha diária por indivíduo como referência, precisaríamos do equivalente a 180 ovelhas por mês. Naturalmente, o consumo real varia entre eles. Sustentá-los exclusivamente com nossos rebanhos não seria prudente.
+
+Vaeltharion concorda.
+
+— Podemos caçar e pescar. Somos perfeitamente capazes disso. E a região costeira que encontraste pode ajudar bastante.
+
+Aeltharion estica as asas.
+
+— Mas admito que as ovelhas assadas daqui são excelentes.
+
+Thaelion ri.
+
+— Podemos organizar territórios de caça, alternar as regiões e respeitar os períodos de reprodução. Assim, nossos amigos terão alimento sem comprometer o equilíbrio do Vale.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Barak-Zirak — Dia 91.
+- **NPCs presentes:** Thaelion, Vaeltharion, Aeltharion, Lethárien, Tharandor e Ssyraeth.
+- **Linha de missão ativa:** Integração das famílias e alimentação sustentável dos dragões.
+- **Eventos cruciais ocorridos:** Confirmada a adaptação das famílias, recuperação das dragonessas verdes e estabilidade dos três ovos.
+- **Condições do jogador:** Alimentado, sem condições adversas.
