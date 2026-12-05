@@ -732,3 +732,5 @@
 - [2194–2195] Dia92. Discussão sobre limitações políticas e logísticas do Bastião de Cinzas; nenhuma incursão iniciada. SESSION_0002_FULL.md.
 
 - [2196–2197] Dia92. Refeição e atribuição do planejamento do Bastião a Eron; Valenfort a Aldric. SESSION_0002_FULL.md.
+
+- [2198–2199] Dia92. Proposta de Caminho espacial ao Bastião; estudo de viabilidade técnica iniciado, nenhuma abertura. SESSION_0002_FULL.md.
