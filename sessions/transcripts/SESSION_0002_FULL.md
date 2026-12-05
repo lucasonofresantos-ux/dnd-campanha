@@ -7246,3 +7246,40 @@ As ovelhas deverão estar prontas em aproximadamente duas horas.
 - **Eventos Cruciais Ocorridos:** Duas ovelhas assadas encomendadas.
 - **Condições do Jogador:** Inalteradas. Conta pendente de **10 PO e 5 PP**.
 
+**GitHub:** commits confirmados. Lacuna histórica dos dias 80–90 permanece pendente.
+
+## [2086] JOGADOR — 2026-12-05
+
+- aqui o pagamento, e acredito que ele chegue junto das ovelhas pela distância, voando da tempo de ir e voltar antes das ovelhas ficarem prontas
+
+## [2087] MESTRE — 2026-12-05
+
+Garran recebe as moedas e confirma o pagamento.
+
+— Tudo quitado, senhor Eron.
+
+Odran continua conversando contigo enquanto as ovelhas são preparadas. O aroma da carne assada começa a tomar conta do cais.
+
+Faltando cerca de quinze minutos para ficarem prontas, uma silhueta alada surge sobre o mar. Os trabalhadores do porto interrompem suas atividades para observar a aproximação de Vaeltharion.
+
+O dragão pousa e deposita cuidadosamente uma bolsa de couro reforçado diante de ti.
+
+— Missão cumprida, meu amigo. Todos sabem que estás bem. Trouxe as pedras que solicitaste, avaliadas em trinta mil peças de ouro.
+
+Ele ergue o focinho, farejando o ar.
+
+— E estou sentindo cheiro de ovelha assada...
+
+Odran começa a rir.
+
+— Pelos deuses, Eron! Até o horário do jantar tu calculaste corretamente!
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+- **Localização Atual:** Porto de Salmara — Dia 90.
+- **NPCs Presentes e Relação:** Odran, Garran e Vaeltharion.
+- **Linha de Missão Ativa:** Aquisição territorial de Vhalmor.
+- **Eventos Cruciais Ocorridos:** Vaeltharion retornou, família avisada e pedras preciosas entregues.
+- **Condições do Jogador:** Despesa de 10 PO e 5 PP quitada. Recebidas pedras preciosas avaliadas em **30.000 PO**, ainda sem conversão em moedas.
+
