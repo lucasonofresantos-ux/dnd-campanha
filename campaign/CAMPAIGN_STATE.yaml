@@ -7620,3 +7620,11 @@ day90_salmara_dragon_food_estimate:
   approximate_sheep_per_dragon_per_day: 1
   dragon_count_disclosed: false
   last_saved_turn: 2073
+
+
+day90_salmara_hunting_and_fishing:
+  activity: "Eron propõe complementar alimentação dos dragões por caça e pesca para reduzir pressão sobre rebanhos; cogita caçar urso-coruja. Vaeltharion demonstra interesse em caçar junto e alternar alimento terrestre e marítimo. Garran relata perdas de animais e carcaças mutiladas nas florestas orientais do Monte Vhalmor, sem identificar predador. Novo relato de cenário adjudicado pelo Mestre, não confirmação de espécie. Nenhuma partida, caçada, pesca, contratação, gasto, teste ou mudança de recursos."
+  scene: "Porto de Salmara, Dia90"
+  owlbear_presence_confirmed: false
+  hunt_started: false
+  last_saved_turn: 2075
