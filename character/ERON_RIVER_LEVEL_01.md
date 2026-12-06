@@ -883,3 +883,11 @@ Dia97, turno2281: descanso longo de oito horas concluído sem interrupção nos 
 
 
 Dia97, turno2283: auditoria XP_LOG e cronologia, saldo 4450 preservado (1750 XP históricos reconciliados, já incluídos), +2400 por 15 desafios anteriores não premiados, total **6850 XP**. Nível total 5 elegível (limiar6500), próximo limiar14000 após aplicação. Ladino2/Artífice2, nível mecânico4, PV39/39, escolha de nova classe/subclasse e benefícios pendentes de jogador. Sem duplicar Bastião +400 e investigação +100; registros recuperados Dias80–90 não constituem transcrição literal.
+
+
+## Atualização Dia97 [2284–2285] — Ficha vigente nível total5
+- Ladino3 (Inquisitivo, XGE2017 em base Ladino2024) / Artífice2 (2025), XP6850/14000; proficiência+3. PV48/48 (39+5 fixo+2 CON+2 Vigoroso), dados de vida5d8, CA17 meia-armadura mithral, iniciativa+8, passiva Percepção19, deslocamento30 pés. Resistências FOR+1 DES+8 CON+2 INT+7 SAB+3 CAR+2.
+- Perícias: Furtividade+11 e Percepção+9 especializadas; Prestidigitação+8, Investigação+7, Arcanismo+7, Intuição+6, Sobrevivência+6, Enganação+5, Persuasão+5, Atletismo+4. Proficiente em ferramentas soma+3 ao atributo relevante (p.ex. DES+8, INT+7). Ataques proficientes DES+8 antes de modificadores específicos de item; dano base inalterado.
+- Ladino3: Ataque Furtivo2d6 uma vez por turno quando requisitos válidos; Mira Firme ação bônus, vantagem próximo ataque do próprio turno se ainda não moveu, velocidade0 pelo resto do turno; não recebe Esquiva Sobrenatural/Golpe Ardiloso antes de Ladino5.
+- Inquisitivo: Ouvido para Mentiras, dado de Intuição para identificar mentira de1–7 tratado como8; Olho para Detalhes, ação bônus Percepção para ocultos ou Investigação para pistas; Combate Perspicaz, ação bônus Intuição disputada por Enganação de criatura visível não incapacitada, sucesso autoriza furtivo sem vantagem, não com desvantagem, 1min ou até sucesso contra outro alvo. Nenhuma ativação presente.
+- Artífice2 inalterado; CD15, ataque mágico+7, slots1º2/2, Magia de Funileiro4/4, magias e planos já conhecidos preservados. Nenhuma escolha adicional aplicada. XP novo0; equipamento, dinheiro e munição preservados. Fontes em rules/SOURCES.md; atualização prevalece sobre valores históricos da criação.
