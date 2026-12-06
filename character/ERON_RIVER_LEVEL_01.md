@@ -880,3 +880,6 @@ Dia96, turno2243: Eron retorna ao Salão e depois Barak-Zirak. Chave de ativaç�
 
 
 Dia97, turno2281: descanso longo de oito horas concluído sem interrupção nos aposentos de Thûn-Khazad. PV39/39, espaços de magia2/2, dados de vida4d8 disponíveis, Magia de Funileiro4/4, exaustão0. Sem XP ou gasto de recursos pessoais registrado.
+
+
+Dia97, turno2283: auditoria XP_LOG e cronologia, saldo 4450 preservado (1750 XP históricos reconciliados, já incluídos), +2400 por 15 desafios anteriores não premiados, total **6850 XP**. Nível total 5 elegível (limiar6500), próximo limiar14000 após aplicação. Ladino2/Artífice2, nível mecânico4, PV39/39, escolha de nova classe/subclasse e benefícios pendentes de jogador. Sem duplicar Bastião +400 e investigação +100; registros recuperados Dias80–90 não constituem transcrição literal.
