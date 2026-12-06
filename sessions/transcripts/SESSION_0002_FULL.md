@@ -11586,3 +11586,88 @@ O Sistema também responde:
 - **Linha de missão ativa:** Recuperação dos resgatados, investigação do Bastião e notícias de Valenfort.
 - **Eventos cruciais ocorridos:** Auditoria do XP concluída sobre os registros disponíveis; limiar do nível 5 atingido.
 - **Condições do jogador:** Ileso, 39/39 PV; descansado, 6.850 XP; escolha e aplicação do novo nível pendentes.
+
+
+## [2284] JOGADOR — 2026-12-06
+
+Ladino 3 inquisitivo
+
+## [2285] MESTRE — 2026-12-06
+
+<card gap={2}>
+  <row align="center">
+    <icon name="arrow-up-circle" color="success" size="2xl"/>
+    <col gap={0}>
+      <title size="xl">Eron River — Nível 5</title>
+      <caption>Ladino 3 (Inquisitivo) / Artífice 2</caption>
+    </col>
+  </row>
+  <divider/>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Pontos de vida</caption>
+      <title size="xl" color="success">48/48</title>
+      <caption>+9 PV</caption>
+    </grid-item>
+    <grid-item>
+      <caption>Experiência acumulada</caption>
+      <title size="xl">6.850 XP</title>
+      <caption>Próximo nível: 14.000 XP</caption>
+    </grid-item>
+    <grid-item>
+      <caption>Proficiência</caption>
+      <title size="lg">+3</title>
+    </grid-item>
+    <grid-item>
+      <caption>Ataque Furtivo</caption>
+      <title size="lg">2d6</title>
+    </grid-item>
+  </grid>
+</card>
+
+## Novas habilidades
+
+**Ouvido para Mentiras:** nos testes de Intuição para detectar uma mentira, resultados naturais de 1 a 7 contam como 8. Com Intuição +6, o resultado mínimo normal nesses testes será **14**.
+
+**Olho para Detalhes:** podes usar uma ação bônus para procurar criaturas ou objetos ocultos com Percepção ou analisar pistas com Investigação.
+
+**Combate Perspicaz:** como ação bônus, realizas Intuição contra Enganação de um alvo visível não incapacitado. Se venceres, poderás aplicar Ataque Furtivo contra ele sem precisar de vantagem, desde que não tenhas desvantagem. Dura um minuto ou até aplicares com sucesso a habilidade a outro alvo.
+
+Essas três habilidades vêm do Inquisitivo de 2017, do *Guia de Xanathar para Todas as Coisas*, adotado como subclasse legada na base de 2024. <Cite ref="turn307252613view0"/>
+
+**Mira Firme:** se ainda não te deslocaste no turno, podes usar a ação bônus para obter vantagem no próximo ataque desse turno. Teu deslocamento fica zerado até o fim dele. <Cite ref="turn307252613view2"/>
+
+## Ficha atualizada
+
+| Característica | Anterior | Atual |
+|---|---:|---:|
+| PV máximos | 39 | **48** |
+| Dados de vida | 4d8 | **5d8** |
+| Iniciativa | +7 | **+8** |
+| Furtividade | +9 | **+11** |
+| Percepção | +7 | **+9** |
+| Percepção passiva | 17 | **19** |
+| Prestidigitação | +7 | **+8** |
+| Investigação | +6 | **+7** |
+| Arcanismo | +6 | **+7** |
+| Intuição | +5 | **+6** |
+| Sobrevivência | +5 | **+6** |
+| Enganação e Persuasão | +4 | **+5** |
+| Atletismo | +3 | **+4** |
+| Ataque com arma, base DES | +7 | **+8** |
+| CD das magias | 14 | **15** |
+| Ataque mágico | +6 | **+7** |
+
+A CA permanece **17**, pela meia-armadura de mithral equipada, conforme o registro mais recente de combate. Mantive o método fixo dos PV já adotado: 5 do dado de vida, 2 de Constituição e 2 do talento Vigoroso. Não houve rolagem nem alteração de inventário.
+
+Ainda não recebes Esquiva Sobrenatural ou Golpe Ardiloso, pois essas características exigem Ladino 5, não nível total 5.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 97, manhã.
+- **NPCs presentes e relação:** Gruner, Nikka e Sistema.
+- **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
+- **Eventos cruciais ocorridos:** Progressão ao nível 5, Inquisitivo escolhido.
+- **Condições do jogador:** Ileso, 48/48 PV, 6.850 XP, Ladino 3 / Artífice 2.
