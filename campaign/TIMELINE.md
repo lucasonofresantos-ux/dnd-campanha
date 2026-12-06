@@ -1782,3 +1782,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia96 noite. Celebração aproxima-se do fim; aliados manifestam intenção de descansar. Turnos2278–2279.
 
 - Dia96 noite–Dia97 manhã. Festa encerrada; Eron completa oito horas de descanso longo sem interrupções. Turnos2280–2281.
+
+- Dia97 manhã. Eron pede auditoria de XP e vai ao refeitório. Saldo4450 reconciliado com duas lacunas históricas1750 já incluídas, +2400 por15 desafios distintos antes não premiados, total6850; nível5 elegível, aplicação pendente. Gruner/Nikka presentes, Sistema sem alertas de intrusão na noite. Turnos2282–2283.
