@@ -60,3 +60,7 @@ Por escolha do jogador em [279], aplicar Artífice da publicação oficial *Eber
 
 ## Item legado autorizado — Dia40
 Helm of Underwater Action, Ghosts of Saltmarsh (2019), p.229. Item incomum, sintonização, respiração subaquática, visão no escuro 60 pés, deslocamento de natação fixo 30 pés. Autorização do jogador para sintonizar interpretada como adoção deste item específico, não da edição 2014 integral. Consultados https://dnd5e.wikidot.com/wondrous-items:helm-of-underwater-action e https://www.dndgrove.com/equipment/magic-items/uncommon/helm-of-underwater-action .
+
+
+## Subclasse legada autorizada — Inquisitivo, Dia97
+Escolha expressa do jogador [2284]: Ladino3 Inquisitivo. Adotada subclasse oficial de Xanathar's Guide to Everything (2017), p.45, mantendo classe Ladino 2024/SRD5.2.1. Consulta efetiva SRD5.2.1, D&D Beyond Basic Rules 2024 (https://www.dndbeyond.com/sources/dnd/br-2024/character-classes), índice 5etools GitHub (5etools-mirror-3/5etools-src/data/class/class-rogue.json, blob 7f25c9622c6d4ade149ffd5754cc58c0b3e573ee, subclasse XGE mapeada também à classe XPHB), referência auxiliar https://dnd5e.wikidot.com/rogue:inquisitive. Não se adota a classe Ladino 2014 nem outras opções legadas automaticamente. Resumos mecânicos na ficha.
