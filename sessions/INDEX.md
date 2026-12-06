@@ -818,3 +818,5 @@
 - [2280–2281] Dia96 noite–Dia97 manhã. Celebração encerrada e descanso longo concluído. SESSION_0002_FULL.md.
 
 - [2282–2283] Dia97 manhã. Auditoria de XP, 6850 acumulados, nível5 elegível; café da manhã. SESSION_0002_FULL.md.
+
+- [2284–2285] Dia97 manhã. Nível total5 aplicado: Ladino3 Inquisitivo/Artífice2. SESSION_0002_FULL.md.
