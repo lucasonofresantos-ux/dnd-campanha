@@ -11505,3 +11505,84 @@ Após oito horas de repouso, acordas em teus aposentos. O Salão começa a retom
 - **Linha de missão ativa:** Recuperação dos resgatados, investigação do Bastião e notícias de Valenfort.
 - **Eventos cruciais ocorridos:** Celebração encerrada e descanso longo concluído sem interrupções.
 - **Condições do jogador:** Ileso, descansado e com recursos recuperáveis pelo descanso longo completos.
+
+
+## [2282] JOGADOR — 2026-12-06
+
+(contabilize todo meu xp por favor)
+
+Levanto vou para o café da manhã
+
+- Bom dia como todos estão?
+
+## [2283] MESTRE — 2026-12-06
+
+## Acerto de experiência — Eron River
+
+Revisei o diário de XP, a ficha, a cronologia e os acontecimentos recuperados das conversas anteriores. Além de reconciliar os pontos antigos que já estavam no saldo, atribuí XP aos desafios concluídos que ainda não tinham sido contabilizados.
+
+| Conquistas ainda não premiadas | XP |
+|---|---:|
+| Levantamento e aquisição do Veyra | +250 |
+| Prospecção irregular, descoberta do depósito e reconhecimento | +275 |
+| Investigação e captura de Othmar | +150 |
+| Emboscada e captura de Albrecht Varen | +200 |
+| Tomada do Solar de Freixo Negro e resgate de Vyranthessa | +300 |
+| Investigação do Solar e dossiê inicial | +200 |
+| Neutralização dos caçadores nas ravinas | +250 |
+| Libertação e tratamento de Nyssareth | +200 |
+| Negociação da posse provisória de Vhalmor | +75 |
+| Captura de Voss e recuperação de provas | +200 |
+| Investigações na residência, depósito e entreposto | +200 |
+| Cruzamento de provas contra Merrow | +100 |
+| **Total adicional** | **+2.400** |
+
+O resgate no Bastião e sua investigação posterior (+500 XP) já estavam incluídos no saldo anterior. Não foram contados novamente.
+
+<card gap={2}>
+  <caption>Experiência acumulada</caption>
+  <title size="2xl" color="success" tabularNums={true}>6.850 XP</title>
+  <row align="center">
+    <badge color="success">Nível 5 alcançado</badge>
+    <spacer/>
+    <caption>350 XP acima do limiar</caption>
+  </row>
+  <box height={8} radius="full" background="surface-tertiary" clip={true}>
+    <box background="#32965D" height={8} width="4.67%" radius="full"/>
+  </box>
+  <caption>Progresso do nível 5 ao 6: 350/7.500 XP — faltam 7.150 XP.</caption>
+</card>
+
+**Saldo anterior:** 4.450 XP. **Novo saldo:** 6.850 XP.
+
+O diário continha lacunas históricas de 1.750 XP já incorporados ao saldo anterior. Foram conciliadas sem concedê-los novamente. Parte dos acontecimentos dos Dias 80–90 foi recuperada de registros não literais; a atribuição dos novos XP é uma adjudicação do Mestre por desafios, não uma reconstrução inventada de ND ou rolagens.
+
+Podes agora escolher o novo nível de classe: **Ladino 3** (com escolha de subclasse) ou **Artífice 3** (com escolha de especialidade). A aplicação dos benefícios fica pendente dessa decisão.
+
+---
+
+## Dia 97 — Café da manhã
+
+Ao chegares ao refeitório, encontras Nikka e Gruner à mesa. O cheiro de pão recém-assado, ovos e café toma conta do ambiente.
+
+— Bom dia, meu filho! — responde Nikka. — Todos bem por aqui. Dormiste bem?
+
+Gruner ergue os olhos da sua caneca.
+
+— Bem melhor do que os sujeitos que estão nas nossas celas, imagino!
+
+Nikka dá-lhe um olhar de reprovação, mas acaba rindo.
+
+O Sistema também responde:
+
+— Bom dia, Guardião. A vigilância permaneceu ativa durante a noite, sem alertas de intrusão.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 97, manhã.
+- **NPCs presentes e relação:** Gruner, Nikka e Sistema.
+- **Linha de missão ativa:** Recuperação dos resgatados, investigação do Bastião e notícias de Valenfort.
+- **Eventos cruciais ocorridos:** Auditoria do XP concluída sobre os registros disponíveis; limiar do nível 5 atingido.
+- **Condições do jogador:** Ileso, 39/39 PV; descansado, 6.850 XP; escolha e aplicação do novo nível pendentes.
