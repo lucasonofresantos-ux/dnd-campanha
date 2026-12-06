@@ -8,9 +8,9 @@ advancement:
   method: experience_points
   milestones_do_not_grant_levels: true
   current_total_xp: 6850
-  next_level_xp: 6500
-  level_up_pending: true
-  level_up_note: "Dia97: limiar6500 atingido, 6850 XP auditados; nível5 elegível, escolha de classe e aplicação de benefícios pendentes."
+  next_level_xp: 14000
+  level_up_pending: false
+  level_up_note: "Dia97: nível5 aplicado, Ladino3 Inquisitivo/Artífice2; próximo nível14000 XP."
   rule: "Conceder XP por combate e ameaças resolvidas, investigação, exploração e desafios sociais substantivos; usar equivalências 2024, sem duplicação; registrar no XP_LOG.csv."
 character:
   id: ERON-RIVER
@@ -18,26 +18,34 @@ character:
   name: Eron River
   species: Humano
   class_levels:
-    Ladino: 2
+    Ladino: 3
     Artífice: 2
-  character_level: 4
+  rogue_subclass: "Inquisitivo — XGE2017, base Ladino2024"
+  character_level: 5
   xp_total: 6850
-  xp_next_level: 6500
-  hp_current: 39
-  hp_max: 39
-  ac: 16
-  initiative: 7
-  passive_perception: 17
-  proficiency_bonus: 2
+  xp_next_level: 14000
+  hp_current: 48
+  hp_max: 48
+  ac: 17
+  initiative: 8
+  passive_perception: 19
+  proficiency_bonus: 3
   speed_ft: 30
   conditions: []
   exhaustion: 0
   heroic_inspiration: true
-  hit_dice_available: "4d8"
+  hit_dice_available: "5d8"
+  rogue:
+    sneak_attack: "2d6"
+    expertise: [Furtividade, Percepção]
+    steady_aim: true
+    inquisitive: {ear_for_deceit: true, eye_for_detail: true, insightful_fighting: true, active_target: null}
+  current_skill_modifiers: {Furtividade: 11, Percepção: 9, Prestidigitação: 8, Investigação: 7, Arcanismo: 7, Intuição: 6, Sobrevivência: 6, Enganação: 5, Persuasão: 5, Atletismo: 4}
+  current_saving_throws: {FOR: 1, DES: 8, CON: 2, INT: 7, SAB: 3, CAR: 2}
   artificer:
     source: "Eberron: Forge of the Artificer (2025)"
-    spell_save_dc: 14
-    spell_attack_bonus: 6
+    spell_save_dc: 15
+    spell_attack_bonus: 7
     level_1_slots_available: 2
     level_1_slots_max: 2
     tinkers_magic_available: 4
@@ -52,7 +60,7 @@ character:
     replicate_magic_item_max_active: 2
     replicate_magic_items_active: ["Bag of Holding — criada Dia9 12h15, pesa 5 lb"]
     skill_proficiency_pending: false
-    skill_proficiency: "Arcanismo +6"
+    skill_proficiency: "Arcanismo +7"
     armor_training: ["light", "medium", "shields"]
     tinkers_tools_proficient: true
   money:
@@ -8690,3 +8698,9 @@ day97_xp_audit_and_breakfast:
   scene: "Refeitório do Salão dos Seis Caminhos, Dia97 manhã"
   activity: "Eron pede contabilização integral do XP, levanta e vai ao café; cumprimenta a família. Nikka e Gruner presentes, Sistema informa ausência de alertas de intrusão na noite. Auditoria: 57 linhas originais somavam2700, lacunas históricas100+1650 já incluídas no saldo4450, reconciliadas sem novo prêmio; 15 desafios distintos anteriormente sem prêmio recebem2400. Total6850/6500, elegível nível5, classe pendente, nível mecânico4 (Ladino2 Artífice2), PV39/39. Limiar seguinte após escolha14000. Parte Dias80–90 recuperada não literalmente; não inventar ND, rolagens ou histórico. XP_LOG contém justificativas; lacunas antigas sem individualização."
   last_saved_turn: 2283
+
+
+day97_level5_inquisitive:
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia97 manhã"
+  activity: "Jogador escolhe Ladino3 Inquisitivo, subclasse XGE2017 oficialmente autorizada para Ladino2024. Nível total5 aplicado. XP6850/14000, PV48/48 método fixo5+CON2+Vigoroso2, 5d8, proficiência+3, iniciativa+8, CA17 meia-armadura mithral (estado principal corrigido conforme registro de equipamento e Bastião). Furtividade+11 Percepção+9 passiva19 Prestidigitação+8 Investigação/Arcanismo+7 Intuição/Sobrevivência+6 Enganação/Persuasão+5 Atletismo+4. Resistências DES+8 INT+7. Ataque DES proficiente+8; arma/dano e equipamentos inalterados. Ataque Furtivo2d6 e Mira Firme, subclasse Ouvido para Mentiras Olho para Detalhes Combate Perspicaz; Intuição mentira mínimo natural8+6=14. CD15 e ataque magia+7; espaços2/2 Magia Funileiro4/4 inalterados. Sem dados, gasto, XP novo ou avanço de tempo."
+  last_saved_turn: 2285
