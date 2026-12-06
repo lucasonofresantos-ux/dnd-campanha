@@ -7,10 +7,10 @@ homebrew:
 advancement:
   method: experience_points
   milestones_do_not_grant_levels: true
-  current_total_xp: 4450
+  current_total_xp: 6850
   next_level_xp: 6500
-  level_up_pending: false
-  level_up_note: "Dia33: Ladino2/Artífice2 escolhido; XP narrativo provisório, auditoria pendente."
+  level_up_pending: true
+  level_up_note: "Dia97: limiar6500 atingido, 6850 XP auditados; nível5 elegível, escolha de classe e aplicação de benefícios pendentes."
   rule: "Conceder XP por combate e ameaças resolvidas, investigação, exploração e desafios sociais substantivos; usar equivalências 2024, sem duplicação; registrar no XP_LOG.csv."
 character:
   id: ERON-RIVER
@@ -21,7 +21,7 @@ character:
     Ladino: 2
     Artífice: 2
   character_level: 4
-  xp_total: 4450
+  xp_total: 6850
   xp_next_level: 6500
   hp_current: 39
   hp_max: 39
@@ -8684,3 +8684,9 @@ day97_morning_long_rest:
   scene: "Aposentos de Eron, Salão dos Seis Caminhos, Dia97 manhã"
   activity: "Eron conclui jantar e celebração, recolhe-se aos aposentos e completa oito horas de descanso longo sem interrupções. Gruner/Nikka recolhem-se, Aeltharion/Kharadrax seguem Vale. Vigilância preservada. PV39/39, slots2/2, dados de vida4d8, Magia de Funileiro4/4, exaustão0. Sem novo teste, XP, inventário produzido ou informação confirmada de Valenfort nesta cena."
   last_saved_turn: 2281
+
+
+day97_xp_audit_and_breakfast:
+  scene: "Refeitório do Salão dos Seis Caminhos, Dia97 manhã"
+  activity: "Eron pede contabilização integral do XP, levanta e vai ao café; cumprimenta a família. Nikka e Gruner presentes, Sistema informa ausência de alertas de intrusão na noite. Auditoria: 57 linhas originais somavam2700, lacunas históricas100+1650 já incluídas no saldo4450, reconciliadas sem novo prêmio; 15 desafios distintos anteriormente sem prêmio recebem2400. Total6850/6500, elegível nível5, classe pendente, nível mecânico4 (Ladino2 Artífice2), PV39/39. Limiar seguinte após escolha14000. Parte Dias80–90 recuperada não literalmente; não inventar ND, rolagens ou histórico. XP_LOG contém justificativas; lacunas antigas sem individualização."
+  last_saved_turn: 2283
