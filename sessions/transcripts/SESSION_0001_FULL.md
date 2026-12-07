@@ -490,3 +490,29 @@ Pouco antes das seis, Lídia abre a porta da cozinha. Tu devolves o recibo. Ela 
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Descanso ainda não iniciado.
 
 Commit da sessão e da rolagem confirmado.
+
+## 52 · Jogador
+
+- ninguém viu eleq disse que era seu marido com base no gancho disse para confirmar com a Dalva
+
+## 53 · Mestre
+
+Lídia se senta. Ivo para de mexer na rede.
+
+## 54 · Mestre
+
+— Eu perguntei duas vezes se ele tinha visto teu rosto, Ivo. Duas. — Lídia fica olhando para as mãos do marido, ainda presas nos laços frouxos da rede. — E ele me deixou escolher a camisa boa pra te enterrar. Tá dobrada lá no quarto. Eu fiquei com vergonha de pedir que abrissem o caixão só pra botar a camisa.
+
+Ivo solta a rede e estende a mão por cima da mesa. Ela segura. Lá fora, o sino da capela dá as seis. Os dois esperam a última badalada passar.
+
+— Amanhã eu quero saber quem levou aquela urna pro Bento — diz ela, enfim. — Se a Dalva viu a carroça chegar, talvez lembre quem tava nas rédeas. — Com a mão livre, empurra o pão pra perto do teu prato. — E eu queria saber teu nome, moço. Tirei lugar pra ti na mesa e até agora só sei te chamar de “moço”.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cozinha de Lídia e Ivo, Ponte do Luto. Dia 1, 18h.
+- **NPCs presentes e relação** — Lídia e Ivo acolhem Eron. Lídia acaba de perguntar seu nome.
+- **Linha de missão ativa** — Descobrir quem entregou a urna. Dalva pode esclarecer o que presenciou quando Bento a chamou.
+- **Eventos cruciais ocorridos** — Lídia soube que Bento identificou Ivo pelo gancho. Ainda se desconhece quem estava no caixão.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Jantar servido e pouso oferecido.
+
+Commit da sessão confirmado.

@@ -41,3 +41,5 @@ Lídia e Ivo oferecem jantar e cama gratuitamente esta noite. Devolver o recibo 
 17h44: Bento diz ter falado diretamente com Dalva, escalada para o portão de cima às 6h de amanhã. Afirma ter visto Lídia pôr o gancho na cova. Eron permanece na guarita.
 
 17h55: Percepção 26. Caixão do esqueleto avistado no salgueiro, cera vermelha com três pregos em leque. Recibo 47 devolvido na cozinha. Lídia pergunta pela identificação do corpo. Sem descanso iniciado.
+
+18h: Eron conta a Lídia como Bento usou o gancho para identificar Ivo. Ela quer saber quem entregou a urna e pergunta o nome de Eron. Jantar servido; sem descanso iniciado.
