@@ -8722,3 +8722,9 @@ day97_bastion_document_review_completed:
   scene: "Baraz-Khaz, Dia97 manhã avançada"
   activity: "Investigação17+7+Orientação1=25 sucesso, 2h. Cruzamento Solar/Voss/Bastião confirma três objetivos experimentais e três cartas com referências de pagamentos coincidentes. Registros de Morvathrax e Seryndor incluem substâncias, doses e datas; disponíveis para tratamento. Envelope Merrow aberto preservando sinete; relatório ainda não remetido contém falta da remessa Dia94, reposição de reagentes e situação dos dragões, próxima entrega Dia99 via escritório de Merrow em Valenfort. Mapa indica rota auxiliar e ponto de parada sem nome, função/ocupação desconhecida. Identidade Regente incerta. Sistema recomenda cópia para Aldric e confronto de depoimentos, ainda não executados. PV48/48, XP6850, Orientação sem espaço."
   last_saved_turn: 2291
+
+
+day97_bastion_interrogations_prepared:
+  scene: "Dun-Khazâr, sala de interrogatórios, Dia97 manhã avançada"
+  activity: "Sistema prepara cópias autenticadas e relatório complementar para Aldric (não entregues), preserva originais no Saber e separa registros médicos para consulta. Comandante da guarnição e responsável arcano mantidos em salas distintas. Eron diante do comandante, com dois Guardiões; comandante pergunta sua identidade. Interrogatórios ainda não realizados, sem teste, gasto ou XP."
+  last_saved_turn: 2293
