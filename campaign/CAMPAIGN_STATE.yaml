@@ -8760,3 +8760,7 @@ day97_sorn_interview:
 day97_sorn_responsibility:
   testimony: "Sorn declara que ordenou continuar após pedido do prateado e escreveu fraqueza observada. Entrada específica ainda não conferida."
   last_saved_turn: 2308
+
+day97_sorn_offers_testimony:
+  testimony: "Oferece explicar suas ordens nos livros rubricados, indica assistentes como testemunhas. Oferta pendente."
+  last_saved_turn: 2310
