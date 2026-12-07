@@ -651,3 +651,30 @@ Junto à alça, a cera dos **três pregos em leque** conserva a impressão torci
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.** Lamparina de Ivo sob tua guarda.
 
 Commit da sessão e da rolagem confirmado.
+
+## 70 · Jogador
+
+Vou puxar o caixão para o lado da casa do Ivo
+Pode rolar
+
+## 71 · Mestre
+
+Vou rolar Atletismo para puxar o caixão até a margem junto à casa do Ivo.
+
+## 72 · Mestre
+
+**Atletismo de Eron** — `1d20+3` → [5] + 3 = **8**.
+
+Tu agarras a alça do lado oposto ao lacre. A primeira puxada solta a cabeceira do lodo, e o caixão gira na direção da casa do Ivo. Então a tampa mergulha de lado e a caixa trava de novo. À luz da lamparina, dá pra ver o que aconteceu: a tampa, ainda presa pela última dobradiça, ficou atravessada debaixo de uma raiz grossa.
+
+**O caixão continua no salgueiro.** A cabeceira agora está em terra firme, o que te dá onde apoiar o pé. Pela lateral aberta, consegues alcançar a dobradiça. O lacre de cera e o retalho azul continuam inteiros.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Salgueiro junto à Ponte do Luto, dia 2, **5h25**.
+- **NPCs presentes e relação** — Eron está sozinho na margem. Ivo combinou encontrá-lo no portão de cima às 6h.
+- **Linha de missão ativa** — Levar o caixão para junto da casa de Ivo. Faltam 35 minutos para a troca da guarda de Dalva.
+- **Eventos cruciais ocorridos** — Eron soltou a cabeceira do lodo. A tampa ficou presa sob uma raiz.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.** Lamparina de Ivo junto à raiz.
+
+Commit da sessão e da rolagem confirmado.

@@ -14,12 +14,12 @@ skeleton: destruído
 scene: caixão ao alcance com selo e retalho azul
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "05:20"
+time_approx: "05:25"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio
 dalva: segundo Bento, assume o portão de cima às 6h no dia 2
-coffin: preso no salgueiro; cera vermelha com três pregos em leque
+coffin: no salgueiro, cabeceira em terra e tampa travada sob raiz; dobradiça acessível, lacre e retalho intactos
 settlement: Salgueiral
 local_geography: rua atrás do pedágio sobe ao largo de venda de enguia salgada
 bridge_custom: famílias atam panos ao corrimão quando o rio leva alguém cujo corpo não é recuperado
