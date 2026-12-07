@@ -51,3 +51,5 @@ Pouco depois das 18h Eron se apresenta ao casal. Lídia situa a Ponte do Luto na
 Eron adia a questão da cova. Lídia quer presenciar eventual abertura. Ivo prepara a cama e oferece despertar antes das seis; resposta pendente.
 
 Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descanso longo concluído, 12/12 PV, Inspiração Heroica. Às 5h10 Eron vê o caixão no salgueiro com selo e retalho azul; sem recolher itens.
+
+05h20: Investigação 15. Forro azul reaproveitado e lacre de cordão da tampa identificados; pistas no local. Ivo empresta lamparina até encontro no portão de cima às seis.

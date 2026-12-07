@@ -622,3 +622,32 @@ O caixão está ao alcance da tua mão a partir da raiz mais grossa. Faltam cerc
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão confirmado.
+
+## 67 · Jogador
+
+- vou pegar a lamparina emprestada, te devolvo as 6 quando a gente se encontrar na dica
+Vou ver o caixão role investigação para o caixão
+
+## 68 · Mestre
+
+Vou rolar Investigação para o exame do caixão à luz da lamparina.
+
+## 69 · Mestre
+
+— Leva, Eron. Às seis te encontro no portão de cima — responde Ivo, quando tu pegas a lamparina.
+
+**Investigação do caixão** — `1d20+6` → [9] + 6 = **15**.
+
+Junto ao salgueiro, tu apoias a lamparina numa raiz e baixas a luz até o fundo do caixão. O pano azul continua por baixo do sarrafo que parecia prendê-lo por acaso. Há um preguinho atravessando a bainha. Mais adiante, rente à madeira, encontras outros dois, cada um com um fiapo azul debaixo da cabeça. **O caixão foi forrado com esse tecido.** Na ponta exposta há duas carreiras de costura. A mais antiga contorna um remendo que já estava gasto quando o pano foi pregado ali. Era tecido reaproveitado.
+
+Junto à alça, a cera dos **três pregos em leque** conserva a impressão torcida de um cordão. Na tampa, bem em frente, há um resto do mesmo cordão preso a uma argola. Quando o caixão estava fechado, o lacre unia a tampa à caixa. A cera se partiu rente à madeira e o desenho ficou quase inteiro. Dá para mostrá-lo a alguém que reconheça a marca. A hora em que o lacre rompeu continua incerta.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Salgueiro junto à Ponte do Luto, dia 2, **5h20**.
+- **NPCs presentes e relação** — Ivo emprestou a lamparina e combinou recebê-la no portão de cima às 6h, quando Dalva assume o posto.
+- **Linha de missão ativa** — Identificar a origem do caixão e ouvir Dalva. Faltam cerca de quarenta minutos para o encontro.
+- **Eventos cruciais ocorridos** — Eron identificou o retalho como parte de um forro reaproveitado e verificou como o lacre prendia a tampa. Ambas as pistas permanecem no caixão.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.** Lamparina de Ivo sob tua guarda.
+
+Commit da sessão e da rolagem confirmado.
