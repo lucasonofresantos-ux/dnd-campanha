@@ -1800,3 +1800,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia97 manhã avançada. Darek Vhal identifica Maerik Sorn e dois chefes de equipes (Rask Talven, Varek Dorn), relata entrega do dragão de prata e última notícia da equipe do Sudeste Dia94; depoimento ainda não verificado. Turnos2296–2297.
 
 - Dia97 manhã avançada. Intuição25 no depoimento de Darek; reconhece símbolo e informa Armazém da Ponte Velha na rota auxiliar, a verificar. Turnos2298–2300.
+
+- Dia 97, manhã avançada. Darek marca a travessia da Ponte Velha na cópia do mapa. Turnos 2303–2304.
