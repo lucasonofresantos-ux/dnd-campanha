@@ -12109,3 +12109,31 @@ Ele empurra a cópia para o teu lado da mesa. — Ela era a escrivã daquele tur
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2313] JOGADOR
+
+- Oque mais tem a contar e que tipo de experimentos fez aos prisioneiros
+
+## MESTRE — comentário
+
+Vou conferir os registros do Projeto Herança e o que já se sabe sobre os prisioneiros.
+
+## [2314] MESTRE
+
+— Dos dragões eu extraí essência. Uma parte ficava armazenada. Outra mantinha acesas as matrizes do laboratório. Com os prisioneiros, a pergunta da Elyndra era outra. Ela queria saber se uma pessoa conseguiria conservar alguma magia do dragão depois que a matriz fosse apagada. Fui eu que conduzi esses testes. Nenhum deles se ofereceu.
+
+Maerik afasta o livro de Seryndor para abrir espaço na mesa.
+
+— Uma mulher que trabalhava com cestos foi trazida das celas. Enquanto a matriz estava acesa, apareceram escamas prateadas nos dedos dela. Quando a luz se apagou, as escamas sumiram. Escrevi “efeito transitório” e mandei levá-la de volta. No dia seguinte ela me pediu que amarrasse o cordão da capa. Ainda não conseguia dobrar os dedos. Isso eu deixei fora do relatório.
+
+— Tem outra coisa que você pode conferir. Eu usava números nos registros dos testes. A enfermaria precisava dos nomes para devolver cada pessoa à cela certa. Abaixo de cada número, na folha de entrada da enfermaria, vinha o nome de quem eu tinha mandado buscar. Se essa folha veio com os papéis do Bastião, dá pra descobrir quem passou pela minha sala. Daquela mulher eu lembro a profissão. O nome, eu nunca perguntei.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, segunda sala de interrogatórios. Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Maerik Sorn, prisioneiro sob interrogatório, e um Guardião aliado.
+- **Linha de Missão Ativa:** Identificar as vítimas do Projeto Herança e apurar os efeitos dos testes.
+- **Eventos Cruciais Ocorridos:** Os documentos já confirmavam os três objetivos do projeto. Sorn agora admite testes forçados, relata ter omitido a lesão de uma cesteira e indica uma folha que pode ligar os números aos nomes. O paradeiro da mulher e o recolhimento da folha ainda precisam ser verificados.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
