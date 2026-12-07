@@ -8740,3 +8740,9 @@ day97_commander_deposition:
   scene: "Dun-Khazâr, Dia97 manhã avançada"
   activity: "Comandante identifica-se como Darek Vhal; atribui laboratório a Maerik Sorn, instruções experimentais a Elyndra Voss e administrativas a Merrow. Declara equipes: Norte Rask Talven entregou dragão prateado e saiu; Sudeste Varek Dorn procurava verde, último relatório Dia94 sem captura confirmada; Ravinas Ocidentais anterior sem novas operações confirmadas. Oferece indicar região no mapa, ainda não feita. Declarações não independentemente verificadas; paradeiros atuais ignorados. Sem teste, gasto ou XP."
   last_saved_turn: 2297
+
+
+day97_commander_crown_question:
+  scene: "Dun-Khazâr, Dia97 manhã avançada"
+  activity: "Intuição19+6=25 sucesso via Python; Darek parece sincero sobre equipes mas cauteloso sobre Merrow e limita responsabilidade, tenso perante símbolo. Declara conhecer coroa partida sobre três chamas nas ordens; aponta Armazém da Ponte Velha na rota auxiliar e propriedade de reuniões Valenfort. Não esteve no armazém, posição aproximada oferecida mas ainda não marcada e ocupação desconhecida; possível correspondência ponto sem nome, não verificada. Sem XP ou gasto."
+  last_saved_turn: 2300
