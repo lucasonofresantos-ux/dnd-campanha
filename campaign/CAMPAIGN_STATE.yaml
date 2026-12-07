@@ -8756,3 +8756,7 @@ day97_sorn_interview:
   scene: "Dun-Khazâr, segunda sala, manhã avançada. Um Guardião com Eron; outro guarda Darek separadamente."
   testimony: "Maerik Sorn declara que dirigia o laboratório e pergunta se o dragão prateado conseguiu ficar de pé."
   last_saved_turn: 2306
+
+day97_sorn_responsibility:
+  testimony: "Sorn declara que ordenou continuar após pedido do prateado e escreveu fraqueza observada. Entrada específica ainda não conferida."
+  last_saved_turn: 2308
