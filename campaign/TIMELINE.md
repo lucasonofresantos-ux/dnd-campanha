@@ -31,3 +31,5 @@ Investigação 23 no recibo: parte do canhoto número 47, sulcos no verso com �
 Dia 1, cerca de 17h30. Lídia informa caminhada de dez minutos até a guarita, fechamento costumeiro às 18h. Oferece empréstimo do recibo; Eron ainda não o retirou.
 
 Lídia e Ivo oferecem jantar e cama gratuitamente esta noite. Devolver o recibo pela cozinha da casa de pedra na ponte, lado do rio. Lídia estende o recibo para Eron.
+
+17h40: Eron leva o recibo 47 emprestado à guarita aberta. Bento se apresenta; talão no balcão, comparação pendente.

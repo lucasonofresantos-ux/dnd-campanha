@@ -354,3 +354,29 @@ Ivo pousa a caneca. — E pode dormir aqui, homem. Tem uma cama estreita no quar
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado.
 
 Commit da sessão confirmado.
+
+## 37 · Jogador
+
+- deixa eu ir lá ver isso na guarita
+
+## 38 · Mestre
+
+Vou seguir a caminhada de Eron até a guarita.
+
+## 39 · Mestre
+
+Com o recibo de Lídia em mãos, tu segues pela margem até o cemitério. São **17h40** quando chegas. A janela da guarita ainda está aberta. Dali dá pra ver a porta da capela e, a poucos passos dela, uma cova recente. Há uma pá encostada no muro, com terra úmida no ferro.
+
+Atrás do balcão, um homem de óculos remendados soma uma coluna de valores. Ele acompanha as linhas com a unha para não perder a conta. Junto ao cotovelo dele há um talão preso por barbante, com uma fileira de canhotos de bordas irregulares. O número do canhoto de cima fica escondido sob a mão dele.
+
+O homem termina a soma e ergue os olhos. — Boa tarde. Sou **Bento Faria**. — Ao ver o sangue seco na tua manga, ele afasta um caixote que bloqueia o banco junto à janela. — Senta se precisar, moço. Em que posso te ajudar?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério, dia 1, **17h40**. Faltam cerca de vinte minutos para o fechamento habitual.
+- **NPCs presentes e relação** — Bento Faria se apresentou a Eron e aguarda sua resposta.
+- **Linha de missão ativa** — Conferir o lançamento 47 e esclarecer o trajeto da carroça.
+- **Eventos cruciais ocorridos** — Eron chegou com o recibo emprestado. Há um talão à vista no balcão. A comparação ainda está por fazer.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado.
+
+Commit da sessão confirmado.

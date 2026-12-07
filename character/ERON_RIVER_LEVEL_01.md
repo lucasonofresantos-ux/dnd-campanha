@@ -162,3 +162,5 @@ Rodada 4: 0/12 PV, inconsciente e caído, testes contra a morte 0/0, espada no d
 Rodada 4: 1/12 PV, consciente, caído; retoma espada, derrota esqueleto, +50 XP, saldo 50/300.
 
 Após resgate: de pé, 1/12 PV, 75/300 XP.
+
+17h40: recibo 47 em custódia temporária de Eron para devolver a Lídia.
