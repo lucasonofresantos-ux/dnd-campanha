@@ -891,3 +891,5 @@ Dia97, turno2283: auditoria XP_LOG e cronologia, saldo 4450 preservado (1750 XP 
 - Ladino3: Ataque Furtivo2d6 uma vez por turno quando requisitos válidos; Mira Firme ação bônus, vantagem próximo ataque do próprio turno se ainda não moveu, velocidade0 pelo resto do turno; não recebe Esquiva Sobrenatural/Golpe Ardiloso antes de Ladino5.
 - Inquisitivo: Ouvido para Mentiras, dado de Intuição para identificar mentira de1–7 tratado como8; Olho para Detalhes, ação bônus Percepção para ocultos ou Investigação para pistas; Combate Perspicaz, ação bônus Intuição disputada por Enganação de criatura visível não incapacitada, sucesso autoriza furtivo sem vantagem, não com desvantagem, 1min ou até sucesso contra outro alvo. Nenhuma ativação presente.
 - Artífice2 inalterado; CD15, ataque mágico+7, slots1º2/2, Magia de Funileiro4/4, magias e planos já conhecidos preservados. Nenhuma escolha adicional aplicada. XP novo0; equipamento, dinheiro e munição preservados. Fontes em rules/SOURCES.md; atualização prevalece sobre valores históricos da criação.
+
+Dia 97, Valenfort — despesa pessoal de 4 PO pelos dois barris servidos aos aliados.
