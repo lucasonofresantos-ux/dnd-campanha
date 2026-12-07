@@ -1812,3 +1812,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 97, manhã avançada. Sorn aponta anotação riscada no registro do prateado e identifica a escrivã Lídia Venn. Turnos 2311–2312.
 
 - Dia 97, manhã avançada. Sorn depõe sobre testes nos prisioneiros, uma cesteira e a identificação dos atingidos pela enfermaria. Turnos 2313–2314.
+
+- Dia 97, meio-dia. Encerrado o interrogatório de Sorn, Eron almoça com Nikka e Gruner. Turnos 2315–2316.
