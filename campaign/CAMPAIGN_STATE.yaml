@@ -4,18 +4,17 @@ day: 1
 location: Ponte do Luto, sopé do Veyra
 rules: SRD 5.2.1, DMG 2024, exceções pessoais iniciais do Eron
 level: 1
-xp: 0
-hp: 0
+xp: 50
+hp: 1
 ac: 16
 initiative: {Eron: 26, Esqueleto: 7}
 round: 4
 turn: Eron
 position: entre escada e pilar, rosto acima da água
-pending: teste contra a morte
-conditions: [inconsciente, caído]
+pending: decisão sobre resgate
+action_used: ataque
+conditions: [caído]
 death_saves: {successes: 0, failures: 0}
-skeleton_damage_taken: 9
-vex: próximo ataque de Eron contra o esqueleto com vantagem até fim do turno na rodada 4
-sword: no degrau
-scene: homem sem apoio na corda pelos dentes, cobradora sustenta corda
-resources_spent: []
+skeleton: destruído
+sword: em mãos
+scene: cobradora sustenta corda; homem preso pelos pulsos, segura corda com os dentes

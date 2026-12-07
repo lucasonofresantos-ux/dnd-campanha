@@ -147,3 +147,32 @@ A espada de Gruner acerta o ombro do barqueiro. A clavícula parte, e o casaco a
 - **Condições do jogador** — **0/12 PV · inconsciente · caído · 0/300 XP**. Primeiro teste contra a morte pendente.
 
 Commit da sessão e das rolagens confirmado.
+
+## 16 · Jogador
+
+20 salvaguarda
+15 para. A espada e 5 no dado de dano
+
+## 17 · Mestre
+
+Vou aplicar os dados que tu rolaste ao teste contra a morte, ao ataque e ao dano.
+
+## 18 · Mestre
+
+**20 natural no teste contra a morte.** Eron recupera **1 PV** e desperta a tempo de agir. Tua mão encontra o punho da espada de Gruner no degrau. Ainda caído, tu alcanças o esqueleto por baixo do braço do gancho. A lâmina estala contra a espinha. A mandíbula cai no teu colo, o gancho bate no pilar e o resto dos ossos despenca na água.
+
+- **Teste contra a morte** — `1d20` → [20]. Eron desperta com **1/12 PV**. A contagem de sucessos e falhas volta a zero.
+- **Espada curta** — `1d20+7` → [15] + 7 = **22**, acerto. A vantagem de **Vex** pelo golpe da rodada anterior cancela a desvantagem de atacar caído.
+- **Dano perfurante** — `1d6+5` → [5] + 5 = **10**. Com os 9 anteriores, o esqueleto sofreu **19 de dano**. **+50 XP** por derrotá-lo.
+
+O sino dá uma pancada curta. A corda esticou com o peso do homem. A cobradora firma os calcanhares contra a grade e segura a ponta com as duas mãos. O marido continua com a corda entre os dentes e os pulsos amarrados atrás das costas. O ombro dele está ao alcance da tua mão livre. **A escada está desimpedida. O que tu fazes?**
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Base da escada da Ponte do Luto, junto ao pilar.
+- **NPCs presentes e relação** — A cobradora sustenta a corda. O marido continua vivo na correnteza.
+- **Linha de missão ativa** — Tirar o homem da água.
+- **Eventos cruciais ocorridos** — Eron recuperou a consciência e destruiu o esqueleto.
+- **Condições do jogador** — **1/12 PV · CA 16 · 50/300 XP.** Consciente, ainda caído, com a espada curta em mãos. Ação de ataque usada na rodada 4.
+
+Commit da sessão e dos dados informados confirmado.
