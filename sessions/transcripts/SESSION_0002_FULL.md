@@ -11671,3 +11671,32 @@ Ainda não recebes Esquiva Sobrenatural ou Golpe Ardiloso, pois essas caracterí
 - **Linha de missão ativa:** Recuperação dos resgatados e investigação do Bastião.
 - **Eventos cruciais ocorridos:** Progressão ao nível 5, Inquisitivo escolhido.
 - **Condições do jogador:** Ileso, 48/48 PV, 6.850 XP, Ladino 3 / Artífice 2.
+
+
+## [2286] JOGADOR — 2026-12-06
+
+- Dormi bem sim, até agora está tudo certo, e realmente devo ter dormido melhor que eles
+
+## [2287] MESTRE — 2026-12-06
+
+Gruner solta uma risada e passa a cesta de pão para perto de ti.
+
+— Pelo menos eles têm teto, comida e uma cama. Depois do que fizeram com aquelas criaturas, receberam mais consideração do que ofereceram aos outros.
+
+Nikka serve mais café.
+
+— Aproveita a manhã, filho. Ontem já tiveste trabalho suficiente.
+
+Gruner dá um gole em sua caneca.
+
+— E então, quais são os planos para hoje?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Refeitório do Salão dos Seis Caminhos — Dia 97, manhã.
+- **NPCs presentes e relação:** Gruner, Nikka e Sistema.
+- **Linha de missão ativa:** Recuperação dos resgatados, investigação do Bastião e notícias de Valenfort.
+- **Eventos cruciais ocorridos:** Conversa familiar durante o café da manhã.
+- **Condições do jogador:** Ileso, 48/48 PV, 6.850 XP.
