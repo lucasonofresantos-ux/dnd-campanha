@@ -11945,3 +11945,27 @@ O armazém mencionado pode corresponder ao ponto sem identificação que encontr
 - **Linha de Missão Ativa:** Investigar a organização da coroa partida sobre três chamas e localizar as equipes de caça.
 - **Eventos Cruciais Ocorridos:** Intuição 25; Darek reconhece o símbolo e indica possível entreposto na rota auxiliar.
 - **Condições do Jogador:** 48/48 PV; 6.850 XP.
+
+## [2301] JOGADOR
+
+Continue
+
+## MESTRE — comentário
+
+Vou conferir onde termina a transcrição de Eron para retomar o interrogatório.
+
+## [2302] MESTRE
+
+Darek baixa os olhos para a mesa. Os dois Guardiões permanecem junto à porta.
+
+— Se me mostrar o mapa, eu marco até onde sei. Se o senhor me perguntar de que lado da ponte fica o armazém, vou ter de dizer que não sei. Nunca descarreguei lá.
+
+Ele espera. O mapa continua sem marcação. Na sala ao lado, Maerik Sorn ainda aguarda o próprio interrogatório.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, sala de interrogatórios. Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Darek Vhal, comandante prisioneiro, dois Guardiões aliados e o Sistema.
+- **Linha de Missão Ativa:** Apurar a relação entre o Armazém da Ponte Velha e o ponto sem nome na rota auxiliar.
+- **Eventos Cruciais Ocorridos:** Darek reconheceu o selo da coroa partida sobre três chamas. A marcação oferecida é aproximada. A ocupação do armazém continua desconhecida.
+- **Condições do Jogador:** Eron está com 48/48 PV, CA 17 e 6.850 XP, sem condições ativas.
