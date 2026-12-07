@@ -12379,3 +12379,29 @@ O mensageiro segue para o portão. Aeltharion, que até então acompanhava tudo 
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2331] JOGADOR
+
+- Aqui o dinheiro e trás os barris, acho que o protetor mor tá com a mão meio fechada
+
+## MESTRE — comentário
+
+O ajudante para a carroça ao ouvir você chamar.
+
+## [2332] MESTRE
+
+— Dois barris, então, um pra cada um! — O ajudante confere o preço com o cervejeiro e aceita **4 PO pelos dois**. Aldric ergue as mãos. — Cinco dias dividindo tenda com teu irmão, Eron, e ele espera tu chegar pra reclamar da medida?
+
+— Eu tava sendo educado — diz Vaeltharion.
+
+Pouco depois, o ajudante calça os barris na relva para que não rolem e o cervejeiro tira as tampas. Aeltharion prova o dele. Vaeltharion empurra o outro até a entrada da tenda, bem ao alcance de Aldric. — Pega tua caneca, protetor-mor. Dessa vez sou eu que sirvo. — Ele espera Aldric mergulhá-la na cerveja antes de beber. — Valeu, irmão. Agora dá pra brindar junto.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Tenda de Aldric, arredores de Valenfort. Dia 97, fim da tarde.
+- **NPCs Presentes e Relação:** Aldric, Vaeltharion e Aeltharion, aliados. O ajudante e o cervejeiro entregaram os barris.
+- **Linha de Missão Ativa:** Aguardar o mensageiro da chancelaria com a resposta sobre a terceira carta.
+- **Eventos Cruciais Ocorridos:** Eron pagou os dois barris de cerveja, um para cada dragão.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Despesa de 4 PO.
+
+Registro da sessão sincronizado no GitHub.
