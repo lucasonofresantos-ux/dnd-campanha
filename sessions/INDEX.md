@@ -824,3 +824,5 @@
 - [2286–2287] Dia97 manhã. Conversa no café da manhã. SESSION_0002_FULL.md.
 
 - [2288–2289] Dia97 manhã. Documentos do Bastião disponibilizados; teste de Investigação pendente. SESSION_0002_FULL.md.
+
+- [2290–2291] Dia97 manhã avançada. Investigação25; cruzamento de provas, relatório para Merrow, rota auxiliar e registros dos dragões. SESSION_0002_FULL.md.
