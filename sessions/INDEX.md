@@ -822,3 +822,5 @@
 - [2284–2285] Dia97 manhã. Nível total5 aplicado: Ladino3 Inquisitivo/Artífice2. SESSION_0002_FULL.md.
 
 - [2286–2287] Dia97 manhã. Conversa no café da manhã. SESSION_0002_FULL.md.
+
+- [2288–2289] Dia97 manhã. Documentos do Bastião disponibilizados; teste de Investigação pendente. SESSION_0002_FULL.md.
