@@ -516,3 +516,29 @@ Ivo solta a rede e estende a mão por cima da mesa. Ela segura. Lá fora, o sino
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Jantar servido e pouso oferecido.
 
 Commit da sessão confirmado.
+
+## 55 · Jogador
+
+- Eron, Eron River, e este lugar realmente se chama ponte do luto? Este é o nome da cidade?
+
+## 56 · Mestre
+
+Vou conferir como a ponte e o povoado aparecem no registro da campanha.
+
+## 57 · Mestre
+
+— Prazer, Eron. **A aldeia se chama Salgueiral. Ponte do Luto é o nome da ponte mesmo.** — Lídia aponta com a colher para o chão da cozinha. — Se tu perguntar lá no largo onde a Lídia mora, vão te dizer “na Ponte do Luto”. É mais fácil do que explicar qual das portas do pedágio dá na minha cozinha.
+
+— E, se vier carta, escreve “Ivo, Ponte do Luto, Salgueiral” — acrescenta Ivo. — Tem outro Ivo aqui. Uma vez ele abriu uma encomenda minha achando que era dele. Espero que tenha aproveitado as duzentas minhocas.
+
+Lídia ri pelo nariz. — Pra conhecer o povoado, segue a rua que sobe atrás da nossa casa. Dá no largo, onde o pessoal vende enguia salgada. Hoje tu foi pela beira do rio até o cemitério e voltou pelo mesmo caminho. Por isso mal viu Salgueiral.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Casa do pedágio da Ponte do Luto, aldeia de **Salgueiral**, sopé do Monte Veyra. Dia 1, pouco depois das 18h.
+- **NPCs presentes e relação** — Lídia e Ivo agora conhecem Eron pelo nome e o hospedam esta noite.
+- **Linha de missão ativa** — Apurar o desaparecimento de Ivo e a identidade de quem foi enterrado. Dalva é esperada no portão de cima amanhã às 6h.
+- **Eventos cruciais ocorridos** — Lídia situou o largo do povoado na rua que sobe atrás do pedágio.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Jantar servido.
+
+Commit da sessão confirmado.
