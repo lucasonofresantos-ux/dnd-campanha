@@ -568,3 +568,29 @@ Lídia passa o polegar pela aliança. — Até hoje, quando o rio leva alguém e
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado, jantar servido.
 
 Commit da sessão confirmado.
+
+## 61 · Jogador
+
+- pesado, ele queria ver quem estava na cova e se estava lá ainda, mas hoje não, se alguém cuspi em mim eu caio KKKKKKKKK, veira, agora sim tava meio zonzo na hora
+
+## 62 · Mestre
+
+Ivo ri e afasta o saleiro de perto de ti. — Então nem vou arriscar te fazer espirrar.
+
+## 63 · Mestre
+
+— Veyra, isso. E tu aprendeu o nome com mais sangue na camisa do que eu gosto de ver na minha cozinha — diz Lídia. Ela parte o pão em três e molha a ponta do dela na sopa. — Quanto à cova, eu também quero saber quem enterrei. Mas, se o Bento for abrir, quero estar lá. Ontem fiquei do lado daquela cova e deixei os outros me dizerem o que tinha dentro. Uma vez chega.
+
+Ivo dobra a rede e a pendura atrás da porta. Do teu lugar dá pra ver a cama do quarto dos fundos, o colchão ainda marcado pelos nós da malha. Ele deixa uma lamparina acesa no corredor.
+
+— Pronto, Eron. A cama é tua quando quiser. Eu levanto antes das seis pra pôr água no fogo. Se tu quiser falar com a Dalva na troca da guarda, posso te chamar antes de clarear. **Quer que eu te acorde?**
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cozinha de Lídia e Ivo, Salgueiral. Dia 1, pouco depois das 18h.
+- **NPCs presentes e relação** — Lídia quer acompanhar uma eventual abertura da cova. Ivo preparou a cama e ofereceu acordar Eron cedo.
+- **Linha de missão ativa** — Ouvir Dalva, esperada no portão de cima amanhã às 6h.
+- **Eventos cruciais ocorridos** — Eron deixou a questão da cova para outro dia.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Descanso ainda não iniciado.
+
+Commit da sessão confirmado.

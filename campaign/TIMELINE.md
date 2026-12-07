@@ -47,3 +47,5 @@ Lídia e Ivo oferecem jantar e cama gratuitamente esta noite. Devolver o recibo 
 Pouco depois das 18h Eron se apresenta ao casal. Lídia situa a Ponte do Luto na aldeia de Salgueiral; rua atrás do pedágio sobe ao largo.
 
 À mesa, Lídia aponta o Monte Veyra. Ivo atribui à avó a história da balsa perdida na cheia e dos cinco panos de luto. Lídia atesta a continuidade do costume.
+
+Eron adia a questão da cova. Lídia quer presenciar eventual abertura. Ivo prepara a cama e oferece despertar antes das seis; resposta pendente.
