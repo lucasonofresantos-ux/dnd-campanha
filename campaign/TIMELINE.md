@@ -1830,3 +1830,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 97, fim da tarde. Pedido de consulta enviado à chancelaria e barril solicitado para os dragões. Turnos 2329–2330.
 
 - Dia 97, fim da tarde. Eron paga 4 PO pelos dois barris entregues junto à tenda. Turnos 2331–2332.
+
+- Dia 97, anoitecer. Mensageiro retorna com a referência de saída e identifica Tomé Vilar como possível testemunha. Turnos 2333–2334.
