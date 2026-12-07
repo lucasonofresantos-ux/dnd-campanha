@@ -772,3 +772,39 @@ Ela abre a porta de uma pequena sala lateral, onde há uma mesa, três bancos e 
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão confirmado.
+
+## 82 · Jogador
+
+- do gancho me lembro bem, o esqueleto (falo detalhes do esqueleto), e ele estava na carroça, o caixão puxei para o lado da casa do ivo
+
+## 83 · Mestre
+
+Dalva abre o livro de ocorrências e começa a anotar os detalhes.
+
+## 84 · Mestre
+
+— Um caixão de pinho, o casaco de barqueiro, cera nas órbitas e um gancho de ferro... — Dalva registra cada detalhe no livro.
+
+Ivo complementa teu depoimento.
+
+— Eu tava em cima do eixo da carroça, com as mãos amarradas. Se não fosse pelo Eron, tinha morrido afogado.
+
+Ao saber que recuperaste o caixão, Dalva pousa a pena.
+
+— Ótimo. Preciso examinar esse caixão antes que mais alguém mexa nele. Há três dias recebi uma denúncia de violação de sepultura. Uma família encontrou a lápide deslocada, mas a terra tinha sido recolocada. Na ocasião, o coveiro jurou que tinha sido algum animal.
+
+Ela vira o livro para uma página anterior, mantendo-o junto ao próprio corpo.
+
+— Ivo, lembra quando o Bento veio me chamar? Eu voltei com ele à guarita e você já tinha sumido. Agora me diga uma coisa. **Alguém mais sabia que você tinha visto aqueles homens no estaleiro?**
+
+Ivo franze a testa, tentando lembrar.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Portão superior do cemitério de Salgueiral, dia 2, 6h05.
+- **NPCs presentes e relação** — Dalva recolhe os depoimentos. Ivo corrobora o resgate.
+- **Linha de missão ativa** — Investigar o desaparecimento de Ivo e as possíveis violações de sepulturas.
+- **Eventos cruciais ocorridos** — Dalva confirmou que acompanhou Bento à guarita. Relatou uma denúncia de violação de sepultura ocorrida três dias antes. Pretende examinar o caixão recuperado.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão confirmado.
