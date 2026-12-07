@@ -5,11 +5,12 @@ location: Ponte do Luto, sopé do Veyra
 rules: SRD 5.2.1, DMG 2024, exceções pessoais iniciais do Eron
 level: 1
 xp: 0
-hp: 12
+hp: 4
 ac: 16
 initiative: {Eron: 26, Esqueleto: 7}
-round: 1
+round: 2
 turn: Eron
 position: último degrau da escada
-pending: Atletismo +3 para firmar o homem na escada
+pending: decisão de Eron
+scene: homem sobre o eixo, esqueleto no degrau adjacente acima
 resources_spent: []

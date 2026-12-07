@@ -61,3 +61,31 @@ Tu alcanças a escada antes que o esqueleto chegue ao alto da corrente. No últi
 - **Condições do jogador** — Ladino 1 · 12/12 PV · CA 16 · 0/300 XP. Nenhum recurso gasto. Rodada 1, turno de Eron.
 
 Registro da sessão e das rolagens com commit confirmado.
+
+## 7 · Jogador
+
+Pode rolar
+
+## 8 · Mestre
+
+Vou rolar o Atletismo de Eron e resolver o turno do esqueleto.
+
+## 9 · Mestre
+
+**Atletismo de Eron** — `1d20+3` → [7] + 3 = **10**. Tu ergues o homem o bastante para ele apoiar o queixo no último degrau. Quando tentas puxá-lo pelo ombro, a costura do casaco abre na tua mão. Ele volta a firmar os pés no eixo da carroça. Ainda respira, mas continua na água, com os pulsos amarrados. A cobradora se estica sobre a abertura. Falta um braço inteiro para ela alcançá-lo.
+
+O barqueiro de ossos larga a corrente e cai na escada logo acima de ti. O gancho entra por baixo do teu braço e rasga o couro quando ele o puxa de volta. **Ataque do esqueleto** — `1d20+4` → [20] + 4 = **24**, crítico. **Dano perfurante** — `2d6+2` → [4, 2] + 2 = **8**. Eron fica com **4/12 PV**.
+
+**Rodada 2. Teu turno, Eron.** O esqueleto ocupa o degrau acima de ti, ao alcance da tua espada. Ao lado do teu joelho, o homem mantém o rosto fora da água. A corda do sino balança junto ao ombro dele. Pela abertura, a cobradora vê o sangue na tua manga.
+
+— Me diz o que fazer!
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Último degrau da escada, sob a Ponte do Luto.
+- **NPCs presentes e relação** — A cobradora está pronta para ajudar. O marido segue preso na água. O esqueleto está em combate corpo a corpo contigo.
+- **Linha de missão ativa** — Tirar o homem da correnteza.
+- **Eventos cruciais ocorridos** — O casaco cedeu durante o resgate. O esqueleto alcançou a escada e acertou Eron.
+- **Condições do jogador** — **4/12 PV**, CA 16, 0/300 XP. Rodada 2, turno de Eron, antes do esqueleto.
+
+Commit da sessão e das rolagens confirmado.

@@ -155,3 +155,4 @@ Especializações do Ladino de nível 1: **Furtividade e Percepção**, dobram p
 
 
 Marca da Bigorna Velada, presente familiar de Gruner. XP 0/300. PV 12/12.
+Sessão 1, rodada 2: 4/12 PV após 8 de dano perfurante. XP 0/300.
