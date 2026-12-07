@@ -7,5 +7,9 @@ level: 1
 xp: 0
 hp: 12
 ac: 16
-initiative_pending: true
+initiative: {Eron: 26, Esqueleto: 7}
+round: 1
+turn: Eron
+position: último degrau da escada
+pending: Atletismo +3 para firmar o homem na escada
 resources_spent: []

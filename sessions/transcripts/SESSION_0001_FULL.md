@@ -29,3 +29,35 @@ Um caixão de pinho bate contra o pilar. A tampa se abre por dentro. Um esquelet
 - **Condições do jogador** — Eron River, humano de 25 anos, Ladino 1. **12/12 PV · CA 16 · 0/300 XP**. Sem ferimentos. Espada curta de Gruner, duas adagas, arco curto e 20 flechas. Iniciativa pendente.
 
 Sessão e ficha inicial registradas no GitHub. Commit confirmado.
+
+## 4 · Jogador
+
+(fala com o mestre, aproveitou a história do Eron River e o salão dos 6?)
+Pode rolar iniciativa vou salvar o homem primeiro
+
+## 5 · Mestre
+
+Sim. Eron conserva a história dele até o exílio e os anos de estrada. Thûn-Khazad conserva sua história e os seis caminhos. Nesta campanha, Eron ainda vai descobrir o que liga a marca de Gruner ao Salão. Vou rolar a iniciativa e resolver a tentativa de resgate na ordem dos turnos.
+
+## 6 · Mestre
+
+Sim. Eron começa aos 25 anos, depois do caso de Pulgueiro. A família que o criou, a acusação pela morte de Edric e o exílio fazem parte do passado dele. **Thûn-Khazad também conserva sua história e seus seis caminhos.** Para Eron, a bigorna na grade é a marca da família de Gruner. O que ela faz nesta ponte ainda é mistério.
+
+**Iniciativa · Rodada 1**
+
+- **Eron** — `1d20+7` → [19] → 19 + 7 = **26**
+- **Esqueleto** — `1d20+2` → [5] → 5 + 2 = **7**
+
+Tu alcanças a escada antes que o esqueleto chegue ao alto da corrente. No último degrau, a água gelada já te bate nos joelhos. O homem vira o rosto e larga a corda do sino. Tem um corte no canto da boca. Tenta alcançar teu braço por reflexo, mas os pulsos amarrados atrás das costas só fazem o corpo dele girar. Tu o seguras pelo casaco. Por um instante, dá pra sentir pelo tecido o pé dele procurando apoio no eixo. Lá em cima, a cobradora se deita de bruços junto à grade e estende os braços para recebê-lo.
+
+**Role Força (Atletismo), 1d20 + 3**, para tirar o homem da correnteza e firmá-lo na escada. Pode me passar a face do dado ou dizer “rola”. O esqueleto age depois de resolvermos teu resgate.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Escada sob a Ponte do Luto, junto à carroça submersa.
+- **NPCs presentes e relação** — O homem está ao teu alcance. A cobradora ajuda por cima. O esqueleto armado continua na corrente.
+- **Linha de missão ativa** — Salvar o homem primeiro.
+- **Eventos cruciais ocorridos** — Eron venceu a iniciativa e alcançou o homem. Resgate em andamento.
+- **Condições do jogador** — Ladino 1 · 12/12 PV · CA 16 · 0/300 XP. Nenhum recurso gasto. Rodada 1, turno de Eron.
+
+Registro da sessão e das rolagens com commit confirmado.
