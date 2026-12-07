@@ -8710,3 +8710,9 @@ day97_breakfast_conversation:
   scene: "Refeitório do Salão dos Seis Caminhos, Dia97 manhã"
   activity: "Eron confirma ter dormido bem e brinca sobre os detidos. Gruner comenta tratamento dos prisioneiros e pergunta planos do dia; Nikka serve café. Sem teste, gasto, XP ou alteração de PV."
   last_saved_turn: 2287
+
+
+day97_bastion_document_review_pending:
+  scene: "Baraz-Khaz, o Saber, Dia97 manhã"
+  activity: "Eron declara revisão minuciosa dos documentos do Bastião. Sistema disponibiliza registros e oferece cruzamento com provas Solar/Voss. Envelope Merrow permanece lacrado, nenhum conteúdo novo revelado. Investigação+7 solicitada, Orientação opcional1d4, resultado pendente. Sem gasto, XP ou rolagem."
+  last_saved_turn: 2289
