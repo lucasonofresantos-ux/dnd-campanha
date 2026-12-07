@@ -15,3 +15,5 @@ Rodada 1: Eron chega ao homem pelo acesso da grade. Cobradora pronta para receb�
 Resgate falha. Esqueleto acerta crítico, Eron 4/12 PV, início da rodada 2.
 
 Rodada 2: espada e gancho erram, sem dano. Início da rodada 3: a carroça começa a ceder, cobradora segura a corda.
+
+Rodada 3: espada causa 9; gancho causa 6. Eron inconsciente, caído, 0/12 PV. Homem perde apoio e morde a corda. Rodada 4: teste contra a morte pendente.

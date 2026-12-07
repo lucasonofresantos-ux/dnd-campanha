@@ -119,3 +119,31 @@ Com uma mão firme no degrau, tu estocas de baixo para cima com a espada curta d
 - **Condições do jogador** — **4/12 PV · CA 16 · 0/300 XP.** Espada curta em uma mão, a outra na escada.
 
 Commit da sessão e das rolagens confirmado.
+
+## 13 · Jogador
+
+- aguenta
+De novo pode rolar o ataque e dano
+
+## 14 · Mestre
+
+Vou rolar o novo golpe de Eron com a espada curta.
+
+## 15 · Mestre
+
+A espada de Gruner acerta o ombro do barqueiro. A clavícula parte, e o casaco afunda de um lado. O braço do gancho ainda funciona. Antes que tu recolhas a lâmina, ele te acerta de novo sob o braço ferido. Tua mão se abre. A espada bate no degrau, teu ombro fica preso entre a escada e o pilar, e tu perdes a consciência.
+
+- **Espada curta de Eron** — `1d20+7` → [12] + 7 = **19**, acerto. Dano perfurante — `1d6+5` → [4] + 5 = **9**. O esqueleto continua de pé.
+- **Gancho do esqueleto** — `1d20+4` → [17] + 4 = **21**, acerto contra CA 16. Dano perfurante — `1d6+2` → [4] + 2 = **6**. Eron cai de **4 para 0 PV**.
+
+**Rodada 4, início do teu turno. Eron está vivo e inconsciente.** Teu rosto ficou acima da água. Faça um **teste contra a morte, 1d20 sem modificador**, ou diga “pode rolar”. A contagem começa em **0 sucessos e 0 falhas**.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Base da escada sob a Ponte do Luto, entre o último degrau e o pilar.
+- **NPCs presentes e relação** — O esqueleto está ferido e armado. A cobradora segura a corda. O marido perdeu o apoio da carroça e se agarra à corda com os dentes.
+- **Linha de missão ativa** — Eron está caído e o resgate segue em aberto.
+- **Eventos cruciais ocorridos** — Eron causou 9 de dano. O contra-ataque o derrubou. A espada curta caiu no degrau.
+- **Condições do jogador** — **0/12 PV · inconsciente · caído · 0/300 XP**. Primeiro teste contra a morte pendente.
+
+Commit da sessão e das rolagens confirmado.
