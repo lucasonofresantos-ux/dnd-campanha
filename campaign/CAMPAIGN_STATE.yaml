@@ -8728,3 +8728,9 @@ day97_bastion_interrogations_prepared:
   scene: "Dun-Khazâr, sala de interrogatórios, Dia97 manhã avançada"
   activity: "Sistema prepara cópias autenticadas e relatório complementar para Aldric (não entregues), preserva originais no Saber e separa registros médicos para consulta. Comandante da guarnição e responsável arcano mantidos em salas distintas. Eron diante do comandante, com dois Guardiões; comandante pergunta sua identidade. Interrogatórios ainda não realizados, sem teste, gasto ou XP."
   last_saved_turn: 2293
+
+
+day97_commander_interrogation_opening:
+  scene: "Dun-Khazâr, Dia97 manhã avançada"
+  activity: "Eron estabelece que fará as perguntas e confirma comandar os construtos. Comandante reconhece situação, menciona rendição por sua ordem e preocupação com tratamento dos subordinados; aguarda perguntas. Sem teste, gasto, XP ou mudança de custódia."
+  last_saved_turn: 2295
