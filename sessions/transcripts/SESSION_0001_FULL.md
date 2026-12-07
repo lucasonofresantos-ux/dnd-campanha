@@ -736,3 +736,39 @@ Enquanto sobes pela margem, a claridade começa a romper por trás das montanhas
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.** Lamparina de Ivo ainda em posse de Eron.
 
 Commit da sessão e da rolagem confirmado.
+
+## 79 · Jogador
+
+- bom dia Ivo, bom dia Dalva, sim ele está vivo, pelo menos não é um esqueleto tentando nos matar
+
+## 80 · Mestre
+
+Dalva olha de Ivo para ti, surpresa com a menção ao esqueleto.
+
+## 81 · Mestre
+
+— Bom dia, Eron! — responde Ivo, soltando uma risada. — Hoje ainda tô com carne nos ossos, graças a ti.
+
+Dalva mantém os olhos fixos nele.
+
+— Um esqueleto? Como assim?
+
+— Ontem esse homem me tirou do rio, Dalva. Tava amarrado e quase me afogando. Um morto com o meu casaco e o meu gancho atacou ele.
+
+A guarda olha para a tua armadura rasgada sob o braço. Em seguida, chama o guarda grisalho antes que ele se afaste.
+
+— Afonso, segura o portão mais um instante. Preciso ouvir esses dois.
+
+Ela abre a porta de uma pequena sala lateral, onde há uma mesa, três bancos e um livro de ocorrências.
+
+— Entrem. Quero saber como o Ivo foi parar no rio. E você, Eron, me conte exatamente o que viu daquele esqueleto.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Portão superior do cemitério de Salgueiral, dia 2, 6h02.
+- **NPCs presentes e relação** — Ivo, amigo e testemunha. Dalva, guarda local. Afonso, guarda do turno anterior.
+- **Linha de missão ativa** — Investigar o desaparecimento de Ivo e o morto-vivo da ponte.
+- **Eventos cruciais ocorridos** — Dalva tomou conhecimento do ataque e convidou Eron e Ivo a prestar depoimento.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão confirmado.
