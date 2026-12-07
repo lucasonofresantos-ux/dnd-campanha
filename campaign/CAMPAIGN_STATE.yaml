@@ -8773,3 +8773,7 @@ day97_sorn_first_entry:
 day97_sorn_humanoid_tests:
   testimony: "Admite testes forçados para verificar persistência de magia dracônica; relata escamas transitórias e perda de flexão dos dedos no dia seguinte em cesteira, omitida do relatório. Indica folha de entrada da enfermaria com nomes e números. Folha e destino da vítima não verificados."
   last_saved_turn: 2314
+
+day97_family_lunch:
+  scene: "Dia 97, meio-dia. Eron almoça com Nikka e Gruner no refeitório. Interrogatório encerrado, Sorn e Darek sob custódia separada."
+  last_saved_turn: 2316
