@@ -8734,3 +8734,9 @@ day97_commander_interrogation_opening:
   scene: "Dun-Khazâr, Dia97 manhã avançada"
   activity: "Eron estabelece que fará as perguntas e confirma comandar os construtos. Comandante reconhece situação, menciona rendição por sua ordem e preocupação com tratamento dos subordinados; aguarda perguntas. Sem teste, gasto, XP ou mudança de custódia."
   last_saved_turn: 2295
+
+
+day97_commander_deposition:
+  scene: "Dun-Khazâr, Dia97 manhã avançada"
+  activity: "Comandante identifica-se como Darek Vhal; atribui laboratório a Maerik Sorn, instruções experimentais a Elyndra Voss e administrativas a Merrow. Declara equipes: Norte Rask Talven entregou dragão prateado e saiu; Sudeste Varek Dorn procurava verde, último relatório Dia94 sem captura confirmada; Ravinas Ocidentais anterior sem novas operações confirmadas. Oferece indicar região no mapa, ainda não feita. Declarações não independentemente verificadas; paradeiros atuais ignorados. Sem teste, gasto ou XP."
+  last_saved_turn: 2297
