@@ -380,3 +380,32 @@ O homem termina a soma e ergue os olhos. — Boa tarde. Sou **Bento Faria**. —
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado.
 
 Commit da sessão confirmado.
+
+## 40 · Jogador
+
+- senhor bento o banco... Eu vou recusar agora, gostaria de ver o canhoto desse papel
+Pode rolar intuição
+
+## 41 · Mestre
+
+Vou rolar a Intuição de Eron para interpretar a reação de Bento ao pedido.
+
+## 42 · Mestre
+
+**Intuição de Eron** — `1d20+5` → [6] + 5 = **11**.
+
+— Claro. Segura tua ponta aí que eu encosto a minha. — Bento vira algumas folhas e dobra o talão junto ao barbante. Quando ele aproxima o canhoto do teu recibo, uma lingueta de papel de um lado encaixa no rasgo do outro. Até o traço do **47** se completa. No canhoto, a letra miúda registra o nome de Ivo, duas pratas pela cova e uma pelo transporte. **“Estaleiro” e “volta vazia” só aparecem nos sulcos do teu recibo.**
+
+Bento te dá tempo de ler. Quando afasta o talão, os olhos dele param no nome de Ivo. Tira os óculos e, pela primeira vez desde que tu chegaste, esquece de marcar a página com o dedo. Tu percebes a hesitação. Se foi o nome de Ivo ou o fato de o recibo estar nas mãos de um estranho que o incomodou, é difícil dizer.
+
+— A Lídia guardou isso, então. — Ele pousa os óculos. — Ela te mandou aqui por causa da cobrança? Ou aconteceu alguma coisa lá na ponte?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério, dia 1, cerca de 17h42.
+- **NPCs presentes e relação** — Bento colaborou com a conferência e aguarda tua resposta.
+- **Linha de missão ativa** — Esclarecer a viagem ao estaleiro ligada ao lançamento 47.
+- **Eventos cruciais ocorridos** — O rasgo confirma a origem do recibo. O canhoto confere com a cobrança de três pratas. A razão da hesitação de Bento segue incerta.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Recibo de Lídia em mãos.
+
+Commit da sessão e da rolagem confirmado.

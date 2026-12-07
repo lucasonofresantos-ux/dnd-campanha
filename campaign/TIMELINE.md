@@ -33,3 +33,5 @@ Dia 1, cerca de 17h30. Lídia informa caminhada de dez minutos até a guarita, f
 Lídia e Ivo oferecem jantar e cama gratuitamente esta noite. Devolver o recibo pela cozinha da casa de pedra na ponte, lado do rio. Lídia estende o recibo para Eron.
 
 17h40: Eron leva o recibo 47 emprestado à guarita aberta. Bento se apresenta; talão no balcão, comparação pendente.
+
+17h42: canhoto e recibo 47 encaixam. Valores e nome conferem, sem menção ao estaleiro no canhoto. Intuição 11: hesitação de Bento percebida, causa incerta. Bento pergunta pela ponte.
