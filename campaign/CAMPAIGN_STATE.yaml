@@ -8785,3 +8785,8 @@ day97_aldric_visit_intention:
 day97_ride_to_valenfort_agreed:
   scene: "Ao meio-dia, Aeltharion aceita levar Eron a Valenfort e combina encontro na saída do Veyra. Eron ainda no refeitório; cópias no Saber."
   last_saved_turn: 2320
+
+day97_valenfort_arrival:
+  scene: "Fim da tarde, prado fora de Valenfort. Eron chegou com Aeltharion e reencontrou Vaeltharion e Aldric."
+  evidence: "Cópias e relatório em posse de Eron. Aldric relata acesso a livros de entrada com menção ao escritório de Merrow."
+  last_saved_turn: 2322
