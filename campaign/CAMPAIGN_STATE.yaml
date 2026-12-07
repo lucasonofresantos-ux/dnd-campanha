@@ -8716,3 +8716,9 @@ day97_bastion_document_review_pending:
   scene: "Baraz-Khaz, o Saber, Dia97 manhã"
   activity: "Eron declara revisão minuciosa dos documentos do Bastião. Sistema disponibiliza registros e oferece cruzamento com provas Solar/Voss. Envelope Merrow permanece lacrado, nenhum conteúdo novo revelado. Investigação+7 solicitada, Orientação opcional1d4, resultado pendente. Sem gasto, XP ou rolagem."
   last_saved_turn: 2289
+
+
+day97_bastion_document_review_completed:
+  scene: "Baraz-Khaz, Dia97 manhã avançada"
+  activity: "Investigação17+7+Orientação1=25 sucesso, 2h. Cruzamento Solar/Voss/Bastião confirma três objetivos experimentais e três cartas com referências de pagamentos coincidentes. Registros de Morvathrax e Seryndor incluem substâncias, doses e datas; disponíveis para tratamento. Envelope Merrow aberto preservando sinete; relatório ainda não remetido contém falta da remessa Dia94, reposição de reagentes e situação dos dragões, próxima entrega Dia99 via escritório de Merrow em Valenfort. Mapa indica rota auxiliar e ponto de parada sem nome, função/ocupação desconhecida. Identidade Regente incerta. Sistema recomenda cópia para Aldric e confronto de depoimentos, ainda não executados. PV48/48, XP6850, Orientação sem espaço."
+  last_saved_turn: 2291
