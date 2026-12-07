@@ -11904,3 +11904,44 @@ Ele olha para os documentos sobre a mesa.
 - **Linha de Missão Ativa:** Identificar os caçadores de dragões e a cadeia de comando do Projeto Herança.
 - **Eventos Cruciais Ocorridos:** Darek identifica responsáveis militares e arcanos, relata a entrega do dragão prateado e a última atividade conhecida da equipe do Sudeste.
 - **Condições do Jogador:** 48/48 PV; 6.850 XP.
+
+
+## [2298] JOGADOR — 2026-12-06
+
+Role intuição para o depoimento dele
+
+- Tem mais alguma base ou algo assim da coroa sobre as 3 chamas
+
+## [2299] JOGADOR — 2026-12-06
+
+?
+
+## [2300] MESTRE — 2026-12-06
+
+**Intuição:** 1d20 [19] + 6 = **25 — Sucesso.**
+
+Ao ouvires Darek, percebes que ele parece sincero ao falar das duas equipes de caça. Entretanto, torna-se mais cauteloso quando menciona Merrow e a origem das ordens. Está tentando limitar sua responsabilidade pessoal.
+
+Quando mencionas a coroa partida sobre as três chamas, ele fica visivelmente tenso.
+
+— Conheço o símbolo. Aparecia nas ordens reservadas que recebíamos. Mas nunca me disseram o nome da organização.
+
+Ele permanece alguns instantes em silêncio antes de continuar.
+
+— Existe um entreposto na rota auxiliar de abastecimento, conhecido pelos transportadores como Armazém da Ponte Velha. Recebíamos material por intermédio daquele lugar quando a rota oriental falhava. Nunca estive lá pessoalmente, mas posso indicar sua posição aproximada no mapa.
+
+— Também ouvi falar de uma propriedade em Valenfort usada para reuniões. Não sei se existem outras fortalezas como o Bastião.
+
+O armazém mencionado pode corresponder ao ponto sem identificação que encontraste nos documentos. A localização exata e a ocupação atual ainda precisam ser verificadas.
+
+**Pela tua Intuição, Darek parece temer mais aqueles que lhe davam ordens do que admitir abertamente tudo o que sabia.**
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, sala de interrogatórios — Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Darek Vhal (prisioneiro), dois Guardiões e Sistema (aliados).
+- **Linha de Missão Ativa:** Investigar a organização da coroa partida sobre três chamas e localizar as equipes de caça.
+- **Eventos Cruciais Ocorridos:** Intuição 25; Darek reconhece o símbolo e indica possível entreposto na rota auxiliar.
+- **Condições do Jogador:** 48/48 PV; 6.850 XP.
