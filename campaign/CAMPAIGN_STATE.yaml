@@ -8794,3 +8794,7 @@ day97_valenfort_arrival:
 day97_valenfort_rescue_news:
   scene: "Vaeltharion diz estar bem e ter comido. Eron anuncia resgate de dois dragões e cópias dos depoimentos e documentos. Aldric pede para examiná-las; posse continua com Eron."
   last_saved_turn: 2324
+
+day97_valenfort_dispatch_match:
+  findings: "Investigação 17+7=24. Duas referências do Bastião e das contas Voss coincidem com entradas de correspondência lacrada do escritório Merrow assinadas por Iria Dalen, escrivã desse escritório, distinta da guarda de Três Fontes. Cópia de Aldric até dia 96. Conteúdo dos maços desconhecido."
+  last_saved_turn: 2326
