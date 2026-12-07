@@ -1824,3 +1824,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 97, fim da tarde. Eron conta a Aldric e Vaeltharion do resgate. Aldric pede os documentos para comparação. Turnos 2323–2324.
 
 - Dia 97, fim da tarde. Eron informa os nomes dos dragões e cruza dois recibos de Iria Dalen em Valenfort com referências do Bastião e de Voss. Turnos 2325–2326.
+
+- Dia 97, fim da tarde. Comparação da terceira carta identifica resposta ao segundo expediente e cobrança sobre o prateado. Turnos 2327–2328.
