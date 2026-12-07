@@ -8781,3 +8781,7 @@ day97_family_lunch:
 day97_aldric_visit_intention:
   scene: "Almoço. Eron pretende procurar Aldric na capital hoje. Gruner oferece chamar Aeltharion; transporte não combinado. Cópias no Saber."
   last_saved_turn: 2318
+
+day97_ride_to_valenfort_agreed:
+  scene: "Ao meio-dia, Aeltharion aceita levar Eron a Valenfort e combina encontro na saída do Veyra. Eron ainda no refeitório; cópias no Saber."
+  last_saved_turn: 2320
