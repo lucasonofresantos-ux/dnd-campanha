@@ -11838,3 +11838,28 @@ Ele aguarda tua resposta.
 - **Linha de Missão Ativa:** Interrogar os responsáveis pelo Bastião e identificar a cadeia de comando do Projeto Herança.
 - **Eventos Cruciais Ocorridos:** Cópias documentais preparadas para Aldric, originais preservados e interrogatórios organizados.
 - **Condições do Jogador:** 48/48 PV; 6.850 XP.
+
+
+## [2294] JOGADOR — 2026-12-06
+
+- Bom dia, quem faz as perguntas sou eu, mas sim eu estava comandando aquelas coisas
+
+## [2295] MESTRE — 2026-12-06
+
+O comandante olha de relance para os dois Guardiões, depois volta a encarar-te.
+
+— Certo. Acho que já ficou bastante claro quem está no comando aqui.
+
+Ele endireita-se na cadeira, contendo a irritação.
+
+— Meus homens renderam-se por minha ordem. Espero que estejam sendo tratados como prisioneiros de guerra. Mas vá em frente. O que deseja saber?
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, sala de interrogatórios — Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Comandante do Bastião (prisioneiro), dois Guardiões e Sistema (aliados).
+- **Linha de Missão Ativa:** Interrogatório do comando do Bastião.
+- **Eventos Cruciais Ocorridos:** Eron estabelece sua autoridade no interrogatório; comandante demonstra preocupação com seus homens.
+- **Condições do Jogador:** 48/48 PV; 6.850 XP.
