@@ -8812,3 +8812,7 @@ day97_dragon_beer:
   expense_gp: 4
   event: "Dois barris entregues e abertos, um por dragão. Mensageiro ainda fora."
   last_saved_turn: 2332
+
+day97_outgoing_reply_received:
+  scene: "Anoitecer. Resposta do escrivão identifica Tomé Vilar, correio juramentado, que recebeu de Iria a terceira carta fechada. Mensageiro diz tê-lo visto na posta do portão sul. Autor desconhecido."
+  last_saved_turn: 2334
