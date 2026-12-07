@@ -542,3 +542,29 @@ Lídia ri pelo nariz. — Pra conhecer o povoado, segue a rua que sobe atrás da
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Jantar servido.
 
 Commit da sessão confirmado.
+
+## 58 · Jogador
+
+- ah bom mas ponte do luto é curioso, e monte verá isso?
+
+## 59 · Mestre
+
+Lídia repete o nome do monte devagar, separando as sílabas.
+
+## 60 · Mestre
+
+— **Veyra. Vêi-ra.** É aquele monte ali, ó. — Lídia aponta pela janela da cozinha. Acima dos salgueiros, o cume ainda pega um resto de sol, embora aqui embaixo já tenham acendido as lamparinas. — Salgueiral fica bem no pé dele.
+
+— Quanto à ponte, minha avó chamava de Passagem da Balsa — diz Ivo. — No tempo dela, uma cheia levou a balsa com sete pessoas. Só acharam dois corpos. As famílias dos outros cinco vinham pra margem esperar notícia. Quando fizeram a ponte, amarraram cinco tiras de pano preto no corrimão. A avó dizia que o nome pegou daí.
+
+Lídia passa o polegar pela aliança. — Até hoje, quando o rio leva alguém e a família fica sem ter onde velar, a gente amarra um pano ali. Ontem eu separei um pedaço do meu avental pro Ivo. Depois o Bento apareceu com aquele caixão, e eu guardei o pano de volta na gaveta.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cozinha do pedágio, Salgueiral, ao pé do **Monte Veyra**. Dia 1, pouco depois das 18h.
+- **NPCs presentes e relação** — Lídia e Ivo conversam com Eron à mesa.
+- **Linha de missão ativa** — Esclarecer o desaparecimento de Ivo e o enterro. Dalva é esperada no portão de cima amanhã às 6h.
+- **Eventos cruciais ocorridos** — Ivo contou a versão de sua avó sobre o nome da Ponte do Luto. Lídia confirmou que as famílias ainda atam panos de luto ao corrimão.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado, jantar servido.
+
+Commit da sessão confirmado.

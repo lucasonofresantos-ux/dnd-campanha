@@ -45,3 +45,5 @@ Lídia e Ivo oferecem jantar e cama gratuitamente esta noite. Devolver o recibo 
 18h: Eron conta a Lídia como Bento usou o gancho para identificar Ivo. Ela quer saber quem entregou a urna e pergunta o nome de Eron. Jantar servido; sem descanso iniciado.
 
 Pouco depois das 18h Eron se apresenta ao casal. Lídia situa a Ponte do Luto na aldeia de Salgueiral; rua atrás do pedágio sobe ao largo.
+
+À mesa, Lídia aponta o Monte Veyra. Ivo atribui à avó a história da balsa perdida na cheia e dos cinco panos de luto. Lídia atesta a continuidade do costume.
