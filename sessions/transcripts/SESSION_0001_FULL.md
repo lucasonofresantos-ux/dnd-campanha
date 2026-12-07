@@ -435,3 +435,29 @@ Bento passa o polegar pela borda dos canhotos até chegar ao 47. — No dia segu
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Recibo 47 de Lídia em mãos.
 
 Commit da sessão confirmado.
+
+## 46 · Jogador
+
+- e o caralho do esqueleto me fez isso com um gancho... Mas essa Dalva eu posso falar com ela amanhã? e com quem guarda você falou?
+
+## 47 · Mestre
+
+Vou conferir no registro quem Bento disse ter chamado.
+
+## 48 · Mestre
+
+— Pode falar com ela amanhã, sim. **Foi com a própria Dalva que eu falei.** Ela tava de guarda no portão de cima. Deixei o Ivo nesse banco, fui até lá e contei o que ele tinha visto no estaleiro. Eu e ela voltamos juntos. Quando entramos, o banco já tava vazio.
+
+Bento aponta pela janela, por cima dos óculos. — Tá vendo aquela escada de pedra ao lado da capela? Dá no portão de cima. Amanhã, pelo que tá na escala, a Dalva pega o posto **às seis da manhã**. Se chegar no primeiro toque do sino, pega ela rendendo o guarda da noite.
+
+O olhar dele desce até a faixa no teu braço. — Foi com o gancho que ele te abriu desse jeito? A Lídia botou aquele ferro na cova com as próprias mãos. Eu tava do lado dela. — Ele olha para a terra revolvida além da janela. — Agora eu queria saber se ainda tá lá.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério, dia 1, cerca de 17h44.
+- **NPCs presentes e relação** — Bento Faria presta depoimento a Eron.
+- **Linha de missão ativa** — Ouvir Dalva sobre o desaparecimento de Ivo. Segundo Bento, ela assume o portão de cima amanhã às **6h**.
+- **Eventos cruciais ocorridos** — Bento identificou Dalva como a guarda que chamou e afirmou ter presenciado Lídia colocar o gancho na cova.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Recibo 47 em mãos.
+
+Commit da sessão confirmado.

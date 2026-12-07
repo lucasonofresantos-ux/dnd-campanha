@@ -37,3 +37,5 @@ Lídia e Ivo oferecem jantar e cama gratuitamente esta noite. Devolver o recibo 
 17h42: canhoto e recibo 47 encaixam. Valores e nome conferem, sem menção ao estaleiro no canhoto. Intuição 11: hesitação de Bento percebida, causa incerta. Bento pergunta pela ponte.
 
 17h43: Bento diz ter chamado a guarda Dalva ao portão de cima e encontrado o banco vazio no regresso. Admite ter dito a Lídia que viu o rosto do morto embora tenha recebido a urna fechada com o gancho. Testemunho de Dalva pendente.
+
+17h44: Bento diz ter falado diretamente com Dalva, escalada para o portão de cima às 6h de amanhã. Afirma ter visto Lídia pôr o gancho na cova. Eron permanece na guarita.
