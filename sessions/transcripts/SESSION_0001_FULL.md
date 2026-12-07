@@ -594,3 +594,31 @@ Ivo dobra a rede e a pendura atrás da porta. Do teu lugar dá pra ver a cama do
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Descanso ainda não iniciado.
 
 Commit da sessão confirmado.
+
+## 64 · Jogador
+
+- vou comer e dormir e se puder, Me acorda as 5 se der tempo quero ver aquele caixão se tiver lá amanhã
+
+## 65 · Mestre
+
+— Às cinco, Eron. Pode deixar comigo — diz Ivo.
+
+## 66 · Mestre
+
+Tu comes a sopa com o pão e te recolhes ao quarto dos fundos. Ivo cumpre a palavra. Às **5h da manhã**, três batidas leves na porta te acordam. — Eron, tá na hora. Deixei a lamparina na mesa. Ainda tá escuro lá fora.
+
+**Descanso longo concluído.** Eron recupera **11 PV**, chegando a **12/12**, e recebe **Inspiração Heroica** pela característica humana *Engenhoso*. A faixa sob o braço está seca.
+
+Às **5h10**, a luz da lamparina alcança o salgueiro. **O caixão ainda está lá.** Durante a noite o rio baixou um palmo. Uma das pontas ficou apoiada no lodo e a tampa pende aberta sobre a água. Da margem, tu vês o selo de cera vermelha junto à alça, os três pregos impressos em leque. Agora que a água escoou de dentro, também dá pra ver algo que ontem estava submerso: um pedaço de pano azul preso sob uma das tábuas do fundo. A ponta exposta tem uma bainha costurada à mão.
+
+O caixão está ao alcance da tua mão a partir da raiz mais grossa. Faltam cerca de **cinquenta minutos** para Dalva assumir o posto.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Margem do rio, junto ao salgueiro próximo à Ponte do Luto. Dia 2, 5h10.
+- **NPCs presentes e relação** — Ivo acordou Eron às 5h, como combinado. Dalva é esperada no portão de cima às 6h.
+- **Linha de missão ativa** — Examinar o caixão que trouxe o esqueleto e ouvir Dalva.
+- **Eventos cruciais ocorridos** — O caixão continua preso. A baixa do rio expôs um retalho azul no fundo. O selo e o pano permanecem no lugar.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão confirmado.

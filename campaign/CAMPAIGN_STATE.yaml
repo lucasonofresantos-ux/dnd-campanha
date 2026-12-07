@@ -1,20 +1,20 @@
 campaign_id: SINO-DOS-AFOGADOS
 session: 1
-day: 1
-location: casa do pedágio na Ponte do Luto
+day: 2
+location: margem do rio perto da Ponte do Luto
 rules: SRD 5.2.1, DMG 2024, exceções pessoais iniciais do Eron
 level: 1
 xp: 75
-hp: 1
+hp: 12
 ac: 16
-position: porta da cozinha
+position: junto ao salgueiro
 combat: encerrado
 conditions: []
 skeleton: destruído
-scene: Lídia ouviu o relato e pergunta o nome de Eron; Ivo à mesa
+scene: caixão ao alcance com selo e retalho azul
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "18:00"
+time_approx: "05:10"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio
@@ -23,4 +23,5 @@ coffin: preso no salgueiro; cera vermelha com três pregos em leque
 settlement: Salgueiral
 local_geography: rua atrás do pedágio sobe ao largo de venda de enguia salgada
 bridge_custom: famílias atam panos ao corrimão quando o rio leva alguém cujo corpo não é recuperado
-wake_up_offer: Ivo aguarda resposta; descanso ainda não iniciado
+long_rest: concluído antes do despertar às 05h
+heroic_inspiration: true

@@ -166,3 +166,5 @@ Após resgate: de pé, 1/12 PV, 75/300 XP.
 17h40: recibo 47 em custódia temporária de Eron para devolver a Lídia.
 
 17h55: recibo 47 devolvido a Lídia. Custódia encerrada.
+
+Dia 2 às 5h: descanso longo concluído. PV 12/12, dado de vida 1d8 disponível, Inspiração Heroica disponível, XP 75/300.

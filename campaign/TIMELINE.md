@@ -49,3 +49,5 @@ Pouco depois das 18h Eron se apresenta ao casal. Lídia situa a Ponte do Luto na
 À mesa, Lídia aponta o Monte Veyra. Ivo atribui à avó a história da balsa perdida na cheia e dos cinco panos de luto. Lídia atesta a continuidade do costume.
 
 Eron adia a questão da cova. Lídia quer presenciar eventual abertura. Ivo prepara a cama e oferece despertar antes das seis; resposta pendente.
+
+Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descanso longo concluído, 12/12 PV, Inspiração Heroica. Às 5h10 Eron vê o caixão no salgueiro com selo e retalho azul; sem recolher itens.
