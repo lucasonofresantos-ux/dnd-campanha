@@ -12225,3 +12225,35 @@ Gruner solta uma risada. Aeltharion recolhe as asas junto ao corpo e acrescenta:
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2321] JOGADOR
+
+- Obrigado irmão
+
+Como pego o papel e vamos
+
+## MESTRE — comentário
+
+Nikka recolhe as tigelas enquanto Aeltharion segue para a saída do Veyra.
+
+## [2322] MESTRE
+
+Você termina o almoço e passa pelo Saber. O maço traz as cópias autenticadas dos documentos do Bastião e, por cima, o relatório complementar para Aldric. Na saída do Veyra, Aeltharion espera agachado para facilitar a subida. Assim que você se acomoda com os papéis, ele ganha o ar. Atrás de vocês, a entrada volta a se fechar na encosta.
+
+Depois de horas de voo, as sombras das muralhas de Valenfort já se estendem pelos campos. Um dragão de bronze levanta voo de um prado fora da cidade. Antes mesmo de emparelhar com vocês, Vaeltharion chama:
+
+— Irmão! Desçam aqui. O Aldric tá comigo.
+
+Aeltharion pousa perto dele. Aldric sai de uma tenda com as mangas arregaçadas e tinta nos dedos. Ao reconhecer você, larga a aba da tenda para que ela caia atrás dele.
+
+— Eron, que bom te ver. Consegui que a chancelaria abrisse os livros de entrada das remessas. O escritório do Merrow aparece lá. Agora querem saber o que ele recebia e quem mandava. — Ele olha para o maço que você trouxe. — Como foi no Bastião?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Prado junto às muralhas de Valenfort, dia 97, fim da tarde.
+- **NPCs Presentes e Relação:** Aeltharion e Vaeltharion, dragões aliados, e Aldric, lorde protetor e aliado.
+- **Linha de Missão Ativa:** Trocar notícias com Aldric e confrontar as provas do Bastião com os registros da capital.
+- **Eventos Cruciais Ocorridos:** Eron chegou a Valenfort com as cópias autenticadas e o relatório, ainda em sua posse. Aldric relata que teve acesso aos livros de entrada e encontrou menção ao escritório de Merrow.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
