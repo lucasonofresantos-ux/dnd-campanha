@@ -11969,3 +11969,33 @@ Ele espera. O mapa continua sem marcação. Na sala ao lado, Maerik Sorn ainda a
 - **Linha de Missão Ativa:** Apurar a relação entre o Armazém da Ponte Velha e o ponto sem nome na rota auxiliar.
 - **Eventos Cruciais Ocorridos:** Darek reconheceu o selo da coroa partida sobre três chamas. A marcação oferecida é aproximada. A ocupação do armazém continua desconhecida.
 - **Condições do Jogador:** Eron está com 48/48 PV, CA 17 e 6.850 XP, sem condições ativas.
+
+Transcrição salva no [commit e82f00c](https://github.com/lucasonofresantos-ux/dnd-campanha/commit/e82f00ca65d1843a6881d0105449d52c85495194).
+
+## [2303] JOGADOR
+
+Entrego o mapa a ele
+
+- Onde exatamente, pode marcar
+
+## MESTRE — comentário
+
+Vou registrar a marca de Darek na cópia do mapa.
+
+## [2304] MESTRE
+
+Darek vira o mapa para si e acompanha a rota auxiliar com a ponta do dedo. Ao chegar à travessia, pega o carvão e traça um oval em torno das duas cabeceiras da ponte. O ponto de parada sem nome que você encontrou nos documentos cai dentro do oval.
+
+— Aqui, Eron. Nas ordens que eu recebia, chamavam a parada de *Armazém da Ponte Velha*. — Ele escreve o nome na margem e puxa um risco até o oval. — Se eu puser uma cruz em cima de um prédio, vou estar inventando. Nunca fui lá.
+
+Darek devolve o mapa. Agora você tem o trecho indicado pelo comandante e a origem do nome. A margem do rio onde fica o armazém e quem o ocupa continuam em aberto.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, sala de interrogatórios. Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Darek Vhal, comandante prisioneiro, e dois Guardiões aliados. Maerik Sorn aguarda em outra sala.
+- **Linha de Missão Ativa:** Verificar o entreposto da Ponte Velha e sua ligação com a coroa partida sobre três chamas.
+- **Eventos Cruciais Ocorridos:** Darek marcou a travessia na cópia do mapa. A marca abrange o ponto de parada sem nome.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
