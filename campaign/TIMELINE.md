@@ -23,3 +23,5 @@ Rodada 4: dados do jogador 20, 15 e 5. Eron desperta com 1 PV, acerta 22 e causa
 Rodada 5: Atletismo 19 com ajuda de Lídia. Ivo resgatado e desamarrado. Lídia relata que não abriu o caixão, oferece pano a Eron. +25 XP pelo resgate. Fim de combate.
 
 Lídia enfaixa Eron sem recuperar PV. Depoimentos: casaco e gancho reconhecidos por Lídia, corpo transferido para barca no estaleiro segundo Ivo, denúncia feita a quem recebeu o dinheiro do enterro.
+
+Lídia exibe recibo de Bento Faria por 3 PP. Ivo conta que fez a denúncia na guarita e descreveu um homem que mancava. Recibo ainda com Lídia.

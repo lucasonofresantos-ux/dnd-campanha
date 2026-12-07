@@ -246,3 +246,30 @@ Ele para de esfregar o pulso.
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP.** Consciente, fora de combate, com o ferimento enfaixado.
 
 Commit da sessão confirmado.
+
+## 25 · Jogador
+
+- porra eu não sabia se matava o esquerdo ou te salvava kkkkkkkkkkk mas foi divertido porra tirando o desespero claro KKKKKKKKK quase morri KKKKKKKKK
+- mas quem recebeu o dinheiro pro funeral?
+
+## 26 · Mestre
+
+Vou registrar a conversa na ponte.
+
+## 27 · Mestre
+
+— **Bento Faria** — responde Lídia. — É ele quem recebe pros coveiros. Duas pratas pela cova, mais uma pra levar o caixão até lá. Paguei aqui mesmo. Tive de pedir que esperasse porque, com a mão tremendo, eu não conseguia pôr a chave na gaveta.
+
+Ivo solta uma risada curta e leva a mão às costelas. — Porra, ainda bem que tu deu conta dos dois. Eu já tava ficando sem dente pra segurar aquela corda. — Ele esfrega o queixo. — Falei com o Bento na guarita do cemitério. Ele perguntou se dava pra reconhecer os dois sujeitos da barca. Eu disse que um deles mancava. O Bento fechou o livro, puxou um banco pra mim e disse que ia chamar a guarda. Daí em diante eu tenho um buraco na memória.
+
+Lídia abre a gaveta do pedágio e põe um recibo sobre o balcão. O nome de Ivo e o valor de **três peças de prata** estão escritos por extenso. Embaixo se lê *Recebido por Bento Faria*. Ela mantém a ponta do dedo sobre a assinatura. — A guarita fica na entrada do cemitério, subindo pela margem de cá. Se tu quiser olhar o papel, olha. Foi a última coisa que ele me deu antes de eu enterrar meu marido.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Ponte do Luto, banca do pedágio, ao cair da tarde.
+- **NPCs presentes e relação** — Lídia mostra o recibo. Ivo relata sua última conversa com Bento.
+- **Linha de missão ativa** — Apurar o que houve entre a denúncia de Ivo e o enterro.
+- **Eventos cruciais ocorridos** — O recibo identifica Bento Faria como recebedor das três pratas. Ivo lembra que um dos homens da barca mancava.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Consciente, com o ferimento enfaixado.
+
+Commit da sessão confirmado.
