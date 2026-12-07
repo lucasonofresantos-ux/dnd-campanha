@@ -11800,3 +11800,41 @@ O Sistema conclui:
 - **Linha de missão ativa:** Identificar o Regente e desarticular o Projeto Herança.
 - **Eventos cruciais ocorridos:** Cruzamento documental concluído; confirmação de vínculos financeiros, registros médicos recuperados, relatório não remetido a Merrow e pista de rota auxiliar.
 - **Condições do jogador:** 48/48 PV; 6.850 XP; Orientação utilizada sem consumir espaço de magia.
+
+
+## [2292] JOGADOR — 2026-12-06
+
+- Por favor faça as cópias
+- Vou interrogar o comandante do bastião e o que comandava a parte arcana
+
+## [2293] MESTRE — 2026-12-06
+
+— Imediatamente, Guardião. Prepararei uma cópia autenticada de cada documento e um relatório complementar para Aldric, mantendo os originais sob custódia no Saber.
+
+O Sistema também separa os registros médicos dos dragões para consulta pelos responsáveis pelo tratamento.
+
+### Dun-Khazâr — A Lança
+
+Os dois responsáveis pelo Bastião são conduzidos a salas de interrogatório distintas, sem contato entre si.
+
+O primeiro é o comandante da guarnição, o homem que ordenou a rendição. Está desarmado, sem armadura e sentado diante de uma mesa de pedra. Dois Guardiões permanecem junto à porta.
+
+O responsável pelos procedimentos arcanos aguarda na outra sala, sob vigilância.
+
+— Guardião, ambos estão disponíveis. Os registros da guarnição, a correspondência e os livros experimentais podem ser consultados durante os interrogatórios.
+
+Ao ver-te entrar, o comandante ergue a cabeça.
+
+— Então era você quem comandava aquelas coisas... Quem diabos é você?
+
+Ele aguarda tua resposta.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, sala de interrogatórios — Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Comandante do Bastião (prisioneiro), dois Guardiões e Sistema (aliados). Responsável arcano em sala separada.
+- **Linha de Missão Ativa:** Interrogar os responsáveis pelo Bastião e identificar a cadeia de comando do Projeto Herança.
+- **Eventos Cruciais Ocorridos:** Cópias documentais preparadas para Aldric, originais preservados e interrogatórios organizados.
+- **Condições do Jogador:** 48/48 PV; 6.850 XP.
