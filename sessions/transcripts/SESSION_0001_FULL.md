@@ -328,3 +328,29 @@ Ela alisa o recibo no balcão e o vira com o número 47 para cima.
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado.
 
 Commit da sessão confirmado.
+
+## 34 · Jogador
+
+- e onde encontro vocês para trazer o papel de volta, e se não for pedir muito um lugar para voltar
+
+## 35 · Mestre
+
+Vou registrar o combinado com Lídia e Ivo.
+
+## 36 · Mestre
+
+— Traz o papel aqui pra casa — diz Lídia, apontando a casa de pedra na cabeceira da ponte. — Depois que eu fechar a banca, dá a volta pelo lado do rio e bate na porta da cozinha. De lá eu escuto. Pode chamar mesmo se a lamparina já estiver apagada.
+
+Ivo pousa a caneca. — E pode dormir aqui, homem. Tem uma cama estreita no quarto dos fundos. Só tem que tirar minha rede de pesca de cima. — Ele olha para Lídia. — Ainda tem daquela sopa?
+
+— Tem, e agora vai entrar mais um prato na mesa. — Ela dobra o recibo pelo vinco antigo e estende a folha na tua direção. — A cama é tua esta noite. Se esse braço começar a doer demais no caminho, volta. O papel pode esperar.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Ponte do Luto, junto à banca. Dia 1, cerca de 17h30.
+- **NPCs presentes e relação** — Lídia e Ivo te oferecem jantar e pouso em casa, sem cobrança.
+- **Linha de missão ativa** — Conferir o canhoto 47 na guarita, que costuma fechar às 18h.
+- **Eventos cruciais ocorridos** — A devolução ficou combinada na casa de pedra da ponte, pela porta da cozinha, do lado do rio. Lídia te estende o recibo.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado.
+
+Commit da sessão confirmado.
