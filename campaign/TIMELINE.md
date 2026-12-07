@@ -1816,3 +1816,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 97, meio-dia. Encerrado o interrogatório de Sorn, Eron almoça com Nikka e Gruner. Turnos 2315–2316.
 
 - Dia 97, meio-dia. Eron anuncia intenção de visitar Aldric; Gruner oferece chamar Aeltharion. Turnos 2317–2318.
+
+- Dia 97, meio-dia. A pedido de Eron, Gruner consulta Aeltharion, que aceita levá-lo a Valenfort. Encontro combinado na saída do Veyra. Turnos 2319–2320.
