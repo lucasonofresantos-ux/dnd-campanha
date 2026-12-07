@@ -19,3 +19,5 @@ Rodada 2: espada e gancho erram, sem dano. Início da rodada 3: a carroça come�
 Rodada 3: espada causa 9; gancho causa 6. Eron inconsciente, caído, 0/12 PV. Homem perde apoio e morde a corda. Rodada 4: teste contra a morte pendente.
 
 Rodada 4: dados do jogador 20, 15 e 5. Eron desperta com 1 PV, acerta 22 e causa 10 perfurantes. Esqueleto destruído, +50 XP. Resgate pendente.
+
+Rodada 5: Atletismo 19 com ajuda de Lídia. Ivo resgatado e desamarrado. Lídia relata que não abriu o caixão, oferece pano a Eron. +25 XP pelo resgate. Fim de combate.

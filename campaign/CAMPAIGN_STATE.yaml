@@ -4,17 +4,11 @@ day: 1
 location: Ponte do Luto, sopé do Veyra
 rules: SRD 5.2.1, DMG 2024, exceções pessoais iniciais do Eron
 level: 1
-xp: 50
+xp: 75
 hp: 1
 ac: 16
-initiative: {Eron: 26, Esqueleto: 7}
-round: 4
-turn: Eron
-position: entre escada e pilar, rosto acima da água
-pending: decisão sobre resgate
-action_used: ataque
-conditions: [caído]
-death_saves: {successes: 0, failures: 0}
+position: banca do pedágio sobre a ponte
+combat: encerrado
+conditions: []
 skeleton: destruído
-sword: em mãos
-scene: cobradora sustenta corda; homem preso pelos pulsos, segura corda com os dentes
+scene: Ivo consciente e livre; Lídia oferece um pano a Eron

@@ -160,3 +160,5 @@ Sessão 1, rodada 2: 4/12 PV após 8 de dano perfurante. XP 0/300.
 Rodada 4: 0/12 PV, inconsciente e caído, testes contra a morte 0/0, espada no degrau.
 
 Rodada 4: 1/12 PV, consciente, caído; retoma espada, derrota esqueleto, +50 XP, saldo 50/300.
+
+Após resgate: de pé, 1/12 PV, 75/300 XP.

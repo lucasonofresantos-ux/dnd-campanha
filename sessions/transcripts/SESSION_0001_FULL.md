@@ -176,3 +176,40 @@ O sino dá uma pancada curta. A corda esticou com o peso do homem. A cobradora f
 - **Condições do jogador** — **1/12 PV · CA 16 · 50/300 XP.** Consciente, ainda caído, com a espada curta em mãos. Ação de ataque usada na rodada 4.
 
 Commit da sessão e dos dados informados confirmado.
+
+## 19 · Jogador
+
+- aguenta
+Pode rolar para tirar o homem
+
+## 20 · Mestre
+
+Vou rolar o Atletismo de Eron com a ajuda da cobradora na corda.
+
+## 21 · Mestre
+
+**Atletismo com vantagem pela ajuda da cobradora** — `2d20kh1+3` → [16, 7]. Fica o 16, descarta o 7. **16 + 3 = 19. Tu consegues tirá-lo da água.**
+
+Tu firmas um pé no degrau e passas o braço livre por baixo da axila do homem. Quando a mulher puxa a corda, tu trazes o ombro dele para junto da escada. Ele cospe a corda, acha o primeiro degrau com o joelho e consegue fazer força contigo. Lá em cima, a cobradora o agarra pelo cinto. Entre os dois, vocês o puxam pela abertura e o deitam nas tábuas da ponte. Tu sobes logo atrás.
+
+Ele tosse até conseguir puxar uma boa lufada de ar. A mulher corta as amarras dos pulsos com a faca do pedágio. Só então ele consegue segurar a mão dela.
+
+— Lídia... — A voz sai rouca. — Quem tu enterrou?
+
+Ela aperta os dedos dele. Demora um pouco para responder.
+
+— Eu não abri o caixão, Ivo.
+
+Lídia levanta os olhos e vê o sangue pingando da tua manga nas tábuas. Pega o pano limpo que cobria o pão na banca e estende a mão para ti.
+
+— Deixa eu apertar isso aí?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Sobre a Ponte do Luto, junto à banca do pedágio.
+- **NPCs presentes e relação** — Ivo está consciente e livre das amarras. Lídia, esposa dele, te oferece ajuda.
+- **Linha de missão ativa** — Resgate concluído. A identidade de quem foi enterrado e a origem da chapa marcada continuam em aberto.
+- **Eventos cruciais ocorridos** — Eron e Lídia tiraram Ivo da correnteza. **+25 XP pelo resgate**, total de **75/300 XP**.
+- **Condições do jogador** — **1/12 PV · CA 16**. De pé, ferido, fora de combate.
+
+Commit da sessão e da rolagem confirmado.
