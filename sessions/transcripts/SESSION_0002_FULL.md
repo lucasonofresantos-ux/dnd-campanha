@@ -11700,3 +11700,30 @@ Gruner dá um gole em sua caneca.
 - **Linha de missão ativa:** Recuperação dos resgatados, investigação do Bastião e notícias de Valenfort.
 - **Eventos cruciais ocorridos:** Conversa familiar durante o café da manhã.
 - **Condições do jogador:** Ileso, 48/48 PV, 6.850 XP.
+
+
+## [2288] JOGADOR — 2026-12-06
+
+- Vou passar um pente fino nos documentos que pegamos ontem
+
+## [2289] MESTRE — 2026-12-06
+
+Gruner assente.
+
+— Boa ideia. Com sorte, aqueles livros nos dirão de onde vinham as ordens e para onde pretendiam levar as criaturas.
+
+Em Baraz-Khaz, o Sistema disponibiliza os documentos apreendidos no Bastião, mantendo-os separados das provas anteriores. Sobre a bancada estão os livros da guarnição e de contabilidade, as onze cartas operacionais, os registros experimentais do Projeto Herança, o mapa de abastecimento e o envelope ainda lacrado destinado a Cassian Merrow.
+
+— Guardião, posso disponibilizar também os arquivos do Solar de Freixo Negro e as apreensões de Voss para cruzamento das informações.
+
+**Teste de Investigação: 1d20 + 7.** Com Orientação, acrescentas 1d4. O exame compreende a correspondência, a contabilidade, os registros das criaturas, as rotas de abastecimento e a comparação com as provas anteriores.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Baraz-Khaz, o Saber — Dia 97, manhã.
+- **NPCs presentes e relação:** Sistema, aliado.
+- **Linha de missão ativa:** Investigação do Projeto Herança e identificação da rede de responsáveis.
+- **Eventos cruciais ocorridos:** Documentação do Bastião disponibilizada para análise minuciosa.
+- **Condições do jogador:** Ileso, 48/48 PV, 6.850 XP. Teste de Investigação pendente.
