@@ -1788,3 +1788,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia97 manhã. Eron escolhe Ladino3 Inquisitivo; nível total5 aplicado com XP6850/14000, PV48/48, proficiência+3, 5d8, CA17, Ataque Furtivo2d6, Mira Firme e características Inquisitivo XGE. Sem rolagem, gasto ou progresso temporal. Turnos2284–2285.
 
 - Dia97 manhã. Conversa familiar no refeitório após descanso. Turnos2286–2287.
+
+- Dia97 manhã. Eron vai ao Saber revisar provas do Bastião; Investigação+7 pendente. Turnos2288–2289.
