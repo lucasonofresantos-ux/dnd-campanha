@@ -25,3 +25,5 @@ Rodada 5: Atletismo 19 com ajuda de Lídia. Ivo resgatado e desamarrado. Lídia 
 Lídia enfaixa Eron sem recuperar PV. Depoimentos: casaco e gancho reconhecidos por Lídia, corpo transferido para barca no estaleiro segundo Ivo, denúncia feita a quem recebeu o dinheiro do enterro.
 
 Lídia exibe recibo de Bento Faria por 3 PP. Ivo conta que fez a denúncia na guarita e descreveu um homem que mancava. Recibo ainda com Lídia.
+
+Investigação 23 no recibo: parte do canhoto número 47, sulcos no verso com “47”, “estaleiro”, “volta vazia”. Lídia pagou por trajeto da capela à cova. Recibo sobre o balcão.

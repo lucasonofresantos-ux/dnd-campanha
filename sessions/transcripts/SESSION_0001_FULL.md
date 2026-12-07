@@ -273,3 +273,32 @@ Lídia abre a gaveta do pedágio e põe um recibo sobre o balcão. O nome de Ivo
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Consciente, com o ferimento enfaixado.
 
 Commit da sessão confirmado.
+
+## 28 · Jogador
+
+- Deixa eu ver isso
+Role investigação
+
+## 29 · Mestre
+
+Vou rolar Investigação para examinar o recibo de Bento.
+
+## 30 · Mestre
+
+**Investigação de Eron** — `1d20+6` → [17] + 6 = **23**.
+
+Lídia tira o dedo da assinatura e aproxima a lamparina. À primeira vista, a conta fecha. As duas pratas da cova e a do transporte somam as três que ela pagou. O detalhe está na margem esquerda. O papel foi arrancado de um canhoto, e o corte dividiu ao meio um número escrito antes de separar as duas partes. Na tua metade ainda dá pra ler **47**. Se o livro da guarita conserva o canhoto, dá pra conferir o lançamento até pelo encaixe do rasgo.
+
+Ao inclinar a folha contra a luz, tu percebes sulcos no verso. Alguém usou o recibo como apoio para escrever em outro papel. Só três trechos ficaram fundos o bastante para ler: **“47”**, **“estaleiro”** e **“volta vazia”**. O mesmo número nas duas anotações liga a cobrança do enterro a uma viagem ao estaleiro. O que voltou vazio e quem escreveu a segunda nota ainda são perguntas em aberto.
+
+Lídia acompanha teu dedo sobre os sulcos. — Estaleiro? Eu paguei a carroça da capela até a cova. Dá pra ver uma da outra do portão do cemitério. Pra que levar o caixão até o rio?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Banca do pedágio, Ponte do Luto, ao cair da tarde.
+- **NPCs presentes e relação** — Lídia e Ivo acompanham o exame do recibo.
+- **Linha de missão ativa** — Rastrear o lançamento 47 e esclarecer a viagem ao estaleiro.
+- **Eventos cruciais ocorridos** — Os sulcos ligam o número do funeral ao estaleiro e a uma volta vazia. O recibo continua no balcão, à vista de Lídia.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado.
+
+Commit da sessão e da rolagem confirmado.
