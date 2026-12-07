@@ -678,3 +678,29 @@ Tu agarras a alça do lado oposto ao lacre. A primeira puxada solta a cabeceira 
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.** Lamparina de Ivo junto à raiz.
 
 Commit da sessão e da rolagem confirmado.
+
+## 73 · Jogador
+
+Vou tentar de novo pode rolar
+
+## 74 · Mestre
+
+Vou rolar Atletismo novamente, agora com a cabeceira apoiada em terra firme.
+
+## 75 · Mestre
+
+**Atletismo de Eron** — `1d20+3` → [7] + 3 = **10**.
+
+Desta vez, aproveitando a cabeceira apoiada em terra firme, tu consegues girar o caixão até libertar a tampa da raiz. A dobradiça range, mas resiste. Com bastante esforço, tu arrastas a caixa pela margem até deixá-la em terreno seco, junto à parede da casa de Ivo.
+
+O selo de cera vermelha e o forro azul estão preservados. São **5h35**. Ainda tens vinte e cinco minutos até o encontro com Dalva.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Lateral da casa de Ivo, Ponte do Luto, dia 2, 5h35.
+- **NPCs presentes e relação** — Ivo e Lídia estão na casa. Encontro no portão de cima às 6h.
+- **Linha de missão ativa** — Identificar a origem do caixão e ouvir Dalva.
+- **Eventos cruciais ocorridos** — Caixão retirado do rio e colocado em terra firme, com as pistas preservadas.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.** Lamparina emprestada em posse de Eron.
+
+Commit da sessão e da rolagem confirmado.

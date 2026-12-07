@@ -55,3 +55,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 05h20: Investigação 15. Forro azul reaproveitado e lacre de cordão da tampa identificados; pistas no local. Ivo empresta lamparina até encontro no portão de cima às seis.
 
 05h25: Atletismo 8. Caixão ainda no salgueiro, cabeceira em terra e tampa presa sob raiz. Dobradiça acessível; pistas intactas.
+
+05h35: Atletismo 10, com cabeceira em terra firme. Caixão libertado e levado a terreno seco junto à parede da casa de Ivo, lacre e retalho intactos. Lamparina recolhida por Eron.
