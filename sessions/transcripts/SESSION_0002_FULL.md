@@ -12405,3 +12405,31 @@ Pouco depois, o ajudante calça os barris na relva para que não rolem e o cerve
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Despesa de 4 PO.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2333] JOGADOR
+
+- Beba temos muito oque fazer ainda
+
+## MESTRE — comentário
+
+Aldric ergue a caneca num brinde.
+
+## [2334] MESTRE
+
+— À saúde do Morvathrax e do Seryndor — diz Aldric. Vaeltharion bebe com ele. Aeltharion fica com um aro de espuma no focinho e passa a língua nele enquanto as primeiras lanternas se acendem junto ao portão.
+
+O mensageiro volta com uma tira de pergaminho dobrada. Aldric abre o bilhete e o estende sob a lamparina. O escrivão encontrou a referência exata da terceira carta. Na coluna de retirada consta **Tomé Vilar, correio juramentado de Valenfort**. Na margem, em letra menor, lê-se: *“Recebi fechado das mãos de Iria Dalen.”* Abaixo vem a marca do correio.
+
+— Então a Iria também entregava correspondência na volta — diz Aldric. — E esse Tomé pode nos dizer até onde levou a carta.
+
+O mensageiro tira o gorro. — Conheço o Tomé, senhor. Hoje ele faz o fechamento da posta do portão sul. Passei por lá na volta. Ainda estava conferindo os malotes.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Tenda de Aldric, arredores de Valenfort. Dia 97, ao anoitecer.
+- **NPCs Presentes e Relação:** Aldric, Vaeltharion e Aeltharion, aliados, e o mensageiro da chancelaria.
+- **Linha de Missão Ativa:** Rastrear o destino da terceira carta a partir do depoimento de Tomé Vilar.
+- **Eventos Cruciais Ocorridos:** A resposta do escrivão identifica Tomé como o correio que recebeu de Iria a carta lacrada. O mensageiro o viu há pouco na posta do portão sul. A autoria da carta continua em aberto.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
