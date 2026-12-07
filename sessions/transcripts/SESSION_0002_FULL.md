@@ -12055,3 +12055,31 @@ Ele passa o polegar sobre a mancha de tinta. Quando volta a falar, olha pra voc�
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2309] JOGADOR
+
+- Cara me dê um motivo para eu não te jogar aos dragões
+
+## MESTRE — comentário
+
+Vou registrar a resposta de Sorn no interrogatório.
+
+## [2310] MESTRE
+
+Maerik recolhe as mãos para o colo. A voz sai rouca.
+
+— Porque fui eu que rubriquei aqueles livros. Tem uma linha ali que diz “fraqueza observada”. Você acabou de ouvir o que ela custou ao prateado. Tem outras. Ponha o livro na minha frente e eu digo o que mandei fazer em cada uma. Depois peça aos meus assistentes que contem a versão deles, cada um na sua sala. Eles estavam lá.
+
+Ele engole em seco.
+
+— E, se o prateado quiser me fazer essa pergunta ele mesmo, eu respondo olhando pra ele. Tenho medo, Eron. Quero sair vivo daqui. Mas posso começar agora, e você pode conferir a primeira coisa que eu disser.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, segunda sala de interrogatórios. Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Maerik Sorn, prisioneiro, e um Guardião aliado.
+- **Linha de Missão Ativa:** Confrontar os registros do Projeto Herança com os depoimentos dos envolvidos.
+- **Eventos Cruciais Ocorridos:** Sorn ofereceu identificar as ordens que deu e apontou os assistentes como testemunhas. Eron ainda não respondeu à oferta.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
