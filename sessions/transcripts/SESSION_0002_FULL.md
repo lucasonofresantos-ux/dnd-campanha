@@ -12257,3 +12257,34 @@ Aeltharion pousa perto dele. Aldric sai de uma tenda com as mangas arregaçadas 
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2323] JOGADOR
+
+- Meu irmão está tudo certo? Tens comido bem?
+- Que bom, trouxe documentos cópias de depoimentos e no bastião nem viram oque aconteceu, resgatei dois dragões de lá
+
+## MESTRE — comentário
+
+Vaeltharion abaixa a cabeça até ficar à tua altura.
+
+## [2324] MESTRE
+
+— Tô bem, irmão. Comi hoje de manhã. O Aldric até se lembrou de mim quando trouxeram cerveja. Mandou uma caneca. Uma, Eron. — Vaeltharion solta um ronco divertido. — Bebi com a ponta da língua pra ele não achar que eu tinha derramado.
+
+Quando ouve que você tirou dois dragões do Bastião, ele sossega. Encosta o focinho de leve no teu ombro.
+
+— Dois… Que bom que tu foi lá, irmão. Como eles se chamam? Já conseguem comer sozinhos?
+
+Aldric segura a aba da tenda para que a conversa continue à vista de Vaeltharion. Lá dentro, sobre uma mesa de cavaletes, há um caderno aberto e uma lamparina recém-acesa.
+
+— Trouxe até os depoimentos? Posso dar uma olhada? Se alguém menciona uma remessa que também aparece no livro da capital, quero comparar as duas entradas contigo aqui. Tu conhece esses papéis melhor que eu.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Junto à tenda de Aldric, fora das muralhas de Valenfort. Dia 97, fim da tarde.
+- **NPCs Presentes e Relação:** Vaeltharion, teu irmão de consideração, Aeltharion e Aldric, aliados.
+- **Linha de Missão Ativa:** Confrontar as provas do Bastião com os registros de remessas da capital.
+- **Eventos Cruciais Ocorridos:** Vaeltharion disse estar bem e alimentado. Eron contou do resgate dos dois dragões e anunciou as cópias dos documentos e depoimentos. Aldric pediu para examiná-las.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
