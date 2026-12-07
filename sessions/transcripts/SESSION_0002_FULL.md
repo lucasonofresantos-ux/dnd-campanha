@@ -12351,3 +12351,31 @@ Aldric acompanha com o dedo os dois números iguais. — Agora eu sei o que pedi
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão e da rolagem sincronizado no GitHub.
+
+## [2329] JOGADOR
+
+- Agora temos que ver isso, e Aldric... Uma caneca de cerveja para um dragão?
+
+## MESTRE — comentário
+
+Vaeltharion enfia o focinho pela abertura da tenda ao ouvir a palavra “caneca”.
+
+## [2330] MESTRE
+
+Aldric olha para a própria caneca e depois para o focinho de Vaeltharion. — Em minha defesa, Eron, eu perguntei se ele bebia. Ele disse “só um pouco”.
+
+— E bebi só um pouco — responde Vaeltharion.
+
+Aldric ri e chama o ajudante do acampamento. — Vê se o cervejeiro ainda está na carroça. Compra um barril pros nossos dois hóspedes e pergunta a *eles* onde querem que tu ponha. — Enquanto o rapaz sai, Aldric copia a data e a referência da terceira carta num bilhete, assina e entrega a um mensageiro da chancelaria que faz a ronda do acampamento. — Ao escrivão de plantão. Quero a entrada correspondente no livro de saída, com o nome de quem retirou a carta e qualquer anotação na margem. Se o arquivo já fechou, me traz o horário em que abre.
+
+O mensageiro segue para o portão. Aeltharion, que até então acompanhava tudo deitado na relva, ergue a cabeça. — Esse barril também vai ter que passar pela chancelaria?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Tenda de Aldric, arredores de Valenfort. Dia 97, fim da tarde.
+- **NPCs Presentes e Relação:** Aldric, Vaeltharion e Aeltharion, aliados.
+- **Linha de Missão Ativa:** Aguardar a resposta da chancelaria sobre a saída da terceira carta.
+- **Eventos Cruciais Ocorridos:** Aldric enviou o pedido de consulta e mandou buscar um barril para os dois dragões. O mensageiro e o ajudante ainda estão fora.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
