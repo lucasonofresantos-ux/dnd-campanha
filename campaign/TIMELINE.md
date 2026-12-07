@@ -13,3 +13,5 @@ Dia 1: Ponte do Luto. Grade aberta, homem preso na água, esqueleto na corrente.
 Rodada 1: Eron chega ao homem pelo acesso da grade. Cobradora pronta para recebê-lo. Teste pendente.
 
 Resgate falha. Esqueleto acerta crítico, Eron 4/12 PV, início da rodada 2.
+
+Rodada 2: espada e gancho erram, sem dano. Início da rodada 3: a carroça começa a ceder, cobradora segura a corda.

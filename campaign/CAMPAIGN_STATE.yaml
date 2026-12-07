@@ -8,9 +8,11 @@ xp: 0
 hp: 4
 ac: 16
 initiative: {Eron: 26, Esqueleto: 7}
-round: 2
+round: 3
 turn: Eron
 position: último degrau da escada
 pending: decisão de Eron
 scene: homem sobre o eixo, esqueleto no degrau adjacente acima
 resources_spent: []
+equipment_in_hand: espada curta de Gruner; outra mão segura a escada
+cart: eixo inclinado, água na boca do homem

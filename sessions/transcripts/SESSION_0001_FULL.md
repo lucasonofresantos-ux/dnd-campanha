@@ -89,3 +89,33 @@ O barqueiro de ossos larga a corrente e cai na escada logo acima de ti. O gancho
 - **Condições do jogador** — **4/12 PV**, CA 16, 0/300 XP. Rodada 2, turno de Eron, antes do esqueleto.
 
 Commit da sessão e das rolagens confirmado.
+
+## 10 · Jogador
+
+- aguenta aí, já vou te tirar daí, deixa só eu cuida da porra desse esqueleto
+Me seguro com uma mão na escada e com a outra ataco o esqueleto pode rolar o ataque e o dano
+
+## 11 · Mestre
+
+Vou rolar o ataque com a espada curta de Gruner e aplicar o dano se acertar.
+
+## 12 · Mestre
+
+— Tô aqui — o homem consegue responder. A voz mal passa pelo barulho da água.
+
+Com uma mão firme no degrau, tu estocas de baixo para cima com a espada curta de Gruner. A ponta atravessa o casaco molhado e passa entre duas costelas. O esqueleto devolve o golpe. O gancho bate no ferro junto à tua mão e arranca uma lasca de ferrugem. Teus dedos continuam firmes.
+
+- **Espada curta de Eron** — `1d20+7` → [4] + 7 = **11**. Erro. Nenhum dano.
+- **Gancho do esqueleto** — `1d20+4` → [9] + 4 = **13** contra tua CA 16. Erro. Tu segues com **4/12 PV**.
+
+**Rodada 3, teu turno.** Atrás de ti, uma das rodas da carroça dá meia-volta com um rangido. O eixo se inclina e a água já bate na boca do homem. A cobradora segura a ponta da corda do sino junto à grade. O esqueleto continua um degrau acima de ti, ao alcance da espada.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Último degrau da escada sob a Ponte do Luto.
+- **NPCs presentes e relação** — A cobradora tenta ajudar. O marido ainda se apoia na carroça. O esqueleto bloqueia a subida.
+- **Linha de missão ativa** — Enfrentar o esqueleto e tirar o homem da correnteza.
+- **Eventos cruciais ocorridos** — Os dois ataques erraram. A carroça começou a ceder.
+- **Condições do jogador** — **4/12 PV · CA 16 · 0/300 XP.** Espada curta em uma mão, a outra na escada.
+
+Commit da sessão e das rolagens confirmado.
