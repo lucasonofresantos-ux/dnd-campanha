@@ -1408,3 +1408,6 @@ date,campaign_id,stage,attempt,expression,six_rolls_faces_in_order,six_attribute
 2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_battle_39_turn2239,1,1d6,"2","Python real hash d35af70119bf684ea055619bb10678a1c4b03bbb; Ausentes na conferência",2,true
 
 2026-12-05,ERON-RIVER-ASTERION-001,day96_bastion_search_turn2241,1,1d20+6,20,"Face natural informada pelo jogador; sucesso CD reservada; varredura e busca de provas",26,true
+
+2026-12-06,ERON-RIVER-ASTERION-001,day97_bastion_documents_investigation_turn2291,1,1d20+7,17,"Python /tmp/eron2291/dice_roller.py; hash d35af70119bf684ea055619bb10678a1c4b03bbb; índice0; subtotal24; Orientação1; total25 sucesso",24,true
+2026-12-06,ERON-RIVER-ASTERION-001,day97_bastion_documents_guidance_turn2291,1,1d4,1,"Python /tmp/eron2291/dice_roller.py; índice0; total combinado25 sucesso",1,true
