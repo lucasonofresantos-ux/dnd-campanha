@@ -1792,3 +1792,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia97 manhã. Eron vai ao Saber revisar provas do Bastião; Investigação+7 pendente. Turnos2288–2289.
 
 - Dia97 manhã avançada. Investigação25 com Orientação, duas horas cruzando arquivos do Bastião/Solar/Voss; envelope Merrow aberto preservando sinete, relatório não remetido aponta entrega Dia99 em Valenfort; rota auxiliar e ponto sem nome; registros de tratamento recuperados. Turnos2290–2291.
+
+- Dia97 manhã avançada. Cópias e relatório complementar preparados para Aldric, originais preservados. Eron vai à Lança; comandante e responsável arcano separados para interrogatórios. Turnos2292–2293.
