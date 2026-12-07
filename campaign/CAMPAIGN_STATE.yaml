@@ -8751,3 +8751,8 @@ day97_darek_map_mark:
   location: "Dun-Khazâr, manhã avançada"
   event: "Darek marca na cópia ambas as cabeceiras; ponto sem nome dentro do oval. Prédio, margem e ocupação desconhecidos."
   last_saved_turn: 2304
+
+day97_sorn_interview:
+  scene: "Dun-Khazâr, segunda sala, manhã avançada. Um Guardião com Eron; outro guarda Darek separadamente."
+  testimony: "Maerik Sorn declara que dirigia o laboratório e pergunta se o dragão prateado conseguiu ficar de pé."
+  last_saved_turn: 2306
