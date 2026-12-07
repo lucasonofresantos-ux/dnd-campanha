@@ -832,3 +832,5 @@
 - [2294–2295] Dia97 manhã avançada. Abertura do interrogatório do comandante. SESSION_0002_FULL.md.
 
 - [2296–2297] Dia97 manhã avançada. Depoimento do comandante Darek Vhal; nomes de Sorn, Talven e Dorn e pistas de caçadores. SESSION_0002_FULL.md.
+
+- [2298–2300] Dia97 manhã avançada. Intuição25; Darek reconhece símbolo e menciona entreposto Ponte Velha. SESSION_0002_FULL.md.
