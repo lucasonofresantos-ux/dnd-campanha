@@ -8746,3 +8746,8 @@ day97_commander_crown_question:
   scene: "Dun-Khazâr, Dia97 manhã avançada"
   activity: "Intuição19+6=25 sucesso via Python; Darek parece sincero sobre equipes mas cauteloso sobre Merrow e limita responsabilidade, tenso perante símbolo. Declara conhecer coroa partida sobre três chamas nas ordens; aponta Armazém da Ponte Velha na rota auxiliar e propriedade de reuniões Valenfort. Não esteve no armazém, posição aproximada oferecida mas ainda não marcada e ocupação desconhecida; possível correspondência ponto sem nome, não verificada. Sem XP ou gasto."
   last_saved_turn: 2300
+
+day97_darek_map_mark:
+  location: "Dun-Khazâr, manhã avançada"
+  event: "Darek marca na cópia ambas as cabeceiras; ponto sem nome dentro do oval. Prédio, margem e ocupação desconhecidos."
+  last_saved_turn: 2304
