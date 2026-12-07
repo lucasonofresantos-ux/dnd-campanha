@@ -8790,3 +8790,7 @@ day97_valenfort_arrival:
   scene: "Fim da tarde, prado fora de Valenfort. Eron chegou com Aeltharion e reencontrou Vaeltharion e Aldric."
   evidence: "Cópias e relatório em posse de Eron. Aldric relata acesso a livros de entrada com menção ao escritório de Merrow."
   last_saved_turn: 2322
+
+day97_valenfort_rescue_news:
+  scene: "Vaeltharion diz estar bem e ter comido. Eron anuncia resgate de dois dragões e cópias dos depoimentos e documentos. Aldric pede para examiná-las; posse continua com Eron."
+  last_saved_turn: 2324
