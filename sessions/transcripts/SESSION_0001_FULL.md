@@ -213,3 +213,36 @@ Lídia levanta os olhos e vê o sangue pingando da tua manga nas tábuas. Pega o
 - **Condições do jogador** — **1/12 PV · CA 16**. De pé, ferido, fora de combate.
 
 Commit da sessão e da rolagem confirmado.
+
+## 22 · Jogador
+
+(a única coisa que peço que mantenha os elementais de pedra e água, a dríade o ente e um dragão que eu encontrei no vale, claro com outros nomes e personalidade próprias e condizentes cm a raça e que estes sejam aliados de alguma forma, de resto você é o mestre decide e não precisa aceitar dicas ou oque e fala siga a campanha sem facilitar em nada, conforme você achar melhor, eu sou o jogador e você o mestre)
+- por favor e que caralho de esqueleto era esse e alguém me explica onde eu tô e oque que aconteceu?
+
+## 23 · Mestre
+
+Vou registrar os aliados do vale com novos nomes e personalidades. Na ponte, Lídia e Ivo vão te contar o que cada um viu.
+
+## 24 · Mestre
+
+Lídia dobra o pano, aperta contra o ferimento sob teu braço e o prende com uma tira do avental.
+
+— Tu tá na Ponte do Luto, no pé do Monte Veyra. Aquela casa de pedra na margem é o pedágio. Eu moro ali faz dezoito anos e nunca vi um morto subir pela corrente. O que eu conheço é aquele casaco. Fui eu que costurei o bolso por dentro, pro Ivo parar de perder moeda quando se debruçava na amurada. Ontem me entregaram um caixão fechado, com o gancho dele em cima. Eu mesma pus o gancho na cova.
+
+— Então alguém voltou lá depois de ti — diz Ivo. Ele está sentado nas tábuas, esfregando a marca funda da corda num dos pulsos. — Eu tava no estaleiro, rio acima. Vi dois sujeitos abrirem uma urna que vinha do cemitério. Tiraram um corpo de dentro, passaram pro fundo de uma barca e levaram a urna vazia de volta pra carroça. Fui contar o que vi. Depois disso só lembro de acordar com água na boca e ouvir o sino quando puxei a corda.
+
+Lídia olha para o marido. — Contar **pra quem**, Ivo?
+
+Ele para de esfregar o pulso.
+
+— Pro homem que recebeu teu dinheiro pelo meu enterro.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Ponte do Luto, junto à casa de pedágio, no sopé do Monte Veyra. Dia 1, ao cair da tarde.
+- **NPCs presentes e relação** — Lídia fez o curativo. Ivo, a quem tu salvaste, contou o que viu no estaleiro.
+- **Linha de missão ativa** — Esclarecer o desvio de corpos e a ligação com o enterro de Ivo. A origem da chapa com a marca de Gruner segue em aberto.
+- **Eventos cruciais ocorridos** — Lídia reconheceu o casaco e o gancho do marido. A identidade do esqueleto e a causa da animação continuam desconhecidas.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP.** Consciente, fora de combate, com o ferimento enfaixado.
+
+Commit da sessão confirmado.
