@@ -12288,3 +12288,36 @@ Aldric segura a aba da tenda para que a conversa continue à vista de Vaelthario
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2325] JOGADOR
+
+- (os nomes são), estão bem fracos ainda
+- Deixa eu ver esses documentos
+
+Investigação 17
+
+## MESTRE — comentário
+
+Aldric gira o caderno para a luz da lamparina.
+
+## [2326] MESTRE
+
+— Morvathrax e Seryndor — repete Vaeltharion, devagar. — Quando eu voltar ao Vale, vou perguntar se querem companhia. Dá pra ficar perto sem obrigar ninguém a conversar.
+
+**Investigação — 1d20 + 7 → [17 informado por você] + 7 = 24.**
+
+Aldric te mostra as páginas que copiou na chancelaria. Duas entradas, em datas diferentes, descrevem o recebimento de um *maço de correspondência lacrada* pelo escritório de Cassian Merrow. Ao comparar os números na margem com as cartas do Bastião, você reconhece duas das três referências que já encontrou nos livros de pagamentos de Voss. Agora existe um registro na própria capital ligando o escritório a essas duas remessas. Nas duas, a pessoa que assinou o recebimento escreveu o nome por extenso: **Iria Dalen, escrivã do escritório**.
+
+— Eu tinha passado direto pela assinatura — admite Aldric. — Tava procurando o nome do Merrow. Essa mulher recebeu os dois maços em mãos. Pode saber a quem entregou depois.
+
+A última página que Aldric copiou termina no dia 96. A instrução para entregar o próximo relatório **no dia 99**, daqui a dois dias, continua no documento que você trouxe do Bastião. No caderno aberto sobre a mesa, Iria assinou apenas pelos invólucros lacrados. O conteúdo deles continua em aberto.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Tenda de Aldric, nos arredores de Valenfort. Dia 97, fim da tarde.
+- **NPCs Presentes e Relação:** Aldric, aliado na investigação, e os dragões aliados Vaeltharion e Aeltharion junto à tenda.
+- **Linha de Missão Ativa:** Rastrear a correspondência recebida pelo escritório de Merrow antes da entrega prevista para o dia 99.
+- **Eventos Cruciais Ocorridos:** Duas referências coincidem nas cartas do Bastião, nas contas de Voss e nos registros de Valenfort. Iria Dalen assinou os dois recebimentos.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão e da rolagem sincronizado no GitHub.
