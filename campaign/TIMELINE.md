@@ -1804,3 +1804,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 97, manhã avançada. Darek marca a travessia da Ponte Velha na cópia do mapa. Turnos 2303–2304.
 
 - Dia 97, manhã avançada. Eron passa ao interrogatório separado de Maerik Sorn. Turnos 2305–2306.
+
+- Dia 97, manhã avançada. Sorn admite ter ordenado a continuação do procedimento e cita a anotação sobre fraqueza. Turnos 2307–2308.
