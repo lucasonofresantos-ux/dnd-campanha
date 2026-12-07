@@ -8803,3 +8803,7 @@ day97_third_letter_reply:
   evidence: "Terceira carta responde ao segundo expediente e pede informação sobre capacidade do prateado de ficar de pé. Rubrica não identificada. Livro de saída sugerido, ainda não consultado."
   investigation: "18 informado +7 =25"
   last_saved_turn: 2328
+
+day97_outgoing_ledger_request:
+  event: "Aldric solicita à chancelaria a entrada do livro de saída da terceira carta e manda ajudante comprar barril para os dois dragões. Respostas pendentes."
+  last_saved_turn: 2330
