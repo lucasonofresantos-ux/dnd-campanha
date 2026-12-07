@@ -11999,3 +11999,31 @@ Darek devolve o mapa. Agora você tem o trecho indicado pelo comandante e a orig
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2305] JOGADOR
+
+- Bom muito bom...
+
+Vou interrogar o outro
+
+## MESTRE — comentário
+
+Vou conferir o que Eron já sabe sobre Maerik Sorn.
+
+## [2306] MESTRE
+
+Um Guardião fica com Darek. O outro te acompanha até a sala ao lado. Quando a porta se abre, o prisioneiro tira os cotovelos da mesa e se endireita no banco. Tem uma mancha de tinta na lateral do dedo médio.
+
+— Maerik Sorn. Eu dirigia o laboratório do Bastião. — Ele olha para o Guardião, depois para você. — O dragão prateado… ele conseguiu ficar de pé?
+
+Maerik espera tua resposta.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, segunda sala de interrogatórios. Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Maerik Sorn, prisioneiro, e um Guardião aliado. Darek permanece sob guarda na outra sala.
+- **Linha de Missão Ativa:** Apurar o que foi feito aos dragões no Projeto Herança e quem dava as ordens ao laboratório.
+- **Eventos Cruciais Ocorridos:** Maerik declarou que dirigia o laboratório e perguntou pelo dragão prateado.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
