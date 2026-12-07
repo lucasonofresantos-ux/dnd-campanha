@@ -64,7 +64,7 @@ character:
     armor_training: ["light", "medium", "shields"]
     tinkers_tools_proficient: true
   money:
-    gold: 136
+    gold: 132
     silver: 4
     copper: 2
   inventory_reference: character/ERON_RIVER_LEVEL_01.md
@@ -8807,3 +8807,8 @@ day97_third_letter_reply:
 day97_outgoing_ledger_request:
   event: "Aldric solicita à chancelaria a entrada do livro de saída da terceira carta e manda ajudante comprar barril para os dois dragões. Respostas pendentes."
   last_saved_turn: 2330
+
+day97_dragon_beer:
+  expense_gp: 4
+  event: "Dois barris entregues e abertos, um por dragão. Mensageiro ainda fora."
+  last_saved_turn: 2332
