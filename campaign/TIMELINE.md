@@ -1828,3 +1828,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 97, fim da tarde. Comparação da terceira carta identifica resposta ao segundo expediente e cobrança sobre o prateado. Turnos 2327–2328.
 
 - Dia 97, fim da tarde. Pedido de consulta enviado à chancelaria e barril solicitado para os dragões. Turnos 2329–2330.
+
+- Dia 97, fim da tarde. Eron paga 4 PO pelos dois barris entregues junto à tenda. Turnos 2331–2332.
