@@ -808,3 +808,31 @@ Ivo franze a testa, tentando lembrar.
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão confirmado.
+
+## 85 · Jogador
+
+- ivo agora é contigo, e quem está enterrado na sua cova e quem trouxe a urna
+
+## 86 · Mestre
+
+Ivo respira fundo e tenta reconstruir o que aconteceu antes de perder a consciência.
+
+## 87 · Mestre
+
+— Antes do Bento, só falei com o Nuno, um calafate do estaleiro. Perguntei se estavam reformando alguma barca funerária. Ele me mandou falar com o coveiro. Mas aqueles dois homens me viram quando saí de lá. — Ivo passa a mão pelos pulsos marcados. — Quanto à minha cova, Eron, eu queria saber tanto quanto tu quem tá lá dentro.
+
+Dalva consulta o livro de ocorrências e encontra a anotação do enterro. — A urna foi entregue pelo ajudante da coveira, um sujeito chamado **Mateus**. Reconheço a assinatura. A responsável pelo cemitério é **Sena**.
+
+Ela fecha o livro e se levanta.
+
+— Vou mandar chamar a Sena. Quanto à abertura da sepultura, quero a Lídia presente e testemunhas. Primeiro, vamos examinar o caixão que você tirou do rio. Se alguém violou essa cova, quero saber antes que escavem de novo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Portão superior do cemitério de Salgueiral, dia 2, 6h10.
+- **NPCs presentes e relação** — Ivo, aliado. Dalva, guarda investigadora. Nuno, Mateus e Sena foram identificados nos depoimentos.
+- **Linha de missão ativa** — Investigar a procedência do caixão e a sepultura atribuída a Ivo.
+- **Eventos cruciais ocorridos** — Mateus consta como responsável pela entrega da urna. Sena responde pelo cemitério. Ivo mencionou Nuno, calafate do estaleiro.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.** Lamparina ainda emprestada.
+
+Commit da sessão confirmado.

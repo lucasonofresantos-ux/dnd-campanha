@@ -63,3 +63,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 06h02: Ivo relata resgate e ataque a Dalva. Ela pede ao guarda Afonso que mantenha o portão e convida os dois a prestar depoimentos na sala lateral.
 
 06h05: Eron relata detalhes do esqueleto e recuperação do caixão. Ivo confirma que estava no eixo da carroça. Dalva confirma ter acompanhado Bento à guarita e relata denúncia de violação de sepultura três dias antes; pergunta se outros conheciam o relato de Ivo.
+
+06h10: Ivo diz ter perguntado a Nuno, calafate, sobre barca funerária; afirma que dois homens o viram sair. Dalva identifica Mateus como entregador da urna e Sena como responsável pelo cemitério. Pretende chamar Sena, exigir testemunhas para abrir a cova e examinar previamente o caixão.
