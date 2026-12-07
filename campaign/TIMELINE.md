@@ -1826,3 +1826,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia 97, fim da tarde. Eron informa os nomes dos dragões e cruza dois recibos de Iria Dalen em Valenfort com referências do Bastião e de Voss. Turnos 2325–2326.
 
 - Dia 97, fim da tarde. Comparação da terceira carta identifica resposta ao segundo expediente e cobrança sobre o prateado. Turnos 2327–2328.
+
+- Dia 97, fim da tarde. Pedido de consulta enviado à chancelaria e barril solicitado para os dragões. Turnos 2329–2330.
