@@ -27,3 +27,5 @@ Lídia enfaixa Eron sem recuperar PV. Depoimentos: casaco e gancho reconhecidos 
 Lídia exibe recibo de Bento Faria por 3 PP. Ivo conta que fez a denúncia na guarita e descreveu um homem que mancava. Recibo ainda com Lídia.
 
 Investigação 23 no recibo: parte do canhoto número 47, sulcos no verso com “47”, “estaleiro”, “volta vazia”. Lídia pagou por trajeto da capela à cova. Recibo sobre o balcão.
+
+Dia 1, cerca de 17h30. Lídia informa caminhada de dez minutos até a guarita, fechamento costumeiro às 18h. Oferece empréstimo do recibo; Eron ainda não o retirou.

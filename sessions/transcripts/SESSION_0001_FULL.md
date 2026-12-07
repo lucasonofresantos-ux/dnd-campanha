@@ -302,3 +302,29 @@ Lídia acompanha teu dedo sobre os sulcos. — Estaleiro? Eu paguei a carroça d
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado.
 
 Commit da sessão e da rolagem confirmado.
+
+## 31 · Jogador
+
+- boa pergunta, que horas que é ainda pegamos a guarita aberta?
+
+## 32 · Mestre
+
+Vou conferir o horário da cena na Ponte do Luto.
+
+## 33 · Mestre
+
+— **Dá tempo, sim. Deve ser umas cinco e meia** — diz Lídia. — O Bento costuma fechar a guarita às seis, quando toca o sino da capela. Pela margem de cá, são uns dez minutos a pé. Mesmo indo devagar com esse braço, tu chega antes do toque.
+
+Ela alisa o recibo no balcão e o vira com o número 47 para cima.
+
+— Se tu for, pode levar o papel pra comparar com o canhoto. Só te peço que traga de volta. Eu vou ficar com o Ivo. — Ao lado dela, ele ainda segura a caneca com as duas mãos para conseguir beber.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Banca do pedágio, Ponte do Luto. Dia 1, cerca de **17h30**.
+- **NPCs presentes e relação** — Lídia oferece o recibo emprestado. Ivo se recupera junto dela.
+- **Linha de missão ativa** — Conferir o lançamento 47 na guarita do cemitério.
+- **Eventos cruciais ocorridos** — Segundo Lídia, a guarita costuma fechar às **18h** e fica a **10 minutos a pé** pela mesma margem. O recibo está no balcão.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado.
+
+Commit da sessão confirmado.
