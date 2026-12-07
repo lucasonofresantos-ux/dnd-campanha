@@ -8798,3 +8798,8 @@ day97_valenfort_rescue_news:
 day97_valenfort_dispatch_match:
   findings: "Investigação 17+7=24. Duas referências do Bastião e das contas Voss coincidem com entradas de correspondência lacrada do escritório Merrow assinadas por Iria Dalen, escrivã desse escritório, distinta da guarda de Três Fontes. Cópia de Aldric até dia 96. Conteúdo dos maços desconhecido."
   last_saved_turn: 2326
+
+day97_third_letter_reply:
+  evidence: "Terceira carta responde ao segundo expediente e pede informação sobre capacidade do prateado de ficar de pé. Rubrica não identificada. Livro de saída sugerido, ainda não consultado."
+  investigation: "18 informado +7 =25"
+  last_saved_turn: 2328
