@@ -11863,3 +11863,44 @@ Ele endireita-se na cadeira, contendo a irritação.
 - **Linha de Missão Ativa:** Interrogatório do comando do Bastião.
 - **Eventos Cruciais Ocorridos:** Eron estabelece sua autoridade no interrogatório; comandante demonstra preocupação com seus homens.
 - **Condições do Jogador:** 48/48 PV; 6.850 XP.
+
+
+## [2296] JOGADOR — 2026-12-06
+
+- Quero nomes, e que faziam no bastião, e se tem mais grupos caçando
+
+## [2297] MESTRE — 2026-12-06
+
+O homem apoia os antebraços sobre a mesa.
+
+— Darek Vhal, comandante militar do Bastião. O responsável pelo laboratório era Maerik Sorn. Eu cuidava da segurança, da guarnição, dos transportes e da entrega dos prisioneiros. Sorn recebia instruções de Elyndra Voss. As ordens administrativas chegavam por Cassian Merrow.
+
+Ele faz uma pausa.
+
+— O Bastião servia para receber os dragões capturados, mantê-los em contenção e extrair aquilo que os arcanistas chamavam de essência. Também recebíamos prisioneiros humanoides para os experimentos.
+
+Quando perguntas pelas outras equipes, ele prossegue:
+
+| Equipe | Comandante | Última informação de Darek |
+|---|---|---|
+| Montanhas do Norte | Rask Talven | Entregou o dragão prateado ao Bastião e deixou a fortificação. |
+| Floresta do Sudeste | Varek Dorn | Procurava um dragão verde. Ainda não havia comunicado uma captura. |
+| Ravinas Ocidentais | — | Expedição anterior; Darek não recebeu confirmação de novas operações. |
+
+— Talven e Dorn tinham autorização para trabalhar longe do Bastião. Não precisavam regressar depois de cada expedição. O último relatório da equipe do Sudeste chegou dois dias antes de seu ataque. Posso indicar no mapa a região onde pretendiam procurar o dragão.
+
+Ele olha para os documentos sobre a mesa.
+
+— Não posso garantir onde estão agora. Quanto a outros grupos, esses são os que utilizavam nossa fortificação. Se Merrow mantinha operações em outros lugares, não me comunicava.
+
+**As declarações ainda precisam ser confrontadas com os registros e o depoimento de Sorn.**
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, sala de interrogatórios — Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Darek Vhal (comandante prisioneiro), dois Guardiões e Sistema (aliados); Maerik Sorn aguarda separadamente.
+- **Linha de Missão Ativa:** Identificar os caçadores de dragões e a cadeia de comando do Projeto Herança.
+- **Eventos Cruciais Ocorridos:** Darek identifica responsáveis militares e arcanos, relata a entrega do dragão prateado e a última atividade conhecida da equipe do Sudeste.
+- **Condições do Jogador:** 48/48 PV; 6.850 XP.
