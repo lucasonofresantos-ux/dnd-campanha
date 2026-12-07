@@ -409,3 +409,29 @@ Bento te dá tempo de ler. Quando afasta o talão, os olhos dele param no nome d
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Recibo de Lídia em mãos.
 
 Commit da sessão e da rolagem confirmado.
+
+## 43 · Jogador
+
+- um homem se afogando e um esqueleto tentando me matar... Só uma segunda normal, aliás o que estava quase se afogando disse que a última lembrança dele era nesse banco sentado
+
+## 44 · Mestre
+
+Vou conferir o depoimento de Ivo antes de seguir com a resposta de Bento.
+
+## 45 · Mestre
+
+— O Ivo tá vivo? — Bento empurra os óculos de volta pro nariz. Olha pela janela na direção da ponte, mas o muro da capela corta a vista. — E eu ontem contando três pratas na frente da mulher dele. Porra.
+
+Ele puxa o banco para a luz. — Foi aqui, sim. Ele veio me falar de dois homens tirando um corpo de uma urna. Eu disse que ia chamar a guarda e deixei ele sentado. A Dalva tava de serviço no portão de cima. Quando voltei com ela, o banco tava vazio. Achei que ele tinha ido pra casa. A Dalva pode te dizer quanto tempo eu fiquei fora.
+
+Bento passa o polegar pela borda dos canhotos até chegar ao 47. — No dia seguinte trouxeram a urna fechada, com o gancho dele junto. Eu conhecia aquele gancho. Fui eu que disse pra Lídia que era o marido dela ali dentro. — Ele baixa a mão. — Ela me perguntou se eu tinha visto o rosto dele. Eu disse que tinha. Agora vou ter que olhar aquela mulher na cara de novo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério, dia 1, cerca de 17h43.
+- **NPCs presentes e relação** — Bento Faria conversa com Eron. Dalva foi citada como a guarda que teria voltado com ele à guarita.
+- **Linha de missão ativa** — Apurar o desaparecimento de Ivo e a identidade de quem foi enterrado.
+- **Eventos cruciais ocorridos** — Bento admite ter dito a Lídia que viu o rosto do morto, embora tenha recebido a urna fechada. O relato de Dalva ainda precisa ser ouvido.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Recibo 47 de Lídia em mãos.
+
+Commit da sessão confirmado.

@@ -35,3 +35,5 @@ Lídia e Ivo oferecem jantar e cama gratuitamente esta noite. Devolver o recibo 
 17h40: Eron leva o recibo 47 emprestado à guarita aberta. Bento se apresenta; talão no balcão, comparação pendente.
 
 17h42: canhoto e recibo 47 encaixam. Valores e nome conferem, sem menção ao estaleiro no canhoto. Intuição 11: hesitação de Bento percebida, causa incerta. Bento pergunta pela ponte.
+
+17h43: Bento diz ter chamado a guarda Dalva ao portão de cima e encontrado o banco vazio no regresso. Admite ter dito a Lídia que viu o rosto do morto embora tenha recebido a urna fechada com o gancho. Testemunho de Dalva pendente.
