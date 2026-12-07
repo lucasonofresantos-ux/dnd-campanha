@@ -461,3 +461,32 @@ O olhar dele desce até a faixa no teu braço. — Foi com o gancho que ele te a
 - **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Recibo 47 em mãos.
 
 Commit da sessão confirmado.
+
+## 49 · Jogador
+
+- hoje não vou ver isso, agora vou lá devolver este papel, boa noite
+Role percepção
+
+## 50 · Mestre
+
+Vou rolar a Percepção de Eron no caminho de volta à ponte.
+
+## 51 · Mestre
+
+— Boa noite, moço. E obrigado por ter tirado o Ivo de lá — diz Bento.
+
+**Percepção** — `1d20+7` → [19] + 7 = **26**. Na volta, pouco antes da ponte, tu ouves madeira bater duas vezes contra a pedra, abaixo do barranco. É o caixão de pinho de onde saiu o esqueleto. A correnteza o deixou preso entre as raízes de um salgueiro. A tampa pende de uma única dobradiça. Quando a água levanta a ponta do caixão, dá pra ver, junto à alça, **restos de cera vermelha com a impressão de três pregos em leque**. Da estrada, tu consegues distinguir o desenho sem descer até a água.
+
+Pouco antes das seis, Lídia abre a porta da cozinha. Tu devolves o recibo. Ela confere o número, guarda o papel numa lata de chá e abre espaço pra tu entrares. Ivo está perto do fogão, enrolado numa manta, tirando nós da rede de pesca que ocupava tua cama. Lídia serve um prato de sopa e pousa a colher ao lado. Só então pergunta, baixo o bastante para o marido poder continuar fingindo que não escuta:
+
+— O Bento te disse quem viu o rosto de quem eu enterrei?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Porta da cozinha de Lídia e Ivo, Ponte do Luto. Dia 1, cerca de 17h55.
+- **NPCs presentes e relação** — Lídia recebeu o papel de volta. Ela e Ivo mantêm o convite para jantar e pousar.
+- **Linha de missão ativa** — Identificar quem foi enterrado. Segundo Bento, Dalva assume o portão de cima amanhã às 6h.
+- **Eventos cruciais ocorridos** — Eron avistou o caixão preso no salgueiro e distinguiu a marca na cera. O recibo 47 voltou às mãos de Lídia.
+- **Condições do jogador** — **1/12 PV · CA 16 · 75/300 XP**. Ferimento enfaixado. Descanso ainda não iniciado.
+
+Commit da sessão e da rolagem confirmado.

@@ -164,3 +164,5 @@ Rodada 4: 1/12 PV, consciente, caído; retoma espada, derrota esqueleto, +50 XP,
 Após resgate: de pé, 1/12 PV, 75/300 XP.
 
 17h40: recibo 47 em custódia temporária de Eron para devolver a Lídia.
+
+17h55: recibo 47 devolvido a Lídia. Custódia encerrada.
