@@ -8764,3 +8764,8 @@ day97_sorn_responsibility:
 day97_sorn_offers_testimony:
   testimony: "Oferece explicar suas ordens nos livros rubricados, indica assistentes como testemunhas. Oferta pendente."
   last_saved_turn: 2310
+
+day97_sorn_first_entry:
+  evidence: "Cópia do livro: fraqueza observada, pedido de repouso riscado, iniciais M.S."
+  testimony: "Sorn atribui anotação a Lídia Venn, escrivã do turno, e assume o risco. Paradeiro dela desconhecido."
+  last_saved_turn: 2312
