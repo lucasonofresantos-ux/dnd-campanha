@@ -12027,3 +12027,31 @@ Maerik espera tua resposta.
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2307] JOGADOR
+
+- Por que a preocupação? Afinal você fez a merda toda
+
+## MESTRE — comentário
+
+Vou registrar a resposta de Maerik como depoimento.
+
+## [2308] MESTRE
+
+Maerik abre a boca, fecha de novo e olha para as próprias mãos.
+
+— Porque fui eu que dei a ordem de continuar. Naquela manhã o prateado tentou se levantar duas vezes. Na segunda, pediu que eu esperasse até ele conseguir firmar as patas. Eu ouvi. Mandei que o deitassem de novo.
+
+Ele passa o polegar sobre a mancha de tinta. Quando volta a falar, olha pra você.
+
+— No livro de acompanhamento, escrevi “fraqueza observada”. Quem ler aquilo vai achar que eu só vi acontecer. Eu estava lá e podia ter encerrado o trabalho naquele instante. Quis saber se ele ficou de pé porque a última vez que ele tentou fui eu que impedi.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, segunda sala de interrogatórios. Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Maerik Sorn, prisioneiro sob interrogatório, e um Guardião aliado.
+- **Linha de Missão Ativa:** Apurar a responsabilidade pelos experimentos do Projeto Herança.
+- **Eventos Cruciais Ocorridos:** Maerik afirma ter ordenado que o procedimento continuasse após o pedido de Seryndor. Cita a expressão “fraqueza observada” no livro de acompanhamento. A entrada ainda precisa ser conferida.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
