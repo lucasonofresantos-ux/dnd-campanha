@@ -12083,3 +12083,29 @@ Ele engole em seco.
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2311] JOGADOR
+
+- Vamos lá então
+
+## MESTRE — comentário
+
+Vou conferir os registros do Bastião para continuar o depoimento de Sorn.
+
+## [2312] MESTRE
+
+Pouco depois, chega à mesa uma cópia do livro de acompanhamento de Seryndor. Maerik folheia até encontrar as palavras **“fraqueza observada”**. Logo abaixo há uma linha em outra letra, riscada uma única vez. Ainda dá para ler: *“O prateado pediu repouso.”* Na margem aparecem as iniciais M.S.
+
+— Lídia Venn escreveu isso. Ela largou a pena e veio até mim pedir que a gente parasse. Eu disse que, se tinha conseguido ouvir o pedido dele, tinha obrigação de registrar. Ela registrou. — Sorn mantém o dedo junto ao risco. — Aí eu vi como ia ficar no relatório que a Elyndra recebia. Risquei a frase eu mesmo. Lídia me fez rubricar a correção antes de aceitar o livro de volta.
+
+Ele empurra a cópia para o teu lado da mesa. — Ela era a escrivã daquele turno. Se saiu viva do Bastião, pergunte a ela de quem foi a ordem de continuar.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Dun-Khazâr, segunda sala de interrogatórios. Dia 97, manhã avançada.
+- **NPCs Presentes e Relação:** Maerik Sorn, prisioneiro, e um Guardião aliado.
+- **Linha de Missão Ativa:** Identificar Lídia Venn e confrontar o depoimento de Sorn com o dela.
+- **Eventos Cruciais Ocorridos:** A cópia confirma a frase sobre o pedido de repouso, o risco e as iniciais M.S. Sorn atribui a escrita a Lídia e assume ter riscado a linha. O paradeiro dela é desconhecido.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
