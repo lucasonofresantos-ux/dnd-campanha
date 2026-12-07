@@ -12195,3 +12195,33 @@ Ele põe a colher dentro da tigela vazia e olha pra ti.
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2319] JOGADOR
+
+- Por favor peça se um dos nossos amigos alados pode me dar uma carona
+
+## MESTRE — comentário
+
+Gruner larga a colher e chama o Sistema.
+
+## [2320] MESTRE
+
+— Sistema, pergunta pro Aeltharion se ele pode levar o Eron até Valenfort hoje. É pra visitar o Aldric.
+
+Pouco depois, ouve-se o roçar de garras na pedra. Da passagem larga junto ao refeitório, Aeltharion estica o pescoço até conseguir te ver à mesa.
+
+— Eu te levo, Eron. Também quero saber do Vaeltharion. Só passa no Saber buscar os papéis do Aldric, que seria uma viagem comprida pra ouvir um “esqueci” lá na outra ponta.
+
+Gruner solta uma risada. Aeltharion recolhe as asas junto ao corpo e acrescenta:
+
+— Te espero na saída do Veyra. Termina de comer enquanto tá quente.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, dia 97, ao meio-dia.
+- **NPCs Presentes e Relação:** Gruner e Nikka, teus pais adotivos. Aeltharion, dragão aliado, está na passagem junto ao refeitório.
+- **Linha de Missão Ativa:** Visitar Aldric em Valenfort e saber o que ele apurou na capital.
+- **Eventos Cruciais Ocorridos:** Aeltharion aceitou dar a carona hoje e combinou o encontro na saída do Veyra. As cópias autenticadas para Aldric estão no Saber.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
