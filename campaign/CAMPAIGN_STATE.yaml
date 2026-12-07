@@ -8769,3 +8769,7 @@ day97_sorn_first_entry:
   evidence: "Cópia do livro: fraqueza observada, pedido de repouso riscado, iniciais M.S."
   testimony: "Sorn atribui anotação a Lídia Venn, escrivã do turno, e assume o risco. Paradeiro dela desconhecido."
   last_saved_turn: 2312
+
+day97_sorn_humanoid_tests:
+  testimony: "Admite testes forçados para verificar persistência de magia dracônica; relata escamas transitórias e perda de flexão dos dedos no dia seguinte em cesteira, omitida do relatório. Indica folha de entrada da enfermaria com nomes e números. Folha e destino da vítima não verificados."
+  last_saved_turn: 2314
