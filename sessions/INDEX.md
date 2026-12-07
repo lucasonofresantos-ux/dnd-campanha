@@ -826,3 +826,5 @@
 - [2288–2289] Dia97 manhã. Documentos do Bastião disponibilizados; teste de Investigação pendente. SESSION_0002_FULL.md.
 
 - [2290–2291] Dia97 manhã avançada. Investigação25; cruzamento de provas, relatório para Merrow, rota auxiliar e registros dos dragões. SESSION_0002_FULL.md.
+
+- [2292–2293] Dia97 manhã avançada. Cópias para Aldric e preparação de interrogatórios do comandante e responsável arcano. SESSION_0002_FULL.md.
