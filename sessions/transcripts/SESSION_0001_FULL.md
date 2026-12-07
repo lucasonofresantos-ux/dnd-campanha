@@ -704,3 +704,35 @@ O selo de cera vermelha e o forro azul estão preservados. São **5h35**. Ainda 
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.** Lamparina emprestada em posse de Eron.
 
 Commit da sessão e da rolagem confirmado.
+
+## 76 · Jogador
+
+Agora vou até a Dalva pode rolar percepção
+
+## 77 · Mestre
+
+Vou rolar Percepção durante a caminhada até o portão de cima.
+
+## 78 · Mestre
+
+**Percepção de Eron** — `1d20+7` → [9] + 7 = **16**.
+
+Enquanto sobes pela margem, a claridade começa a romper por trás das montanhas. No rio, avistas um pequeno barco de fundo chato, descendo a correnteza. O barqueiro usa uma vara comprida para se afastar dos bancos de areia. Há duas cordas grossas enroladas na proa e uma lona úmida dobrada na popa. O barco parece vazio e segue na direção da ponte.
+
+Às **5h50**, chegas ao portão de cima do cemitério. Um guarda grisalho, com uma lança apoiada no ombro, termina seu turno. Poucos minutos depois, chega uma mulher de cabelos castanhos presos, vestindo uma cota de malha sob um manto cinzento. O guarda entrega a ela um molho de chaves.
+
+— Bom turno, Dalva.
+
+Às seis, Ivo aparece pelo caminho da capela, já vestido com roupas secas. A mulher o reconhece, arregala os olhos e interrompe a conferência das chaves.
+
+— Pelos deuses, Ivo! Disseram que tinham te enterrado!
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Portão superior do cemitério de Salgueiral. Dia 2, **6h**.
+- **NPCs presentes e relação** — Ivo, aliado e anfitrião. Dalva, guarda local. Guarda grisalho encerrando seu turno.
+- **Linha de missão ativa** — Ouvir o depoimento de Dalva sobre o desaparecimento de Ivo.
+- **Eventos cruciais ocorridos** — Pequeno barco aparentemente vazio avistado descendo o rio. Dalva reconheceu Ivo vivo.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.** Lamparina de Ivo ainda em posse de Eron.
+
+Commit da sessão e da rolagem confirmado.

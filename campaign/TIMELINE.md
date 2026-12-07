@@ -57,3 +57,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 05h25: Atletismo 8. Caixão ainda no salgueiro, cabeceira em terra e tampa presa sob raiz. Dobradiça acessível; pistas intactas.
 
 05h35: Atletismo 10, com cabeceira em terra firme. Caixão libertado e levado a terreno seco junto à parede da casa de Ivo, lacre e retalho intactos. Lamparina recolhida por Eron.
+
+05h35–06h: Percepção 16 no caminho; barco aparentemente vazio descendo o rio. Eron chega às 05h50 ao portão superior. Dalva assume o posto e reconhece Ivo vivo às 06h. Lamparina ainda com Eron.
