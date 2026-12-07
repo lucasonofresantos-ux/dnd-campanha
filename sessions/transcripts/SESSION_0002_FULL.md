@@ -11727,3 +11727,76 @@ Em Baraz-Khaz, o Sistema disponibiliza os documentos apreendidos no Bastião, ma
 - **Linha de missão ativa:** Investigação do Projeto Herança e identificação da rede de responsáveis.
 - **Eventos cruciais ocorridos:** Documentação do Bastião disponibilizada para análise minuciosa.
 - **Condições do jogador:** Ileso, 48/48 PV, 6.850 XP. Teste de Investigação pendente.
+
+
+## [2290] JOGADOR — 2026-12-06
+
+- por favor, será muito interessante isso
+
+Role investigação e se couber orientação
+
+## [2291] MESTRE — 2026-12-06
+
+**Investigação com Orientação**
+
+- Investigação: 1d20 [17] + 7 = 24.
+- Orientação: 1d4 [1].
+- **Resultado final: 25 — Sucesso.**
+
+Durante duas horas, o Sistema organiza a documentação em ordem cronológica. Os livros do Solar de Freixo Negro, os registros financeiros apreendidos de Voss e as cartas do Bastião são colocados lado a lado.
+
+— Guardião, encontrei correspondências entre os três conjuntos de provas.
+
+## 1. Projeto Herança
+
+Os registros experimentais distinguem três objetivos:
+
+- Extrair e armazenar essência dracônica.
+- Alimentar matrizes arcanas por períodos prolongados.
+- Testar a compatibilidade dessa essência com organismos humanoides.
+
+As mortes de Skarveth e Azhar constam nos registros anteriores, e a documentação do Bastião confirma que os experimentos continuaram mesmo depois dessas mortes.
+
+Os registros de Morvathrax e Seryndor incluem as substâncias administradas, as doses e as datas dos procedimentos. Essas informações poderão ajudar os responsáveis pelo tratamento dos dois dragões.
+
+## 2. Responsáveis identificados
+
+| Nome | Vínculo demonstrado pelas provas |
+|---|---|
+| Marius Voss | Financiamento e pagamentos. |
+| Elyndra Voss | Coordenação experimental. |
+| Severin | Contratação e logística. |
+| Cassian Merrow | Recebimento de relatórios e intermediação de ordens da capital. |
+| Regente | Autoridade mencionada nas comunicações, identidade ainda desconhecida. |
+
+Os números de referência em três cartas operacionais coincidem com lançamentos nos livros de Voss. Isso permite vincular aquelas transferências ao funcionamento do Bastião sem depender exclusivamente de sua confissão.
+
+## 3. O envelope destinado a Merrow
+
+O envelope é aberto preservando-se o sinete. Contém um relatório de situação preparado pelo comando do Bastião, ainda não remetido.
+
+Entre os assuntos registrados estão a interrupção do abastecimento previsto para o Dia 94, a necessidade de reposição de reagentes e a situação dos dois dragões mantidos em contenção.
+
+Há uma instrução de encaminhamento: a próxima remessa de relatórios deveria ser entregue no Dia 99, por intermédio do escritório de Merrow em Valenfort.
+
+— Guardião, isto não demonstra que Merrow seja o Regente. Entretanto, reforça documentalmente sua ligação com o Bastião.
+
+## 4. Rotas de abastecimento
+
+O mapa distingue a rota oriental que já interceptastes de uma rota auxiliar, utilizada quando o abastecimento regular era interrompido. Nesta segunda rota há um ponto de parada assinalado sem nome, cuja função e ocupação atual não podem ser determinadas apenas pelos documentos.
+
+A documentação também permite separar os registros administrativos dos procedimentos experimentais, facilitando futuros interrogatórios dos 85 detidos.
+
+O Sistema conclui:
+
+— Recomendo preservar os originais e preparar uma cópia complementar para Aldric. Também já é possível confrontar os depoimentos dos técnicos com os registros de cada procedimento. A identidade do Regente permanece como a principal lacuna.
+
+---
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual:** Baraz-Khaz, o Saber — Dia 97, manhã avançada.
+- **NPCs presentes e relação:** Sistema, aliado.
+- **Linha de missão ativa:** Identificar o Regente e desarticular o Projeto Herança.
+- **Eventos cruciais ocorridos:** Cruzamento documental concluído; confirmação de vínculos financeiros, registros médicos recuperados, relatório não remetido a Merrow e pista de rota auxiliar.
+- **Condições do jogador:** 48/48 PV; 6.850 XP; Orientação utilizada sem consumir espaço de magia.
