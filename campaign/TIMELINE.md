@@ -1796,3 +1796,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia97 manhã avançada. Cópias e relatório complementar preparados para Aldric, originais preservados. Eron vai à Lança; comandante e responsável arcano separados para interrogatórios. Turnos2292–2293.
 
 - Dia97 manhã avançada. Interrogatório do comandante iniciado; Eron estabelece autoridade e comandante aguarda perguntas. Turnos2294–2295.
+
+- Dia97 manhã avançada. Darek Vhal identifica Maerik Sorn e dois chefes de equipes (Rask Talven, Varek Dorn), relata entrega do dragão de prata e última notícia da equipe do Sudeste Dia94; depoimento ainda não verificado. Turnos2296–2297.
