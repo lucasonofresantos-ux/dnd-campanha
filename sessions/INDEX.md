@@ -830,3 +830,5 @@
 - [2292–2293] Dia97 manhã avançada. Cópias para Aldric e preparação de interrogatórios do comandante e responsável arcano. SESSION_0002_FULL.md.
 
 - [2294–2295] Dia97 manhã avançada. Abertura do interrogatório do comandante. SESSION_0002_FULL.md.
+
+- [2296–2297] Dia97 manhã avançada. Depoimento do comandante Darek Vhal; nomes de Sorn, Talven e Dorn e pistas de caçadores. SESSION_0002_FULL.md.
