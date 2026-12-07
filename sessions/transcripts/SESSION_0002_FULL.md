@@ -12321,3 +12321,33 @@ A última página que Aldric copiou termina no dia 96. A instrução para entreg
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão e da rolagem sincronizado no GitHub.
+
+## [2327] JOGADOR
+
+- Deixa eu comparar com os documentos que eu trouxe pera ae
+
+Investigação 18
+
+## MESTRE — comentário
+
+Aldric segura as pontas das folhas para o vento não virar as páginas.
+
+## [2328] MESTRE
+
+**Investigação — 1d20 + 7 → [18 informado por você] + 7 = 25.**
+
+A diferença aparece na **terceira carta**. O número dela consta nas contas de Voss, mas ficou de fora dos dois recibos assinados por Iria. Na cópia que você trouxe, a dobra da carta atravessa uma anotação curta: *“Em resposta ao segundo expediente.”* Logo depois vem a referência do segundo maço recebido em Valenfort. A terceira carta fazia o caminho de volta. Faz sentido que ela não apareça entre as entradas da capital.
+
+A resposta traz uma cobrança bem específica: no relatório seguinte, o Bastião deveria informar **se o prateado conseguia manter-se de pé**. Você reconhece a pergunta pelo depoimento de Sorn e pela anotação sobre Seryndor. Quem redigiu aquela cobrança já sabia o bastante sobre o estado do dragão para pedir notícias dele. A cópia traz a referência do expediente, mas a assinatura é só uma rubrica.
+
+Aldric acompanha com o dedo os dois números iguais. — Agora eu sei o que pedir na chancelaria, Eron. O livro de **saída**, na data dessa resposta. Se registraram quem levou a carta, a gente ganha uma testemunha do outro lado do balcão. — Ele deixa o caderno aberto diante de ti.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Tenda de Aldric, arredores de Valenfort. Dia 97, fim da tarde.
+- **NPCs Presentes e Relação:** Aldric contigo à mesa. Vaeltharion e Aeltharion junto à tenda, ambos aliados.
+- **Linha de Missão Ativa:** Identificar quem encaminhou ao Bastião a cobrança sobre o dragão prateado.
+- **Eventos Cruciais Ocorridos:** A terceira carta responde ao segundo expediente recebido por Iria. A referência e a data permitem procurar a saída correspondente. A autoria da rubrica permanece desconhecida.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão e da rolagem sincronizado no GitHub.
