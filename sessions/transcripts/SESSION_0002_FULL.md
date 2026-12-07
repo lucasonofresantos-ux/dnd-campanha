@@ -12167,3 +12167,31 @@ Gruner ergue a colher num brinde. Por uns minutos, entre vocês três, só se ou
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2317] JOGADOR
+
+- Pai vou ver o Aldric hoje, quero saber como estão as coisas lá na capital
+
+## MESTRE — comentário
+
+Vou conferir a última notícia de Aldric em Valenfort.
+
+## [2318] MESTRE
+
+Gruner passa um pedaço de pão no fundo da tigela.
+
+— Também queria notícia dele, filho. Faz cinco dias que o Aldric partiu com o Vaeltharion e o Thalmerion. Quando encontrar os três, manda um abraço meu. E leva as cópias que o Saber separou pro Aldric. Aquela entrega pelo escritório do Merrow está marcada pra depois de amanhã. O homem vai querer ler isso com tempo.
+
+Ele põe a colher dentro da tigela vazia e olha pra ti.
+
+— Quer que eu chame o Aeltharion aqui pra conversar sobre o voo? Dá tempo de tu terminar teu almoço.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, dia 97, ao meio-dia.
+- **NPCs Presentes e Relação:** Gruner e Nikka, teus pais adotivos.
+- **Linha de Missão Ativa:** Procurar Aldric em Valenfort e saber o que ele apurou na capital.
+- **Eventos Cruciais Ocorridos:** Eron anunciou que pretende viajar hoje. Gruner ofereceu chamar Aeltharion. As cópias autenticadas para Aldric estão no Saber. A última notícia confirmada de Aldric e dos dois dragões continua sendo a partida no dia 92.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
