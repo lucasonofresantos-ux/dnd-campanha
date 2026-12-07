@@ -1786,3 +1786,5 @@ Dia10 16h15–16h30: Eron agradeceu a Tavin e retornou ao posto da Vigília para
 - Dia97 manhã. Eron pede auditoria de XP e vai ao refeitório. Saldo4450 reconciliado com duas lacunas históricas1750 já incluídas, +2400 por15 desafios distintos antes não premiados, total6850; nível5 elegível, aplicação pendente. Gruner/Nikka presentes, Sistema sem alertas de intrusão na noite. Turnos2282–2283.
 
 - Dia97 manhã. Eron escolhe Ladino3 Inquisitivo; nível total5 aplicado com XP6850/14000, PV48/48, proficiência+3, 5d8, CA17, Ataque Furtivo2d6, Mira Firme e características Inquisitivo XGE. Sem rolagem, gasto ou progresso temporal. Turnos2284–2285.
+
+- Dia97 manhã. Conversa familiar no refeitório após descanso. Turnos2286–2287.
