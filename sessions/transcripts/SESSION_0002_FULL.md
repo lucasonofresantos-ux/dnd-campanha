@@ -12137,3 +12137,33 @@ Maerik afasta o livro de Seryndor para abrir espaço na mesa.
 - **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
 
 Registro da sessão sincronizado no GitHub.
+
+## [2315] JOGADOR
+
+- Já é o bastante...
+
+Vou para a mesa almoçar
+
+## MESTRE — comentário
+
+Vou registrar o fim do interrogatório e a passagem para o almoço.
+
+## [2316] MESTRE
+
+O Guardião fecha a porta quando você sai. Maerik fica sob custódia em Dun-Khazâr, separado de Darek.
+
+Ao meio-dia, você chega ao refeitório do Salão dos Seis Caminhos. Tem pão de casca grossa e um ensopado de carne com raízes. Gruner empurra a cesta de pão pro teu lado sem interromper o almoço. Nikka enche tua tigela, serve a dela e senta ao teu lado.
+
+— Hoje consegui almoçar com a comida quente e os dois na mesa — diz ela, olhando de ti para Gruner. — Já posso considerar o dia um sucesso.
+
+Gruner ergue a colher num brinde. Por uns minutos, entre vocês três, só se ouve o pão partindo e o raspar das colheres no fundo das tigelas.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização Atual:** Refeitório do Salão dos Seis Caminhos, dia 97, hora do almoço.
+- **NPCs Presentes e Relação:** Nikka e Gruner, teus pais adotivos.
+- **Linha de Missão Ativa:** Identificar as vítimas do Projeto Herança e conferir o depoimento de Sorn.
+- **Eventos Cruciais Ocorridos:** Eron encerrou o interrogatório e almoçou com a família. Sorn e Darek permanecem sob custódia separada.
+- **Condições do Jogador:** 48/48 PV, CA 17, 6.850 XP. Sem condições ativas.
+
+Registro da sessão sincronizado no GitHub.
