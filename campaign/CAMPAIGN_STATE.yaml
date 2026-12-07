@@ -8777,3 +8777,7 @@ day97_sorn_humanoid_tests:
 day97_family_lunch:
   scene: "Dia 97, meio-dia. Eron almoça com Nikka e Gruner no refeitório. Interrogatório encerrado, Sorn e Darek sob custódia separada."
   last_saved_turn: 2316
+
+day97_aldric_visit_intention:
+  scene: "Almoço. Eron pretende procurar Aldric na capital hoje. Gruner oferece chamar Aeltharion; transporte não combinado. Cópias no Saber."
+  last_saved_turn: 2318
