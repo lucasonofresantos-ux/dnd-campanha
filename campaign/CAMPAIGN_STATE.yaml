@@ -7,11 +7,11 @@ level: 1
 xp: 75
 hp: 12
 ac: 16
-position: caminho junto à cova
-combat: iniciativa pendente; criatura a três metros de Eron
+position: cabeceira da cova, em alcance corpo a corpo; espada curta e adaga em mãos
+combat: rodada 2, turno de Eron; Sena 19, Eron 19, criatura 19, Dalva 16; criatura sofreu 17 de dano
 conditions: []
 skeleton: destruído
-scene: Sena dentro da cova; Dalva na borda oposta; Lídia junto ao corpo de Gaspar
+scene: Sena fora da cova; Dalva em alcance corpo a corpo; Lídia junto ao corpo de Gaspar
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
 time_approx: "08:15"
