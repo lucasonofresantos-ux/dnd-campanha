@@ -71,3 +71,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 06h25: Percepção 26. Lona azul recortada no barco visto na ida; comparação com o forro pendente. Dalva inicia exame, Ivo recebe lamparina.
 
 06h28: Lídia examina o remendo, Dalva desenha o corte. Eron vê barqueiro recolher lona e embarcar, tornozelo esquerdo enfaixado, cabo ainda amarrado. Identidade pendente.
+
+06h29: Ivo reconhece o rosto do barqueiro e declara tê-lo visto carregar o corpo pelos pés. Dalva aborda o homem; barco ainda amarrado.

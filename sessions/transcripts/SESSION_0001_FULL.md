@@ -915,3 +915,31 @@ Lídia deixa o retalho no lugar. Dalva fecha o livro e se levanta ao teu lado, a
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão confirmado.
+
+## 97 · Jogador
+
+- Ivo era ele o manco que tu falou?
+
+## 98 · Mestre
+
+Ivo se aproxima o bastante para ver o rosto do barqueiro.
+
+## 99 · Mestre
+
+O barqueiro vira a cabeça para conferir o cabo da proa. Ivo aperta teu braço e responde baixinho.
+
+— **É ele, Eron.** Tô vendo o rosto dele direitinho agora. No estaleiro, foi esse que pegou o corpo pelos pés. O outro segurava pelos ombros. — Ivo larga teu braço. — O nome dele eu não sei.
+
+Dalva ouve e desce até a argola onde o barco está amarrado. — Bom dia, barqueiro. Sou Dalva, da guarda. Deixa o cabo preso um instante, por favor.
+
+Ele pousa a vara de comprido no fundo do barco. — Algum problema com a passagem? — pergunta. Está perto o bastante para conversar da margem.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Margem junto à Ponte do Luto, dia 2, 6h29.
+- **NPCs presentes e relação** — Ivo está contigo. Dalva iniciou a conversa com o barqueiro. Lídia e as duas moradoras continuam junto à casa.
+- **Linha de missão ativa** — Ouvir o barqueiro e comparar a lona com o forro do caixão.
+- **Eventos cruciais ocorridos** — Ivo reconheceu o barqueiro como o homem que mancava e declarou tê-lo visto carregar o corpo pelos pés. O barco continua amarrado.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão confirmado.
