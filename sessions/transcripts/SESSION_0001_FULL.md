@@ -1449,3 +1449,27 @@ Dalva olha de esguelha pro carniçal. — Por mim, esse já pode ficar morto de 
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e das rolagens confirmado.
+
+## 154 · Jogador
+
+- mas que caralho, vou ter que entrar nessa merda sera?
+
+## 155 · Mestre
+
+Vou retomar a cena junto à entrada do dreno.
+
+## 156 · Mestre
+
+— Ter que entrar? Não — diz Sena. Ela limpa a argila dos dedos na calça e aponta pro portão. — Sai por ali e acompanha o muro por fora até o salgueiro rachado. Do lado da árvore tem uns degraus que descem pro barranco. Era por lá que eu ia desentupir a boca do dreno depois das cheias.
+
+Dalva olha a largura da passagem, depois olha pro carniçal estirado no caminho. — Eu ia pelo barranco, Eron. Se arrastaram o Gaspar por esse cano, em algum ponto tiveram que sair de quatro e levantar um homem morto. Quero ver onde puseram os pés pra fazer força. — Ela recolhe a lança. — Se tu for dar uma olhada, eu vou contigo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Junto à cova original de Gaspar, dia 2, 8h24.
+- **NPCs presentes e relação** — Sena conhece o caminho externo. Dalva se oferece para acompanhar Eron. Lídia está junto ao corpo de Gaspar.
+- **Linha de missão ativa** — Descobrir por onde retiraram Gaspar e quem o levou.
+- **Eventos cruciais ocorridos** — Sena indicou os degraus junto ao salgueiro rachado. Eron continua no cemitério. A boca externa do dreno ainda não foi examinada.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
