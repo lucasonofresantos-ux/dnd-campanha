@@ -115,3 +115,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 08h30: Eron sinaliza a Dalva. O homem no bote corresponde à descrição da mão pelo Mateus e afirma ter entregado um caixão. A amarra escorrega.
 
 08h31: Eron segura a proa, Dalva amarra o bote. Anselmo desembarca e depõe sobre Mateus e Damião.
+
+08h35: Anselmo descreve duas caixas e um corpo. Atribui a Nuno o preço do frete e a Damião a primeira metade do pagamento. Eron obtém 22 em Intuição.
