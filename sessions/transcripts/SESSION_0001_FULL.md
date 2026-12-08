@@ -1364,3 +1364,32 @@ Sena ouve teu grito, solta a pá e sai pelo pé da cova. Tu desces pela cabeceir
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP**. Reação e Inspiração Heroica disponíveis.
 
 Commit da sessão e das rolagens confirmado.
+
+## 145 · Jogador
+
+- desgraça ruim de morre
+De novo espada curta e adaga e pode rolar os ataques e os danos
+
+## 146 · Mestre
+
+Vou rolar a espada curta primeiro. Com Dalva ao teu lado, Eron pode aplicar o Ataque Furtivo já no primeiro acerto.
+
+## 147 · Mestre
+
+A criatura vira a cabeça para a lança de Dalva. Tu aproveitas a abertura e enfias a espada curta de Gruner por baixo do queixo. O assobio cessa. O peso dela cai sobre a lâmina por um instante, depois o corpo tomba atravessado na boca do túnel. **O primeiro golpe mata a criatura. A adaga continua na tua outra mão.**
+
+- **Espada curta** — `1d20+7` → [14] + 7 = **21**, acerto.
+- **Dano da espada** — `1d6+5` → [5] + 5 = **10**.
+- **Ataque Furtivo** — Dalva está ao alcance da criatura. `1d6` → [6] = **6**. O golpe causa **16 de dano perfurante** ao todo.
+
+Dalva solta a ponta da lança da madeira e recua meio passo para te dar espaço. Da borda da cova, Sena olha para a abertura atrás do cadáver. — Quando eu baixei o Gaspar aqui, aquela parede era terra firme.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cabeceira da sepultura original de Gaspar, dia 2, 8h15.
+- **NPCs presentes e relação** — Dalva está contigo na cova. Sena permanece na borda. Lídia guarda o corpo de Gaspar na outra sepultura.
+- **Linha de missão ativa** — Investigar a passagem sob o cemitério e descobrir quem retirou Gaspar da cova.
+- **Eventos cruciais ocorridos** — Combate encerrado na segunda rodada. O cadáver está atravessado na entrada da passagem. Dos 200 XP do encontro, Eron recebe **100 XP** pela vitória compartilhada com Dalva.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e das rolagens confirmado.
