@@ -1731,3 +1731,29 @@ Dalva recolhe o sinete num lenço e recua de costas com a lanterna até a curva,
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 185 · Jogador
+
+Role percepção aqui para baixo e se dá de ver o túnel de conde o carniçal saiu
+
+## 186 · Mestre
+
+Vou rolar Percepção para ver até onde a luz de Dalva alcança e o que Eron consegue distinguir da abertura junto à cova.
+
+## 187 · Mestre
+
+**Percepção de Eron** — `1d20+7` → [17] + 7 = **24**.
+
+**Tu já estás no túnel de onde o carniçal saiu.** Ele alcançou a cova de Gaspar pelo vão nas tábuas da cabeceira, o mesmo por onde tu e Dalva entraram. Da portinhola, tu vês Dalva na curva e um clarão de dia nos tijolos atrás dela. A curva encobre o vão do caixão.
+
+Dalva inclina a lanterna. No braço direito, que leva ao barranco, tu distingues quatro riscos paralelos na faixa de limo acima da água. Junto à portinhola há outra marca, mais funda, onde dedos compridos arrancaram o limo e deixaram o tijolo à mostra. **As marcas ligam o braço do barranco ao trecho que volta para a cova.** Mais adiante, a água cobre essa faixa da parede e tu perdes o rastro. Durante a escuta, só distingues a corrente, a respiração de Rita junto a ti e a alça da lanterna rangendo na mão de Dalva. Nenhum sinal de uma segunda criatura nesse trecho.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Portinhola do dreno, entre a curva da cova e o braço do barranco. Dia 2, 8h47.
+- **NPCs presentes e relação** — Rita aguarda ferida na soleira. Dalva ilumina o túnel a partir da curva.
+- **Linha de missão ativa** — Retirar Rita e esclarecer quem a trancou. Dalva guarda o sinete para compará-lo ao lacre.
+- **Eventos cruciais ocorridos** — Eron localizou marcas de garras no trecho que liga o barranco à cova. A origem do rastro além do trecho visível segue desconhecida.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e da rolagem confirmado.
