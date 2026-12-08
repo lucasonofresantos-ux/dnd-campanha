@@ -1473,3 +1473,31 @@ Dalva olha a largura da passagem, depois olha pro carniçal estirado no caminho.
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 157 · Jogador
+
+- vamos dar um olhada nisso mas vamos com cuidado, ja vi esqueleto e agora um carniçal, vai saber se tem algo a mais ou não
+
+vamos ver isso e role percepção
+
+## 158 · Mestre
+
+Vou rolar a Percepção de Eron na descida com Dalva até a saída do dreno.
+
+## 159 · Mestre
+
+**Percepção de Eron** — `1d20+7` → [13] + 7 = **20**.
+
+Tu e Dalva contornam o muro até o salgueiro rachado. Do penúltimo degrau já dá pra ver a boca do dreno à esquerda, pouco acima da água. Tu reparas nas marcas antes de pisar no lodo. **Duas pegadas de bota**, lado a lado, estão fundas nos calcanhares e com as pontas voltadas para o túnel. Entre elas começa um sulco largo que desce até a margem. Uma tira de pano cru ficou presa numa raiz no meio do sulco.
+
+Dalva para um degrau acima de ti. Da direita, atrás das raízes do salgueiro, vem um *toc* de madeira. A corrente afasta um bote do barranco e, pela fresta, tu vês uma mão agarrar a amurada por dentro. **Tem alguém no bote, a uns seis metros de vocês.** A pessoa segura a embarcação contra as raízes até ela parar de bater. Da escada, tu só consegues ver a mão e o punho de uma manga encharcada. Dalva ainda está olhando as pegadas.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Degraus do barranco, junto à saída externa do dreno. Dia 2, 8h29.
+- **NPCs presentes e relação** — Dalva está um degrau atrás de Eron. Há uma pessoa de identidade desconhecida no bote.
+- **Linha de missão ativa** — Apurar o que foi arrastado da boca do dreno até a margem e quem usou essa rota.
+- **Eventos cruciais ocorridos** — Eron avistou pegadas e um sulco com pano preso antes de pisar no lodo. Também percebeu alguém segurando o bote atrás das raízes.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e da rolagem confirmado.
