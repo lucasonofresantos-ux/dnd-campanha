@@ -1249,3 +1249,29 @@ Ele balança a cabeça. — Deixei aqui na guarita. Foi aqui que o Bento me perg
 - **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 133 · Jogador
+
+- se um caixão era do Ivo quem estava no outro?
+
+## 134 · Mestre
+
+Vou conferir o que Ivo e Damião já disseram sobre o corpo.
+
+## 135 · Mestre
+
+— Eu não sei, Eron. A caixa que eu medi tava vazia. Na que eu trouxe pra cá, o que eu reconheci foi o gancho. — Mateus olha pra porta do pátio, onde Lídia espera. — Se eu tivesse visto a cara do morto, podia pelo menos dizer pra ela quem foi que ela velou.
+
+Dalva pousa a pena. — Mateus, quando Damião te contou que alguém tinha visto ele carregar o corpo, ele disse o nome do morto?
+
+— Do morto, não. **O nome que ele me deu foi o de quem viu.** Foi assim que eu soube que Ivo tinha passado pelo estaleiro.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério de Salgueiral, dia 2, 6h59.
+- **NPCs presentes e relação** — Mateus depõe diante de Eron e Dalva. Afonso guarda Damião na sala lateral. Lídia espera no pátio.
+- **Linha de missão ativa** — Identificar o corpo carregado no estaleiro e verificar o conteúdo da cova em nome de Ivo.
+- **Eventos cruciais ocorridos** — Mateus afirma que mediu a caixa vazia e que Damião só lhe deu o nome da testemunha. O enterro foi registrado em nome de Ivo. A identidade do morto segue em aberto.
+- **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
