@@ -1393,3 +1393,31 @@ Dalva solta a ponta da lança da madeira e recua meio passo para te dar espaço.
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e das rolagens confirmado.
+
+## 148 · Jogador
+
+- vamos puxar isso para fora e ver oque é antes de tudo
+
+role para tirar e tambem role a para identificar
+
+## 149 · Mestre
+
+Vou rolar para retirar o corpo com a ajuda de Dalva e depois para ver o que Eron reconhece ao examiná-lo.
+
+## 150 · Mestre
+
+**Atletismo, com a ajuda de Dalva** — `2d20kh1+3` → [5, 19]. Fica o 19, descarta o 5. **19 + 3 = 22.** Tu soltas do caixão os dedos que ficaram enganchados na madeira. Dalva passa a corda por baixo dos braços da criatura. Com ela puxando da borda e tu erguendo pelos ombros, vocês deitam o corpo no caminho entre as covas. A entrada do túnel fica livre.
+
+**Investigação** — `1d20+6` → [10] + 6 = **16**. À luz da manhã, tu consegues examinar a boca. A língua é comprida o bastante para passar do queixo. Entre os dentes serrilhados há um fiapo de mortalha e um pedaço de carne velha. As unhas recurvas que ficaram presas na tábua são garras. **Tu reconheces um carniçal**, um morto-vivo que se alimenta de cadáveres. As garras dele podem paralisar quem sobrevive ao golpe.
+
+Dalva se agacha ao teu lado. — Isso explica o que ele veio comer. Agora, quem foi que tirou o Gaspar daqui e se deu ao trabalho de enterrar ele de novo? — Ela olha para a guarita, onde Damião e Mateus continuam separados.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Caminho junto à sepultura original de Gaspar, dia 2, 8h18.
+- **NPCs presentes e relação** — Dalva auxilia no exame. Sena está junto à cova. Lídia guarda o corpo de Gaspar.
+- **Linha de missão ativa** — Apurar a transferência do corpo de Gaspar e a origem da passagem sob o cemitério.
+- **Eventos cruciais ocorridos** — Eron e Dalva retiraram o carniçal da cova. A passagem está desobstruída e continua inexplorada.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e das rolagens confirmado.
