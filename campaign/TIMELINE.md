@@ -89,3 +89,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 06h55: blefe sobre Ivo morto-vivo, Enganação 23. Mateus afirma que reconheceu o gancho e o colocou na tampa. Diz ter recebido a urna fechada no galpão de calafetar, pelo portão do rio.
 
 06h56: Eron sustenta o blefe. Mateus descreve ajudante da urna no galpão, ainda sem identificação.
+
+06h57: Mateus confirma participação no corte e distingue a caixa medida por dentro da urna recebida fechada.
