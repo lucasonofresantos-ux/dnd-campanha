@@ -1501,3 +1501,29 @@ Dalva para um degrau acima de ti. Da direita, atrás das raízes do salgueiro, v
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e da rolagem confirmado.
+
+## 160 · Jogador
+
+faço um sinal para a dalva e vamos ver de quem ou do que é a mão
+
+## 161 · Mestre
+
+Vou continuar do barranco, com Dalva um degrau atrás de Eron e o bote encostado nas raízes.
+
+## 162 · Mestre
+
+Dalva acompanha teu sinal e ergue os olhos das pegadas. Vocês contornam o sulco pelo lado do salgueiro. Passada a raiz mais grossa, tu vês o dono da mão. É um homem vivo, agachado na proa, com a água da manga pingando no fundo do bote. Quando a corrente puxa outra vez, ele abre a mão esquerda para firmar melhor a pegada. **Falta o anelar. A aliança está no dedo médio.** Os dois detalhes conferem com a descrição de Mateus.
+
+O homem vê a ponta da lança de Dalva entre as raízes. Solta a amurada e levanta as mãos, devagar. O bote começa a se afastar. Uma volta de corda ainda o prende a uma raiz, mas a ponta livre já está escorregando pela casca molhada.
+
+— Se veio pelo caixão, eu já entreguei — diz ele. Então enxerga o distintivo de Dalva e fecha a boca. A proa ainda está ao alcance da tua mão.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Margem do barranco, junto ao bote e à saída do dreno. Dia 2, 8h30.
+- **NPCs presentes e relação** — Dalva está ao lado de Eron. O homem no bote percebeu os dois e ergueu as mãos.
+- **Linha de missão ativa** — Identificar o homem e esclarecer qual caixão ele afirma ter entregado.
+- **Eventos cruciais ocorridos** — A mão esquerda do homem corresponde à descrição de Mateus. A amarra está escorregando, e a proa continua ao alcance de Eron.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
