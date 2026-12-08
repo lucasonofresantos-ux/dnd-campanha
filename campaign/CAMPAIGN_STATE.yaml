@@ -14,7 +14,7 @@ skeleton: destruído
 scene: Eron na frente, Dalva com lanterna atrás; pessoa desconhecida do outro lado da porta; Anselmo encaminhado à guarita
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "08:43"
+time_approx: "08:44"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio
@@ -45,3 +45,4 @@ boatman_statement: apresenta-se como Anselmo do estaleiro; diz ter ajudado Mateu
 anselmo_account: um corpo grisalho do dreno, caixa azul no bote, transferência no galpão para urna dos cavaletes que Mateus levou; Anselmo pegou pelos ombros e viu Ivo; Nuno combinou oito pratas, Damião pagou quatro.
 anselmo_knowledge: desconhece o nome de Eron e a identidade do corpo que transportou; vocativo anterior corrigido em sessão.
 drain_door: ferrolho passado do lado de Eron; água avermelhada, bota e voz atrás da porta.
+drain_voice: blefe de Eron rejeitado; pessoa diz ter trabalhado dois invernos com Ivo e pede nome verdadeiro; sangue fresco na soleira.
