@@ -836,3 +836,29 @@ Ela fecha o livro e se levanta.
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.** Lamparina ainda emprestada.
 
 Commit da sessão confirmado.
+
+## 88 · Jogador
+
+- oque quer fazer primeiro o caixão ou a cova ou o Mateus?
+
+## 89 · Mestre
+
+Dalva enfia a pena no tinteiro e olha para o portão onde Afonso está de guarda.
+
+## 90 · Mestre
+
+— **O caixão primeiro** — diz Dalva. — A madeira tá secando. Quero ver onde ficaram a cera e o pano enquanto ainda estão do jeito que tu encontrou. Depois ouço o Mateus. A assinatura dele me diz quem entregou a urna. Quero que ele mesmo me conte de quem recebeu. **A cova fica por último**, com a Lídia presente.
+
+Ela chama Afonso à janela. — Pede ao Bento que avise o Mateus e a Sena. Quero falar com cada um aqui, em separado, quando eu voltar. Até lá, deixa a terra como está.
+
+Ivo estende a mão para a lamparina emprestada. — Eu mostro o caminho, Dalva. Pelo lado da cozinha dá pra chegar sem arrastar a caixa outra vez. — Dalva pega o livro e abre o portão para a descida até a ponte.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Portão superior do cemitério de Salgueiral, dia 2, 6h12.
+- **NPCs presentes e relação** — Dalva conduz a apuração. Ivo se oferece como guia. Afonso recebe o recado para Bento.
+- **Linha de missão ativa** — Examinar o caixão junto à casa de Ivo, ouvir Mateus e, depois, abrir a cova com Lídia e testemunhas.
+- **Eventos cruciais ocorridos** — Dalva pediu que Mateus e Sena sejam chamados para depor separadamente.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP**. Inspiração Heroica disponível. Lamparina de Ivo em mãos.
+
+Commit da sessão confirmado.
