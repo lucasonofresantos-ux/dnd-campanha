@@ -1705,3 +1705,29 @@ Rita tira do bolso uma peça de bronze do tamanho de uma moeda e a põe no tijol
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 182 · Jogador
+
+- então isso é um símbolo e não algo aleatório, oque te atacou está morto lá em cima, bem, morto novamente, só se tem outro aqui em baixo
+
+## 183 · Mestre
+
+Dalva baixa a lanterna até a peça que Rita deixou no tijolo.
+
+## 184 · Mestre
+
+— Um sinete — diz Dalva. Uma crosta de cera vermelha ficou presa entre as cabeças dos dois pregos menores. — Quando sair daqui, quero encostar essa face na marca do caixão. Se as duas encaixarem, a gente sabe com que peça fecharam aquele lacre.
+
+Rita afrouxa o lenço só o bastante pra mostrar três talhos na panturrilha. — Vi uma mão cinzenta agarrar minha bota. Chutei até ela soltar. Se tu me mostrar o bicho lá em cima, talvez eu reconheça. — Ela aperta o pano de novo. — Agora, quem me trancou usava bota. Ouvi a sola chiar bem onde tu tá e depois ouvi o ferro correr. Fiquei quieta porque achei que a pessoa ainda tava ali, escutando.
+
+Dalva recolhe o sinete num lenço e recua de costas com a lanterna até a curva, onde consegue abrir espaço. Rita se arrasta até a soleira. **Eron ainda está entre ela e a saída.** Do braço direito do dreno continua vindo o som da água.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Dreno do cemitério, dia 2, 8h46. Eron está diante da portinhola aberta.
+- **NPCs presentes e relação** — Rita está ferida na soleira. Dalva aguarda na curva com a lanterna e o sinete.
+- **Linha de missão ativa** — Tirar Rita do dreno, comparar o sinete com o lacre do caixão e identificar quem passou o ferrolho.
+- **Eventos cruciais ocorridos** — Há cera vermelha no sinete. Rita descreveu uma mão cinzenta durante o ataque e passos de bota antes de ser trancada. A identidade do agressor continua em aberto.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
