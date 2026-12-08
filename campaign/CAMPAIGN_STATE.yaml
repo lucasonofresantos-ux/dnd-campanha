@@ -11,10 +11,10 @@ position: lateral da casa de Ivo
 combat: encerrado
 conditions: []
 skeleton: destruído
-scene: Dalva examina o caixão; barqueiro com lona azul recortada a vinte passos
+scene: Dalva pronta ao lado de Eron; barco amarrado, homem a bordo com vara e lona dobrada na proa
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "06:25"
+time_approx: "06:28"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio

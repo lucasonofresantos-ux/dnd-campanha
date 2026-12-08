@@ -69,3 +69,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 06h12: Dalva prioriza caixão, Mateus e por último a cova com Lídia. Afonso recebe pedido de convocação por Bento. Ivo oferece guia e pede lamparina.
 
 06h25: Percepção 26. Lona azul recortada no barco visto na ida; comparação com o forro pendente. Dalva inicia exame, Ivo recebe lamparina.
+
+06h28: Lídia examina o remendo, Dalva desenha o corte. Eron vê barqueiro recolher lona e embarcar, tornozelo esquerdo enfaixado, cabo ainda amarrado. Identidade pendente.

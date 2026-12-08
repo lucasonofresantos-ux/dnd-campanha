@@ -889,3 +889,29 @@ Quando vocês chegam à casa do pedágio, Lídia está na porta da cozinha com d
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão e da rolagem confirmado.
+
+## 94 · Jogador
+
+- Lídia não demore aquele barco parece ter o mesmo tecido do caixão, mas primeiro analisa vou ficar de olho no barqueiro e no barco
+
+## 95 · Mestre
+
+Lídia acompanha teu olhar até o corrimão e se abaixa ao lado de Dalva.
+
+## 96 · Mestre
+
+— Tô vendo, Eron. Me dá só um instante. — Lídia vira a ponta solta do retalho sobre a própria mão. Pelo avesso, dá pra ver onde a linha do remendo atravessa a bainha. — Olha aqui, Dalva. Quem cortou o pano passou a lâmina bem no meio do ponto. Se o resto estiver naquela lona, a outra metade da costura vai estar lá.
+
+Enquanto Dalva desenha a posição do corte, tu manténs o barco e o homem à vista. Ele recolhe a lona do corrimão e a dobra sobre a proa. Quando desce para o barco, ele apoia as duas mãos na borda e traz o pé esquerdo para dentro com cuidado. **Esse pé está descalço, com o tornozelo enrolado numa faixa.** Ivo tinha falado de um homem que mancava no estaleiro. Daqui tu consegues ver o tornozelo, mas só Ivo viu o rosto dos dois homens naquela ocasião.
+
+Lídia deixa o retalho no lugar. Dalva fecha o livro e se levanta ao teu lado, a tempo de ver o barqueiro pegar a vara. **O cabo continua preso à argola da ponte.** Ela fala baixo, com os olhos nele. — Pronto, Eron. Tô contigo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Casa do pedágio, a vinte passos do barco. Dia 2, 6h28.
+- **NPCs presentes e relação** — Dalva está ao lado de Eron. Lídia, Ivo e as duas moradoras estão junto à casa. O barqueiro está a bordo.
+- **Linha de missão ativa** — Comparar a costura do retalho com a da lona e apurar quem transportou a urna.
+- **Eventos cruciais ocorridos** — Dalva registrou o remendo cortado. Eron manteve o barco à vista e observou a faixa no tornozelo esquerdo do homem. A identidade dele segue em aberto.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão confirmado.
