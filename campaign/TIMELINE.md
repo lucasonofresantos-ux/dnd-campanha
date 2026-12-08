@@ -85,3 +85,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 06h52: 2 PO aceitas a receber ao meio-dia; Damião sob custódia de Afonso. Ivo guarda barco e caixão. Mateus confirma assinatura mas diz que o campo do nome estava em branco. Lídia aguarda no pátio.
 
 06h53: Mateus afirma conhecer Ivo, ter comentado o gancho com Bento e ter dado a morte por certa após saber da cobrança. Pergunta por que Eron quis saber. São declarações ainda sem verificação.
+
+06h55: blefe sobre Ivo morto-vivo, Enganação 23. Mateus afirma que reconheceu o gancho e o colocou na tampa. Diz ter recebido a urna fechada no galpão de calafetar, pelo portão do rio.

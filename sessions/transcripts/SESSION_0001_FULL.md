@@ -1110,3 +1110,36 @@ Mateus empurra o livro de volta para Dalva. — Por que tu perguntou se eu conhe
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão confirmado.
+
+## 118 · Jogador
+
+- soube que não descansou depois que morreu, parece que está vagando por aí querendo quem o matou, este rasgo aqui foi o gancho dele, mas era só o esqueleto, parece que agora até já criou carne, então estamos tentando trazer justiça ao homem antes que mate meio salgueiral
+Role enganação
+
+## 119 · Mestre
+
+Vou rolar Enganação para ver como Mateus recebe a história de Eron.
+
+## 120 · Mestre
+
+**Enganação de Eron** — `1d20+4` → [19] + 4 = **23**.
+
+Mateus fixa os olhos no rasgo do couro sob teu braço. Quando uma tábua range no pátio, ele vira o banco para ficar de frente para a porta. — E ele lembra das pessoas? — pergunta. — Lembra de quem pôs aquele gancho em cima da tampa?
+
+Dalva espera. O silêncio dura até Mateus tirar o boné e pousá-lo no colo.
+
+— Fui eu. A urna já veio fechada, isso eu te juro. **O gancho fui eu que botei lá.** Tava solto na carroça. Quando o Bento perguntou de quem era, eu sabia muito bem de quem era. Deixei ele ir contar pra Lídia. — A voz dele baixa. — Se o Ivo tá procurando quem fez aquilo, eu quero que ele saiba disso pela minha boca.
+
+Dalva molha a pena. — Vamos começar na carroça, então. Onde foi que tu recebeu essa urna, Mateus?
+
+— **No galpão de calafetar, atrás do estaleiro.** Entrei pelo portão largo, o que dá pro rio.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério de Salgueiral, dia 2, 6h55.
+- **NPCs presentes e relação** — Mateus levou o blefe a sério. Dalva registra o depoimento. Afonso mantém Damião na sala lateral.
+- **Linha de missão ativa** — Descobrir quem entregou a urna a Mateus no galpão.
+- **Eventos cruciais ocorridos** — Mateus afirma que reconheceu o gancho de Ivo e o colocou sobre a tampa. A identidade de quem foi enterrado continua em aberto.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão e da rolagem confirmado.
