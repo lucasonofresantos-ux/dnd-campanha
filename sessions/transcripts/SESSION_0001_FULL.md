@@ -1589,3 +1589,31 @@ Anselmo dá mais uma volta na corda que Dalva já firmou. Depois se afasta da pr
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e da rolagem confirmado.
+
+## 169 · Jogador
+
+(não falei meu nome para ele como ele sabe?)
+
+- quem foi mesmo? e de quem eram os corpos?
+
+## 170 · Mestre
+
+Vou conferir se Anselmo ouviu o nome de Eron em cena e o que ele poderia saber sobre os corpos.
+
+## 171 · Mestre
+
+**Fora de personagem:** Anselmo não sabe teu nome. Eu errei ao colocá-lo na fala dele. A fala corrigida é “Duas caixas. Um corpo que eu vi.”
+
+Anselmo responde, contando as pratas nos dedos. — **Nuno, o calafate**, foi quem combinou oito comigo. Damião me chamou pro serviço e me pagou quatro. Quanto aos mortos, eu carreguei **um só**. O grisalho veio do dreno, foi no caixão azul até o galpão e de lá a gente passou ele pra urna que o Mateus levou. Se me perguntar o nome daquele homem, eu não sei te dizer.
+
+Dalva fecha o livro sobre o dedo pra marcar a página. — Quem reconheceu **Gaspar** foi a Sena, pelos pontos que ela mesma deu no queixo dele. Era ele na cova com o nome do Ivo. O relato do Anselmo bate com isso. Agora, de quem eram os ossos que tu enfrentou na ponte, essa resposta a gente ainda não tem.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Barranco junto à saída do dreno, dia 2, 8h36.
+- **NPCs presentes e relação** — Dalva e Anselmo. Anselmo desconhece o nome de Eron.
+- **Linha de missão ativa** — Verificar o papel de Nuno no frete e rastrear o caixão azul depois que ficou vazio no galpão.
+- **Eventos cruciais ocorridos** — Anselmo confirma ter transportado um corpo em duas caixas. Sena identificou Gaspar na cova. A identidade do esqueleto da ponte segue em aberto.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
