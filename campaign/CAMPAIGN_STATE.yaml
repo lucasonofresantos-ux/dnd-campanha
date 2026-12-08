@@ -7,14 +7,14 @@ level: 1
 xp: 175
 hp: 12
 ac: 16
-position: penúltimo degrau, antes do lodo
+position: margem ao lado da proa, ao alcance da mão
 combat: encerrado; carniçal morto
 conditions: []
 skeleton: destruído
-scene: Dalva um degrau atrás de Eron olha as pegadas; pessoa desconhecida em bote atrás das raízes a seis metros
+scene: Dalva junto a Eron; homem vivo no bote ergue as mãos; falta anelar esquerdo e usa aliança no médio; amarra escorregando
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "08:29"
+time_approx: "08:30"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio
@@ -41,3 +41,4 @@ gaspar_grave: caixão vazio; passagem desobstruída e inexplorada.
 drain_clues: raízes cortadas; pegada de salto sob riscos de garras; tijolos e curva a cerca de três metros; grade ao pé do muro; Sena indica saída no barranco externo.
 drain_access: pelo portão, seguir o muro externo até o salgueiro rachado e descer os degraus ao barranco; Dalva se oferece para acompanhar Eron.
 drain_outlet: duas pegadas lado a lado voltadas ao túnel; sulco até a margem, tira de pano cru presa na raiz.
+boatman_statement: afirma já ter entregado o caixão; nome desconhecido.
