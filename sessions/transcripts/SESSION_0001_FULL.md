@@ -1527,3 +1527,33 @@ O homem vê a ponta da lança de Dalva entre as raízes. Solta a amurada e levan
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 163 · Jogador
+
+seguro a proa
+
+- ta com pressa por que? volta aqui
+
+## 164 · Mestre
+
+Vou retomar no instante em que Eron segura a proa.
+
+## 165 · Mestre
+
+Tu agarras a proa e sentes a madeira bater de leve contra a raiz. Dalva apanha a ponta da corda e firma a amarra. O homem espera o bote parar de balançar e pisa no barranco. Mantém as mãos à vista.
+
+— Tô com pressa porque ouvi grito lá em cima e conheço esse grito. Da última vez que ouvi, o Damião saiu de dentro daquele buraco de costas, pedindo que eu puxasse ele pelos braços. — O homem olha pra boca do dreno. — Hoje ele ficou de me encontrar aqui. Quando vi a lança, achei que tinham vindo cobrar de mim o que ele fez.
+
+— Teu nome — pede Dalva.
+
+— **Anselmo.** Trabalho no estaleiro. E, antes que a senhora pergunte, fui eu que ajudei o Mateus a botar a urna na carroça. — Ele volta os olhos pra ti. — O Damião tá vivo?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Barranco junto à saída do dreno, dia 2, 8h31.
+- **NPCs presentes e relação** — Dalva está com Eron. O homem desembarcou e se apresentou como Anselmo.
+- **Linha de missão ativa** — Esclarecer o envolvimento de Anselmo e Damião no transporte do corpo e da urna.
+- **Eventos cruciais ocorridos** — O bote está amarrado. Anselmo afirma que ajudou Mateus com a urna, que já puxou Damião do dreno e que os dois tinham encontro marcado ali hoje.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
