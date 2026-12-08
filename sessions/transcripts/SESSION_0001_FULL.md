@@ -1000,3 +1000,33 @@ Dalva pede à Lídia que segure uma ponta. Juntas, elas estendem a lona ao lado 
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão confirmado.
+
+## 106 · Jogador
+
+- por favor responda e por que a surpresa em ver o Ivo vivo?
+
+## 107 · Mestre
+
+Dalva espera pela resposta, com a pena suspensa sobre o livro.
+
+## 108 · Mestre
+
+— **Fui eu que cortei a lona.** O Mateus segurou a ponta e marcou o tamanho com o polegar. Falou que precisava forrar o fundo da caixa. Quando vi que a guarda tava olhando justo pro remendo, quis esconder o corte. Sabia que iam perguntar o que mais eu tinha feito lá.
+
+O barqueiro se senta na borda do barco, de frente para Ivo. — Tu me viu carregar aquele morto pelos pés. Mais tarde, o Mateus veio me dizer que tu tinha morrido no rio. Perguntei se ele tinha certeza. Ele disse que tinha levado teu caixão pra capela e que a Lídia já tinha pago a cova. **Eu acreditei nele.** Até tu aparecer atrás do Eron, eu achava que a Lídia tinha mesmo te enterrado.
+
+— E tu já sabia que eu tinha te visto — diz Ivo. — Como é que o Mateus ficou sabendo?
+
+O barqueiro esfrega as mãos molhadas nas calças. Dessa vez responde olhando pra ele.
+
+— **Eu contei.** Assim que tu saiu do estaleiro.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Ponte do Luto, junto à casa do pedágio. Dia 2, 6h35.
+- **NPCs presentes e relação** — Dalva registra o depoimento. Ivo confronta o barqueiro. Lídia e as duas moradoras estão na margem.
+- **Linha de missão ativa** — Ouvir Mateus sobre a preparação da caixa e descobrir o que aconteceu depois que soube de Ivo.
+- **Eventos cruciais ocorridos** — O barqueiro admite ter cortado a lona, carregado o morto e contado a Mateus que Ivo o viu. Segundo ele, foi Mateus quem depois lhe deu a notícia da morte de Ivo.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão confirmado.

@@ -77,3 +77,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 06h30: Intuição 25. Barqueiro oferece pano de vela, reconhece Ivo e oculta a costura cortada; oferece ponta ainda em mãos. Dalva pede que termine a pergunta.
 
 06h33: lona inteira exibida; corte e costura encaixam no retalho. Barqueiro relata corte no estaleiro com faca dele. Dalva pergunta quem a usou.
+
+06h35: barqueiro admite cortar lona, carregar morto e informar Mateus da testemunha. Diz que Mateus anunciou a morte de Ivo e alegou ter entregue o caixão.
