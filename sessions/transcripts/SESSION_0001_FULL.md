@@ -1329,3 +1329,38 @@ Uma mão cinzenta sai do vão, crava as unhas na borda do caixão e puxa o rosto
 - **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 142 · Jogador
+
+- mas que merda saiam da cova agora
+Role a iniciativa e o ataque com a espada curta e depois a adaga e pode rolar o dano também
+
+## 143 · Mestre
+
+Vou conferir a ficha de Eron e rolar a iniciativa. Vou resolver os ataques na ordem dos turnos, levando em conta o que Sena, Dalva e a criatura conseguirem fazer.
+
+## 144 · Mestre
+
+Sena ouve teu grito, solta a pá e sai pelo pé da cova. Tu desces pela cabeceira e alcanças a criatura enquanto ela ainda se apoia na borda do caixão. **A espada curta de Gruner entra entre as costelas.** Quando a criatura se torce para agarrar a lâmina, deixa o pescoço exposto. Tua adaga entra logo abaixo da mandíbula.
+
+**Iniciativa — rodada 1.** Sena `1d20` [19] = **19** · Eron `1d20+7` [12] + 7 = **19** · criatura `1d20+2` [17] + 2 = **19** · Dalva `1d20+1` [15] + 1 = **16**. Resolvi o empate nessa ordem. Sena usou **Desengajar** para sair.
+
+| Ataque de Eron | Rolagem | Dano perfurante |
+|---|---|---|
+| Espada curta | `1d20+7` → [9] + 7 = **16**, acerto | `1d6+5` → [6] + 5 = **11** |
+| Adaga, com vantagem por Vex | `2d20kh1+7` → [20, 10], mantém 20 e descarta 10. Total **27**, crítico | `2d4` → [1, 1] = **2** |
+| Ataque Furtivo na adaga | A vantagem permite aplicar o dano, e o crítico dobra os dados | `2d6` → [1, 3] = **4** |
+
+**17 de dano ao todo. A criatura continua de pé.** Ela tenta te prender com as garras — `1d20+4` → [3] + 4 = **7**, erra tua CA 16. Dalva avança pela outra ponta e golpeia com a lança — `1d20+3` → [1] + 3 = **4**, erro natural. A ponta se enterra na madeira ao lado da tua bota.
+
+**Rodada 2, teu turno.** Sena já se afastou da borda. Tu e Dalva têm a criatura ao alcance, junto à abertura do túnel. A boca dela ainda abre e fecha, mas da ferida no pescoço só sai um assobio.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cova original de Gaspar, junto à cabeceira. Dia 2, 8h15.
+- **NPCs presentes e relação** — Dalva combate ao teu lado. Sena saiu ilesa. Lídia continua junto ao corpo de Gaspar.
+- **Linha de missão ativa** — Enfrentar a criatura e investigar a passagem.
+- **Eventos cruciais ocorridos** — Espada e adaga acertaram. A criatura sofreu 17 de dano. Eron está com as duas armas em mãos.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP**. Reação e Inspiração Heroica disponíveis.
+
+Commit da sessão e das rolagens confirmado.
