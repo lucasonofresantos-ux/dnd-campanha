@@ -1645,3 +1645,35 @@ O roçar recomeça. Pela fresta inferior, tu vês a ponta de uma bota recuar um 
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e da rolagem confirmado.
+
+## 175 · Jogador
+
+- Sou o Ivo vim pegar quem me matou
+
+## 176 · Mestre
+
+A bota para de roçar na pedra quando a pessoa atrás da porta ouve o nome de Ivo.
+
+## 177 · Jogador
+
+role enganação
+
+## 178 · Mestre
+
+**Enganação de Eron** — `1d20+4` → [5] + 4 = **9**. O blefe falha.
+
+— Ivo, o da ponte? — A voz vem rente à fresta. — Trabalhei dois invernos com aquele homem. Até de costas eu conhecia a voz dele. Quem é tu?
+
+A bota recua. Dalva aproxima a lanterna do chão. Por um instante, dois dedos tapam a luz que passa por baixo da porta. Quando se recolhem, deixam sangue fresco na soleira.
+
+— Eu preciso sair daqui — diz a pessoa, agora mais longe da fresta. — Mas primeiro quero ouvir teu nome de verdade.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Portinhola lateral do dreno, dia 2, 8h44.
+- **NPCs presentes e relação** — Dalva está atrás de Eron. A pessoa trancada desconfia dele e afirma conhecer a voz de Ivo.
+- **Linha de missão ativa** — Identificar quem está atrás da portinhola e descobrir por que foi trancada.
+- **Eventos cruciais ocorridos** — O blefe falhou. Há sangue fresco na soleira. O ferrolho continua passado do lado de Eron.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e da rolagem confirmado.
