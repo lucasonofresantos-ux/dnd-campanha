@@ -1143,3 +1143,29 @@ Dalva molha a pena. — Vamos começar na carroça, então. Onde foi que tu rece
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão e da rolagem confirmado.
+
+## 121 · Jogador
+
+- o corpo está fechado na casa da Lídia se batendo para sair, deu trabalho tranca lá, ele disse que queria o manco e o outro que o virão na guarita, pior sorte o barqueiro manco pegamos antes dele e está agora trancado na sela por segurança... Mas quem será que é o outro em. Dalva?
+
+## 122 · Mestre
+
+Vou conferir o depoimento já registrado antes de continuar a cena na guarita.
+
+## 123 · Mestre
+
+— Quando voltei com Bento, o banco já tava vazio — diz Dalva. Ela deixa a pena suspensa sobre o livro. — Quem viu os dois foi Ivo, lá no estaleiro. Mateus, quando tu entrou com a carroça, quem abriu o portão pra ti?
+
+— Já tava aberto. — Mateus alisa o boné no joelho. — Tinha um sujeito lá dentro. Me ajudou a subir a urna. Na hora de baixar a ponta dele, pegou minha mão e botou por baixo. Disse que, se eu largasse, caía. Foi aí que vi a mão dele de perto.
+
+Dalva espera que ele continue. Mateus levanta a mão esquerda e dobra o anelar contra a palma. — **Faltava esse dedo.** Lembro porque a aliança tava no dedo do meio. Se esse é o homem que o Ivo viu, eu não sei. O que pegou na urna comigo eu conheço se vir de novo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério de Salgueiral, dia 2, 6h56.
+- **NPCs presentes e relação** — Dalva toma o depoimento de Mateus. Afonso guarda Damião na sala lateral. Lídia aguarda no pátio.
+- **Linha de missão ativa** — Identificar o homem que ajudou Mateus a carregar a urna e apurar se era o segundo homem visto por Ivo.
+- **Eventos cruciais ocorridos** — Segundo Mateus, o ajudante do galpão perdeu o anelar esquerdo e usa aliança no dedo médio dessa mão.
+- **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
