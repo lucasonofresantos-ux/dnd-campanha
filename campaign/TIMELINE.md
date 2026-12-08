@@ -127,3 +127,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 08h45: Eron abre o ferrolho. Dalva reconhece Rita, ferida na perna. Rita conta que foi ao enterro e mostra peça de bronze com três pregos em leque que afirma ter retirado da grade.
 
 08h46: Dalva recolhe o sinete com cera. Rita descreve o ataque e passos antes de ouvir o ferrolho. Dalva abre espaço na curva.
+
+08h47: Percepção 24. Eron vê marcas de garras no dreno e confirma sua ligação com a cova. A curva oculta a abertura na cabeceira.
