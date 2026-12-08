@@ -1084,3 +1084,29 @@ Mateus aproxima a folha da janela. — É minha. Entreguei a urna pro Bento. —
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão confirmado.
+
+## 115 · Jogador
+
+- bom e você conhece o Ivo da ponte do luto, o que morreu a esses dias?
+
+## 116 · Mestre
+
+Dalva pousa a pena e deixa Mateus responder.
+
+## 117 · Mestre
+
+— Conheço, sim. O Ivo da Lídia. Uma vez caiu uma roda da minha carroça na subida da ponte. Ele ficou comigo na chuva até a gente assentar o eixo de novo. — Mateus olha para o nome no livro. — Se eu tivesse visto a cara dele, sabia dizer se era ele.
+
+— A urna chegou fechada na minha mão — continua. — Quando deixei ela aqui, o Bento perguntou de quem era o gancho. Falei que já tinha visto um daqueles na mão do Ivo. Mais tarde, quando voltei pra buscar a carroça, o Bento já tinha ido cobrar o enterro. Foi aí que eu dei o homem por morto.
+
+Mateus empurra o livro de volta para Dalva. — Por que tu perguntou se eu conhecia ele?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério de Salgueiral, dia 2, 6h53.
+- **NPCs presentes e relação** — Mateus responde a Eron diante de Dalva. Damião continua separado, sob guarda de Afonso.
+- **Linha de missão ativa** — Conferir como surgiu a identificação de Ivo e de quem Mateus recebeu a urna.
+- **Eventos cruciais ocorridos** — Mateus afirma conhecer Ivo pessoalmente. Diz que mencionou o gancho a Bento e que só deu Ivo por morto depois da cobrança do enterro.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão confirmado.

@@ -83,3 +83,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 06h36: Dalva oferece 2 PO pela manhã de serviço com o depoimento de Mateus e exame da cova, pagáveis ao meio-dia mesmo sem identificação do morto. Oferta pendente, sem movimentação financeira.
 
 06h52: 2 PO aceitas a receber ao meio-dia; Damião sob custódia de Afonso. Ivo guarda barco e caixão. Mateus confirma assinatura mas diz que o campo do nome estava em branco. Lídia aguarda no pátio.
+
+06h53: Mateus afirma conhecer Ivo, ter comentado o gancho com Bento e ter dado a morte por certa após saber da cobrança. Pergunta por que Eron quis saber. São declarações ainda sem verificação.
