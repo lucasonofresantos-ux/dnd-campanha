@@ -1223,3 +1223,29 @@ Vou conferir a sequência das duas caixas no registro da sessão.
 - **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 130 · Jogador
+
+-- só vi um caixão até agora o outro ainda é para estar na cova...
+
+## 131 · Mestre
+
+Vou conferir o depoimento de Mateus para retomar a cena.
+
+## 132 · Mestre
+
+— Ah. Achei que já tinham aberto a cova. — Mateus passa o polegar pela borda do boné. — Se forem abrir, olha a tampa do lado dos pés. Quando a gente passou pelo portão do galpão, eu raspei a quina no ferrolho. Ficou uma lasca pendurada. Arranquei com a mão pra não prender na minha manga de novo.
+
+Dalva anota a marca antes que alguém possa ir conferir. — E tu viu essa caixa descer pra cova, Mateus?
+
+Ele balança a cabeça. — Deixei aqui na guarita. Foi aqui que o Bento me perguntou do gancho. Depois peguei a carroça e fui embora. — Mateus torna a olhar pra ti. — Se tu quer saber quem botaram debaixo da terra, Eron, eu também quero. A Lídia me agradeceu por trazer o marido dela pra casa. E eu deixei ela agradecer.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério de Salgueiral, dia 2, 6h58.
+- **NPCs presentes e relação** — Dalva ouve Mateus com Eron. Afonso guarda Damião na sala lateral. Lídia está no pátio.
+- **Linha de missão ativa** — Conferir a cova em nome de Ivo e identificar quem recebeu a urna depois da entrega.
+- **Eventos cruciais ocorridos** — Mateus diz que deixou a urna na guarita e não presenciou o enterro. Segundo ele, falta uma lasca numa quina da tampa, do lado dos pés. A cova continua fechada.
+- **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
