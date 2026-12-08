@@ -1,20 +1,20 @@
 campaign_id: SINO-DOS-AFOGADOS
 session: 1
 day: 2
-location: barranco fora do cemitério, saída do dreno
+location: dreno sob o cemitério, após a primeira curva
 rules: SRD 5.2.1, DMG 2024, exceções pessoais iniciais do Eron
 level: 1
 xp: 175
 hp: 12
 ac: 16
-position: margem ao lado da proa, ao alcance da mão
+position: diante de portinhola à esquerda; água segue à direita
 combat: encerrado; carniçal morto
 conditions: []
 skeleton: destruído
-scene: Eron e Dalva com Anselmo na margem; bote amarrado
+scene: Eron na frente, Dalva com lanterna atrás; pessoa desconhecida do outro lado da porta; Anselmo encaminhado à guarita
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "08:36"
+time_approx: "08:43"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio
@@ -37,10 +37,11 @@ cloth_testimony: Mateus confirma ter segurado a lona e afirma ter medido uma cai
 urn_delivery_claim: Mateus declara que deixou a urna na guarita e arrancou lasca da quina da tampa do lado dos pés.
 body_identity: Sena identifica como Gaspar o homem na cova atribuída a Ivo pelos três pontos no queixo; ligação com o corpo visto no estaleiro ainda por confirmar.
 grave_findings: lasca ausente na quina da tampa do lado dos pés; morto com terra seca no cabelo e cinco dedos esquerdos; Sena diz que enterrou Gaspar oito dias antes e que a filha denunciou a lápide deslocada.
-gaspar_grave: caixão vazio; passagem desobstruída e inexplorada.
+gaspar_grave: caixão vazio; passagem explorada até a curva.
 drain_clues: raízes cortadas; pegada de salto sob riscos de garras; tijolos e curva a cerca de três metros; grade ao pé do muro; Sena indica saída no barranco externo.
 drain_access: pelo portão, seguir o muro externo até o salgueiro rachado e descer os degraus ao barranco; Dalva se oferece para acompanhar Eron.
 drain_outlet: duas pegadas lado a lado voltadas ao túnel; sulco até a margem, tira de pano cru presa na raiz.
 boatman_statement: apresenta-se como Anselmo do estaleiro; diz ter ajudado Mateus a carregar a urna, puxado Damião do dreno e marcado encontro ali com ele hoje.
 anselmo_account: um corpo grisalho do dreno, caixa azul no bote, transferência no galpão para urna dos cavaletes que Mateus levou; Anselmo pegou pelos ombros e viu Ivo; Nuno combinou oito pratas, Damião pagou quatro.
 anselmo_knowledge: desconhece o nome de Eron e a identidade do corpo que transportou; vocativo anterior corrigido em sessão.
+drain_door: ferrolho passado do lado de Eron; água avermelhada, bota e voz atrás da porta.
