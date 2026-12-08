@@ -1617,3 +1617,31 @@ Dalva fecha o livro sobre o dedo pra marcar a página. — Quem reconheceu **Gas
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 172 · Jogador
+
+- ta este ai tem mais nada, vamos voltar e descer para o dreno de uma vez
+
+role percepção
+
+## 173 · Mestre
+
+Vou rolar Percepção para a descida pelo dreno com Dalva.
+
+## 174 · Mestre
+
+— Anselmo, espera na guarita. Diz ao Afonso que eu pedi — manda Dalva. Ele sobe os degraus na frente de vocês. De volta à cova de Gaspar, Sena acende uma lanterna e a entrega a Dalva. Tu entras pela abertura junto à cabeceira. Dalva vem atrás, com a luz baixa o bastante pra passar sob o teto de tijolos.
+
+**Percepção de Eron** — `1d20+7` → [18] + 7 = **25**. Logo depois da curva, tu ouves a água seguir para a direita, rumo ao barranco. Da esquerda vem outro som, bem perto do chão. É o roçar de uma sola na pedra. Quando a luz de Dalva alcança a parede, tu distingues a fresta de uma portinhola de madeira escura, quase da mesma cor do lodo. Por baixo dela escorre um fio de água avermelhada. **O ferrolho fica do teu lado. Está passado.**
+
+O roçar recomeça. Pela fresta inferior, tu vês a ponta de uma bota recuar um palmo. Alguém do outro lado puxa o ar entre os dentes e sussurra, com a boca quase no chão. — Pelo amor dos deuses, quem tá aí? — Dalva para atrás de ti. A passagem é estreita demais pra ela te ultrapassar.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Dentro do dreno, após a primeira curva a partir da cova de Gaspar. Dia 2, 8h43.
+- **NPCs presentes e relação** — Dalva ilumina a passagem atrás de Eron. Uma pessoa ainda desconhecida falou do outro lado da portinhola.
+- **Linha de missão ativa** — Investigar o uso do dreno e identificar quem está atrás da porta.
+- **Eventos cruciais ocorridos** — Eron localizou uma portinhola fechada por um ferrolho acessível do dreno. O curso da água segue à direita, em direção ao barranco.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e da rolagem confirmado.
