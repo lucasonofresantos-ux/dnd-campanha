@@ -1056,3 +1056,31 @@ Ela deixa em branco a linha da assinatura. A poucos passos, o barqueiro aguarda 
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão confirmado.
+
+## 112 · Jogador
+
+- já fui guarda e investigador mas a história é longa, bom 2 PO já deve pagar a noite e a comida de hoje e sobrar um pouco, vamos ver este Mateus de uma vez e acharia interessante manter este aí em prisão preventiva, para não ter sumir e não avisar ninguém, tô curioso para saber quem era que morreu duas vezes
+
+## 113 · Mestre
+
+Dalva anota o acerto das duas peças de ouro e chama o barqueiro à margem.
+
+## 114 · Mestre
+
+— Fechado, Eron. Duas de ouro ao meio-dia. — Dalva se volta para o barqueiro. — Tu admitiu que levou um corpo e avisou o Mateus quando o Ivo viu. Vai ficar sob guarda enquanto eu confiro teu depoimento. Qual é teu nome?
+
+— Damião. — Ele estende a mão para Ivo por hábito, mas a recolhe antes que Ivo precise decidir se ajuda. Sobe pelo corrimão, poupando o tornozelo. Dalva o acompanha até a guarita. Lá, Afonso o acomoda no banco da sala lateral e fica com ele, de porta fechada. Lídia vem junto para a abertura da cova. Ivo fica na ponte, de olho no barco e no caixão.
+
+**Às 6h52, vocês encontram Mateus** no pátio da capela, onde Bento lhe pediu que esperasse. Dalva o leva para a sala da frente, fora do alcance da voz de Damião, e abre o registro do enterro. Põe o dedo junto ao nome de Ivo. — Essa assinatura é tua?
+
+Mateus aproxima a folha da janela. — É minha. Entreguei a urna pro Bento. — Ele olha de novo para a linha e franze a testa. — Mas fui eu que pedi pra ele deixar esse espaço em branco. Quando descarreguei a carroça, **ainda não tinha nome nenhum ali**. — Dalva anota as palavras dele e deixa o livro aberto entre vocês. Mateus ergue os olhos para ti.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Sala da frente da guarita do cemitério, Salgueiral. Dia 2, 6h52.
+- **NPCs presentes e relação** — Mateus presta depoimento a Eron e Dalva. Afonso mantém Damião sob guarda, separado. Lídia aguarda no pátio.
+- **Linha de missão ativa** — Apurar de quem Mateus recebeu a urna e como ela foi atribuída a Ivo. A identidade do esqueleto e a de quem está na cova seguem em aberto.
+- **Eventos cruciais ocorridos** — Mateus reconheceu a assinatura e declarou que o campo do nome estava em branco na entrega. Eron aceitou **2 PO pela manhã de serviço**, a receber ao meio-dia.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão confirmado.
