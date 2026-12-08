@@ -1169,3 +1169,33 @@ Dalva espera que ele continue. Mateus levanta a mão esquerda e dobra o anelar c
 - **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 124 · Jogador
+
+- tu ajudou a cortar o pano do caixão?
+
+## 125 · Mestre
+
+Vou conferir o que já foi dito sobre o pano durante o interrogatório.
+
+## 126 · Mestre
+
+— Ajudei. — Mateus estica o braço sobre a mesa e aperta o polegar contra a madeira. — Segurei a lona assim. Damião passou a faca rente ao meu dedo. Fui eu que pedi o pedaço pra forrar o fundo da caixa.
+
+— E como é que tu sabia o tamanho, Mateus? — pergunta Dalva.
+
+Ele recolhe a mão. — Medi com um barbante. Pelo lado de dentro.
+
+A pena de Dalva para. — Tu acabou de dizer que recebeu a urna fechada.
+
+— Recebi. Mas essa que eu medi tava aberta. — Mateus olha pra ti. — Eron, tu viu o pano. **Em qual das duas tu achou ele?**
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério de Salgueiral, dia 2, 6h57.
+- **NPCs presentes e relação** — Mateus depõe diante de Eron e Dalva. Afonso mantém Damião separado. Lídia aguarda no pátio.
+- **Linha de missão ativa** — Esclarecer por que Mateus fala em duas caixas e qual delas foi enterrada.
+- **Eventos cruciais ocorridos** — Mateus confirma que segurou a lona para Damião cortar. Afirma ter medido uma caixa aberta. Eron encontrou o forro no caixão recuperado do rio. A cova segue fechada.
+- **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
