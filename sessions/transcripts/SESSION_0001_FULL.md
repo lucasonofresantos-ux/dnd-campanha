@@ -1421,3 +1421,31 @@ Dalva se agacha ao teu lado. — Isso explica o que ele veio comer. Agora, quem 
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e das rolagens confirmado.
+
+## 151 · Jogador
+
+- mas que caralho que tem aqui que os mortos não ficam mortos, povo teimoso do caralho ja é o segundo que morre duas vezes, e oque sera que tem nesse tunel?
+
+role percepção e investigação para o tunel e os arredores ve se acho alguma coisa que ajude
+
+## 152 · Mestre
+
+Vou rolar Percepção e Investigação para o que Eron consegue ver e ouvir junto à entrada, sem presumir que ele entrou no túnel.
+
+## 153 · Mestre
+
+Dalva olha de esguelha pro carniçal. — Por mim, esse já pode ficar morto de uma vez. — Ela finca o cabo da lança na terra e faz sinal pra Sena parar de mexer nas pás. O cemitério aquieta.
+
+**Percepção** — `1d20+7` → [8] + 7 = **15**. Da cabeceira da cova, tu ouves água correndo por dentro da passagem. A luz do dia alcança uns três metros. Nesse trecho, a terra dá lugar a duas paredes de tijolo, baixas o bastante pra um homem ter de andar de quatro. Mais adiante há uma curva. Por cima, na direção dela, tu avistas uma grade de ferro ao pé do muro do cemitério. Uma folha seca presa entre as barras treme quando sai ar pela grade.
+
+**Investigação** — `1d20+6` → [10] + 6 = **16**. No encontro da cova com os tijolos, tu encontras marcas que a luta deixou intactas. Algumas raízes foram cortadas rente. Na argila logo abaixo ficou a impressão de um salto de bota. Os riscos das garras atravessam a marca do salto. **Alguém de botas esteve nessa abertura antes da passagem do carniçal que deixou os riscos.** A terra revolvida termina nos tijolos antigos. Sena reconhece a construção quando Dalva lhe mostra a grade. — É o dreno velho. A água dele sai no barranco, do lado de fora do muro. Faz anos que eu não vou lá embaixo. — Da cova, tu não consegues ver além da curva.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cabeceira da sepultura original de Gaspar, dia 2, 8h23.
+- **NPCs presentes e relação** — Dalva acompanha o exame. Sena identificou o dreno. Lídia continua junto ao corpo de Gaspar.
+- **Linha de missão ativa** — Descobrir quem abriu a ligação entre a cova e o dreno e se ela foi usada para retirar Gaspar.
+- **Eventos cruciais ocorridos** — Raízes cortadas e uma pegada sob riscos de garras indicam atividade anterior à passagem da criatura. Sena indicou a saída do dreno no barranco. Eron examinou a entrada e os arredores, sem avançar pelo túnel.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e das rolagens confirmado.
