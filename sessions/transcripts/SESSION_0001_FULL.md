@@ -1275,3 +1275,29 @@ Dalva pousa a pena. — Mateus, quando Damião te contou que alguém tinha visto
 - **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 136 · Jogador
+
+- vamos para a cova, melhor já ver isso de uma vez
+
+## 137 · Mestre
+
+Vou conferir os detalhes da sepultura e do caixão antes de narrar a abertura.
+
+## 138 · Mestre
+
+Lídia te leva até uma cruz de madeira com o nome de Ivo. Sena já espera com duas pás. Antes que a coveira comece, Lídia tira do pé da cruz um raminho de alecrim murcho e guarda no bolso. Dalva examina a terra, faz um esboço no livro e pega a segunda pá. Às **7h40**, Sena se ajoelha no fundo da cova e limpa a tampa com a manga. **Na quina do lado dos pés falta uma lasca comprida.** Dalva confere o desenho e dá espaço para Sena erguer a tampa.
+
+Dentro há um homem de barba grisalha, vestido com uma camisa de linho que escureceu nos punhos. Tem terra seca no cabelo, embora a terra da cova esteja molhada. Sena afasta a mortalha do queixo e larga o pano. — **É o Gaspar.** Fui eu que dei esses três pontos no queixo dele, pra boca ficar fechada no velório. — Ela ergue os olhos pra Dalva. — Enterrei esse homem faz oito dias. A filha dele veio reclamar da lápide fora do lugar. Fui eu que disse à menina que devia ter sido um bicho.
+
+Lídia olha o morto por cima do ombro de Sena. — Então a filha dele passou esses dias levando flor pra uma cova vazia? — Dalva deixa a pergunta em aberto. Do caminho entre as sepulturas, tu tens a urna à vista. A mão esquerda do morto repousa sobre a barriga, os cinco dedos inteiros. Sena continua ajoelhada ao lado dele.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cemitério de Salgueiral, junto à cova aberta em nome de Ivo. Dia 2, 7h40.
+- **NPCs presentes e relação** — Lídia testemunha a abertura. Sena reconhece o morto. Dalva registra o exame. Mateus ficou na guarita, separado de Damião.
+- **Linha de missão ativa** — Apurar como Gaspar foi parar na cova atribuída a Ivo e o que aconteceu na sepultura original.
+- **Eventos cruciais ocorridos** — A tampa tem a avaria descrita por Mateus. Sena identifica Gaspar pelos pontos que fez no queixo dele e vincula sua primeira sepultura à denúncia de violação.
+- **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
