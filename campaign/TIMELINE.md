@@ -121,3 +121,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 08h36: correção de continuidade, Anselmo não conhece o nome de Eron. Reitera o transporte de um único corpo; Sena é quem identifica Gaspar. Ossos da ponte sem identificação.
 
 08h43: Eron e Dalva entram pela cova. Percepção 25 revela porta fechada por fora e uma pessoa que pergunta quem está ali.
+
+08h44: Eron se apresenta como Ivo, Enganação 9. Pessoa trancada rejeita a voz e pede nome verdadeiro; sangue na soleira.
