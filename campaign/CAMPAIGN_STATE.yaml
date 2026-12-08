@@ -7,14 +7,14 @@ level: 1
 xp: 175
 hp: 12
 ac: 16
-position: caminho junto à sepultura original de Gaspar
+position: cabeceira da cova de Gaspar, fora do túnel
 combat: encerrado; carniçal morto
 conditions: []
 skeleton: destruído
 scene: Dalva e Eron junto ao carniçal no caminho; Sena perto da cova; Lídia junto ao corpo de Gaspar
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "08:18"
+time_approx: "08:23"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio
@@ -38,3 +38,4 @@ urn_delivery_claim: Mateus declara que deixou a urna na guarita e arrancou lasca
 body_identity: Sena identifica como Gaspar o homem na cova atribuída a Ivo pelos três pontos no queixo; ligação com o corpo visto no estaleiro ainda por confirmar.
 grave_findings: lasca ausente na quina da tampa do lado dos pés; morto com terra seca no cabelo e cinco dedos esquerdos; Sena diz que enterrou Gaspar oito dias antes e que a filha denunciou a lápide deslocada.
 gaspar_grave: caixão vazio; passagem desobstruída e inexplorada.
+drain_clues: raízes cortadas; pegada de salto sob riscos de garras; tijolos e curva a cerca de três metros; grade ao pé do muro; Sena indica saída no barranco externo.
