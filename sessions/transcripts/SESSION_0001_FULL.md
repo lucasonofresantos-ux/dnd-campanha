@@ -1199,3 +1199,27 @@ A pena de Dalva para. — Tu acabou de dizer que recebeu a urna fechada.
 - **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 127 · Jogador
+
+(mestre do que ele está falando?)
+
+## 128 · Mestre
+
+Vou conferir a sequência das duas caixas no registro da sessão.
+
+## 129 · Mestre
+
+**Fora de personagem:** Mateus acabou de dizer, pela primeira vez, que lidou com **dois caixões**. Segundo ele, um estava aberto quando ele mediu o fundo e ajudou Damião a cortar a lona azul. O outro já estava fechado quando ele o recebeu no galpão. É a essa diferença que ele se refere quando pergunta “em qual das duas?”.
+
+**O que o Eron sabe de primeira mão:** tu achou o pano pregado no fundo do caixão que puxou do rio, aquele de onde saiu o esqueleto. A cova em nome do Ivo continua fechada. Então tu sabe dizer *onde* achou o pano. Se o caixão do rio é mesmo a caixa que Mateus mediu, isso ainda depende da palavra dele.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério de Salgueiral, dia 2, 6h57. Cena pausada.
+- **NPCs presentes e relação** — Mateus depõe diante de Eron e Dalva. Afonso guarda Damião na sala lateral. Lídia aguarda no pátio.
+- **Linha de missão ativa** — Esclarecer o destino das duas caixas mencionadas por Mateus.
+- **Eventos cruciais ocorridos** — Esclarecimento fora de personagem. A pergunta de Mateus aguarda a resposta de Eron.
+- **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
