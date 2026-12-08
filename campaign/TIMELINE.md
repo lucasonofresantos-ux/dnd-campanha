@@ -99,3 +99,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 07h40: Dalva e Sena abrem a cova atribuída a Ivo diante de Lídia e Eron. Tampa compatível com depoimento de Mateus. Sena reconhece Gaspar, que sepultou oito dias antes e cuja filha reclamou de lápide deslocada.
 
 08h15: abertura da cova original de Gaspar confirma urna vazia e passagem subterrânea. Uma criatura emerge junto a Sena. Iniciativa pendente.
+
+08h15: Sena desengaja, Eron causa 17 de dano. Criatura e Dalva erram. Rodada 2, Sena se afasta; turno de Eron.
