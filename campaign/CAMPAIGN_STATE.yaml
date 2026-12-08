@@ -4,11 +4,11 @@ day: 2
 location: cemitério, sepultura original de Gaspar
 rules: SRD 5.2.1, DMG 2024, exceções pessoais iniciais do Eron
 level: 1
-xp: 75
+xp: 175
 hp: 12
 ac: 16
 position: cabeceira da cova, em alcance corpo a corpo; espada curta e adaga em mãos
-combat: rodada 2, turno de Eron; Sena 19, Eron 19, criatura 19, Dalva 16; criatura sofreu 17 de dano
+combat: encerrado na segunda rodada; criatura morta na entrada da passagem
 conditions: []
 skeleton: destruído
 scene: Sena fora da cova; Dalva em alcance corpo a corpo; Lídia junto ao corpo de Gaspar
@@ -37,4 +37,4 @@ cloth_testimony: Mateus confirma ter segurado a lona e afirma ter medido uma cai
 urn_delivery_claim: Mateus declara que deixou a urna na guarita e arrancou lasca da quina da tampa do lado dos pés.
 body_identity: Sena identifica como Gaspar o homem na cova atribuída a Ivo pelos três pontos no queixo; ligação com o corpo visto no estaleiro ainda por confirmar.
 grave_findings: lasca ausente na quina da tampa do lado dos pés; morto com terra seca no cabelo e cinco dedos esquerdos; Sena diz que enterrou Gaspar oito dias antes e que a filha denunciou a lápide deslocada.
-gaspar_grave: caixão vazio e passagem junto à cabeceira; criatura emergindo.
+gaspar_grave: caixão vazio e passagem junto à cabeceira; cadáver da criatura atravessado na entrada.
