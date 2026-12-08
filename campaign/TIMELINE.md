@@ -93,3 +93,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 06h57: Mateus confirma participação no corte e distingue a caixa medida por dentro da urna recebida fechada.
 
 06h58: Mateus descreve marca na tampa da urna entregue e afirma que não viu o enterro. Dalva registra antes do exame da cova.
+
+06h59: Mateus afirma que mediu a caixa vazia e que Damião identificou Ivo como testemunha. Diz desconhecer o nome do morto.
