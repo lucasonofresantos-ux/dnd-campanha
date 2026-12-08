@@ -95,3 +95,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 06h58: Mateus descreve marca na tampa da urna entregue e afirma que não viu o enterro. Dalva registra antes do exame da cova.
 
 06h59: Mateus afirma que mediu a caixa vazia e que Damião identificou Ivo como testemunha. Diz desconhecer o nome do morto.
+
+07h40: Dalva e Sena abrem a cova atribuída a Ivo diante de Lídia e Eron. Tampa compatível com depoimento de Mateus. Sena reconhece Gaspar, que sepultou oito dias antes e cuja filha reclamou de lápide deslocada.
