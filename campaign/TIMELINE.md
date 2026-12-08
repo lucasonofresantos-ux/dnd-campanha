@@ -103,3 +103,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 08h15: Sena desengaja, Eron causa 17 de dano. Criatura e Dalva erram. Rodada 2, Sena se afasta; turno de Eron.
 
 08h15: rodada 2, Eron derrota a criatura com a espada e Ataque Furtivo. 100 XP para Eron (175 acumulados), combate encerrado.
+
+08h18: Dalva ajuda Eron a retirar o cadáver. Eron identifica um carniçal. Entrada do túnel livre.
