@@ -1030,3 +1030,29 @@ O barqueiro esfrega as mãos molhadas nas calças. Dessa vez responde olhando pr
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão confirmado.
+
+## 109 · Jogador
+
+- ótimo agora temos mais um para interrogar e uma cova para abrir e eu não tô ganhando nem uma moeda por isso, se bem que também não gastei nada ainda
+
+## 110 · Mestre
+
+Dalva tira a pena do papel quando te ouve falar em pagamento.
+
+## 111 · Mestre
+
+— Se tu continuar puxando caixão do rio antes do café, Eron, vou ter que comprar outra panela — diz Ivo. — A sopa de ontem e a cama foram por minha conta. Hoje eu ainda tava respirando pra botar a água no fogo. Pra mim, a conta fechou.
+
+Dalva espera Ivo terminar. — Já trabalhou pra guarda, Eron? Porque tu fez uma coisa que muito guarda esquece. Trouxe a caixa inteira. Se tivesse arrancado aquele pedaço azul, eu ia ter que explicar pro escrivão onde ele tava pregado. — Ela vira o livro numa página limpa. — Posso te oferecer **2 PO pela manhã de serviço**. Tu acompanha o depoimento de Mateus e o exame da cova, e me ajuda a registrar o que encontrar. Ao meio-dia eu te pago na guarita, mesmo que a gente ainda esteja sem o nome do morto.
+
+Ela deixa em branco a linha da assinatura. A poucos passos, o barqueiro aguarda sentado na borda do barco, com o pé enfaixado fora da água.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Ponte do Luto, junto à casa do pedágio. Dia 2, 6h36.
+- **NPCs presentes e relação** — Dalva oferece trabalho remunerado. Ivo e Lídia são teus anfitriões. O barqueiro permanece disponível para perguntas.
+- **Linha de missão ativa** — Ouvir Mateus e examinar a sepultura na presença de Lídia.
+- **Eventos cruciais ocorridos** — Oferta de **2 PO**, com pagamento ao meio-dia, pendente da resposta de Eron. Nenhuma moeda mudou de mãos.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão confirmado.
