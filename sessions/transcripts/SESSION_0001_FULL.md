@@ -1557,3 +1557,35 @@ Tu agarras a proa e sentes a madeira bater de leve contra a raiz. Dalva apanha a
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 166 · Jogador
+
+- amarra este bote e desce para a gente conversar
+
+role intuição
+
+- e me explique exatamente tudo desde que recebeu a urna ou caixão e quantos foram
+
+## 167 · Mestre
+
+Vou rolar Intuição e conferir os depoimentos anteriores para distinguir o que Anselmo viu do que ele só ouviu contar.
+
+## 168 · Mestre
+
+Anselmo dá mais uma volta na corda que Dalva já firmou. Depois se afasta da proa e fica de frente pra ti, com os dois pés no barranco.
+
+— **Duas caixas, Eron. Um corpo que eu vi.** Começou aqui mesmo. Damião me chamou pra fazer um frete até o estaleiro. Eu trouxe o bote. Quando cheguei, ele vinha saindo daquele dreno de costas. Puxei ele pelos braços, depois nós puxamos o embrulho que ele trazia numa corda. Era um homem de barba grisalha, enrolado num pano cru. A caixa com o forro azul já tava no bote. Deitamos o homem nela e eu remei até o galpão.
+
+— Lá dentro tinha outra urna, aberta, em cima de dois cavaletes. Damião pegou o morto pelos pés. **Eu peguei pelos ombros.** Passamos ele da caixa forrada pra urna dos cavaletes. Foi nessa hora que vi o Ivo no portão. Ele viu minha cara também. Damião fechou a tampa. Mais tarde o Mateus encostou a carroça e eu ajudei ele a subir aquela urna. A do forro azul ficou vazia no galpão. Foi a última vez que vi ela. — Anselmo esfrega a marca da corda na palma. — Damião me pagou metade do frete. A outra metade eu vinha buscar hoje. É por isso que tô aqui.
+
+**Intuição de Eron** — `1d20+5` → [17] + 5 = **22**. Quando Anselmo conta como ergueram o morto, as mãos dele repetem o movimento antes das palavras. A posição bate com o que Ivo te contou em separado. O trecho que ele atravessa depressa é o acerto do frete. Dalva pergunta quanto ele recebeu. Anselmo responde na hora. — Quatro pratas. — Ela pergunta quem combinou o preço. Dessa vez ele olha pra ela. — Eu disse que foi o Damião que *pagou*. Quem combinou as oito comigo foi **o Nuno, o calafate**.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Barranco junto à saída do dreno, dia 2, 8h35.
+- **NPCs presentes e relação** — Anselmo presta depoimento. Dalva acompanha Eron. O bote está amarrado.
+- **Linha de missão ativa** — Verificar a participação de Nuno no frete e descobrir quem retirou do galpão o caixão de forro azul.
+- **Eventos cruciais ocorridos** — Anselmo relata ter transportado um corpo em duas caixas sucessivas. Afirma que Damião pagou quatro das oito pratas combinadas com Nuno. A descrição do morto é compatível com Gaspar.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e da rolagem confirmado.
