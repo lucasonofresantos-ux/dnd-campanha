@@ -1301,3 +1301,31 @@ Lídia olha o morto por cima do ombro de Sena. — Então a filha dele passou es
 - **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 139 · Jogador
+
+- por favor responda e temos mais uma cova para abrir agora
+
+## 140 · Mestre
+
+Vou conferir o registro da primeira sepultura de Gaspar.
+
+## 141 · Mestre
+
+— O pai dela tá aqui, Lídia. Ela levou flor pro lugar errado, sim — responde Sena. — A menina me pediu que eu levantasse a pedra. Eu mandei ela pra casa. Quando ela vier hoje, deixa que eu conto.
+
+Lídia fica junto ao corpo de Gaspar. Duas fileiras adiante, Sena afasta um ramo de flores frescas e mostra a lápide torta. Ela e Dalva escavam até alcançar o caixão. Às **8h15**, Sena enfia os dedos sob a tampa. Ela vem solta. **O caixão está vazio.** No fundo ficou a marca escura de um corpo na mortalha. Perto da cabeceira, a terra cedeu sob a lateral da caixa. Duas tábuas estão partidas e, pelo vão, dá pra ver uma passagem estreita que segue por baixo das sepulturas.
+
+Uma mão cinzenta sai do vão, crava as unhas na borda do caixão e puxa o rosto de uma criatura para a luz. Tem terra entre os dentes. Sena está dentro da cova, junto aos pés da urna. Dalva está na borda oposta. **Eron está a três metros da criatura**, com a cabeceira à vista. Ela ergue o rosto na tua direção.
+
+**Rola iniciativa — 1d20 + 7.** Se preferir, posso rolar por ti.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cemitério de Salgueiral, sepultura original de Gaspar. Dia 2, 8h15.
+- **NPCs presentes e relação** — Sena está na cova. Dalva está na borda. Lídia ficou junto ao corpo de Gaspar.
+- **Linha de missão ativa** — Investigar a retirada do corpo e a passagem sob as sepulturas.
+- **Eventos cruciais ocorridos** — A urna original de Gaspar está vazia. Uma criatura surgiu pela abertura na cabeceira. Iniciativa pendente.
+- **Condições do jogador** — 12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
