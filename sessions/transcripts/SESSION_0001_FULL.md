@@ -862,3 +862,30 @@ Ivo estende a mão para a lamparina emprestada. — Eu mostro o caminho, Dalva. 
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP**. Inspiração Heroica disponível. Lamparina de Ivo em mãos.
 
 Commit da sessão confirmado.
+
+## 91 · Jogador
+
+- vamos lá então
+Role percepção para o caminho
+
+## 92 · Mestre
+
+Vou rolar a Percepção de Eron na descida até a ponte.
+
+## 93 · Mestre
+
+**Percepção de Eron** — `1d20+7` → [19] + 7 = **26**.
+
+Ivo recebe a lamparina de volta, apaga o pavio e segue contigo e Dalva pela margem. Na curva do salgueiro, tu reconheces o barco de fundo chato que viste na ida. Está amarrado logo abaixo da ponte. O barqueiro puxa a lona da popa para estendê-la no corrimão. Por um instante, a luz atravessa o tecido azul e deixa à mostra um recorte retangular numa das bordas. Tu distingues até a linha clara de uma costura antiga que termina no corte. **A cor e a bainha lembram o retalho do caixão.** Daqui, ainda é impossível saber se as bordas encaixam.
+
+Quando vocês chegam à casa do pedágio, Lídia está na porta da cozinha com duas mulheres da aldeia. Abre passagem para Dalva, que se agacha junto à caixa de pinho e começa a desenhar no livro a marca dos três pregos. Do lado da casa onde tu estás, ainda dá para ver o barqueiro. Ele torce uma ponta da lona sobre a água. Está a uns vinte passos.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Ao lado da casa do pedágio, Ponte do Luto. Dia 2, 6h25.
+- **NPCs presentes e relação** — Dalva examina o caixão. Ivo e Lídia estão junto à casa com duas moradoras. O barqueiro está no corrimão.
+- **Linha de missão ativa** — Investigar a origem do caixão e ouvir Mateus.
+- **Eventos cruciais ocorridos** — Eron percebeu um recorte na lona azul do barco. A comparação com o forro está em aberto. Lamparina devolvida a Ivo.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão e da rolagem confirmado.

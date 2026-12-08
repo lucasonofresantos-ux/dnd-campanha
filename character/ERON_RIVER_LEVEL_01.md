@@ -170,3 +170,5 @@ Após resgate: de pé, 1/12 PV, 75/300 XP.
 Dia 2 às 5h: descanso longo concluído. PV 12/12, dado de vida 1d8 disponível, Inspiração Heroica disponível, XP 75/300.
 
 Dia 2 de manhã: lamparina de Ivo emprestada até o encontro das 6h.
+
+Dia 2: lamparina devolvida a Ivo na descida do cemitério.
