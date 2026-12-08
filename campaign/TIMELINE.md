@@ -125,3 +125,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 08h44: Eron se apresenta como Ivo, Enganação 9. Pessoa trancada rejeita a voz e pede nome verdadeiro; sangue na soleira.
 
 08h45: Eron abre o ferrolho. Dalva reconhece Rita, ferida na perna. Rita conta que foi ao enterro e mostra peça de bronze com três pregos em leque que afirma ter retirado da grade.
+
+08h46: Dalva recolhe o sinete com cera. Rita descreve o ataque e passos antes de ouvir o ferrolho. Dalva abre espaço na curva.
