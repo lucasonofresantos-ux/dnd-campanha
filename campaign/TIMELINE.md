@@ -107,3 +107,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 08h18: Dalva ajuda Eron a retirar o cadáver. Eron identifica um carniçal. Entrada do túnel livre.
 
 08h23: Eron examina a entrada e os arredores. Encontra raízes cortadas e pegada anterior aos riscos de garras. Sena identifica dreno antigo com saída no barranco.
+
+08h24: Sena descreve o acesso externo à boca do dreno. Dalva se oferece para acompanhar. Eron permanece junto à cova.
