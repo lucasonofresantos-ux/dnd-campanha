@@ -943,3 +943,34 @@ Ele pousa a vara de comprido no fundo do barco. — Algum problema com a passage
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão confirmado.
+
+## 100 · Jogador
+
+- tecido interessante esse alí, é seda de defunto?
+Role intuição
+
+## 101 · Mestre
+
+Vou rolar Intuição para interpretar a reação do barqueiro à pergunta sobre a lona.
+
+## 102 · Mestre
+
+**Intuição de Eron** — `1d20+5` → [20] + 5 = **25**.
+
+— Seda? Com o que me pagam? — O barqueiro dá uma risada e ergue uma ponta da lona. — É pano de vela. Pode pegar.
+
+Ele estende o tecido para ti e vê Ivo ao teu lado. A mão fica parada no ar. — Ivo? Como é que tu... — Ele engole o fim da pergunta. Com o polegar, dobra a bainha para dentro da palma, cobrindo justo o ponto onde a linha clara foi cortada.
+
+**Tu percebes duas reações distintas.** O susto ao ver Ivo saiu antes que ele pudesse escolher as palavras. Já o gesto com a bainha foi preciso e veio depois de ele olhar para o corte. Ele reconhece Ivo e quer manter aquele remendo fora da tua vista. A ponta da lona continua estendida entre vocês.
+
+Dalva abre o livro na dobra do braço. — Tu ias perguntar alguma coisa ao Ivo. Pode terminar.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Margem da Ponte do Luto, dia 2, 6h30.
+- **NPCs presentes e relação** — O barqueiro reconheceu Ivo. Dalva acompanha a conversa. Lídia e as duas moradoras estão junto à casa.
+- **Linha de missão ativa** — Esclarecer o que o barqueiro sabe sobre Ivo e comparar a lona com o forro.
+- **Eventos cruciais ocorridos** — O barqueiro apresentou o tecido como pano de vela e tentou esconder a costura cortada. As peças ainda não foram comparadas.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão e da rolagem confirmado.

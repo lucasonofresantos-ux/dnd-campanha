@@ -73,3 +73,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 06h28: Lídia examina o remendo, Dalva desenha o corte. Eron vê barqueiro recolher lona e embarcar, tornozelo esquerdo enfaixado, cabo ainda amarrado. Identidade pendente.
 
 06h29: Ivo reconhece o rosto do barqueiro e declara tê-lo visto carregar o corpo pelos pés. Dalva aborda o homem; barco ainda amarrado.
+
+06h30: Intuição 25. Barqueiro oferece pano de vela, reconhece Ivo e oculta a costura cortada; oferece ponta ainda em mãos. Dalva pede que termine a pergunta.
