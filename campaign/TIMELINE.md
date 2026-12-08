@@ -101,3 +101,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 08h15: abertura da cova original de Gaspar confirma urna vazia e passagem subterrânea. Uma criatura emerge junto a Sena. Iniciativa pendente.
 
 08h15: Sena desengaja, Eron causa 17 de dano. Criatura e Dalva erram. Rodada 2, Sena se afasta; turno de Eron.
+
+08h15: rodada 2, Eron derrota a criatura com a espada e Ataque Furtivo. 100 XP para Eron (175 acumulados), combate encerrado.
