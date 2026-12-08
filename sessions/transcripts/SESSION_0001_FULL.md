@@ -1677,3 +1677,31 @@ A bota recua. Dalva aproxima a lanterna do chão. Por um instante, dois dedos ta
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e da rolagem confirmado.
+
+## 179 · Jogador
+
+Abro o ferrolho
+
+- então tu sabia que o Ivo não estava morto, bom, assim a gente pega oque esta acontecendo
+
+## 180 · Mestre
+
+O ferrolho raspa no aro de ferro e a portinhola cede. Dalva ergue a lanterna por cima do teu ombro.
+
+## 181 · Mestre
+
+A porta abre sobre um patamar de tijolos, um palmo acima da água. Uma mulher está sentada ali, com um lenço encharcado de sangue apertado contra a panturrilha. Ela protege os olhos da lanterna com a mão livre. — **O Ivo tá vivo?** Eu tava no enterro dele. O que eu sabia era que a voz do outro lado da porta era de um estranho.
+
+Dalva inclina a lanterna. — Rita? — A mulher baixa a mão. — Sou eu. Vim limpar a grade antes que o rio subisse. Tinha uma coisa entalada nela. Quando puxei, aquilo veio atrás e me abriu a perna. Me enfiei aqui. Ouvi alguém correr pelo dreno e passar o ferrolho. Gritei até ficar rouca.
+
+Rita tira do bolso uma peça de bronze do tamanho de uma moeda e a põe no tijolo, ao alcance da luz. Tem um cabo curto, próprio pra segurar entre dois dedos. Numa das faces, **três pregos em leque**, gravados em relevo. Tu já viste esse desenho na cera vermelha presa ao caixão do rio. — Foi isso que puxei da grade. Agora me dá espaço pra eu sair daqui, por favor. Essa perna já esfriou até o pé.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Portinhola aberta do dreno, dia 2, 8h45.
+- **NPCs presentes e relação** — Dalva reconheceu Rita, que está ferida na panturrilha e pede passagem.
+- **Linha de missão ativa** — Apurar como a peça de bronze chegou à grade e quem trancou Rita.
+- **Eventos cruciais ocorridos** — Rita diz que esteve no enterro atribuído a Ivo. A peça que ela mostrou traz o mesmo desenho encontrado no lacre do caixão do rio. Está no tijolo junto a ela.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
