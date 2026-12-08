@@ -117,3 +117,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 08h31: Eron segura a proa, Dalva amarra o bote. Anselmo desembarca e depõe sobre Mateus e Damião.
 
 08h35: Anselmo descreve duas caixas e um corpo. Atribui a Nuno o preço do frete e a Damião a primeira metade do pagamento. Eron obtém 22 em Intuição.
+
+08h36: correção de continuidade, Anselmo não conhece o nome de Eron. Reitera o transporte de um único corpo; Sena é quem identifica Gaspar. Ossos da ponte sem identificação.
