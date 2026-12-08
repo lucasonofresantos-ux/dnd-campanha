@@ -974,3 +974,29 @@ Dalva abre o livro na dobra do braço. — Tu ias perguntar alguma coisa ao Ivo.
 - **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
 
 Commit da sessão e da rolagem confirmado.
+
+## 103 · Jogador
+
+- posso ver este tecido inteiro, me interessei pelo corte?
+
+## 104 · Mestre
+
+O barqueiro olha para o polegar que ainda cobre a bainha.
+
+## 105 · Mestre
+
+— Pode. Segura aí que eu abro o resto. — O barqueiro solta a bainha e desenrola a lona sobre o corrimão. Agora tu vês a peça inteira. Num dos lados falta um retângulo. A lâmina passou pelo meio de um remendo, deixando meia carreira de pontos claros na borda do recorte.
+
+Dalva pede à Lídia que segure uma ponta. Juntas, elas estendem a lona ao lado do caixão. O retalho azul ainda está pregado no fundo, mas a beirada solta alcança a lona. Lídia aproxima as duas bordas. A linha clara continua de uma para a outra. Até um pequeno desvio no corte, onde a lâmina pegou em duas camadas de pano, encaixa dos dois lados. **O retalho do caixão saiu desta lona.**
+
+— Foi no estaleiro que cortaram — diz o barqueiro, do barco. — Eu tava lá. A faca era minha. — Dalva ergue os olhos do encaixe. — E quem tava com ela na mão?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Junto à casa do pedágio, Ponte do Luto. Dia 2, 6h33.
+- **NPCs presentes e relação** — Lídia e Dalva conferiram o encaixe diante de Eron. Ivo está na margem. O barqueiro permanece a bordo.
+- **Linha de missão ativa** — Identificar quem cortou o tecido e como ele chegou ao caixão.
+- **Eventos cruciais ocorridos** — A comparação confirmou a origem do retalho. Segundo o barqueiro, o corte foi feito no estaleiro com uma faca que lhe pertencia.
+- **Condições do jogador** — **12/12 PV · CA 16 · 75/300 XP · Inspiração Heroica disponível.**
+
+Commit da sessão confirmado.
