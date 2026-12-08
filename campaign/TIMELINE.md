@@ -111,3 +111,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 08h24: Sena descreve o acesso externo à boca do dreno. Dalva se oferece para acompanhar. Eron permanece junto à cova.
 
 08h29: Eron e Dalva chegam à saída do dreno. Eron vê pegadas, sulco e pano, e percebe alguém em bote atrás do salgueiro.
+
+08h30: Eron sinaliza a Dalva. O homem no bote corresponde à descrição da mão pelo Mateus e afirma ter entregado um caixão. A amarra escorrega.
