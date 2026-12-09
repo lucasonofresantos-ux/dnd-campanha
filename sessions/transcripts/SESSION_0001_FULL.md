@@ -2468,3 +2468,31 @@ Dalva não encerra o depoimento só com a confissão. Mateus indica onde esconde
 - **Condições do jogador** — **12/12 PV · CA 16 · 250/300 XP**. Eron recebeu **2 PO** pelo serviço e **75 XP** pela conclusão da investigação. Inspiração Heroica disponível.
 
 Commit da sessão e das rolagens confirmado.
+
+## 267 · Jogador
+
+- uma unica coisa em aberto... quem e por que compra ossadas
+
+## 268 · Mestre
+
+Dalva puxa a cadeira para perto da janela e torna a abrir o caderno de entregas.
+
+## 269 · Mestre
+
+— O nome eu não tenho — diz Dalva. — Mas três entregas dão ao Mateus três oportunidades de ter aprendido alguma coisa sobre o freguês. — Ela chama Afonso e pede que traga o preso de volta à mesa. Desta vez, deixa o caderno fechado. — Mateus, alguma vez ele recusou uma carga?
+
+— A primeira. Faltava a mão esquerda. Na manhã seguinte encontrei o saco no mesmo degrau onde tinha deixado. O dinheiro continuava dentro. — Mateus esfrega o rosto. — Pensei que tinha errado o dia. Aí vi que tinham desatado o saco, separado os ossos do braço e amarrado o cordão no punho, bem onde faltava a mão. Quando levei a ossada completa, pagaram.
+
+— **Então alguém conferia se os ossos formavam um corpo inteiro** — diz Dalva. — Isso eu entendo. Pra quê, ainda não. O esqueleto que tu enfrentou me dá um palpite bem ruim, Eron, mas quero saber onde essa carga ia parar. — Ela volta a Mateus. — Que degrau?
+
+— **O terceiro da escada de pedra do moinho velho**, rio abaixo. Na vazante dá pra chegar a pé pelo barranco. — Ele olha pela janela, na direção do rio. — O saco que devolveram ficou preso numa argola debaixo desse degrau. Foi assim que eu achei ele antes que a água levasse.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério de Salgueiral, dia 2, 15h16.
+- **NPCs presentes e relação** — Dalva conduz a conversa. Mateus depõe sob a guarda de Afonso.
+- **Linha de missão ativa** — Identificar quem recolhia as ossadas na escada do moinho velho e para que as usava.
+- **Eventos cruciais ocorridos** — Mateus afirma que uma carga incompleta foi devolvida e que só recebeu após entregar a ossada completa. Indicou um ponto de entrega que pode ser verificado. A ligação do comprador com o esqueleto da ponte continua sem prova.
+- **Condições do jogador** — **12/12 PV · CA 16 · 250/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
