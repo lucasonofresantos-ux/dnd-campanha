@@ -1977,3 +1977,29 @@ Enquanto eles conversam, tu examinas os cavaletes, o chão e o portão do rio. A
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e da rolagem confirmado.
+
+## 212 · Jogador
+
+- Dalva da um olhada nisso, oque você acha
+
+## 213 · Mestre
+
+Dalva fecha o livro sobre o lápis e vem se agachar ao teu lado.
+
+## 214 · Mestre
+
+— Quarenta e sete. O mesmo do recibo da Lídia. — Dalva inclina a cabeça pra enxergar o chumbo sob a prateleira. — E tu lembra dos sulcos no papel? “Estaleiro” e “volta vazia”. O estaleiro já aparecia naquela conta antes de a gente achar isso aqui.
+
+Ela desenha a posição das duas gotas e do cordão. — **Eu acho que essa etiqueta acompanhou o transporte.** O que eu queria saber é quando botaram o nome do Ivo no quarenta e sete. Mateus diz que entregou a urna com esse campo em branco. Se ele falou a verdade, alguém pode ter usado um número que já existia pra dar nome a um morto que ninguém tinha visto de cara.
+
+Dalva recolhe o cordão com a etiqueta, embrulha os dois numa folha limpa e anota onde tu os achaste. Guarda o embrulho separado do sinete. — Quero ouvir da boca do Bento quem pediu o lançamento e quem deu o nome depois. — Ela volta os olhos para o canhoto sobre a bancada. — Nuno, naquele frete do inverno passado, em que hora tu recebia o número da carga?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, dia 2, 9h31.
+- **NPCs presentes e relação** — Dalva examina o achado de Eron. Nuno está junto à bancada. Ivo acompanha.
+- **Linha de missão ativa** — Reconstituir quando o número 47 foi atribuído ao transporte e quando o nome de Ivo entrou no registro.
+- **Eventos cruciais ocorridos** — Dalva relacionou a etiqueta aos sulcos do recibo e recolheu o cordão com o chumbo. Sua hipótese depende de conferir como o lançamento foi feito.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
