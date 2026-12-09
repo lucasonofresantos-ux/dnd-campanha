@@ -2322,3 +2322,29 @@ Dalva aproxima o livro dela da janela e copia a frase inteira, inclusive a parte
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e da rolagem confirmado.
+
+## 252 · Jogador
+
+- isso é uma boa pergunta
+
+## 253 · Mestre
+
+Alda mantém a guia aberta enquanto Dalva termina de copiar a linha da testemunha.
+
+## 254 · Mestre
+
+— Então vamos ouvir a resposta dele — diz Dalva. Da porta da sacristia, ela pede a um ajudante da capela que vá à guarita chamar Bento. A guia fica aberta sobre a mesa, na mesma posição em que tu leste os sulcos.
+
+Bento chega com as mangas ainda arregaçadas. Dalva gira a folha para ele. — Quem te disse que o morto era o Ivo, Bento? — Ele aproxima o papel da janela para ler. O dedo dele para na palavra *reconhecimento*.
+
+— O Mateus me disse: “Esse gancho é do Ivo.” Lembro das palavras porque foi isso que eu perguntei: “De quem é o gancho?” — Bento passa a mão pela testa. — **Quem escreveu que o morto era o Ivo fui eu.** A urna tava fechada. Quando fui cobrar da Lídia, falei com ela como se eu tivesse visto o rosto do marido. — Ele deixa a guia na mesa. — Fui eu que levei esse papel pra irmã também.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Sacristia de Salgueiral, dia 2, 10h52.
+- **NPCs presentes e relação** — Bento presta depoimento diante de Eron, Dalva e Alda.
+- **Linha de missão ativa** — Apurar quem escreveu a instrução de transporte que deixou os sulcos na guia e no recibo.
+- **Eventos cruciais ocorridos** — Bento assume a identificação de Ivo na guia. Segundo ele, Mateus reconheceu o gancho e a urna permaneceu fechada. Bento afirma ter levado a guia à capela.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
