@@ -2235,3 +2235,29 @@ Ela se volta para Inês. — Teu pai foi tirado da sepultura. Até aqui, tudo qu
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 242 · Jogador
+
+- carniçal é um morto vivo que come carne de gente morta, então é alguém que também morreu mais uma vez, adicione nas suas orações para um velório que não se levante novamente e por favor fechem bem o caixão dessa vez, com correntes se tiver
+
+## 243 · Mestre
+
+Inês fica junto à cabeceira enquanto Sena vai buscar a tampa.
+
+## 244 · Mestre
+
+— Sim, o carniçal era um morto-vivo. Quem ele foi em vida, eu não sei — responde Alda. — E faço a oração, sim.
+
+Inês ajeita a mortalha sobre o ombro do pai. — Pode pôr a corrente. Só tira aquela cruz com o nome do Ivo. Se alguém vier hoje, quero que saiba quem tá aqui. — Sena retira a cruz e traz da guarita uma corrente de içar pedra. Enquanto ela prepara a tampa, Alda se ajoelha perto o bastante para Inês ouvir sua voz por cima do vento. — Que Gaspar descanse. Que mão alguma o arranque outra vez de sua sepultura. E que sua filha possa voltar aqui com flores e encontrar tudo como deixou. — Inês pousa o ramo junto aos pés do pai e faz sinal a Sena.
+
+Sena assenta a tampa. Ela e Dalva passam a corrente por baixo da urna, apertam a volta sobre a madeira e fecham o cadeado. Sena entrega a chave a Inês e escreve **Gaspar** numa tábua limpa. — A terra eu deixo pra depois — diz. — Primeiro vou te arranjar uma cova longe daquele dreno. — Pela primeira vez desde que chegou, Inês solta o ar sem olhar pra abertura no chão.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cemitério de Salgueiral, junto à urna de Gaspar. Dia 2, 10h34.
+- **NPCs presentes e relação** — Alda fez a prece. Inês autorizou o fechamento. Sena e Dalva prenderam a urna com corrente.
+- **Linha de missão ativa** — Conferir o lançamento 47 no livro da sacristia e ouvir Inês sobre a primeira violação.
+- **Eventos cruciais ocorridos** — O caixão de Gaspar está fechado e acorrentado. Inês guarda a chave. A identificação de Ivo foi retirada e o reenterro de Gaspar aguarda nova cova.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
