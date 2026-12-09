@@ -133,3 +133,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 09h05: Rita retirada do dreno. Na casa de Ivo, o sinete encaixa no lacre, inclusive o defeito no prego do meio. Pendentes Nuno e a filha de Gaspar.
 
 09h17: Ivo guia Eron e Dalva até Nuno. Percepção 24 revela lasca no ferrolho e atenção de Nuno aos pulsos de Ivo.
+
+09h18: Intuição 15. Nuno fica cauteloso ao ouvir a pena de Dalva e confirma o preço do frete.
