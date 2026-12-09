@@ -2290,3 +2290,35 @@ Dalva pousa ao lado do livro o embrulho com a etiqueta de chumbo. — Irmã, qua
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 248 · Jogador
+
+?
+
+## 249 · Jogador
+
+role investigação
+
+## 250 · Mestre
+
+Vou rolar Investigação de Eron para examinar a guia 47 e compará-la com a anotação de Alda.
+
+## 251 · Mestre
+
+**Investigação de Eron** — `1d20+6` → [16] + 6 = **22**.
+
+Tu estendes a guia 47 ao lado do livro. Na frente, acima da assinatura de Bento Faria, está escrito **“Ivo da Ponte — reconhecimento pelo gancho”**. Alda copiou o nome para a margem do livro e deixou de fora o motivo da identificação. A linha da guia reservada a quem reconheceu o morto está em branco.
+
+Ao virar a folha contra a luz da janela, tu percebes que a tinta atravessou o papel em dois pontos. Isso te permite distinguir o que é tinta do que são apenas **sulcos de escrita**. No verso, sem tinta nenhuma, aparecem as palavras **“estaleiro”** e **“volta vazia”**, na mesma ordem que tu leste no recibo de Lídia. Alguém escreveu essa instrução com outros papéis por baixo. A pressão da pena deixou vestígio tanto na guia quanto no recibo. A assinatura de Bento está na frente. Os sulcos, por si, não identificam a mão que escreveu a instrução.
+
+Dalva aproxima o livro dela da janela e copia a frase inteira, inclusive a parte do gancho. — Mateus disse que pôs o gancho em cima da tampa. Agora eu quero que o Bento me mostre quem olhou praquela tampa e mandou escrever *reconhecimento*. — Alda mantém a guia aberta sobre a mesa. — Quando esse papel chegou aqui, essa palavra já tava nele.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Sacristia de Salgueiral, dia 2, 10h45.
+- **NPCs presentes e relação** — Alda apresentou a guia original. Dalva registrou o teor e os sulcos observados por Eron.
+- **Linha de missão ativa** — Apurar com Bento quem autorizou identificar Ivo pelo gancho e quem escreveu a instrução de transporte.
+- **Eventos cruciais ocorridos** — A guia 47 identifica Ivo pelo gancho, traz a assinatura de Bento e deixa em branco o campo da testemunha. Os sulcos ligam a guia ao recibo de Lídia.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e da rolagem confirmado.
