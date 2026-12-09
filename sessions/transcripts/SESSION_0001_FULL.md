@@ -1757,3 +1757,29 @@ Dalva inclina a lanterna. No braço direito, que leva ao barranco, tu distingues
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e da rolagem confirmado.
+
+## 188 · Jogador
+
+- vamos voltar de uma vez, e ver se isso aqui encaixa na marca do caixão e acho que tem mais dois que não falamos ainda não é mesmo
+
+## 189 · Mestre
+
+Vou conferir quem já prestou depoimento e levar a cena até a comparação do sinete com o lacre.
+
+## 190 · Mestre
+
+Tu recuas até a curva e dás passagem a Rita. Dalva vai à frente com a lanterna. Na cabeceira da cova, Sena estende os braços e ajuda a ferida a subir. Ao ver o carniçal estirado no caminho, Rita pede que virem a mão dele à luz. — Foi uma mão assim que me pegou. A cara eu não cheguei a ver. — Sena fica com ela, e Lídia vai buscar quem cuide da perna.
+
+Às **9h05**, Ivo afasta a lona que protege o caixão junto à parede de casa. Dalva segura o cordão rompido enquanto tu aproximas o bronze da cera endurecida. **O sinete encaixa.** Os três pregos assentam nas respectivas marcas. O detalhe decisivo está no prego do meio. Falta uma lasquinha num canto da cabeça de bronze, e ali a cera conservou uma pontinha em relevo. Tu sentes a peça assentar sem precisar apertar. Dalva desenha o defeito no livro antes de embrulhar o sinete de novo.
+
+— Sim, faltam **Nuno, o calafate, e a filha de Gaspar** — diz Dalva. — Do Nuno eu quero ouvir por que combinou oito pratas pelo frete, como diz o Anselmo. E foi a filha que encontrou a lápide fora do lugar. Até agora só ouvimos da boca da Sena o que ela viu naquela manhã. — Ivo se afasta da parede pra deixar vocês passarem. — O galpão do Nuno eu sei mostrar. Já estive lá.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Junto ao caixão do rio, na casa de Ivo em Salgueiral. Dia 2, 9h05.
+- **NPCs presentes e relação** — Dalva guarda o sinete. Ivo se oferece para indicar o galpão. Rita saiu do dreno e ficou aos cuidados de Sena enquanto Lídia busca ajuda.
+- **Linha de missão ativa** — Ouvir Nuno sobre o frete e a filha de Gaspar sobre a violação da cova. Descobrir quem usou o sinete.
+- **Eventos cruciais ocorridos** — O encaixe e o defeito no prego central ligam o sinete de Rita ao lacre do caixão recuperado do rio.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
