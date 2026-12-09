@@ -2105,3 +2105,29 @@ Nuno continua olhando o rasgo no teu couro. Quando estende a mão pra pegar o ca
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 227 · Jogador
+
+- sim, e ainda temos que falar com a filha do Gaspar e nessa cidade pelo jeito os mortos tem o péssimo costume de não continuar mortos
+
+## 228 · Mestre
+
+Dalva fica junto à bancada enquanto Nuno recolhe as ferramentas.
+
+## 229 · Mestre
+
+Nuno erra a fechadura na primeira tentativa. Ivo segura a porta pra ele acertar a chave. — Vou esperar os rapazes aqui fora — diz o calafate. — Se eu deixar só um bilhete, aqueles dois entram pela janela. — Ele se acomoda no banco do cais, de onde vê quem chega ao galpão.
+
+Dalva te acompanha de volta ao cemitério. Junto à cova original de Gaspar, Sena conversa com uma mulher de mangas arregaçadas. O ramo de flores que Sena afastou antes da escavação está nas mãos dela, ainda com terra nas pétalas. — Essa é **Inês, filha do Gaspar** — diz Sena. — Contei pra ela onde a gente encontrou o pai. — Inês olha para as duas covas abertas. — Três dias atrás eu pedi que tu levantasse essa pedra, Sena. Eu vinha aqui toda manhã. Sabia como tinha deixado as coisas.
+
+Dalva tira o lenço do bolso e abre a mão para mostrar o bronze. Inês pega o sinete pela haste, de um jeito familiar, e passa a unha no canto lascado do prego do meio. — **Esse era do meu pai. Fui eu que pus ele na bolsa e afivelei o cinto antes de fecharem a tampa.** — Ela devolve a peça a Dalva. Só então olha pra ti. — Eu quero ouvir de alguém que estava lá. Quando vocês acharam meu pai na outra cova, ele ainda tava com o cinto?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cemitério de Salgueiral, junto à sepultura original de Gaspar. Dia 2, 9h52.
+- **NPCs presentes e relação** — Inês aceita conversar sobre o pai. Sena e Dalva estão presentes. Nuno ficou no cais à espera dos aprendizes.
+- **Linha de missão ativa** — Ouvir o que Inês viu na primeira sepultura e verificar o destino do cinto e da bolsa de Gaspar.
+- **Eventos cruciais ocorridos** — Inês reconheceu o sinete e afirma que o guardou na bolsa presa ao cinto do pai antes do enterro. Dalva conserva a peça.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
