@@ -2348,3 +2348,29 @@ Bento chega com as mangas ainda arregaçadas. Dalva gira a folha para ele. — Q
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 255 · Jogador
+
+- agora andamos em circulo... faltou conferir ou falar com alguem?
+
+## 256 · Mestre
+
+Vou conferir os depoimentos para ver quais perguntas ainda podem trazer uma pista nova.
+
+## 257 · Mestre
+
+— **Damião** — diz Dalva. Ela volta algumas folhas do livro. — A gente ouviu ele antes de abrir as covas. Naquela hora, ele admitiu que pegou o morto pelos pés. Só depois o Anselmo contou que puxou o Damião de dentro do dreno e que foi o Damião quem pagou as primeiras quatro pratas. **De quem ele recebeu o dinheiro e quem mandou buscar o corpo de Gaspar?** Essas duas a gente ainda não fez pra ele.
+
+Ela põe o dedo entre duas páginas. — Tem outra coisa que me escapou, Eron. No primeiro relato, Ivo disse que viu tirarem um corpo de uma urna, botarem o corpo na barca e levarem a urna **vazia** pra carroça. Anselmo contou o caminho inverso: corpo vindo de bote, passado pra urna, e urna **com o corpo** na carroça. Pode ser que tenham visto momentos diferentes. Damião tava lá. Quero que ele me mostre onde estavam o bote e a carroça e conte o que carregou, antes de ouvir a versão dos outros.
+
+— Quanto ao enterro em nome de Ivo, já temos a resposta do Bento. — Dalva fecha essa página. — **Aqui na sacristia**, ainda dá pra perguntar se ele reconhece a letra dos sulcos e se cruzou com Nuno quando saiu da guarita. **Com Inês**, ficou faltando saber o que ela encontrou naquela primeira manhã além da lápide fora do lugar. Mas, se tu quer minha opinião, eu voltaria ao Damião. É o único dos que ouvimos que foi colocado *dentro* do dreno na retirada do corpo.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Sacristia de Salgueiral, dia 2, 10h53.
+- **NPCs presentes e relação** — Dalva revisa os depoimentos com Eron. Bento e irmã Alda estão presentes. Damião permanece na guarita sob custódia de Afonso.
+- **Linha de missão ativa** — Confrontar a movimentação das urnas com o relato de Damião e rastrear a ordem e o pagamento pela retirada de Gaspar.
+- **Eventos cruciais ocorridos** — A revisão revelou uma divergência entre os relatos de Ivo e Anselmo sobre o que seguiu na carroça. A autoria dos sulcos e a identidade de quem amarrou Ivo seguem em aberto.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
