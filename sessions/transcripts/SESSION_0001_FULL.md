@@ -1841,3 +1841,29 @@ Nuno já ia responder quando a pena de Dalva começa a riscar o papel. Ele esper
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e da rolagem confirmado.
+
+## 197 · Jogador
+
+- Nuno tu sabe quem amarrou o Ivo ou oque aconteceu com ele naquele banco?
+
+## 198 · Mestre
+
+Dalva mantém a pena suspensa. Ivo espera que Nuno responda.
+
+## 199 · Mestre
+
+— Quem amarrou o Ivo, eu não sei. Quando cheguei na guarita, ele ainda tava sentado no banco. **Me devolveu um formão que eu tinha perdido aqui no galpão.** Tirou de dentro do casaco e botou na minha mão. Naquela hora tinha os pulsos livres.
+
+Ivo olha pra própria mão. — Eu fui lá falar com o Bento. De ti eu não lembro. — Nuno engole em seco. — Pois eu lembro de ti. Tu me perguntou se o homem que tu viu no caixão tinha família. Eu fiz de conta que não ouvi. Peguei o formão e saí pela porta do pátio.
+
+Dalva volta a escrever. — E o Bento? — Tinha acabado de subir pra te buscar. Cruzei com ele no caminho. — Nuno olha pra Ivo. — Foi por isso que eu quis saber de quem tu lembrava. **Eu entrei naquela guarita enquanto o Bento tava fora.** E até agora fiquei quieto sobre isso.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, dia 2, 9h19.
+- **NPCs presentes e relação** — Nuno presta depoimento. Ivo não se recorda dessa visita. Dalva registra.
+- **Linha de missão ativa** — Reconstituir o intervalo entre a saída de Bento e o desaparecimento de Ivo.
+- **Eventos cruciais ocorridos** — Nuno afirma que encontrou Ivo com as mãos livres, recebeu dele um formão e cruzou com Bento antes de entrar na guarita. O relato ainda precisa ser confrontado com Bento.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
