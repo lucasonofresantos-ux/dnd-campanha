@@ -1,20 +1,20 @@
 campaign_id: SINO-DOS-AFOGADOS
 session: 1
 day: 2
-location: guarita do cemitério
+location: moinho velho, rio abaixo
 rules: SRD 5.2.1, DMG 2024, exceções pessoais iniciais do Eron
 level: 1
 xp: 250
 hp: 12
 ac: 16
-position: com Dalva na guarita
+position: atrás da mureta de descarga
 combat: encerrado; carniçal morto
 conditions: []
 skeleton: destruído
-scene: caso de Ivo encerrado; Mateus preso; comprador e animação não identificados.
+scene: Eron e Dalva em tocaia; mulher com cesto a quinze metros na escada; trecho rio abaixo encoberto.
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "15:16"
+time_approx: "16:48"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio
@@ -77,3 +77,4 @@ bento_nuno: confirma que cruzou com Nuno na subida; desconhece autoria dos sulco
 boat_note: desenho do dreno e cova, doze pratas, estaleiro, volta vazia, deixar o chumbo no gancho de dentro; traço duplo no v de volta; borda inferior danificada; comparação direta pendente.
 case_closure: Mateus confessa comércio de ossadas, ordem de remoção e ataque a Ivo; bolsa e caderno recuperados e três faltas verificadas. Registro corrigido, três pratas devolvidas a Lídia. 75 XP e 2 PO a Eron.
 buyer_lead: Mateus relata recusa por ausência da mão esquerda e pagamento após completar ossada; indica terceiro degrau da escada de pedra do moinho velho rio abaixo, argola sob o degrau. Identidade e finalidade sem confirmação.
+mill_signal: mulher retirou cordel com nó da argola, expôs tira branca e recolheu após batida de remo fora de vista.
