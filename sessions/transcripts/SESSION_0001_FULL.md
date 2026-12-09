@@ -2131,3 +2131,29 @@ Dalva tira o lenço do bolso e abre a mão para mostrar o bronze. Inês pega o s
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 230 · Jogador
+
+- é... Não me lembro... Dalva ele estava com o sinto?
+
+## 231 · Mestre
+
+Dalva abre o livro na página em que registrou a abertura da cova.
+
+## 232 · Mestre
+
+— Eu também não reparei, Eron. Anotei os pontos no queixo, mas a mortalha ainda cobria a cintura. — Dalva fecha o livro. — São duas fileiras daqui. Vamos conferir.
+
+Na cova em nome de Ivo, Sena afasta a mortalha só até o quadril de Gaspar. **O cinto está afivelado. A bolsa sumiu.** Do lado esquerdo, uma pequena alça de couro ainda dá a volta no cinto. As duas pontas pendem soltas, cortadas em diagonal. Dalva segura a mortalha para Inês poder ver sem precisar descer.
+
+— É o dele — diz Inês. — Eu deixei a bolsa desse lado porque ele era canhoto. — Ela fica um instante olhando a alça. — Pode cobrir meu pai, Sena. Já vi o que precisava. — Dalva espera que Sena reponha o pano antes de anotar. — Hoje o cinto tá nele, Inês. Quanto à bolsa, alguém podia ter cortado a alça sem sequer abrir a fivela.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cemitério de Salgueiral, junto à cova em nome de Ivo. Dia 2, 9h54.
+- **NPCs presentes e relação** — Dalva, Sena e Inês conferiram o cinto. Inês o reconheceu como sendo do pai.
+- **Linha de missão ativa** — Apurar quando a bolsa foi retirada e o que Inês observou na sepultura original.
+- **Eventos cruciais ocorridos** — Gaspar está com o cinto afivelado e uma alça cortada à esquerda. A bolsa que Inês diz ter prendido ali está ausente. Dalva conserva o sinete.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
