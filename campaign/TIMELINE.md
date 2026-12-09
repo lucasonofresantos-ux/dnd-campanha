@@ -153,3 +153,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 09h33: Nuno esclarece que pergunta sobre a abertura do caixão azul na ponte.
 
 09h35: corrigida a fala anterior de Nuno, que não sabia qual criatura saiu da caixa. Eron narra o que viu. Ivo descreve o reparo de cobre no cabo de seu gancho.
+
+09h36: Eron não identifica o cabo do gancho. Nuno, assustado pelo relato do esqueleto, pede que Dalva fique enquanto fecha o galpão.
