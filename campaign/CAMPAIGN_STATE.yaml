@@ -14,7 +14,7 @@ skeleton: destruído
 scene: Eron, Dalva e Ivo encontram Nuno junto à barca.
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "09:33"
+time_approx: "09:35"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio
@@ -59,3 +59,5 @@ nuno_seal: mostrou canhoto antigo com três pregos, atribuiu marca ao recolhimen
 yard_tag: Dalva registrou a posição e recolheu cordão e etiqueta 47 em embrulho separado do sinete; duas gotas de cera no local.
 entry_47_question: apurar com Bento quando e por quem o nome de Ivo foi associado ao número.
 nuno_freight_terms: quatro pratas pelo bote e quatro pela espera atrás do portão fechado; Damião pagaria. No inverno Gaspar atribuía o número antes da partida; Nuno diz que não viu atar o 47.
+nuno_knowledge: antes do relato sabia da caixa pelo lacre e ouvira os nomes das criaturas; só agora Eron lhe contou qual saiu do caixão e como. Nenhum rumor presumido.
+ivo_hook: Ivo descreve rachadura presa com fio de cobre no cabo de seu próprio gancho; arma do esqueleto ainda sem confirmação.
