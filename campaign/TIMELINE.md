@@ -135,3 +135,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 09h17: Ivo guia Eron e Dalva até Nuno. Percepção 24 revela lasca no ferrolho e atenção de Nuno aos pulsos de Ivo.
 
 09h18: Intuição 15. Nuno fica cauteloso ao ouvir a pena de Dalva e confirma o preço do frete.
+
+09h19: Nuno admite ter visitado Ivo no banco durante a ausência de Bento. Diz que recebeu o formão de Ivo, que estava com os pulsos livres. Relato sem confirmação.
