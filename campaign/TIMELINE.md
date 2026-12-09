@@ -165,3 +165,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 10h20: Alda visitou Rita e examinou o sinete por Detectar Magia. Nada detectado. Explica confiança no lacre e oferece livro da sacristia para conferir o 47.
 
 10h24: Eron relata os dois encontros a Alda. Ela descreve seu costume funerário e considera a presença de cadáveres motivo plausível para o carniçal.
+
+10h34: Alda ora por Gaspar. A pedido de Eron e com consentimento de Inês, a urna é fechada e acorrentada. Inês recebe a chave; Sena retira a cruz de Ivo.
