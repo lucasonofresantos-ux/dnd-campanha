@@ -141,3 +141,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 09h20: Intuição 13. Nuno acrescenta o que ouviu ao sair da guarita. Ivo confirma o detalhe do ombro, sem recordar a conversa.
 
 09h21: Nuno identifica a voz como a de Ivo e atribui ao estaleiro o caixão azul. Relata sumiço da caixa e tranca interna caída.
+
+09h22: Nuno mostra canhoto antigo do recolhimento com três pregos. Diz ter recebido o documento de Gaspar, que guardava o sinete.
