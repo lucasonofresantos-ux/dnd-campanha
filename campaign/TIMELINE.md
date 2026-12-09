@@ -139,3 +139,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 09h19: Nuno admite ter visitado Ivo no banco durante a ausência de Bento. Diz que recebeu o formão de Ivo, que estava com os pulsos livres. Relato sem confirmação.
 
 09h20: Intuição 13. Nuno acrescenta o que ouviu ao sair da guarita. Ivo confirma o detalhe do ombro, sem recordar a conversa.
+
+09h21: Nuno identifica a voz como a de Ivo e atribui ao estaleiro o caixão azul. Relata sumiço da caixa e tranca interna caída.
