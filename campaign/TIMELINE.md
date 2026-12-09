@@ -169,3 +169,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 10h34: Alda ora por Gaspar. A pedido de Eron e com consentimento de Inês, a urna é fechada e acorrentada. Inês recebe a chave; Sena retira a cruz de Ivo.
 
 10h40: Livro da capela mostra Ivo da Ponte na margem do 47. Alda diz ter copiado o nome da guia após a entrega por Mateus. Guia preservada aberta na mesa.
+
+10h45: Investigação 22. Guia atribui identidade ao gancho, sem testemunha indicada. Sulcos de transporte correspondem aos encontrados no recibo de Lídia.
