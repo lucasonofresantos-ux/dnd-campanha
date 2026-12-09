@@ -2496,3 +2496,29 @@ Dalva puxa a cadeira para perto da janela e torna a abrir o caderno de entregas.
 - **Condições do jogador** — **12/12 PV · CA 16 · 250/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 270 · Jogador
+
+- vamos la e ficamos de tocaia então, se alguem aparecer a gente descobre mais algo
+
+## 271 · Mestre
+
+Dalva fecha o caderno e deixa Mateus com Afonso. — A vazante dá passagem pelo barranco. Vamos aproveitar.
+
+## 272 · Mestre
+
+Vocês seguem rio abaixo até o moinho velho. A roda está parada. Faltam duas pás, e pela abertura dá pra ver a escada de pedra quase de frente. Tu e Dalva ficam de tocaia atrás da mureta onde antes descarregavam os sacos de grão. Dali dá pra conversar ao pé do ouvido. Dalva aponta para o terceiro degrau. Ainda tem água passando por cima dele.
+
+A espera leva pouco mais de uma hora. Às **16h48**, a água já baixou o bastante para deixar a argola à mostra. Uma mulher chega a pé pela trilha de cima, com um cesto de vime no quadril. Deixa o cesto no degrau seco, arregaça a manga e enfia a mão **direto sob o terceiro degrau**. Tira da argola um cordel curto com um nó na ponta. O que ela prende no lugar dá pra ver mesmo à distância: uma tira de pano branco, longa o bastante pra ficar visível da água. Depois sobe um degrau, senta no cesto virado e fica olhando rio abaixo.
+
+— Ela sabia onde meter a mão — murmura Dalva. A mulher está a uns quinze metros. Da mureta, tu enxergas bem a escada. O próprio moinho encobre o trecho do rio para onde ela olha. Então vem de lá **uma única batida oca de remo contra madeira**. A mulher se põe de pé e recolhe a tira branca. Dalva continua abaixada ao teu lado.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Moinho velho, atrás da mureta de descarga. Dia 2, 16h48.
+- **NPCs presentes e relação** — Dalva acompanha Eron na tocaia. Uma mulher desconhecida aguarda na escada.
+- **Linha de missão ativa** — Descobrir quem usa o ponto de entrega e acompanhar o destino das ossadas.
+- **Eventos cruciais ocorridos** — A mulher trocou o cordel da argola por um pano visível do rio e o recolheu ao ouvir uma batida. A origem do som está fora de vista.
+- **Condições do jogador** — **12/12 PV · CA 16 · 250/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
