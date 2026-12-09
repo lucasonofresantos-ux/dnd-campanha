@@ -2261,3 +2261,32 @@ Sena assenta a tampa. Ela e Dalva passam a corrente por baixo da urna, apertam a
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 245 · Jogador
+
+- obrigado e por favor vamos ver na sacristia se tem algum nome para este 47
+
+## 246 · Mestre
+
+Alda abre a sacristia e leva o livro de entregas até a luz da janela.
+
+## 247 · Mestre
+
+— Tem, sim. **Ivo da Ponte.** — Alda mantém o dedo na linha para que tu e Dalva possam ler. O nome está na margem. No campo destinado ao morto há só um traço.
+
+**47 · Entrada** — “Uma urna fechada, procedente do estaleiro. Entregador: Mateus.”  
+**Anotação na margem** — “Ivo da Ponte, conforme guia da guarita. Bento Faria.”
+
+Dalva pousa ao lado do livro o embrulho com a etiqueta de chumbo. — Irmã, quando tu recebeu a urna, já sabia que era pra enterrar como Ivo?
+
+— Quando recebi, escrevi a linha até esse traço. O nome eu acrescentei mais tarde, copiando a guia. A letra na margem é minha, inclusive onde diz Bento. — Alda folheia até a contracapa. Ali há um bolso de pano costurado ao couro. Ela tira dele uma guia dobrada, com o **47** à vista, e a abre sobre a mesa. — Guardei o papel que me trouxeram. Se querem saber de onde saiu o nome do Ivo, é este aqui que precisamos ler.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Sacristia da capela de Salgueiral, dia 2, 10h40.
+- **NPCs presentes e relação** — Irmã Alda mostra o registro original a Eron e Dalva.
+- **Linha de missão ativa** — Examinar a guia 47 da guarita e apurar quem identificou o morto como Ivo.
+- **Eventos cruciais ocorridos** — O livro registra Mateus como entregador. Segundo Alda, o nome de Ivo foi acrescentado depois da entrega, com base na guia. “Bento Faria” no livro está na caligrafia dela. A guia está aberta sobre a mesa.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
