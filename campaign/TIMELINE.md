@@ -161,3 +161,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 09h54: Dalva não havia anotado o cinto na abertura. Novo exame com Sena e Inês confirma cinto afivelado, alça cortada e bolsa ausente.
 
 09h56: Eron pergunta por clérigo e necromante. Dalva manda Sena chamar irmã Alda; não conhece necromante local identificado. Inês ouve onde o carniçal surgiu.
+
+10h20: Alda visitou Rita e examinou o sinete por Detectar Magia. Nada detectado. Explica confiança no lacre e oferece livro da sacristia para conferir o 47.
