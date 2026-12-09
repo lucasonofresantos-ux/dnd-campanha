@@ -183,3 +183,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 11h17–15h10: Percepção 23 e Investigação 23. Documentos comparados, Inês e Mateus ouvidos, confissão e corroboração material. 2 PO pagas a Eron ao meio-dia; 75 XP pela conclusão. Registro de Ivo retificado; comprador das ossadas em aberto.
 
 15h16: Dalva pergunta pelas exigências do comprador. Mateus relata devolução de carga incompleta e identifica o ponto de entrega no moinho velho.
+
+16h48: Eron e Dalva de tocaia no moinho velho observam mulher usar a argola do terceiro degrau e recolher sinal branco ao ouvir uma batida.
