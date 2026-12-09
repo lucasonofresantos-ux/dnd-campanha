@@ -2183,3 +2183,29 @@ Vou conferir o que já se sabe sobre a capela e quem em Salgueiral teria ouvido 
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 236 · Jogador
+
+- vamos esperar a clériga então e ver oque ela tem a dizer, e se tem alguma coisa nesse sinete, magia, maldição sei lá, por que roubariam ele afinal de contas
+
+## 237 · Mestre
+
+Dalva deixa o sinete embrulhado enquanto vocês esperam. Inês fica junto ao pai.
+
+## 238 · Mestre
+
+Sena volta com a irmã Alda. A clériga ainda tem a manga molhada de lavar as mãos. — Passei pela Rita. Tá acordada e tem gente com ela. — Ao ver Gaspar na cova marcada com o nome de Ivo, Alda para. Tira o gorro e aperta a mão de Inês. Fica ali até a filha soltar primeiro.
+
+Dalva põe o sinete sobre o lenço aberto e conta onde Rita o encontrou e como a falha no bronze encaixou na cera do caixão. Alda ouve, pede silêncio e segura o símbolo sagrado junto ao peito. Durante dez minutos, só a voz baixa dela acompanha o ruído das pás ao longe. Ao concluir o ritual de **Detectar Magia**, ela examina o bronze de ambos os lados. — **Não encontro magia atuando neste sinete agora.** Quanto a uma maldição, essa prece sozinha não me dá certeza. E também não me diz o que fizeram com a peça antes de ela chegar aqui.
+
+— Mas por que cortar a bolsa do meu pai pra levar isso? — pergunta Inês. Alda dobra o lenço em volta do bronze e o devolve a Dalva. — Porque eu conhecia essa marca, Inês. Quando Gaspar me entregava uma caixa lacrada, eu copiava o número no livro da capela. Já recebi caixa fechada sem levantar a tampa. Se alguém queria que eu registrasse uma entrega dessas, tinha motivo de sobra pra querer o sinete. — Dalva ergue os olhos. — **Quarenta e sete. Esse número entrou no teu livro?** — Alda torna a pôr o gorro. — De memória eu ia acabar te dando o nome errado. O livro tá na sacristia. Posso te mostrar a linha inteira.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cemitério de Salgueiral, junto à cova em nome de Ivo. Dia 2, 10h20.
+- **NPCs presentes e relação** — Alda examinou o sinete diante de Eron, Dalva, Inês e Sena. Rita está acordada e acompanhada.
+- **Linha de missão ativa** — Conferir no livro da capela se houve entrega sob o número 47 e comparar o registro com o da guarita.
+- **Eventos cruciais ocorridos** — Alda não detectou magia ativa no sinete. Segundo ela, a marca podia bastar para que uma caixa fechada fosse registrada na capela. O motivo do roubo segue como hipótese. Dalva guarda o sinete.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
