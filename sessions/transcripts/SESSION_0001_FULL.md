@@ -2402,3 +2402,35 @@ Dalva fecha o livro. — Afonso, mantém os depoimentos separados. Quero ouvir d
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 261 · Jogador
+
+acompanho ela pela investigação role percepção e investigação
+
+## 262 · Mestre
+
+Vou rolar Percepção no caminho até o barco e Investigação para examinar o esconderijo que Damião indicou.
+
+## 263 · Mestre
+
+**Percepção de Eron** — `1d20+7` → [6] + 7 = **13**. Da margem, tu reconheces o recorte na lona azul. O barco de Damião continua preso à argola da ponte. Quando o casco balança, a água no fundo corre de um lado pro outro. Junto ao apoio do remo esquerdo, ela deixou uma ponta de papel escura de umidade. Dalva firma o barco enquanto tu examinas a peça.
+
+**Investigação de Eron** — `1d20+6` → [17] + 6 = **23**. A ponta molhada está presa no prego torto. Tu levantas um pouco a madeira e soltas o papel pela dobra seca. Ele sai inteiro. Dentro há um desenho do dreno visto de cima. A curva e a grade estão onde tu as encontraste. Um risco liga a curva à cabeceira de uma cova. Embaixo, três linhas numa letra apertada:
+
+> Estaleiro. Volta vazia.  
+> Doze pratas pelo serviço.  
+> Deixar o chumbo no gancho de dentro.
+
+Tu já leste as duas primeiras expressões nos sulcos da guia 47 e do recibo de Lídia. **Agora tens a escrita original para comparar.** No “v” de “volta”, a pena deu um pequeno salto e marcou o papel duas vezes. Tu te lembras do mesmo traço duplo na guia que acabaste de examinar. A umidade comeu parte da borda inferior. No que restou, não há assinatura.
+
+Dalva estende uma página seca do livro para receber o bilhete. — O chumbo tava debaixo dos ganchos, bem onde tu achou. Isso o Damião não me disse. — Ela mantém a folha aberta pra tinta secar. — Quero levar isso à janela da Alda e assentar o bilhete sobre a guia. Depois o Mateus me mostra por onde passou com aquela carroça.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Ponte do Luto, junto ao barco de Damião. Dia 2, 11h17.
+- **NPCs presentes e relação** — Dalva acompanha Eron e fica com o bilhete recuperado.
+- **Linha de missão ativa** — Comparar o bilhete com os sulcos da guia 47 e conferir com Mateus a sequência do transporte.
+- **Eventos cruciais ocorridos** — O esconderijo, o desenho do dreno e a promessa de doze pratas conferem com o relato de Damião. A ordem também menciona o chumbo e o gancho de dentro. A autoria segue em aberto.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e das rolagens confirmado.
