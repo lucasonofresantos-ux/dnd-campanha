@@ -173,3 +173,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 10h45: Investigação 22. Guia atribui identidade ao gancho, sem testemunha indicada. Sulcos de transporte correspondem aos encontrados no recibo de Lídia.
 
 10h52: Bento chamado à sacristia. Assume ter atribuído à urna o nome de Ivo e levado a guia a Alda, com base no que Mateus disse do gancho.
+
+10h53: Dalva revisa as versões de Ivo e Anselmo e indica perguntas ainda não feitas a Damião, Bento e Inês.
