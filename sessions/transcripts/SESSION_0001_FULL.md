@@ -1922,3 +1922,29 @@ Nuno se levanta. Na parede atrás dos cavaletes há dois ganchos de ferro, com e
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 206 · Jogador
+
+- conhece este símbolo?
+
+## 207 · Mestre
+
+Dalva desembrulha o sinete e o segura pela haste, com os três pregos voltados para Nuno.
+
+## 208 · Mestre
+
+— Conheço. **É a marca do recolhimento dos afogados.** — Nuno abre a gaveta da bancada e tira um canhoto dobrado, com uma meia-lua de cera vermelha ainda presa ao barbante. Nele tu vês os mesmos três pregos em leque. — Esse é do inverno passado. Quando a gente entregava um morto sem nome na capela, quem recebia fechava a caixa com cera e marcava também a via do barqueiro. Se aparecesse família depois, dava pra achar o enterro pelo número no papel.
+
+Dalva põe o canhoto ao lado do sinete. — Quem guardava a peça?
+
+— **Gaspar.** Foi da mão dele que recebi esse canhoto. Guardava o sinete numa bolsinha de couro presa ao cinto. — Nuno deixa o papel aberto na bancada. — Depois que ele morreu, eu mesmo perguntei na capela a quem devia entregar o próximo afogado. Mandaram esperar até escolherem alguém. Por que tão me mostrando isso? Onde foi que acharam?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, dia 2, 9h22.
+- **NPCs presentes e relação** — Nuno mostra um canhoto antigo a Eron, Dalva e Ivo. Dalva mantém o sinete sob sua guarda.
+- **Linha de missão ativa** — Verificar com a filha de Gaspar o destino da bolsa e do sinete após a morte dele.
+- **Eventos cruciais ocorridos** — O canhoto tem a marca dos três pregos. Nuno a identifica como a do recolhimento de afogados e afirma que Gaspar guardava o sinete.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
