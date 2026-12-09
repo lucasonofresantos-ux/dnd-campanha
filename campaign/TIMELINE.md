@@ -131,3 +131,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 08h47: Percepção 24. Eron vê marcas de garras no dreno e confirma sua ligação com a cova. A curva oculta a abertura na cabeceira.
 
 09h05: Rita retirada do dreno. Na casa de Ivo, o sinete encaixa no lacre, inclusive o defeito no prego do meio. Pendentes Nuno e a filha de Gaspar.
+
+09h17: Ivo guia Eron e Dalva até Nuno. Percepção 24 revela lasca no ferrolho e atenção de Nuno aos pulsos de Ivo.
