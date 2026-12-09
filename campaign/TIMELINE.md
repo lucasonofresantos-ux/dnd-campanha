@@ -175,3 +175,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 10h52: Bento chamado à sacristia. Assume ter atribuído à urna o nome de Ivo e levado a guia a Alda, com base no que Mateus disse do gancho.
 
 10h53: Dalva revisa as versões de Ivo e Anselmo e indica perguntas ainda não feitas a Damião, Bento e Inês.
+
+11h04: Dalva pergunta a Bento e Damião. Bento confirma encontro com Nuno. Damião relata interrupção ao ver Ivo, ordem escrita escondida no barco e promessa de doze pratas. Dalva decide verificar o bilhete.
