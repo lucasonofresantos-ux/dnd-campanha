@@ -1783,3 +1783,32 @@ Tu recuas até a curva e dás passagem a Rita. Dalva vai à frente com a lantern
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 191 · Jogador
+
+- vamos lá então falar com este Nuno
+Role percepção
+
+## 192 · Mestre
+
+Vou rolar a Percepção de Eron na chegada ao galpão de Nuno.
+
+## 193 · Mestre
+
+**Percepção de Eron** — `1d20+7` → [17] + 7 = **24**.
+
+Ivo te guia pela margem até o portão largo do estaleiro. Antes de entrar, ele toca teu cotovelo e aponta para os cavaletes, visíveis do caminho. — Foi daqui que eu vi os dois levantarem o morto. — Na altura do teu joelho, uma lasca clara de pinho está presa debaixo da lingueta de ferro do portão. É bem onde a quina de uma caixa comprida bateria se quem carregasse a ponta virasse cedo demais. **O lugar da lasca confere com a história de Mateus.**
+
+Lá dentro, um homem de avental trabalha ajoelhado junto ao casco de uma barca. A cada pancada da maceta, enterra mais um pouco de estopa na fresta entre duas tábuas. — Bom dia, Nuno — chama Ivo. A maceta para. Nuno pousa a ferramenta antes de se levantar. Tu percebes que ele olha primeiro para os pulsos marcados de Ivo. Só depois repara em Dalva.
+
+— Tu tá vivo, homem. — Nuno puxa um banco com o pé, mas Ivo fica onde está. — Da última vez que te vi, te mandei procurar o coveiro. Tu chegou a falar com ele? — Dalva abre o livro. Nuno olha pra ti, à espera de saber o que te trouxe.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, estaleiro de Salgueiral. Dia 2, 9h17.
+- **NPCs presentes e relação** — Ivo reconheceu o ponto de onde viu o corpo. Dalva acompanha Eron. Nuno está diante dos três.
+- **Linha de missão ativa** — Ouvir Nuno sobre o frete de oito pratas e o destino do caixão de forro azul.
+- **Eventos cruciais ocorridos** — Eron viu uma lasca de pinho presa ao ferrolho, compatível com o relato de Mateus, e percebeu Nuno reparar nas marcas dos pulsos de Ivo.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e da rolagem confirmado.
