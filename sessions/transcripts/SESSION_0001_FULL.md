@@ -2078,3 +2078,30 @@ Tu contas que o caixão de pinho bateu no pilar da ponte e que **a tampa abriu p
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 224 · Jogador
+
+(por favor para não adiantar informaçõe dos npcs, que ou está cidade é acostumada com esqueletos e carniçais ou ele ia ficar assutado no mínimo
+- do cabo... (Falo oque lembro, agora de memória não me lembro de li do cabo)
+
+## 225 · Mestre
+
+Vou conferir como o gancho foi descrito na ponte e quando Ivo mencionou o reparo.
+
+## 226 · Mestre
+
+**Fora de personagem** — Na cena da ponte, descrevi o gancho de ferro, o golpe sob teu braço e o som do ferro batendo no pilar. **O cabo não foi descrito.** O fio de cobre entrou na conversa agora, pela boca de Ivo. Também dei a Nuno uma reação calma demais para o que ele acabara de ouvir. Vou levar em conta tanto o que cada pessoa sabe quanto o peso que a notícia tem pra ela.
+
+Tu contas a Ivo que te lembras bem de onde o gancho te acertou. Do cabo, não tens detalhe que possas confirmar. Ivo assente. — Então fica por saber se era o meu. — Dalva registra isso no livro.
+
+Nuno continua olhando o rasgo no teu couro. Quando estende a mão pra pegar o canhoto, os dedos tremem, e ele deixa o papel na bancada. — Já tirei muito morto do rio. A parte ruim era depois, quando vinha alguém da família olhar. Nunca tive medo de chegar perto da caixa. — Puxa o banco pra longe dos ganchos e senta. — Tu disse que ele subiu a corrente sozinho, Ivo ali na água, e foi atrás de ti... — Engole em seco. — Dalva, meus dois aprendizes vêm buscar estopa depois do almoço. Se eu fechar o galpão hoje, tu fica um pouco aqui comigo até eu guardar as ferramentas?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, dia 2, 9h36.
+- **NPCs presentes e relação** — Ivo aceita a incerteza sobre o gancho. Dalva registra o relato. Nuno está assustado e pede companhia para fechar o galpão.
+- **Linha de missão ativa** — Apurar quem retirou o caixão azul e ouvir a filha de Gaspar sobre o sinete.
+- **Eventos cruciais ocorridos** — Eron não pôde confirmar o reparo de cobre na arma do esqueleto. A descrição do reparo vem de Ivo.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
