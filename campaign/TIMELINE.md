@@ -145,3 +145,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 09h22: Nuno mostra canhoto antigo do recolhimento com três pregos. Diz ter recebido o documento de Gaspar, que guardava o sinete.
 
 09h29: Dalva explica o sinete a Nuno. Investigação 17: Eron encontra etiqueta 47 presa a cordão cortado junto aos ganchos, com cera vermelha.
+
+09h31: Dalva examina a etiqueta, relaciona o número aos sulcos no recibo e guarda o cordão e a etiqueta separados do sinete. Pergunta a Nuno quando se atribuía o número.
