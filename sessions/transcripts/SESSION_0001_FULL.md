@@ -2029,3 +2029,25 @@ Quando tu falas dos mortos, Nuno tira a mão do papel. — Eu achei que tinham u
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 218 · Jogador
+
+- do esqueleto ou do carniçal você está falando?
+
+## 219 · Mestre
+
+Nuno responde antes que Dalva termine de anotar.
+
+## 220 · Mestre
+
+— **Do esqueleto da ponte.** Aquele que saiu do caixão de forro azul — diz Nuno. — A última vez que vi aquela caixa, ela tava vazia aqui no galpão. Quando tu viu ela no rio, a tampa ainda tava fechada? Tu chegou a ver como ela abriu?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, dia 2, 9h33.
+- **NPCs presentes e relação** — Nuno aguarda a resposta de Eron. Ivo e Dalva acompanham.
+- **Linha de missão ativa** — Reconstituir o trajeto do caixão azul entre o estaleiro e a ponte.
+- **Eventos cruciais ocorridos** — Nuno esclareceu que pergunta pelo esqueleto da ponte. O carniçal foi encontrado no dreno junto à cova de Gaspar.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
