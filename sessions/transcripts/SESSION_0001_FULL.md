@@ -2209,3 +2209,29 @@ Dalva põe o sinete sobre o lenço aberto e conta onde Rita o encontrou e como a
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 239 · Jogador
+
+- irmã, eu enfrentei um esqueleto e um carniçal (conto os detalhes que lembro dos dois e os ocorridos), sabe me dizer por que aqui em salgueiral tem que se matar duas vezes uma pessoa para realmente morrer e por que não segunda vez que ela aparece é tão pé no saco?
+
+## 240 · Mestre
+
+Alda escuta teu relato inteiro. Quando tu descreves a cera nas órbitas do esqueleto, ela pede que Dalva anote onde exatamente tu a viste.
+
+## 241 · Mestre
+
+— Um só desses já é um pé no saco, meu filho. Dois em menos de um dia, eu te dispenso de pedir perdão pelo palavrão. — Alda tenta sorrir. Quando olha o rasgo debaixo do teu braço, o sorriso some. — Enterro gente aqui faz vinte anos. A última preocupação que eu tinha ao fechar uma tampa era que alguém fosse abrir por dentro. Agora vou ter de olhar na cara das famílias e admitir que aconteceu.
+
+Ela se volta para Inês. — Teu pai foi tirado da sepultura. Até aqui, tudo que a gente ouviu diz que precisaram carregar o Gaspar. Tu pode chorar teu pai sem ter medo dele. — Só então Alda olha de novo pra ti. — **Os ossos na ponte se mexiam sem músculo e sem fôlego.** É por isso que cortar um esqueleto onde sangraria um homem te adianta tão pouco. Tu quebrou a espinha dele e ele se desfez. Pode ter sido animado por alguém. Quem fez isso, ou se ainda dava ordens a ele, eu não saberia dizer. E essa cera me incomoda. Nos enterros que eu celebro, ela vai no cordão da caixa. Nunca pus cera no olho de um morto.
+
+— Já o **carniçal procura carne morta**. Tu encontrou um fiapo de mortalha entre os dentes dele, e tinha uma passagem aberta até uma cova. Isso me dá uma razão pra ele estar ali. — Alda recolhe o livro de preces do chão. — A pergunta que ainda me tira o sossego é outra. Quem abriu aquele caminho sabia que havia um carniçal lá embaixo? Porque a Rita foi trancada pelo lado de fora, e tu teve que correr o ferrolho pra tirar ela de lá.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cemitério de Salgueiral, dia 2, 10h24.
+- **NPCs presentes e relação** — Alda ouviu de Eron os detalhes dos dois encontros. Dalva, Inês e Sena estão presentes.
+- **Linha de missão ativa** — Conferir o lançamento 47 na sacristia e apurar quem trancou Rita no dreno.
+- **Eventos cruciais ocorridos** — Alda afirma que a cera nas órbitas é alheia aos enterros que celebra. A presença de cadáveres pode explicar a do carniçal. A origem do esqueleto e uma eventual ligação entre as criaturas continuam em aberto.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
