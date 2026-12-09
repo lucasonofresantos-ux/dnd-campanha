@@ -2374,3 +2374,31 @@ Ela põe o dedo entre duas páginas. — Tem outra coisa que me escapou, Eron. N
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 258 · Jogador
+
+- ok, agora voce lidera as perguntas vou acompanhar por garantia, vai que mais um morto resolve aparecer
+
+## 259 · Mestre
+
+Dalva vira a guia para Bento. Antes de voltar à guarita, ela quer ouvir dele o que reconhece no papel.
+
+## 260 · Mestre
+
+— Quem escreveu “volta vazia”, Bento? E quem tu cruzou quando saiu pra me buscar? — Dalva espera as duas respostas. Bento vira a guia contra a luz. — Pela marca da pena eu não sei dizer. Passei pelo Nuno na subida, sim. Segui andando. Não vi se ele entrou. — Dalva anota exatamente isso e devolve a guia a Alda.
+
+Na guarita, Afonso abre a sala lateral. Tu acompanhas Dalva até a soleira. Ela põe duas lascas de lenha na mesa de Damião. — Essa é a caixa azul. Essa outra é a urna da carroça. Me mostra desde o começo. Em que hora tu viu o Ivo? — Damião pega a lasca que representa a urna e a põe de lado. — Antes de fechar essa aqui. O Anselmo já tava com o grisalho pelos ombros, eu com os pés. Quando vi o Ivo no portão, **baixamos o homem de volta no fundo da barca**. O Mateus levou a carroça pro lado da rua, com a urna vazia em cima. Só carregamos de vez depois que o Ivo saiu. Pergunta pro Mateus por qual porta ele entrou na segunda vez.
+
+Dalva deixa as lascas onde estão. — De onde vieram as quatro pratas? E quem te mandou entrar no dreno? — Damião esfrega o tornozelo enfaixado. — As quatro saíram do meu bolso. Me prometeram doze pelo serviço inteiro. O pedido veio por escrito. Tava debaixo do banco do meu barco, com o desenho do dreno e o lugar da cova. — **Onde tá esse papel agora?** — No barco ainda. Enfiei atrás da madeira que segura o remo do lado esquerdo. Tem um prego torto ali. Se puxar pela ponta, rasga.
+
+Dalva fecha o livro. — Afonso, mantém os depoimentos separados. Quero ouvir do Mateus quantas vezes ele pôs aquela carroça no galpão. Primeiro vou buscar esse bilhete enquanto o barco continua amarrado. — Ela pega a capa e abre a porta para o caminho da ponte.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério, dia 2, 11h04. Dalva se prepara para voltar ao barco de Damião.
+- **NPCs presentes e relação** — Dalva conduz as perguntas. Afonso guarda Damião. Eron acompanha junto à porta.
+- **Linha de missão ativa** — Verificar se existe um bilhete atrás do apoio do remo esquerdo e conferir com Mateus os movimentos da carroça.
+- **Eventos cruciais ocorridos** — Bento confirma ter cruzado com Nuno. Damião descreve uma interrupção na transferência do corpo que pode explicar os dois relatos. Afirma ter adiantado quatro pratas e recebido a ordem por escrito. O bilhete ainda precisa ser encontrado.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
