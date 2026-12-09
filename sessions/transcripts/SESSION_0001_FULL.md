@@ -1896,3 +1896,29 @@ Tu percebes que Nuno **escolheu a palavra “vi” para deixar de fora o que ouv
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e da rolagem confirmado.
+
+## 203 · Jogador
+
+- reconheceu a voz? E sabe de quem era o outro caixão?
+
+## 204 · Mestre
+
+Nuno olha para os cavaletes onde Mateus recebeu a urna. Dalva espera, com o livro aberto.
+
+## 205 · Mestre
+
+— A voz era do Ivo. Ainda tava perto da porta quando ouvi ele pedir o braço. Esperei uma resposta. Só ouvi o banco arrastar outra vez. **De quem tava com ele, não ouvi palavra.**
+
+Nuno se levanta. Na parede atrás dos cavaletes há dois ganchos de ferro, com espaço entre eles pra sustentar um caixão. — A de forro azul? **A caixa era do estaleiro.** Ficava aqui. Quando o rio devolvia um afogado, a gente levava a caixa no bote pra trazer o corpo pra terra. Depois a família vinha buscar o morto, e a caixa voltava pros ganchos. Fui eu que pedi ao Mateus pra trocar o forro. Tinha uma cabeça de prego aparecendo no fundo.
+
+— E dessa vez? — pergunta Dalva. Nuno passa o polegar pela poeira de um dos ganchos. — Vi a caixa vazia aqui no chão depois que o Mateus saiu com a urna. Quando abri o galpão na manhã seguinte, a caixa tinha sumido. Quem botaram nela depois, eu não sei. — Ele aponta pra uma argola pregada **por dentro** do portão do rio. — Eu tinha passado a tranca aqui antes de ir embora. De manhã ela tava no chão. A porta da rua continuava fechada à chave.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, dia 2, 9h21.
+- **NPCs presentes e relação** — Nuno responde a Eron. Dalva registra o relato na presença de Ivo.
+- **Linha de missão ativa** — Verificar como o caixão de forro azul saiu do galpão e quem o levou.
+- **Eventos cruciais ocorridos** — Nuno diz ter ouvido apenas a voz de Ivo na guarita. Identifica o caixão azul como propriedade do estaleiro e afirma ter encontrado a tranca interna do portão do rio no chão na manhã seguinte.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
