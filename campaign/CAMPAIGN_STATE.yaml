@@ -14,7 +14,7 @@ skeleton: destruído
 scene: Eron, Dalva e Ivo encontram Nuno junto à barca.
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "09:21"
+time_approx: "09:22"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio
@@ -55,3 +55,4 @@ nuno_testimony: perguntou se Ivo lembra quem o amarrou; confirma ter acertado oi
 nuno_guardhouse_claim: diz que cruzou com Bento, encontrou Ivo com mãos livres e recebeu dele um formão; Ivo não lembra do encontro.
 nuno_guardhouse_sounds: diz ter ouvido o banco raspar e Ivo pedir apoio pelo braço direito; Ivo confirma dor antiga no ombro esquerdo. Identidade da outra pessoa desconhecida.
 nuno_blue_coffin: diz que a caixa de recolher afogados pertencia ao estaleiro, pediu que Mateus trocasse o forro e a viu vazia após a entrega. Na manhã seguinte faltava a caixa e a tranca interna estava no chão. Diz ter ouvido só a voz de Ivo na guarita.
+nuno_seal: mostrou canhoto antigo com três pregos, atribuiu marca ao recolhimento de afogados e guarda do sinete a Gaspar em bolsa no cinto.
