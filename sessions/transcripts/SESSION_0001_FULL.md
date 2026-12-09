@@ -1812,3 +1812,32 @@ Lá dentro, um homem de avental trabalha ajoelhado junto ao casco de uma barca. 
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e da rolagem confirmado.
+
+## 194 · Jogador
+
+- Nuno interessante, você reparou primeiro nos pulsos do Ivo quem na Dalva ou em mim, comportamento realmente interessante
+Role intuição
+
+## 195 · Mestre
+
+Nuno solta a borda do avental. Ivo continua de pé junto ao banco. Vou rolar a Intuição de Eron para ler a reação do calafate.
+
+## 196 · Mestre
+
+**Intuição de Eron** — `1d20+5` → [10] + 5 = **15**.
+
+— Reparei. Ontem me disseram que ele tinha se afogado. Hoje entra aqui andando, com marca de corda nos dois pulsos. — Nuno se vira pra Ivo. — Tu lembra de quem te amarrou?
+
+Ivo cobre um dos pulsos com a outra mão. — Lembro de sentar no banco da guarita. Depois, da água. Por que tu quer saber?
+
+Nuno já ia responder quando a pena de Dalva começa a riscar o papel. Ele espera que ela pare. **Tu percebes que ele estava atento de verdade à resposta de Ivo. O cuidado com as próprias palavras só apareceu quando Dalva começou a anotá-las.** Nuno puxa o banco pra si e senta. — Fui eu que acertei o preço com o Anselmo. Oito pratas. Pode pôr isso aí, Dalva.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, dia 2, 9h18.
+- **NPCs presentes e relação** — Nuno depõe diante de Eron e Ivo. Dalva registra.
+- **Linha de missão ativa** — Descobrir por que Nuno combinou o frete e o que sabe sobre o caixão de forro azul.
+- **Eventos cruciais ocorridos** — Nuno perguntou se Ivo lembrava de quem o amarrou e confirmou ter combinado oito pratas com Anselmo. O motivo de sua preocupação com as marcas continua em aberto.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e da rolagem confirmado.
