@@ -151,3 +151,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 09h33: Nuno explica o procedimento antigo de numeração e o preço atual do frete, incluindo espera fora da vista do cais. Eron fala dos mortos que se levantam.
 
 09h33: Nuno esclarece que pergunta sobre a abertura do caixão azul na ponte.
+
+09h35: corrigida a fala anterior de Nuno, que não sabia qual criatura saiu da caixa. Eron narra o que viu. Ivo descreve o reparo de cobre no cabo de seu gancho.
