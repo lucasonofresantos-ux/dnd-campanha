@@ -1948,3 +1948,32 @@ Dalva põe o canhoto ao lado do sinete. — Quem guardava a peça?
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 209 · Jogador
+
+- Dalva explica para ele vou dar um olhada nesse barracão
+Role investigação
+
+## 210 · Mestre
+
+Vou rolar Investigação para a vistoria de Eron enquanto Dalva conversa com Nuno.
+
+## 211 · Mestre
+
+**Investigação de Eron** — `1d20+6` → [11] + 6 = **17**.
+
+— A Rita achou o sinete na grade do dreno — explica Dalva a Nuno. — A gente conferiu no lacre do caixão que o rio trouxe. Encaixa até a falha no prego do meio.
+
+Enquanto eles conversam, tu examinas os cavaletes, o chão e o portão do rio. A argola da tranca está firme. Na soleira há um risco comprido na madeira, mas ele some debaixo de pegadas e marcas de serviço. É junto aos ganchos do caixão que tu encontras algo mais preciso. Uma tábua baixa da parede está protegida da serragem por uma prateleira. Ali, duas gotas de cera vermelha endureceram sobre **um pedaço de cordão cortado, com uma etiqueta de chumbo ainda presa à ponta**. Na face voltada para o chão, tu lês **47**.
+
+É o mesmo número que tu conferiste nas duas metades do recibo do enterro atribuído a Ivo. As gotas e a etiqueta estavam juntas aqui no galpão. Quem trouxe o cordão e quando ele foi cortado continuam em aberto. Dalva ainda está de costas pra prateleira, ouvindo Nuno.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, junto aos ganchos do caixão. Dia 2, 9h29.
+- **NPCs presentes e relação** — Dalva conversa com Nuno na bancada. Ivo permanece no galpão.
+- **Linha de missão ativa** — Rastrear a etiqueta 47 e verificar sua relação com o lançamento do enterro.
+- **Eventos cruciais ocorridos** — Eron localizou cordão cortado, cera vermelha e etiqueta 47 sob a prateleira. A etiqueta permanece no local.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e da rolagem confirmado.
