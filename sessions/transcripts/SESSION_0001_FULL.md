@@ -1867,3 +1867,32 @@ Dalva volta a escrever. — E o Bento? — Tinha acabado de subir pra te buscar.
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 200 · Jogador
+
+Role a intuição novamente
+- foi só isso mesmo Nuno? Parece que tem mais nesse história
+
+## 201 · Mestre
+
+Vou rolar Intuição para a resposta de Nuno sobre o que aconteceu na guarita.
+
+## 202 · Mestre
+
+**Intuição de Eron** — `1d20+5` → [8] + 5 = **13**.
+
+— Foi só isso que eu *vi* — responde Nuno. Ele pronuncia a última palavra devagar. Ivo, que até então vinha tentando lembrar do formão, levanta os olhos. — E o que é que tu ouviu, Nuno?
+
+— Quando eu tava saindo pelo pátio, ouvi o pé do banco raspar no chão. Depois o Ivo falou: “Pelo braço direito, que o esquerdo dói.” Na hora achei que alguém tava ajudando ele a levantar. — Nuno passa a palma da mão pelo joelho. — Eu podia ter voltado pra olhar. Continuei andando.
+
+Tu percebes que Nuno **escolheu a palavra “vi” para deixar de fora o que ouviu**. Com esse resultado, fica em aberto se ele chegou a reconhecer quem estava com Ivo. Dalva anota a frase por inteiro. Ivo esfrega o ombro esquerdo. — Esse aqui me incomoda desde que caí do cais. Isso bem que eu diria.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, dia 2, 9h20.
+- **NPCs presentes e relação** — Nuno depõe diante de Eron. Ivo comenta o relato. Dalva registra as palavras atribuídas a ele.
+- **Linha de missão ativa** — Identificar quem se aproximou de Ivo no banco durante a ausência de Bento.
+- **Eventos cruciais ocorridos** — Nuno afirma ter ouvido o banco raspar e Ivo pedir apoio pelo braço direito. Ivo confirma a dor antiga no ombro esquerdo, mas continua sem lembrar da conversa.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão e da rolagem confirmado.
