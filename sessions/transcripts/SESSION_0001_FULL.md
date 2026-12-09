@@ -2051,3 +2051,30 @@ Nuno responde antes que Dalva termine de anotar.
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 221 · Jogador
+
+(mestre sempre veja se o npc sabe do que fala, ou o boato do carniçal e do esqueleto correu demais ou não tinha como ele saber)
+- falo o q sei do esqueleto e do caixão
+
+## 222 · Mestre
+
+Vou conferir o que Nuno ouviu no galpão e o que Eron viu na ponte antes de narrar o relato.
+
+## 223 · Mestre
+
+**Fora de personagem** — Eu adiantei uma informação que Nuno ainda não tinha. Dalva contou a ele sobre o caixão do rio e o lacre. Tu mencionaste o esqueleto e o carniçal, mas ninguém tinha dito qual deles saiu da caixa. A pergunta corrigida de Nuno é “Qual dos dois tu viu sair do caixão?”. Vou conferir o que cada personagem presenciou ou ouviu antes de pôr esse conhecimento numa fala.
+
+Tu contas que o caixão de pinho bateu no pilar da ponte e que **a tampa abriu por dentro**. O esqueleto saiu de casaco de barqueiro, com cera nas órbitas e um gancho na mão. Subiu pela corrente e te feriu na escada enquanto Ivo ainda estava na água. Quando tua espada atingiu a espinha, o gancho bateu na pedra e os ossos caíram no rio. Mais tarde, tu encontraste o caixão preso nas raízes do salgueiro. Mostras a Nuno onde o gancho rasgou teu couro e contas como o remendo do forro azul encaixou no corte da lona de Damião.
+
+— Então tu viu ele sair. E eu vi a caixa vazia antes de fechar o galpão — diz Nuno. Ele se volta pra Ivo. — Esse casaco podia ser de qualquer um de nós. Mas o gancho... tu conhecia o teu pelo cabo? Mesmo depois de passar um tempo na água? — Ivo estende a mão como se ainda segurasse a ferramenta. — Conhecia. Eu mesmo enrolei um fio de cobre onde a madeira rachou. — Ele olha pra ti. — Naquela confusão, tu chegou a ver o cabo?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, dia 2, 9h35.
+- **NPCs presentes e relação** — Nuno acaba de ouvir o relato da ponte. Ivo descreve o próprio gancho. Dalva registra.
+- **Linha de missão ativa** — Reconstituir o trajeto do caixão azul e verificar a quem pertencia o gancho do esqueleto.
+- **Eventos cruciais ocorridos** — Eron esclareceu que a tampa abriu por dentro. Segundo Ivo, o cabo de seu gancho tinha uma rachadura presa com fio de cobre. A identificação da arma permanece em aberto.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
