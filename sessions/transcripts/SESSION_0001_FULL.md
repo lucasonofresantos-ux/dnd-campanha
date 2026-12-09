@@ -2157,3 +2157,29 @@ Na cova em nome de Ivo, Sena afasta a mortalha só até o quadril de Gaspar. **O
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 233 · Jogador
+
+- tem muita coisa pendente aqui, mortos nas covas erradas, um homem vivo que foi dado como morto, um esqueleto tentando me arrancar um braço com um gancho e um carniçal tentando nos matar... Vocês já pensaram em chamar um clérigo e sabe se tem algum necromante na região?
+
+## 234 · Mestre
+
+Vou conferir o que já se sabe sobre a capela e quem em Salgueiral teria ouvido falar de um necromante.
+
+## 235 · Mestre
+
+— Devia ter chamado alguém da capela assim que a gente tirou aquela coisa da cova — diz Dalva. — Eu fiquei pensando em quem tinha puxado a tranca enquanto a Rita sangrava lá dentro. Sena, vê se a irmã Alda pode vir. Diz exatamente o que tu viu e pede pra ela passar pela Rita também.
+
+— Vou lá eu mesma. Foi a Alda que rezou no enterro do Gaspar. — Sena limpa a terra das mãos e segue pela alameda até a capela. Inês segura a ponta da mortalha onde Sena a deixou. — Espera. Essa coisa que vocês mataram... foi na cova do meu pai? — Dalva se abaixa ao lado dela. — Foi. Saiu por uma abertura junto à cabeceira, na primeira cova. Teu pai, a gente encontrou aqui, do jeito que tu viu. — Inês se afasta um passo da borda. — Então eu quero ficar pra ouvir o que a irmã vai dizer.
+
+— **Necromante, eu não conheço nenhum em Salgueiral** — Dalva te responde. — Nunca recebi denúncia que apontasse um nome. E fora daqui eu não saberia te responder. O que eu posso jurar é que aquele carniçal tentou alcançar a Sena. Já sobre o esqueleto da ponte, quem viu foi tu. Quando a Alda chegar, conta pra ela da cera que tu viu nos olhos dele. Quero ouvir se ela já encontrou coisa parecida num enterro.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Cemitério de Salgueiral, junto ao corpo de Gaspar. Dia 2, 9h56.
+- **NPCs presentes e relação** — Dalva e Inês permanecem com Eron. Sena foi à capela chamar a irmã Alda, que oficiou o enterro de Gaspar.
+- **Linha de missão ativa** — Ouvir a clériga sobre os mortos-vivos e prosseguir com o depoimento de Inês sobre a sepultura violada.
+- **Eventos cruciais ocorridos** — Dalva pediu que Alda examine o ocorrido e visite Rita. A guarda desconhece denúncia que identifique um necromante local. A origem das criaturas segue em aberto.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
