@@ -2434,3 +2434,37 @@ Dalva estende uma página seca do livro para receber o bilhete. — O chumbo tav
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão e das rolagens confirmado.
+
+## 264 · Jogador
+
+- siga a investigação vou acompanahr até o final
+
+Role percepção e investigação
+
+## 265 · Mestre
+
+Vou rolar Percepção e Investigação de Eron enquanto Dalva compara os documentos, ouve Mateus e segue o que as provas indicarem.
+
+## 266 · Mestre
+
+**Percepção** — `1d20+7` → [16] + 7 = **23**. Na janela da sacristia, tu percebes um detalhe que a dobra molhada escondia. Ao lado do desenho da grade há três furos de agulha. No livro de Alda, a planta antiga usada para marcar as covas tem os mesmos furos junto ao dreno. **Investigação** — `1d20+6` → [17] + 6 = **23**. Usando os furos como referência, tu alinhas os desenhos. O risco termina na cova original de Gaspar. Depois, quando tu sobrepões o bilhete à guia 47, até o salto da pena no “v” cai dentro do sulco. Quem preparou a ordem teve em mãos a planta da capela e os papéis da guarita.
+
+Dalva deixa os documentos com Alda e ouve Inês em separado. — Além da pedra torta, o que te fez chamar a Sena? — A resposta vem sem hesitação. — As flores estavam do lado dos pés. Eu sempre deixava na cabeceira. E tinha um homem lavando uma pá no balde da capela. Era o Mateus. Na hora achei natural. Ele trabalha aqui. — Dalva anota também essa última frase.
+
+Na guarita, Dalva entrega a Mateus as mesmas lascas de madeira que usou com Damião. Ele mostra **duas viagens**. Na primeira, tirou a urna vazia pelo portão do rio enquanto Ivo olhava. Depois voltou pelo lado da rua e levou Gaspar à guarita na urna fechada. Dalva põe a planta diante dele. — Me mostra por onde entrou com a pá. — Mateus leva o dedo direto à cova antiga. Para ali. — A Inês te viu lavar a pá. O Damião guardou a ordem — diz Dalva. — Agora eu quero saber o que tu fez com o homem que viu a troca.
+
+Mateus fica um tempo alisando as lascas. Quando fala, pede que Afonso feche a porta. **— Eu escrevi a ordem. E fui eu que amarrei o Ivo.** Conta que vinha vendendo ossadas da capela a um comprador que recolhia a carga no rio. Gaspar descobrira as faltas antes de morrer. Depois do enterro, Mateus precisava do sinete para despachar a última caixa. Abriu a cova por cima e cortou a bolsa. Mandou Damião tirar o corpo pelo dreno para que, quando abrissem a sepultura, a busca acabasse ali. — O Ivo viu a troca e foi direto pro Bento. Quando o Nuno saiu da guarita, ofereci o braço pra ele levantar. Na porta do pátio, bati nele. Acordou amarrado na carroça porque eu não tive coragem de acabar o serviço olhando pra cara dele.
+
+Dalva não encerra o depoimento só com a confissão. Mateus indica onde escondeu a bolsa de Gaspar e o dinheiro. **Ao meio-dia, Dalva te paga as 2 PO combinadas.** À tarde, vocês levantam a tábua que ele apontou no depósito da capela. Ali estão a bolsa sem alça, as doze pratas e um caderno de entregas embrulhado em pano encerado. Inês reconhece um remendo que fez no couro. As pontas da alça cortada coincidem com as do cinto. No caderno, três retiradas batem com ossadas que Sena e Alda verificam estar faltando.
+
+Às **15h10**, Dalva fecha o livro na guarita. Mateus fica preso pela violação das sepulturas e pelo ataque a Ivo. Damião e Anselmo ficam à disposição da guarda pela remoção do corpo. Bento assina a retificação do registro, e Lídia recebe as três pratas de volta. **A investigação da falsa morte de Ivo está encerrada.** A última caixa levava ossos, segundo Mateus. Ele afirma que a deixou fechada para o comprador e que nunca o viu de frente. O caderno registra as entregas sem nome. Dalva guarda essa folha para outro inquérito. A prova termina na entrega da caixa. Quem fez o esqueleto se levantar continua desconhecido.
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Guarita do cemitério de Salgueiral, dia 2, 15h10.
+- **NPCs presentes e relação** — Dalva concluiu o inquérito com Eron. Afonso guarda Mateus.
+- **Linha de missão ativa** — O caso de Ivo foi encerrado. A identidade do comprador das ossadas e a origem da animação do esqueleto permanecem em aberto.
+- **Eventos cruciais ocorridos** — Mateus confessou. A bolsa, o caderno e a conferência das ossadas corroboraram partes do depoimento. O registro de Ivo foi corrigido.
+- **Condições do jogador** — **12/12 PV · CA 16 · 250/300 XP**. Eron recebeu **2 PO** pelo serviço e **75 XP** pela conclusão da investigação. Inspiração Heroica disponível.
+
+Commit da sessão e das rolagens confirmado.
