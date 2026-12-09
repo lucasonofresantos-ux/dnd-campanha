@@ -157,3 +157,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 09h36: Eron não identifica o cabo do gancho. Nuno, assustado pelo relato do esqueleto, pede que Dalva fique enquanto fecha o galpão.
 
 09h52: Eron e Dalva encontram Inês com Sena no cemitério. Inês reconhece o sinete e diz tê-lo colocado na bolsa do pai antes de fecharem a tampa.
+
+09h54: Dalva não havia anotado o cinto na abertura. Novo exame com Sena e Inês confirma cinto afivelado, alça cortada e bolsa ausente.
