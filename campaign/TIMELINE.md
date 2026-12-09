@@ -149,3 +149,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 09h31: Dalva examina a etiqueta, relaciona o número aos sulcos no recibo e guarda o cordão e a etiqueta separados do sinete. Pergunta a Nuno quando se atribuía o número.
 
 09h33: Nuno explica o procedimento antigo de numeração e o preço atual do frete, incluindo espera fora da vista do cais. Eron fala dos mortos que se levantam.
+
+09h33: Nuno esclarece que pergunta sobre a abertura do caixão azul na ponte.
