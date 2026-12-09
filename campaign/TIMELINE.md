@@ -177,3 +177,5 @@ Dia 1–2: jantar de cortesia, sono sem interrupção e despertar às 5h. Descan
 10h53: Dalva revisa as versões de Ivo e Anselmo e indica perguntas ainda não feitas a Damião, Bento e Inês.
 
 11h04: Dalva pergunta a Bento e Damião. Bento confirma encontro com Nuno. Damião relata interrupção ao ver Ivo, ordem escrita escondida no barco e promessa de doze pratas. Dalva decide verificar o bilhete.
+
+11h17: Percepção 13 e Investigação 23. Eron recupera o bilhete atrás do remo esquerdo. Dalva guarda a ordem; conferir sobreposição com a guia e depoimento de Mateus.
