@@ -2003,3 +2003,29 @@ Dalva recolhe o cordão com a etiqueta, embrulha os dois numa folha limpa e anot
 - **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
 
 Commit da sessão confirmado.
+
+## 215 · Jogador
+
+- por favor e também por que 8 pratas no frete, e vale ressaltar que os mortos estão voltando a vida
+
+## 216 · Mestre
+
+Nuno puxa o canhoto do inverno passado pra perto e alisa a dobra com o polegar.
+
+## 217 · Mestre
+
+— No inverno, recebi o número antes de soltar a amarra — diz Nuno a Dalva. — Gaspar anotou a saída e me deu o chumbo pra atar na alça da caixa. Na volta, ele conferiu o número e me entregou este canhoto. O homem que a gente recolheu naquele dia só ganhou nome dois dias depois, quando a irmã veio procurar. Quanto ao **47**, tu vai ter que perguntar a quem entregou a etiqueta. Eu não vi amarrarem essa.
+
+Ele vira o papel pra ti. — **Deste frete de agora, quatro pratas eram pela viagem de bote. As outras quatro, por esperar com a caixa aqui dentro, atrás do portão fechado, até a carroça chegar.** Anselmo tava perdendo a manhã de trabalho. Fui eu que acertei as oito com ele. Damião ficou de pagar. — Ivo passa a mão pelo ferrolho. — Então era pra ninguém no cais ver a troca? — Nuno olha pra ele. — Era. E mesmo assim tu viu.
+
+Quando tu falas dos mortos, Nuno tira a mão do papel. — Eu achei que tinham usado minha caixa pra esconder um enterro. — Ele olha pra Ivo, depois pra ti. — Esse que levantou no rio… quando tu abriu a caixa, os ossos já estavam lá dentro? Ou tu viu alguém pôr eles lá?
+
+**[LOG DE MEMÓRIA DA CAMPANHA]**
+
+- **Localização atual** — Galpão de Nuno, dia 2, 9h33.
+- **NPCs presentes e relação** — Nuno responde a Eron e Dalva. Ivo o confronta sobre o portão fechado.
+- **Linha de missão ativa** — Apurar quem forneceu a etiqueta 47 e quem colocou o esqueleto no caixão do rio.
+- **Eventos cruciais ocorridos** — Segundo Nuno, o número podia ser atribuído antes da identificação do morto. Ele afirma que quatro pratas pagavam a travessia e quatro pagavam a espera com a caixa fora da vista do cais.
+- **Condições do jogador** — **12/12 PV · CA 16 · 175/300 XP**. Inspiração Heroica disponível.
+
+Commit da sessão confirmado.
