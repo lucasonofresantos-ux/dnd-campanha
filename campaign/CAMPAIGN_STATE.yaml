@@ -14,7 +14,7 @@ skeleton: destruído
 scene: Bento depõe na sacristia diante de Eron, Dalva e Alda; guia na mesa.
 clue: recibo de Bento Faria, 3 PP, devolvido a Lídia; guarita na entrada do cemitério
 receipt_evidence: "lançamento 47; sulcos: 47, estaleiro, volta vazia; autoria desconhecida"
-time_approx: "10:52"
+time_approx: "10:53"
 guardhouse: "10 min pela margem da banca; fecha habitualmente às 18h segundo Lídia"
 lodging: jantar e cama oferecidos na casa do pedágio nesta noite
 return_point: porta da cozinha, lado do rio
@@ -71,3 +71,4 @@ gaspar_urn: fechada e acorrentada com autorização de Inês, que guarda a chave
 chapel_47: urna fechada do estaleiro entregue por Mateus; campo do morto com traço, margem registra Ivo da Ponte conforme guia da guarita, Bento Faria. Alda diz ter acrescentado o nome depois; letra da margem dela.
 guide_47_exam: identificação pelo gancho acima da assinatura de Bento; testemunha em branco; sulcos estaleiro e volta vazia como no recibo. Autoria da instrução desconhecida.
 bento_recognition: Bento assume que escreveu a identificação do morto a partir da identificação do gancho por Mateus e diz ter levado a guia à capela.
+open_testimony_conflict: relato inicial de Ivo põe corpo na barca e urna vazia na carroça; Anselmo relata transferência do bote à urna levada por Mateus. Perguntar a Damião sobre sequência, ordem e origem das pratas.
